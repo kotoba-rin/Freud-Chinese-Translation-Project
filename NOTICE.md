@@ -1,0 +1,19 @@
+# 许可与版权说明
+
+## 项目原创内容
+
+除另有说明外，本项目贡献者有权授权的原创内容采用 [知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。适用内容包括项目说明、贡献指南、原创的校订说明及其他具有独创性的编辑文字。[LICENSE](LICENSE) 收录英文协议全文。
+
+## 原著、编者材料与影印本
+
+本项目按 Sigmund Freud 的 *Gesammelte Werke. Chronologisch geordnet*（GW I–XVII）整理原文。分卷扫描由 Lacan con Freud 提供，影印对照与补页取自 Internet Archive 所藏伦敦 Imago 版。各卷的出版社、印次及下载链接见[文本出处](README.md#gw-sources)。编者序和书目所据印本另见[卷首与附录](appendices/README.md)和[分卷书目](appendices/bibliography/README.md)。
+
+德文校对另参考 Sigmund Freud Edition 和 Internet Archive 收录的早期印本，以及 Staferla 电子合订本。各项用途见[德语文本校对参考](README.md#gw-collation)。非德文篇目沿用 GW 刊本所载文字，部分为他人所译，已知译者和版本依据见各篇的“项目编者注”。
+
+弗洛伊德原著、合著者及原书编者的文字、原注、引文、书目、图版和外部影印资料各有其来源。录入、分段、校对或链接这些材料不改变其原有权利状态。本项目的 CC BY 4.0 许可仅适用于上列原创贡献。使用原始材料或第三方材料时，请按来源说明和使用地的适用法律另行核实。
+
+## 署名与复用
+
+复用本项目以 CC BY 4.0 提供的内容时，请保留已有的作者或贡献者署名及相关声明，注明[项目来源](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project)，附上[许可证链接](https://creativecommons.org/licenses/by/4.0/)，并说明是否作过修改。
+
+引用原著时，建议注明作品名、GW 卷号和印刷页码。若要指向本项目的具体段落，可另附段号与对应文件的版本链接。

@@ -1,0 +1,78 @@
+# 仓库收录正文、原书附录、随文图版、阅读目录和协作文档。
+# 根目录默认忽略，新增本地材料不进入待提交清单。
+/*
+!/.gitignore
+!/README.md
+!/CONTRIBUTING.md
+!/NOTICE.md
+!/LICENSE
+
+# GW 卷序、卷号和年代。每篇原文单独保存在 original/ 中。
+!/texts/
+/texts/**
+!/texts/README.md
+!/texts/[0-9][0-9]_GW-*_*/
+!/texts/*/original/
+!/texts/*/original/*.md
+!/texts/*/translation/
+!/texts/*/translation/*.md
+
+# 编者序、原书书目及其文字目录。
+!/appendices/
+/appendices/**
+!/appendices/README.md
+!/appendices/GW-*-Vorwort-der-Herausgeber.md
+!/appendices/bibliography/
+!/appendices/bibliography/README.md
+!/appendices/bibliography/GW-*-Bibliographische-Anmerkung.md
+
+# 扫描底本、校勘用图、校验表、重建代码与历史版本留在本地。
+/sources/
+/editions/
+/reports/
+/scripts/
+/tmp/
+/appendices/register/
+*.pdf
+*.jp2
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.json
+*.tsv
+*.csv
+*.html
+
+# 只放行篇内图版和卷首肖像。整页扫描、局部校样和其他材料仍忽略。
+!/assets/
+/assets/**
+!/assets/gw/
+!/assets/full/
+!/assets/frontmatter/
+!/assets/gw/[0-9][0-9]-[0-9][0-9][0-9].png
+!/assets/gw/[0-9][0-9]-[0-9][0-9][0-9]-[a-z].png
+!/assets/full/[0-9][0-9]-[0-9][0-9][0-9].png
+!/assets/full/[0-9][0-9]-[0-9][0-9][0-9]-[a-z].png
+!/assets/frontmatter/Freud-[0-9][0-9][0-9][0-9].jpg
+
+# 这九幅的定稿在 assets/full/，保留本地旧裁图供比对。
+/assets/gw/04-013.png
+/assets/gw/08-193.png
+/assets/gw/08-194.png
+/assets/gw/10-191.png
+/assets/gw/10-197.png
+/assets/gw/10-198.png
+/assets/gw/10-414.png
+/assets/gw/13-256.png
+/assets/gw/14-097.png
+
+# 编辑器、机器配置及缓存。
+.DS_Store
+.obsidian/
+.codex/
+.ruff_cache/
+__pycache__/
+*.pyc
+*.swp
+*~
