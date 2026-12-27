@@ -317,7 +317,7 @@
 | 12 | [Der Humor](14_GW-XIV_1925-1931/original/12-Der-Humor-1927.md) | [幽默](14_GW-XIV_1925-1931/translation/12-Der-Humor-1927.md) | 1927 | 381–389 | 德文 |
 | 13 | [Ein religiöses Erlebnis](14_GW-XIV_1925-1931/original/13-Ein-religi%C3%B6ses-Erlebnis-1928.md) | [一次宗教体验](14_GW-XIV_1925-1931/translation/13-Ein-religi%C3%B6ses-Erlebnis-1928.md) | 1928 | 391–396 | 德文 |
 | 14 | [Dostojewski und die Vatertötung](14_GW-XIV_1925-1931/original/14-Dostojewski-und-die-Vatert%C3%B6tung-1928.md) | [陀思妥耶夫斯基与弑父](14_GW-XIV_1925-1931/translation/14-Dostojewski-und-die-Vatert%C3%B6tung-1928.md) | 1928 | 397–418 | 德文 |
-| 15 | [Das Unbehagen in der Kultur](14_GW-XIV_1925-1931/original/15-Das-Unbehagen-in-der-Kultur-1930.md) | [文化中的不适](14_GW-XIV_1925-1931/translation/15-Das-Unbehagen-in-der-Kultur-1930.md) | 1930 | 419–506 | 德文 |
+| 15 | [Das Unbehagen in der Kultur](14_GW-XIV_1925-1931/original/15-Das-Unbehagen-in-der-Kultur-1930.md) | [文明及其不满](14_GW-XIV_1925-1931/translation/15-Das-Unbehagen-in-der-Kultur-1930.md) | 1930 | 419–506 | 德文 |
 | 16 | [Über libidinöse Typen](14_GW-XIV_1925-1931/original/16-%C3%9Cber-libidin%C3%B6se-Typen-1931.md) | [论力比多类型](14_GW-XIV_1925-1931/translation/16-%C3%9Cber-libidin%C3%B6se-Typen-1931.md) | 1931 | 507–513 | 德文 |
 | 17 | [Über die weibliche Sexualität](14_GW-XIV_1925-1931/original/17-%C3%9Cber-die-weibliche-Sexualit%C3%A4t-1931.md) | [论女性的性欲](14_GW-XIV_1925-1931/translation/17-%C3%9Cber-die-weibliche-Sexualit%C3%A4t-1931.md) | 1931 | 515–537 | 德文 |
 | 18 | [Das Fakultätsgutachten im Prozess Halsmann](14_GW-XIV_1925-1931/original/18-Das-Fakult%C3%A4tsgutachten-im-Prozess-Halsmann-1931.md) | [哈尔斯曼案中的医学院鉴定意见](14_GW-XIV_1925-1931/translation/18-Das-Fakult%C3%A4tsgutachten-im-Prozess-Halsmann-1931.md) | 1931 | 539–542 | 德文 |

@@ -1,4 +1,6 @@
-# 文化中的不适
+# 文明及其不满<a href="#freud-14-15-title-note">[注]</a>
+
+> [注] <span id="freud-14-15-title-note">德文原题</span> *Das Unbehagen in der Kultur* 可直译为《文明中的不适》。篇名沿用通行译名《文明及其不满》，正文中 *Kultur* 多译作“文化”。弗洛伊德在[《一个幻象的未来》](11-Die-Zukunft-einer-Illusion-1927.md#freud-14-11-0004)中明言，他不把 *Kultur*（文化）和 *Zivilisation*（文明）区分开来（GW XIV，第 326–327 页）。本篇<a href="#freud-14-15-0153">第八章</a>谈到，人们未必能辨认出文明所引起的罪疚感，可能只感到“一种不适、一种不满”（*ein Unbehagen, eine Unzufriedenheit*），并为此另寻缘由。题中的 *Unbehagen* 也包含这种难以说清缘由的不安。
 
 西格蒙德·弗洛伊德
 
