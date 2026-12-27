@@ -118,9 +118,9 @@ Zu wenig untersucht sind die interessanten Vorkommnisse, daß derselbe manifeste
 <!-- gw-pages: 565 -->
 <!-- gw-status: read -->
 <!-- gw-order: 10 -->
-<!-- gw-type: body -->
+<!-- gw-type: heading -->
 
-b) Die sittliche Verantwortung für den Inhalt der Träume
+## b) Die sittliche Verantwortung für den Inhalt der Träume
 
 <!-- id: freud-01-17-0011 -->
 

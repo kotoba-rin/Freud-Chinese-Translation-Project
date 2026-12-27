@@ -1387,7 +1387,7 @@ Wenn man die Panik wie Mc Dougall (l. c.) als eine der deutlichsten Leistungen d
 <!-- gw-order: 119 -->
 <!-- gw-type: body -->
 
-Der typische Anlaß für den Ausbruch einer Panik ist so ähnlich, wie er in der Nestro yschen Parodie des Hebbelschen Dramas von Judith und Holofernes dargestellt wird. Da schreit ein Krieger: „Der Feldherr hat den Kopf verloren“, und darauf ergreifen alle Assyrer die Flucht. Der Verlust des Führers in irgendeinem Sinne, das Irrewerden an ihm, bringt die Panik bei gleichbleibender Gefahr zum Ausbruch; mit der Bindung an den Führer schwinden — in der Regel — auch die gegenseitigen Bindungen der Massenindividuen. Die Masse zerstiebt wie ein Bologneser Fläschchen, dem man die Spitze abgebrochen hat.
+Der typische Anlaß für den Ausbruch einer Panik ist so ähnlich, wie er in der Nestroyschen Parodie des Hebbelschen Dramas von Judith und Holofernes dargestellt wird. Da schreit ein Krieger: „Der Feldherr hat den Kopf verloren“, und darauf ergreifen alle Assyrer die Flucht. Der Verlust des Führers in irgendeinem Sinne, das Irrewerden an ihm, bringt die Panik bei gleichbleibender Gefahr zum Ausbruch; mit der Bindung an den Führer schwinden — in der Regel — auch die gegenseitigen Bindungen der Massenindividuen. Die Masse zerstiebt wie ein Bologneser Fläschchen, dem man die Spitze abgebrochen hat.
 
 <!-- id: freud-13-02-0111 -->
 

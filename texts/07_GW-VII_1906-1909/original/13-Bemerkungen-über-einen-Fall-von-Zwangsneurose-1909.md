@@ -57,7 +57,7 @@ Eine derartige Inhaltsangabe scheint mir selbst einer Rechtfertigung bedürftig,
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
-Entschuldige ich so die arge Verkürzung der Kranken- und Behandlungsgeschichte, so steht mir für die Beschränkung auf einzelne Ergebnisse aus der psychoanalytischen Untersuchung der Zwangsneurose eine noch triftigere Aufklärung zu Gebote. Ich bekenne, daß es mir bisher noch nicht gelungen ist, das komplizierte Gefüge eines sch weren Falles von Zwangsneurose restlos zu durchschauen, und daß ich es nicht zustande brächte, diese analytisch erkannte oder geahnte Struktur durch die Auflagerungen der Behandlung hindurch anderen in der Wiedergabe der Analyse sichtbar zu machen. Es sind die Widerstände der Kranken und die Formen von deren Äußerung, welche letztere Aufgabe so sehr erschweren; aber man muß sagen, daß das Verständnis einer Zwangsneurose an und für sich nichts leichtes ist, viel schwerer als das eines Falles von Hysterie. Eigentlich sollte man das Gegenteil erwarten. Die Mittel, durch welche die Zwangsneurose ihre geheimen Gedanken zum Ausdruck bringt, die Sprache der Zwangsneurose ist gleichsam nur ein Dialekt der hysterischen Sprache, aber ein Dialekt, in welchen uns die Einfühlung leichter gelingen müßte, weil er dem Ausdrucke unseres bewußten Denkens verwandter ist als der hysterische. Er enthält vor allem nicht jenen Sprung aus dem Seelischen in die somatische Innervation, — die hysterische Konversion, — den wir mit unserem Begreifen doch niemals mitmachen können.
+Entschuldige ich so die arge Verkürzung der Kranken- und Behandlungsgeschichte, so steht mir für die Beschränkung auf einzelne Ergebnisse aus der psychoanalytischen Untersuchung der Zwangsneurose eine noch triftigere Aufklärung zu Gebote. Ich bekenne, daß es mir bisher noch nicht gelungen ist, das komplizierte Gefüge eines schweren Falles von Zwangsneurose restlos zu durchschauen, und daß ich es nicht zustande brächte, diese analytisch erkannte oder geahnte Struktur durch die Auflagerungen der Behandlung hindurch anderen in der Wiedergabe der Analyse sichtbar zu machen. Es sind die Widerstände der Kranken und die Formen von deren Äußerung, welche letztere Aufgabe so sehr erschweren; aber man muß sagen, daß das Verständnis einer Zwangsneurose an und für sich nichts leichtes ist, viel schwerer als das eines Falles von Hysterie. Eigentlich sollte man das Gegenteil erwarten. Die Mittel, durch welche die Zwangsneurose ihre geheimen Gedanken zum Ausdruck bringt, die Sprache der Zwangsneurose ist gleichsam nur ein Dialekt der hysterischen Sprache, aber ein Dialekt, in welchen uns die Einfühlung leichter gelingen müßte, weil er dem Ausdrucke unseres bewußten Denkens verwandter ist als der hysterische. Er enthält vor allem nicht jenen Sprung aus dem Seelischen in die somatische Innervation, — die hysterische Konversion, — den wir mit unserem Begreifen doch niemals mitmachen können.
 
 <!-- id: freud-07-13-0004 -->
 
@@ -923,7 +923,7 @@ Solche zweizeitige Zwangshandlungen, deren erstes Tempo vom zweiten aufgehoben w
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [22)](#freud-07-13-0053) Vgl. Ernest Jones, Rationalisation in every-day life. Journal of abnormal Psychology, 1908.
+> [22)](#freud-07-13-0053) Vgl. Ernest Jones, Rationalisation in every-day life. Journal of abnormal psychology, 1908.
 
 <!-- id: freud-07-13-0159 -->
 
@@ -962,7 +962,7 @@ Solche zweizeitige Zwangshandlungen, deren erstes Tempo vom zweiten aufgehoben w
 <!-- gw-order: 80 -->
 <!-- gw-type: body -->
 
-Der Konflikt zwischen Liebe und Haß tat sich bei unserem Patienten auch durch andere Anzeichen kund. Zur Zeit seiner wiedererwachenden Frömmigkeit richtete er sich Gebete ein, die allmählich bis zu $1\frac{1}{2}$ Stunden in Anspruch nahmen, weil sich ihm — ein umgekehrter Bileam —- in die frommen Formeln immer etwas einmengte, was sie ins Gegenteil verkehrte. Sagte er z. B. Gott schütze ihn — so gab der böse Geist schnell ein „nicht“ dazu.[²⁵](#freud-07-13-0161) Einmal kam ihm dabei die Idee zu fluchen; da werde sich doch gewiß ein Widerspruch einschleichen; in diesem Einfalle brach sich die ursprüngliche, durch das Gebet verdrängte Intention Bahn. In solcher Bedrängnis fand er den Ausweg, die Gebete abzustellen und sie durch eine kurze Formel zu ersetzen, die aus den Anfangsbuchstaben oder Anfangssilben verschiedener Gebete zusammengebraut war. Diese sprach er dann so rasch aus, daß ihm nichts dazwischen fahren konnte.
+Der Konflikt zwischen Liebe und Haß tat sich bei unserem Patienten auch durch andere Anzeichen kund. Zur Zeit seiner wiedererwachenden Frömmigkeit richtete er sich Gebete ein, die allmählich bis zu $1\frac{1}{2}$ Stunden in Anspruch nahmen, weil sich ihm — ein umgekehrter Bileam — in die frommen Formeln immer etwas einmengte, was sie ins Gegenteil verkehrte. Sagte er z. B. Gott schütze ihn — so gab der böse Geist schnell ein „nicht“ dazu.[²⁵](#freud-07-13-0161) Einmal kam ihm dabei die Idee zu fluchen; da werde sich doch gewiß ein Widerspruch einschleichen; in diesem Einfalle brach sich die ursprüngliche, durch das Gebet verdrängte Intention Bahn. In solcher Bedrängnis fand er den Ausweg, die Gebete abzustellen und sie durch eine kurze Formel zu ersetzen, die aus den Anfangsbuchstaben oder Anfangssilben verschiedener Gebete zusammengebraut war. Diese sprach er dann so rasch aus, daß ihm nichts dazwischen fahren konnte.
 
 <!-- id: freud-07-13-0161 -->
 
@@ -1084,7 +1084,7 @@ Bei Hysterie ist es Regel, daß die rezenten Anlässe der Erkrankung der Amnesie
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [28)](#freud-07-13-0060) Man muß also zugeben, daß es für die Zwangsneurose zweierlei Wissen und Kennen gibt, und darf mit dem gleichen Rechte behaupten, der Zwangskranke „kenne“ seine Traumen, wie, daß er sie nicht „kenne“, Er kennt sie nämlich, insofern er sie nicht vergessen hat, er kennt sie nicht, da er nicht ihre Bedeutung erkennt. Es ist im normalen Leben oft auch nicht anders. Die Kellner, die den Philosophen Schopenhauer in seinem Stammgasthaus zu bedienen pflegten, „kannten“ ihn in gewissem Sinne zu einer Zeit, da er sonst in und außerhalb Frankfurt unbekannt war, aber nicht in dem Sinne, den wir heute mit der „Kenntnis“ von Schopenhauer verbinden.
+> [28)](#freud-07-13-0060) Man muß also zugeben, daß es für die Zwangsneurose zweierlei Wissen und Kennen gibt, und darf mit dem gleichen Rechte behaupten, der Zwangskranke „kenne“ seine Traumen, wie, daß er sie nicht „kenne“. Er kennt sie nämlich, insofern er sie nicht vergessen hat, er kennt sie nicht, da er nicht ihre Bedeutung erkennt. Es ist im normalen Leben oft auch nicht anders. Die Kellner, die den Philosophen Schopenhauer in seinem Stammgasthaus zu bedienen pflegten, „kannten“ ihn in gewissem Sinne zu einer Zeit, da er sonst in und außerhalb Frankfurt unbekannt war, aber nicht in dem Sinne, den wir heute mit der „Kenntnis“ von Schopenhauer verbinden.
 
 <!-- id: freud-07-13-0061 -->
 
@@ -2046,7 +2046,7 @@ Ich meine die von ihm behauptete Allmacht seiner Gedanken und Gefühle, guten un
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [55)](#freud-07-13-0111) &#91;Zusatz 1923:&#93; Die Allmacht der Gedanken, richtiger der Wünsche, ist seither als ein wesentliches Stück des primitiven Seelenlebens erkannt worden, (Siehe „Totem und Tabu“, Bd.IX dieser Gesamtausgabe).
+> [55)](#freud-07-13-0111) &#91;Zusatz 1923:&#93; Die Allmacht der Gedanken, richtiger der Wünsche, ist seither als ein wesentliches Stück des primitiven Seelenlebens erkannt worden. (Siehe „Totem und Tabu“, Bd.IX dieser Gesamtausgabe).
 
 <!-- id: freud-07-13-0112 -->
 

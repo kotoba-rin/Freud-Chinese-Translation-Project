@@ -143,7 +143,7 @@ Am ausgiebigsten erscheinen die Beziehungen, welche sich zwischen den anscheinen
 <!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [4)](#freud-07-08-0007) Jeremias, Das Alte Testamentim Lichte des alten Orients, 2. Aufl., 1906, p. 216, und Babylonisches im Neuen Testament, 1906, p. 96, „Mamon (Mammon) ist babylonisch man-man, ein Beiname Nergals, des Gottes der Unterwelt. Das Gold ist nach orientalischem Mythus, der in die Sagen und Märchen der Völker übergegangen ist, Dreck der Hölle; siehe: Monotheistische Strömungen innerhalb der babylonischen Religion, S. 16, Anm. 1.“
+> [4)](#freud-07-08-0007) Jeremias, Das Alte Testament im Lichte des alten Orients, 2. Aufl., 1906, p. 216, und Babylonisches im Neuen Testament, 1906, p. 96, „Mamon (Mammon) ist babylonisch man-man, ein Beiname Nergals, des Gottes der Unterwelt. Das Gold ist nach orientalischem Mythus, der in die Sagen und Märchen der Völker übergegangen ist, Dreck der Hölle; siehe: Monotheistische Strömungen innerhalb der babylonischen Religion, S. 16, Anm. 1.“
 
 <!-- id: freud-07-08-0008 -->
 

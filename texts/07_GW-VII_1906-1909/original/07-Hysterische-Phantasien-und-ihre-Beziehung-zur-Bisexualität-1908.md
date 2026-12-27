@@ -21,7 +21,7 @@ GW VII, 189–199 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n1
 <!-- gw-order: 1 -->
 <!-- gw-type: body -->
 
-Allgemein bekannt sind die Wahndichtungen der Paranoiker, welche die Größe und die Leiden des eigenen Ichs zum Inhalt haben und in ganz typischen, fast monotonen Formen auftreten. Durch zahlreiche Mitteilungen sind uns ferner die sonderbaren Veranstaltungen bekannt geworden, unter denen gewisse Perverse ihre sexuelle Befriedigung — in der Idee oder Realität — in Szene setzen. Dagegen dürfte es manchen wie eine Neuheit klingen, zu erfahren, daß ganz analoge psychische Bildungen bei allen Psychoneurosen, speziell bei Hysterie, regelmäßig vorkommen, und daß diese —- die sogenannten hysterischen Phantasien — wichtige Beziehungen zur Verursachung der neurotischen Symptome erkennen lassen.
+Allgemein bekannt sind die Wahndichtungen der Paranoiker, welche die Größe und die Leiden des eigenen Ichs zum Inhalt haben und in ganz typischen, fast monotonen Formen auftreten. Durch zahlreiche Mitteilungen sind uns ferner die sonderbaren Veranstaltungen bekannt geworden, unter denen gewisse Perverse ihre sexuelle Befriedigung — in der Idee oder Realität — in Szene setzen. Dagegen dürfte es manchen wie eine Neuheit klingen, zu erfahren, daß ganz analoge psychische Bildungen bei allen Psychoneurosen, speziell bei Hysterie, regelmäßig vorkommen, und daß diese — die sogenannten hysterischen Phantasien — wichtige Beziehungen zur Verursachung der neurotischen Symptome erkennen lassen.
 
 <!-- id: freud-07-07-0002 -->
 
@@ -212,7 +212,7 @@ Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser
 <!-- gw-order: 17 -->
 <!-- gw-type: body -->
 
-3.) Das hysterische Symptom ist — wie auch andere psychische Bildungen —- Ausdruck einer Wunscherfüllung.
+3.) Das hysterische Symptom ist — wie auch andere psychische Bildungen — Ausdruck einer Wunscherfüllung.
 
 <!-- id: freud-07-07-0013 -->
 

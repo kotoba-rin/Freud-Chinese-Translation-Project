@@ -120,7 +120,7 @@ Ich habe kürzlich durch die Analyse eines fünfjährigen Knaben, die dessen Vat
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
-Die „Storchfabel“ gehört also nichtzu den infantilen Sexualtheorien; es ist im Gegenteile die Beobachtung der Tiere, die ihr Sexualleben so wenig verhüllen, und denen sich das Kind so verwandt fühlt, die den Unglauben des Kindes bestärkt. Mit der Erkenntnis, das Kind wachse im Leibe der Mutter, die das Kind noch selbständig erwirbt, wäre es auf dem richtigen Wege, das Problem, an dem es zuerst seine Denkkraft erprobt, zu lösen. Im weiteren Fortschreiten wird es aber gehemmt durch eine Unwissenheit, die sich nicht ersetzen läßt, und durch falsche Theorien, welche der Zustand der eigenen Sexualität ihm aufdrängt.
+Die „Storchfabel“ gehört also nicht zu den infantilen Sexualtheorien; es ist im Gegenteile die Beobachtung der Tiere, die ihr Sexualleben so wenig verhüllen, und denen sich das Kind so verwandt fühlt, die den Unglauben des Kindes bestärkt. Mit der Erkenntnis, das Kind wachse im Leibe der Mutter, die das Kind noch selbständig erwirbt, wäre es auf dem richtigen Wege, das Problem, an dem es zuerst seine Denkkraft erprobt, zu lösen. Im weiteren Fortschreiten wird es aber gehemmt durch eine Unwissenheit, die sich nicht ersetzen läßt, und durch falsche Theorien, welche der Zustand der eigenen Sexualität ihm aufdrängt.
 
 <!-- id: freud-07-06-0011 -->
 

@@ -750,7 +750,7 @@ Ich-Subjekt — mit Lust
 <!-- gw-order: 65 -->
 <!-- gw-type: body -->
 
-Außenwelt — mit Unlust (von früher her Indifferenz) wieder hergestellt.
+Außenwelt — mit Unlust (von früher her Indifferenz)<br>wieder hergestellt.
 
 <!-- id: freud-10-11-0059 -->
 
@@ -772,7 +772,7 @@ Mit dem Eintreten des Objekts in die Stufe des primären Narzißmus erreicht auc
 <!-- gw-order: 67 -->
 <!-- gw-type: body -->
 
-Das Objekt wird dem Ich, wie wir gehört haben, zuerst von den Selbsterhaltungstrieben aus der Außenwelt gebracht, und es ist nicht abzuweisen, daß auch der ursprüngliche Sinn des Hassens die Relation gegen die fremde und reizzuführende Außenwelt bedeutet. Die Indifferenz ordnet sich dem Haß, der Abneigung, als Spezialfall ein, nachdem sie zuerst als dessen Vorläufer autgetreten ist. Das Äußere, das Objekt, das Gehaßte wären zu allem Anfang identisch. Erweist sich späterhin das Objekt als Lustquelle, so wird es geliebt, aber auch dem Ich einverleibt, so daß für das purifizierte Lust-Ich das Objekt doch wiederum mit dem Fremden und Gehaßten zusammenfällt.
+Das Objekt wird dem Ich, wie wir gehört haben, zuerst von den Selbsterhaltungstrieben aus der Außenwelt gebracht, und es ist nicht abzuweisen, daß auch der ursprüngliche Sinn des Hassens die Relation gegen die fremde und reizzuführende Außenwelt bedeutet. Die Indifferenz ordnet sich dem Haß, der Abneigung, als Spezialfall ein, nachdem sie zuerst als dessen Vorläufer aufgetreten ist. Das Äußere, das Objekt, das Gehaßte wären zu allem Anfang identisch. Erweist sich späterhin das Objekt als Lustquelle, so wird es geliebt, aber auch dem Ich einverleibt, so daß für das purifizierte Lust-Ich das Objekt doch wiederum mit dem Fremden und Gehaßten zusammenfällt.
 
 <!-- id: freud-10-11-0061 -->
 

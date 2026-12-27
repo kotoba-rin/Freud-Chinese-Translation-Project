@@ -453,7 +453,7 @@ Stellen wir die Sorge, wie die gefundene Deutung in unseren Mythus einzufügen i
 <!-- gw-order: 38 -->
 <!-- gw-type: body -->
 
-Die älteste griechische Mythologie kennt nur eine Moica als Personifikation des unentrinnbaren Schicksals (bei Homer). Die Fortentwicklung dieser einen Moira zu einem Schwesterverein von drei (seltener zwei) Gottheiten erfolgte wahrscheinlich in Anlehnung an andere Göttergestalten, denen die Moiren nahestehen, die Chariten und die Horen.
+Die älteste griechische Mythologie kennt nur eine Μοῖρα als Personifikation des unentrinnbaren Schicksals (bei Homer). Die Fortentwicklung dieser einen Moira zu einem Schwesterverein von drei (seltener zwei) Gottheiten erfolgte wahrscheinlich in Anlehnung an andere Göttergestalten, denen die Moiren nahestehen, die Chariten und die Horen.
 
 <!-- id: freud-10-03-0027 -->
 

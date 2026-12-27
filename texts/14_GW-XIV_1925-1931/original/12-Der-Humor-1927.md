@@ -43,7 +43,7 @@ Der humoristische Vorgang kann sich in zweierlei Weisen vollziehen, entweder an 
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-Der zweite Fall liegt vor, wenn z. B. ein Dichter oder Schilderer das Gehaben von realen oder erfundenen Personen in humoristischer Weise beschreibt. Diese Personen brauchen selbst keinen Humor zu zeigen, die humoristische Einstellung ist allein Sache dessen, der sie zum Objekt nimmt und der Leser oder Zuhörer wird wiederum wie im vorigen Falle des Genusses am Humor teilhaftig. Zusammenfassend kann man also sagen, man kann die humoristische Einstellung — worin immer diese bestehen mag — gegen die eigene oder gegen fremde Personen wenden; es ist anzunehmen, daß sie dem, der es tut, einen Lustgewinn bringt; ein ähnlicher Lustgewinn fällt dem —- unbeteiligten — Zuhörer zu.
+Der zweite Fall liegt vor, wenn z. B. ein Dichter oder Schilderer das Gehaben von realen oder erfundenen Personen in humoristischer Weise beschreibt. Diese Personen brauchen selbst keinen Humor zu zeigen, die humoristische Einstellung ist allein Sache dessen, der sie zum Objekt nimmt und der Leser oder Zuhörer wird wiederum wie im vorigen Falle des Genusses am Humor teilhaftig. Zusammenfassend kann man also sagen, man kann die humoristische Einstellung — worin immer diese bestehen mag — gegen die eigene oder gegen fremde Personen wenden; es ist anzunehmen, daß sie dem, der es tut, einen Lustgewinn bringt; ein ähnlicher Lustgewinn fällt dem — unbeteiligten — Zuhörer zu.
 
 <!-- id: freud-14-12-0004 -->
 

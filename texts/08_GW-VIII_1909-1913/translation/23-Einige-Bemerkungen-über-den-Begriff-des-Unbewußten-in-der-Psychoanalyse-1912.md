@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: VIII -->
 
+> **项目编者注 · 英文原稿，德文译本**　弗洛伊德用英文写成此文，[1912 年英文初刊](https://www.freudedition.net/werke/note-unconscious-psycho-analysis/druckschrift-1)见英国心灵研究学会《会报》第 26 卷，第 312–318 页。据[《修订标准版》第 XII 卷编者说明](https://stage.pep-web.org/content/RSE.012.0253A)，[1913 年的德译](https://www.freudedition.net/werke/einige-bemerkungen-uber-den-begriff-des-unbewussten-der-psychoanalyse/druckschrift-6)出自 Hanns Sachs，本篇即据 GW 第 VIII 卷所收的德译本译成中文。参见[本卷第 489 页书目](../../../appendices/bibliography/translation/GW-08-Bibliographische-Anmerkung.md#gw-bib-08-0286)。
+
 <!-- id: freud-08-23-0001 -->
 
 <a id="freud-08-23-0001"></a>

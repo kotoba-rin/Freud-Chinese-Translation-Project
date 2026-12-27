@@ -1118,7 +1118,7 @@ Die psychische Wertschätzung, deren das Sexualobjekt als Wunschziel des Sexualt
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [14)](#freud-05-03-0081) Ich kann mir nicht versagen, hiebei an die gläubige Gefügigkeit der Hypnotisierten gegen ihren Hypnotiseur zu erinnern, welche mich vermuten läßt, daß das Wesen der Hypnose in die unbewußte Fixierung der Libido auf die Person des Hypnotiseurs (vermittels der masochistischen Komponente des Sexualtriebes) zu verlegen ist, — S. Ferenczi hat diesen Charakter der Suggerierbarkeit mit dem „Elternkomplex“ verknüpft. (Jahrbuch für psychoanalyt. und psychopathol. Forschungen I, 1909.)
+> [14)](#freud-05-03-0081) Ich kann mir nicht versagen, hiebei an die gläubige Gefügigkeit der Hypnotisierten gegen ihren Hypnotiseur zu erinnern, welche mich vermuten läßt, daß das Wesen der Hypnose in die unbewußte Fixierung der Libido auf die Person des Hypnotiseurs (vermittels der masochistischen Komponente des Sexualtriebes) zu verlegen ist. — S. Ferenczi hat diesen Charakter der Suggerierbarkeit mit dem „Elternkomplex“ verknüpft. (Jahrbuch für psychoanalyt. und psychopathol. Forschungen I, 1909.)
 
 <!-- id: freud-05-03-0082 -->
 
@@ -1917,7 +1917,7 @@ Es ist auf diese Weise in Erfahrung gebracht worden, daß die Symptome einen Ers
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [31)](#freud-05-03-0121) Studien über Hysterie, 1895. &#91;Bd. I der Ges. Werke.) J. Breuer sagt von seiner Patientin, an der er die kathartische Methode zuerst geübt hat: „Das sexuale Moment war erstaunlich unentwickelt.“
+> [31)](#freud-05-03-0121) Studien über Hysterie. 1895. &#91;Bd. I der Ges. Werke.) J. Breuer sagt von seiner Patientin, an der er die kathartische Methode zuerst geübt hat: „Das sexuale Moment war erstaunlich unentwickelt.“
 
 <!-- id: freud-05-03-0122 -->
 

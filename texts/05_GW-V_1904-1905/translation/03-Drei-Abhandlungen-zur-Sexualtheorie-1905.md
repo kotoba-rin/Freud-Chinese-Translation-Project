@@ -1915,7 +1915,9 @@ c) 在形成精神神经症症状的各种因素中，起着极其突出作用�
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [注34](#freud-05-03-0133) 驱力学说是精神分析理论中最有分量、也最不完备的一部分。在后来的一些著作里（《超越快感原则》，1921 年，《自我与本我》，1920 年，&#91;《全集》第 XIII 卷&#93;），我对驱力学说又作了进一步的阐发。
+> [注34](#freud-05-03-0133) 驱力学说是精神分析理论中最有分量、也最不完备的一部分。在后来的一些著作里（《超越快感原则》，1921 年，《自我与本我》，1920 年[注]，&#91;《全集》第 XIII 卷&#93;），我对驱力学说又作了进一步的阐发。
+
+> [注] 《自我与本我》初版于 **1923 年**。此处保留原注误印的 1920 年。见[《全集》第 XIII 卷书目，第 450 页](../../../appendices/bibliography/translation/GW-13-Bibliographische-Anmerkung.md#gw-bib-13-0069)。前文《超越快感原则》所列的 1921 年是[第二版的年份](../../../appendices/bibliography/translation/GW-13-Bibliographische-Anmerkung.md#gw-bib-13-0004)，该书[初版于 1920 年](../../../appendices/bibliography/translation/GW-13-Bibliographische-Anmerkung.md#gw-bib-13-0003)。
 
 <!-- id: freud-05-03-0134 -->
 

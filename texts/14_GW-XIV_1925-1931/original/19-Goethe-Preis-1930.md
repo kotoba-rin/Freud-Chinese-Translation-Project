@@ -205,7 +205,7 @@ Die früh sich einst dem trüben Blick gezeigt,
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
-Versuch' ich wohl, euch diesmal festzuhalten?" ?&#42;
+Versuch’ ich wohl, euch diesmal festzuhalten?“<br>. . . . . . . . . . . . . . . . . .
 
 <!-- id: freud-14-19-0035 -->
 
@@ -238,7 +238,7 @@ Kommt erste Lieb’ und Freundschaft mit herauf.“
 <!-- gw-order: 21 -->
 <!-- gw-type: body -->
 
-Von der stärksten Liebesanziehung, die er als reifer Mann erfuhr, gab er sich Rechenschaft, indem er der Geliebten zurief: „Ach, du warst in abgelebten Zeiten meine Schwester oder meine Frau."
+Von der stärksten Liebesanziehung, die er als reifer Mann erfuhr, gab er sich Rechenschaft, indem er der Geliebten zurief: „Ach, du warst in abgelebten Zeiten meine Schwester oder meine Frau.“
 
 <!-- id: freud-14-19-0013 -->
 
@@ -271,7 +271,7 @@ Den Inhalt des Traumlebens umschreibt Goethe mit den so stimmungsvollen Worten:
 <!-- gw-order: 24 -->
 <!-- gw-type: body -->
 
-»Was von Menschen nicht gewußt
+„Was von Menschen nicht gewußt
 
 <!-- id: freud-14-19-0036 -->
 
@@ -304,7 +304,7 @@ Durch das Labyrinth der Brust
 <!-- gw-order: 27 -->
 <!-- gw-type: body -->
 
-Wandelt in der Nacht."
+Wandelt in der Nacht.“
 
 <!-- id: freud-14-19-0016 -->
 

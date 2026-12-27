@@ -683,7 +683,7 @@ Zu einem Witz, der wiederum dem „famillionär“ ganz analog ist, habe ich sel
 <!-- gw-order: 58 -->
 <!-- gw-type: body -->
 
-Einer vortrefflichen Bearbeitung des gleichen Themas in englischer Sprache (A. A. Brill, Freuds Theory of wit, Journal of abnormal Psychology igı1ı1) verdanke ich einige fremdsprachige Beispiele, die den gleichen Mechanismus der Verdichtung zeigen wie unser „famillionär“.
+Einer vortrefflichen Bearbeitung des gleichen Themas in englischer Sprache (A. A. Brill, Freuds Theory of wit, Journal of abnormal Psychology 1911) verdanke ich einige fremdsprachige Beispiele, die den gleichen Mechanismus der Verdichtung zeigen wie unser „famillionär“.
 
 <!-- id: freud-06-01-0046 -->
 
@@ -804,7 +804,7 @@ Das vorzüglichste Witzbeispiel dieser Gruppe hat einen der ersten Männer Öste
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [6)](#freud-06-01-0061) Ob ich ein Recht dazu habe? Ich bin wenigstens nicht durch eine Indiskretion zur Kenntnis dieser Witze gekommen, die in dieser Stadt (Wien) allgemein bekannt sind und in jedermanns Munde gefunden werden. Eine Anzahl derselben hat Ed. Hanslick in der „Neuen Freien Presse“ und in seiner Autobiographie der Öffentlichkeit übergeben. Für die bei mündlicher Tradition kaum vermeidlichen Entstellungen, die/etwa die anderen betroffen hätten, bitte ich um Entschuldigung:
+> [6)](#freud-06-01-0061) Ob ich ein Recht dazu habe? Ich bin wenigstens nicht durch eine Indiskretion zur Kenntnis dieser Witze gekommen, die in dieser Stadt (Wien) allgemein bekannt sind und in jedermanns Munde gefunden werden. Eine Anzahl derselben hat Ed. Hanslick in der „Neuen Freien Presse“ und in seiner Autobiographie der Öffentlichkeit übergeben. Für die bei mündlicher Tradition kaum vermeidlichen Entstellungen, die etwa die anderen betroffen hätten, bitte ich um Entschuldigung:
 
 <!-- id: freud-06-01-0062 -->
 
@@ -1068,7 +1068,7 @@ Die Modifikation besteht hier in einem kleinen Zusatz zur Versicherung, daß der
 <!-- gw-order: 88 -->
 <!-- gw-type: body -->
 
-Ein schönes Beispiel von Verdichtung mit leichter Modifikation zeigt ein anderer sehr bekannter Witz des Herrn N., der von einer im öffentlichen Leben stehenden Persönlichkeit behauptete, sie habe eine große Zukunft hinter sich. Es war einjüngerer Mann, auf den dieser Witz zielte, der durch seine Abstammung, Erziehung und seine persönlichen Eigenschaften berufen erschien, dereinst die Führung einer großen Partei zu übernehmen und an ihrer Spitze zur Regierung zu gelangen. Aber die Zeiten änderten sich, die Partei wurde regierungsunfähig, und nun ließ sich vorhersehen, daß auch der zu ihrem Führer prädestinierte Mann es zu nichts bringen werde. Die kürzeste reduzierte Fassung, durch die man diesen Witz ersetzen könnte, würde lauten: Der Mann hat eine große Zukunft vor sich gehabt, mit der ist es aber jetzt aus. Anstatt des „gehabt“ und des Nachsatzes die kleine Veränderung im Hauptsatze, daß das „vor“ durch ein „hinter“, sein Gegenteil, abgelöst wird.[¹¹](#freud-06-01-0712)
+Ein schönes Beispiel von Verdichtung mit leichter Modifikation zeigt ein anderer sehr bekannter Witz des Herrn N., der von einer im öffentlichen Leben stehenden Persönlichkeit behauptete, sie habe eine große Zukunft hinter sich. Es war ein jüngerer Mann, auf den dieser Witz zielte, der durch seine Abstammung, Erziehung und seine persönlichen Eigenschaften berufen erschien, dereinst die Führung einer großen Partei zu übernehmen und an ihrer Spitze zur Regierung zu gelangen. Aber die Zeiten änderten sich, die Partei wurde regierungsunfähig, und nun ließ sich vorhersehen, daß auch der zu ihrem Führer prädestinierte Mann es zu nichts bringen werde. Die kürzeste reduzierte Fassung, durch die man diesen Witz ersetzen könnte, würde lauten: Der Mann hat eine große Zukunft vor sich gehabt, mit der ist es aber jetzt aus. Anstatt des „gehabt“ und des Nachsatzes die kleine Veränderung im Hauptsatze, daß das „vor“ durch ein „hinter“, sein Gegenteil, abgelöst wird.[¹¹](#freud-06-01-0712)
 
 <!-- id: freud-06-01-0712 -->
 
@@ -1451,7 +1451,7 @@ Ein geradezu diabolisch guter Witz! Und mit wie geringen Mitteln er hergestellt 
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [15)](#freud-06-01-0103) Ebensowenig wie in dem vortrefflichen, bei Brill angeführten Witz von Oliver Wendell Holmes: „Put not your trust in money, but put your money in trust“ Es wird hier ein Widerspruch angekündigt, der nicht erfolgt. Der zweite Teil des Satzes nimmt diesen Widerspruch zurück. Übrigens ein gutes Beispiel für die Unübersetzbarkeit der Witze von solcher Technik.
+> [15)](#freud-06-01-0103) Ebensowenig wie in dem vortrefflichen, bei Brill angeführten Witz von Oliver Wendell Holmes: „Put not your trust in money, but put your money in trust.“ Es wird hier ein Widerspruch angekündigt, der nicht erfolgt. Der zweite Teil des Satzes nimmt diesen Widerspruch zurück. Übrigens ein gutes Beispiel für die Unübersetzbarkeit der Witze von solcher Technik.
 
 <!-- id: freud-06-01-0104 -->
 
@@ -2764,7 +2764,7 @@ An dieser Stelle dürfen wir uns auf den Einwand gefaßt machen, daß uns vorgeh
 <!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [24)](#freud-06-01-0194) Vielleicht sind hier einige Worte zur weiteren Klärung nicht überflüssig: Die Verschiebung findet regelmäßig statt zwischen einer Rede und einer Antwort, welche den Gedankengang nach anderer Richtung fortsetzt, als er in der Rede begonnen wurde. Die Berechtigung, Verschiebung von Doppelsinn zu sondern, geht am schönsten aus den Beispielen hervor, in denen sich beide kombinieren, wo also der Wortlaut der Rede einen Doppelsinn zuläßt, der vom Redner nicht beabsichtigt ist, aber der Antwort den Weg zur Verschiebung weist, (Siehe die Beispiele.)
+> [24)](#freud-06-01-0194) Vielleicht sind hier einige Worte zur weiteren Klärung nicht überflüssig: Die Verschiebung findet regelmäßig statt zwischen einer Rede und einer Antwort, welche den Gedankengang nach anderer Richtung fortsetzt, als er in der Rede begonnen wurde. Die Berechtigung, Verschiebung von Doppelsinn zu sondern, geht am schönsten aus den Beispielen hervor, in denen sich beide kombinieren, wo also der Wortlaut der Rede einen Doppelsinn zuläßt, der vom Redner nicht beabsichtigt ist, aber der Antwort den Weg zur Verschiebung weist. (Siehe die Beispiele.)
 
 <!-- id: freud-06-01-0195 -->
 
@@ -3543,7 +3543,7 @@ Z. B.: Bäcker zum Wirt, der einen schwärenden Finger hat: „Der ist dir wohl 
 <!-- gw-order: 310 -->
 <!-- gw-type: body -->
 
-Serenissimus macht eine Reise durch seine Staaten und bemerkt in der Menge einen Mann, der seiner eigenen hohen Person auffällig ähnlich sieht. Er winkt ihn heran, um ihn zu fragen: „Hat Seine Mutter wohl einmal in der Residenz gedient?“ — „Nein, Durchlaucht,“ lautet die Antwort, „aber mein Vater“
+Serenissimus macht eine Reise durch seine Staaten und bemerkt in der Menge einen Mann, der seiner eigenen hohen Person auffällig ähnlich sieht. Er winkt ihn heran, um ihn zu fragen: „Hat Seine Mutter wohl einmal in der Residenz gedient?“ — „Nein, Durchlaucht,“ lautet die Antwort, „aber mein Vater.“
 
 <!-- id: freud-06-01-0256 -->
 
@@ -3777,7 +3777,7 @@ Durchsichtiger noch, weil frei von jeder Spur von Verschiebung, sind zwei Judenw
 <!-- gw-order: 331 -->
 <!-- gw-type: body -->
 
-Zwei Juden sprechen über das Baden. „Ich nehme jedes Jahr ein Bad,“ sagt der eine, „ob ich es nötig habe oder nicht“
+Zwei Juden sprechen über das Baden. „Ich nehme jedes Jahr ein Bad,“ sagt der eine, „ob ich es nötig habe oder nicht.“
 
 <!-- id: freud-06-01-0276 -->
 
@@ -4547,7 +4547,7 @@ Kehren wir zu den Lichtenbergschen Vergleichen zurück.
 <!-- gw-order: 401 -->
 <!-- gw-type: body -->
 
-„Die Bewegungsgründe,[³⁰](#freud-06-01-0780) woraus man etwas tut, könnten so wie die 32 Winde geordnet und ihre Namen auf eine ähnliche Art formiert werden, z. B. Brot— Brot— Ruhm oder Ruhm — Ruhm — Brot“
+„Die Bewegungsgründe,[³⁰](#freud-06-01-0780) woraus man etwas tut, könnten so wie die 32 Winde geordnet und ihre Namen auf eine ähnliche Art formiert werden, z. B. Brot— Brot— Ruhm oder Ruhm — Ruhm — Brot.“
 
 <!-- id: freud-06-01-0780 -->
 
@@ -5506,7 +5506,7 @@ Ich erinnere an die beiden Geschichten vom verarmten Gourmand, der bei „Lachs 
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [37)](#freud-06-01-0419) Lorenzo dei Medici,
+> [37)](#freud-06-01-0419) Lorenzo dei Medici.
 
 <!-- id: freud-06-01-0420 -->
 
@@ -5630,7 +5630,7 @@ Dieser Witz bedient sich der Technik des Widersinnes, indem er den Schnorrer. in
 <!-- gw-order: 497 -->
 <!-- gw-type: body -->
 
-Von einem tief pessimistischen Zynismus zeugen andere Geschichten, die technisch wiederum Grenzfälle des Witzes darstellen, wie die nachstehende: Ein Schwerhöriger konsultiert den Arzt, der die richtige Diagnose macht, der Patient trinke wahrscheinlich zu viel Branntwein und sei darum taub. Er rät ihm davon ab, der Schwerhörige verspricht den Rat zu beherzigen. Nach einer Weile trifft ihn der Arzt auf der Straße und fragt ihn laut, wie es ihm gehe. Ich danke, ist die Antwort. Sie brauchen nicht so zu schreien, Herr Doktor, ich habe das Trinken aufgegeben und hör’ wieder gut. Nach einer weiteren Weile wiederholt sich die Begegnung. Der Doktor fragt mit gewöhnlicher Stimme nach seinem Befinden, merkt aber, daß er nicht verstanden wird. Wie? Was? —- Mir scheint, Sie trinken wieder Branntwein, schreit ihm der Doktor ins Ohr, und darum hören Sie wieder nichts. Sie können recht haben, antwortet der Schwerhörige. Ich hab’ wieder angefangen zu trinken Branntwein, aber ich will Ihnen sagen: warum. Solange ich nicht getrunken hab’, hab’ ich gehört; aber alles, was ich gehört, war nicht so gut wie der Branntwein. — Technisch ist dieser Witz nichts anderes als eine Veranschaulichung; der Jargon, die Künste der Erzählung müssen dazu dienen, das Lachen zu erwecken, aber dahinter lauert die traurige Frage: Hat der Mann mit seiner Wahl nicht recht?
+Von einem tief pessimistischen Zynismus zeugen andere Geschichten, die technisch wiederum Grenzfälle des Witzes darstellen, wie die nachstehende: Ein Schwerhöriger konsultiert den Arzt, der die richtige Diagnose macht, der Patient trinke wahrscheinlich zu viel Branntwein und sei darum taub. Er rät ihm davon ab, der Schwerhörige verspricht den Rat zu beherzigen. Nach einer Weile trifft ihn der Arzt auf der Straße und fragt ihn laut, wie es ihm gehe. Ich danke, ist die Antwort. Sie brauchen nicht so zu schreien, Herr Doktor, ich habe das Trinken aufgegeben und hör’ wieder gut. Nach einer weiteren Weile wiederholt sich die Begegnung. Der Doktor fragt mit gewöhnlicher Stimme nach seinem Befinden, merkt aber, daß er nicht verstanden wird. Wie? Was? — Mir scheint, Sie trinken wieder Branntwein, schreit ihm der Doktor ins Ohr, und darum hören Sie wieder nichts. Sie können recht haben, antwortet der Schwerhörige. Ich hab’ wieder angefangen zu trinken Branntwein, aber ich will Ihnen sagen: warum. Solange ich nicht getrunken hab’, hab’ ich gehört; aber alles, was ich gehört, war nicht so gut wie der Branntwein. — Technisch ist dieser Witz nichts anderes als eine Veranschaulichung; der Jargon, die Künste der Erzählung müssen dazu dienen, das Lachen zu erwecken, aber dahinter lauert die traurige Frage: Hat der Mann mit seiner Wahl nicht recht?
 
 <!-- id: freud-06-01-0430 -->
 
@@ -8130,7 +8130,7 @@ Wir brauchen uns nicht zu beschuldigen, daß wir uns in eine Abschweifung eingel
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [68)](#freud-06-01-0602) Bergson, Le rire, essai sur la signification du comique. ame edition, Paris 1904.
+> [68)](#freud-06-01-0602) Bergson, Le rire, essai sur la signification du comique. 3me édition, Paris 1904.
 
 <!-- id: freud-06-01-0603 -->
 
@@ -8251,7 +8251,7 @@ ist aber exquisit witzig.
 <!-- gw-order: 728 -->
 <!-- gw-type: body -->
 
-Für die absichtliche Komik der Rede nehme ich Stettenheims „Wippchen“ als Muster. Man nennt Stettenheim witzig, weil er in besonderem Grade die Geschicklichkeit besitzt, das Komische hervorzurufen. Der Witz, den man „hat“, im Gegensatz zu dem, den man „macht“, ist in der Tat durch diese Fähigkeit zutreffend bestimmt. Es ist unleugbar, daß die Briefe des Bernauer Korrespondenten Wippchen auch witzig sind, insoferne sie reichlich Witze jeder Art, darunter ernsthaft gelungene („festlich entkleidet“ von einer Parade bei Wilden) eingestreut enthalten; was diesen Produktionen aber ihren eigentümlichen Charakter verleiht, sind nicht diese vereinzelten Witze, sondern das in ihnen fast überreichlich quellende Komische der Rede. „Wippchen“ ist gewiß eine ursprünglich satirisch gemeinte Figur, eine Modifikation des G. Freytagschen Schmock, einer jener Ungebildeten, die mit dem Bildungsschatz der Nation Handel und Mißbrauch treiben, aber das Behagen an den bei ihrer Darstellung erzielten komischen Effekten hat beim Autor offenbar die satirische Tendenz allmählich in den Hintergrund gedrängt. Die Produktionen Wippchens sind zum großen Teil „komischer Unsinn“; der durch Häufung solcher Leistungen erzielten Luststimmung hat sich der Autor. — übrigens mit Recht —- bedient, um neben durchaus Zulässigem allerlei Abgeschmacktes vorzubringen, was für sich allein nicht zu vertragen wäre. Der Unsinn Wippchens erscheint nun als ein spezifischer infolge einer besonderen Technik. Faßt man diese „Witze“ näher ins Auge, so fallen einige Gattungen besonders auf, die der ganzen Produktion ihr Gepräge geben. Wippchen bedient sich vorwiegend der Zusammensetzungen (Verschmelzungen), der Modifikationen bekannter Redensarten und Zitate und der Ersetzungen einzelner banaler Elemente in diesen durch meist anspruchsvollere, höherwertige Ausdrucksmittel. Das geht allerdings nahe an die Techniken des Witzes heran.
+Für die absichtliche Komik der Rede nehme ich Stettenheims „Wippchen“ als Muster. Man nennt Stettenheim witzig, weil er in besonderem Grade die Geschicklichkeit besitzt, das Komische hervorzurufen. Der Witz, den man „hat“, im Gegensatz zu dem, den man „macht“, ist in der Tat durch diese Fähigkeit zutreffend bestimmt. Es ist unleugbar, daß die Briefe des Bernauer Korrespondenten Wippchen auch witzig sind, insoferne sie reichlich Witze jeder Art, darunter ernsthaft gelungene („festlich entkleidet“ von einer Parade bei Wilden) eingestreut enthalten; was diesen Produktionen aber ihren eigentümlichen Charakter verleiht, sind nicht diese vereinzelten Witze, sondern das in ihnen fast überreichlich quellende Komische der Rede. „Wippchen“ ist gewiß eine ursprünglich satirisch gemeinte Figur, eine Modifikation des G. Freytagschen Schmock, einer jener Ungebildeten, die mit dem Bildungsschatz der Nation Handel und Mißbrauch treiben, aber das Behagen an den bei ihrer Darstellung erzielten komischen Effekten hat beim Autor offenbar die satirische Tendenz allmählich in den Hintergrund gedrängt. Die Produktionen Wippchens sind zum großen Teil „komischer Unsinn“; der durch Häufung solcher Leistungen erzielten Luststimmung hat sich der Autor. — übrigens mit Recht — bedient, um neben durchaus Zulässigem allerlei Abgeschmacktes vorzubringen, was für sich allein nicht zu vertragen wäre. Der Unsinn Wippchens erscheint nun als ein spezifischer infolge einer besonderen Technik. Faßt man diese „Witze“ näher ins Auge, so fallen einige Gattungen besonders auf, die der ganzen Produktion ihr Gepräge geben. Wippchen bedient sich vorwiegend der Zusammensetzungen (Verschmelzungen), der Modifikationen bekannter Redensarten und Zitate und der Ersetzungen einzelner banaler Elemente in diesen durch meist anspruchsvollere, höherwertige Ausdrucksmittel. Das geht allerdings nahe an die Techniken des Witzes heran.
 
 <!-- id: freud-06-01-0613 -->
 

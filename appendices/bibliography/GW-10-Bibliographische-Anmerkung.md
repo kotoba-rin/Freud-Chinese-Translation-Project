@@ -1129,7 +1129,7 @@
 <!-- gw-order: 93 -->
 <!-- gw-type: entry -->
 
-1918 In „Sammlung kleiner Schriften zur Neurosenlehre“, IV. Folge, Verlag Hugo Heller, Leipzig, Wien.
+1918 In „Sammlung kleiner Schriften zur Neurosenlehre“, IV. Folge, Verlag Hugo Heller, Leipzig und Wien.
 
 <!-- id: gw-bib-10-0094 -->
 

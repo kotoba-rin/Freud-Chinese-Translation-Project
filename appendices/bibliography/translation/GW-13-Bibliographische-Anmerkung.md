@@ -1933,7 +1933,9 @@
 <!-- gw-order: 191 -->
 <!-- gw-type: entry -->
 
-1913 年　《国际精神分析杂志》第 IX 卷。
+1913 年[注]　《国际精神分析杂志》第 IX 卷。
+
+> [注] 原书书目误印为 1913 年。这篇寿文发表于 **1923 年**，见[正文第 443 页](../../../texts/13_GW-XIII_1920-1924/translation/22-Dr-Ferenczi-Sandor-Zum-50-Geburtstag-1923.md#freud-13-22-0002)及[初刊记录](https://www.freudedition.net/werke/dr-ferenczi-sandor/druckschrift-0)。
 
 <!-- id: gw-bib-13-0192 -->
 

@@ -482,7 +482,7 @@ Lange bevor ich etwas von der Psychoanalyse hören konnte, erfuhr ich, daß ein 
 <!-- gw-order: 41 -->
 <!-- gw-type: body -->
 
-An zwei Stellen der Mosesfigur finden sich nun Details, die bisher nicht beachtet, ja eigentlich noch nicht richtig beschrieben worden sind. Sie betreffen die Haltung der rechten Hand und die Stellung der beiden Tafeln. Man darf sagen, daß diese Hand in sehr eigentümlicher, gezwungener, Erklärung heischender Weise zwischen den Tafeln und dem —- Bart des zürnenden Helden vermittelt. Es ist gesagt worden, daß sie mit den Fingern im Barte wühlt, mit den Strängen desselben spielt, während sie sich mit dem Kleinfingerrand auf die Tafeln stützt. Aber dies trifft offenbar nicht zu. Es verlohnt sich, sorgfältiger ins Auge zu fassen, was die Finger dieser rechten Hand tun, und den mächtigen Bart, zu dem sie in Beziehung treten, genau zu beschreiben.[⁸](#freud-10-09-0073)
+An zwei Stellen der Mosesfigur finden sich nun Details, die bisher nicht beachtet, ja eigentlich noch nicht richtig beschrieben worden sind. Sie betreffen die Haltung der rechten Hand und die Stellung der beiden Tafeln. Man darf sagen, daß diese Hand in sehr eigentümlicher, gezwungener, Erklärung heischender Weise zwischen den Tafeln und dem — Bart des zürnenden Helden vermittelt. Es ist gesagt worden, daß sie mit den Fingern im Barte wühlt, mit den Strängen desselben spielt, während sie sich mit dem Kleinfingerrand auf die Tafeln stützt. Aber dies trifft offenbar nicht zu. Es verlohnt sich, sorgfältiger ins Auge zu fassen, was die Finger dieser rechten Hand tun, und den mächtigen Bart, zu dem sie in Beziehung treten, genau zu beschreiben.[⁸](#freud-10-09-0073)
 
 <!-- id: freud-10-09-0073 -->
 

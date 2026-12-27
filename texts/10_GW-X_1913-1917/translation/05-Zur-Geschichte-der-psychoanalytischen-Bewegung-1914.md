@@ -206,9 +206,9 @@ Rp. 取正常阴茎（Penis normalis）
 
 <!-- gw-pages: 52 -->
 <!-- gw-order: 20 -->
-<!-- gw-type: heading -->
+<!-- gw-type: body -->
 
-## 照方再用！（Repetatur!）
+照方再用！（Repetatur!）
 
 <!-- id: freud-10-05-0021 -->
 

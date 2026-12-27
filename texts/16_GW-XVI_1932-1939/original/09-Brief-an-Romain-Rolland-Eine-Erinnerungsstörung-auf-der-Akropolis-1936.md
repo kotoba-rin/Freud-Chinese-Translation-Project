@@ -52,9 +52,9 @@ Sie wissen, meine wissenschaftliche Arbeit hatte sich das Ziel gesetzt, ungewöh
 <!-- gw-pages: 250 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
-<!-- gw-type: body -->
+<!-- gw-type: heading -->
 
-Eine Erinnerungsstörung auf der Akropolis
+## Eine Erinnerungsstörung auf der Akropolis
 
 <!-- id: freud-16-09-0006 -->
 

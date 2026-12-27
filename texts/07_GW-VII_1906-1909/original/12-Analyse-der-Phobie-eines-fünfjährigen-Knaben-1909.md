@@ -2193,7 +2193,7 @@ Ich: „Sag’ mir halt schnell, woran du jetzt denkst.“
 <!-- gw-order: 194 -->
 <!-- gw-type: body -->
 
-Er (humoristisch): „An einen Himbeersaft.“
+Er (humoristisch): „An einen Himbeersaft.“ [⎫](#freud-07-12-1164)
 
 <!-- id: freud-07-12-0182 -->
 
@@ -2204,7 +2204,7 @@ Er (humoristisch): „An einen Himbeersaft.“
 <!-- gw-order: 195 -->
 <!-- gw-type: body -->
 
-Ich: „Was noch?“
+Ich: „Was noch?“ [⎬](#freud-07-12-1164)
 
 <!-- id: freud-07-12-0183 -->
 
@@ -2215,7 +2215,7 @@ Ich: „Was noch?“
 <!-- gw-order: 196 -->
 <!-- gw-type: body -->
 
-Er: „Ein Gewehr zum Totschießen.[¹⁷](#freud-07-12-1079)
+Er: „Ein Gewehr zum Totschießen.[¹⁷](#freud-07-12-1079) [⎭](#freud-07-12-1164)
 
 <!-- id: freud-07-12-1079 -->
 
@@ -2240,7 +2240,7 @@ Er: „Ein Gewehr zum Totschießen.[¹⁷](#freud-07-12-1079)
 <!-- gw-order: 198 -->
 <!-- gw-type: body -->
 
-Seine Wünsche
+[}](#freud-07-12-0181) Seine Wünsche
 
 <!-- id: freud-07-12-0184 -->
 
@@ -3213,7 +3213,7 @@ Hans: „Einmal, wie ich mit der Mammi gegangen bin trotz der „Dummheit“, wi
 <!-- gw-order: 285 -->
 <!-- gw-type: body -->
 
-Ich: „Was hast du dir gedacht, wie das Pferd umgefallen ist?“ Hans: „Das wird jetzt immer sein. Alle Pferde werden beim Stellwagen umfallen.“
+Ich: „Was hast du dir gedacht, wie das Pferd umgefallen ist?“<br>Hans: „Das wird jetzt immer sein. Alle Pferde werden beim Stellwagen umfallen.“
 
 <!-- id: freud-07-12-0273 -->
 
@@ -3315,7 +3315,7 @@ Ich: „Weshalb bist du so erschrocken?“
 <!-- gw-order: 294 -->
 <!-- gw-type: body -->
 
-Hans: „Weil das Pferd mit den Füßen so gemacht hat (legt sich auf die Erde hin und macht mir das Zappeln vor). Ich hab’ mich erschrocken, weil es einen ‚Krawall‘ gemacht hat mit den Füßen“
+Hans: „Weil das Pferd mit den Füßen so gemacht hat (legt sich auf die Erde hin und macht mir das Zappeln vor). Ich hab’ mich erschrocken, weil es einen ‚Krawall‘ gemacht hat mit den Füßen.“
 
 <!-- id: freud-07-12-0281 -->
 
@@ -4540,7 +4540,7 @@ Er: „Ja, sehr gern, mit der Olga nicht; weißt, was die Olga getan hat? Die Gr
 <!-- gw-order: 404 -->
 <!-- gw-type: body -->
 
-Ich: „Hast du gesehen, wie der Wiwimacher von der Berta aussieht?“ Er: „Nein, vom Pferde aber, weil ich immer im Stalle war, und da hab’ ich vom Pferde den Wiwimacher gesehen.“
+Ich: „Hast du gesehen, wie der Wiwimacher von der Berta aussieht?“<br>Er: „Nein, vom Pferde aber, weil ich immer im Stalle war, und da hab’ ich vom Pferde den Wiwimacher gesehen.“
 
 <!-- id: freud-07-12-0387 -->
 
@@ -4595,7 +4595,7 @@ Er: „Die Berta hat mir auch immer zugeschaut (durchaus nicht gekränkt, sonder
 <!-- gw-order: 409 -->
 <!-- gw-type: body -->
 
-Ich: „Und wenn sie Wiwi gemacht hat, hast du zugeschaut?“ Er: „Sie ist ja aufs Klosett gegangen.“
+Ich: „Und wenn sie Wiwi gemacht hat, hast du zugeschaut?“<br>Er: „Sie ist ja aufs Klosett gegangen.“
 
 <!-- id: freud-07-12-0393 -->
 
@@ -4829,7 +4829,7 @@ Ich: „Die Berta hat aber nie die Hand zu deinem Wiwimacher gegeben ?“
 <!-- gw-order: 430 -->
 <!-- gw-type: body -->
 
-Er: „Sie hat es nie getan, nein, weil ich ihr's nie gesagt hab’.“ Ich: „Wann hast du dir’s denn gewünscht?“
+Er: „Sie hat es nie getan, nein, weil ich ihr's nie gesagt hab’.“<br>Ich: „Wann hast du dir’s denn gewünscht?“
 
 <!-- id: freud-07-12-0414 -->
 
@@ -5231,7 +5231,7 @@ Er: „Das weiß ich nicht.“
 <!-- gw-order: 466 -->
 <!-- gw-type: body -->
 
-Ich: „Weil du glaubst, daß du den Wiwimacher sehen wirst.“ Er: „Ja, das glaub’ ich auch.“
+Ich: „Weil du glaubst, daß du den Wiwimacher sehen wirst.“<br>Er: „Ja, das glaub’ ich auch.“
 
 <!-- id: freud-07-12-0450 -->
 
@@ -5242,7 +5242,7 @@ Ich: „Weil du glaubst, daß du den Wiwimacher sehen wirst.“ Er: „Ja, das g
 <!-- gw-order: 467 -->
 <!-- gw-type: body -->
 
-Ich: „Warum willst du aber in Lainz nie ins Klosett gehen?“ „(Er bittet in Lainz immer, ich soll ihn nicht ins Klosett führen; er fürchtete sich einmal vor dem Lärme, den das herabstürzende Spülwasser macht.)“
+Ich: „Warum willst du aber in Lainz nie ins Klosett gehen?“<br>„(Er bittet in Lainz immer, ich soll ihn nicht ins Klosett führen; er fürchtete sich einmal vor dem Lärme, den das herabstürzende Spülwasser macht.)“
 
 <!-- id: freud-07-12-0451 -->
 
@@ -5545,7 +5545,7 @@ Hans: „Ja, sehr oft.“
 <!-- gw-order: 494 -->
 <!-- gw-type: body -->
 
-Ich: „Macht es einen starken Krawall beim Lumpfmachen?“ Hans: „Ja!“
+Ich: „Macht es einen starken Krawall beim Lumpfmachen?“<br>Hans: „Ja!“
 
 <!-- id: freud-07-12-0478 -->
 
@@ -7125,7 +7125,7 @@ Hans: „Sie wird im Herbste 2 Jahre. Die Hanna war doch da, du weißt es doch.�
 <!-- gw-order: 636 -->
 <!-- gw-type: body -->
 
-Ich: „Und wann war sie beim Storche in der Storchenkiste?“ Hans: „Schon lange, bevor sie in der Kiste gefahren ist. Schon sehr lange.“
+Ich: „Und wann war sie beim Storche in der Storchenkiste?“<br>Hans: „Schon lange, bevor sie in der Kiste gefahren ist. Schon sehr lange.“
 
 <!-- id: freud-07-12-0615 -->
 
@@ -7601,7 +7601,7 @@ Hani: „Die wird halt weiter weg sein. — Weißt, wie der Storch die Kiste auf
 <!-- gw-order: 679 -->
 <!-- gw-type: body -->
 
-Ich: „Ist so ein Mäderl nicht zu schwer für ihn“
+Ich: „Ist so ein Mäderl nicht zu schwer für ihn?“
 
 <!-- id: freud-07-12-0657 -->
 
@@ -7846,7 +7846,7 @@ Hans: „In Gmunden.“
 <!-- gw-order: 701 -->
 <!-- gw-type: body -->
 
-Ich: „Ein wirkliches Pferd? Das am Wagen angespannt war?“ Hans: „Es war außer'm Wagen.“
+Ich: „Ein wirkliches Pferd? Das am Wagen angespannt war?“<br>Hans: „Es war außer'm Wagen.“
 
 <!-- id: freud-07-12-0679 -->
 
@@ -8132,7 +8132,7 @@ Ich: „In Gmunden?“
 <!-- gw-order: 727 -->
 <!-- gw-type: body -->
 
-Hans: „Nein, erst hier. In der Früh hab’ ich mir’s schon gedacht, wie ich ganz angezogen war; nein, in der Früh im Bette.“ Ich: „Warum hast du mir’s nie erzählt?“
+Hans: „Nein, erst hier. In der Früh hab’ ich mir’s schon gedacht, wie ich ganz angezogen war; nein, in der Früh im Bette.“<br>Ich: „Warum hast du mir’s nie erzählt?“
 
 <!-- id: freud-07-12-0706 -->
 
@@ -8165,7 +8165,7 @@ Ich: „Du hast dir’s gedacht, weil du auf die Straßen gesehen hast.“
 <!-- gw-order: 730 -->
 <!-- gw-type: body -->
 
-Hans: „Ja re
+Hans: „Ja!“
 
 <!-- id: freud-07-12-0709 -->
 
@@ -8231,7 +8231,7 @@ Ich: „Wann hast du gesehen, daß jemand eine Mammi schlägt?“
 <!-- gw-order: 736 -->
 <!-- gw-type: body -->
 
-Hans: „Ich hab’s noch nie gesehen, in meinem Leben nie.“ Ich: „Und du möchtest es halt doch machen. Wie möchtest du das tun?“
+Hans: „Ich hab’s noch nie gesehen, in meinem Leben nie.“<br>Ich: „Und du möchtest es halt doch machen. Wie möchtest du das tun?“
 
 <!-- id: freud-07-12-0716 -->
 
@@ -8685,7 +8685,7 @@ Ich: „Wie sieht denn das Messerl aus?“
 <!-- gw-order: 777 -->
 <!-- gw-type: body -->
 
-Ich: „Hast du dir gedacht, es ist vielleicht ein kleines Kind?“ Er: „Nein, ich hab’ mir gar nichts gedacht, aber der Storch hat, mir scheint, einmal ein kleines Kind gekriegt — oder wer.“
+Ich: „Hast du dir gedacht, es ist vielleicht ein kleines Kind?“<br>Er: „Nein, ich hab’ mir gar nichts gedacht, aber der Storch hat, mir scheint, einmal ein kleines Kind gekriegt — oder wer.“
 
 <!-- id: freud-07-12-0757 -->
 
@@ -9015,7 +9015,7 @@ Ich: „Wie hast du dich gespielt?“
 <!-- gw-order: 807 -->
 <!-- gw-type: body -->
 
-Hans: „Ich hab’ sie halt so gepflegt wie ein wirkliches Kind.“ Ich: „Möchtest du gerne ein kleines Mäderl haben?“
+Hans: „Ich hab’ sie halt so gepflegt wie ein wirkliches Kind.“<br>Ich: „Möchtest du gerne ein kleines Mäderl haben?“
 
 <!-- id: freud-07-12-0788 -->
 
@@ -9114,7 +9114,7 @@ Hans: „Ja, nächstes Jahr krieg’ ich eins, das wird auch Hanna heißen.“
 <!-- gw-order: 816 -->
 <!-- gw-type: body -->
 
-Ich: „Warum soll denn die Mammi kein Mäderl bekommen?“ Hans: „Weil ich einmal ein Mäderl mag.“
+Ich: „Warum soll denn die Mammi kein Mäderl bekommen?“<br>Hans: „Weil ich einmal ein Mäderl mag.“
 
 <!-- id: freud-07-12-0798 -->
 
@@ -9535,7 +9535,7 @@ Ich: „Was möchtest du mit der Mammi machen?“
 <!-- gw-order: 854 -->
 <!-- gw-type: body -->
 
-Hans: „Auch nach Lainz mitnehmen“
+Hans: „Auch nach Lainz mitnehmen.“
 
 <!-- id: freud-07-12-0834 -->
 
@@ -9747,7 +9747,7 @@ Hans: „Ich glaub’ schon ... Vatti hast du schon öfter gesehen, wie ein Pfer
 <!-- gw-order: 873 -->
 <!-- gw-type: body -->
 
-Ich: „Ich hab’s schon öfter gesehen auf der Straße in Gmunden.“[⁴²](#freud-07-12-1123) Ich: „In Gmunden warst du oft im Bett bei der Mammi?“ Hans: „Ja“
+Ich: „Ich hab’s schon öfter gesehen auf der Straße in Gmunden.“[⁴²](#freud-07-12-1123)<br>Ich: „In Gmunden warst du oft im Bett bei der Mammi?“<br>Hans: „Ja.“
 
 <!-- id: freud-07-12-1123 -->
 
@@ -9794,7 +9794,7 @@ Hans: „Ja.“
 <!-- gw-order: 877 -->
 <!-- gw-type: body -->
 
-Ich: „Und dann hast du dich vor dem Vatti gefürchtet?“ Hans: „Du weißt ja alles, ich hab’ nichts gewußt.“
+Ich: „Und dann hast du dich vor dem Vatti gefürchtet?“<br>Hans: „Du weißt ja alles, ich hab’ nichts gewußt.“
 
 <!-- id: freud-07-12-0858 -->
 
@@ -9849,7 +9849,7 @@ Hans: „Ja.“
 <!-- gw-order: 882 -->
 <!-- gw-type: body -->
 
-Ich: „Vor welchen Wagen fürchtest du dich eigentlich noch?“ Hans: „Vor allen.“
+Ich: „Vor welchen Wagen fürchtest du dich eigentlich noch?“<br>Hans: „Vor allen.“
 
 <!-- id: freud-07-12-0864 -->
 
@@ -10389,7 +10389,7 @@ Ich: „Was hast du denn mit den Kindern gemacht?“
 <!-- gw-order: 930 -->
 <!-- gw-type: body -->
 
-Hans: „Bei mir hab’ ich sie schlafen lassen, Mädeln und Buben.“ Ich: „Jeden Tag?“
+Hans: „Bei mir hab’ ich sie schlafen lassen, Mädeln und Buben.“<br>Ich: „Jeden Tag?“
 
 <!-- id: freud-07-12-0911 -->
 
@@ -10433,7 +10433,7 @@ Hans: „Wenn alle Kinder nicht ins Bett hineingegangen sind, habe ich welche Ki
 <!-- gw-order: 934 -->
 <!-- gw-type: body -->
 
-Ich: „Also die Storchenkinderkisten sind am Boden gestanden?“ Hans: „Ja.“
+Ich: „Also die Storchenkinderkisten sind am Boden gestanden?“<br>Hans: „Ja.“
 
 <!-- id: freud-07-12-0916 -->
 
@@ -10513,7 +10513,7 @@ Ich: „Damals hast du aber noch gar nicht gewußt, daß die Kinder von einem ko
 <!-- gw-order: 941 -->
 <!-- gw-type: body -->
 
-Hans: „Ich hab’ mir gedacht, der Storch hat sie gebracht.“ (Offenbar Lüge und Ausflucht).[⁴⁸](#freud-07-12-1130)
+Hans: „Ich hab’ mir gedacht, der Storch hat sie gebracht.“<br>(Offenbar Lüge und Ausflucht).[⁴⁸](#freud-07-12-1130)
 
 <!-- id: freud-07-12-1130 -->
 

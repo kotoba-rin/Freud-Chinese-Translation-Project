@@ -123,7 +123,7 @@ Ich kehre nun auf den Boden der klinischen Einzelbeobachtung zurück. Ich habe l
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
-Als dieses im Laufe der Analyse kam, mußte ich sehen, daß die Sachlage ganz anders war, als ich sie mir vorgestellt hatte. Die Zwangsneurose war nicht eine weitere Reaktion auf das nämliche Trauma, welches zuerst die Angsthysterie hervorgerufen hatte, sondern auf ein zweites Erlebnis, welches das erste völlig entwertet hatte. (Also, eine — allerdings noch diskutierbare —- Ausnahme von unserem Satze, der die Unabhängigkeit der Neurosenwahl vom Erleben behauptet.)
+Als dieses im Laufe der Analyse kam, mußte ich sehen, daß die Sachlage ganz anders war, als ich sie mir vorgestellt hatte. Die Zwangsneurose war nicht eine weitere Reaktion auf das nämliche Trauma, welches zuerst die Angsthysterie hervorgerufen hatte, sondern auf ein zweites Erlebnis, welches das erste völlig entwertet hatte. (Also, eine — allerdings noch diskutierbare — Ausnahme von unserem Satze, der die Unabhängigkeit der Neurosenwahl vom Erleben behauptet.)
 
 <!-- id: freud-08-24-0009 -->
 

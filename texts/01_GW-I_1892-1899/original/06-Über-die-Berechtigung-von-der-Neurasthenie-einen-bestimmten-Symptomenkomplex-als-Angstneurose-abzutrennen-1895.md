@@ -1062,7 +1062,7 @@ Es geht aus diesen Erörterungen hervor, daß man die ätiologischen Bedingungen
 <!-- gw-order: 94 -->
 <!-- gw-type: body -->
 
-Ihrem inneren Wesen nach zeigt die Angstneurose die interessantesten Übereinstimmungen und Verschiedenheiten gegen die anderen großen Neurosen, besonders gegen Neurasthenie und Hysterie. Mit der Neurasthenie teilt sie den einen Hauptcharakter, daß die Erregungsquelle, der Anlaß zur Störung, auf somatischem Gebiete liegt, anstatt wie bei Hysterie und Zwangsneurose auf psychischem. Im übrigen läßt sich eher eine Art von Gegensätzlichkeit zwischen den Symptomen der Neurasthenie und denen der Angstneurose erkennen, die etwa in den Schlagworten: Anhäufung -— Verarmung an Erregung, ihren Ausdruck fände. Diese Gegensätzlichkeit hindert nicht, daß sich die beiden Neurosen miteinander vermengen, zeigt sich aber doch darin, daß die extremsten Formen in beiden Fällen auch die reinsten sind.
+Ihrem inneren Wesen nach zeigt die Angstneurose die interessantesten Übereinstimmungen und Verschiedenheiten gegen die anderen großen Neurosen, besonders gegen Neurasthenie und Hysterie. Mit der Neurasthenie teilt sie den einen Hauptcharakter, daß die Erregungsquelle, der Anlaß zur Störung, auf somatischem Gebiete liegt, anstatt wie bei Hysterie und Zwangsneurose auf psychischem. Im übrigen läßt sich eher eine Art von Gegensätzlichkeit zwischen den Symptomen der Neurasthenie und denen der Angstneurose erkennen, die etwa in den Schlagworten: Anhäufung — Verarmung an Erregung, ihren Ausdruck fände. Diese Gegensätzlichkeit hindert nicht, daß sich die beiden Neurosen miteinander vermengen, zeigt sich aber doch darin, daß die extremsten Formen in beiden Fällen auch die reinsten sind.
 
 <!-- id: freud-01-06-0085 -->
 

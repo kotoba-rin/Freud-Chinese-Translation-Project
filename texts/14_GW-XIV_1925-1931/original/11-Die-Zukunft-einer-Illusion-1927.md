@@ -1182,7 +1182,7 @@ Und bei zwei Punkten muß ich noch verweilen. Erstens, die Schwäche meiner Posi
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-14-11-0104) Das Götterpaar Aoyoc-’Avayxn des Holländers Multatuli..
+> [2)](#freud-14-11-0104) Das Götterpaar Λόγος-Ἀνάγκη des Holländers Multatuli..
 
 <!-- id: freud-14-11-0105 -->
 

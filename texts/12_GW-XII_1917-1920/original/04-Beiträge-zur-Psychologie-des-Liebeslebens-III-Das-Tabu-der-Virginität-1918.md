@@ -641,7 +641,7 @@ I. Sadger hat in einer trefflichen Analyse ausgeführt, wie Hebbel durch seinen 
 <!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [15)](#freud-12-04-0037) Von der Pathographie zur Psychographie. Imago, I, 1912.
+> [15)](#freud-12-04-0037) Von der Pathographie zur Psychographie. Imago, I., 1912.
 
 <!-- id: freud-12-04-0038 -->
 

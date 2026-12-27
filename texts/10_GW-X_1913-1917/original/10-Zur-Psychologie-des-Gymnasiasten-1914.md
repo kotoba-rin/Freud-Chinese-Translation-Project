@@ -109,7 +109,7 @@ Von den Imagines einer gewöhnlich nicht mehr im Gedächtnis bewahrten Kindheit 
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
-In der zweiten Hälfte der Kindheit bereitet sich eine Veränderung dieses Verhältnisses zum Vater vor, deren Bedeutung mafhi sich nicht großartig genug vorstellen kann. Der Knabe beginnt aus seiner Kinderstube in die reale Welt draußen zu schauen, und nun muß er die Entdeckungen machen, welche seine ursprüngliche Hochschätzung des Vaters untergraben und seine Ablösung von diesem ersten Ideal befördern. Er findet, daß der Vater nicht mehr der Mächtigste, Weiseste, Reichste ist, er wird mit ihm unzufrieden, lernt ihn kritisieren und sozial einordnen und läßt ihn dann gewöhnlich schwer für die Enttäuschung büßen, die jener ihm bereitet hat. Alles Hoffnungsvolle, aber auch alles Anstößige, was die neue Generation auszeichnet, hat diese Ablösung vom Vater zur Bedingung.
+In der zweiten Hälfte der Kindheit bereitet sich eine Veränderung dieses Verhältnisses zum Vater vor, deren Bedeutung man sich nicht großartig genug vorstellen kann. Der Knabe beginnt aus seiner Kinderstube in die reale Welt draußen zu schauen, und nun muß er die Entdeckungen machen, welche seine ursprüngliche Hochschätzung des Vaters untergraben und seine Ablösung von diesem ersten Ideal befördern. Er findet, daß der Vater nicht mehr der Mächtigste, Weiseste, Reichste ist, er wird mit ihm unzufrieden, lernt ihn kritisieren und sozial einordnen und läßt ihn dann gewöhnlich schwer für die Enttäuschung büßen, die jener ihm bereitet hat. Alles Hoffnungsvolle, aber auch alles Anstößige, was die neue Generation auszeichnet, hat diese Ablösung vom Vater zur Bedingung.
 
 <!-- id: freud-10-10-0010 -->
 

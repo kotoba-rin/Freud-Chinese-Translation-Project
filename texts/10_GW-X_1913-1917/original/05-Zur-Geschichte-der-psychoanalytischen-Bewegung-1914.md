@@ -231,9 +231,9 @@ dosim
 <!-- gw-pages: 52 -->
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
-<!-- gw-type: heading -->
+<!-- gw-type: body -->
 
-## Repetatur!
+Repetatur!
 
 <!-- id: freud-10-05-0021 -->
 
@@ -603,7 +603,7 @@ In den Jahren von 1907 an, die auf den Zusammenschluß der Schulen von Wien und 
 <!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [7)](#freud-10-05-0050) G. Greve, Sobre Psicologia y Psicoterapia de ciertos Estados angustiosos. S. Zentralbl. f. Psychoanalyse, Bd. I, S. 594.
+> [7)](#freud-10-05-0050) G. Greve. Sobre Psicologia y Psicoterapia de ciertos Estados angustiosos. S. Zentralbl. f. Psychoanalyse, Bd. I, S. 594.
 
 <!-- id: freud-10-05-0053 -->
 
@@ -1194,7 +1194,7 @@ Ich habe nun zweier Abfallsbewegungen zu gedenken, welche sich innerhalb der Anh
 <!-- gw-order: 103 -->
 <!-- gw-type: body -->
 
-Es ist keine leichte oder beneidenswerte Aufgabe, die Geschichte dieser beiden Abfallsbewegungen zu schreiben, denn einerseits fehlen mir dazu die starken persönlichen Antriebe — ich habe weder Dankbarkeit erwartet, noch bin ich in einem wirksamen Ausmaße rachsüchtig —- andererseits weiß ich, daß ich mich hiebei den Invektiven von wenig rücksichtsvollen Gegnern aussetze und den Feinden der Analyse das heißerwünschte Schauspiel bereite, wie „die Psychoanalytiker sich untereinander zerfleischen.“ Ich habe so viel Überwindung daran gesetzt, mich nicht mit den Gegnern außerhalb der Analyse herumzuschlagen, und nun sehe ich mich genötigt, den Kampf mit früheren Anhängern, oder solchen, die es jetzt noch heißen wollen, aufzunehmen. Aber ich habe da keine Wahl; Schweigen wäre Bequemlichkeit oder Feigheit und würde der Sache mehr schaden als -die offene Aufdeckung der vorhandenen Schäden. Wer andere wissenschaftliche Bewegungen verfolgt hat, wird wissen, daß ganz analoge Störungen und Mißhelligkeiten auch dort vorzufallen pflegen. Vielleicht daß man sie anderswo sorgfältiger verheimlicht; die Psychoanalyse, die viele konventionelle Ideale verleugnet, ist auch in diesen Dingen aufrichtiger.
+Es ist keine leichte oder beneidenswerte Aufgabe, die Geschichte dieser beiden Abfallsbewegungen zu schreiben, denn einerseits fehlen mir dazu die starken persönlichen Antriebe — ich habe weder Dankbarkeit erwartet, noch bin ich in einem wirksamen Ausmaße rachsüchtig — andererseits weiß ich, daß ich mich hiebei den Invektiven von wenig rücksichtsvollen Gegnern aussetze und den Feinden der Analyse das heißerwünschte Schauspiel bereite, wie „die Psychoanalytiker sich untereinander zerfleischen.“ Ich habe so viel Überwindung daran gesetzt, mich nicht mit den Gegnern außerhalb der Analyse herumzuschlagen, und nun sehe ich mich genötigt, den Kampf mit früheren Anhängern, oder solchen, die es jetzt noch heißen wollen, aufzunehmen. Aber ich habe da keine Wahl; Schweigen wäre Bequemlichkeit oder Feigheit und würde der Sache mehr schaden als -die offene Aufdeckung der vorhandenen Schäden. Wer andere wissenschaftliche Bewegungen verfolgt hat, wird wissen, daß ganz analoge Störungen und Mißhelligkeiten auch dort vorzufallen pflegen. Vielleicht daß man sie anderswo sorgfältiger verheimlicht; die Psychoanalyse, die viele konventionelle Ideale verleugnet, ist auch in diesen Dingen aufrichtiger.
 
 <!-- id: freud-10-05-0104 -->
 
