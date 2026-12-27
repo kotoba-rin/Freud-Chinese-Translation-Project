@@ -1529,7 +1529,7 @@
 <!-- gw-order: 151 -->
 <!-- gw-type: entry -->
 
-1924 年　收入《这些多事之年——二十世纪的众多缔造者讲述这个世纪的形成》，列为第 LXXIII 章，A. A. Brill 译，大英百科全书出版社，伦敦、纽约。
+1924 年　收入《风云岁月——二十世纪的众多缔造者讲述这个世纪的形成》（These eventful years. The twentieth century in the making, as told by many of its makers），列为第 LXXIII 章，A. A. Brill 译，大英百科全书出版社，伦敦、纽约。
 
 **GW XIII, 454** · [Imago](https://archive.org/details/freud-1940-gw-13/page/n465/mode/1up)
 

@@ -43,7 +43,7 @@
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-每逢讲到要紧的关节，都能看到他脸上有一种古怪的表情。在我看来，这神情只能解释为他对自己那份快感的惊骇，而这份快感他自己竟毫不知情。他费尽力气，才又说下去。“就在那一刻，一个表象在我心里一闪而过，这件事正发生在一个我心爱的人身上。”〔他说的是表象，分量更重也更贴切的“愿望”，显然给审查遮住了。可惜他措辞上那种特有的含混，我没法传达出来。我直截了当地问他，他证实，并非由他自己对这个人动刑，只说这个人遭到这样的刑罚——至于谁来执行，话里并未指明。我没猜几下便知道，他这里指的是他爱慕的那位女士。〕
+每逢讲到要紧的关节，都能看到他脸上有一种古怪的表情。在我看来，这神情只能解释为他对自己那份快感的惊骇，而这份快感他自己竟毫不知情。他费尽力气，才又说下去。“就在那一刻，一个表象在我心里一闪而过，这件事正发生在一个我心爱的人身上。”〔他说的是“表象”。分量更重、也更贴切的“愿望”一词，显然受到审查的遮蔽。可惜他措辞上那种特有的含混，我没法传达出来。我直截了当地问他，他证实，并非由他自己对这个人动刑，只说这个人遭到这样的刑罚——至于谁来执行，话里并未指明。我没猜几下便知道，他这里指的是他爱慕的那位女士。〕
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
@@ -56,7 +56,7 @@
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
-我们停下来，就这些强迫观念谈几句话。他特别说到，这些思想同他对立起来时，他觉得它们多么陌生，多么怀有敌意，而它们本身以及随之而来的一切，在他心里又转得多么快，快得非同寻常。观念一来，“制裁”也就到了。他把那道防御措施，也就是为了不让这样的幻想真个实现而非做不可的事，叫作制裁。他没有提到同那些观念一齐冒出来的制裁究竟是什么。不过，他用自己惯用的几句套话，倒成功地把两者都挡了回去，挡了好一阵子。一句是“可是”，说时还要把手一挥，像把什么丢开似的，另一句是“你这想的是什么呀！”
+我们停下来，就这些强迫观念谈几句话。他特别说到，这些思想同他对立起来时，他觉得它们多么陌生，多么怀有敌意，而它们本身以及随之而来的一切，在他心里又转得多么快，快得非同寻常。观念一来，“制裁”也就到了。他把防御措施称作“制裁”，也就是为了不让这样的幻想成为事实，他非做不可的事。他没有提到同那些观念一齐冒出来的制裁究竟是什么。不过，他用惯常的两句套语，成功地把两者都挡住了好一阵子。一句是“可是”，说时还要把手一挥，像把什么丢开似的，另一句是“你这想的是什么呀！”
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
@@ -69,7 +69,7 @@
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
 
-第二天傍晚，那位上尉递给他一个邮局送到的包裹，说，“达维德中尉替你垫了货到要付的款子，你得还给他。”包裹里装的是他订的夹鼻眼镜。就在这一刻，他心里形成了一道制裁，“不许还钱，不然那件事就会发生。”他的意思是，他的幻想就会实现。照他熟悉的一个样式，为了对抗这道制裁，又形成了一道像赌咒发誓似的命令，“你非把这 3 克朗 80 赫勒还给达维德中尉不可。”他对自己念着这句话，几乎要念出声来了。
+第二天傍晚，那位上尉递给他一个邮局送到的包裹，说，“达维德中尉替你垫了货到要付的款子，你得还给他。”包裹里装的是他订的夹鼻眼镜。就在这一刻，他心里形成了一道制裁，“不许还钱，不然那件事就会发生。”他的意思是，他的幻想就会实现。为了对抗这道制裁，又按照他所熟悉的模式形成了一道誓言般的命令，“你非把这 3 克朗 80 赫勒还给达维德中尉不可。”他对自己念着这句话，几乎要念出声来了。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
@@ -82,7 +82,7 @@
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
-说到这里，他停下来，抱怨找过的医生不懂得他。他只向瓦格纳-尧雷格稍稍透露了一点自己的强迫思想的内容，对方就露出了怜悯的微笑。他举了个例子，说自己有些观念硬逼着他在某个指定的日子去应考，虽说他还没准备好，晚十天考又毫无关系。W. 却说，“这是个有好处的强迫表象。”可据他说，哪儿有什么有好处的强迫表象？任何强迫，哪怕逼他做的是对的事，他也因其有病态的性质而深恶痛绝。
+说到这里，他停下来，抱怨找过的医生不懂得他。他只向瓦格纳-尧雷格稍稍透露了一点自己的强迫思想的内容，对方就露出了怜悯的微笑。他举了个例子，说自己有些观念硬逼着他在某个指定的日子去应考，虽说他还没准备好，晚十天考又毫无关系。W. 却说，“这是个有好处的强迫表象。”可据他说，哪儿有什么有好处的强迫表象？任何强迫，哪怕逼他做的是对的事，他也因这种强迫的病态性质而深恶痛绝。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
@@ -108,7 +108,7 @@
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
 
-这段插话显然同他抗拒最后那个肯定的、同健全的理智完全相合的强迫观念有关。他还得讲下去，却又有了新的困难。要讲到紧接着的事，他说，实在难得很，仿佛有一道禁令拦着。仿佛〔是〕他一说，那件事就非发生不可。这道禁令在治疗以前就有了，等我谈到治疗的条件，它就更严厉了。他立刻想到，“这一关你怎么过得去？”——我说，这个病特别巧妙的地方，就在于能用这样的办法，保护自己不受他的智力的攻击。“狡猾”，他说，这个词用得对，不过有时候看起来，连外面的情势好像也是狡猾的。
+这段插话显然涉及他对最后那个强迫观念的抗拒。那是一个肯定式的强迫观念，完全合乎常理。他还得讲下去，却又有了新的困难。要讲到紧接着的事，他说，实在难得很，仿佛有一道禁令拦着。仿佛〔是〕他一说，那件事就非发生不可。这道禁令在治疗以前就有了，等我谈到治疗的条件，它就更严厉了。他立刻想到，“这一关你怎么过得去？”——我说，这个病特别巧妙的地方，就在于能用这样的办法，保护自己不受他的智力的攻击。“狡猾”，他说，这个词用得对，不过有时候看起来，连外面的情势好像也是狡猾的。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
@@ -134,7 +134,7 @@
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
-他觉得有必要说明一下。他说，有一点得提一提。打从一开始，连从前每次担心他所爱的人会出事时也一样，他都把这些刑罚放在彼岸，放在永恒里，而没有放在短暂的尘世。他直到 14—15 岁还是个极其虔诚、恪守教规的人，从那时起才逐渐成了今天这个自由思想者。他用下面这番自语来调和这个矛盾，“对于彼岸的生活，你知道些什么？别人又知道些什么！说到底谁也没法知道。你又不冒什么险，那就照办吧。”可见，他利用了理智没有把握的地方。我叫他注意到，他的宗教虔诚里，幼儿期的因素有多大意义，又向他暗示，他那不由自主的思维同他有意识的正常思维之间的联系，正可以在童年找到。他这才提起，小时候他很喜欢《圣经》故事，可是里面凡是讲到刑罚的地方，在他那儿，当时就已经带有强迫的性质了。
+他觉得有必要说明一下。他说，有一点得提一提。打从一开始，连从前每次担心他所爱的人会出事时也一样，他都把这些刑罚放在彼岸，放在永恒里，而没有放在短暂的尘世。他直到 14—15 岁还是个极其虔诚、恪守教规的人，从那时起才逐渐成了今天这个自由思想者。他用下面这番自语来调和这个矛盾，“对于彼岸的生活，你知道些什么？别人又知道些什么！说到底谁也没法知道。你又不冒什么险，那就照办吧。”可见，他利用了理智上的不确定性。我叫他注意到，他的宗教虔诚里，幼儿期的因素有多大意义，又向他暗示，他那不由自主的思维同他有意识的正常思维之间的联系，正可以在童年找到。他这才提起，小时候他很喜欢《圣经》故事，可是其中凡涉及刑罚的内容，对他来说，早在当时就已带有强迫的性质。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)

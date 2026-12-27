@@ -359,7 +359,7 @@
 <!-- gw-order: 35 -->
 <!-- gw-type: entry -->
 
-1932 年　《精神分析引论》（Bevezetés a pszichoanalizisbe），由维也纳的国际精神分析出版社和布达佩斯的 B. Somló 出版社出版（列为匈牙利文《全集》即 Osszegyüjtott müvei 第 I 卷）。I. Hollós 译，S. Ferenczi 校订。
+1932 年　《精神分析引论》（Bevezetés a pszichoanalizisbe），列为匈牙利文《全集》（Osszegyüjtott müvei）第 I 卷，由维也纳的国际精神分析出版社和布达佩斯的 B. Somló 出版社出版。I. Hollós 译，S. Ferenczi 校订。
 
 <!-- id: gw-bib-11-0036 -->
 
@@ -439,7 +439,7 @@
 <!-- gw-order: 43 -->
 <!-- gw-type: entry -->
 
-1928 年　Jokutaro Yasuda 据英文版译，Ars 出版社。
+1928 年　Jokutaro Yasuda 据英文版转译，Ars 出版社。
 
 <!-- id: gw-bib-11-0044 -->
 

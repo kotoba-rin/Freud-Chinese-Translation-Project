@@ -77,7 +77,7 @@
 <!-- gw-order: 7 -->
 <!-- gw-type: entry -->
 
-1940 年　James Strachey 译，载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 XXI 卷，第 469 至 477 页。
+1940 年　James Strachey 译，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XXI 卷，第 469 至 477 页。
 
 <!-- id: gw-bib-14-0008 -->
 
@@ -167,7 +167,7 @@
 <!-- gw-order: 16 -->
 <!-- gw-type: entry -->
 
-1925 年　载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 VI 卷，第 367 至 371 页。
+1925 年　载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 VI 卷，第 367 至 371 页。
 
 <!-- id: gw-bib-14-0017 -->
 
@@ -237,7 +237,7 @@
 <!-- gw-order: 23 -->
 <!-- gw-type: entry -->
 
-1927 年　载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 VIII 卷，第 133 至 142 页。
+1927 年　载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 VIII 卷，第 133 至 142 页。
 
 **GW XIV, 576** · [Imago](https://archive.org/details/freud-1948-gw-14/page/n589/mode/1up)
 
@@ -269,7 +269,7 @@
 <!-- gw-order: 26 -->
 <!-- gw-type: entry -->
 
-1925 年　载 L. R. 格罗特博士（教授）主编的《当代医学家自述》丛书第 IV 卷，Felix Meiner 出版社，莱比锡。
+1925 年　载 L. R. 格罗特博士、教授主编的《当代医学家自述》丛书第 IV 卷，Felix Meiner 出版社，莱比锡。
 
 <!-- id: gw-bib-14-0027 -->
 
@@ -329,7 +329,7 @@
 <!-- gw-order: 32 -->
 <!-- gw-type: entry -->
 
-1927 年　James Strachey 译（与《外行分析问题》合刊），Brentano’s，纽约。
+1927 年　James Strachey 译，与《外行分析问题》（The Problem of Lay-Analyses）合刊，Brentano’s，纽约。
 
 <!-- id: gw-bib-14-0033 -->
 
@@ -853,7 +853,7 @@
 <!-- gw-order: 84 -->
 <!-- gw-type: entry -->
 
-1927 年　《外行分析问题》后记，载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 VIII 卷，第 392 至 398 页。
+1927 年　《外行分析问题》后记，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 VIII 卷，第 392 至 398 页。
 
 <!-- id: gw-bib-14-0085 -->
 
@@ -1075,7 +1075,7 @@
 <!-- gw-order: 106 -->
 <!-- gw-type: entry -->
 
-1928 年　James Strachey 译，载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 IX 卷，第 161 至 166 页。
+1928 年　James Strachey 译，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 IX 卷，第 161 至 166 页。
 
 <!-- id: gw-bib-14-0107 -->
 
@@ -1477,7 +1477,7 @@
 <!-- gw-order: 146 -->
 <!-- gw-type: entry -->
 
-1928 年　James Strachey 译，载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 IX 卷，第 1 至 6 页。
+1928 年　James Strachey 译，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 IX 卷，第 1 至 6 页。
 
 <!-- id: gw-bib-14-0147 -->
 
@@ -1587,7 +1587,7 @@
 <!-- gw-order: 157 -->
 <!-- gw-type: entry -->
 
-1929 年　James Strachey 译，载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 X 卷，第 1 至 4 页。
+1929 年　James Strachey 译，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 X 卷，第 1 至 4 页。
 
 <!-- id: gw-bib-14-0158 -->
 
@@ -1679,7 +1679,7 @@
 <!-- gw-order: 166 -->
 <!-- gw-type: entry -->
 
-1945 年　载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 XXVI 卷，第 1 至 8 页。
+1945 年　载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XXVI 卷，第 1 至 8 页。
 
 <!-- id: gw-bib-14-0167 -->
 
@@ -1899,7 +1899,7 @@
 <!-- gw-order: 188 -->
 <!-- gw-type: entry -->
 
-1932 年　James Strachey 译，载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 XIII 卷，第 277 至 280 页。
+1932 年　James Strachey 译，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XIII 卷，第 277 至 280 页。
 
 **GW XIV, 582** · [Imago](https://archive.org/details/freud-1948-gw-14/page/n595/mode/1up)
 
@@ -1971,7 +1971,7 @@
 <!-- gw-order: 195 -->
 <!-- gw-type: entry -->
 
-1932 年　James Strachey 译，载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 XIII 卷，第 281 至 297 页。
+1932 年　James Strachey 译，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XIII 卷，第 281 至 297 页。
 
 <!-- id: gw-bib-14-0196 -->
 
@@ -2091,7 +2091,7 @@
 <!-- gw-order: 207 -->
 <!-- gw-type: entry -->
 
-1926 年　刊于为庆贺罗曼·罗兰六十寿辰而编的《罗曼·罗兰友人纪念集》（Liber amicorum Romain Rolland），Rotapfel 出版社，苏黎世。
+1926 年　刊于友人为罗曼·罗兰六十寿辰所编的《罗曼·罗兰祝寿文集》（Liber amicorum Romain Rolland），Rotapfel 出版社，苏黎世。
 
 <!-- id: gw-bib-14-0208 -->
 
@@ -2161,7 +2161,7 @@
 <!-- gw-order: 214 -->
 <!-- gw-type: entry -->
 
-1929 年　载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 X 卷，第 123 至 124 页。
+1929 年　载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 X 卷，第 123 至 124 页。
 
 **GW XIV, 583** · [Imago](https://archive.org/details/freud-1948-gw-14/page/n596/mode/1up)
 
@@ -2233,7 +2233,7 @@
 <!-- gw-order: 221 -->
 <!-- gw-type: entry -->
 
-1925 年　刊于半月刊《新犹太》（New Judaea），1925 年 3 月 27 日。
+1925 年　刊于半月刊《新犹太地》（New Judaea），1925 年 3 月 27 日。
 
 <!-- id: gw-bib-14-0222 -->
 
@@ -2383,7 +2383,7 @@
 <!-- gw-order: 236 -->
 <!-- gw-type: entry -->
 
-1925 年　载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 VI 卷，第 459 至 460 页。
+1925 年　载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 VI 卷，第 459 至 460 页。
 
 <!-- id: gw-bib-14-0237 -->
 
@@ -2443,7 +2443,7 @@
 <!-- gw-order: 242 -->
 <!-- gw-type: entry -->
 
-1926 年　载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 VII 卷，第 1 页。
+1926 年　载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 VII 卷，第 1 页。
 
 **GW XIV, 584** · [Imago](https://archive.org/details/freud-1948-gw-14/page/n597/mode/1up)
 
@@ -2665,7 +2665,7 @@
 <!-- gw-order: 264 -->
 <!-- gw-type: entry -->
 
-1930 年　载《医学评论汇刊》第 XXXVI 卷，总第 412 期，精神病理学专号《性格疾病与神经症》，多里安·费根鲍姆医学博士编，纽约。
+1930 年　载《医学评论汇刊》第 XXXVI 卷，总第 412 期，精神病理学专号《性格疾病与神经症》（Character Diseases and the Neuroses），多里安·费根鲍姆医学博士编，纽约。
 
 <!-- id: gw-bib-14-0265 -->
 

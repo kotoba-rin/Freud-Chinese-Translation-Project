@@ -67,7 +67,7 @@
 <!-- gw-order: 6 -->
 <!-- gw-type: entry -->
 
-1932 年　载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 XIII 卷。
+1932 年　载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XIII 卷。
 
 <!-- id: gw-bib-16-0007 -->
 
@@ -167,7 +167,7 @@
 <!-- gw-order: 16 -->
 <!-- gw-type: entry -->
 
-1939 年　收入《文明、战争与死亡》，约翰·里克曼主编的《精神分析提要》丛书，霍加斯出版社，伦敦。
+1939 年　收入《文明、战争与死亡》。该书属约翰·里克曼主编的《精神分析提要》丛书，霍加斯出版社，伦敦。
 
 <!-- id: gw-bib-16-0017 -->
 
@@ -369,7 +369,7 @@
 <!-- gw-order: 36 -->
 <!-- gw-type: entry -->
 
-1937 年　载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 XVIII 卷。
+1937 年　载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XVIII 卷。
 
 <!-- id: gw-bib-16-0037 -->
 
@@ -429,7 +429,7 @@
 <!-- gw-order: 42 -->
 <!-- gw-type: entry -->
 
-1938 年　James Strachey 译，载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 XIX 卷。
+1938 年　James Strachey 译，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XIX 卷。
 
 <!-- id: gw-bib-16-0043 -->
 
@@ -661,7 +661,7 @@
 <!-- gw-order: 65 -->
 <!-- gw-type: entry -->
 
-1941 年　James Strachey 译，载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 XXII 卷。
+1941 年　James Strachey 译，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XXII 卷。
 
 <!-- id: gw-bib-16-0066 -->
 
@@ -731,7 +731,7 @@
 <!-- gw-order: 72 -->
 <!-- gw-type: entry -->
 
-1942 年　James Strachey 译，载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 XXIII 卷。
+1942 年　James Strachey 译，载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XXIII 卷。
 
 <!-- id: gw-bib-16-0073 -->
 
@@ -793,7 +793,7 @@
 <!-- gw-order: 78 -->
 <!-- gw-type: entry -->
 
-1933 年　载《国际精神分析杂志》（International Journal of Psycho-Analysis）第 XIV 卷。
+1933 年　载《国际精神分析杂志》（The International Journal of Psycho-Analysis）第 XIV 卷。
 
 <!-- id: gw-bib-16-0079 -->
 
