@@ -1,6 +1,10 @@
 <script>
 // Migrate legacy choices before mdBook initializes the first-paint theme.
 try {
+  // Apply the ink palette before the first paint, including between chapters.
+  if (!location.pathname.endsWith("/print.html") && localStorage.getItem("freud-ebook") === "true") {
+    document.documentElement.classList.add("freud-ink");
+  }
   var freudSavedTheme = localStorage.getItem("mdbook-theme");
   var freudThemeAliases = { rust: "light", coal: "navy", ayu: "navy" };
   var freudNormalizedTheme = freudSavedTheme && freudSavedTheme.replace(/^"|"$/g, "");

@@ -18,9 +18,11 @@
 !/.github/scripts/navigation.py
 !/.github/scripts/parallel.py
 !/.github/scripts/prepare_print.py
+!/.github/scripts/sync_ebook.py
 !/.github/tests/
 !/.github/tests/test_navigation.js
 !/.github/tests/test_parallel.py
+!/.github/tests/test_ebook.js
 !/book.toml
 !/theme/
 /theme/**
@@ -32,6 +34,8 @@
 !/theme/nav-search.css
 !/theme/reader.js
 !/theme/reader.css
+!/theme/ebook.js
+!/theme/ebook.css
 
 # 项目技能，只收录这两套技能的说明、界面元数据、工具和测试。
 !/.agents/

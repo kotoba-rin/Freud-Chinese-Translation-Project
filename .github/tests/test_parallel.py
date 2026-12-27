@@ -57,7 +57,7 @@ class ReaderTests(unittest.TestCase):
             self.assertIn(f'id="{prefix}ref" href="#{prefix}note"', page)
             self.assertIn(f'id="{prefix}note" href="#{prefix}ref"', page)
             self.assertIn("GW XII, 229–230", page)
-            self.assertIn('data-language="DE"', page)
+            self.assertIn('<summary data-language="DE">原文<span class="original-ids"> · freud-12-07-0003</span></summary>', page)
 
     def test_mismatched_continuation_id_fails(self):
         self.pages[SOURCE] = self.pages[SOURCE].replace("0093", "0094")

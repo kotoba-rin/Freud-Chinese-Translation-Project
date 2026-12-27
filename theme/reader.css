@@ -394,3 +394,20 @@ html.hide-translation .original-paragraph { color: var(--fg); font-size: 18px; }
     .content main tr:has(td:nth-child(6)) td:nth-child(2) { grid-area: 2 / 2 / 3 / -1; }
     .content main tr:has(td:nth-child(6)) td:nth-child(5)::after { content: " 页"; }
 }
+
+@media screen {
+  /* Keep the printed reference beside the source label or the first line of
+     Chinese. The reader's footer counts screen pages independently. */
+  .freud-ink .content main .gw-pages {
+    float: right;
+    margin: 0 0 0 0.75em;
+    font-size: max(12px, 0.65em);
+    line-height: 2.3;
+    white-space: nowrap;
+  }
+  .freud-ink .content main .alternate-title { margin: 0.5em 0 1em; }
+  .freud-ebook .content main th { white-space: normal; }
+  .freud-ebook .parallel-paragraph img { clear: both; }
+  /* A plate may survive a hidden note. Keep its GW label on the same page. */
+  .freud-ebook.hide-notes .parallel-paragraph[data-type="note"]:has(img) { break-inside: avoid; }
+}

@@ -16,9 +16,9 @@ sidebar-header-nav = false
 default-theme = "light"
 preferred-dark-theme = "navy"
 mathjax-support = true
-additional-css = ["theme/toggle.css", "theme/nav-search.css", "theme/reader.css"]
+additional-css = ["theme/toggle.css", "theme/nav-search.css", "theme/reader.css", "theme/ebook.css"]
 additional-js = [
-    "theme/toggle.js", "theme/nav-search-core.js", "theme/nav-search.js", "theme/reader.js",
+    "theme/toggle.js", "theme/nav-search-core.js", "theme/nav-search.js", "theme/reader.js", "theme/ebook.js",
 ]
 
 [output.html.fold]

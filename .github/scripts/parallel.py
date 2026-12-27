@@ -113,7 +113,7 @@ def article(pages, path, other=None):
             body = original if note else annotations(original)
             out.append(
                 f'<details class="original-block" open>\n'
-                f'<summary data-language="{language.upper()}">原文 · {pid}</summary>\n'
+                f'<summary data-language="{language.upper()}">原文<span class="original-ids"> · {pid}</span></summary>\n'
                 f'<div class="original-paragraph" lang="{language}">\n\n{body}\n\n</div>\n</details>'
             )
         body = translation if note else annotations(translation)
