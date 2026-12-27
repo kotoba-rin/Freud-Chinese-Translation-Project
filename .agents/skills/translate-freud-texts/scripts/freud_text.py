@@ -23,7 +23,7 @@ def show(root, work, target, context, requested):
         "translation": work.translation, "total": len(work.blocks),
         "project_note": (marker + note).strip() or None,
     }
-    if work.dst:
+    if work.path.parent.name == "original":
         glossary = work.path.parent.parent / "glossary.md"
         info.update(glossary=relative(root, glossary), glossary_exists=glossary.is_file())
     issues = {}
@@ -37,11 +37,11 @@ def show(root, work, target, context, requested):
         info["requested"] = requested
         start = int(target.meta["gw-order"]) - 1
         nearby = work.blocks[max(0, start - context):start + context + 1]
-        related = {target.id, target.meta.get("gw-note-anchor"), target.meta.get("gw-note-head")}
+        related = {target.id, target.note_anchor, target.meta.get("gw-note-head")}
         related.update(key for _, key in LINK.findall(target.body))
         # Include all continuations even when several body paragraphs intervene.
         for b in work.blocks:
-            if b.meta.get("gw-note-anchor") == target.id:
+            if b.note_anchor == target.id:
                 related.add(b.id)
         heads = related - {None}
         info["segments"] = []
@@ -72,6 +72,8 @@ def template(work):
 
 
 def initialize(work):
+    if work.path.parent.name != "original":
+        raise ValueError("编者序与书目仅支持定位和检查，不能新建译稿")
     if not work.dst or work.dst.parent.resolve().parent != work.path.parent.parent.resolve():
         raise ValueError("仅在原篇所属卷的 translation/ 新建同名译稿")
     text = template(work)
@@ -81,9 +83,11 @@ def initialize(work):
     print(f"新建 {work.translation}，{len(work.blocks)} 个未译段")
 
 
-CALL = re.compile(r'<a href="#([^"]+)">\[注([1-9]\d*)\]</a>')
+CALL = re.compile(r'<a (?:id="([^"]+)" )?href="#([^"]+)">\[注([1-9]\d*)\]</a>')
 HEAD = re.compile(r'^> \[注([1-9]\d*)\](?:\(#[^)]+\))? ', re.M)
 NOTE_SIGN = re.compile(r'\[注\d+\]')
+BIB_CALL = re.compile(r'<sup>(<a id="gw-bib-\d+-ref-\d+" href="#[^"]+">)(\d+)</a></sup>')
+BIB_HEAD = re.compile(r'^> <a id="(gw-bib-\d+-note-\d+)" href="#([^"]+)">(\d+)\)</a> ')
 
 
 def chinese_calls(text, numbers):
@@ -99,6 +103,11 @@ def chinese_calls(text, numbers):
 def note_markup(src, numbers):
     """Project source signs onto Chinese labels, using the number itself for the return link."""
     text = src.body
+    if src.id.startswith("gw-bib-"):
+        # Both links in the source carry IDs. The translated return link is
+        # Markdown, with its own target preserved just before the quotation.
+        text = BIB_CALL.sub(r'\1[注\2]</a>', text)
+        text = BIB_HEAD.sub(r'<a id="\1"></a>\n\n> [注\3](#\2) ', text)
     number = src.meta.get("gw-note-number")
     if number:
         head = re.compile(r'^> (?:\[' + number + r'\)\]\(#([^)]+)\)|' + number + r'\\?\)) (.*)$', re.M)
@@ -111,7 +120,7 @@ def note_markup(src, numbers):
 
 def links(text):
     # Preserve order across Markdown links, inline note calls and return links.
-    text = CALL.sub(lambda m: f'[注{m[2]}](#{m[1]})', text)
+    text = CALL.sub(lambda m: f'[注{m[3]}](#{m[2]})', text)
     return [(label if not re.search(r"[A-Za-z]{2}", label) else "*", key)
             for label, key in LINK.findall(text)]
 
@@ -157,8 +166,11 @@ def compare_block(src, dst, numbers):
             yield "无编号原书说明须单独标为注释"
     if src.meta["gw-type"] == "heading" and not dst.body.startswith("## "):
         yield "标题层级不符"
-    if src.meta["gw-type"] == "note" and not dst.body.startswith("> "):
-        yield "原注须保留引用格式"
+    if src.meta["gw-type"] == "note":
+        bibliographic = BIB_HEAD.match(src.body)
+        alias = f'<a id="{bibliographic[1]}"></a>\n\n' if bibliographic else ""
+        if not dst.body.startswith(alias + "> "):
+            yield "原注须保留引用格式"
     if FIGURE.findall(src.body) != FIGURE.findall(dst.body):
         yield "图版路径或顺序不符"
     if MATH.findall(src.body) != MATH.findall(dst.body):
@@ -228,8 +240,6 @@ def main():
             if args.context < 0:
                 parser.error("--context 应为非负整数")
             show(root, work, target, args.context, args.target)
-        elif work.dst is None:
-            parser.error("编者序与书目只提供定位")
         elif args.action == "init":
             initialize(work)
         else:

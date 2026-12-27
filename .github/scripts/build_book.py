@@ -10,6 +10,7 @@ from navigation import write_index
 from parallel import article, title
 
 BUILD = Path("build")
+GLOSSARY = Path("术语表/弗洛伊德全集术语表.md")
 LOCAL_SCAN = re.compile(
     r"^<!-- gw-navigation -->\n(?:\[↗\]\(\.\./\.\./\.\./sources/nb/[^)\n]+\) *)+\n",
     re.MULTILINE,
@@ -20,7 +21,7 @@ def public_files():
     # Local checkouts also contain scans, OCR data and unpublished originals.
     paths = subprocess.check_output([
         "git", "ls-files", "-z", "--", "README.md", "CONTRIBUTING.md", "NOTICE.md",
-        "LICENSE", "texts", "appendices", "supplement", "assets",
+        "LICENSE", "texts", "appendices", "supplement", "assets", "术语表",
     ])
     for name in paths.decode("utf-8").split("\0"):
         if name:
@@ -39,6 +40,8 @@ def mathjax(match):
 
 def prepare(path):
     text = path.read_text(encoding="utf-8")
+    # Keep the self-contained search page separate from the mdBook chapter.
+    text = text.replace(f"{GLOSSARY})", "术语表/index.md)")
     text = re.sub(r"(\]\((?:[\w.-]+/)*)README\.md(?=[#)])", r"\1index.md", text)
     if path == Path("README.md"):
         # Lead with the introduction, not the repository's link back to this site.
@@ -99,6 +102,11 @@ def make_summary(pages):
             if zh.parents[1] == Path(folder):
                 pair(zh, zh.parents[1] / zh.name, 1)
 
+    chapter(GLOSSARY.with_name("index.md"), "弗洛伊德全集术语表")
+    for folder in ("texts", "supplement"):
+        for table in sorted(p for p in pages if p.match(f"{folder}/*/glossary.md")):
+            chapter(table, title(pages[table]), 1)
+
     chapter("CONTRIBUTING.md", "贡献指南")
     chapter("NOTICE.md", "许可与版权说明")
     if pages.keys() - listed:
@@ -111,8 +119,10 @@ def main():
     assets = []
     for path in public_files():
         if path.suffix == ".md":
-            dest = path.with_name("index.md") if path.name == "README.md" else path
+            dest = path.with_name("index.md") if path.name == "README.md" or path == GLOSSARY else path
             pages[dest] = prepare(path)
+        elif path in (GLOSSARY.with_suffix(".html"), GLOSSARY.with_suffix(".csv")):
+            assets.append(path)
         elif path == Path("LICENSE") or (path.parts[0] == "assets" and path.suffix in {".png", ".jpg"}):
             assets.append(path)
 
@@ -126,7 +136,12 @@ def main():
     write_index(pages, summary, BUILD)
     for path in assets:
         (BUILD / path).parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(path, BUILD / path)
+        if path == GLOSSARY.with_suffix(".html"):
+            html = path.read_text(encoding="utf-8").replace(
+                f'href="{GLOSSARY.name}">Markdown 版', 'href="index.html">总表')
+            (BUILD / path).write_text(html, encoding="utf-8")
+        else:
+            shutil.copyfile(path, BUILD / path)
     for path, text in pages.items():
         (BUILD / path).parent.mkdir(parents=True, exist_ok=True)
         (BUILD / path).write_text(text, encoding="utf-8")

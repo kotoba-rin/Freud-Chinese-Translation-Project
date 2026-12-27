@@ -132,3 +132,13 @@ __pycache__/
 *.pyc
 *.swp
 *~
+
+# 分卷术语表及其三种汇总格式。其余本地表格和网页仍然忽略。
+!/texts/[0-9][0-9]_GW-*_*/glossary.md
+!/supplement/19_GW-Nachtragsband_1885-1938/glossary.md
+!/术语表/
+/术语表/*
+!/术语表/弗洛伊德全集术语表.md
+!/术语表/弗洛伊德全集术语表.csv
+!/术语表/弗洛伊德全集术语表.html
+!/.agents/skills/translate-freud-texts/references/glossary.html

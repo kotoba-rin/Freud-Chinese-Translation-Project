@@ -12,7 +12,8 @@ PREFIX = r"(?:freud-(?:\d{2}|nb)-\d{2}|gw-(?:ed|bib)-\d{2})"
 SEGMENT = re.compile(rf"{PREFIX}-\d{{4}}")
 START = re.compile(r"^<!-- id: (\S+) -->[ \t]*$", re.M)
 FIELD = re.compile(r"^<!-- ([a-z0-9-]+): (.+?) -->[ \t]*$", re.M)
-ANCHOR = re.compile(r'<a id="([^"]+)"></a>')
+# Bibliographical notes put the reference and return IDs on links.
+ANCHOR = re.compile(r'<a id="([^"]+)"(?:></a>| href="#[^"]+">)')
 PENDING = "<!-- untranslated -->"
 FIELDS = ("gw-pages", "gw-order", "gw-note-anchor", "gw-note-head",
           "gw-note-number", "gw-note-print", "source-language", "gw-type")
@@ -48,6 +49,8 @@ def relative(root, path):
 def translation_path(path):
     if path.parent.name == "original":
         return path.parent.parent / "translation" / path.name
+    if path.parent.name in ("appendices", "bibliography"):
+        return path.parent / "translation" / path.name
     return None
 
 
@@ -75,11 +78,15 @@ class Block:
     def mapping(self):
         return {k: self.meta[k] for k in FIELDS if k in self.meta}
 
+    @property
+    def note_anchor(self):
+        return self.meta.get("gw-note-anchor") or self.meta.get("gw-note-for")
+
     def translated_text(self):
         # Editorial notes, links and scratch comments alone are not a translation.
         body = re.split(r"(?m)^> (?:\[注\]|<!-- 笔记 -->)|^<!-- gw-navigation -->", self.body)[0]
         body = re.sub(r'^> (?:\[注\d+\]|注\d*（[^）]+）) ', '', body, flags=re.M)
-        body = re.sub(r'<a href="#[^"]+">\[注\d+\]</a>', '', body)
+        body = re.sub(r'<a (?:id="[^"]+" )?href="#[^"]+">\[注\d+\]</a>', '', body)
         return re.sub(r'<!--.*?-->|<a id="[^"]+"></a>|\[[^\]]*\]\(#[^)]+\)', "", body,
                       flags=re.S).strip(" \t\n>#")
 
@@ -134,7 +141,7 @@ class Work:
             "scan": m.get("gw-scan", self.meta.get("gw-scan")),
             "note_number": m.get("gw-note-number") or self.note_numbers.get(m.get("gw-note-head")),
             "printed_signs": m.get("gw-note-print"),
-            "note_anchor": m.get("gw-note-anchor"), "note_head": m.get("gw-note-head"),
+            "note_anchor": block.note_anchor, "note_head": m.get("gw-note-head"),
             "inline_anchors": block.anchors[1:],
             "original": f"{self.source}#{block.id}",
         }
@@ -183,11 +190,11 @@ def resolve(root, target):
             raise ValueError(f"{name} 匹配到 {len(matches)} 篇，无法唯一定位")
         path = matches[0]
     else:
-        path = root / unquote(name)
-        if path.parent.name == "translation":
-            path = path.parent.parent / "original" / path.name
-        allowed = {nfc(p) for p in files(root)}
-        if nfc(path.absolute()) not in allowed:
+        requested = nfc((root / unquote(name)).absolute())
+        # Resolve only known project paths, including the two appendix layouts.
+        path = next((p for p in files(root)
+                     if requested in (nfc(p), nfc(translation_path(p)))), None)
+        if path is None:
             raise ValueError(f"未找到项目原文 {target}")
     work = Work(root, path)
     return work, work.block(key) if key else None

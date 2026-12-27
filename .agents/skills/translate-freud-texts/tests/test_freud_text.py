@@ -29,7 +29,7 @@ class OriginalTests(unittest.TestCase):
             candidate = Path(tmp) / "draft.md"
             for src in files(ROOT):
                 work = Work(ROOT, src)
-                if not work.dst:
+                if src.parent.name != "original":
                     continue
                 with self.subTest(prefix=work.prefix):
                     candidate.write_text(template(work), encoding="utf-8")
@@ -123,8 +123,56 @@ class OriginalTests(unittest.TestCase):
         self.assertEqual(data["segments"][-1]["language"], "en")
         for key, lang in [("freud-01-03", "fr"), ("freud-13-21", "es"), ("freud-13-18", "en")]:
             self.assertEqual(inspect(key)["header"]["source-language"], lang)
-        self.assertIsNone(inspect("gw-bib-12-0001")["translation"])
-        self.assertIsNone(inspect("gw-ed-01-0001")["translation"])
+        for key in ("gw-bib-12-0001", "gw-ed-01-0001"):
+            with self.subTest(key=key):
+                data = inspect(key)
+                self.assertTrue(data["translation_exists"])
+                self.assertIsNone(data["translation_error"])
+                self.assertTrue(data["segments"][0]["translation"])
+                self.assertEqual(inspect(data["translation"] + "#" + key)["source"], data["source"])
+
+    def test_appendices_are_checkable_but_never_initialized(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for path in files(ROOT, ["appendices"]):
+                work = Work(ROOT, path)
+                with self.subTest(prefix=work.prefix):
+                    self.assertEqual(check(work), (0, []))
+                    root = Path(tmp)
+                    source = root / work.source
+                    source.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(path, source)
+                    missing = Work(root, source)
+                    with self.assertRaisesRegex(ValueError, "不能新建"):
+                        initialize(missing)
+                    self.assertFalse(missing.dst.exists())
+
+    def test_bibliography_requires_both_aliases_and_correct_note_links(self):
+        for entry, note in (("gw-bib-01-0058", "gw-bib-01-0068"),
+                            ("gw-bib-04-0003", "gw-bib-04-0025")):
+            work, _ = resolve(ROOT, entry)
+            draft = work.draft()[1]
+            ref_id = work.prefix + "-ref-1"
+            note_id = work.prefix + "-note-1"
+            for key, linked in ((entry, note), (note, entry)):
+                segments = inspect(key)["segments"]
+                self.assertEqual({s["role"]: s["id"] for s in segments},
+                                 {"target": key, "linked": linked})
+            self.assertEqual(work.block(ref_id).id, entry)
+            self.assertEqual(work.block(note_id).id, note)
+            changes = [
+                (entry, f'id="{ref_id}" ', ""),
+                (entry, f'href="#{note_id}"', f'href="#{ref_id}"'),
+                (entry, "[注1]", "[注2]"),
+                (note, f'<a id="{note_id}"></a>', ""),
+                (note, f"(#{ref_id})", f"(#{note_id})"),
+                (note, "[注1]", "[注2]"),
+                (note, "> [注1]", "[注1]"),
+            ]
+            for key, before, after in changes:
+                with self.subTest(key=key, before=before):
+                    self.assertIn(before, draft[key].raw)
+                    damaged = Block(key, draft[key].raw.replace(before, after))
+                    self.assertTrue(list(compare_block(work.block(key), damaged, work.note_numbers)))
 
     def test_inline_old_anchor_and_invalid_target(self):
         seg = inspect("freud-01-05-0958")["segments"][0]

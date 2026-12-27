@@ -37,7 +37,7 @@ def write_index(pages, summary, build):
         entries.append(entry)
         if path.match("texts/gw-*.md"):
             entry.update(kind="volume", volume=path.stem[3:])
-        elif path.name == "index.md" or len(path.parts) == 1:
+        elif path.name in ("index.md", "glossary.md") or len(path.parts) == 1:
             entry["kind"] = "page"
         else:
             anchors = PARAGRAPH.findall(pages[path])

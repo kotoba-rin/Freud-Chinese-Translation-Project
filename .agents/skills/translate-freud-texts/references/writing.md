@@ -107,7 +107,7 @@ python3 -B "$tr_tool" check freud-12-07 --allow-incomplete
 
 ### 补遗与附录
 
-`supplement/` 初稿另核见证，保留 `gw-pages: pending`、扫描件链接、删文及疑读符号。目录起页不充作 1987 年版段落页码。`appendices/` 中的 `gw-ed-`、`gw-bib-` 可用 `show` 核查，工具不替附录新建译稿。
+`supplement/` 初稿另核见证，保留 `gw-pages: pending`、扫描件链接、删文及疑读符号。目录起页不充作 1987 年版段落页码。`appendices/` 中的 `gw-ed-`、`gw-bib-` 可用 `show` 配对原译稿，并用 `check` 核查。书目附记保留原有 `-ref-N` 与 `-note-N` 的双向链接。工具不替附录新建译稿。
 
 ## 验收
 

@@ -2,11 +2,13 @@
 
 **Freud Chinese Translation Project** · Sigmund Freud, *Gesammelte Werke*（GW） · [在线阅读](https://kotoba-rin.github.io/Freud-Chinese-Translation-Project/)
 
-[作品目录](texts/README.md) · [文本出处](#gw-sources) · [德语文本校对参考](#gw-collation) · [校对进度与存疑](#gw-review) · [补遗卷](#gw-supplement) · [编者序与书目](appendices/README.md) · [贡献指南](CONTRIBUTING.md) · [版权说明](NOTICE.md)
+[作品目录](texts/README.md) · [精神分析术语表](术语表/弗洛伊德全集术语表.md) · [文本出处](#gw-sources) · [德语文本校对参考](#gw-collation) · [校对进度与存疑](#gw-review) · [补遗卷](#gw-supplement) · [编者序与书目](appendices/README.md) · [贡献指南](CONTRIBUTING.md) · [版权说明](NOTICE.md)
 
 本项目以弗洛伊德《全集》（GW）为汉译底本，按卷、篇和自然段整理原文与译文。所收第 I–XVII 卷中，第 II、III 卷合刊，第 XVII 卷为遗稿。
 
 **汉译进度**　已收录 **275 份中文译稿**，包括正卷全部 [194 篇作品](texts/README.md)、[补遗卷 64 项](supplement/README.md)（部分为节译）、[编者序 2 篇](appendices/README.md)和[书目附记 15 份](appendices/bibliography/README.md)。全部译稿已对照现有电子原文逐句校读，核对范围包括 19,231 个段号及各篇的篇题与署名。译文尚未定稿。
+
+**查阅术语**　[术语总表](术语表/弗洛伊德全集术语表.md)按原词排列。点击篇号可读例证，也可用[离线检索页](术语表/弗洛伊德全集术语表.html)检索中外文、用法和段号，或下载 [CSV](术语表/弗洛伊德全集术语表.csv)。分卷表按原文语境说明译名。例如 *Übertragung* 在分析关系中作“移情”，在《释梦》讨论表象间的心理强度转移时作“转移”。
 
 正卷各篇的原文与译文分别存放在同一卷的 `original/` 和 `translation/` 目录下，文件名和段号相同。以《诡异》为例，可按同一段号对读[德文原文](texts/12_GW-XII_1917-1920/original/07-Das-Unheimliche-1919.md#freud-12-07-0003)和[中文译稿](texts/12_GW-XII_1917-1920/translation/07-Das-Unheimliche-1919.md#freud-12-07-0003)。
 

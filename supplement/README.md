@@ -1,6 +1,6 @@
 # 补遗卷 · 中文译稿目录
 
-[项目首页](../README.md) · [正卷作品目录](../texts/README.md) · [编者序](../appendices/README.md) · [书目附记](../appendices/bibliography/README.md) · [补遗卷的资料来源](../README.md#gw-supplement)
+[项目首页](../README.md) · [补遗卷术语表](19_GW-Nachtragsband_1885-1938/glossary.md) · [正卷作品目录](../texts/README.md) · [编者序](../appendices/README.md) · [书目附记](../appendices/bibliography/README.md) · [补遗卷的资料来源](../README.md#gw-supplement)
 
 *Nachtragsband. Texte aus den Jahren 1885 bis 1938*（S. Fischer，1987）
 

@@ -11,6 +11,8 @@ const search = query => core.searchEntries(index, query);
 assert.deepEqual(search("诡异").map(entry => entry.kind), ["translation", "original"]);
 assert.equal(search("Das Unheimliche")[0].kind, "original");
 assert.equal(search("Traumdeutung")[0].prefix, "freud-02-01");
+assert.equal(search("摩西与一神教")[0].prefix, "freud-16-07");
+assert.equal(search("全集术语表")[0].href, "术语表/index.html");
 assert.equal(search("GW XII 第 7 篇")[0].title, "诡异");
 assert.equal(search("第十二卷")[0].href, "texts/gw-12.html");
 assert.equal(search("GW III")[0].href, "texts/gw-02.html");
