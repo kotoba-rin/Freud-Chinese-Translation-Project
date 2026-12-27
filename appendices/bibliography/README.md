@@ -4,25 +4,25 @@
 
 这里收录原书编者随卷刊出的 15 份书目，共 89 页、1,248 条出版记录。篇内的原注、引文和参考文献保留在各篇中。
 
-点卷号可读书目原文。下表逐项列明校录所据的印本，年份指该印本的出版或重印年。第 VII、XIV 卷分别采用两种印次，页码各依原书。o. S. 表示该页未印页码。
+点击卷号可读书目原文，点击中文篇名可读译稿。下表逐项列明校录所据的印本，年份指该印本的出版或重印年。第 VII、XIV 卷分别采用两种印次，页码各依原书。o. S. 表示该页未印页码。
 
-| 卷 | 收录页及版本 | 条目 |
-|---|---|---:|
-| [GW I](GW-01-Bibliographische-Anmerkung.md) | 575–582（Imago 1952） | 129 |
-| [GW II–III](GW-02-Bibliographische-Anmerkung.md) | 701–703（S. Fischer 1961） | 38 |
-| [GW IV](GW-04-Bibliographische-Anmerkung.md) | 311–312（Imago 1947） | 30 |
-| [GW V](GW-05-Bibliographische-Anmerkung.md) | 317–321（S. Fischer 1968） | 64 |
-| [GW VI](GW-06-Bibliographische-Anmerkung.md) | 271（Imago 1948） | 12 |
-| [GW VII](GW-07-Bibliographische-Anmerkung.md) | 471–480（Imago 1941） · 481（S. Fischer 1966） | 135 |
-| [GW VIII](GW-08-Bibliographische-Anmerkung.md) | 479–490（Imago 1943） | 197 |
-| [GW IX](GW-09-Bibliographische-Anmerkung.md) | 195–196（Imago 1940） | 18 |
-| [GW X](GW-10-Bibliographische-Anmerkung.md) | 457–468（Imago 1946） | 197 |
-| [GW XI](GW-11-Bibliographische-Anmerkung.md) | o. S. 1–o. S. 2（Imago 1940） | 35 |
-| [GW XII](GW-12-Bibliographische-Anmerkung.md) | 338–343（Imago 1947） | 82 |
-| [GW XIII](GW-13-Bibliographische-Anmerkung.md) | 447–455（Imago 1940） | 108 |
-| [GW XIV](GW-14-Bibliographische-Anmerkung.md) | 575（Imago 1955） · 576–585（Imago 1948） | 153 |
-| [GW XVI](GW-16-Bibliographische-Anmerkung.md) | 279–282（Imago 1950） | 45 |
-| [GW XVII](GW-17-Bibliographische-Anmerkung.md) | 153（Imago 1955） | 5 |
+| 书目原文 | 中文译稿 | 收录页及版本 | 条目 |
+|---|---|---|---:|
+| [GW I](GW-01-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 I 卷书目附记](translation/GW-01-Bibliographische-Anmerkung.md) | 575–582（Imago 1952） | 129 |
+| [GW II–III](GW-02-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 II–III 卷书目附记](translation/GW-02-Bibliographische-Anmerkung.md) | 701–703（S. Fischer 1961） | 38 |
+| [GW IV](GW-04-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 IV 卷书目附记](translation/GW-04-Bibliographische-Anmerkung.md) | 311–312（Imago 1947） | 30 |
+| [GW V](GW-05-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 V 卷书目附记](translation/GW-05-Bibliographische-Anmerkung.md) | 317–321（S. Fischer 1968） | 64 |
+| [GW VI](GW-06-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 VI 卷书目附记](translation/GW-06-Bibliographische-Anmerkung.md) | 271（Imago 1948） | 12 |
+| [GW VII](GW-07-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 VII 卷书目附记](translation/GW-07-Bibliographische-Anmerkung.md) | 471–480（Imago 1941） · 481（S. Fischer 1966） | 135 |
+| [GW VIII](GW-08-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 VIII 卷书目附记](translation/GW-08-Bibliographische-Anmerkung.md) | 479–490（Imago 1943） | 197 |
+| [GW IX](GW-09-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 IX 卷书目附记](translation/GW-09-Bibliographische-Anmerkung.md) | 195–196（Imago 1940） | 18 |
+| [GW X](GW-10-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 X 卷书目附记](translation/GW-10-Bibliographische-Anmerkung.md) | 457–468（Imago 1946） | 197 |
+| [GW XI](GW-11-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 XI 卷书目附记](translation/GW-11-Bibliographische-Anmerkung.md) | o. S. 1–o. S. 2（Imago 1940） | 35 |
+| [GW XII](GW-12-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 XII 卷书目附记](translation/GW-12-Bibliographische-Anmerkung.md) | 338–343（Imago 1947） | 82 |
+| [GW XIII](GW-13-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 XIII 卷书目附记](translation/GW-13-Bibliographische-Anmerkung.md) | 447–455（Imago 1940） | 108 |
+| [GW XIV](GW-14-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 XIV 卷书目附记](translation/GW-14-Bibliographische-Anmerkung.md) | 575（Imago 1955） · 576–585（Imago 1948） | 153 |
+| [GW XVI](GW-16-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 XVI 卷书目附记](translation/GW-16-Bibliographische-Anmerkung.md) | 279–282（Imago 1950） | 45 |
+| [GW XVII](GW-17-Bibliographische-Anmerkung.md) | [《弗洛伊德全集》第 XVII 卷书目附记](translation/GW-17-Bibliographische-Anmerkung.md) | 153（Imago 1955） | 5 |
 
 ## 页码与异版
 

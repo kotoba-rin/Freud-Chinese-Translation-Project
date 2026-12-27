@@ -4,10 +4,10 @@
 
 ## Vorwort der Herausgeber
 
-| 编者序 | 落款 | 校录所据印本 |
-| --- | --- | --- |
-| [GW I, v–vii](GW-01-Vorwort-der-Herausgeber.md) | Anna Freud · London, Juli 1951 | 分卷扫描缺序，据 [Imago 1952 年本](https://archive.org/details/freud-1952-gw-1/page/n10/mode/1up)补录 |
-| [GW XVII, vii–ix](GW-17-Vorwort-der-Herausgeber.md) | London, im August 1940 | 据 Imago 1955 年重印本录入，可对读 [Imago 1941 年本](https://archive.org/details/freud-1941-gw-17/page/n14/mode/1up) |
+| 编者序原文 | 中文译稿 | 落款 | 校录所据印本 |
+| --- | --- | --- | --- |
+| [GW I, v–vii](GW-01-Vorwort-der-Herausgeber.md) | [《弗洛伊德全集》第 I 卷编者序](translation/GW-01-Vorwort-der-Herausgeber.md) | Anna Freud · London, Juli 1951 | 分卷扫描缺序，据 [Imago 1952 年本](https://archive.org/details/freud-1952-gw-1/page/n10/mode/1up)补录 |
+| [GW XVII, vii–ix](GW-17-Vorwort-der-Herausgeber.md) | [《弗洛伊德全集》第 XVII 卷编者序](translation/GW-17-Vorwort-der-Herausgeber.md) | London, im August 1940 | 据 Imago 1955 年重印本录入，可对读 [Imago 1941 年本](https://archive.org/details/freud-1941-gw-17/page/n14/mode/1up) |
 
 编者序单独编号。I 卷编者序 vii 说明了两篇漏印后补入的作品。[Zusatz zum VII. Bande](../texts/01_GW-I_1892-1899/original/16-Vorwort-zur-ersten-Auflage-der-Sammlung-kleiner-Schriften-zur-Neurosenlehre-1906.md) 在 I，555–558，[Zusatz zum XIV. Bande](../texts/01_GW-I_1892-1899/original/17-Einige-Nachtr%C3%A4ge-zum-Ganzen-der-Traumdeutung-1925.md) 在 I，559–573。均依原卷位置保留。I，76 的[编者说明](../texts/01_GW-I_1892-1899/original/05-Studien-%C3%BCber-Hysterie-1895.md#freud-01-05-0881)也交代了《Studien über Hysterie》中 Breuer 独撰部分的取舍。
 
