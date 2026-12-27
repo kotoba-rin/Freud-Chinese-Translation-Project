@@ -108,6 +108,8 @@ Alles auf dem Gebiet dieser ersten Mutterbindung erschien mir so schwer analytis
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
 <!-- gw-note-anchor: freud-14-17-0008 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-17-0008) In dem bekannten Fall von Ruth Mack Brunswick (Die Analyse eines Eifersuchtswahnes, Int. Zeitschr. f. PsA. XIV, 1928) geht die Affektion direkt aus der präödipalen (Schwester-) Fixierung hervor.
@@ -176,7 +178,21 @@ Wir haben auch bereits erkannt, daß eine weitere Differenz der Geschlechter sic
 <!-- gw-order: 15 -->
 <!-- gw-type: body -->
 
-Beim Manne erübrigt vom Einfluß des Kastrationskomplexes auch ein Maß von Geringschätzung für das als kastriert erkannte Weib. Aus dieser entwickelt sich im Extrem eine Hemmung der Objektwahl und bei Unterstützung durch organische Faktoren ausschließliche Homosexualität. Ganz andere sind die Wirkungen des Kastrationskomplexes beim Weib. Das Weib anerkennt die Tatsache seiner Kastration und damit auch die Überlegenheit des Mannes und seine eigene Minderwertigkeit, aber es sträubt sich auch gegen diesen unliebsamen Sachverhalt. Aus dieser zwiespältigen Einstellung leiten sich drei Entwicklungsrichtungen ab. Die erste führt zur allgemeinen Abwendung von der Sexualität. Das kleine Weib, durch den Vergleich mit dem Knaben geschreckt, wird mit seiner Klitoris unzufrieden, verzichtet auf seine phallische Betätigung und damit auf die Sexualität überhaupt wie auf ein gutes Stück seiner Männlichkeit auf anderen Gebieten. Die zweite Richtung hält in trotziger Selbstbehauptung an der bedrohten Männlichkeit fest; die Hoffnung, noch einmal einen Penis zu bekommen, bleibt bis in unglaublich späte Zeiten aufrecht, wird zum Lebenszweck erhoben, und die Phantasie, trotz alledem ein Mann zu sein, bleibt oft gestaltend für lange Lebensperioden. Auch dieser „Männlichkeitskomplex“ des Weibes kann in manifest homosexuelle Objektwahl ausgehen. Erst eine dritte, recht umwegige Entwicklung mündet in die normal weibliche Endgestaltung aus, die den Vater als Objekt nimmt und so die weibliche Form des Ödipuskomplexes findet. Der Ödipuskomplex ist also beim Weib das Endergebnis einer längeren Entwicklung, er wird durch den Einfluß der Kastration nicht zerstört, sondern durch ihn geschaffen, er entgeht den starken feindlichen Einflüssen, die beim Mann zerstörend auf ihn einwirken, ja er wird allzuhäufig vom Weib überhaupt nicht überwunden. Darum sind auch die kulturellen Ergebnisse seines Zerfalls geringfügiger und weniger belangreich. Man geht wahrscheinlich nicht fehl, wenn man aussagt, daß dieser Unterschied in der gegenseitigen Beziehung von Ödipus- und Kastrationskomplex den Charakter des Weibes als soziales Wesen prägt.[¹](#freud-14-17-0045)
+Beim Manne erübrigt vom Einfluß des Kastrationskomplexes auch ein Maß von Geringschätzung für das als kastriert erkannte Weib. Aus dieser entwickelt sich im Extrem eine Hemmung der Objektwahl und bei Unterstützung durch organische Faktoren ausschließliche Homosexualität. Ganz andere sind die Wirkungen des Kastrationskomplexes beim Weib. Das Weib anerkennt die Tatsache seiner Kastration und damit auch die Überlegenheit des Mannes und seine eigene Minderwertigkeit, aber es sträubt sich auch gegen diesen unliebsamen Sachverhalt. Aus dieser zwiespältigen Einstellung leiten sich drei Entwicklungsrichtungen ab. Die erste führt zur allgemeinen Abwendung von der Sexualität. Das kleine Weib, durch den Vergleich mit dem Knaben geschreckt, wird mit seiner Klitoris unzufrieden, verzichtet auf seine phallische Betätigung und damit auf die Sexualität überhaupt wie auf ein gutes Stück seiner Männlichkeit auf anderen Gebieten. Die zweite Richtung hält in trotziger Selbstbehauptung an der bedrohten Männlichkeit fest; die Hoffnung, noch einmal einen Penis zu bekommen, bleibt bis in unglaublich späte Zeiten aufrecht, wird zum Lebenszweck erhoben, und die Phantasie, trotz alledem ein Mann zu sein, bleibt oft gestaltend für lange Lebensperioden. Auch dieser „Männlichkeitskomplex“ des Weibes kann in manifest homosexuelle Objektwahl ausgehen. Erst eine dritte, recht umwegige Entwicklung mündet in die normal weibliche Endgestaltung aus, die den Vater als Objekt nimmt und so die weibliche Form des Ödipuskomplexes findet. Der Ödipuskomplex ist also beim Weib das Endergebnis einer längeren Entwicklung, er wird durch den Einfluß der Kastration nicht zerstört, sondern durch ihn geschaffen, er entgeht den starken feindlichen Einflüssen, die beim Mann zerstörend auf ihn einwirken, ja er wird allzuhäufig vom Weib überhaupt nicht überwunden. Darum sind auch die kulturellen Ergebnisse seines Zerfalls geringfügiger und weniger belangreich. Man geht wahrscheinlich nicht fehl, wenn man aussagt, daß dieser Unterschied in der gegenseitigen Beziehung von Ödipus- und Kastrationskomplex den Charakter des Weibes als soziales Wesen prägt.[²](#freud-14-17-0045)
+
+<!-- id: freud-14-17-0045 -->
+
+<a id="freud-14-17-0045"></a>
+
+<!-- gw-pages: 523 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 16 -->
+<!-- gw-note-anchor: freud-14-17-0014 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-14-17-0014) Man kann vorhersehen, daß die Feministen unter den Männern, aber auch unsere weiblichen Analytiker mit diesen Ausführungen nicht einverstanden sein werden. Sie dürften kaum die Einwendung zurückhalten, solche Lehren stammen aus dem „Männlichkeitskomplex“ des Mannes und sollen dazu dienen, seiner angeborenen Neigung zur Herabsetzung und Unterdrückung des Weibes eine theoretische Rechtfertigung zu schaffen. Allein eine solche psychoanalytische Argumentation mahnt in diesem Falle, wie so häufig, an den berühmten „Stock mit zwei Enden“ Dostojewskis. Die Gegner werden es ihrerseits begreiflich finden, daß das Geschlecht der Frauen nicht annehmen will, was der heiß begehrten Gleichstellung mit dem Manne zu widersprechen scheint. Die agonale Verwendung der Analyse führt offenbar nicht zur Entscheidung.
 
 <!-- id: freud-14-17-0015 -->
 
@@ -184,7 +200,7 @@ Beim Manne erübrigt vom Einfluß des Kastrationskomplexes auch ein Maß von Ger
 
 <!-- gw-pages: 523 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 16 -->
+<!-- gw-order: 17 -->
 <!-- gw-type: body -->
 
 Die Phase der ausschließlichen Mutterbindung, die präödipal genannt werden kann, beansprucht also beim Weib eine weitaus größere Bedeutung, als ihr beim Mann zukommen kann. Viele Erscheinungen des weiblichen Sexuallebens, die früher dem Verständnis nicht recht zugänglich waren, finden in der Zurückführung auf sie ihre volle Aufklärung. Wir haben z. B. längst bemerkt, daß viele Frauen, die ihren Mann nach dem Vatervorbild gewählt oder ihn an die Vaterstelle gesetzt haben, doch in der Ehe an ihm ihr schlechtes Verhältnis zur Mutter wiederholen. Er sollte die Vaterbeziehung erben und in Wirklichkeit erbt er die Mutterbeziehung. Das versteht man leicht als einen naheliegenden Fall von Regression. Die Mutterbeziehung war die ursprüngliche, auf sie war die Vaterbindung aufgebaut, und nun kommt in der Ehe das Ursprüngliche aus der Verdrängung zum Vorschein. Die Überschreibung affektiver Bindungen vom Mutter- auf das Vaterobjekt bildete ja den Hauptinhalt der zum Weibtum führenden Entwicklung.
@@ -195,22 +211,10 @@ Die Phase der ausschließlichen Mutterbindung, die präödipal genannt werden ka
 
 <!-- gw-pages: 523,524 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 17 -->
+<!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
 Wenn wir bei so vielen Frauen den Eindruck bekommen, daß ihre Reifezeit vom Kampf mit dem Ehemann ausgefüllt wird, wie ihre Jugend im Kampf mit der Mutter verbracht wurde, so werden wir im Licht der vorstehenden Bemerkungen den Schluß ziehen, daß deren feindselige Einstellung zur Mutter nicht eine Folge der Rivalität des Ödipuskomplexes ist, sondern aus der Phase vorher stammt und in der Ödipussituation nur Verstärkung und Verwendung erfahren hat. So wird es auch durch direkte analytische Untersuchung bestätigt. Unser Interesse muß sich den Mechanismen zuwenden, die bei der Abwendung von dem so intensiv und ausschließlich geliebten Mutterobjekt wirksam geworden sind. Wir sind darauf vorbereitet, nicht ein einziges solches Moment, sondern eine ganze Reihe von solchen Momenten zu finden, die zum gleichen Endziel zusammenwirken.
-
-<!-- id: freud-14-17-0045 -->
-
-<a id="freud-14-17-0045"></a>
-
-<!-- gw-pages: 523 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 18 -->
-<!-- gw-note-anchor: freud-14-17-0014 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-14-17-0014) Man kann vorhersehen, daß die Feministen unter den Männern, aber auch unsere weiblichen Analytiker mit diesen Ausführungen nicht einverstanden sein werden. Sie dürften kaum die Einwendung zurückhalten, solche Lehren stammen aus dem „Männlichkeitskomplex“ des Mannes und sollen dazu dienen, seiner angeborenen Neigung zur Herabsetzung und Unterdrückung des Weibes eine theoretische Rechtfertigung zu schaffen. Allein eine solche psychoanalytische Argumentation mahnt in diesem Falle, wie so häufig, an den berühmten „Stock mit zwei Enden“ Dostojewskis. Die Gegner werden es ihrerseits begreiflich finden, daß das Geschlecht der Frauen nicht annehmen will, was der heiß begehrten Gleichstellung mit dem Manne zu widersprechen scheint. Die agonale Verwendung der Analyse führt offenbar nicht zur Entscheidung.
 
 <!-- id: freud-14-17-0017 -->
 
@@ -474,7 +478,7 @@ Wenn man die analytische Literatur unseres Gegenstandes einsieht, überzeugt man
 <!-- gw-order: 42 -->
 <!-- gw-type: body -->
 
-In die eigentlich noch unübertroffene Schilderung Abrahams der „Äußerungsformen des weiblichen Kastrationskomplexes" (Internat. Zeitschr. f. PsA., VII, 1921) möchte man gerne das Moment der anfänglich ausschließlichen Mutterbindung eingefügt wissen. Der wichtigen Arbeit von Jeanne[¹](#freud-14-17-0047) Lampl-de Groot[²](#freud-14-17-0048) muß ich in den wesentlichen Punkten zustimmen. Hier wird die volle Identität der präödipalen Phase bei Knaben und Mädchen erkannt, die sexuelle (phallische) Aktivität des Mädchens gegen die Mutter behauptet und durch Beobachtungen erwiesen. Die Abwendung von der Mutter wird auf den Einfluß der zur Kenntnis genommenen Kastration zurückgeführt, die das Kind dazu nötigt, das Sexualobjekt und damit auch oft die Onanie aufzugeben, für die ganze Entwicklung die Formel geprägt, daß das Mädchen eine Phase des „negativen“ Ödipuskomplexes durchmacht, ehe sie in den positiven eintreten kann. Eine Unzulänglichkeit dieser Arbeit finde ich darin, daß sie die Abwendung von der Mutter als bloßen Objektwechsel darstellt und nicht darauf eingeht, daß sie sich unter den deutlichsten Zeichen von Feindseligkeit vollzieht. Diese Feindseligkeit findet volle Würdigung in der letzten Arbeit von Helene Deutsch (Der feminine Masochismus und seine Beziehung zur Frigidität, Internat. Zeitschr. f. PsA., XVI, 1930), woselbst auch die phallische Aktivität des Mädchens und die Intensität seiner Mutterbindung anerkannt werden. H. Deutsch gibt auch an, daß die Wendung zum Vater auf dem Weg der (bereits bei der Mutter rege gewordenen) passiven Strebungen geschieht. In ihrem früher (1925) veröffentlichten Buch „Psychoanalyse der weiblichen Sexualfunktionen“ hatte die Autorin sich von der Anwendung des Ödipusschemas auch auf die präödipale Phase noch nicht frei gemacht und darum die phallische Aktivität des Mädchens als Identifizierung mit dem Vater gedeutet.
+In die eigentlich noch unübertroffene Schilderung Abrahams der „Äußerungsformen des weiblichen Kastrationskomplexes" (Internat. Zeitschr. f. PsA., VII, 1921) möchte man gerne das Moment der anfänglich ausschließlichen Mutterbindung eingefügt wissen. Der wichtigen Arbeit von Jeanne[³](#freud-14-17-0047) Lampl-de Groot[⁴](#freud-14-17-0048) muß ich in den wesentlichen Punkten zustimmen. Hier wird die volle Identität der präödipalen Phase bei Knaben und Mädchen erkannt, die sexuelle (phallische) Aktivität des Mädchens gegen die Mutter behauptet und durch Beobachtungen erwiesen. Die Abwendung von der Mutter wird auf den Einfluß der zur Kenntnis genommenen Kastration zurückgeführt, die das Kind dazu nötigt, das Sexualobjekt und damit auch oft die Onanie aufzugeben, für die ganze Entwicklung die Formel geprägt, daß das Mädchen eine Phase des „negativen“ Ödipuskomplexes durchmacht, ehe sie in den positiven eintreten kann. Eine Unzulänglichkeit dieser Arbeit finde ich darin, daß sie die Abwendung von der Mutter als bloßen Objektwechsel darstellt und nicht darauf eingeht, daß sie sich unter den deutlichsten Zeichen von Feindseligkeit vollzieht. Diese Feindseligkeit findet volle Würdigung in der letzten Arbeit von Helene Deutsch (Der feminine Masochismus und seine Beziehung zur Frigidität, Internat. Zeitschr. f. PsA., XVI, 1930), woselbst auch die phallische Aktivität des Mädchens und die Intensität seiner Mutterbindung anerkannt werden. H. Deutsch gibt auch an, daß die Wendung zum Vater auf dem Weg der (bereits bei der Mutter rege gewordenen) passiven Strebungen geschieht. In ihrem früher (1925) veröffentlichten Buch „Psychoanalyse der weiblichen Sexualfunktionen“ hatte die Autorin sich von der Anwendung des Ödipusschemas auch auf die präödipale Phase noch nicht frei gemacht und darum die phallische Aktivität des Mädchens als Identifizierung mit dem Vater gedeutet.
 
 <!-- id: freud-14-17-0047 -->
 
@@ -484,9 +488,11 @@ In die eigentlich noch unübertroffene Schilderung Abrahams der „Äußerungsfo
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
 <!-- gw-note-anchor: freud-14-17-0040 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-17-0040) Nach dem Wunsch der Autorin korrigiere ich so ihren Namen, der in der Zeitschrift als A. L. de Gr. angeführt ist.
+> [3)](#freud-14-17-0040) Nach dem Wunsch der Autorin korrigiere ich so ihren Namen, der in der Zeitschrift als A. L. de Gr. angeführt ist.
 
 <!-- id: freud-14-17-0048 -->
 
@@ -496,9 +502,11 @@ In die eigentlich noch unübertroffene Schilderung Abrahams der „Äußerungsfo
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
 <!-- gw-note-anchor: freud-14-17-0040 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-14-17-0040) Zur Entwicklungsgeschichte des Ödipuskomplexes der Frau. Internat. Zeitschr. f. PsA., XIII, 1927.
+> [4)](#freud-14-17-0040) Zur Entwicklungsgeschichte des Ödipuskomplexes der Frau. Internat. Zeitschr. f. PsA., XIII, 1927.
 
 <!-- id: freud-14-17-0041 -->
 

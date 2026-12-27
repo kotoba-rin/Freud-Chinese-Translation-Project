@@ -56,28 +56,30 @@ Zunächst von seiten der Physiologie. Diese hat uns den Begriff des Reizes und d
 
 Wie verhält sich nun der „Trieb“ zum „Reiz“? Es hindert uns nichts, den Begriff des Triebes unter den des Reizes zu subsummieren: der Trieb sei ein Reiz für das Psychische. Aber wir werden sofort davor gewarnt, Trieb und psychischen Reiz gleichzusetzen. Es gibt offenbar für das Psychische noch andere Reize als die Triebreize, solche, die sich den physiologischen Reizen weit ähnlicher benehmen. Wenn z. B. ein starkes Licht auf das Auge fällt, so ist das kein Triebreiz; wohl aber, wenn sich die Austrocknung der Schlundschleimhaut fühlbar macht oder die Anätzung der Magenschleimhaut.[¹](#freud-10-11-0072)
 
-<!-- id: freud-10-11-0005 -->
-
-<a id="freud-10-11-0005"></a>
-
-<!-- gw-pages: 211,212 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 5 -->
-<!-- gw-type: body -->
-
-Wir haben nun Material für die Unterscheidung von Triebreiz und anderem (physiologischem) Reiz, der auf das Seelische einwirkt, gewonnen. Erstens: Der Triebreiz stammt nicht aus der Außenwelt, sondern aus dem Innern des Organismus selbst. Er wirkt darum auch anders auf das Seelische und erfordert zu seiner Beseitigung andere Aktionen. Ferner: Alles für den Reiz Wesentliche ist gegeben, wenn wir annehmen, er wirke wie ein einmaliger Stoß; er kann dann auch durch eine einmalige zweckmäßige Aktion erledigt werden, als deren Typus die motorische Flucht vor der Reizquelle hinzustellen ist. Natürlich können sich diese Stöße auch wiederholen und summieren, aber das ändert nichts an der Auffassung des Vorganges ‚und an den Bedingungen der Reizaufhebung. Der Trieb hingegen wirkt nie wie eine momentane Stoßkraft, sondern immer wie eine konstante Kraft. Da er nicht von außen, sondern vom Körperinnern her angreift, kann auch keine Flucht gegen ihn nützen. Wir heißen den Triebreiz besser „Bedürfnis“; was dieses Bedürfnis aufhebt, ist die „Befriedigung“. Sie kann nur durch eine zielgerechte (adäquate) Veränderung der inneren Reizquelle gewonnen werden.
-
 <!-- id: freud-10-11-0072 -->
 
 <a id="freud-10-11-0072"></a>
 
 <!-- gw-pages: 211 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-10-11-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-11-0004) Vorausgesetzt nämlich, daß diese inneren Vorgänge die organischen Grundlagen der Bedürfnisse Durst und Hunger sind.
+
+<!-- id: freud-10-11-0005 -->
+
+<a id="freud-10-11-0005"></a>
+
+<!-- gw-pages: 211,212 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 6 -->
+<!-- gw-type: body -->
+
+Wir haben nun Material für die Unterscheidung von Triebreiz und anderem (physiologischem) Reiz, der auf das Seelische einwirkt, gewonnen. Erstens: Der Triebreiz stammt nicht aus der Außenwelt, sondern aus dem Innern des Organismus selbst. Er wirkt darum auch anders auf das Seelische und erfordert zu seiner Beseitigung andere Aktionen. Ferner: Alles für den Reiz Wesentliche ist gegeben, wenn wir annehmen, er wirke wie ein einmaliger Stoß; er kann dann auch durch eine einmalige zweckmäßige Aktion erledigt werden, als deren Typus die motorische Flucht vor der Reizquelle hinzustellen ist. Natürlich können sich diese Stöße auch wiederholen und summieren, aber das ändert nichts an der Auffassung des Vorganges ‚und an den Bedingungen der Reizaufhebung. Der Trieb hingegen wirkt nie wie eine momentane Stoßkraft, sondern immer wie eine konstante Kraft. Da er nicht von außen, sondern vom Körperinnern her angreift, kann auch keine Flucht gegen ihn nützen. Wir heißen den Triebreiz besser „Bedürfnis“; was dieses Bedürfnis aufhebt, ist die „Befriedigung“. Sie kann nur durch eine zielgerechte (adäquate) Veränderung der inneren Reizquelle gewonnen werden.
 
 <!-- id: freud-10-11-0006 -->
 
@@ -407,18 +409,7 @@ c) Es wird neuerdings eine fremde Person als Objekt gesucht, welche infolge der 
 <!-- gw-order: 36 -->
 <!-- gw-type: body -->
 
-Fall c ist der des gemeinhin so genannten Masochismus. Die Befriedigung erfolgt auch bei ihm auf dem Wege des ursprünglichen Sadismus, indem sich das passive Ich phantastisch in seine frühere Stelle versetzt, die jetzt dem fremden Subjekt überlassen ist. Ob es auch eine direktere masochistische Befriedigung gibt, ist durchaus zweifelhaft. Ein ursprünglicher Masochismus, der nicht auf die beschriebene Art aus dem Sadismus entstanden wäre, scheint nicht vorzukommen.[¹](#freud-10-11-0075) Daß die Annahme der Stufe b nicht überflüssig ist, geht wohl aus dem Verhalten des sadistischen Triebes bei der Zwangsneurose hervor. Hier findet sich die Wendung gegen die eigene Person ohne die Passivität gegen eine neue. Die Verwandlung geht nur bis zur Stufe b. Aus der Quälsucht wird Selbstquälerei, Selbstbestrafung, nicht Masochismus. Das aktive Verbum wandelt sich nicht in das Passivum, sondern in ein reflexives Medium.
-
-<!-- id: freud-10-11-0035 -->
-
-<a id="freud-10-11-0035"></a>
-
-<!-- gw-pages: 221 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 37 -->
-<!-- gw-type: body -->
-
-Die Auffassung des Sadismus wird auch durch den Umstand beeinträchtigt, daß dieser Trieb neben seinem allgemeinen Ziel (vielleicht besser: innerhalb desselben) eine ganz spezielle Zielhandlung anzustreben scheint. Neben der Demütigung, Überwältigung, die Zufügung von Schmerzen. Nun scheint die Psychoanalyse zu zeigen, daß das Schmerzzufügen unter den ursprünglichen Zielhandlungen des Triebes keine Rolle spielt. Das sadistische Kind zieht die Zufügung von Schmerzen nicht in Betracht und beabsichtigt sie nicht. Wenn sich aber einmal die Umwandlung in Masochismus vollzogen hat, eignen sich die Schmerzen sehr wohl, ein passives masochistisches Ziel abzugeben, denn wir haben allen Grund anzunehmen, daß auch die Schmerz- wie andere Unlustempfindungen auf die Sexualerregung übergreifen und einen lustvollen Zustand erzeugen, um dessentwillen man sich auch die Unlust des Schmerzes gefallen lassen kann. Ist das Empfinden von Schmerzen einmal ein masochistisches Ziel geworden, so kann sich rückgreifend auch das sadistische Ziel, Schmerzen zuzufügen, ergeben, die man, während man sie anderen erzeugt, selbst masochistisch in der Identifizierung mit dem leidenden Objekt genießt. Natürlich genießt man in beiden Fällen nicht den Schmerz selbst, sondern die ihn begleitende Sexualerregung, und dies dann als Sadist besonders bequem. Das Schmerzgenießen wäre-also ein ursprünglich masochistisches Ziel, das aber nur beim ursprünglich Sadistischen zum Triebziele werden kann.
+Fall c ist der des gemeinhin so genannten Masochismus. Die Befriedigung erfolgt auch bei ihm auf dem Wege des ursprünglichen Sadismus, indem sich das passive Ich phantastisch in seine frühere Stelle versetzt, die jetzt dem fremden Subjekt überlassen ist. Ob es auch eine direktere masochistische Befriedigung gibt, ist durchaus zweifelhaft. Ein ursprünglicher Masochismus, der nicht auf die beschriebene Art aus dem Sadismus entstanden wäre, scheint nicht vorzukommen.[²](#freud-10-11-0075) Daß die Annahme der Stufe b nicht überflüssig ist, geht wohl aus dem Verhalten des sadistischen Triebes bei der Zwangsneurose hervor. Hier findet sich die Wendung gegen die eigene Person ohne die Passivität gegen eine neue. Die Verwandlung geht nur bis zur Stufe b. Aus der Quälsucht wird Selbstquälerei, Selbstbestrafung, nicht Masochismus. Das aktive Verbum wandelt sich nicht in das Passivum, sondern in ein reflexives Medium.
 
 <!-- id: freud-10-11-0075 -->
 
@@ -426,11 +417,24 @@ Die Auffassung des Sadismus wird auch durch den Umstand beeinträchtigt, daß di
 
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 38 -->
+<!-- gw-order: 37 -->
 <!-- gw-note-anchor: freud-10-11-0034 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-11-0034) &#91;Zusatz 1924:&#93; In späteren Arbeiten (siehe: Das ökonomische Problem des Masochismus, 1924; Bd. XIII dieser Ausgabe) habe ich im Zusammenhang mit Problemen des Trieblebens mich zu einer gegenteiligen Auffassung bekannt.
+> [2)](#freud-10-11-0034) &#91;Zusatz 1924:&#93; In späteren Arbeiten (siehe: Das ökonomische Problem des Masochismus, 1924; Bd. XIII dieser Ausgabe) habe ich im Zusammenhang mit Problemen des Trieblebens mich zu einer gegenteiligen Auffassung bekannt.
+
+<!-- id: freud-10-11-0035 -->
+
+<a id="freud-10-11-0035"></a>
+
+<!-- gw-pages: 221 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 38 -->
+<!-- gw-type: body -->
+
+Die Auffassung des Sadismus wird auch durch den Umstand beeinträchtigt, daß dieser Trieb neben seinem allgemeinen Ziel (vielleicht besser: innerhalb desselben) eine ganz spezielle Zielhandlung anzustreben scheint. Neben der Demütigung, Überwältigung, die Zufügung von Schmerzen. Nun scheint die Psychoanalyse zu zeigen, daß das Schmerzzufügen unter den ursprünglichen Zielhandlungen des Triebes keine Rolle spielt. Das sadistische Kind zieht die Zufügung von Schmerzen nicht in Betracht und beabsichtigt sie nicht. Wenn sich aber einmal die Umwandlung in Masochismus vollzogen hat, eignen sich die Schmerzen sehr wohl, ein passives masochistisches Ziel abzugeben, denn wir haben allen Grund anzunehmen, daß auch die Schmerz- wie andere Unlustempfindungen auf die Sexualerregung übergreifen und einen lustvollen Zustand erzeugen, um dessentwillen man sich auch die Unlust des Schmerzes gefallen lassen kann. Ist das Empfinden von Schmerzen einmal ein masochistisches Ziel geworden, so kann sich rückgreifend auch das sadistische Ziel, Schmerzen zuzufügen, ergeben, die man, während man sie anderen erzeugt, selbst masochistisch in der Identifizierung mit dem leidenden Objekt genießt. Natürlich genießt man in beiden Fällen nicht den Schmerz selbst, sondern die ihn begleitende Sexualerregung, und dies dann als Sadist besonders bequem. Das Schmerzgenießen wäre-also ein ursprünglich masochistisches Ziel, das aber nur beim ursprünglich Sadistischen zum Triebziele werden kann.
 
 <!-- id: freud-10-11-0036 -->
 
@@ -506,7 +510,21 @@ Schema für den Schautrieb · GW X, 222
 <!-- gw-order: 44 -->
 <!-- gw-type: body -->
 
-Eine solche Vorstufe fehlt dem Sadismus, der sich von vornherein auf ein fremdes Objekt richtet, obwohl es nicht gerade widersinnig wäre, sie aus den Bemühungen des Kindes, das seiner eigenen Glieder Herr werden will, zu konstruieren.[¹](#freud-10-11-0080)
+Eine solche Vorstufe fehlt dem Sadismus, der sich von vornherein auf ein fremdes Objekt richtet, obwohl es nicht gerade widersinnig wäre, sie aus den Bemühungen des Kindes, das seiner eigenen Glieder Herr werden will, zu konstruieren.[³](#freud-10-11-0080)
+
+<!-- id: freud-10-11-0080 -->
+
+<a id="freud-10-11-0080"></a>
+
+<!-- gw-pages: 223 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 45 -->
+<!-- gw-note-anchor: freud-10-11-0039 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-10-11-0039) Siehe Anmerkung auf Seite 221
 
 <!-- id: freud-10-11-0040 -->
 
@@ -514,7 +532,7 @@ Eine solche Vorstufe fehlt dem Sadismus, der sich von vornherein auf ein fremdes
 
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 45 -->
+<!-- gw-order: 46 -->
 <!-- gw-type: body -->
 
 Für beide hier betrachteten Triebbeispiele gilt die Bemerkung, daß die Triebverwandlung durch Verkehrung der Aktivität in Passivität und Wendung gegen die eigene Person eigentlich niemals am ganzen Betrag der Triebregung vorgenommen wird. Die ältere aktive Triebrichtung bleibt in gewissem Ausmaße neben der jüngeren passiven bestehen, auch wenn der Prozeß der Triebumwandlung sehr ausgiebig ausgefallen ist. Die einzig richtige Aussage über den Schautrieb müßte lauten, daß alle Entwicklungsstufen des Triebes, die autoerotische Vorstufe wie die aktive und passive Endgestaltung nebeneinander bestehen bleiben, und diese Behauptung wird evident, wenn man anstatt der Triebhandlungen den Mechanismus der Befriedigung zur Grundlage seines Urteiles nimmt. Vielleicht ist übrigens noch eine andere Auffassungs- und Darlegungsweise gerechtfertigt. Man kann sich jedes Triebleben in einzelne zeitlich geschiedene und innerhalb der (beliebigen) Zeiteinheit gleichartige Schübe zerlegen, die sich etwa zueinander verhalten wie sukzessive Lavaeruptionen. Dann kann man sich etwa vorstellen, die erste und ursprünglichste Trieberuption setze sich ungeändert fort und erfahre überhaupt keine Entwicklung. Ein nächster Schub unterliege von Anfang an einer Veränderung, etwa der Wendung zur Passivität, und addiere sich nun mit diesem neuen Charakter zum früheren hinzu usw. Überblickt man dann die Triebregung von ihrem Anfang an bis zu einem gewissen Haltepunkt, so muß die beschriebene Sukzession der Schübe das Bild einer bestimmten Entwicklung des Triebes ergeben.
@@ -525,22 +543,10 @@ Für beide hier betrachteten Triebbeispiele gilt die Bemerkung, daß die Triebve
 
 <!-- gw-pages: 223,224 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 46 -->
+<!-- gw-order: 47 -->
 <!-- gw-type: body -->
 
 Die Tatsache, daß zu jener späteren Zeit der Entwicklung neben einer Triebregung ihr (passiver) Gegensatz zu beobachten ist, verdient die Hervorhebung durch den trefflichen, von Bleuler eingeführten Namen: Ambivalenz.
-
-<!-- id: freud-10-11-0080 -->
-
-<a id="freud-10-11-0080"></a>
-
-<!-- gw-pages: 223 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 47 -->
-<!-- gw-note-anchor: freud-10-11-0039 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-11-0039) Siehe Anmerkung auf Seite 221
 
 <!-- id: freud-10-11-0042 -->
 
@@ -573,7 +579,21 @@ Wir haben uns daran gewöhnt, die frühe Entwicklungsphase des Ichs, während we
 <!-- gw-order: 50 -->
 <!-- gw-type: body -->
 
-Wir besinnen uns hier, daß wir bisher nur die zwei Triebgegensatzpaare: Sadismus—Masochismus und Schaulust—Zeigelust in Erörterung gezogen haben. Es sind dies die bestbekannten ambivalent auftretenden Sexualtriebe. Die anderen Komponenten der späteren Sexualfunktion sind der Analyse noch nicht genug zugänglich geworden, um sie in ähnlicher Weise diskutieren zu können. Wir können von ihnen allgemein aussagen, daß sie sich autoerotisch betätigen, d. h., ihr Objekt verschwindet gegen das Organ, das ihre Quelle ist, und fällt in der Regel mit diesem zusammen. Das Objekt des Schautriebes, obwohl auch zuerst ein Teil des eigenen Körpers, ist doch nicht das Auge selbst, und beim Sadismus weist die Organquelle, wahrscheinlich die aktionsfähige Muskulatur, direkt auf ein anderes Objekt, sei es auch am eigenen Körper hin. Bei den autoerotischen Trieben ist die Rolle der Organquelle so ausschlaggebend, daß nach einer ansprechenden Vermutung von P. Federn und L. Jekels[¹](#freud-10-11-0081) Form und Funktion des Organs über die Aktivität und Passivität des Triebzieles entscheiden.
+Wir besinnen uns hier, daß wir bisher nur die zwei Triebgegensatzpaare: Sadismus—Masochismus und Schaulust—Zeigelust in Erörterung gezogen haben. Es sind dies die bestbekannten ambivalent auftretenden Sexualtriebe. Die anderen Komponenten der späteren Sexualfunktion sind der Analyse noch nicht genug zugänglich geworden, um sie in ähnlicher Weise diskutieren zu können. Wir können von ihnen allgemein aussagen, daß sie sich autoerotisch betätigen, d. h., ihr Objekt verschwindet gegen das Organ, das ihre Quelle ist, und fällt in der Regel mit diesem zusammen. Das Objekt des Schautriebes, obwohl auch zuerst ein Teil des eigenen Körpers, ist doch nicht das Auge selbst, und beim Sadismus weist die Organquelle, wahrscheinlich die aktionsfähige Muskulatur, direkt auf ein anderes Objekt, sei es auch am eigenen Körper hin. Bei den autoerotischen Trieben ist die Rolle der Organquelle so ausschlaggebend, daß nach einer ansprechenden Vermutung von P. Federn und L. Jekels[⁴](#freud-10-11-0081) Form und Funktion des Organs über die Aktivität und Passivität des Triebzieles entscheiden.
+
+<!-- id: freud-10-11-0081 -->
+
+<a id="freud-10-11-0081"></a>
+
+<!-- gw-pages: 225 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 51 -->
+<!-- gw-note-anchor: freud-10-11-0044 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [4)](#freud-10-11-0044) Intern. Zeitschrift für Psychoanalyse, I, 1913.
 
 <!-- id: freud-10-11-0045 -->
 
@@ -581,7 +601,7 @@ Wir besinnen uns hier, daß wir bisher nur die zwei Triebgegensatzpaare: Sadismu
 
 <!-- gw-pages: 225 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 51 -->
+<!-- gw-order: 52 -->
 <!-- gw-type: body -->
 
 Die Verwandlung eines Triebes in sein (materielles) Gegenteil wird nur in einem Falle beobachtet, bei der Umsetzung von Liebe in Haß. Da diese beiden besonders häufig gleichzeitig auf dasselbe Objekt gerichtet vorkommen, ergibt diese Koexistenz auch das bedeutsamste Beispiel einer Gefühlsambivalenz.
@@ -592,22 +612,10 @@ Die Verwandlung eines Triebes in sein (materielles) Gegenteil wird nur in einem 
 
 <!-- gw-pages: 225,226 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 52 -->
+<!-- gw-order: 53 -->
 <!-- gw-type: body -->
 
 Der Fall von Liebe und Haß erwirbt ein besonderes Interesse durch den Umstand, daß er der Einreihung in unsere Darstellung der Triebe widerstrebt. Man kann an der innigsten Beziehung zwischen diesen beiden Gefühlsgegensätzen und dem Sexualleben nicht zweifeln, muß sich aber natürlich dagegen sträuben, das Lieben etwa als einen besonderen Partialtrieb der Sexualität wie die anderen aufzufassen. Man möchte eher das Lieben als den Ausdruck der ganzen Sexualstrebung ansehen, “kommt aber auch damit nicht zurecht und weiß nicht, wie man ein materielles Gegenteil dieser Strebung verstehen soll.
-
-<!-- id: freud-10-11-0081 -->
-
-<a id="freud-10-11-0081"></a>
-
-<!-- gw-pages: 225 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 53 -->
-<!-- gw-note-anchor: freud-10-11-0044 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-11-0044) Intern. Zeitschrift für Psychoanalyse, I, 1912.
 
 <!-- id: freud-10-11-0047 -->
 
@@ -684,7 +692,7 @@ Der Gegensatz von Ich—Nicht-Ich (Außen), (Subjekt— Objekt), wird dem Einzel
 <!-- gw-order: 60 -->
 <!-- gw-type: body -->
 
-Die drei seelischen Polaritäten gehen die bedeutsamsten Verknüpfungen miteinander ein. Es gibt eine psychische Ursituation, in welcher zwei derselben zusammentreffen. Das Ich findet sich ursprünglich, zu allem Anfang des Seelenlebens, triebbesetzt und zum Teil fähig, seine Triebe an sich selbst zu befriedigen. Wir heißen diesen Zustand den des Narzißmus, die Befriedigungsmöglichkeit die autoerotische[¹](#freud-10-11-0082) Die Außenwelt ist derzeit nicht mit Interesse (allgemein gesprochen) besetzt und für die Befriedigung gleichgültig. Es fällt also um diese Zeit das Ich-Subjekt mit dem Lustvollen, die Außenwelt mit dem Gleichgültigen (eventuell als Reizquelle Unlustvollen) zusammen. Definieren wir zunächst das Lieben als die Relation des Ichs zu seinen Lustquellen, so erläutert die Situation, in der es nur sich selbst liebt und gegen die Welt gleichgültig ist, die erste der Gegensatzbeziehungen, in denen wir das „Lieben“ gefunden haben.
+Die drei seelischen Polaritäten gehen die bedeutsamsten Verknüpfungen miteinander ein. Es gibt eine psychische Ursituation, in welcher zwei derselben zusammentreffen. Das Ich findet sich ursprünglich, zu allem Anfang des Seelenlebens, triebbesetzt und zum Teil fähig, seine Triebe an sich selbst zu befriedigen. Wir heißen diesen Zustand den des Narzißmus, die Befriedigungsmöglichkeit die autoerotische[⁵](#freud-10-11-0082) Die Außenwelt ist derzeit nicht mit Interesse (allgemein gesprochen) besetzt und für die Befriedigung gleichgültig. Es fällt also um diese Zeit das Ich-Subjekt mit dem Lustvollen, die Außenwelt mit dem Gleichgültigen (eventuell als Reizquelle Unlustvollen) zusammen. Definieren wir zunächst das Lieben als die Relation des Ichs zu seinen Lustquellen, so erläutert die Situation, in der es nur sich selbst liebt und gegen die Welt gleichgültig ist, die erste der Gegensatzbeziehungen, in denen wir das „Lieben“ gefunden haben.
 
 <!-- id: freud-10-11-0082 -->
 
@@ -694,9 +702,11 @@ Die drei seelischen Polaritäten gehen die bedeutsamsten Verknüpfungen miteinan
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
 <!-- gw-note-anchor: freud-10-11-0053 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-11-0053) Ein Anteil der Sexualtriebe ist, wie wir wissen, dieser autoerotischen Befriedigung fähig, eignet sich also zum Träger der nachstehend geschilderten Entwicklung unter der Herrschaft des Lustprinzips. Die Sexualtriebe, welche von vornherein ein Objekt fordern, und die autoerotisch niemals zu befriedigenden Bedürfnisse der Ichtriebe stören natürlich diesen Zustand und bereiten die Fortschritte vor. Ja, der narzißtische Urzustand könnte nicht jene Entwicklung nehmen, wenn nicht jedes Einzelwesen eine Periode von Hilflosigkeit und Pflege durchmachte, während dessen seine drängenden Bedürfnisse durch Dazutun von Außen befriedigt und somit von der Entwicklung abgehalten würden.
+> [5)](#freud-10-11-0053) Ein Anteil der Sexualtriebe ist, wie wir wissen, dieser autoerotischen Befriedigung fähig, eignet sich also zum Träger der nachstehend geschilderten Entwicklung unter der Herrschaft des Lustprinzips. Die Sexualtriebe, welche von vornherein ein Objekt fordern, und die autoerotisch niemals zu befriedigenden Bedürfnisse der Ichtriebe stören natürlich diesen Zustand und bereiten die Fortschritte vor. Ja, der narzißtische Urzustand könnte nicht jene Entwicklung nehmen, wenn nicht jedes Einzelwesen eine Periode von Hilflosigkeit und Pflege durchmachte, während dessen seine drängenden Bedürfnisse durch Dazutun von Außen befriedigt und somit von der Entwicklung abgehalten würden.
 
 <!-- id: freud-10-11-0054 -->
 

@@ -1,7 +1,6 @@
 # Zur Theorie des hysterischen Anfalles (Gemeinsam mit Josef Breuer)
 
 <a id="freud-17-02-title"></a>
-[↪](#freud-17-02-0001)
 
 Sigmund Freud
 
@@ -26,9 +25,6 @@ GW XVII, 7–13 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n24
 <!-- gw-type: note -->
 
 > Das Manuskript, ein Entwurf, der an Breuer gesendet wurde, in der Handschrift Freuds geschrieben, trägt das Datum: Wien, Ende November 1892. Einzelne Abschnitte sind in der vorläufigen Mitteilung „Über den psychischen Mechanismus hysterischer Phänomene“ (Neurologisches Zentralblatt, Jahrgang 1893; „Studien über Hysterie“ 1895) enthalten. Die Arbeit ist mit Zustimmung der Erben Breuers in der Internationalen Zeitschrift für Psychoanalyse und Imago, Band XXV, 1940, Heft 2, erschienen.
-
-<!-- gw-navigation -->
-[↩](#freud-17-02-title)
 
 <!-- id: freud-17-02-0002 -->
 

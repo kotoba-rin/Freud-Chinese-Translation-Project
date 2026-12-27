@@ -43,7 +43,22 @@
 <!-- gw-order: 3 -->
 <!-- gw-type: entry -->
 
-1904 Durchgesehener Abdruck aus der Monatsschrift für Psychiatrie und Neurologie, Bd. X, in Buchform. Verlag S. Karger, Berlin.<sup><a id="gw-bib-04-ref-1" href="#gw-bib-04-note-1">*</a></sup>
+1904 Durchgesehener Abdruck aus der Monatsschrift für Psychiatrie und Neurologie, Bd. X, in Buchform. Verlag S. Karger, Berlin.<sup><a id="gw-bib-04-ref-1" href="#gw-bib-04-note-1">1</a></sup>
+
+<!-- id: gw-bib-04-0025 -->
+
+<a id="gw-bib-04-0025"></a>
+
+<!-- gw-pages: 311 -->
+<!-- gw-scan: GW-04.pdf -->
+<!-- gw-status: read -->
+<!-- gw-order: 4 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: * / * -->
+<!-- gw-type: note -->
+<!-- gw-note-for: gw-bib-04-0003 -->
+
+> <a id="gw-bib-04-note-1" href="#gw-bib-04-ref-1">1)</a> Die ersten Abschnitte dieses Buches verarbeiten Aufsätze aus den Jahren 1898 u. 1899 (“Zum psychischen Mechanismus der Vergesslichkeit.” Monatsschrift für Neurologie u. Psychiatrie), die im ersten Band dieser Ausgabe abgedruckt sind.
 
 <!-- id: gw-bib-04-0004 -->
 
@@ -52,7 +67,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 4 -->
+<!-- gw-order: 5 -->
 <!-- gw-type: entry -->
 
 1907 2. vermehrte Auflage im gleichen Verlag.
@@ -64,7 +79,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 6 -->
 <!-- gw-type: entry -->
 
 1910 3. vermehrte Auflage im gleichen Verlag.
@@ -76,7 +91,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 7 -->
 <!-- gw-type: entry -->
 
 1912 4. vermehrte Auflage im gleichen Verlag.
@@ -88,7 +103,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 8 -->
 <!-- gw-type: entry -->
 
 1917 5. vermehrte Auflage im gleichen Verlag.
@@ -100,7 +115,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 8 -->
+<!-- gw-order: 9 -->
 <!-- gw-type: entry -->
 
 1919 6. vermehrte Auflage im gleichen Verlag.
@@ -112,7 +127,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 9 -->
+<!-- gw-order: 10 -->
 <!-- gw-type: entry -->
 
 1920 7. weiter vermehrte Auflage im Int. Psa. Verlag, Leipzig, Wien, Zürich.
@@ -124,7 +139,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 10 -->
+<!-- gw-order: 11 -->
 <!-- gw-type: entry -->
 
 1922 8. Auflage im gleichen Verlag.
@@ -136,7 +151,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 11 -->
+<!-- gw-order: 12 -->
 <!-- gw-type: entry -->
 
 1923 9. Auflage im gleichen Verlag.
@@ -148,7 +163,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 12 -->
+<!-- gw-order: 13 -->
 <!-- gw-type: entry -->
 
 1924 10. weiter vermehrte Auflage (18.–21. Tausend) und als Band IV der “Gesammelten Schriften” im gleichen Verlag.
@@ -160,7 +175,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 14 -->
 <!-- gw-type: language -->
 
 *In englischer Sprache:*
@@ -172,7 +187,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 14 -->
+<!-- gw-order: 15 -->
 <!-- gw-type: entry -->
 
 1914 1. Auflage. “Psychopathology of Everyday Life.” Übersetzt v. A. A. Brill. T. Fisher Unwin, London.
@@ -184,7 +199,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 15 -->
+<!-- gw-order: 16 -->
 <!-- gw-type: entry -->
 
 1935 16. Auflage im gleichen Verlag.
@@ -196,7 +211,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 16 -->
+<!-- gw-order: 17 -->
 <!-- gw-type: entry -->
 
 1938 u. 1939 1. und 2. Auflage. Pelican Books, London.
@@ -208,7 +223,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 17 -->
+<!-- gw-order: 18 -->
 <!-- gw-type: entry -->
 
 1938 “The Basic Writings of Freud.” The Modern Library, Random House Inc., New York.
@@ -220,7 +235,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 18 -->
+<!-- gw-order: 19 -->
 <!-- gw-type: language -->
 
 *In französischer Sprache:*
@@ -232,7 +247,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 19 -->
+<!-- gw-order: 20 -->
 <!-- gw-type: entry -->
 
 1922 “La Psychopathologie de la Vie Quotidienne.” Übersetzt v. Dr. S. Jankélévitch. Payot & Cie., Paris.
@@ -244,7 +259,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 20 -->
+<!-- gw-order: 21 -->
 <!-- gw-type: language -->
 
 *In czechischer Sprache:*
@@ -256,7 +271,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 21 -->
+<!-- gw-order: 22 -->
 <!-- gw-type: entry -->
 
 1938 “Psychotologie vsedniho života.” Übersetzt v. O. Friedmann. Julius Albert Verlag, Prag.
@@ -268,7 +283,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 22 -->
+<!-- gw-order: 23 -->
 <!-- gw-type: language -->
 
 *In holländischer Sprache:*
@@ -280,7 +295,7 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 23 -->
+<!-- gw-order: 24 -->
 <!-- gw-type: entry -->
 
 1916 1. Auflage. “De invloed van ons onbewuste in ons dagelijksch leven.” Übersetzt v. A. Stärcke. Maatschappij voor Goede en Goedkoope Lectuur, Amsterdam.
@@ -292,23 +307,10 @@
 <!-- gw-pages: 311 -->
 <!-- gw-scan: GW-04.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 24 -->
+<!-- gw-order: 25 -->
 <!-- gw-type: entry -->
 
 1931 3. Auflage. De Wereldbibliotek.
-
-<!-- id: gw-bib-04-0025 -->
-
-<a id="gw-bib-04-0025"></a>
-
-<!-- gw-pages: 311 -->
-<!-- gw-scan: GW-04.pdf -->
-<!-- gw-status: read -->
-<!-- gw-order: 25 -->
-<!-- gw-type: note -->
-<!-- gw-note-for: gw-bib-04-0003 -->
-
-<a id="gw-bib-04-note-1" href="#gw-bib-04-ref-1">*</a> Die ersten Abschnitte dieses Buches verarbeiten Aufsätze aus den Jahren 1898 u. 1899 (“Zum psychischen Mechanismus der Vergesslichkeit.” Monatsschrift für Neurologie u. Psychiatrie), die im ersten Band dieser Ausgabe abgedruckt sind.
 
 **GW IV, 312**
 

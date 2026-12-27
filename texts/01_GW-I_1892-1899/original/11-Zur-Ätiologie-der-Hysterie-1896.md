@@ -133,28 +133,30 @@ Fügen Sie hinzu, meine Herren, daß diese erste Enttäuschung beim Verfolg der 
 
 Vielleicht aber bedarf es nur eines neuen Einfalles, um uns aus der Klemme zu helfen und zu wertvollen Resultaten zu führen! Der Einfall ist folgender: Wir wissen ja durch Breuer, daß die hysterischen Symptome zu lösen sind, wenn wir von ihnen aus den Weg zur Erinnerung eines traumatischen Erlebnisses finden können. Wenn nun die aufgefundene Erinnerung unseren Erwartungen nicht entspricht, vielleicht ist derselbe Weg ein Stück weiter zu verfolgen, vielleicht verbirgt sich hinter der ersten traumatischen Szene die Erinnerung an eine zweite, die unseren Ansprüchen besser genügt, und deren Reproduktion mehr therapeutische Wirkung entfaltet, so daß die erstgefundene Szene nur die Bedeutung eines Bindegliedes in der Assoziationsverkettung hat? Und vielleicht wiederholt sich dieses Verhältnis, die Einschiebung unwirksamer Szenen als notwendiger Übergänge bei der Reproduktion mehrmals, bis man vom hysterischen Symptom aus endlich zur eigentlich traumatisch wirksamen, in jeder Hinsicht, therapeutisch wie analytisch, befriedigenden Szene gelangt? Nun, meine Herren, diese Vermutung ist richtig. Wo die erstaufgefundene Szene unbefriedigend ist, sagen wir dem Kranken, dieses Erlebnis erkläre nichts, es müsse sich aber hinter ihm ein bedeutsameres, früheres Erlebnis verbergen, und lenken seine Aufmerksamkeit nach derselben Technik auf den Assoziationsfaden, welcher beide Erinnerungen, die aufgefundene und die aufzufindende verknüpft.[¹](#freud-01-11-0060) Die Fortsetzung der Analyse führt dann jedesmal zur Reproduktion neuer Szenen von den erwarteten Charakteren. Wenn ich z. B. den vorhin ausgewählten Fall von hysterischem Erbrechen wieder aufnehme, den die Analyse zunächst auf einen Schreck bei einem Eisenbahnunfall zurückgeführt hat, welcher der determinierenden Eignung entbehrt, so erfahre ich aus weitergehender Analyse, daß dieser Unfall die Erinnerung an einen andern, früher vorgekommenen, geweckt hat, den der Kranke zwar nicht selbst erlebte, der ihm aber Gelegenheit zu dem Grauen und Ekel erregenden Anblick eines Leichnams bot. Es ist, als ob das Zusammenwirken beider Szenen die Erfüllung unserer Postulate ermöglichte, indem das eine Erlebnis durch den Schreck die traumatische Kraft, das andere durch seinen Inhalt die determinierende Wirkung beistellt. Der andere Fall, daß das Erbrechen auf den Genuß eines Apfels zurückgeführt wird, an dem sich eine faule Stelle befindet, wird durch die Analyse etwa in folgender Weise ergänzt: Der faulende Apfel erinnert an ein früheres Erlebnis, an das Sammeln abgefallener Äpfel in einem Garten, wobei der Kranke zufällig auf einen ekelhaften Tierkadaver stieß.
 
-<!-- id: freud-01-11-0012 -->
-
-<a id="freud-01-11-0012"></a>
-
-<!-- gw-pages: 431,432 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 12 -->
-<!-- gw-type: body -->
-
-Ich will auf diese Beispiele nicht mehr zurückkommen, denn ich muß das Geständnis ablegen, daß sie keinem Falle meiner Erfahrung entstammen, daß sie von mir erfunden sind; höchstwahrscheinlich sind sie auch schlecht erfunden; derartige Auflösungen hysterischer Symptome halte ich selbst für unmöglich. Aber der Zwang, Beispiele zu fingieren, erwächst mir aus mehreren Momenten, von denen ich eines unmittelbar. anführen kann. Die wirklichen Beispiele sind alle unvergleichlich komplizierter; eine einzige ausführliche Mitteilung würde diese Vortragsstunde ausfüllen. Die Assoziationskette besteht immer aus mehr als zwei Gliedern, die traumatischen Szenen bilden nicht etwa einfache, perlschnurartige Reihen, sondern verzweigte, stammbaumartige Zusammenhänge, indem bei einem neuen Erlebnis zwei und mehr frühere als Erinnerungen zur Wirkung kommen; kurz, die Auflösung eines einzelnen Symptoms mitteilen, fällt eigentlich zusammen mit der Aufgabe, eine Krankengeschichte vollständig darzustellen.
-
 <!-- id: freud-01-11-0060 -->
 
 <a id="freud-01-11-0060"></a>
 
 <!-- gw-pages: 431 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 12 -->
 <!-- gw-note-anchor: freud-01-11-0011 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-01-11-0011) Es bleibt dabei absichtlich außer Erörterung, von welchem Rang die Assoziation der beiden Erinnerungen ist (ob durch Gleichzeitigkeit, kausaler Art, nach inhaltlicher Ähnlichkeit usw.) und auf welche psychologische Charakteristik die einzelnen „Erinnerungen“ (bewußte oder unbewußte) Anspruch haben.
+
+<!-- id: freud-01-11-0012 -->
+
+<a id="freud-01-11-0012"></a>
+
+<!-- gw-pages: 431,432 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 13 -->
+<!-- gw-type: body -->
+
+Ich will auf diese Beispiele nicht mehr zurückkommen, denn ich muß das Geständnis ablegen, daß sie keinem Falle meiner Erfahrung entstammen, daß sie von mir erfunden sind; höchstwahrscheinlich sind sie auch schlecht erfunden; derartige Auflösungen hysterischer Symptome halte ich selbst für unmöglich. Aber der Zwang, Beispiele zu fingieren, erwächst mir aus mehreren Momenten, von denen ich eines unmittelbar. anführen kann. Die wirklichen Beispiele sind alle unvergleichlich komplizierter; eine einzige ausführliche Mitteilung würde diese Vortragsstunde ausfüllen. Die Assoziationskette besteht immer aus mehr als zwei Gliedern, die traumatischen Szenen bilden nicht etwa einfache, perlschnurartige Reihen, sondern verzweigte, stammbaumartige Zusammenhänge, indem bei einem neuen Erlebnis zwei und mehr frühere als Erinnerungen zur Wirkung kommen; kurz, die Auflösung eines einzelnen Symptoms mitteilen, fällt eigentlich zusammen mit der Aufgabe, eine Krankengeschichte vollständig darzustellen.
 
 <!-- id: freud-01-11-0013 -->
 
@@ -286,18 +288,7 @@ Sie erraten es wohl, meine Herren, daß ich jenen letzten Gedankengang nicht so 
 <!-- gw-order: 25 -->
 <!-- gw-type: body -->
 
-Ich stelle also die Behauptung auf, zugrunde jedes Falles von Hysterie befinden sich — durch die analytische Arbeit reproduzierbar, trotz des Dezennien umfassenden Zeitintervalles — ein oder mehrere Erlebnisse von vorzeitiger sexueller Erfahrung, die der frühesten Jugend angehören.[¹](#freud-01-11-0061) Ich halte dies für eine wichtige Enthüllung, für die Auffindung eines caput Nili der Neuropathologie, aber ich weiß kaum, wo anzuknüpfen, um die Erörterung dieser Verhältnisse fortzuführen. Soll ich mein aus den Analysen gewonnenes tatsächliches Material vor Ihnen ausbreiten, oder soll ich nicht lieber vorerst der Masse von Einwänden und Zweifeln zu begegnen suchen, die jetzt von Ihrer Aufmerksamkeit Besitz ergriffen haben, wie ich wohl mit Recht vermuten darf? Ich wähle das letztere; vielleicht können wir dann um so ruhiger beim Tatsächlichen verweilen:
-
-<!-- id: freud-01-11-0025 -->
-
-<a id="freud-01-11-0025"></a>
-
-<!-- gw-pages: 439 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 26 -->
-<!-- gw-type: body -->
-
-a) Wer der psychologischen Auffassung der Hysterie überhaupt feindlich entgegensteht, die Hoffnung nicht aufgeben möchte, daß es einst gelingen wird, ihre Symptome auf „feinere anatomische Veränderungen“ zurückzuführen, und die Einsicht abgewiesen hat, daß die materiellen Grundlagen der hysterischen Veränderungen nicht anders als gleichartig sein können mit jenen unserer normalen Seelenvorgänge, der wird selbstverständlich für die Ergebnisse unserer Analysen kein Vertrauen übrig haben; die prinzipielle Verschiedenheit seiner Voraussetzungen von den unserigen entbindet uns aber auch der Verpflichtung, ihn in einer Einzelfrage zu überzeugen.
+Ich stelle also die Behauptung auf, zugrunde jedes Falles von Hysterie befinden sich — durch die analytische Arbeit reproduzierbar, trotz des Dezennien umfassenden Zeitintervalles — ein oder mehrere Erlebnisse von vorzeitiger sexueller Erfahrung, die der frühesten Jugend angehören.[²](#freud-01-11-0061) Ich halte dies für eine wichtige Enthüllung, für die Auffindung eines caput Nili der Neuropathologie, aber ich weiß kaum, wo anzuknüpfen, um die Erörterung dieser Verhältnisse fortzuführen. Soll ich mein aus den Analysen gewonnenes tatsächliches Material vor Ihnen ausbreiten, oder soll ich nicht lieber vorerst der Masse von Einwänden und Zweifeln zu begegnen suchen, die jetzt von Ihrer Aufmerksamkeit Besitz ergriffen haben, wie ich wohl mit Recht vermuten darf? Ich wähle das letztere; vielleicht können wir dann um so ruhiger beim Tatsächlichen verweilen:
 
 <!-- id: freud-01-11-0061 -->
 
@@ -305,11 +296,24 @@ a) Wer der psychologischen Auffassung der Hysterie überhaupt feindlich entgegen
 
 <!-- gw-pages: 439 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 27 -->
+<!-- gw-order: 26 -->
 <!-- gw-note-anchor: freud-01-11-0024 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-01-11-0024) &#91;Zusatz 1924:&#93; Siehe die Bemerkung auf S. 440.
+> [2)](#freud-01-11-0024) &#91;Zusatz 1924:&#93; Siehe die Bemerkung auf S. 440.
+
+<!-- id: freud-01-11-0025 -->
+
+<a id="freud-01-11-0025"></a>
+
+<!-- gw-pages: 439 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 27 -->
+<!-- gw-type: body -->
+
+a) Wer der psychologischen Auffassung der Hysterie überhaupt feindlich entgegensteht, die Hoffnung nicht aufgeben möchte, daß es einst gelingen wird, ihre Symptome auf „feinere anatomische Veränderungen“ zurückzuführen, und die Einsicht abgewiesen hat, daß die materiellen Grundlagen der hysterischen Veränderungen nicht anders als gleichartig sein können mit jenen unserer normalen Seelenvorgänge, der wird selbstverständlich für die Ergebnisse unserer Analysen kein Vertrauen übrig haben; die prinzipielle Verschiedenheit seiner Voraussetzungen von den unserigen entbindet uns aber auch der Verpflichtung, ihn in einer Einzelfrage zu überzeugen.
 
 <!-- id: freud-01-11-0026 -->
 
@@ -320,7 +324,7 @@ a) Wer der psychologischen Auffassung der Hysterie überhaupt feindlich entgegen
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
-Aber auch ein anderer, der sich minder abweisend gegen die psychologischen Theorien der Hysterie verhält, wird angesichts unserer analytischen Ergebnisse die Frage aufzuwerfen versucht sein, welche Sicherheit die Anwendung der Psychoanalyse mit sich bringt, ob es denn nicht sehr wohl möglich sei, daß entweder der Arzt solche Szenen als angebliche Erinnerung dem gefälligen Kranken aufdrängt, oder daß der Kranke ihm absichtliche Erfindungen und freie Phantasien vorträgt, die jener für echt annimmt. Nun, ich habe darauf zu erwidern, die allgemeinen Bedenken gegen die Verläßlichkeit der psychoanalytischen Methode können erst gewürdigt und beseitigt werden, wenn eine vollständige Darstellung ihrer Technik und ihrer Resultate vorliegen wird; die Bedenken gegen die Echtheit der infantilen Sexualszenen aber kann man bereits heute durch mehr als ein Argument entkräften. Zunächst ist das Benehmen der Kranken, während sie diese infantilen Erlebnisse reproduzieren, nach allen Richtungen hin unvereinbar mit der Annahme, die Szenen seien etwas anderes als peinlich empfundene und höchst ungern erinnerte Realität. Die Kranken wissen vor Anwendung der Analyse nichts von diesen Szenen, sie pflegen sich zu empören, wenn man ihnen etwa das Auftauchen derselben ankündigt; sie können nur durch den stärksten Zwang der Behandlung bewogen werden, sich in deren Reproduktion einzulassen, sie leiden unter den heftigsten Sensationen, deren sie sich schämen und die sie zu verbergen trachten, während sie sich diese infantilen Erlebnisse ins Bewußtsein rufen, und noch, nachdem sie dieselben in so überzeugender Weise wieder durchgemacht haben, versuchen sie es, ihnen den Glauben zu versagen, indem sie betonen, daß sich hiefür nicht wie bei anderem Vergessenen ein Erinnerungsgefühl eingestellt hat.[¹](#freud-01-11-0062)
+Aber auch ein anderer, der sich minder abweisend gegen die psychologischen Theorien der Hysterie verhält, wird angesichts unserer analytischen Ergebnisse die Frage aufzuwerfen versucht sein, welche Sicherheit die Anwendung der Psychoanalyse mit sich bringt, ob es denn nicht sehr wohl möglich sei, daß entweder der Arzt solche Szenen als angebliche Erinnerung dem gefälligen Kranken aufdrängt, oder daß der Kranke ihm absichtliche Erfindungen und freie Phantasien vorträgt, die jener für echt annimmt. Nun, ich habe darauf zu erwidern, die allgemeinen Bedenken gegen die Verläßlichkeit der psychoanalytischen Methode können erst gewürdigt und beseitigt werden, wenn eine vollständige Darstellung ihrer Technik und ihrer Resultate vorliegen wird; die Bedenken gegen die Echtheit der infantilen Sexualszenen aber kann man bereits heute durch mehr als ein Argument entkräften. Zunächst ist das Benehmen der Kranken, während sie diese infantilen Erlebnisse reproduzieren, nach allen Richtungen hin unvereinbar mit der Annahme, die Szenen seien etwas anderes als peinlich empfundene und höchst ungern erinnerte Realität. Die Kranken wissen vor Anwendung der Analyse nichts von diesen Szenen, sie pflegen sich zu empören, wenn man ihnen etwa das Auftauchen derselben ankündigt; sie können nur durch den stärksten Zwang der Behandlung bewogen werden, sich in deren Reproduktion einzulassen, sie leiden unter den heftigsten Sensationen, deren sie sich schämen und die sie zu verbergen trachten, während sie sich diese infantilen Erlebnisse ins Bewußtsein rufen, und noch, nachdem sie dieselben in so überzeugender Weise wieder durchgemacht haben, versuchen sie es, ihnen den Glauben zu versagen, indem sie betonen, daß sich hiefür nicht wie bei anderem Vergessenen ein Erinnerungsgefühl eingestellt hat.[³](#freud-01-11-0062)
 
 <!-- id: freud-01-11-0062 -->
 
@@ -330,9 +334,11 @@ Aber auch ein anderer, der sich minder abweisend gegen die psychologischen Theor
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
 <!-- gw-note-anchor: freud-01-11-0026 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-01-11-0026) &#91;Zusatz 1924:&#93; All dies ist richtig, aber es ist zu bedenken, daß ich mich damals von der Überschätzung der Realität und der Geringschätzung der Phantasie noch nicht frei gemacht hatte.
+> [3)](#freud-01-11-0026) &#91;Zusatz 1924:&#93; All dies ist richtig, aber es ist zu bedenken, daß ich mich damals von der Überschätzung der Realität und der Geringschätzung der Phantasie noch nicht frei gemacht hatte.
 
 <!-- id: freud-01-11-0027 -->
 

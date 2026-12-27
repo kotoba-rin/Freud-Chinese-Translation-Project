@@ -25,13 +25,27 @@ GW I, 343–353 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n356
 
 Je commencerai par contester deux assertions, qui se trouvent souvent répétées sur le compte des syndromes: „obsessions et phobies“. Il faut dire: 1° qu’ils ne se rattachent pas à la neurasthénie propre, puisque les malades atteints de ces symptômes sont aussi souvent des neurasthéniques que non; 2° qu’il n’est pas justifié de les faire dépendre de la dégénération mentale, parce qu’ils se trouvent chez des personnes pas plus dégénérées que la plupart des névrosiques en général, parce qu’ils s’amendent quelquefois et qu’on parvient même quelquefois à les guérir.[¹](#freud-01-07-0004)
 
+<!-- id: freud-01-07-0004 -->
+
+<a id="freud-01-07-0004"></a>
+
+<!-- gw-pages: 345 -->
+<!-- gw-status: read -->
+<!-- gw-order: 2 -->
+<!-- gw-note-anchor: freud-01-07-0001 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-01-07-0001) Je suis très content de trouver que les auteurs les plus récents sur notre sujet expriment des opinions voisines de la mienne. Voir: Gélineau, Des peurs maladives ou phobies, 1894, et Hack Tuke, On imperative ideas, Brain, 1894.
+
 <!-- id: freud-01-07-0002 -->
 
 <a id="freud-01-07-0002"></a>
 
 <!-- gw-pages: 345 -->
 <!-- gw-status: read -->
-<!-- gw-order: 2 -->
+<!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
 Les obsessions et les phobies sont des névroses à part, d’un mécanisme spécial et d’une étiologie que j’ai réussi à mettre en lumière dans un certain nombre de cas, et qui, je l’espère, se montreront de même dans bon nombre de cas nouveaux.
@@ -42,22 +56,10 @@ Les obsessions et les phobies sont des névroses à part, d’un mécanisme spé
 
 <!-- gw-pages: 345,346 -->
 <!-- gw-status: read -->
-<!-- gw-order: 3 -->
+<!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
 Quant à la division du sujet je propose d’abord d’écarter une classe d’obsessions intenses, qui ne sont autre chose que des souvenirs, des images non altérées d’événements importants. Je citerai, par exemple, l’obsession de Pascal qui croyait toujours voir un abîme à son côté gauche, „depuis qu’il avait manqué d’être précipité dans la Seine avec son carrosse“. Ces obsessions et phobies, qu’on pourrait nommer traumatiques, se rattachent aux symptômes de l’hystérie.
-
-<!-- id: freud-01-07-0004 -->
-
-<a id="freud-01-07-0004"></a>
-
-<!-- gw-pages: 345 -->
-<!-- gw-status: read -->
-<!-- gw-order: 4 -->
-<!-- gw-note-anchor: freud-01-07-0001 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-01-07-0001) Je suis très content de trouver que les auteurs les plus récents sur notre sujet expriment des opinions voisines de la mienne. Voir: Gélineau, Des peurs maladives ou phobies, 1894, et Hack Tuke, On imperative ideas, Brain, 1894.
 
 <!-- id: freud-01-07-0005 -->
 
@@ -354,7 +356,39 @@ Obs. X. — Folie du doute, crainte des papiers. — Une jeune femme, qui avait 
 <!-- gw-order: 31 -->
 <!-- gw-type: body -->
 
-A force de se répéter sans cesse le nom de son bien-aimé, elle fut saisie par la peur que ce nom se serait glissé sous sa plume, qu’elle l’aurait tracé sur quelque bout de papier dans une minute pensive.[¹](#freud-01-07-0039)
+A force de se répéter sans cesse le nom de son bien-aimé, elle fut saisie par la peur que ce nom se serait glissé sous sa plume, qu’elle l’aurait tracé sur quelque bout de papier dans une minute pensive.[²](#freud-01-07-0039)
+
+<!-- id: freud-01-07-0039 -->
+
+<a id="freud-01-07-0039"></a>
+
+<!-- gw-pages: 350 -->
+<!-- gw-status: read -->
+<!-- gw-order: 32 -->
+<!-- gw-note-anchor: freud-01-07-0031 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-01-07-0031) Voir aussi la chanson populaire allemande:
+>
+> <!-- id: freud-01-07-0040 -->
+> <!-- gw-pages: 350 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 33 -->
+> <!-- gw-note-anchor: freud-01-07-0031 -->
+> <!-- gw-note-head: freud-01-07-0039 -->
+> <!-- gw-type: note -->
+> <a id="freud-01-07-0040"></a>Auf jedes weiße Blatt Papier möcht ich es schreiben:
+>
+> <!-- id: freud-01-07-0041 -->
+> <!-- gw-pages: 350 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 34 -->
+> <!-- gw-note-anchor: freud-01-07-0031 -->
+> <!-- gw-note-head: freud-01-07-0039 -->
+> <!-- gw-type: note -->
+> <a id="freud-01-07-0041"></a>Dein ist mein Herz und soll es ewig, ewig bleiben.
 
 <!-- id: freud-01-07-0032 -->
 
@@ -362,7 +396,7 @@ A force de se répéter sans cesse le nom de son bien-aimé, elle fut saisie par
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
-<!-- gw-order: 32 -->
+<!-- gw-order: 35 -->
 <!-- gw-type: body -->
 
 Obs. XI. — Mysophobie. — Une femme qui se lavait les mains cent fois par jour et ne touchait les loquets des portes que du coude.
@@ -373,7 +407,7 @@ Obs. XI. — Mysophobie. — Une femme qui se lavait les mains cent fois par jou
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
-<!-- gw-order: 33 -->
+<!-- gw-order: 36 -->
 <!-- gw-type: body -->
 
 Redressement. — C’était le cas de Lady Macbeth. Les lavages étaient symboliques et destinés à substituer la pureté physique à la pureté morale qu’elle regrettait avoir perdue. Elle se tourmentait de remords pour une infidélité conjugale dont elle avait décidé de chasser le souvenir. Elle se lavait aussi les parties génitales.
@@ -384,7 +418,7 @@ Redressement. — C’était le cas de Lady Macbeth. Les lavages étaient symbol
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
-<!-- gw-order: 34 -->
+<!-- gw-order: 37 -->
 <!-- gw-type: body -->
 
 Quant à la théorie de cette substitution, je me contenterai de répondre à trois questions qui se posent ici:
@@ -395,7 +429,7 @@ Quant à la théorie de cette substitution, je me contenterai de répondre à tr
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
-<!-- gw-order: 35 -->
+<!-- gw-order: 38 -->
 <!-- gw-type: heading -->
 
 ## 1° Comment cette substitution peut-elle se faire?
@@ -406,7 +440,7 @@ Quant à la théorie de cette substitution, je me contenterai de répondre à tr
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
-<!-- gw-order: 36 -->
+<!-- gw-order: 39 -->
 <!-- gw-type: body -->
 
 Il semble qu’elle est l’expression d’une disposition psychique spéciale. Au moins rencontre-t-on dans les obsessions assez souvent l’hérédité similaire, comme dans l’hystérie. Ainsi le malade de l’obs. II me racontait que son père avait souffert de symptômes semblables. Il me fit connaître un jour un cousin germain avec obsessions et tic convulsif, et la fille de sa soeur âgée de 11 ans, qui montrait déjà des obsessions (probablement de remords).
@@ -417,7 +451,7 @@ Il semble qu’elle est l’expression d’une disposition psychique spéciale. 
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: read -->
-<!-- gw-order: 37 -->
+<!-- gw-order: 40 -->
 <!-- gw-type: heading -->
 
 ## 2° Quel est le motif de cette substitution?
@@ -428,57 +462,10 @@ Il semble qu’elle est l’expression d’une disposition psychique spéciale. 
 
 <!-- gw-pages: 350,351 -->
 <!-- gw-status: read -->
-<!-- gw-order: 38 -->
+<!-- gw-order: 41 -->
 <!-- gw-type: body -->
 
 Je crois qu’on peut l’envisager comme un acte de défense (Abwehr) du moi contre l’idée inconciliable. Parmi mes malades il y en a qui se rappellent l’effort de la volonté pour chasser l’idée ou le souvenir pénible du rayon de la conscience (V. les obs. III, IV, XI). En d’autres cas cette expulsion de l’idée inconciliable s’est produite d’une manière inconsciente qui n’a pas laissé trace dans la mémoire des malades.
-
-<!-- id: freud-01-07-0039 -->
-
-<a id="freud-01-07-0039"></a>
-
-<!-- gw-pages: 350 -->
-<!-- gw-status: read -->
-<!-- gw-order: 39 -->
-<!-- gw-note-anchor: freud-01-07-0031 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-01-07-0031) Voir aussi la chanson populaire allemande:
-
-<!-- gw-navigation -->
-[↪](#freud-01-07-0040) [↪](#freud-01-07-0041)
-
-<!-- id: freud-01-07-0040 -->
-
-<a id="freud-01-07-0040"></a>
-
-<!-- gw-pages: 350 -->
-<!-- gw-status: read -->
-<!-- gw-order: 40 -->
-<!-- gw-note-anchor: freud-01-07-0031 -->
-<!-- gw-note-head: freud-01-07-0039 -->
-<!-- gw-type: note -->
-
-> Auf jedes weiße Blatt Papier möcht ich es schreiben:
-
-<!-- gw-navigation -->
-[↩](#freud-01-07-0039)
-
-<!-- id: freud-01-07-0041 -->
-
-<a id="freud-01-07-0041"></a>
-
-<!-- gw-pages: 350 -->
-<!-- gw-status: read -->
-<!-- gw-order: 41 -->
-<!-- gw-note-anchor: freud-01-07-0031 -->
-<!-- gw-note-head: freud-01-07-0039 -->
-<!-- gw-type: note -->
-
-> Dein ist mein Herz und soll es ewig, ewig bleiben.
-
-<!-- gw-navigation -->
-[↩](#freud-01-07-0039)
 
 <!-- id: freud-01-07-0042 -->
 
@@ -500,7 +487,21 @@ Je crois qu’on peut l’envisager comme un acte de défense (Abwehr) du moi co
 <!-- gw-order: 43 -->
 <!-- gw-type: body -->
 
-On peut donner cette réponse en s’adressant à la théorie développée pour la genèse des symptômes hystériques par M. Breuer et moi.[¹](#freud-01-07-0048) Ici je veux seulement remarquer que, par le fait même de la substitution, la disparition de l’état émotif devient impossible.
+On peut donner cette réponse en s’adressant à la théorie développée pour la genèse des symptômes hystériques par M. Breuer et moi.[³](#freud-01-07-0048) Ici je veux seulement remarquer que, par le fait même de la substitution, la disparition de l’état émotif devient impossible.
+
+<!-- id: freud-01-07-0048 -->
+
+<a id="freud-01-07-0048"></a>
+
+<!-- gw-pages: 351 -->
+<!-- gw-status: read -->
+<!-- gw-order: 44 -->
+<!-- gw-note-anchor: freud-01-07-0043 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-01-07-0043) Neurologisches Zentralblatt, 1893, Nos. 1 und 2.
 
 <!-- id: freud-01-07-0044 -->
 
@@ -508,7 +509,7 @@ On peut donner cette réponse en s’adressant à la théorie développée pour 
 
 <!-- gw-pages: 351 -->
 <!-- gw-status: read -->
-<!-- gw-order: 44 -->
+<!-- gw-order: 45 -->
 <!-- gw-type: heading -->
 
 ## II
@@ -519,7 +520,7 @@ On peut donner cette réponse en s’adressant à la théorie développée pour 
 
 <!-- gw-pages: 351 -->
 <!-- gw-status: read -->
-<!-- gw-order: 45 -->
+<!-- gw-order: 46 -->
 <!-- gw-type: body -->
 
 A ces deux groupes d’obsessions vraies s’ajoute la classe des „phobies“, qu’il faut considérer maintenant. J’ai déjà mentionné la grande différence des obsessions et des phobies; que dans les dernières l’état émotif est toujours l’anxiété, la peur. Je pourrais ajouter que les obsessions sont multiples et plus spécialisées, les phobies plutôt monotones et typiques.
@@ -530,7 +531,7 @@ A ces deux groupes d’obsessions vraies s’ajoute la classe des „phobies“,
 
 <!-- gw-pages: 351 -->
 <!-- gw-status: read -->
-<!-- gw-order: 46 -->
+<!-- gw-order: 47 -->
 <!-- gw-type: body -->
 
 Mais ce n’est pas une différence capitale.
@@ -541,22 +542,10 @@ Mais ce n’est pas une différence capitale.
 
 <!-- gw-pages: 351 -->
 <!-- gw-status: read -->
-<!-- gw-order: 47 -->
+<!-- gw-order: 48 -->
 <!-- gw-type: body -->
 
 On peut discerner aussi parmi les phobies deux groupes, caractérisés par l’objet de la peur: 1° phobies communes: peur exagérée des choses que tout le monde abhorre ou craint un peu: la nuit, la solitude, la mort, les maladies, les dangers en général, les serpents, etc.: 2° phobies d’occasion, peur de conditions spéciales, qui n’inspirent pas de crainte à l’homme sain, par exemple l’agoraphobie et les autres phobies de la locomotion. Il est intéressant de noter que ces dernières phobies ne sont pas obsédantes comme les obsessions vraies et les phobies communes. L’état émotif ici ne paraît que dans ces conditions spéciales que le malade évite soigneusement.
-
-<!-- id: freud-01-07-0048 -->
-
-<a id="freud-01-07-0048"></a>
-
-<!-- gw-pages: 351 -->
-<!-- gw-status: read -->
-<!-- gw-order: 48 -->
-<!-- gw-note-anchor: freud-01-07-0043 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-01-07-0043) Neurologisches Zentralblatt, 1893, Nos. 1 und 2.
 
 <!-- id: freud-01-07-0049 -->
 

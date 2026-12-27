@@ -45,28 +45,30 @@ Die Einzelheiten dieser Fälle entziehen sich aus naheliegenden Gründen der Ver
 
 Die Auskunft, welche die Analyse über Sinn und Absicht des Fetisch gab, war in allen Fällen die nämliche. Sie ergab sich so ungezwungen und erschien mir so zwingend, daß ich bereit bin, dieselbe Lösung allgemein für alle Fälle von Fetischismus zu erwarten. Wenn ich nun mitteile, der Fetisch ist ein Penisersatz, so werde ich gewiß Enttäuschung hervorrufen. Ich beeile mich darum hinzuzufügen, nicht der Ersatz eines beliebigen, sondern eines bestimmten, ganz besonderen Penis, der in frühen Kinderjahren eine große Bedeutung hat, aber später verloren geht. Das heißt: er sollte normalerweise aufgegeben werden, aber gerade der Fetisch ist dazu bestimmt, ihn vor dem Untergang zu behüten. Um es klarer zu sagen, der Fetisch ist der Ersatz für den Phallus des Weibes (der Mutter), an den das Knäblein geglaubt hat und auf den es — wir wissen warum —- nicht verzichten will.[¹](#freud-14-09-0011)
 
-<!-- id: freud-14-09-0004 -->
-
-<a id="freud-14-09-0004"></a>
-
-<!-- gw-pages: 312,313,314 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 4 -->
-<!-- gw-type: body -->
-
-Der Hergang war also der, daß der Knabe sich geweigert hat, die Tatsache seiner Wahrnehmung, daß das Weib keinen Penis besitzt, zur Kenntnis zu nehmen. Nein, das kann nicht wahr sein, denn wenn das Weib kastriert ist, ist sein eigener Penisbesitz bedroht, und dagegen sträubt sich das Stück Narzißmus, mit dem die Natur vorsorglich gerade dieses Organ ausgestattet hat. Eine ähnliche Panik wird vielleicht der Erwachsene später erleben, wenn der Schrei ausgegeben wird, Thron und Altar sind in Gefahr, und sie wird zu ähnlich unlogischen Konsequenzen führen. Wenn ich nicht irre, würde Laforgue in diesem Falle sagen, der Knabe „skotomisiert“ die Wahrnehmung des Penismangels beim Weibe.[²](#freud-14-09-0012) Ein neuer Terminus ist dann berechtigt, wenn er einen neuen Tatbestand beschreibt oder heraushebt. Das liegt hier nicht vor; das älteste Stück unserer psychoanalytischen Terminologie, das Wort „Verdrängung“, bezieht sich bereits auf diesen pathologischen Vorgang. Will man in ihm das Schicksal der Vorstellung von dem des Affekts schärfer trennen, den Ausdruck „Verdrängung“ für den Affekt reservieren, so wäre für das Schicksal der Vorstellung „Verleugnung" die richtige deutsche Bezeichnung. „Skotomisation" scheint mir besonders ungeeignet, denn es weckt die Idee, als wäre die Wahrnehmung glatt weggewischt worden, so daß das Ergebnis dasselbe wäre, wie wenn ein Gesichtseindruck auf den blinden Fleck der Netzhaut fiele. Aber unsere Situation zeigt im Gegenteil, daß die Wahrnehmung geblieben ist und daß eine sehr energische Aktion unternommen wurde, ihre Verleugnung aufrecht zu halten. Es ist nicht richtig, daß das Kind sich nach seiner Beobachtung am Weibe den Glauben an den Phallus des Weibes unverändert gerettet hat. Es hat ihn bewahrt, aber auch aufgegeben; im Konflikt zwischen dem Gewicht der unerwünschten Wahrnehmung und der Stärke des Gegenwunsches ist es zu einem Kompromiß gekommen, wie es nur unter der Herrschaft der unbewußten Denkgesetze — der Primärvorgänge — möglich ist. Ja, das Weib hat im Psychischen dennoch einen Penis, aber dieser Penis ist nicht mehr dasselbe, das er früher war. Etwas anderes ist an seine Stelle getreten, ist sozusagen zu seinem Ersatz ernannt worden und ist nun der Erbe des Interesses, das sich dem früheren zugewendet hatte. Dies Interesse erfährt aber noch eine außerordentliche Steigerung, weil der Abscheu vor der Kastration sich in der Schaffung dieses Ersatzes ein Denkmal gesetzt hat. Als Stigma indelebile der stattgehabten Verdrängung bleibt auch die Entfremdung gegen das wirkliche weibliche Genitale, die man bei keinem Fetischisten vermißt. Man überblickt jetzt, was der Fetisch leistet und wodurch er gehalten wird. Er bleibt das Zeichen des Triumphes über die Kastrationsdrohung und der Schutz gegen sie, er erspart es dem Fetischisten auch, ein Homosexueller zu werden, indem er dem Weib jenen Charakter verleiht, durch den es als Sexualobjekt erträglich wird. Im späteren Leben glaubt der Fetischist noch einen anderen Vorteil seines Genitalersatzes zu genießen. Der Fetisch wird von anderen nicht in seiner Bedeutung erkannt, darum auch nicht verweigert, er ist leicht zugänglich, die an ihn gebundene sexuelle Befriedigung ist bequem zu haben. Um was andere Männer werben und sich mühen müssen, das macht dem Fetischisten keine Beschwerde.
-
 <!-- id: freud-14-09-0011 -->
 
 <a id="freud-14-09-0011"></a>
 
 <!-- gw-pages: 312 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-14-09-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-09-0003) Diese Deutung ist bereits 1910 in meiner Schrift „Eine Kindheitserinnerung des Leonardo da Vinci“ ohne Begründung mitgeteilt worden.
+
+<!-- id: freud-14-09-0004 -->
+
+<a id="freud-14-09-0004"></a>
+
+<!-- gw-pages: 312,313,314 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 5 -->
+<!-- gw-type: body -->
+
+Der Hergang war also der, daß der Knabe sich geweigert hat, die Tatsache seiner Wahrnehmung, daß das Weib keinen Penis besitzt, zur Kenntnis zu nehmen. Nein, das kann nicht wahr sein, denn wenn das Weib kastriert ist, ist sein eigener Penisbesitz bedroht, und dagegen sträubt sich das Stück Narzißmus, mit dem die Natur vorsorglich gerade dieses Organ ausgestattet hat. Eine ähnliche Panik wird vielleicht der Erwachsene später erleben, wenn der Schrei ausgegeben wird, Thron und Altar sind in Gefahr, und sie wird zu ähnlich unlogischen Konsequenzen führen. Wenn ich nicht irre, würde Laforgue in diesem Falle sagen, der Knabe „skotomisiert“ die Wahrnehmung des Penismangels beim Weibe.[²](#freud-14-09-0012) Ein neuer Terminus ist dann berechtigt, wenn er einen neuen Tatbestand beschreibt oder heraushebt. Das liegt hier nicht vor; das älteste Stück unserer psychoanalytischen Terminologie, das Wort „Verdrängung“, bezieht sich bereits auf diesen pathologischen Vorgang. Will man in ihm das Schicksal der Vorstellung von dem des Affekts schärfer trennen, den Ausdruck „Verdrängung“ für den Affekt reservieren, so wäre für das Schicksal der Vorstellung „Verleugnung" die richtige deutsche Bezeichnung. „Skotomisation" scheint mir besonders ungeeignet, denn es weckt die Idee, als wäre die Wahrnehmung glatt weggewischt worden, so daß das Ergebnis dasselbe wäre, wie wenn ein Gesichtseindruck auf den blinden Fleck der Netzhaut fiele. Aber unsere Situation zeigt im Gegenteil, daß die Wahrnehmung geblieben ist und daß eine sehr energische Aktion unternommen wurde, ihre Verleugnung aufrecht zu halten. Es ist nicht richtig, daß das Kind sich nach seiner Beobachtung am Weibe den Glauben an den Phallus des Weibes unverändert gerettet hat. Es hat ihn bewahrt, aber auch aufgegeben; im Konflikt zwischen dem Gewicht der unerwünschten Wahrnehmung und der Stärke des Gegenwunsches ist es zu einem Kompromiß gekommen, wie es nur unter der Herrschaft der unbewußten Denkgesetze — der Primärvorgänge — möglich ist. Ja, das Weib hat im Psychischen dennoch einen Penis, aber dieser Penis ist nicht mehr dasselbe, das er früher war. Etwas anderes ist an seine Stelle getreten, ist sozusagen zu seinem Ersatz ernannt worden und ist nun der Erbe des Interesses, das sich dem früheren zugewendet hatte. Dies Interesse erfährt aber noch eine außerordentliche Steigerung, weil der Abscheu vor der Kastration sich in der Schaffung dieses Ersatzes ein Denkmal gesetzt hat. Als Stigma indelebile der stattgehabten Verdrängung bleibt auch die Entfremdung gegen das wirkliche weibliche Genitale, die man bei keinem Fetischisten vermißt. Man überblickt jetzt, was der Fetisch leistet und wodurch er gehalten wird. Er bleibt das Zeichen des Triumphes über die Kastrationsdrohung und der Schutz gegen sie, er erspart es dem Fetischisten auch, ein Homosexueller zu werden, indem er dem Weib jenen Charakter verleiht, durch den es als Sexualobjekt erträglich wird. Im späteren Leben glaubt der Fetischist noch einen anderen Vorteil seines Genitalersatzes zu genießen. Der Fetisch wird von anderen nicht in seiner Bedeutung erkannt, darum auch nicht verweigert, er ist leicht zugänglich, die an ihn gebundene sexuelle Befriedigung ist bequem zu haben. Um was andere Männer werben und sich mühen müssen, das macht dem Fetischisten keine Beschwerde.
 
 <!-- id: freud-14-09-0012 -->
 
@@ -76,6 +78,8 @@ Der Hergang war also der, daß der Knabe sich geweigert hat, die Tatsache seiner
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
 <!-- gw-note-anchor: freud-14-09-0004 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-14-09-0004) Ich berichtige mich aber selbst, indem ich hinzufüge, daß ich die besten Gründe habe, anzunehmen, Laforgue würde dies überhaupt nicht sagen. Nach seinen eigenen Ausführungen ist „Skotomisation“ ein Terminus, der aus der Deskription der Dementia praecox stammt, nicht durch die Übertragung psychoanalytischer Auffassung auf die Psychosen entstanden ist und auf die Vorgänge der Entwicklung und Neurosenbildung keine Anwendung hat. Die Darstellung im Text bemüht sich, diese Unverträglichkeit deutlich zu machen.
@@ -111,7 +115,7 @@ Es liegt nahe, zu erwarten, daß zum Ersatz des vermißten weiblichen Phallus so
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
-Ich habe kürzlich auf rein spekulativem Wege den Satz gefunden, der wesentliche Unterschied zwischen Neurose und Psychose liege darin, daß bei ersterer das Ich im Dienste der Realität ein Stück des Es unterdrücke, während es sich bei der Psychose vom Es fortreißen lasse, sich von einem Stück der Realität zu lösen; ich bin auch später noch einmal auf dasselbe Thema zurückgekommen.[¹](#freud-14-09-0013) Aber bald darauf bekam ich Anlaß, zu bedauern, daß ich mich so weit vorgewagt hatte. Aus der Analyse zweier junger Männer erfuhr ich, daß sie beide den Tod des geliebten Vaters im zweiten und im zehnten Jahr nicht zur Kenntnis genommen, „skotomisiert“ hatten —- und doch hatte keiner von beiden eine Psychose entwickelt. Da war also ein gewiß bedeutsames Stück der Realität vom Ich verleugnet worden, ähnlich wie beim Fetischisten die unliebsame Tatsache der Kastration des Weibes. Ich begann auch zu ahnen, daß analoge Vorkommnisse im Kinderleben keineswegs selten sind, und konnte mich des Irrtums in der Charakteristik von Neurose und Psychose für überführt halten. Es blieb zwar eine Auskunft offen; meine Formel brauchte sich erst bei einem höheren Grad von Differenzierung im psychischen Apparat zu bewähren; dem Kind konnte gestattet sein, was sich beim Erwachsenen durch schwere Schädigung strafen mußte. Aber weitere Untersuchungen führten zu einer anderen Lösung des Widerspruchs.
+Ich habe kürzlich auf rein spekulativem Wege den Satz gefunden, der wesentliche Unterschied zwischen Neurose und Psychose liege darin, daß bei ersterer das Ich im Dienste der Realität ein Stück des Es unterdrücke, während es sich bei der Psychose vom Es fortreißen lasse, sich von einem Stück der Realität zu lösen; ich bin auch später noch einmal auf dasselbe Thema zurückgekommen.[³](#freud-14-09-0013) Aber bald darauf bekam ich Anlaß, zu bedauern, daß ich mich so weit vorgewagt hatte. Aus der Analyse zweier junger Männer erfuhr ich, daß sie beide den Tod des geliebten Vaters im zweiten und im zehnten Jahr nicht zur Kenntnis genommen, „skotomisiert“ hatten —- und doch hatte keiner von beiden eine Psychose entwickelt. Da war also ein gewiß bedeutsames Stück der Realität vom Ich verleugnet worden, ähnlich wie beim Fetischisten die unliebsame Tatsache der Kastration des Weibes. Ich begann auch zu ahnen, daß analoge Vorkommnisse im Kinderleben keineswegs selten sind, und konnte mich des Irrtums in der Charakteristik von Neurose und Psychose für überführt halten. Es blieb zwar eine Auskunft offen; meine Formel brauchte sich erst bei einem höheren Grad von Differenzierung im psychischen Apparat zu bewähren; dem Kind konnte gestattet sein, was sich beim Erwachsenen durch schwere Schädigung strafen mußte. Aber weitere Untersuchungen führten zu einer anderen Lösung des Widerspruchs.
 
 <!-- id: freud-14-09-0013 -->
 
@@ -121,9 +125,11 @@ Ich habe kürzlich auf rein spekulativem Wege den Satz gefunden, der wesentliche
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
 <!-- gw-note-anchor: freud-14-09-0007 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-09-0007) „Neurose und Psychose“ (1924) und „Der Realitätsverlust bei Neurose und Psychose“ (1924). &#91;Diese Ausgabe Bd. XIII.&#93;
+> [3)](#freud-14-09-0007) „Neurose und Psychose“ (1924) und „Der Realitätsverlust bei Neurose und Psychose“ (1924). &#91;Diese Ausgabe Bd. XIII.&#93;
 
 <!-- id: freud-14-09-0008 -->
 

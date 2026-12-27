@@ -89,13 +89,27 @@ Diese einseitige Richtung der Medizin auf das Körperliche hat in den letzten an
 
 Die ärztliche Forschung hat endlich ergeben, daß solche Personen nicht als Magenkranke oder Augenkranke u. dgl. zu betrachten und zu behandeln sind, sondern daß es sich bei ihnen um ein Leiden des gesamten Nervensystems handeln muß. Die Untersuchung des Gehirnes und der Nerven solcher Kranker hat aber bisher keine greifbare Veränderung auffinden lassen und manche Züge des Krankheitsbildes verbieten sogar die Erwartung, daß man solche Veränderungen, wie sie imstande wären, die Krankheit zu erklären, einst mit feineren Untersuchungsmitteln werde nachweisen können. Man hat diese Zustände Nervosität (Neurasthenie, Hysterie) genannt und bezeichnet sie als bloß „funktionelle“ Leiden des Nervensystems. (Vgl. Bd. I, X. Abschnitt, 4. Kapitel[¹](#freud-05-06-0041)) Übrigens ist auch bei vielen beständigeren nervösen Leiden und bei solchen, die nur seelische Krankheitszeichen ergeben (sogenannte Zwangsideen, Wahnideen, Verrücktheit), die eingehende Untersuchung des Gehirns (nach dem Tode des Kranken) ergebnislos geblieben.
 
+<!-- id: freud-05-06-0041 -->
+
+<a id="freud-05-06-0041"></a>
+
+<!-- gw-pages: 293 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 8 -->
+<!-- gw-note-anchor: freud-05-06-0007 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-05-06-0007) Anm. d. Herausg.: Siehe 2. Band des Gesamtwerks „Die Gesundheit‘.
+
 <!-- id: freud-05-06-0008 -->
 
 <a id="freud-05-06-0008"></a>
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 8 -->
+<!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
 Es trat die Aufgabe an die Ärzte heran, die Natur und Herkunft der Krankheitsäußerungen bei diesen Nervösen oder Neurotikern zu untersuchen. Dabei wurde dann die Entdeckung gemacht, daß wenigstens bei einem Teil dieser Kranken die Zeichen des Leidens von nichts anderem herrühren als von einem veränderten Einfluß ihres Seelenlebens auf ihren Körper, daß also die nächste Ursache der Störung im Seelischen zu suchen ist. Welches die entfernteren Ursachen jener Störung sind, von der das Seelische betroffen wurde, das nun seinerseits auf das Körperliche störend einwirkt, das ist eine andere Frage und kann hier füglich außer Betracht gelassen werden. Aber die ärztliche Wissenschaft hatte hier die Anknüpfung gefunden, um der bisher vernachläßigten Seite in der Wechselbeziehung zwischen Leib und Seele ihre Aufmerksamkeit im vollen Maße zuzuwenden.
@@ -106,22 +120,10 @@ Es trat die Aufgabe an die Ärzte heran, die Natur und Herkunft der Krankheitsä
 
 <!-- gw-pages: 293,294 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 9 -->
+<!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
 Erst wenn man das Krankhafte studiert, lernt man das Normale verstehen. Über den Einfluß des Seelischen auf den Körper war vieles immer bekannt gewesen, was erst jetzt in die richtige Beleuchtung rückte. Das alltäglichste, regelmäßig und bei jedermann zu beobachtende Beispiel von seelischer Einwirkung auf den Körper bietet der sogenannte „Ausdruck der Gemütsbewegungen‘“. Fast alle seelischen Zustände eines Menschen äußern sich in den Spannungen und Erschlaffungen seiner Gesichtsmuskeln, in der Einstellung seiner Augen, der Blutfüllung seiner Haut, der Inanspruchnahme seines Stimmapparates und in den Haltungen seiner Glieder, vor allem der Hände. Diese begleitenden körperlichen Veränderungen bringen dem Betreffenden meist keinen Nutzen, sie sind im Gegenteil oft seinen Absichten im Wege, wenn er seine Seelenvorgänge vor Anderen verheimlichen will, aber sie dienen den Anderen als verläßliche Zeichen, aus denen man auf die seelischen Vorgänge schließen kann, und denen man mehr vertraut als den etwa gleichzeitigen absichtlichen Äußerungen in Worten. Kann man einen Menschen während gewisser seelischer Tätigkeiten einer genaueren Untersuchung unterziehen, so findet man weitere körperliche Folgen derselben in den Veränderungen seiner Herztätigkeit, in dem Wechsel der Blutverteilung in seinem Körper u. dgl.
-
-<!-- id: freud-05-06-0041 -->
-
-<a id="freud-05-06-0041"></a>
-
-<!-- gw-pages: 293 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 10 -->
-<!-- gw-note-anchor: freud-05-06-0007 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-05-06-0007) Anm. d. Herausg.: Siehe 2. Band des Gesamtwerks „Die Gesundheit‘.
 
 <!-- id: freud-05-06-0010 -->
 

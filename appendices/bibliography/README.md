@@ -28,7 +28,7 @@
 
 - [GW I，577](GW-01-Bibliographische-Anmerkung.md#gw-bib-01-ref-1) 第一条英语书目的上标在 New York. 之后。点数字跳至本页的 1) 原注，点击注号返回。
 
-- [GW IV，311](GW-04-Bibliographische-Anmerkung.md#gw-bib-04-0003) 的星注接 1904 年书目条末的 Berlin.，点击星号可在条文和原注间往返。
+- [GW IV，311](GW-04-Bibliographische-Anmerkung.md#gw-bib-04-0003) 的星注接 1904 年书目条末的 Berlin.，底本星号记在 `gw-note-print`，点击篇内注号 1 可在条文与原注间往返。
 - GW VII 的分卷扫描仅存书目第 481 页。1941 年本在第 480 页末已列 Stekel 和 Ferenczi 两篇前言的出版记录。1966 年本将这两项单独排在第 481 页，分语种并调整了顺序。两版各自保留，条目数包括两版重见的记录。
 - GW VIII 的 1943 年本书目止于第 490 页，次页即索引。1955 年重印本的目录把索引列在第 493 页，缺失的书目页无法据早期印本还原。
 - GW XI 的 Imago 书目两页在篇名扉页之后、Vorwort 之前。这两页未印页码，未套用 S. Fischer 1969 年本卷末目录的 484。

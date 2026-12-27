@@ -53,6 +53,8 @@ Ferenczi hat wiederholt auch in die äußeren Schicksale der Psychoanalyse einge
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-13-22-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-13-22-0003) Die konstituierende Generalversammlung wurde am 19. Mai 1913 von Ferenczi als Obmann, Dr. Radó als Sekretär, Hollós, Ignotus und Lévy als Mitgliedern abgehalten.

@@ -7,6 +7,24 @@
 !/NOTICE.md
 !/LICENSE
 
+# 项目技能，只收录这两套技能的说明、界面元数据、工具和测试。
+!/.agents/
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/translate-freud-texts/
+!/.agents/skills/maintain-freud-knowledge-base/
+/.agents/skills/*/**
+!/.agents/skills/*/SKILL.md
+!/.agents/skills/*/agents/
+!/.agents/skills/*/agents/openai.yaml
+!/.agents/skills/*/references/
+!/.agents/skills/*/references/*.md
+!/.agents/skills/*/scripts/
+!/.agents/skills/*/scripts/*.py
+!/.agents/skills/*/tests/
+!/.agents/skills/*/tests/*.py
+
 # GW 卷序、卷号和年代。每篇原文单独保存在 original/ 中。
 !/texts/
 /texts/**
@@ -17,14 +35,25 @@
 !/texts/*/translation/
 !/texts/*/translation/*.md
 
+# 补遗卷只收录译稿，原件、底本和工作目录仍留在本地。
+!/supplement/
+/supplement/**
+!/supplement/19_GW-Nachtragsband_1885-1938/
+!/supplement/19_GW-Nachtragsband_1885-1938/translation/
+!/supplement/19_GW-Nachtragsband_1885-1938/translation/[0-9][0-9]-*.md
+
 # 编者序、原书书目及其文字目录。
 !/appendices/
 /appendices/**
 !/appendices/README.md
 !/appendices/GW-*-Vorwort-der-Herausgeber.md
+!/appendices/translation/
+!/appendices/translation/GW-[0-9][0-9]-Vorwort-der-Herausgeber.md
 !/appendices/bibliography/
 !/appendices/bibliography/README.md
 !/appendices/bibliography/GW-*-Bibliographische-Anmerkung.md
+!/appendices/bibliography/translation/
+!/appendices/bibliography/translation/GW-[0-9][0-9]-Bibliographische-Anmerkung.md
 
 # 扫描底本、校勘用图、校验表、重建代码与历史版本留在本地。
 /sources/

@@ -3153,28 +3153,30 @@ Die andere Gegnerschaft ist weit ernster zu nehmen, auch bedaure ich in diesem F
 
 Ja, vielleicht zahlen wir mit der gegenwärtigen, an den Weltkrieg anschließenden Wirtschaftskrise auch nur den Preis für den letzten großartigen Sieg über die Natur, die Eroberung des Luftraums. Das klingt nicht sehr einleuchtend, aber wenigstens die ersten Glieder des Zusammenhangs sind klar zu erkennen. Die Politik Englands fußte auf der Sicherheit, die ihm das seine Küsten umspülende Meer verbürgte. Im Moment, da Blériot den Kanal im Aeroplan überflogen hatte, war diese schützende Isolierung durchbrochen, und in jener Nacht, als in Friedenszeiten und zu Übungszwecken ein deutscher Zeppelin über London kreiste, war wohl der Krieg gegen Deutschland beschlossene Sache.[¹](#freud-15-01-0321) Auch die Drohung des Unterseeboots ist dabei nicht zu vergessen.
 
-<!-- id: freud-15-01-0262 -->
-
-<a id="freud-15-01-0262"></a>
-
-<!-- gw-pages: 193,194 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 286 -->
-<!-- gw-type: body -->
-
-Ich schäme mich beinahe, ein Thema von solcher Wichtigkeit und Kompliziertheit vor Ihnen mit so wenigen unzureichenden Bemerkungen zu behandeln, weiß auch, daß ich Ihnen nichts gesagt habe, was Ihnen neu ist. Es liegt mir nur daran, Sie aufmerksam zu machen, daß das Verhältnis des Menschen zur Beherrschung der Natur, der er seine Waffen zum Kampf gegen seinesgleichen entnimmt, notwendigerweise auch seine ökonomischen Einrichtungen beeinflussen muß. Wir scheinen uns weit von den Problemen der Weltanschauung entfernt zu haben, aber wir werden bald wieder zur Stelle sein. Die Stärke des Marxismus liegt offenbar nicht in seiner Auffassung der Geschichte und der darauf gegründeten Vorhersage der Zukunft, sondern in dem scharfsinnigen Nachweis des zwingenden Einflusses, den die ökonomischen Verhältnisse der Menschen auf ihre intellektuellen, ethischen und künstlerischen Einstellungen haben. Eine Reihe von Zusammenhängen und Abhängigkeiten wurden damit aufgedeckt, die bis dahin fast völlig verkannt worden waren. Aber man kann nicht annehmen, daß die ökonomischen Motive die einzigen sind, die das Verhalten der Menschen in der Gesellschaft bestimmen. Schon die unzweifelhafte Tatsache, daß verschiedene Personen, Rassen, Völker unter den nämlichen Wirtschaftsbedingungen sich verschieden benehmen, schließt die Alleinherrschaft der ökonomischen Momente aus. Man versteht überhaupt nicht, wie man psychologische Faktoren übergehen kann, wo es sich um die Reaktionen lebender Menschenwesen handelt, denn nicht nur, daß solche bereits an der Herstellung jener ökonomischen Verhältnisse beteiligt waren, auch unter deren Herrschaft können Menschen nicht anders als ihre ursprünglichen Triebregungen ins Spiel bringen, ihren Selbsterhaltungstrieb, ihre Aggressionslust, ihr Liebesbedürfnis, ihren Drang nach Lusterwerb und Unlustvermeidung. In einer früheren Untersuchung haben wir auch den bedeutsamen Anspruch des Über-Ichs geltend gemacht, das Tradition und Idealbildungen der Vergangenheit vertritt und den Antrieben aus einer neuen ökonomischen Situation eine Zeit lang Widerstand leisten wird. Endlich wollen wir nicht vergessen, daß über die Menschenmasse, die den ökonomischen Notwendigkeiten unterworfen ist, auch der Prozeß der Kulturentwicklung — Zivilisation sagen andere — abläuft, der gewiß von allen anderen Faktoren beeinflußt wird, aber sicherlich in seinem Ursprung von ihnen unabhängig ist, einem organischen Vorgang vergleichbar, und sehr wohl imstande, seinerseits auf die anderen Momente einzuwirken. Er verschiebt die Triebziele und macht, daß die Menschen sich gegen das sträuben, was ihnen bisher erträglich war; auch scheint die fortschreitende Erstarkung des wissenschaftlichen Geistes ein wesentliches Stück von ihm zu sein. Wenn jemand imstande wäre, im einzelnen nachzuweisen, wie sich diese verschiedenen Momente, die allgemeine menschliche Triebanlage, ihre rassenhaften Variationen und ihre kulturellen Umbildungen unter den Bedingungen der sozialen Einordnung, der Berufstätigkeit und Erwerbsmöglichkeiten gebärden, einander hemmen und fördern, wenn jemand das leisten könnte, dann würde er die Ergänzung des Marxismus zu einer wirklichen Gesellschaftskunde gegeben haben. Denn auch die Soziologie, die vom Verhalten der Menschen in der Gesellschaft handelt, kann nichts anderes sein als angewandte Psychologie. Streng genommen gibt es ja nur zwei Wissenschaften, Psychologie, reine und angewandte, und Naturkunde.
-
 <!-- id: freud-15-01-0321 -->
 
 <a id="freud-15-01-0321"></a>
 
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 287 -->
+<!-- gw-order: 286 -->
 <!-- gw-note-anchor: freud-15-01-0261 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-15-01-0261) So wurde es mir im ersten Kriegsjahr von vertrauenswürdiger Seite mitgeteilt.
+
+<!-- id: freud-15-01-0262 -->
+
+<a id="freud-15-01-0262"></a>
+
+<!-- gw-pages: 193,194 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 287 -->
+<!-- gw-type: body -->
+
+Ich schäme mich beinahe, ein Thema von solcher Wichtigkeit und Kompliziertheit vor Ihnen mit so wenigen unzureichenden Bemerkungen zu behandeln, weiß auch, daß ich Ihnen nichts gesagt habe, was Ihnen neu ist. Es liegt mir nur daran, Sie aufmerksam zu machen, daß das Verhältnis des Menschen zur Beherrschung der Natur, der er seine Waffen zum Kampf gegen seinesgleichen entnimmt, notwendigerweise auch seine ökonomischen Einrichtungen beeinflussen muß. Wir scheinen uns weit von den Problemen der Weltanschauung entfernt zu haben, aber wir werden bald wieder zur Stelle sein. Die Stärke des Marxismus liegt offenbar nicht in seiner Auffassung der Geschichte und der darauf gegründeten Vorhersage der Zukunft, sondern in dem scharfsinnigen Nachweis des zwingenden Einflusses, den die ökonomischen Verhältnisse der Menschen auf ihre intellektuellen, ethischen und künstlerischen Einstellungen haben. Eine Reihe von Zusammenhängen und Abhängigkeiten wurden damit aufgedeckt, die bis dahin fast völlig verkannt worden waren. Aber man kann nicht annehmen, daß die ökonomischen Motive die einzigen sind, die das Verhalten der Menschen in der Gesellschaft bestimmen. Schon die unzweifelhafte Tatsache, daß verschiedene Personen, Rassen, Völker unter den nämlichen Wirtschaftsbedingungen sich verschieden benehmen, schließt die Alleinherrschaft der ökonomischen Momente aus. Man versteht überhaupt nicht, wie man psychologische Faktoren übergehen kann, wo es sich um die Reaktionen lebender Menschenwesen handelt, denn nicht nur, daß solche bereits an der Herstellung jener ökonomischen Verhältnisse beteiligt waren, auch unter deren Herrschaft können Menschen nicht anders als ihre ursprünglichen Triebregungen ins Spiel bringen, ihren Selbsterhaltungstrieb, ihre Aggressionslust, ihr Liebesbedürfnis, ihren Drang nach Lusterwerb und Unlustvermeidung. In einer früheren Untersuchung haben wir auch den bedeutsamen Anspruch des Über-Ichs geltend gemacht, das Tradition und Idealbildungen der Vergangenheit vertritt und den Antrieben aus einer neuen ökonomischen Situation eine Zeit lang Widerstand leisten wird. Endlich wollen wir nicht vergessen, daß über die Menschenmasse, die den ökonomischen Notwendigkeiten unterworfen ist, auch der Prozeß der Kulturentwicklung — Zivilisation sagen andere — abläuft, der gewiß von allen anderen Faktoren beeinflußt wird, aber sicherlich in seinem Ursprung von ihnen unabhängig ist, einem organischen Vorgang vergleichbar, und sehr wohl imstande, seinerseits auf die anderen Momente einzuwirken. Er verschiebt die Triebziele und macht, daß die Menschen sich gegen das sträuben, was ihnen bisher erträglich war; auch scheint die fortschreitende Erstarkung des wissenschaftlichen Geistes ein wesentliches Stück von ihm zu sein. Wenn jemand imstande wäre, im einzelnen nachzuweisen, wie sich diese verschiedenen Momente, die allgemeine menschliche Triebanlage, ihre rassenhaften Variationen und ihre kulturellen Umbildungen unter den Bedingungen der sozialen Einordnung, der Berufstätigkeit und Erwerbsmöglichkeiten gebärden, einander hemmen und fördern, wenn jemand das leisten könnte, dann würde er die Ergänzung des Marxismus zu einer wirklichen Gesellschaftskunde gegeben haben. Denn auch die Soziologie, die vom Verhalten der Menschen in der Gesellschaft handelt, kann nichts anderes sein als angewandte Psychologie. Streng genommen gibt es ja nur zwei Wissenschaften, Psychologie, reine und angewandte, und Naturkunde.
 
 <!-- id: freud-15-01-0263 -->
 

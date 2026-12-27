@@ -100,13 +100,27 @@ Bedeutsamer erscheint mir allerdings eine andere Tatsache, daß ich nämlich wä
 
 Ebensowenig kann mich die Frage in Verlegenheit bringen, warum ich nicht aus der reichen Fülle der in der Literatur niedergelegten telepathischen Träume geschöpft habe. Ich hätte nicht lange zu suchen gehabt, da mir die Veröffentlichungen der englischen wie der amerikanischen Society for Psychical Research als deren Mitglied zu Gebote stehen. In all diesen Mitteilungen wird eine analytische Würdigung der Träume, wie sie uns in erster Linie interessieren muß, niemals versucht.[¹](#freud-13-03-0011) Anderseits werden Sie bald einsehen, daß den Absichten dieser Mitteilung auch durch ein einziges Traumbeispiel Genüge geleistet wird.
 
+<!-- id: freud-13-03-0011 -->
+
+<a id="freud-13-03-0011"></a>
+
+<!-- gw-pages: 168 -->
+<!-- gw-status: read -->
+<!-- gw-order: 9 -->
+<!-- gw-note-anchor: freud-13-03-0008 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-13-03-0008) In zwei Schriften des oben genannten Autors W. Stekel („Der telepathische Traum,“ Berlin, ohne Jahreszahl und „Die Sprache des Traumes“, zweite Auflage 1922) finden sich wenigstens Ansätze zur Anwendung der analytischen Technik auf angeblich telepathische Träume. Der Autor bekennt sich zum Glauben an die Realität der Telepathie.
+
 <!-- id: freud-13-03-0009 -->
 
 <a id="freud-13-03-0009"></a>
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: read -->
-<!-- gw-order: 9 -->
+<!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
 Mein Material besteht also einzig und allein aus zwei Berichten, die ich von Korrespondenten aus Deutschland erhalten habe. Die Betreffenden sind mir persönlich nicht bekannt, sie geben aber Namen und Wohnort an; ich habe nicht den mindesten Grund an eine irreführende Absicht der Schreiber zu glauben.
@@ -117,22 +131,10 @@ Mein Material besteht also einzig und allein aus zwei Berichten, die ich von Kor
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: read -->
-<!-- gw-order: 10 -->
+<!-- gw-order: 11 -->
 <!-- gw-type: body -->
 
 I. Mit dem einen der beiden stand ich schon früher in Briefverkehr; er war so liebenswürdig, mir, wie es auch viele andere Leser tun, Beobachtungen aus dem Alltagsleben und ähnliches mitzuteilen. Diesmal stellt der offenbar gebildete und intelligente Mann mir sein Material ausdrücklich zur Verfügung, wenn ich es „literarisch verwerten“ wollte.
-
-<!-- id: freud-13-03-0011 -->
-
-<a id="freud-13-03-0011"></a>
-
-<!-- gw-pages: 168 -->
-<!-- gw-status: read -->
-<!-- gw-order: 11 -->
-<!-- gw-note-anchor: freud-13-03-0008 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-03-0008) In zwei Schriften des oben genannten Autors W. Stekel („Der telepathische Traum,“ Berlin, ohne Jahreszahl und „Die Sprache des Traumes“, zweite Auflage 1922) finden sich wenigstens Ansätze zur Anwendung der analytischen Technik auf angeblich telepathische Träume. Der Autor bekennt sich zum Glauben an die Realität der Telepathie.
 
 <!-- id: freud-13-03-0012 -->
 

@@ -56,28 +56,30 @@ Ich lasse-nun alle die Fälle beiseite, in denen der Sachverhalt irgendwie zweif
 
 Das Phänomen, welches der Analysierte in solchen Fällen bietet, hat Anspruch darauf, eine „fausse reconnaissance“ genannt zu werden, und ist durchaus analog den anderen Fällen, in denen man spontan die Empfindung hat: In dieser Situation war ich schon einmal, das habe ich schon einmal erlebt (das „deja vu“), ohne daß man je in die Lage käme, diese Überzeugung durch das Wiederauffinden jenes früheren Males im Gedächtnisse zu bewahrheiten. Es ist bekannt, daß dies Phänomen eine Fülle von Erklärungsversuchen hervorgerufen hat, die sich im allgemeinen in zwei Gruppen bringen lassen.[¹](#freud-10-06-0022) In der einen wird der im Phänomen enthaltenen Empfindung Glauben geschenkt und angenommen, es handle sich wirklich darum, daß etwas erinnert werde; die Frage bleibt nur, was. Zu einer bei weitem zahlreicheren Gruppe treten jene Erklärungen zusammen, die vielmehr behaupten, daß hier eine Täuschung der Erinnerung vorliege, und die nun die Aufgabe haben, nachzuspüren, wie es zu dieser paramnestischen Fehlleistung kommen könne. Im übrigen umfassen diese Versuche einen weiten Umkreis von Motiven, beginnend mit der uralten, dem. Pythagoras zugeschriebenen Auffassung, daß das Phänomen des dejäa vu einen Beweis für eine frühere individuelle Existenz enthalte, fortgesetzt über die auf die Anatomie gestützte Hypothese, daß ein zeitliches Auseinanderweichen in der Tätigkeit der beiden Hirnhemisphären das Phänomen begründe (Wigan 1860), bis auf die rein psychologischen Theorien der meisten neueren Autoren, welche im déjà vu eine Äußerung einer Apperzeptionsschwäche erblicken und Ermüdung, Erschöpfung, Zerstreutheit für dasselbe verantwortlich machen.
 
-<!-- id: freud-10-06-0005 -->
-
-<a id="freud-10-06-0005"></a>
-
-<!-- gw-pages: 118,119 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 5 -->
-<!-- gw-type: body -->
-
-Grasset[²](#freud-10-06-0023) hat im Jahre 1904 eine Erklärung des deja vu gegeben, welche zu den „gläubigen“ gerechnet werden muß. Er meinte, das Phänomen weise darauf hin, daß früher einmal eine unbewußte Wahrnehmung gemacht worden sei, welche erst jetzt unter dem Einfluß eines neuen und ähnlichen Eindruckes das Bewußtsein erreiche. Mehrere andere Autoren haben sich ihm angeschlossen und die Erinnerung an vergessenes Geträumtes zur Grundlage des Phänomens gemacht. In beiden Fällen würde es sich um die Belebung eines unbewußten Eindruckes handeln.
-
 <!-- id: freud-10-06-0022 -->
 
 <a id="freud-10-06-0022"></a>
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-10-06-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-06-0004) Siehe eine der letzten Zusammenstellungen der betreffenden Literatur in H. Ellis „World of Dreams“, 1911.
+
+<!-- id: freud-10-06-0005 -->
+
+<a id="freud-10-06-0005"></a>
+
+<!-- gw-pages: 118,119 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 6 -->
+<!-- gw-type: body -->
+
+Grasset[²](#freud-10-06-0023) hat im Jahre 1904 eine Erklärung des deja vu gegeben, welche zu den „gläubigen“ gerechnet werden muß. Er meinte, das Phänomen weise darauf hin, daß früher einmal eine unbewußte Wahrnehmung gemacht worden sei, welche erst jetzt unter dem Einfluß eines neuen und ähnlichen Eindruckes das Bewußtsein erreiche. Mehrere andere Autoren haben sich ihm angeschlossen und die Erinnerung an vergessenes Geträumtes zur Grundlage des Phänomens gemacht. In beiden Fällen würde es sich um die Belebung eines unbewußten Eindruckes handeln.
 
 <!-- id: freud-10-06-0023 -->
 
@@ -87,6 +89,8 @@ Grasset[²](#freud-10-06-0023) hat im Jahre 1904 eine Erklärung des deja vu geg
 <!-- gw-status: collated -->
 <!-- gw-order: 7 -->
 <!-- gw-note-anchor: freud-10-06-0005 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-10-06-0005) La sensation du „deja vu“. (Journal de psychologie norm. et pathol. I, 1904.)
@@ -144,7 +148,35 @@ Ich versichere, daß ich mich an nichts Ähnliches zu erinnern weiß. Er beteuer
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
-„Als ich fünf Jahre alt war, spielte ich im Garten neben meiner Kinderfrau und schnitzelte mit meinem Taschenmesser an der Rinde eines jener Nußbäume, die auch in meinem Traum[¹](#freud-10-06-0024) eine Rolle spielen.[²](#freud-10-06-0025) Plötzlich bemerkte ich mit unaussprechlichem Schrecken, daß ich mir den kleinen Finger der (rechten oder linken?) Hand so durchgeschnitten hatte, daß er nur noch an der Haut hing. Schmerz spürte ich keinen, aber eine große Angst. Ich getraute mich nicht, der wenige Schritte entfernten Kinderfrau etwas zu sagen, sank auf die nächste Bank und blieb da sitzen, unfähig, noch einen Blick auf den Finger zu werfen. Endlich wurde ich ruhig, faßte den Finger ins Auge, und siehe da, er war ganz unverletzt.‘
+„Als ich fünf Jahre alt war, spielte ich im Garten neben meiner Kinderfrau und schnitzelte mit meinem Taschenmesser an der Rinde eines jener Nußbäume, die auch in meinem Traum[³](#freud-10-06-0024) eine Rolle spielen.[⁴](#freud-10-06-0025) Plötzlich bemerkte ich mit unaussprechlichem Schrecken, daß ich mir den kleinen Finger der (rechten oder linken?) Hand so durchgeschnitten hatte, daß er nur noch an der Haut hing. Schmerz spürte ich keinen, aber eine große Angst. Ich getraute mich nicht, der wenige Schritte entfernten Kinderfrau etwas zu sagen, sank auf die nächste Bank und blieb da sitzen, unfähig, noch einen Blick auf den Finger zu werfen. Endlich wurde ich ruhig, faßte den Finger ins Auge, und siehe da, er war ganz unverletzt.‘
+
+<!-- id: freud-10-06-0024 -->
+
+<a id="freud-10-06-0024"></a>
+
+<!-- gw-pages: 120 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 13 -->
+<!-- gw-note-anchor: freud-10-06-0010 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-10-06-0010) Vgl. Märchenstoffe in Träumen &#91;Enthalten in diesem Bande&#93;.
+
+<!-- id: freud-10-06-0025 -->
+
+<a id="freud-10-06-0025"></a>
+
+<!-- gw-pages: 120 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 14 -->
+<!-- gw-note-anchor: freud-10-06-0010 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [4)](#freud-10-06-0010) Korrektur bei späterer Erzählung: Ich glaube, ich schnitt nicht in den Baum. Das ist eine Verschmelzung mit einer anderen Erinnerung, die auch halluzinatorisch gefälscht sein muß, daß ich in einen Baum einen Schnitt mit dem Messer machte, und daß dabei Blut aus dem Baume kam.
 
 <!-- id: freud-10-06-0011 -->
 
@@ -152,7 +184,7 @@ Ich versichere, daß ich mich an nichts Ähnliches zu erinnern weiß. Er beteuer
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 15 -->
 <!-- gw-type: body -->
 
 Wir einigten uns bald darüber, daß er mir diese Vision oder Halluzination doch nicht erzählt haben könne. Er verstand sehr wohl, daß ich einen solchen Beweis für die Existenz der Kastrationsangst in seinem fünften Jahr doch nicht unverwertet gelassen hätte. Sein Widerstand gegen die Annahme des Kastrationskomplexes war damit gebrochen, aber er warf die Frage auf: ‘Warum habe ich so sicher geglaubt, daß ich diese Erinnerung schon erzählt habe?
@@ -163,34 +195,10 @@ Wir einigten uns bald darüber, daß er mir diese Vision oder Halluzination doch
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 14 -->
+<!-- gw-order: 16 -->
 <!-- gw-type: body -->
 
 Dann fiel uns beiden ein, daß er wiederholt, bei verschiedenen Anlässen, aber jedesmal ohne Vorteil, folgende kleine Erinnerung vorgetragen hatte:
-
-<!-- id: freud-10-06-0024 -->
-
-<a id="freud-10-06-0024"></a>
-
-<!-- gw-pages: 120 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 15 -->
-<!-- gw-note-anchor: freud-10-06-0010 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-06-0010) Vgl. Märchenstoffe in Träumen &#91;Enthalten in diesem Bande&#93;.
-
-<!-- id: freud-10-06-0025 -->
-
-<a id="freud-10-06-0025"></a>
-
-<!-- gw-pages: 120 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 16 -->
-<!-- gw-note-anchor: freud-10-06-0010 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-10-06-0010) Korrektur bei späterer Erzählung: Ich glaube, ich schnitt nicht in den Baum. Das ist eine Verschmelzung mit einer anderen Erinnerung, die auch halluzinatorisch gefälscht sein muß, daß ich in einen Baum einen Schnitt mit dem Messer machte, und daß dabei Blut aus dem Baume kam.
 
 <!-- id: freud-10-06-0013 -->
 

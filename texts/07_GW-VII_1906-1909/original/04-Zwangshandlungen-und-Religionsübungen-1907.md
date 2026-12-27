@@ -42,6 +42,8 @@ Die Leute, die Zwangshandlungen oder Zeremoniell ausüben, gehören nebst jenen,
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
 <!-- gw-note-anchor: freud-07-04-0002 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-07-04-0002) Vgl. Löwenfeld: Die psychischen Zwangserscheinungen, 1904.
@@ -88,7 +90,21 @@ Merkwürdig ist, daß Zwang wie Verbote (das eine tun müssen, das andere nicht 
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
-Es ist leicht einzusehen, worin die Ähnlichkeit des neurotischen Zeremoniells mit den heiligen Handlungen des religiösen Ritus gelegen ist, in der Gewissensangst bei der Unterlassung, in der vollen Isolierung von allem anderen Tun (Verbot der Störung) und in der Gewissenhaftigkeit der Ausführung im kleinen. Aber ebenso augenfällig sind die Unterscheidungen, von denen einige so grell sind, daß sie den Vergleich zu einem sakrilegischen werden lassen. Die größere individuelle Mannigfaltigkeit der Zeremoniellhandlungen im Gegensatze zur Stereotypie des Ritus (Gebet, Proskinesis usw.), der Privatcharakter derselben im Gegensatze zur Öffentlichkeit und Gemeinsamkeit der Religionsübung; vor allem aber der eine Unterschied, daß die kleinen Zutaten des religiösen Zeremoniells sinnvoll und symbolisch gemeint sind, während die des neurotischen läppisch und sinnlos erscheinen. Die Zwangsneurose liefert hier ein halb komisches, halb trauriges Zerrbild einer Privatreligion. Indes wird gerade dieser einschneidendste Unterschied zwischen neurotischem und religiösem Zeremoniell beseitigt, wenn man mit Hilfe der psychoanalytischen Untersuchungstechnik zum Verständnis der Zwangshandlungen durchdringt.[¹](#freud-07-04-0024) Bei dieser Untersuchung wird der Anschein, als ob Zwangshandlungen läppisch und sinnlos wären, gründlich zerstört und die Begründung dieses Scheines aufgedeckt. Man erfährt, daß die Zwangshandlungen durchwegs und in all ihren Einzelheiten sinnvoll sind, im Dienste von bedeutsamen Interessen der Persönlichkeit stehen und fortwirkende Erlebnisse sowie affektbesetzte Gedanken derselben zum Ausdrucke bringen. Sie tun dies in zweierlei Art, entweder als direkte oder als symbolische Darstellungen; sie sind demnach entweder historisch oder symbolisch zu deuten.
+Es ist leicht einzusehen, worin die Ähnlichkeit des neurotischen Zeremoniells mit den heiligen Handlungen des religiösen Ritus gelegen ist, in der Gewissensangst bei der Unterlassung, in der vollen Isolierung von allem anderen Tun (Verbot der Störung) und in der Gewissenhaftigkeit der Ausführung im kleinen. Aber ebenso augenfällig sind die Unterscheidungen, von denen einige so grell sind, daß sie den Vergleich zu einem sakrilegischen werden lassen. Die größere individuelle Mannigfaltigkeit der Zeremoniellhandlungen im Gegensatze zur Stereotypie des Ritus (Gebet, Proskinesis usw.), der Privatcharakter derselben im Gegensatze zur Öffentlichkeit und Gemeinsamkeit der Religionsübung; vor allem aber der eine Unterschied, daß die kleinen Zutaten des religiösen Zeremoniells sinnvoll und symbolisch gemeint sind, während die des neurotischen läppisch und sinnlos erscheinen. Die Zwangsneurose liefert hier ein halb komisches, halb trauriges Zerrbild einer Privatreligion. Indes wird gerade dieser einschneidendste Unterschied zwischen neurotischem und religiösem Zeremoniell beseitigt, wenn man mit Hilfe der psychoanalytischen Untersuchungstechnik zum Verständnis der Zwangshandlungen durchdringt.[²](#freud-07-04-0024) Bei dieser Untersuchung wird der Anschein, als ob Zwangshandlungen läppisch und sinnlos wären, gründlich zerstört und die Begründung dieses Scheines aufgedeckt. Man erfährt, daß die Zwangshandlungen durchwegs und in all ihren Einzelheiten sinnvoll sind, im Dienste von bedeutsamen Interessen der Persönlichkeit stehen und fortwirkende Erlebnisse sowie affektbesetzte Gedanken derselben zum Ausdrucke bringen. Sie tun dies in zweierlei Art, entweder als direkte oder als symbolische Darstellungen; sie sind demnach entweder historisch oder symbolisch zu deuten.
+
+<!-- id: freud-07-04-0024 -->
+
+<a id="freud-07-04-0024"></a>
+
+<!-- gw-pages: 132 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 8 -->
+<!-- gw-note-anchor: freud-07-04-0006 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-07-04-0006) Vgl. Freud: Sammlung kleiner Schriften zur Neurosenlehre. Wien 1906. (3. Aufl., 1920.). &#91;Ges Werke, Bd. I&#93;.
 
 <!-- id: freud-07-04-0007 -->
 
@@ -96,7 +112,7 @@ Es ist leicht einzusehen, worin die Ähnlichkeit des neurotischen Zeremoniells m
 
 <!-- gw-pages: 132 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 8 -->
+<!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
 Einige Beispiele, die diese Behauptung erläutern sollen, darf ich mir hier wohl nicht ersparen. Wer mit den Ergebnissen der psychoanalytischen Forschung bei den Psychoneurosen vertraut ist, wird nicht überrascht sein zu hören, daß das durch die Zwangshandlungen oder das Zeremoniell Dargestellte sich aus dem intimsten, meist aus dem sexuellen Erleben der Betroffenen ableitet:
@@ -107,22 +123,10 @@ Einige Beispiele, die diese Behauptung erläutern sollen, darf ich mir hier wohl
 
 <!-- gw-pages: 132,133 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 9 -->
+<!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
 a) Ein Mädchen meiner Beobachtung stand unter dem Zwange, nach dem Waschen die Waschschüssel mehrmals herumzuschwenken. Die Bedeutung dieser Zeremoniellhandlung lag in dem sprichwörtlichen Satze: Man soll schmutziges Wasser nicht ausgießen, ehe man reines hat. Die Handlung war dazu bestimmt, ihre geliebte Schwester zu mahnen und zurückzuhalten, daß sie sich von ihrem unerfreulichen Manne nicht eher scheiden lasse, als bis sie eine Beziehung zu einem besseren angeknüpft habe.
-
-<!-- id: freud-07-04-0024 -->
-
-<a id="freud-07-04-0024"></a>
-
-<!-- gw-pages: 132 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 10 -->
-<!-- gw-note-anchor: freud-07-04-0006 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-04-0006) Vgl. Freud: Sammlung kleiner Schriften zur Neurosenlehre. Wien 1906. (3. Aufl., 1920.). &#91;Ges Werke, Bd. I&#93;.
 
 <!-- id: freud-07-04-0009 -->
 
@@ -243,7 +247,21 @@ Von diesen Verhältnissen wäre etwa folgendes auch auf dem Gebiete des religiö
 <!-- gw-order: 21 -->
 <!-- gw-type: body -->
 
-Einen eigentümlichen und entwürdigenden Charakter der Zwangsneurose sahen wir darin, daß das Zeremoniell sich an kleine Handlungen des täglichen Lebens anschließt und sich in läppischen Vorschriften und Einschränkungen derselben äußert. Man versteht diesen auffälligen Zug in der Gestaltung des Krankheitsbildes erst, wenn man erfährt, daß der Mechanismus der psychischen Verschiebung, den ich zuerst bei der Traumbildung[¹](#freud-07-04-0026) aufgefunden, die seelischen Vorgänge der Zwangsneurose beherrscht. In den wenigen Beispielen von Zwangshandlungen ist bereits ersichtlich, wie durch eine Verschiebung vom Eigentlichen, Bedeutsamen, auf ein ersetzendes Kleines, z. B. vom Mann auf den Sessel, die Symbolik und das Detail der Ausführung Zustandekommen. Diese Neigung zur Verschiebung ist es, die das Bild der Krankheitserscheinungen immer weiter abändert und es endlich dahin bringt, das scheinbar Geringfügigste zum Wichtigsten und Dringendsten zu machen. Es ist nicht zu verkennen, daß auf dem religiösen Gebiete eine ähnliche Neigung zur Verschiebung des psychischen Wertes, und zwar in gleichem Sinne, besteht, so daß allmählich das kleinliche Zeremoniell der Religionsübung zum Wesentlichen wird, welches deren Gedankeninhalt beiseite gedrängt hat. Darum unterliegen die Religionen auch ruckweise einsetzenden Reformen, welche das ursprüngliche Wertverhältnis herzustellen bemüht sind.
+Einen eigentümlichen und entwürdigenden Charakter der Zwangsneurose sahen wir darin, daß das Zeremoniell sich an kleine Handlungen des täglichen Lebens anschließt und sich in läppischen Vorschriften und Einschränkungen derselben äußert. Man versteht diesen auffälligen Zug in der Gestaltung des Krankheitsbildes erst, wenn man erfährt, daß der Mechanismus der psychischen Verschiebung, den ich zuerst bei der Traumbildung[³](#freud-07-04-0026) aufgefunden, die seelischen Vorgänge der Zwangsneurose beherrscht. In den wenigen Beispielen von Zwangshandlungen ist bereits ersichtlich, wie durch eine Verschiebung vom Eigentlichen, Bedeutsamen, auf ein ersetzendes Kleines, z. B. vom Mann auf den Sessel, die Symbolik und das Detail der Ausführung Zustandekommen. Diese Neigung zur Verschiebung ist es, die das Bild der Krankheitserscheinungen immer weiter abändert und es endlich dahin bringt, das scheinbar Geringfügigste zum Wichtigsten und Dringendsten zu machen. Es ist nicht zu verkennen, daß auf dem religiösen Gebiete eine ähnliche Neigung zur Verschiebung des psychischen Wertes, und zwar in gleichem Sinne, besteht, so daß allmählich das kleinliche Zeremoniell der Religionsübung zum Wesentlichen wird, welches deren Gedankeninhalt beiseite gedrängt hat. Darum unterliegen die Religionen auch ruckweise einsetzenden Reformen, welche das ursprüngliche Wertverhältnis herzustellen bemüht sind.
+
+<!-- id: freud-07-04-0026 -->
+
+<a id="freud-07-04-0026"></a>
+
+<!-- gw-pages: 138 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 22 -->
+<!-- gw-note-anchor: freud-07-04-0019 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-07-04-0019) Vgl. Freud: Die Traumdeutung, 1900. &#91;Ges Werke, Bd. II/III&#93;.
 
 <!-- id: freud-07-04-0020 -->
 
@@ -251,7 +269,7 @@ Einen eigentümlichen und entwürdigenden Charakter der Zwangsneurose sahen wir 
 
 <!-- gw-pages: 138 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 22 -->
+<!-- gw-order: 23 -->
 <!-- gw-type: body -->
 
 Der Kompromißcharakter der Zwangshandlungen als neurotischer Symptome wird an dem entsprechenden religiösen Tun am wenigsten deutlich zu erkennen sein. Und doch wird man auch an diesen Zug der Neurose gemahnt, wenn man erinnert, wie häufig alle Handlungen, welche die Religion verpönt — Äußerungen der von der Religion unterdrückten' Triebe — gerade im Namen und angeblich zugunsten der Religion vollführt werden.
@@ -262,22 +280,10 @@ Der Kompromißcharakter der Zwangshandlungen als neurotischer Symptome wird an d
 
 <!-- gw-pages: 138,139 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 23 -->
+<!-- gw-order: 24 -->
 <!-- gw-type: body -->
 
 Nach diesen Übereinstimmungen und Analogien könnte man sich getrauen, die Zwangsneurose als pathologisches Gegenstück zur Religionsbildung aufzufassen, die Neurose als eine individuelle Religiosität, die Religion als eine universelle Zwangsneurose zu bezeichnen. Die wesentlichste Übereinstimmung läge in dem zugrunde liegenden Verzicht auf die Betätigung von konstitutionell gegebenen Trieben; der entscheidendste Unterschied in der Natur dieser Triebe, die bei der Neurose ausschließlich sexueller, bei der Religion egoistischer Herkunft sind.
-
-<!-- id: freud-07-04-0026 -->
-
-<a id="freud-07-04-0026"></a>
-
-<!-- gw-pages: 138 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 24 -->
-<!-- gw-note-anchor: freud-07-04-0019 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-04-0019) Vgl. Freud: Die Traumdeutung, 1900. &#91;Ges Werke, Bd. II/III&#93;.
 
 <!-- id: freud-07-04-0022 -->
 

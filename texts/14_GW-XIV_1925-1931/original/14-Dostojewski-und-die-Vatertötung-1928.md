@@ -56,28 +56,30 @@ Am ehesten angreifbar ist der Ethiker in Dostojewski. Wenn man ihn als sittliche
 
 Dostojewski als Sünder oder Verbrecher zu betrachten ruft ein heftiges Sträuben hervor, das nicht in der philiströsen Einschätzung des Verbrechers begründet zu sein braucht. Man wird bald des wirklichen Motivs gewahr; für den Verbrecher sind zwei Züge wesentlich, die grenzenlose Eigensucht und die starke destruktive Tendenz; beiden gemeinsam und Voraussetzung für deren Äußerungen ist die Lieblosigkeit, der Mangel an affektiver Wertung der (menschlichen) Objekte. Man erinnert sich sofort an den Gegensatz hiezu bei Dostojewski, an seine große Liebesbedürftigkeit und seine enorme Liebesfähigkeit, die sich selbst in Erscheinungen der Übergüte äußert und ihn lieben und helfen läßt, wo er selbst das Recht zum Haß und zur Rache hatte, z. B. im Verhältnis zu seiner ersten Frau und ihrem Geliebten. Dann muß man fragen, woher überhaupt die Versuchung rührt, Dostojewski den Verbrechern zuzurechnen. Antwort: Es ist die Stoffwahl des Dichters, die gewalttätige, mörderische, eigensüchtige Charaktere vor allen anderen auszeichnet, was auf die Existenz solcher Neigungen in seinem Inneren hindeutet, ferner einiges Tatsächliche aus seinem Leben, wie seine Spielsucht, vielleicht der sexuelle Mißbrauch eines unreifen Mädchens (Geständnis).[¹](#freud-14-14-0025) Der Widerspruch löst sich durch die Einsicht, daß der sehr starke Destruktionstrieb Dostojewskis, der ihn leicht zum Verbrecher gemacht hätte, im Leben hauptsächlich gegen die eigene Person (nach innen anstatt nach außen) gerichtet ist und so als Masochismus und Schuldgefühl zum Ausdruck kommt. Seine Person behält immerhin genug sadistische Züge übrig, die sich in seiner Reizbarkeit, Quälsucht, Intoleranz, auch gegen geliebte Personen, äußern und noch in der Art, wie er als Autor seine Leser behandelt, zum Vorschein kommen, also in kleinen Dingen Sadist nach außen, in größeren Sadist nach innen, also Masochist, das heißt der weichste, gutmütigste, hilfsbereiteste Mensch.
 
-<!-- id: freud-14-14-0005 -->
-
-<a id="freud-14-14-0005"></a>
-
-<!-- gw-pages: 401,402 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 5 -->
-<!-- gw-type: body -->
-
-Aus der Komplikation der Person Dostojewskis haben wir drei Faktoren herausgeholt, einen quantitativen und zwei qualitative: Die außerordentliche Höhe seiner Affektivität, die perverse Triebanlage, die ihn zum Sado-Masochisten oder zum Verbrecher veranlagen mußte, und die unanalysierbare, künstlerische Begabung. Dies Ensemble wäre sehr wohl ohne Neurose existenzfähig; es gibt ja nicht-neurotische Vollmasochisten. Nach dem Kräfteverhältnis zwischen den Triebansprüchen und den ihnen entgegenstehenden Hemmungen (plus der verfügbaren Sublimierungswege) wäre Dostojewski immer noch als ein sogenannter „triebhafter Charakter“ zu klassifizieren. Aber die Situation wird getrübt durch die Mitanwesenheit der Neurose, die, wie gesagt, nicht unter diesen Bedingungen unerläßlich wäre, aber doch um so eher zustande kommt, je reichhaltiger die vom Ich zu bewältigende Komplikation ist. Die Neurose ist doch nur ein Zeichen dafür, daß dem Ich eine solche Synthese nicht gelungen ist, daß es bei solchem Versuch seine Einheitlichkeit eingebüßt hat.
-
 <!-- id: freud-14-14-0025 -->
 
 <a id="freud-14-14-0025"></a>
 
 <!-- gw-pages: 401 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-14-14-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-14-0004) Siehe die Diskussion hierüber in „Der unbekannte Dostojewski" 1926. — Stefan Zweig: Er macht nicht halt vor den Zäunen der bürgerlichen Moral und niemand weiß genau zu sagen, wie weit er in seinem Leben die juristische Grenze überschritten, wieviel von den verbrecherischen Instinkten seiner Helden in ihm selbst zur Tat geworden ist. („Drei Meister“ 1920.) Über die intimen Beziehungen zwischen Dostojewskis Gestalten und seinen eigenen Erlebnissen siehe die Ausführungen René Fülöp-Millers im einleitenden Abschnitt zu „Dostojewski am Roulette“ 1925, die an Nikolai Strachoff anknüpfen.
+
+<!-- id: freud-14-14-0005 -->
+
+<a id="freud-14-14-0005"></a>
+
+<!-- gw-pages: 401,402 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 6 -->
+<!-- gw-type: body -->
+
+Aus der Komplikation der Person Dostojewskis haben wir drei Faktoren herausgeholt, einen quantitativen und zwei qualitative: Die außerordentliche Höhe seiner Affektivität, die perverse Triebanlage, die ihn zum Sado-Masochisten oder zum Verbrecher veranlagen mußte, und die unanalysierbare, künstlerische Begabung. Dies Ensemble wäre sehr wohl ohne Neurose existenzfähig; es gibt ja nicht-neurotische Vollmasochisten. Nach dem Kräfteverhältnis zwischen den Triebansprüchen und den ihnen entgegenstehenden Hemmungen (plus der verfügbaren Sublimierungswege) wäre Dostojewski immer noch als ein sogenannter „triebhafter Charakter“ zu klassifizieren. Aber die Situation wird getrübt durch die Mitanwesenheit der Neurose, die, wie gesagt, nicht unter diesen Bedingungen unerläßlich wäre, aber doch um so eher zustande kommt, je reichhaltiger die vom Ich zu bewältigende Komplikation ist. Die Neurose ist doch nur ein Zeichen dafür, daß dem Ich eine solche Synthese nicht gelungen ist, daß es bei solchem Versuch seine Einheitlichkeit eingebüßt hat.
 
 <!-- id: freud-14-14-0006 -->
 
@@ -121,7 +123,7 @@ Die „epileptische Reaktion“, wie man dies Gemeinsame nennen kann, stellt sic
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
-Es ist überaus wahrscheinlich, daß Dostojewskis Epilepsie von der zweiten Art ist. Strenge erweisen kann man es nicht, man müßte denn imstande sein, das erste Auftreten und die späteren Schwankungen der Anfälle in den Zusammenhang seines seelischen Lebens einzureihen, und dafür weiß man zu wenig. Die Beschreibungen der Anfälle selbst lehren nichts, die Auskünfte über Beziehungen zwischen Anfällen und Erlebnissen sind mangelhaft und oft widersprechend. Am wahrscheinlichsten ist die Annahme, daß die Anfälle weit in Dostojewskis Kindheit zurückgehen, daß sie zuerst durch mildere Symptome vertreten waren und erst nach dem erschütternden Erlebnis im achtzehnten Jahr, nach der Ermordung des Vaters, die epileptische Form annahmen.[¹](#freud-14-14-0026) Es wäre sehr passend, wenn sich bewahrheitete, daß sie während der Strafzeit in Sibirien völlig sistiert hätten, aber andere Angaben widersprechen dem.[¹](#freud-14-14-0027) Die unverkennbare Beziehung zwischen der Vatertötung in den Brüdern Karamasoff und dem Schicksal von Dostojewskis Vater ist mehr als einem Biographen aufgefallen und hat sie zu einem Hinweis auf eine „gewisse moderne psychologische Richtung“ veranlaßt. Die psychoanalytische Betrachtung, denn diese ist gemeint, ist versucht, in diesem Ereignis das schwerste Trauma und in Dostojewskis Reaktion darauf den Angelpunkt seiner Neurose zu erkennen.
+Es ist überaus wahrscheinlich, daß Dostojewskis Epilepsie von der zweiten Art ist. Strenge erweisen kann man es nicht, man müßte denn imstande sein, das erste Auftreten und die späteren Schwankungen der Anfälle in den Zusammenhang seines seelischen Lebens einzureihen, und dafür weiß man zu wenig. Die Beschreibungen der Anfälle selbst lehren nichts, die Auskünfte über Beziehungen zwischen Anfällen und Erlebnissen sind mangelhaft und oft widersprechend. Am wahrscheinlichsten ist die Annahme, daß die Anfälle weit in Dostojewskis Kindheit zurückgehen, daß sie zuerst durch mildere Symptome vertreten waren und erst nach dem erschütternden Erlebnis im achtzehnten Jahr, nach der Ermordung des Vaters, die epileptische Form annahmen.[²](#freud-14-14-0026) Es wäre sehr passend, wenn sich bewahrheitete, daß sie während der Strafzeit in Sibirien völlig sistiert hätten, aber andere Angaben widersprechen dem.[³](#freud-14-14-0027) Die unverkennbare Beziehung zwischen der Vatertötung in den Brüdern Karamasoff und dem Schicksal von Dostojewskis Vater ist mehr als einem Biographen aufgefallen und hat sie zu einem Hinweis auf eine „gewisse moderne psychologische Richtung“ veranlaßt. Die psychoanalytische Betrachtung, denn diese ist gemeint, ist versucht, in diesem Ereignis das schwerste Trauma und in Dostojewskis Reaktion darauf den Angelpunkt seiner Neurose zu erkennen.
 
 <!-- id: freud-14-14-0026 -->
 
@@ -131,9 +133,25 @@ Es ist überaus wahrscheinlich, daß Dostojewskis Epilepsie von der zweiten Art 
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
 <!-- gw-note-anchor: freud-14-14-0009 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-14-0009) Vgl. hiezu den Aufsatz „Dostojewskis Heilige Krankheit“ von Rene Fülöp-Miller in „Wissen und Leben“ 1924, Heft 19/20. Besonderes Interesse erweckt die Mitteilung, daß sich in des Dichters Kindheit „etwas Furchtbares, Unvergeßliches und Qualvolles“ ereignet habe, auf das die ersten Anzeichen seines Leidens zurückzuführen seien (Suworin in einem Artikel der „Nowoje Wremja“ 1881, nach dem Zitat in der Einleitung zu „Dostojewski am Roulette“ p. XLV). Ferner Orest Miller in „Dostojewskis autobiographische Schriften“: „Es gibt über die Krankheit Fjodor Michailowitschs allerdings noch eine besondere Aussage, die sich auf seine früheste Jugend bezieht und die Krankheit mit einem tragischen Fall in dem Familienleben der Eltern Dostojewskis in Verbindung bringt. Doch obgleich mir diese Aussage von einem Menschen, der Fjodor Michailowitsch sehr nahe stand, mündlich mitgeteilt worden ist, kann ich mich nicht entschließen, da ich von keiner Seite eine Bestätigung dieses Gerüchts erhalten habe, die erwähnte Angabe hier ausführlich und genau wiederzugeben“ (S. 140). Biographik und Neurosenforschung können dieser Diskretion nicht zu Dank verpflichtet sein.
+> [2)](#freud-14-14-0009) Vgl. hiezu den Aufsatz „Dostojewskis Heilige Krankheit“ von Rene Fülöp-Miller in „Wissen und Leben“ 1924, Heft 19/20. Besonderes Interesse erweckt die Mitteilung, daß sich in des Dichters Kindheit „etwas Furchtbares, Unvergeßliches und Qualvolles“ ereignet habe, auf das die ersten Anzeichen seines Leidens zurückzuführen seien (Suworin in einem Artikel der „Nowoje Wremja“ 1881, nach dem Zitat in der Einleitung zu „Dostojewski am Roulette“ p. XLV). Ferner Orest Miller in „Dostojewskis autobiographische Schriften“: „Es gibt über die Krankheit Fjodor Michailowitschs allerdings noch eine besondere Aussage, die sich auf seine früheste Jugend bezieht und die Krankheit mit einem tragischen Fall in dem Familienleben der Eltern Dostojewskis in Verbindung bringt. Doch obgleich mir diese Aussage von einem Menschen, der Fjodor Michailowitsch sehr nahe stand, mündlich mitgeteilt worden ist, kann ich mich nicht entschließen, da ich von keiner Seite eine Bestätigung dieses Gerüchts erhalten habe, die erwähnte Angabe hier ausführlich und genau wiederzugeben“ (S. 140). Biographik und Neurosenforschung können dieser Diskretion nicht zu Dank verpflichtet sein.
+
+<!-- id: freud-14-14-0027 -->
+
+<a id="freud-14-14-0027"></a>
+
+<!-- gw-pages: 405 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 12 -->
+<!-- gw-note-anchor: freud-14-14-0009 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-14-14-0009) Die meisten Angaben, darunter Dostojewskis eigene Auskunft, behaupten vielmehr, daß die Krankheit erst während der sibirischen Strafzeit ihren definitiven, epileptischen Charakter angenommen habe. Leider hat man Grund, den autobiographischen Mitteilungen der Neurotiker zu mißtrauen. Die Erfahrung zeigt, daß ihre Erinnerung Verfälschungen unternimmt, die dazu bestimmt sind, einen unliebsamen Kausalzusammenhang zu zerreißen. Doch scheint es gesichert, daß der Aufenthalt im sibirischen Kerker auch den Krankheitszustand Dostojewskis eingreifend verändert hat. Vgl. hiezu: „Dostojewskis Heilige Krankheit" (S. 1186).
 
 <!-- id: freud-14-14-0010 -->
 
@@ -141,7 +159,7 @@ Es ist überaus wahrscheinlich, daß Dostojewskis Epilepsie von der zweiten Art 
 
 <!-- gw-pages: 405 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 12 -->
+<!-- gw-order: 13 -->
 <!-- gw-type: body -->
 
 Wenn ich es aber unternehme, diese Aufstellung psychoanalytisch zu begründen, muß ich befürchten, allen denen unverständlich zu bleiben, die mit den Ausdrucksweisen und Lehren der Psychoanalyse nicht vertraut sind.
@@ -152,22 +170,10 @@ Wenn ich es aber unternehme, diese Aufstellung psychoanalytisch zu begründen, m
 
 <!-- gw-pages: 405,406 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 14 -->
 <!-- gw-type: body -->
 
 Wir haben einen gesicherten Ausgangspunkt. Wir kennen den Sinn der ersten Anfälle Dostojewskis in seinen jungen Jahren lange vor dem Auftreten der „Epilepsie“. Diese Anfälle hatten Todesbedeutung, sie wurden von Todesangst eingeleitet und bestanden in lethargischen Schlafzuständen. Als plötzliche, grundlose Schwermut kam sie (die Krankheit) zuerst über ihn, da er noch ein Knabe war; ein Gefühl, so erzählte er später seinem Freunde Solowjoff, als ob er sogleich sterben müßte; und tatsächlich folgte dann auch ein dem wirklichen Tode vollkommen ähnlicher Zustand . . . Sein Bruder Andree hat berichtet, daß Fedor schon in jungen Jahren vor dem Einschlafen Zettelchen hinzulegen pflegte, er fürchte in der Nacht in den scheintodähnlichen Schlaf zu verfallen und bitte darum, man möge ihn erst nach fünf Tagen beerdigen lassen. („Dostojewski am Roulette“, Einleitung Seite LX.)
-
-<!-- id: freud-14-14-0027 -->
-
-<a id="freud-14-14-0027"></a>
-
-<!-- gw-pages: 405 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 14 -->
-<!-- gw-note-anchor: freud-14-14-0009 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-14-14-0009) Die meisten Angaben, darunter Dostojewskis eigene Auskunft, behaupten vielmehr, daß die Krankheit erst während der sibirischen Strafzeit ihren definitiven, epileptischen Charakter angenommen habe. Leider hat man Grund, den autobiographischen Mitteilungen der Neurotiker zu mißtrauen. Die Erfahrung zeigt, daß ihre Erinnerung Verfälschungen unternimmt, die dazu bestimmt sind, einen unliebsamen Kausalzusammenhang zu zerreißen. Doch scheint es gesichert, daß der Aufenthalt im sibirischen Kerker auch den Krankheitszustand Dostojewskis eingreifend verändert hat. Vgl. hiezu: „Dostojewskis Heilige Krankheit" (S. 1186).
 
 <!-- id: freud-14-14-0012 -->
 
@@ -189,7 +195,7 @@ Wir kennen den Sinn und die Absicht solcher Todesanfälle. Sie bedeuten eine Ide
 <!-- gw-order: 16 -->
 <!-- gw-type: body -->
 
-Der Vatermord ist nach bekannter Auffassung das Haupt- und Urverbrechen der Menschheit wie des Einzelnen.[¹](#freud-14-14-0028) Er ist jedenfalls die Hauptquelle des Schuldgefühls, wir wissen nicht, ob die einzige; die Untersuchungen konnten den seelischen Ursprung von Schuld und Sühnebedürfnis noch nicht sicherstellen. Er braucht aber nicht die einzige zu sein. Die psychologische Situation ist kompliziert und bedarf einer Erläuterung. Das Verhältnis des Knaben zum Vater ist ein, wie wir sagen, ambivalentes. Außer dem Haß, der den Vater als Rivalen beseitigen möchte, ist regelmäßig ein Maß von Zärtlichkeit für ihn vorhanden. Beide Einstellungen treten zur Vateridentifizierung zusammen, man möchte an Stelle des Vaters sein, weil man ihn bewundert, so sein möchte wie er und weil man ihn wegschaffen will. Diese ganze Entwicklung stößt nun auf ein mächtiges Hindernis. In einem gewissen Moment lernt das Kind verstehen, daß der Versuch, den Vater als Rivalen zu beseitigen, von ihm durch die Kastration gestraft werden würde. Aus Kastrationsangst, also im Interesse der Bewahrung seiner Männlichkeit, gibt es also den Wunsch nach dem Besitz der Mutter und der Beseitigung des Vaters auf. Soweit er im Unbewußten erhalten bleibt, bildet er die Grundlage des Schuldgefühls. Wir glauben hierin normale Vorgänge beschrieben zu haben, das normale Schicksal des sogenannten Ödipuskomplexes; eine wichtige Ergänzung haben wir allerdings noch nachzutragen.
+Der Vatermord ist nach bekannter Auffassung das Haupt- und Urverbrechen der Menschheit wie des Einzelnen.[⁴](#freud-14-14-0028) Er ist jedenfalls die Hauptquelle des Schuldgefühls, wir wissen nicht, ob die einzige; die Untersuchungen konnten den seelischen Ursprung von Schuld und Sühnebedürfnis noch nicht sicherstellen. Er braucht aber nicht die einzige zu sein. Die psychologische Situation ist kompliziert und bedarf einer Erläuterung. Das Verhältnis des Knaben zum Vater ist ein, wie wir sagen, ambivalentes. Außer dem Haß, der den Vater als Rivalen beseitigen möchte, ist regelmäßig ein Maß von Zärtlichkeit für ihn vorhanden. Beide Einstellungen treten zur Vateridentifizierung zusammen, man möchte an Stelle des Vaters sein, weil man ihn bewundert, so sein möchte wie er und weil man ihn wegschaffen will. Diese ganze Entwicklung stößt nun auf ein mächtiges Hindernis. In einem gewissen Moment lernt das Kind verstehen, daß der Versuch, den Vater als Rivalen zu beseitigen, von ihm durch die Kastration gestraft werden würde. Aus Kastrationsangst, also im Interesse der Bewahrung seiner Männlichkeit, gibt es also den Wunsch nach dem Besitz der Mutter und der Beseitigung des Vaters auf. Soweit er im Unbewußten erhalten bleibt, bildet er die Grundlage des Schuldgefühls. Wir glauben hierin normale Vorgänge beschrieben zu haben, das normale Schicksal des sogenannten Ödipuskomplexes; eine wichtige Ergänzung haben wir allerdings noch nachzutragen.
 
 <!-- id: freud-14-14-0028 -->
 
@@ -199,9 +205,11 @@ Der Vatermord ist nach bekannter Auffassung das Haupt- und Urverbrechen der Mens
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
 <!-- gw-note-anchor: freud-14-14-0013 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-14-0013) Siehe des Verf. „Totem und Tabu" (Ges. Werke, Bd. IX).
+> [4)](#freud-14-14-0013) Siehe des Verf. „Totem und Tabu" (Ges. Werke, Bd. IX).
 
 <!-- id: freud-14-14-0014 -->
 
@@ -278,7 +286,7 @@ Eines ist merkwürdig: in der Aura des Anfalles wird ein Moment der höchsten Se
 <!-- gw-order: 24 -->
 <!-- gw-type: body -->
 
-Wer den komplizierten Bedeutungswandel hysterischer Symptome kennt, wird verstehen, daß hier kein Versuch unternommen wird, den Sinn der Anfälle Dostojewskis über diesen Anfang hinaus zu ergründen.[¹](#freud-14-14-0029) Genug, daß man annehmen darf, ihr ursprünglicher Sinn sei hinter allen späteren Überlagerungen unverändert geblieben. Man darf sagen, Dostojewski ist niemals von der Gewissensbelastung durch die Absicht des Vatermordes frei geworden. Sie hat auch sein Verhalten zu den zwei anderen Gebieten bestimmt, auf denen die Vaterrelation maßgebend ist, zur staatlichen Autorität und zum Gottesglauben. Auf ersterem landete er bei der vollen Unterwerfung unter Väterchen Zar, der in der Wirklichkeit die Komödie der Tötung mit ihm einmal aufgeführt hatte, welche ihm sein Anfall so oft vorzuspielen pflegte. Die Buße gewann hier die Oberhand. Auf religiösem Gebiet blieb ihm mehr Freiheit, nach anscheinend guten Berichten soll er bis zum letzten Augenblick seines Lebens zwischen Gläubigkeit und Atheismus geschwankt haben. Sein großer Intellekt machte es ihm unmöglich, irgendeine der Denkschwierigkeiten, zu denen die Gläubigkeit führt, zu übersehen. In individueller Wiederholung einer welthistorischen Entwicklung hoffte er im Christusideal einen Ausweg und eine Schuldbefreiung zu finden, seine Leiden selbst als Anspruch auf eine Christusrolle zu verwenden. Wenn er es im ganzen nicht zur Freiheit brachte und Reaktionär wurde, so kam es daher, daß die allgemein menschliche Sohnesschuld, auf der sich das religiöse Gefühl aufbaut, bei ihm eine überindividuelle Stärke erreicht hatte und selbst seiner großen Intelligenz unüberwindlich blieb. Wir setzen uns hier dem Vorwurf aus, daß wir die Unparteilichkeit der Analyse aufgeben und Dostojewski Wertungen unterziehen, die nur vom Parteistandpunkt einer gewissen Weltanschauung berechtigt sind. Ein Konservativer würde die Partei des Großinquisitors nehmen und anders über Dostojewski urteilen. Der Vorwurf ist berechtigt, zu seiner Milderung kann man nur sagen, daß die Entscheidung Dostojewskis durch seine Denkhemmung infolge seiner Neurose bestimmt erscheint.
+Wer den komplizierten Bedeutungswandel hysterischer Symptome kennt, wird verstehen, daß hier kein Versuch unternommen wird, den Sinn der Anfälle Dostojewskis über diesen Anfang hinaus zu ergründen.[⁵](#freud-14-14-0029) Genug, daß man annehmen darf, ihr ursprünglicher Sinn sei hinter allen späteren Überlagerungen unverändert geblieben. Man darf sagen, Dostojewski ist niemals von der Gewissensbelastung durch die Absicht des Vatermordes frei geworden. Sie hat auch sein Verhalten zu den zwei anderen Gebieten bestimmt, auf denen die Vaterrelation maßgebend ist, zur staatlichen Autorität und zum Gottesglauben. Auf ersterem landete er bei der vollen Unterwerfung unter Väterchen Zar, der in der Wirklichkeit die Komödie der Tötung mit ihm einmal aufgeführt hatte, welche ihm sein Anfall so oft vorzuspielen pflegte. Die Buße gewann hier die Oberhand. Auf religiösem Gebiet blieb ihm mehr Freiheit, nach anscheinend guten Berichten soll er bis zum letzten Augenblick seines Lebens zwischen Gläubigkeit und Atheismus geschwankt haben. Sein großer Intellekt machte es ihm unmöglich, irgendeine der Denkschwierigkeiten, zu denen die Gläubigkeit führt, zu übersehen. In individueller Wiederholung einer welthistorischen Entwicklung hoffte er im Christusideal einen Ausweg und eine Schuldbefreiung zu finden, seine Leiden selbst als Anspruch auf eine Christusrolle zu verwenden. Wenn er es im ganzen nicht zur Freiheit brachte und Reaktionär wurde, so kam es daher, daß die allgemein menschliche Sohnesschuld, auf der sich das religiöse Gefühl aufbaut, bei ihm eine überindividuelle Stärke erreicht hatte und selbst seiner großen Intelligenz unüberwindlich blieb. Wir setzen uns hier dem Vorwurf aus, daß wir die Unparteilichkeit der Analyse aufgeben und Dostojewski Wertungen unterziehen, die nur vom Parteistandpunkt einer gewissen Weltanschauung berechtigt sind. Ein Konservativer würde die Partei des Großinquisitors nehmen und anders über Dostojewski urteilen. Der Vorwurf ist berechtigt, zu seiner Milderung kann man nur sagen, daß die Entscheidung Dostojewskis durch seine Denkhemmung infolge seiner Neurose bestimmt erscheint.
 
 <!-- id: freud-14-14-0029 -->
 
@@ -288,9 +296,11 @@ Wer den komplizierten Bedeutungswandel hysterischer Symptome kennt, wird versteh
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
 <!-- gw-note-anchor: freud-14-14-0020 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-14-0020) Siehe „Totem und Tabu“. Die beste Auskunft über den Sinn und Inhalt seiner Anfälle gibt Dostojewski selbst, wenn er seinem Freunde Strachoff mitteilt, daß seine Reizbarkeit und Depression nach einem epileptischen Anfall darin begründet sei, daß er sich als Verbrecher erscheine und das Gefühl nicht los werden könne, eine ihm unbekannte Schuld auf sich geladen, eine große Missetat verübt zu haben, die ihn bedrücke („Dostojewskis Heilige Krankheit“, S. 1188). In solchen Anklagen erblickt die Psychoanalyse ein Stück Erkenntnis der „psychischen Realität“ und bemüht sich, die unbekannte Schuld dem Bewußtsein bekannt zu machen.
+> [5)](#freud-14-14-0020) Siehe „Totem und Tabu“. Die beste Auskunft über den Sinn und Inhalt seiner Anfälle gibt Dostojewski selbst, wenn er seinem Freunde Strachoff mitteilt, daß seine Reizbarkeit und Depression nach einem epileptischen Anfall darin begründet sei, daß er sich als Verbrecher erscheine und das Gefühl nicht los werden könne, eine ihm unbekannte Schuld auf sich geladen, eine große Missetat verübt zu haben, die ihn bedrücke („Dostojewskis Heilige Krankheit“, S. 1188). In solchen Anklagen erblickt die Psychoanalyse ein Stück Erkenntnis der „psychischen Realität“ und bemüht sich, die unbekannte Schuld dem Bewußtsein bekannt zu machen.
 
 <!-- id: freud-14-14-0021 -->
 
@@ -312,18 +322,7 @@ Es ist kaum ein Zufall, daß drei Meisterwerke der Literatur aller Zeiten das gl
 <!-- gw-order: 27 -->
 <!-- gw-type: body -->
 
-Die Veröffentlichung seines Nachlasses und der Tagebücher seiner Frau hat eine Episode seines Lebens grell beleuchtet, die Zeit, da Dostojewski in Deutschland von der Spielsucht besessen war. („Dostojewski am Roulette.“) Ein unverkennbarer Anfall von pathologischer Leidenschaft, der auch von keiner Seite anders gewertet werden konnte. Es fehlte nicht an Rationalisierungen für dies merkwürdige und unwürdige Tun. Das Schuldgefühl hatte sich, wie nicht selten bei Neurotikern, eine greifbare Vertretung durch eine Schuldenlast geschaffen und Dostojewski konnte vorschützen, daß er sich durch den Spielgewinn die Möglichkeit erwerben wolle, nach Rußland zurückzukommen, ohne von seinen Gläubigern eingesperrt zu werden. Aber das war nur Vorwand, Dostojewski war scharfsinnig genug, es zu erkennen, und ehrlich genug, es zu gestehen. Er wußte, die Hauptsache war das Spiel an und für sich, le jeu pour le jeu.[¹](#freud-14-14-0030) Alle Einzelheiten seines triebhaft unsinnigen Benehmens beweisen dies und noch etwas anderes. Er ruhte nie, ehe er nicht alles verloren hatte. Das Spiel war ihm auch ein Weg zur Selbstbestrafung. Er hatte ungezählte Male der jungen Frau sein Wort oder sein Ehrenwort gegeben, nicht mehr zu spielen oder an diesem Tag nicht mehr zu spielen, und er brach es, wie sie sagt, fast immer. Hatte er durch Verluste sich und sie ins äußerste Elend gebracht, so zog er daraus eine zweite pathologische Befriedigung. Er konnte sich vor ihr beschimpfen, demütigen, sie auffordern, ihn zu verachten, zu bedauern, daß sie ihn alten Sünder geheiratet, und nach dieser Entlastung des Gewissens ging dies Spiel am nächsten Tag weiter. Und die junge Frau gewöhnte sich an diesen Zyklus, weil sie bemerkt hatte, daß dasjenige, von dem in Wirklichkeit allein die Rettung zu erwarten war, die literarische Produktion, nie besser vor sich ging, als nachdem sie alles verloren und ihre letzte Habe verpfändet hatten. Sie verstand den Zusammenhang natürlich nicht. Wenn sein Schuldgefühl durch die Bestrafungen befriedigt war, die er selbst über sich verhängt hatte, dann ließ seine Arbeitshemmung nach, dann gestattete er sich, einige Schritte auf dem Wege zum Erfolg zu tun.[²](#freud-14-14-0031)
-
-<!-- id: freud-14-14-0023 -->
-
-<a id="freud-14-14-0023"></a>
-
-<!-- gw-pages: 415,416,417 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 28 -->
-<!-- gw-type: body -->
-
-Welches Stück längst verschütteten Kinderlebens sich im Spielzwang Wiederholung erzwingt, läßt sich unschwer in Anlehnung an eine Novelle eines jüngeren Dichters erraten. Stefan Zweig, der übrigens Dostojewski selbst eine Studie gewidmet hat („Drei Meister“), erzählt in seiner Sammlung von drei Novellen „Die Verwirrung der Gefühle“ eine Geschichte, die er „Vierundzwanzig Stunden aus dem Leben einer Frau“ betitelt. Das kleine Meisterwerk will angeblich nur dartun, ein wie unverantwortliches Wesen das Weib ist, zu welchen es selbst überraschenden Überschreitungen es durch einen unerwarteten Lebenseindruck gedrängt werden kann. Allein die Novelle sagt weit mehr, stellt ohne solche entschuldigende Tendenz etwas ganz anderes, allgemein Menschliches oder vielmehr Männliches dar, wenn man sie einer analytischen Deutung unterzieht, und eine solche Deutung ist so aufdringlich nahe gelegt, daß man sie nicht abweisen kann. Es ist bezeichnend für die Natur des künstlerischen Schaffens, daß der mir befreundete Dichter auf Befragen versichern konnte, daß die ihm mitgeteilte Deutung seinem Wissen und seiner Absicht völlig fremd gewesen sei, obwohl in die Erzählung manche Details eingeflochten sind, die geradezu berechnet scheinen, auf die geheime Spur hinzuweisen. In der Novelle Zweigs erzählt eine vornehme ältere Dame dem Dichter ein Erlebnis, das sie vor mehr als zwanzig Jahren betroffen hat. Früh verwitwet, Mutter zweier Söhne, die sie nicht mehr brauchten, von allen Lebenserwartungen abgewendet, geriet sie in ihrem zweiundvierzigsten Jahr auf einer ihrer zwecklosen Reisen in den Spielsaal des Kasinos von Monaco und wurde unter all den merkwürdigen Eindrücken des Orts bald von dem Anblick zweier Hände fasziniert, die alle Empfindungen des unglücklichen Spielers mit erschütternder Aufrichtigkeit und Intensität zu verraten schienen. Diese Hände gehörten einem schönen Jüngling, — der Dichter gibt ihm wie absichtslos das Alter des ersten Sohnes der Zuschauerin, — der, nachdem er alles verloren, in tiefster Verzweiflung den Saal verläßt, voraussichtlich um im Park sein hoffnungsloses Leben zu beenden. Eine unerklärliche Sympathie zwingt sie, ihm zu folgen und alle Versuche zu seiner Rettung zu unternehmen. Er hält sie für eine der am Orte so zahlreichen zudringlichen Frauen und will sie abschütteln, aber sie bleibt bei ihm und sieht sich auf die natürlichste Weise genötigt, seine Unterkunft im Hotel und endlich sein Bett zu teilen. Nach dieser improvisierten Liebesnacht läßt sie sich von dem anscheinend beruhigten Jüngling unter den feierlichsten Umständen die Versicherung geben, daß er nie wieder spielen wird, stattet ihn mit Geld für die Heimreise aus und verspricht, ihn vor Abgang des Zuges auf dem Bahnhof zu treffen. Dann aber erwacht in ihr eine große Zärtlichkeit für ihn, sie will alles opfern, um ihn zu behalten, beschließt, mit ihm zu reisen, anstatt von ihm Abschied zu nehmen. Widrige Zufälligkeiten halten sie auf, so daß sie den Zug versäumt; in der Sehnsucht nach dem Verschwundenen sucht sie den Spielsaal wieder auf und findet dort entsetzt die Hände wieder, die zuerst ihre Sympathie entzündeten; der Pflichtvergessene ist zum Spiel zurückgekehrt. Sie mahnt ihn an sein Versprechen, aber von der Leidenschaft besessen, schilt er sie Spielverderberin, heißt sie gehen und wirft ihr das Geld hin, mit dem sie ihn loskaufen wollte. In tiefster Beschämung muß sie fliehen und kann später in Erfahrung bringen, daß es ihr nicht gelungen war, ihn vor dem Selbstmord zu bewahren.
+Die Veröffentlichung seines Nachlasses und der Tagebücher seiner Frau hat eine Episode seines Lebens grell beleuchtet, die Zeit, da Dostojewski in Deutschland von der Spielsucht besessen war. („Dostojewski am Roulette.“) Ein unverkennbarer Anfall von pathologischer Leidenschaft, der auch von keiner Seite anders gewertet werden konnte. Es fehlte nicht an Rationalisierungen für dies merkwürdige und unwürdige Tun. Das Schuldgefühl hatte sich, wie nicht selten bei Neurotikern, eine greifbare Vertretung durch eine Schuldenlast geschaffen und Dostojewski konnte vorschützen, daß er sich durch den Spielgewinn die Möglichkeit erwerben wolle, nach Rußland zurückzukommen, ohne von seinen Gläubigern eingesperrt zu werden. Aber das war nur Vorwand, Dostojewski war scharfsinnig genug, es zu erkennen, und ehrlich genug, es zu gestehen. Er wußte, die Hauptsache war das Spiel an und für sich, le jeu pour le jeu.[⁶](#freud-14-14-0030) Alle Einzelheiten seines triebhaft unsinnigen Benehmens beweisen dies und noch etwas anderes. Er ruhte nie, ehe er nicht alles verloren hatte. Das Spiel war ihm auch ein Weg zur Selbstbestrafung. Er hatte ungezählte Male der jungen Frau sein Wort oder sein Ehrenwort gegeben, nicht mehr zu spielen oder an diesem Tag nicht mehr zu spielen, und er brach es, wie sie sagt, fast immer. Hatte er durch Verluste sich und sie ins äußerste Elend gebracht, so zog er daraus eine zweite pathologische Befriedigung. Er konnte sich vor ihr beschimpfen, demütigen, sie auffordern, ihn zu verachten, zu bedauern, daß sie ihn alten Sünder geheiratet, und nach dieser Entlastung des Gewissens ging dies Spiel am nächsten Tag weiter. Und die junge Frau gewöhnte sich an diesen Zyklus, weil sie bemerkt hatte, daß dasjenige, von dem in Wirklichkeit allein die Rettung zu erwarten war, die literarische Produktion, nie besser vor sich ging, als nachdem sie alles verloren und ihre letzte Habe verpfändet hatten. Sie verstand den Zusammenhang natürlich nicht. Wenn sein Schuldgefühl durch die Bestrafungen befriedigt war, die er selbst über sich verhängt hatte, dann ließ seine Arbeitshemmung nach, dann gestattete er sich, einige Schritte auf dem Wege zum Erfolg zu tun.[⁷](#freud-14-14-0031)
 
 <!-- id: freud-14-14-0030 -->
 
@@ -331,11 +330,13 @@ Welches Stück längst verschütteten Kinderlebens sich im Spielzwang Wiederholu
 
 <!-- gw-pages: 415 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 29 -->
+<!-- gw-order: 28 -->
 <!-- gw-note-anchor: freud-14-14-0022 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-14-0022) „Die Hauptsache ist das Spiel selbst“, schrieb er in einem seiner Briefe. „Ich schwöre Ihnen, es handelt sich dabei nicht um Habgier, obwohl ich ja freilich vor allem Geld nötig hatte.“
+> [6)](#freud-14-14-0022) „Die Hauptsache ist das Spiel selbst“, schrieb er in einem seiner Briefe. „Ich schwöre Ihnen, es handelt sich dabei nicht um Habgier, obwohl ich ja freilich vor allem Geld nötig hatte.“
 
 <!-- id: freud-14-14-0031 -->
 
@@ -343,11 +344,24 @@ Welches Stück längst verschütteten Kinderlebens sich im Spielzwang Wiederholu
 
 <!-- gw-pages: 415 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 30 -->
+<!-- gw-order: 29 -->
 <!-- gw-note-anchor: freud-14-14-0022 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-14-14-0022) Immer blieb er so lange am Spieltisch, bis er alles verloren hatte, bis er vollständig vernichtet dastand. Nur wenn sich das Unheil ganz erfüllt hatte, wich endlich der Dämon von seiner Seele und überließ dem schöpferischen Genius den Platz. (René Fülöp-Miller, „Dostojewski am Roulette“ p. LXXXVI.)
+> [7)](#freud-14-14-0022) Immer blieb er so lange am Spieltisch, bis er alles verloren hatte, bis er vollständig vernichtet dastand. Nur wenn sich das Unheil ganz erfüllt hatte, wich endlich der Dämon von seiner Seele und überließ dem schöpferischen Genius den Platz. (René Fülöp-Miller, „Dostojewski am Roulette“ p. LXXXVI.)
+
+<!-- id: freud-14-14-0023 -->
+
+<a id="freud-14-14-0023"></a>
+
+<!-- gw-pages: 415,416,417 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 30 -->
+<!-- gw-type: body -->
+
+Welches Stück längst verschütteten Kinderlebens sich im Spielzwang Wiederholung erzwingt, läßt sich unschwer in Anlehnung an eine Novelle eines jüngeren Dichters erraten. Stefan Zweig, der übrigens Dostojewski selbst eine Studie gewidmet hat („Drei Meister“), erzählt in seiner Sammlung von drei Novellen „Die Verwirrung der Gefühle“ eine Geschichte, die er „Vierundzwanzig Stunden aus dem Leben einer Frau“ betitelt. Das kleine Meisterwerk will angeblich nur dartun, ein wie unverantwortliches Wesen das Weib ist, zu welchen es selbst überraschenden Überschreitungen es durch einen unerwarteten Lebenseindruck gedrängt werden kann. Allein die Novelle sagt weit mehr, stellt ohne solche entschuldigende Tendenz etwas ganz anderes, allgemein Menschliches oder vielmehr Männliches dar, wenn man sie einer analytischen Deutung unterzieht, und eine solche Deutung ist so aufdringlich nahe gelegt, daß man sie nicht abweisen kann. Es ist bezeichnend für die Natur des künstlerischen Schaffens, daß der mir befreundete Dichter auf Befragen versichern konnte, daß die ihm mitgeteilte Deutung seinem Wissen und seiner Absicht völlig fremd gewesen sei, obwohl in die Erzählung manche Details eingeflochten sind, die geradezu berechnet scheinen, auf die geheime Spur hinzuweisen. In der Novelle Zweigs erzählt eine vornehme ältere Dame dem Dichter ein Erlebnis, das sie vor mehr als zwanzig Jahren betroffen hat. Früh verwitwet, Mutter zweier Söhne, die sie nicht mehr brauchten, von allen Lebenserwartungen abgewendet, geriet sie in ihrem zweiundvierzigsten Jahr auf einer ihrer zwecklosen Reisen in den Spielsaal des Kasinos von Monaco und wurde unter all den merkwürdigen Eindrücken des Orts bald von dem Anblick zweier Hände fasziniert, die alle Empfindungen des unglücklichen Spielers mit erschütternder Aufrichtigkeit und Intensität zu verraten schienen. Diese Hände gehörten einem schönen Jüngling, — der Dichter gibt ihm wie absichtslos das Alter des ersten Sohnes der Zuschauerin, — der, nachdem er alles verloren, in tiefster Verzweiflung den Saal verläßt, voraussichtlich um im Park sein hoffnungsloses Leben zu beenden. Eine unerklärliche Sympathie zwingt sie, ihm zu folgen und alle Versuche zu seiner Rettung zu unternehmen. Er hält sie für eine der am Orte so zahlreichen zudringlichen Frauen und will sie abschütteln, aber sie bleibt bei ihm und sieht sich auf die natürlichste Weise genötigt, seine Unterkunft im Hotel und endlich sein Bett zu teilen. Nach dieser improvisierten Liebesnacht läßt sie sich von dem anscheinend beruhigten Jüngling unter den feierlichsten Umständen die Versicherung geben, daß er nie wieder spielen wird, stattet ihn mit Geld für die Heimreise aus und verspricht, ihn vor Abgang des Zuges auf dem Bahnhof zu treffen. Dann aber erwacht in ihr eine große Zärtlichkeit für ihn, sie will alles opfern, um ihn zu behalten, beschließt, mit ihm zu reisen, anstatt von ihm Abschied zu nehmen. Widrige Zufälligkeiten halten sie auf, so daß sie den Zug versäumt; in der Sehnsucht nach dem Verschwundenen sucht sie den Spielsaal wieder auf und findet dort entsetzt die Hände wieder, die zuerst ihre Sympathie entzündeten; der Pflichtvergessene ist zum Spiel zurückgekehrt. Sie mahnt ihn an sein Versprechen, aber von der Leidenschaft besessen, schilt er sie Spielverderberin, heißt sie gehen und wirft ihr das Geld hin, mit dem sie ihn loskaufen wollte. In tiefster Beschämung muß sie fliehen und kann später in Erfahrung bringen, daß es ihr nicht gelungen war, ihn vor dem Selbstmord zu bewahren.
 
 <!-- id: freud-14-14-0024 -->
 
@@ -358,7 +372,7 @@ Welches Stück längst verschütteten Kinderlebens sich im Spielzwang Wiederholu
 <!-- gw-order: 31 -->
 <!-- gw-type: body -->
 
-Diese glänzend erzählte, lückenlos motivierte Geschichte ist gewiß für sich allein existenzfähig und einer großen Wirkung auf den Leser sicher. Die Analyse lehrt aber, daß ihre Erfindung auf dem Urgrund einer Wunschphantasie der Pubertätszeit ruht, die bei manchen Personen selbst als bewußt erinnert wird. Die Phantasie lautet, die Mutter möge selbst den Jüngling ins sexuelle Leben einführen, um ihn vor den gefürchteten Schädlichkeiten der Onanie zu retten. Die so häufigen Erlösungsdichtungen haben denselben Ursprung. Das „Laster“ der Onanie ist durch das der Spielsucht ersetzt, die Betonung der leidenschaftlichen Tätigkeit der Hände ist für diese Ableitung verräterisch. Wirklich ist die Spielwut ein Äquivalent des alten Onaniezwanges, mit keinem anderen Wort als „Spielen“ ist in der Kinderstube die Betätigung der Hände am Genitale benannt worden. Die Unwiderstehlichkeit der Versuchung, die heiligen und doch nie gehaltenen Vorsätze, es nie wieder zu tun, die betäubende Lust und das böse Gewissen, man richte sich zugrunde (Selbstmord), sind bei der Ersetzung unverändert erhalten geblieben. Die Zweigsche Novelle wird zwar von der Mutter, nicht vom Sohne, erzählt. Es muß dem Sohne schmeicheln zu denken: wenn die Mutter wüßte, in welche Gefahren mich die Onanie bringt, würde sie mich gewiß durch die Gestattung aller Zärtlichkeiten an ihrem eigenen Leib vor ihnen retten. Die Gleichstellung der Mutter mit der Dirne, die der Jüngling in der Zweigschen Novelle vollzieht, gehört in den Zusammenhang derselben Phantasie. Sie macht die Unzugängliche leicht erreichbar; das böse Gewissen, das diese Phantasie begleitet, setzt den schlechten Ausgang der Dichtung durch. Es ist auch interessant zu bemerken, wie die der Novelle vom Dichter gegebene Fassade deren analytischen Sinn zu verhüllen sucht. Denn es ist sehr bestreitbar, daß das Liebesleben der Frau von plötzlichen und rätselhaften Impulsen beherrscht wird. Die Analyse deckt vielmehr eine zureichende Motivierung für das überraschende Benehmen der bis dahin von der Liebe abgewandten Frau auf. Dem Andenken ihres verlorenen Ehemannes getreu, hat sie sich gegen alle ihm ähnlichen Ansprüche gewappnet, aber -— darin behält die Phantasie des Sohnes Recht — einer ihr ganz unbewußten Liebesübertragung auf den Sohn war sie als Mutter nicht entgangen, und an dieser unbewachten Stelle kann das Schicksal sie packen. Wenn die Spielsucht mit ihren erfolglosen Abgewöhnungskämpfen und ihren Gelegenheiten zur Selbstbestrafung eine Wiederholung des Onaniezwanges ist, so werden wir nicht verwundert sein, daß sie sich im Leben Dostojewskis einen so großen Raum erobert hat. Wir finden doch keinen Fall von schwerer Neurose, in dem die autoerotische Befriedigung der Frühzeit und der Pubertätszeit nicht ihre Rolle gespielt hätte, und die Beziehungen zwischen den Bemühungen, sie zu unterdrücken, und der Angst vor dem Vater sind zu sehr bekannt, um mehr als einer Erwähnung zu bedürfen.[¹](#freud-14-14-0032)
+Diese glänzend erzählte, lückenlos motivierte Geschichte ist gewiß für sich allein existenzfähig und einer großen Wirkung auf den Leser sicher. Die Analyse lehrt aber, daß ihre Erfindung auf dem Urgrund einer Wunschphantasie der Pubertätszeit ruht, die bei manchen Personen selbst als bewußt erinnert wird. Die Phantasie lautet, die Mutter möge selbst den Jüngling ins sexuelle Leben einführen, um ihn vor den gefürchteten Schädlichkeiten der Onanie zu retten. Die so häufigen Erlösungsdichtungen haben denselben Ursprung. Das „Laster“ der Onanie ist durch das der Spielsucht ersetzt, die Betonung der leidenschaftlichen Tätigkeit der Hände ist für diese Ableitung verräterisch. Wirklich ist die Spielwut ein Äquivalent des alten Onaniezwanges, mit keinem anderen Wort als „Spielen“ ist in der Kinderstube die Betätigung der Hände am Genitale benannt worden. Die Unwiderstehlichkeit der Versuchung, die heiligen und doch nie gehaltenen Vorsätze, es nie wieder zu tun, die betäubende Lust und das böse Gewissen, man richte sich zugrunde (Selbstmord), sind bei der Ersetzung unverändert erhalten geblieben. Die Zweigsche Novelle wird zwar von der Mutter, nicht vom Sohne, erzählt. Es muß dem Sohne schmeicheln zu denken: wenn die Mutter wüßte, in welche Gefahren mich die Onanie bringt, würde sie mich gewiß durch die Gestattung aller Zärtlichkeiten an ihrem eigenen Leib vor ihnen retten. Die Gleichstellung der Mutter mit der Dirne, die der Jüngling in der Zweigschen Novelle vollzieht, gehört in den Zusammenhang derselben Phantasie. Sie macht die Unzugängliche leicht erreichbar; das böse Gewissen, das diese Phantasie begleitet, setzt den schlechten Ausgang der Dichtung durch. Es ist auch interessant zu bemerken, wie die der Novelle vom Dichter gegebene Fassade deren analytischen Sinn zu verhüllen sucht. Denn es ist sehr bestreitbar, daß das Liebesleben der Frau von plötzlichen und rätselhaften Impulsen beherrscht wird. Die Analyse deckt vielmehr eine zureichende Motivierung für das überraschende Benehmen der bis dahin von der Liebe abgewandten Frau auf. Dem Andenken ihres verlorenen Ehemannes getreu, hat sie sich gegen alle ihm ähnlichen Ansprüche gewappnet, aber -— darin behält die Phantasie des Sohnes Recht — einer ihr ganz unbewußten Liebesübertragung auf den Sohn war sie als Mutter nicht entgangen, und an dieser unbewachten Stelle kann das Schicksal sie packen. Wenn die Spielsucht mit ihren erfolglosen Abgewöhnungskämpfen und ihren Gelegenheiten zur Selbstbestrafung eine Wiederholung des Onaniezwanges ist, so werden wir nicht verwundert sein, daß sie sich im Leben Dostojewskis einen so großen Raum erobert hat. Wir finden doch keinen Fall von schwerer Neurose, in dem die autoerotische Befriedigung der Frühzeit und der Pubertätszeit nicht ihre Rolle gespielt hätte, und die Beziehungen zwischen den Bemühungen, sie zu unterdrücken, und der Angst vor dem Vater sind zu sehr bekannt, um mehr als einer Erwähnung zu bedürfen.[⁸](#freud-14-14-0032)
 
 <!-- id: freud-14-14-0032 -->
 
@@ -368,6 +382,8 @@ Diese glänzend erzählte, lückenlos motivierte Geschichte ist gewiß für sich
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
 <!-- gw-note-anchor: freud-14-14-0024 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-14-0024) Die meisten der hier vorgetragenen Ansichten sind auch in der 1923 erschienenen trefflichen Schrift von Jolan Neufeld, „Dostojewski, Skizze zu seiner Psychoanalyse" (Imago-Bücher, Nr. IV), enthalten.
+> [8)](#freud-14-14-0024) Die meisten der hier vorgetragenen Ansichten sind auch in der 1923 erschienenen trefflichen Schrift von Jolan Neufeld, „Dostojewski, Skizze zu seiner Psychoanalyse" (Imago-Bücher, Nr. IV), enthalten.

@@ -45,13 +45,27 @@ GW VIII, 389–420 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 Die Psychoanalyse ist ein ärztliches Verfahren, welches die Heilung gewisser Formen von Nervosität (Neurosen) mittels einer psychologischen Technik anstrebt. In einer kleinen, 1910 veröffentlichten Schrift habe ich die Entwicklung der Psychoanalyse aus dem kathartischen Verfahren von J. Breuer und ihre Beziehung zu den Lehren von Charcot und P. Janet dargestellt.[¹](#freud-08-21-0006)
 
+<!-- id: freud-08-21-0006 -->
+
+<a id="freud-08-21-0006"></a>
+
+<!-- gw-pages: 390 -->
+<!-- gw-status: read -->
+<!-- gw-order: 4 -->
+<!-- gw-note-anchor: freud-08-21-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-08-21-0003) Über Psychoanalyse, 6. Aufl. 1922. &#91;Enthalten in diesem Bande der Gesamtausgabe.&#93;
+
 <!-- id: freud-08-21-0004 -->
 
 <a id="freud-08-21-0004"></a>
 
 <!-- gw-pages: 390 -->
 <!-- gw-status: read -->
-<!-- gw-order: 4 -->
+<!-- gw-order: 5 -->
 <!-- gw-type: body -->
 
 Als Beispiele der Krankheitsformen, welche der psychoanalytischen Therapie zugänglich sind, kann man die hysterischen Krämpfe und Hemmungserscheinungen sowie die mannigfaltigen Symptome der Zwangsneurose (Zwangsvorstellungen, Zwangshandlungen) nennen. Es sind durchwegs Zustände, welche gelegentlich eine spontane Heilung zeigen und in launenhafter, bisher nicht verstandener Weise dem persönlichen Einfluß des Arztes unterliegen. Bei den schwereren Formen der eigentlichen Geistesstörungen leistet die Psychoanalyse therapeutisch nichts. Aber sowohl bei Psychosen wie bei den Neurosen gestattet sie, — zum erstenmal in der Geschichte der Medizin — einen Einblick in die Herkunft und in den Mechanismus dieser Erkrankungen zu gewinnen.
@@ -62,22 +76,10 @@ Als Beispiele der Krankheitsformen, welche der psychoanalytischen Therapie zugä
 
 <!-- gw-pages: 390,391 -->
 <!-- gw-status: read -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
 Diese ärztliche Bedeutung der Psychoanalyse würde indes den Versuch nicht rechtfertigen, sie einem Kreise von Gelehrten vorzustellen, die sich für die Synthese der Wissenschaften interessieren. Zumal da dies Unternehmen verfrüht erscheinen müßte, solange noch ein großer Teil der Psychiater und Neurologen sich ablehnend gegen das neue Heilverfahren benimmt und die Voraussetzungen wie die Ergebnisse desselben verwirft. Wenn ich diesen Versuch dennoch als legitim erachte, so berufe ich mich darauf, daß die Psychoanalyse auch bei anderen als Psychiatern Interesse beansprucht, indem sie verschiedene andere Wissensgebiete streift und unerwartete Beziehungen zwischen diesen und der Pathologie des Seelenlebens herstellt.
-
-<!-- id: freud-08-21-0006 -->
-
-<a id="freud-08-21-0006"></a>
-
-<!-- gw-pages: 390 -->
-<!-- gw-status: read -->
-<!-- gw-order: 6 -->
-<!-- gw-note-anchor: freud-08-21-0003 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-21-0003) Über Psychoanalyse, 6. Aufl. 1922. &#91;Enthalten in diesem Bande der Gesamtausgabe.&#93;
 
 <!-- id: freud-08-21-0007 -->
 
@@ -132,18 +134,7 @@ Die Fehlleistungen, also das Vergessen von sonst vertrauten Worten und Namen, vo
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
 
-Fehlleistungen sind das bequemste Material für jeden, der sich von der Glaubwürdigkeit der analytischen Auffassungen überzeugen lassen will. In einem kleinen, zuerst 1904 veröffentlichten Buche habe ich eine große Anzahl solcher Beispiele nebst ihrer Deutung mitgeteilt und habe diese Sammlung seither durch zahlreiche Beiträge anderer Beobachter bereichern können.[¹](#freud-08-21-0013)
-
-<!-- id: freud-08-21-0012 -->
-
-<a id="freud-08-21-0012"></a>
-
-<!-- gw-pages: 393 -->
-<!-- gw-status: read -->
-<!-- gw-order: 12 -->
-<!-- gw-type: body -->
-
-Als das häufigste Motiv zur Unterdrückung einer Absicht, welche dann genötigt ist, sich mit der Darstellung durch eine Fehlleistung zu begnügen, stellt sich die Vermeidung von Unlust heraus. So vergißt man hartnäckig Eigennamen, wenn man gegen die Träger derselben einen geheimen Groll hegt, man vergißt Vorsätze auszuführen, wenn man sie im Grunde genommen nur ungern ausgeführt hätte, z. B. nur um einer konventionellen Nötigung zu folgen. Man verliert Gegenstände, wenn man sich mit demjenigen verfeindet hat, an welchen dieser Gegenstand mahnt, von dem er z. B. geschenkt worden ist. Man irrt sich beim Einsteigen in einen Eisenbahnzug, wenn man diese Fahrt ungerne macht und lieber anderswo geblieben wäre. Am deutlichsten zeigt sich das Motiv der Vermeidung von Unlust beim Vergessen von Eindrücken und Erlebnissen, wie es bereits von mehreren Autoren vor der Zeit der Psychoanalyse bemerkt worden ist. Das Gedächtnis ist parteiisch und gerne bereit, alle jene Eindrücke von der Reproduktion auszuschließen, an denen ein peinlicher Affekt haftet, wenngleich diese Tendenz nicht in allen Fällen zur Verwirklichung gelangen kann.
+Fehlleistungen sind das bequemste Material für jeden, der sich von der Glaubwürdigkeit der analytischen Auffassungen überzeugen lassen will. In einem kleinen, zuerst 1904 veröffentlichten Buche habe ich eine große Anzahl solcher Beispiele nebst ihrer Deutung mitgeteilt und habe diese Sammlung seither durch zahlreiche Beiträge anderer Beobachter bereichern können.[²](#freud-08-21-0013)
 
 <!-- id: freud-08-21-0013 -->
 
@@ -151,11 +142,24 @@ Als das häufigste Motiv zur Unterdrückung einer Absicht, welche dann genötigt
 
 <!-- gw-pages: 393 -->
 <!-- gw-status: read -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 12 -->
 <!-- gw-note-anchor: freud-08-21-0011 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-21-0011) Zur Psychopathologie des Alltagslebens. &#91;10. Aufl., 1924. Enthalten im Band IV dieser Gesamtausgabe.&#93; Dazu Arbeiten von Maeder, A. A. Brill, E. Jones, O. Rank u. a.
+> [2)](#freud-08-21-0011) Zur Psychopathologie des Alltagslebens. &#91;10. Aufl., 1924. Enthalten im Band IV dieser Gesamtausgabe.&#93; Dazu Arbeiten von Maeder, A. A. Brill, E. Jones, O. Rank u. a.
+
+<!-- id: freud-08-21-0012 -->
+
+<a id="freud-08-21-0012"></a>
+
+<!-- gw-pages: 393 -->
+<!-- gw-status: read -->
+<!-- gw-order: 13 -->
+<!-- gw-type: body -->
+
+Als das häufigste Motiv zur Unterdrückung einer Absicht, welche dann genötigt ist, sich mit der Darstellung durch eine Fehlleistung zu begnügen, stellt sich die Vermeidung von Unlust heraus. So vergißt man hartnäckig Eigennamen, wenn man gegen die Träger derselben einen geheimen Groll hegt, man vergißt Vorsätze auszuführen, wenn man sie im Grunde genommen nur ungern ausgeführt hätte, z. B. nur um einer konventionellen Nötigung zu folgen. Man verliert Gegenstände, wenn man sich mit demjenigen verfeindet hat, an welchen dieser Gegenstand mahnt, von dem er z. B. geschenkt worden ist. Man irrt sich beim Einsteigen in einen Eisenbahnzug, wenn man diese Fahrt ungerne macht und lieber anderswo geblieben wäre. Am deutlichsten zeigt sich das Motiv der Vermeidung von Unlust beim Vergessen von Eindrücken und Erlebnissen, wie es bereits von mehreren Autoren vor der Zeit der Psychoanalyse bemerkt worden ist. Das Gedächtnis ist parteiisch und gerne bereit, alle jene Eindrücke von der Reproduktion auszuschließen, an denen ein peinlicher Affekt haftet, wenngleich diese Tendenz nicht in allen Fällen zur Verwirklichung gelangen kann.
 
 <!-- id: freud-08-21-0014 -->
 
@@ -210,7 +214,21 @@ Verdankt die Aufklärung der Fehlleistungen ihren theoretischen Wert der Leichti
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
-Ich habe das bedeutsame Thema der „Traumdeutung“ in einem 1900 veröffentlichten Werke behandelt und die Befriedigung gehabt, daß fast alle Mitarbeiter an der Psychoanalyse die darin vertretenen Lehren durch ihre Beiträge bestätigt und gefördert haben.[¹](#freud-08-21-0021) In allgemeiner Übereinstimmung wird behauptet, daß die Traumdeutung der Grundstein der psychoanalytischen Arbeit ist, und daß ihre Ergebnisse den wichtigsten Beitrag der Psychoanalyse zur Psychologie darstellen.
+Ich habe das bedeutsame Thema der „Traumdeutung“ in einem 1900 veröffentlichten Werke behandelt und die Befriedigung gehabt, daß fast alle Mitarbeiter an der Psychoanalyse die darin vertretenen Lehren durch ihre Beiträge bestätigt und gefördert haben.[³](#freud-08-21-0021) In allgemeiner Übereinstimmung wird behauptet, daß die Traumdeutung der Grundstein der psychoanalytischen Arbeit ist, und daß ihre Ergebnisse den wichtigsten Beitrag der Psychoanalyse zur Psychologie darstellen.
+
+<!-- id: freud-08-21-0021 -->
+
+<a id="freud-08-21-0021"></a>
+
+<!-- gw-pages: 396 -->
+<!-- gw-status: read -->
+<!-- gw-order: 19 -->
+<!-- gw-note-anchor: freud-08-21-0018 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-08-21-0018) Die Traumdeutung &#91;7. Aufl. 1922; enthalten im Band II und III dieser Gesamtausgabe&#93;. Dazu die kleinere Schrift: Über den Traum &#91;3. Aufl. 1921; enthalten im Band II/III dieser Gesamtausgabe&#93;. Andere Publikationen von O. Rank, W. Stekel, E. Jones, H. Silberer, A. A. Brill, A. Maeder, K. Abraham. S. Ferenczi u. a.
 
 <!-- id: freud-08-21-0019 -->
 
@@ -218,7 +236,7 @@ Ich habe das bedeutsame Thema der „Traumdeutung“ in einem 1900 veröffentlic
 
 <!-- gw-pages: 396 -->
 <!-- gw-status: read -->
-<!-- gw-order: 19 -->
+<!-- gw-order: 20 -->
 <!-- gw-type: body -->
 
 Ich kann hier weder die Technik, durch welche man die Deutung des Traumes gewinnt, darlegen, noch die Resultate begründen, zu welchen die psychoanalytische Bearbeitung des Traumes geführt hat. Ich muß mich auf die Aufstellung einiger neuer Begriffe, die Mitteilung der Ergebnisse und die Hervorhebung ihrer Bedeutung für die Normalpsychologie beschränken.
@@ -229,22 +247,10 @@ Ich kann hier weder die Technik, durch welche man die Deutung des Traumes gewinn
 
 <!-- gw-pages: 396,397 -->
 <!-- gw-status: read -->
-<!-- gw-order: 20 -->
+<!-- gw-order: 21 -->
 <!-- gw-type: body -->
 
 Die Psychoanalyse lehrt also: Jeder Traum ist sinnvoll, seine Fremdartigkeit rührt von Entstellungen her, die an dem Ausdruck seines Sinnes vorgenommen worden sind, seine Absurdität ist absichtlich und drückt Hohn, Spott und Widerspruch aus, seine Inkohärenz ist für die Deutung gleichgültig. Der Traum, wie wir ihn nach dem Erwachen erinnern, soll manifester Trauminhalt genannt werden. Durch die Deutungsarbeit an diesem wird man zu den latenten Traumgedanken geführt, welche sich hinter dem manifesten Inhalt verbergen und durch ihn vertreten lassen. Diese latenten Traumgedanken sind nicht mehr fremdartig, inkohärent oder absurd, es sind vollwertige Bestandteile unseres Wachdenkens. Den Prozeß, welcher die latenten Traumgedanken in den manifesten Trauminhalt verwandelt hat, heißen wir die Traumarbeit; er bringt die Entstellung zustande, in deren Folge wir die Traumgedanken im Trauminhalt nicht mehr erkennen.
-
-<!-- id: freud-08-21-0021 -->
-
-<a id="freud-08-21-0021"></a>
-
-<!-- gw-pages: 396 -->
-<!-- gw-status: read -->
-<!-- gw-order: 21 -->
-<!-- gw-note-anchor: freud-08-21-0018 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-21-0018) Die Traumdeutung &#91;7. Aufl. 1922; enthalten im Band II und III dieser Gesamtausgabe&#93;. Dazu die kleinere Schrift: Über den Traum &#91;3. Aufl. 1921; enthalten im Band II/III dieser Gesamtausgabe&#93;. Andere Publikationen von O. Rank, W. Stekel, E. Jones, H. Silberer, A. A. Brill, A. Maeder, K. Abraham. S. Ferenczi u. a.
 
 <!-- id: freud-08-21-0022 -->
 
@@ -288,7 +294,21 @@ Die Funktion der Traumarbeit ist immer nur die, den Schlaf zu erhalten. „Der T
 <!-- gw-order: 25 -->
 <!-- gw-type: body -->
 
-Man darf es wohl aussprechen, daß das psychoanalytische Studium der Träume den ersten Einblick in eine bisher nicht geahnte Tiefenpsychologie eröffnet hat.[¹](#freud-08-21-0028) Es werden grundstürzende Abänderungen der Normalpsychologie erforderlich sein, um sie in Einklang mit diesen neuen Einsichten zu bringen.
+Man darf es wohl aussprechen, daß das psychoanalytische Studium der Träume den ersten Einblick in eine bisher nicht geahnte Tiefenpsychologie eröffnet hat.[⁴](#freud-08-21-0028) Es werden grundstürzende Abänderungen der Normalpsychologie erforderlich sein, um sie in Einklang mit diesen neuen Einsichten zu bringen.
+
+<!-- id: freud-08-21-0028 -->
+
+<a id="freud-08-21-0028"></a>
+
+<!-- gw-pages: 398 -->
+<!-- gw-status: read -->
+<!-- gw-order: 26 -->
+<!-- gw-note-anchor: freud-08-21-0025 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [4)](#freud-08-21-0025) Eine Beziehung dieser psychischen Topik auf anatomische Lagerung oder histologische Schichtung wird von der Psychoanalyse derzeit zurückgewiesen.
 
 <!-- id: freud-08-21-0026 -->
 
@@ -296,7 +316,7 @@ Man darf es wohl aussprechen, daß das psychoanalytische Studium der Träume den
 
 <!-- gw-pages: 398 -->
 <!-- gw-status: read -->
-<!-- gw-order: 26 -->
+<!-- gw-order: 27 -->
 <!-- gw-type: body -->
 
 Es ist ganz unmöglich, im Rahmen dieser Darstellung das psychologische Interesse an der Traumdeutung zu erschöpfen. Vergessen wir nicht, daß wir nur hervorzuheben beabsichtigten, der Traum sei sinnvoll und sei ein Objekt der Psychologie, und setzen wir mit den Neuerwerbungen für die Psychologie auf pathologischem Gebiete fort.
@@ -307,22 +327,10 @@ Es ist ganz unmöglich, im Rahmen dieser Darstellung das psychologische Interess
 
 <!-- gw-pages: 398 -->
 <!-- gw-status: read -->
-<!-- gw-order: 27 -->
+<!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
 Die aus Traum und Fehlleistungen erschlossenen psychologischen Neuheiten müssen noch zur Aufkärung anderer Phänomene brauchbar werden, wenn wir an ihren Wert, ja auch nur an ihre Existenz glauben sollen. Und nun hat die Psychoanalyse wirklich gezeigt, daß die Annahmen der unbewußten Seelentätigkeit, der Zensur und der Verdrängung, der Entstellung und Ersatzbildung, welche wir durch die Analyse jener normalen Phänomene gewonnen haben, uns auch das erste Verständnis einer Reihe von pathologischen Phänomenen ermöglichen, uns sozusagen die Schlüssel zu allen Rätseln der Neurosenpsychologie in die Hände spielen. Der Traum wird so zum Normalvorbild aller psychopathologischen Bildungen. Wer den Traum versteht, kann auch den psychischen Mechanismus der Neurosen und Psychosen durchschauen.
-
-<!-- id: freud-08-21-0028 -->
-
-<a id="freud-08-21-0028"></a>
-
-<!-- gw-pages: 398 -->
-<!-- gw-status: read -->
-<!-- gw-order: 28 -->
-<!-- gw-note-anchor: freud-08-21-0025 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-21-0025) Eine Beziehung dieser psychischen Topik auf anatomische Lagerung oder histologische Schichtung wird von der Psychoanalyse derzeit zurückgewiesen.
 
 <!-- id: freud-08-21-0029 -->
 
@@ -443,18 +451,7 @@ Die detaillierten Ergebnisse der Psychoanalyse, welche für die allgemeine Psych
 <!-- gw-order: 39 -->
 <!-- gw-type: body -->
 
-Ich überschreite gewiß die gebräuchliche Wortbedeutung, wenn ich das Interesse des Sprachforschers für die Psychoanalyse postuliere. Unter Sprache muß hier nicht bloß der Ausdruck von Gedanken in Worten, sondern auch die Gebärdensprache und jede andere Art von Ausdruck seelischer Tätigkeit, wie die Schrift, verstanden werden. Dann aber darf man geltend machen, daß die Deutungen der Psychoanalyse zunächst Übersetzungen aus einer uns fremden Ausdrucksweise in die unserem Denken vertraute sind. Wenn wir einen Traum deuten, so übersetzen wir bloß einen gewissen Gedankeninhalt (die latenten Traumgedanken) aus der „Sprache des Traumes“ in die unseres Wachlebens. Man lernt dabei die Eigentümlichkeiten dieser Traumsprache kennen und gewinnt den Eindruck, daß sie einem in hohem Grade archaischen Ausdruckssystem angehört. So z. B. wird die Negation in der Sprache des Traumes niemals besonders bezeichnet. Gegensätze yertreten einander im Trauminhalt und werden durch dasselbe Element dargestellt. Oder, wie man auch sagen kann: in der Traumsprache sind die Begriffe noch ambivalent, vereinigen in sich entgegengesetzte Bedeutungen, wie es nach den Annahmen der Sprachforscher bei den ältesten Wurzeln der historischen Sprachen der Fall gewesen ist.[¹](#freud-08-21-0041) Ein anderer auffälliger Charakter unserer Traumsprache ist die überaus häufige Verwendung der Symbole, die in gewissem Maße eine Übersetzung des Trauminhaltes unabhängig von den individuellen Assoziationen gestatten. Das Wesen dieser Symbole ist von der Forschung noch nicht klar genug erfaßt; es sind Ersetzungen und Vergleichungen auf Grund von Ähnlichkeiten, die zum Teil klar zutage liegen; bei einem anderen Teile dieser Symbole ist aber das zu vermutende Tertium comparationis unserer bewußten Kenntnis abhanden gekommen. Gerade diese Symbole dürften aus den ältesten Phasen der Sprachentwicklung und Begriffsbildung stammen. Im Traume sind es vorwiegend die Sexualorgane und die sexuellen Verrichtungen, welche eine symbolische Darstellung, anstatt einer direkten, erfahren. Ein Sprachforscher, Hans Sperber (Upsala), hat erst kürzlich den Nachweis versucht, daß Worte, die ursprünglich sexuelle Tätigkeiten bedeuteten, auf Grund solcher Vergleichung zu einem außerordentlich reichen Bedeutungswandel gelangt sind.[²](#freud-08-21-0042)
-
-<!-- id: freud-08-21-0040 -->
-
-<a id="freud-08-21-0040"></a>
-
-<!-- gw-pages: 404,405 -->
-<!-- gw-status: read -->
-<!-- gw-order: 40 -->
-<!-- gw-type: body -->
-
-Wenn wir daran denken, daß die Darstellungsmittel des Traumes hauptsächlich visuelle Bilder, nicht Worte, sind, so wird uns der Vergleich des Traumes mit einem Schriftsystem noch passender erscheinen als der mit einer Sprache. In der Tat ist die Deutung eines Traumes durchaus analog der Entzifferung einer alten Bilderschrift, wie der ägyptischen Hieroglyphen. Es gibt hier wie dort Elemente, die nicht zur Deutung, respektive Lesung, bestimmt sind, sondern nur als Determinativa das Verständnis anderer Elemente sichern sollen. Die Vieldeutigkeit verschiedener Traumelemente findet ihr Gegenstück in diesen alten Schriftsystemen ebenso wie die Auslassung verschiedener Relationen, die hier wie dort aus dem Zusammenhange ergänzt werden müssen. Wenn eine solche Auffassung der Traumdarstellung noch keine weitere Ausführung gefunden hat, so geht dies auf den leicht begreiflichen Umstand zurück, daß dem Psychoanalytiker durchwegs jene Gesichtspunkte und Kenntnisse abgehen, mit denen der Sprachforscher an ein Thema wie das des Traumes herantreten würde.
+Ich überschreite gewiß die gebräuchliche Wortbedeutung, wenn ich das Interesse des Sprachforschers für die Psychoanalyse postuliere. Unter Sprache muß hier nicht bloß der Ausdruck von Gedanken in Worten, sondern auch die Gebärdensprache und jede andere Art von Ausdruck seelischer Tätigkeit, wie die Schrift, verstanden werden. Dann aber darf man geltend machen, daß die Deutungen der Psychoanalyse zunächst Übersetzungen aus einer uns fremden Ausdrucksweise in die unserem Denken vertraute sind. Wenn wir einen Traum deuten, so übersetzen wir bloß einen gewissen Gedankeninhalt (die latenten Traumgedanken) aus der „Sprache des Traumes“ in die unseres Wachlebens. Man lernt dabei die Eigentümlichkeiten dieser Traumsprache kennen und gewinnt den Eindruck, daß sie einem in hohem Grade archaischen Ausdruckssystem angehört. So z. B. wird die Negation in der Sprache des Traumes niemals besonders bezeichnet. Gegensätze yertreten einander im Trauminhalt und werden durch dasselbe Element dargestellt. Oder, wie man auch sagen kann: in der Traumsprache sind die Begriffe noch ambivalent, vereinigen in sich entgegengesetzte Bedeutungen, wie es nach den Annahmen der Sprachforscher bei den ältesten Wurzeln der historischen Sprachen der Fall gewesen ist.[⁵](#freud-08-21-0041) Ein anderer auffälliger Charakter unserer Traumsprache ist die überaus häufige Verwendung der Symbole, die in gewissem Maße eine Übersetzung des Trauminhaltes unabhängig von den individuellen Assoziationen gestatten. Das Wesen dieser Symbole ist von der Forschung noch nicht klar genug erfaßt; es sind Ersetzungen und Vergleichungen auf Grund von Ähnlichkeiten, die zum Teil klar zutage liegen; bei einem anderen Teile dieser Symbole ist aber das zu vermutende Tertium comparationis unserer bewußten Kenntnis abhanden gekommen. Gerade diese Symbole dürften aus den ältesten Phasen der Sprachentwicklung und Begriffsbildung stammen. Im Traume sind es vorwiegend die Sexualorgane und die sexuellen Verrichtungen, welche eine symbolische Darstellung, anstatt einer direkten, erfahren. Ein Sprachforscher, Hans Sperber (Upsala), hat erst kürzlich den Nachweis versucht, daß Worte, die ursprünglich sexuelle Tätigkeiten bedeuteten, auf Grund solcher Vergleichung zu einem außerordentlich reichen Bedeutungswandel gelangt sind.[⁶](#freud-08-21-0042)
 
 <!-- id: freud-08-21-0041 -->
 
@@ -462,11 +459,13 @@ Wenn wir daran denken, daß die Darstellungsmittel des Traumes hauptsächlich vi
 
 <!-- gw-pages: 404 -->
 <!-- gw-status: read -->
-<!-- gw-order: 41 -->
+<!-- gw-order: 40 -->
 <!-- gw-note-anchor: freud-08-21-0039 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-21-0039) Vgl. Abel, Über den Gegensinn der Urworte. Referat im „Jahrbuch für psychoanalytische und psychopathologische Forschungen“, II. Bd., 1910. (Enthalten in diesem Bande).
+> [5)](#freud-08-21-0039) Vgl. Abel, Über den Gegensinn der Urworte. Referat im „Jahrbuch für psychoanalytische und psychopathologische Forschungen“, II. Bd., 1910. (Enthalten in diesem Bande).
 
 <!-- id: freud-08-21-0042 -->
 
@@ -474,11 +473,24 @@ Wenn wir daran denken, daß die Darstellungsmittel des Traumes hauptsächlich vi
 
 <!-- gw-pages: 404 -->
 <!-- gw-status: read -->
-<!-- gw-order: 42 -->
+<!-- gw-order: 41 -->
 <!-- gw-note-anchor: freud-08-21-0039 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-21-0039) „Über den Einfluß sexueller Momente auf Entstehung und Entwicklung der Sprache“ (Imago I, 1912).
+> [6)](#freud-08-21-0039) „Über den Einfluß sexueller Momente auf Entstehung und Entwicklung der Sprache“ (Imago I, 1912).
+
+<!-- id: freud-08-21-0040 -->
+
+<a id="freud-08-21-0040"></a>
+
+<!-- gw-pages: 404,405 -->
+<!-- gw-status: read -->
+<!-- gw-order: 42 -->
+<!-- gw-type: body -->
+
+Wenn wir daran denken, daß die Darstellungsmittel des Traumes hauptsächlich visuelle Bilder, nicht Worte, sind, so wird uns der Vergleich des Traumes mit einem Schriftsystem noch passender erscheinen als der mit einer Sprache. In der Tat ist die Deutung eines Traumes durchaus analog der Entzifferung einer alten Bilderschrift, wie der ägyptischen Hieroglyphen. Es gibt hier wie dort Elemente, die nicht zur Deutung, respektive Lesung, bestimmt sind, sondern nur als Determinativa das Verständnis anderer Elemente sichern sollen. Die Vieldeutigkeit verschiedener Traumelemente findet ihr Gegenstück in diesen alten Schriftsystemen ebenso wie die Auslassung verschiedener Relationen, die hier wie dort aus dem Zusammenhange ergänzt werden müssen. Wenn eine solche Auffassung der Traumdarstellung noch keine weitere Ausführung gefunden hat, so geht dies auf den leicht begreiflichen Umstand zurück, daß dem Psychoanalytiker durchwegs jene Gesichtspunkte und Kenntnisse abgehen, mit denen der Sprachforscher an ein Thema wie das des Traumes herantreten würde.
 
 <!-- id: freud-08-21-0043 -->
 
@@ -676,7 +688,7 @@ Eine andere, weit überraschendere Aufdeckung hat zum Inhalt, daß von den infan
 <!-- gw-order: 60 -->
 <!-- gw-type: body -->
 
-In den allerletzten Jahren hat sich die psychoanalytische Arbeit darauf besonnen, daß der Satz „die Ontogenie sei eine Wiederholung der Phylogenie“ auch auf das Seelenleben anwendbar sein müsse,[¹](#freud-08-21-0061) und daraus ist eine neue Erweiterung des psychoanalytischen Interesses hervorgegangen.
+In den allerletzten Jahren hat sich die psychoanalytische Arbeit darauf besonnen, daß der Satz „die Ontogenie sei eine Wiederholung der Phylogenie“ auch auf das Seelenleben anwendbar sein müsse,[⁷](#freud-08-21-0061) und daraus ist eine neue Erweiterung des psychoanalytischen Interesses hervorgegangen.
 
 <!-- id: freud-08-21-0061 -->
 
@@ -686,9 +698,11 @@ In den allerletzten Jahren hat sich die psychoanalytische Arbeit darauf besonnen
 <!-- gw-status: read -->
 <!-- gw-order: 61 -->
 <!-- gw-note-anchor: freud-08-21-0060 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-21-0060) Abraham, Spielrein, Jung.
+> [7)](#freud-08-21-0060) Abraham, Spielrein, Jung.
 
 <!-- id: freud-08-21-0062 -->
 
@@ -721,18 +735,7 @@ Die Vergleichung der Kindheit des einzelnen Menschen mit der Frühgeschichte der
 <!-- gw-order: 64 -->
 <!-- gw-type: body -->
 
-Zunächst erscheint es durchaus möglich, die am Traum gewonnene psychoanalytische Auffassung auf Produkte der Völkerphantasie wie Mythus und Märchen zu übertragen.[¹](#freud-08-21-0066) Die Aufgabe einer Deutung dieser Gebilde liegt seit langem vor; man ahnt einen „geheimen Sinn“ derselben, man ist auf Abänderungen und auf Umwandlungen vorbereitet, welche diesen Sinn verdecken. Die Psychoanalyse bringt von ihren Arbeiten an Traum und Neurose die Schulung mit, welche die technischen Wege dieser Entstellungen erraten kann. Sie kann aber auch in einer Reihe von Fällen die verborgenen Motive aufdecken, welche diese Wandlungen des Mythus von seinem ursprünglichen Sinn verursacht haben. Den ersten Anstoß zur Mythenbildung kann sie nicht in einem theoretischen Bedürfnis nach Erklärung der Naturerscheinungen und nach Rechenschaft für unverständlich gewordene Kultvorschriften und Gebräuche erblicken, sondern sucht ihn in den nämlichen psychischen „Komplexen“, in denselben affektiven Strebungen, welche sie zu Grunde der Träume und der Symptombildungen nachgewiesen hat.
-
-<!-- id: freud-08-21-0065 -->
-
-<a id="freud-08-21-0065"></a>
-
-<!-- gw-pages: 414,415 -->
-<!-- gw-status: read -->
-<!-- gw-order: 65 -->
-<!-- gw-type: body -->
-
-Durch die gleiche Übertragung ihrer Gesichtspunkte, Voraussetzungen und Erkenntnisse wird die Psychoanalyse befähigt, Licht auf die Ursprünge unserer großen kulturellen Institutionen, der Religion, der Sittlichkeit, des Rechts, der Philosophie zu werfen.[¹](#freud-08-21-0069) Indem sie den primitiven psychologischen Situationen nachspürt, aus denen sich die Antriebe zu solchen Schöpfungen ergeben konnten, kommt sie in die Lage, manchen Erklärungsversuch zurückzuweisen, der auf eine psychologische Vorläufigkeit gegründet war, und ihn durch tiefer reichende Einsichten zu ersetzen.
+Zunächst erscheint es durchaus möglich, die am Traum gewonnene psychoanalytische Auffassung auf Produkte der Völkerphantasie wie Mythus und Märchen zu übertragen.[⁸](#freud-08-21-0066) Die Aufgabe einer Deutung dieser Gebilde liegt seit langem vor; man ahnt einen „geheimen Sinn“ derselben, man ist auf Abänderungen und auf Umwandlungen vorbereitet, welche diesen Sinn verdecken. Die Psychoanalyse bringt von ihren Arbeiten an Traum und Neurose die Schulung mit, welche die technischen Wege dieser Entstellungen erraten kann. Sie kann aber auch in einer Reihe von Fällen die verborgenen Motive aufdecken, welche diese Wandlungen des Mythus von seinem ursprünglichen Sinn verursacht haben. Den ersten Anstoß zur Mythenbildung kann sie nicht in einem theoretischen Bedürfnis nach Erklärung der Naturerscheinungen und nach Rechenschaft für unverständlich gewordene Kultvorschriften und Gebräuche erblicken, sondern sucht ihn in den nämlichen psychischen „Komplexen“, in denselben affektiven Strebungen, welche sie zu Grunde der Träume und der Symptombildungen nachgewiesen hat.
 
 <!-- id: freud-08-21-0066 -->
 
@@ -740,11 +743,38 @@ Durch die gleiche Übertragung ihrer Gesichtspunkte, Voraussetzungen und Erkennt
 
 <!-- gw-pages: 414 -->
 <!-- gw-status: read -->
-<!-- gw-order: 66 -->
+<!-- gw-order: 65 -->
 <!-- gw-note-anchor: freud-08-21-0064 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-21-0064) Abraham. Rank. Jung.
+> [8)](#freud-08-21-0064) Abraham. Rank. Jung.
+
+<!-- id: freud-08-21-0065 -->
+
+<a id="freud-08-21-0065"></a>
+
+<!-- gw-pages: 414,415 -->
+<!-- gw-status: read -->
+<!-- gw-order: 66 -->
+<!-- gw-type: body -->
+
+Durch die gleiche Übertragung ihrer Gesichtspunkte, Voraussetzungen und Erkenntnisse wird die Psychoanalyse befähigt, Licht auf die Ursprünge unserer großen kulturellen Institutionen, der Religion, der Sittlichkeit, des Rechts, der Philosophie zu werfen.[⁹](#freud-08-21-0069) Indem sie den primitiven psychologischen Situationen nachspürt, aus denen sich die Antriebe zu solchen Schöpfungen ergeben konnten, kommt sie in die Lage, manchen Erklärungsversuch zurückzuweisen, der auf eine psychologische Vorläufigkeit gegründet war, und ihn durch tiefer reichende Einsichten zu ersetzen.
+
+<!-- id: freud-08-21-0069 -->
+
+<a id="freud-08-21-0069"></a>
+
+<!-- gw-pages: 415 -->
+<!-- gw-status: read -->
+<!-- gw-order: 67 -->
+<!-- gw-note-anchor: freud-08-21-0065 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [9)](#freud-08-21-0065) Ansätze hiezu bei Jung, Wandlungen und Symbole der Libido, 1912, und Freud, Übereinstimmungen im Seelenleben der Wilden und der Neurotiker. Imago, I u. II. &#91;Totem und Tabu. Enthalten in Bd. IX dieser Gesamtausgabe.&#93;
 
 <!-- id: freud-08-21-0067 -->
 
@@ -752,7 +782,7 @@ Durch die gleiche Übertragung ihrer Gesichtspunkte, Voraussetzungen und Erkennt
 
 <!-- gw-pages: 415 -->
 <!-- gw-status: read -->
-<!-- gw-order: 67 -->
+<!-- gw-order: 68 -->
 <!-- gw-type: body -->
 
 Die Psychoanalyse stellt eine innige Beziehung her zwischen all diesen psychischen Leistungen der einzelnen und der Gemeinschaften, indem sie dieselbe dynamische Quelle für beide postuliert. Sie knüpft an die Grundvorstellung an, daß es die Hauptfunktion des seelischen Mechanismus ist, das Geschöpf von den Spannungen zu entlasten, die durch Bedürfnisse in ihm erzeugt werden. Ein Teil dieser Aufgabe wird lösbar durch Befriedigung, welche man von der Außenwelt erzwingt; zu diesem Zwecke wird die Beherrschung der realen Welt Erfordernis. Einem anderen Teil dieser Bedürfnisse, darunter wesentlich gewissen affektiven Strebungen, versagt die Realität regelmäßig die Befriedigung. Daraus geht ein zweites Stück der Aufgabe hervor, den unbefriedigten Strebungen eine andersartige Erledigung zu verschaffen. Alle Kulturgeschichte zeigt nur, welche Wege die Menschen zur Bindung ihrer unbefriedigten Wünsche einschlagen unter den wechselnden und durch technischen Fortschritt veränderten Bedingungen der Gewährung und Versagung von seiten der Realität.
@@ -763,22 +793,10 @@ Die Psychoanalyse stellt eine innige Beziehung her zwischen all diesen psychisch
 
 <!-- gw-pages: 415,416 -->
 <!-- gw-status: read -->
-<!-- gw-order: 68 -->
+<!-- gw-order: 69 -->
 <!-- gw-type: body -->
 
-Die Untersuchung der primitiven Völker zeigt die Menschen zunächst im kindlichen Allmachtsglauben befangen[²](#freud-08-21-0070) und läßt eine Menge von seelischen Bildungen als Bemühungen verstehen, die Störungen dieser Allmacht abzuleugnen und so die Realität von ihrer Wirkung aufs Affektleben fern zu halten, solange man dieselbe nicht besser beherrschen und zur Befriedigung ausnützen kann. Das Prinzip der Unlustvermeidung beherrscht das menschliche Tun so lange, bis es durch das bessere der Anpassung an die Außenwelt abgelöst wird. Parallel zur fortschreitenden Weltbeherrschung des Menschen geht eine Entwicklung seiner Weltanschauung, welche sich immer mehr von dem ursprünglichen Allmachtsglauben abwendet, und von der animistischen Phase durch die religiöse zur wissenschaftlichen ansteigt. In diesen Zusammenhang fügen sich Mythus, Religion und Sittlichkeit als Versuche, sich für die mangelnde Wunschbefriedigung Entschädigung zu schaffen.
-
-<!-- id: freud-08-21-0069 -->
-
-<a id="freud-08-21-0069"></a>
-
-<!-- gw-pages: 415 -->
-<!-- gw-status: read -->
-<!-- gw-order: 69 -->
-<!-- gw-note-anchor: freud-08-21-0065 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-21-0065) Ansätze hiezu bei Jung, Wandlungen und Symbole der Libido, 1912, und Freud, Übereinstimmungen im Seelenleben der Wilden und der Neurotiker. Imago, I u. II. &#91;Totem und Tabu. Enthalten in Bd. IX dieser Gesamtausgabe.&#93;
+Die Untersuchung der primitiven Völker zeigt die Menschen zunächst im kindlichen Allmachtsglauben befangen[¹⁰](#freud-08-21-0070) und läßt eine Menge von seelischen Bildungen als Bemühungen verstehen, die Störungen dieser Allmacht abzuleugnen und so die Realität von ihrer Wirkung aufs Affektleben fern zu halten, solange man dieselbe nicht besser beherrschen und zur Befriedigung ausnützen kann. Das Prinzip der Unlustvermeidung beherrscht das menschliche Tun so lange, bis es durch das bessere der Anpassung an die Außenwelt abgelöst wird. Parallel zur fortschreitenden Weltbeherrschung des Menschen geht eine Entwicklung seiner Weltanschauung, welche sich immer mehr von dem ursprünglichen Allmachtsglauben abwendet, und von der animistischen Phase durch die religiöse zur wissenschaftlichen ansteigt. In diesen Zusammenhang fügen sich Mythus, Religion und Sittlichkeit als Versuche, sich für die mangelnde Wunschbefriedigung Entschädigung zu schaffen.
 
 <!-- id: freud-08-21-0070 -->
 
@@ -788,9 +806,11 @@ Die Untersuchung der primitiven Völker zeigt die Menschen zunächst im kindlich
 <!-- gw-status: read -->
 <!-- gw-order: 70 -->
 <!-- gw-note-anchor: freud-08-21-0068 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-21-0068) Ferenczi, Entwicklungsstufen des Wirklichkeitssinnes. Intern. Zeitschr. f. ärztl. Psychoanalyse I, 1913. — Freud, Animismus, Magie und Allmacht der Gedanken. Imago, II, 1913. &#91;Totem und Tabu. Enthalten in Bd. IX dieser Gesamtausgabe.&#93;
+> [10)](#freud-08-21-0068) Ferenczi, Entwicklungsstufen des Wirklichkeitssinnes. Intern. Zeitschr. f. ärztl. Psychoanalyse I, 1913. — Freud, Animismus, Magie und Allmacht der Gedanken. Imago, II, 1913. &#91;Totem und Tabu. Enthalten in Bd. IX dieser Gesamtausgabe.&#93;
 
 <!-- id: freud-08-21-0071 -->
 
@@ -823,18 +843,7 @@ Die Kenntnis der neurotischen Erkrankungen einzelner Menschen hat für das Verst
 <!-- gw-order: 73 -->
 <!-- gw-type: body -->
 
-Über einige der Probleme, welche sich an Kunst und Künstler knüpfen, gibt die psychoanalytische Betrachtung befriedigenden Aufschluß; andere entgehen ihr völlig. Sie erkennt auch in der Übung der Kunst eine Tätigkeit, welche die Beschwichtigung unerledigter Wünsche beabsichtigt, und zwar zunächst beim schaffenden Künstler selbst, in weiterer Folge beim Zuhörer oder Zuschauer. Die Triebkräfte der Kunst sind dieselben Konflikte, welche andere Individuen in die Neurose drängen, die Gesellschaft zum Aufbau ihrer Institutionen bewogen haben. Woher dem Künstler die Fähigkeit zum Schaffen kommt, ist keine Frage der Psychologie. Der Künstler sucht zunächst Selbstbefreiung und führt dieselbe durch Mitteilung seines Werkes den anderen zu, die an den gleichen verhaltenen Wünschen leiden.[¹](#freud-08-21-0075) Er stellt zwar seine persönlichsten Wunschphantasien als erfüllt dar, aber diese werden zum Kunstwerk erst durch eine Umformung, welche das Anstößige dieser Wünsche mildert, den persönlichen Ursprung derselben verhüllt, und durch die Einhaltung von Schönheitsregeln den anderen bestechende Lustprämien bietet. Es fällt der Psychoanalyse nicht schwer, neben dem manifesten Anteil des künstlerischen Genusses einen latenten, wiewohl weit wirksameren, aus den versteckten Quellen der Triebbefreiung nachzuweisen. Der Zusammenhang zwischen den Kindheitseindrücken und Lebensschicksalen des Künstlers und seinen Werken als Reaktionen auf diese Anregungen gehört zu den anziehendsten Objekten der analytischen Betrachtung.[²](#freud-08-21-0076)
-
-<!-- id: freud-08-21-0074 -->
-
-<a id="freud-08-21-0074"></a>
-
-<!-- gw-pages: 417 -->
-<!-- gw-status: read -->
-<!-- gw-order: 74 -->
-<!-- gw-type: body -->
-
-Im übrigen harren noch die meisten Fragen des Kunstschaffens und Kunstgenießens einer Bearbeitung, welche das Licht analytischer Erkenntnis auf sie fallen läßt und ihnen ihre Stelle in dem komplizierten Aufbau der menschlichen Wunschkompensationen anweist. Als konventionell zugestandene Realität, in welcher dank der künstlerischen Illusion Symbole und Ersatzbildungen wirkliche Affekte hervorrufen dürfen, bildet die Kunst ein Zwischenreich zwischen der wunschversagenden Realität und der wunscherfüllenden Phantasiewelt, ein Gebiet, auf dem die Allmachtbestrebungen der primitiven Menschheit gleichsam in Kraft verblieben sind.
+Über einige der Probleme, welche sich an Kunst und Künstler knüpfen, gibt die psychoanalytische Betrachtung befriedigenden Aufschluß; andere entgehen ihr völlig. Sie erkennt auch in der Übung der Kunst eine Tätigkeit, welche die Beschwichtigung unerledigter Wünsche beabsichtigt, und zwar zunächst beim schaffenden Künstler selbst, in weiterer Folge beim Zuhörer oder Zuschauer. Die Triebkräfte der Kunst sind dieselben Konflikte, welche andere Individuen in die Neurose drängen, die Gesellschaft zum Aufbau ihrer Institutionen bewogen haben. Woher dem Künstler die Fähigkeit zum Schaffen kommt, ist keine Frage der Psychologie. Der Künstler sucht zunächst Selbstbefreiung und führt dieselbe durch Mitteilung seines Werkes den anderen zu, die an den gleichen verhaltenen Wünschen leiden.[¹¹](#freud-08-21-0075) Er stellt zwar seine persönlichsten Wunschphantasien als erfüllt dar, aber diese werden zum Kunstwerk erst durch eine Umformung, welche das Anstößige dieser Wünsche mildert, den persönlichen Ursprung derselben verhüllt, und durch die Einhaltung von Schönheitsregeln den anderen bestechende Lustprämien bietet. Es fällt der Psychoanalyse nicht schwer, neben dem manifesten Anteil des künstlerischen Genusses einen latenten, wiewohl weit wirksameren, aus den versteckten Quellen der Triebbefreiung nachzuweisen. Der Zusammenhang zwischen den Kindheitseindrücken und Lebensschicksalen des Künstlers und seinen Werken als Reaktionen auf diese Anregungen gehört zu den anziehendsten Objekten der analytischen Betrachtung.[¹²](#freud-08-21-0076)
 
 <!-- id: freud-08-21-0075 -->
 
@@ -842,11 +851,13 @@ Im übrigen harren noch die meisten Fragen des Kunstschaffens und Kunstgenießen
 
 <!-- gw-pages: 417 -->
 <!-- gw-status: read -->
-<!-- gw-order: 75 -->
+<!-- gw-order: 74 -->
 <!-- gw-note-anchor: freud-08-21-0073 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-21-0073) Vgl. O. Rank, Der Künstler, Wien 1907.
+> [11)](#freud-08-21-0073) Vgl. O. Rank, Der Künstler, Wien 1907.
 
 <!-- id: freud-08-21-0076 -->
 
@@ -854,11 +865,24 @@ Im übrigen harren noch die meisten Fragen des Kunstschaffens und Kunstgenießen
 
 <!-- gw-pages: 417 -->
 <!-- gw-status: read -->
-<!-- gw-order: 76 -->
+<!-- gw-order: 75 -->
 <!-- gw-note-anchor: freud-08-21-0073 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-21-0073) Siehe O. Rank, Das Inzestmotiv in Dichtung und Sage. Wien 1912. — Auch für die Anwendung auf ästhetische Probleme: Freud, Der Witz und seine Beziehung zum Unbewußten, 1905. &#91;Enthalten in Bd. VI dieser Gesamtausgabe.&#93;
+> [12)](#freud-08-21-0073) Siehe O. Rank, Das Inzestmotiv in Dichtung und Sage. Wien 1912. — Auch für die Anwendung auf ästhetische Probleme: Freud, Der Witz und seine Beziehung zum Unbewußten, 1905. &#91;Enthalten in Bd. VI dieser Gesamtausgabe.&#93;
+
+<!-- id: freud-08-21-0074 -->
+
+<a id="freud-08-21-0074"></a>
+
+<!-- gw-pages: 417 -->
+<!-- gw-status: read -->
+<!-- gw-order: 76 -->
+<!-- gw-type: body -->
+
+Im übrigen harren noch die meisten Fragen des Kunstschaffens und Kunstgenießens einer Bearbeitung, welche das Licht analytischer Erkenntnis auf sie fallen läßt und ihnen ihre Stelle in dem komplizierten Aufbau der menschlichen Wunschkompensationen anweist. Als konventionell zugestandene Realität, in welcher dank der künstlerischen Illusion Symbole und Ersatzbildungen wirkliche Affekte hervorrufen dürfen, bildet die Kunst ein Zwischenreich zwischen der wunschversagenden Realität und der wunscherfüllenden Phantasiewelt, ein Gebiet, auf dem die Allmachtbestrebungen der primitiven Menschheit gleichsam in Kraft verblieben sind.
 
 <!-- id: freud-08-21-0077 -->
 

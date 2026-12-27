@@ -23,13 +23,27 @@ GW X, 39–42 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n48/m
 
 Die Sammlung kleiner Beiträge, von welcher wir hier ein erstes Stück bringen,[¹](#freud-10-04-0004) bedarf einiger einführender Worte: Die Krankheitsfälle, an denen der Psychoanalytiker seine Beobachtungen macht, sind für die Bereicherung seiner Kenntnis natürlich ungleichwertig. Es gibt solche, bei denen er alles in Verwendung bringen muß, was er weiß, und nichts Neues lernt; andere, welche ihm das bereits Bekannte in besonders deutlicher Ausprägung und schöner Isolierung zeigen, so daß er diesen Kranken nicht nur Bestätigungen, sondern auch Erweiterungen seines Wissens verdankt. Man ist berechtigt zu vermuten, daß die psychischen Vorgänge, die man studieren will, bei den Fällen der ersteren Art keine anderen sind als bei denen der letzteren, aber man wird sie am liebsten an solchen günstigen und durchsichtigen Fällen beschreiben. Die Entwicklungsgeschichte nimmt ja auch an, daß die Furchung des tierischen Eis sich bei den pigmentstarken und für die Untersuchung ungünstigen Objekten nicht anders vollziehe als bei den durchsichtigen pigmentarmen, welche sie für ihre Untersuchungen auswählt.
 
+<!-- id: freud-10-04-0004 -->
+
+<a id="freud-10-04-0004"></a>
+
+<!-- gw-pages: 40 -->
+<!-- gw-status: read -->
+<!-- gw-order: 2 -->
+<!-- gw-note-anchor: freud-10-04-0001 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-10-04-0001) &#91;Die meisten der in der genannten Sammlung veröffentlichten Beiträge des Verfassers sind dann in spätere Buchpublikationen einverleibt worden, es entfällt daher hier ihre Wiedergabe.&#93;
+
 <!-- id: freud-10-04-0002 -->
 
 <a id="freud-10-04-0002"></a>
 
 <!-- gw-pages: 40 -->
 <!-- gw-status: read -->
-<!-- gw-order: 2 -->
+<!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
 Die zahlreichen schönen Beispiele, welche dem Analytiker in der täglichen Arbeit das ihm Bekannte bestätigen, gehen aber zumeist verloren, da deren Einreihung in einen Zusammenhang oft lange Zeit aufgeschoben werden muß. Es hat darum einen gewissen Wert, wenn man eine Form angibt, wie solche Erfahrungen und Beispiele veröffentlicht und der allgemeinen Kenntnis zugeführt werden können, ohne eine Bearbeitung von übergeordneten Gesichtspunkten her abzuwarten.
@@ -40,22 +54,10 @@ Die zahlreichen schönen Beispiele, welche dem Analytiker in der täglichen Arbe
 
 <!-- gw-pages: 40 -->
 <!-- gw-status: read -->
-<!-- gw-order: 3 -->
+<!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
 Die hier eingeführte Rubrik will den Raum für eine Unterbringung dieses Materials zur Verfügung stellen. Äußerste Knappheit der Darstellung erscheint geboten; die Aneinanderreihung der Beispiele ist eine ganz zwanglose.
-
-<!-- id: freud-10-04-0004 -->
-
-<a id="freud-10-04-0004"></a>
-
-<!-- gw-pages: 40 -->
-<!-- gw-status: read -->
-<!-- gw-order: 4 -->
-<!-- gw-note-anchor: freud-10-04-0001 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-04-0001) &#91;Die meisten der in der genannten Sammlung veröffentlichten Beiträge des Verfassers sind dann in spätere Buchpublikationen einverleibt worden, es entfällt daher hier ihre Wiedergabe.&#93;
 
 <!-- id: freud-10-04-0005 -->
 

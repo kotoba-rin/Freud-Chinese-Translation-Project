@@ -23,13 +23,27 @@ GW VIII, 213–221 · [Imago](https://archive.org/details/freud-1943-gw-8/page/n
 
 In meiner „Traumdeutung“ habe ich als unverstandenes Ergebnis der analytischen Bemühung eine Behauptung aufgestellt, die ich nun zu Eingang dieses Referates wiederholen werde:[¹](#freud-08-09-0022)
 
+<!-- id: freud-08-09-0022 -->
+
+<a id="freud-08-09-0022"></a>
+
+<!-- gw-pages: 214 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 2 -->
+<!-- gw-note-anchor: freud-08-09-0001 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-08-09-0001) 2. Aufl., S. 232, im Abschnitte VI: Die Traumarbeit.
+
 <!-- id: freud-08-09-0002 -->
 
 <a id="freud-08-09-0002"></a>
 
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 2 -->
+<!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
 „Höchst auffällig ist das Verhalten des Traumes gegen die Kategorie von Gegensatz und Widerspruch. Dieser wird schlechtweg vernachlässigt. Das „Nein“ scheint für den Traum nicht zu existieren. Gegensätze werden mit besonderer Vorliebe zu einer Einheit zusammengezogen oder in einem dargestellt. Der Traum nimmt sich ja auch die Freiheit, ein beliebiges Element durch seinen Wunschgegensatz darzustellen, so daß man zunächst von keinem eines Gegenteils fähigen Elemente weiß, ob es in den Traumgedanken positiv oder negativ enthalten ist.“
@@ -40,22 +54,24 @@ In meiner „Traumdeutung“ habe ich als unverstandenes Ergebnis der analytisch
 
 <!-- gw-pages: 214,215 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 3 -->
+<!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
-Die Traumdeuter des Altertums scheinen von der Voraussetzung, daß ein Ding im Traume sein Gegenteil bedeuten könne, den ausgiebigsten Gebrauch gemacht zu haben. Gelegentlich ist diese Möglichkeit auch von modernen Traumforschern, insofern sie dem Traume überhaupt Sinn und Deutbarkeit zugestanden haben, erkannt.[¹](#freud-08-09-0023) Ich glaube auch keinen Widerspruch hervorzurufen, wenn ich annehme, daß alle diejenigen die oben zitierte Behauptung bestätigt gefunden haben, welche mir auf den Weg einer wissenschaftlichen Traumdeutung gefolgt sind.
+Die Traumdeuter des Altertums scheinen von der Voraussetzung, daß ein Ding im Traume sein Gegenteil bedeuten könne, den ausgiebigsten Gebrauch gemacht zu haben. Gelegentlich ist diese Möglichkeit auch von modernen Traumforschern, insofern sie dem Traume überhaupt Sinn und Deutbarkeit zugestanden haben, erkannt.[²](#freud-08-09-0023) Ich glaube auch keinen Widerspruch hervorzurufen, wenn ich annehme, daß alle diejenigen die oben zitierte Behauptung bestätigt gefunden haben, welche mir auf den Weg einer wissenschaftlichen Traumdeutung gefolgt sind.
 
-<!-- id: freud-08-09-0022 -->
+<!-- id: freud-08-09-0023 -->
 
-<a id="freud-08-09-0022"></a>
+<a id="freud-08-09-0023"></a>
 
-<!-- gw-pages: 214 -->
+<!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 4 -->
-<!-- gw-note-anchor: freud-08-09-0001 -->
+<!-- gw-order: 5 -->
+<!-- gw-note-anchor: freud-08-09-0003 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-09-0001) 2. Aufl., S. 232, im Abschnitte VI: Die Traumarbeit.
+> [2)](#freud-08-09-0003) Siehe z. B. G. H. v. Schubert: Die Symbolik des Traumes, 4. Aufl, 1862, Kap. 2. Die Sprache des Traumes.
 
 <!-- id: freud-08-09-0004 -->
 
@@ -63,7 +79,7 @@ Die Traumdeuter des Altertums scheinen von der Voraussetzung, daß ein Ding im T
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
 Zum Verständnisse der sonderbaren Neigung der Traumarbeit, von der Verneinung abzusehen und durch dasselbe Darstellungsmittel Gegensätzliches zum Ausdrucke zu bringen, bin ich erst durch die zufällige Lektüre einer Arbeit des Sprachforschers K. Abel gelangt, welche, 1884 als selbständige Broschüre veröffentlicht, im nächsten Jahre auch unter die „Sprachwissenschaftlichen Abhandlungen" des Verfassers aufgenommen worden ist. Das Interesse des Gegenstandes wird es rechtfertigen, wenn ich die entscheidenden Stellen der Abelschen Abhandlung nach ihrem vollen Wortlaute (wenn auch mit Weglassung der meisten Beispiele) hier anführe. Wir erhalten nämlich die erstaunliche Aufklärung, daß die angegebene Praxis der Traumarbeit sich mit einer Eigentümlichkeit der ältesten uns bekannten Sprachen deckt.
@@ -74,7 +90,7 @@ Zum Verständnisse der sonderbaren Neigung der Traumarbeit, von der Verneinung a
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
 Nachdem Abel das Alter der ägyptischen Sprache hervorgehoben, die lange Zeiten vor den ersten hieroglyphischen Inschriften entwickelt worden sein muß, fährt er fort. (S. 4):
@@ -85,22 +101,10 @@ Nachdem Abel das Alter der ägyptischen Sprache hervorgehoben, die lange Zeiten 
 
 <!-- gw-pages: 215,216 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 8 -->
 <!-- gw-type: body -->
 
 „la der ägyptischen Sprache nun, dieser einzigen Reliquie einer primitiven Welt, findet sich eine ziemliche Anzahl von Worten mit zwei Bedeutungen, deren eine das gerade Gegenteil der andern besagt. Man denke sich, wenn man solch augenscheinlichen Unsinn zu denken vermag, daß das Wort ‚stark‘ in der deutschen Sprache sowohl ‚stark‘ als ‚schwach‘ bedeute; daß das Nomen ‚Licht‘ in Berlin gebraucht werde, um sowohl ‚Licht‘ als ‚Dunkelheit‘ zu bezeichnen; daß ein Münchener Bürger das Bier ‚Bier‘ nennte, während ein anderer dasselbe Wort anwendete, wenn er vom Wasser spräche, und man hat die erstaunliche Praxis, welcher sich die alten Ägypter in ihrer Sprache gewohnheitsmäßig hinzugeben pflegten. Wem kann man es verargen, wenn er dazu ungläubig den Kopf schüttelt? ....“ (Beispiele.)
-
-<!-- id: freud-08-09-0023 -->
-
-<a id="freud-08-09-0023"></a>
-
-<!-- gw-pages: 215 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 8 -->
-<!-- gw-note-anchor: freud-08-09-0003 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-09-0003) Siehe z. B. G. H. v. Schubert: Die Symbolik des Traumes, 4. Aufl, 1862, Kap. 2. Die Sprache des Traumes.
 
 <!-- id: freud-08-09-0007 -->
 
@@ -254,18 +258,7 @@ Für den Vergleich mit der Traumarbeit hat noch eine andere, höchst sonderbare 
 <!-- gw-order: 22 -->
 <!-- gw-type: body -->
 
-Das Phänomen der Lautumdrehung sucht Abel aus einer Doppelung, Reduplikation der Wurzel zu erklären. Hier würden wir eine Schwierigkeit empfinden, dem Sprachforscher zu folgen. Wir erinnern uns daran, wie gerne die Kinder mit der Umkehrung des Wortlautes spielen, und wie häufig sich die Traumarbeit der Umkehrung ihres Darstellungsmaterials zu verschiedenen Zwecken bedient. (Hier sind es nicht mehr Buchstaben, sondern Bilder, deren Reihenfolge verkehrt wird.) Wir würden also eher geneigt sein, die Lautumdrehung auf ein tiefer greifendes Moment zurückzuführen.[¹](#freud-08-09-0024)
-
-<!-- id: freud-08-09-0021 -->
-
-<a id="freud-08-09-0021"></a>
-
-<!-- gw-pages: 221 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 23 -->
-<!-- gw-type: body -->
-
-In der Übereinstimmung zwischen der eingangs hervorgehobenen Eigentümlichkeit der Traumarbeit und der von dem Sprachforscher aufgedeckten Praxis der ältesten Sprachen dürfen wir eine Bestätigung unserer Auffassung vom regressiven, archaischen Charakter des Gedankenausdruckes im Traume erblicken. Und als unabweisbare Vermutung drängt sich uns Psychiatern auf, daß wir die Sprache des Traumes besser verstehen und leichter übersetzen würden, wenn wir von der Entwicklung der Sprache mehr wüßten.[²](#freud-08-09-0025)
+Das Phänomen der Lautumdrehung sucht Abel aus einer Doppelung, Reduplikation der Wurzel zu erklären. Hier würden wir eine Schwierigkeit empfinden, dem Sprachforscher zu folgen. Wir erinnern uns daran, wie gerne die Kinder mit der Umkehrung des Wortlautes spielen, und wie häufig sich die Traumarbeit der Umkehrung ihres Darstellungsmaterials zu verschiedenen Zwecken bedient. (Hier sind es nicht mehr Buchstaben, sondern Bilder, deren Reihenfolge verkehrt wird.) Wir würden also eher geneigt sein, die Lautumdrehung auf ein tiefer greifendes Moment zurückzuführen.[³](#freud-08-09-0024)
 
 <!-- id: freud-08-09-0024 -->
 
@@ -273,11 +266,24 @@ In der Übereinstimmung zwischen der eingangs hervorgehobenen Eigentümlichkeit 
 
 <!-- gw-pages: 221 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 24 -->
+<!-- gw-order: 23 -->
 <!-- gw-note-anchor: freud-08-09-0020 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-09-0020) Über das Phänomen der Lautumdrehung (Metathesis), welches zur Traumarbeit vielleicht noch innigere Beziehungen hat als der Gegensinn (Antithese), vgl. noch W. Meyer-Rinteln in: Kölnische Zeitung vom 7. März 1909.
+> [3)](#freud-08-09-0020) Über das Phänomen der Lautumdrehung (Metathesis), welches zur Traumarbeit vielleicht noch innigere Beziehungen hat als der Gegensinn (Antithese), vgl. noch W. Meyer-Rinteln in: Kölnische Zeitung vom 7. März 1909.
+
+<!-- id: freud-08-09-0021 -->
+
+<a id="freud-08-09-0021"></a>
+
+<!-- gw-pages: 221 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 24 -->
+<!-- gw-type: body -->
+
+In der Übereinstimmung zwischen der eingangs hervorgehobenen Eigentümlichkeit der Traumarbeit und der von dem Sprachforscher aufgedeckten Praxis der ältesten Sprachen dürfen wir eine Bestätigung unserer Auffassung vom regressiven, archaischen Charakter des Gedankenausdruckes im Traume erblicken. Und als unabweisbare Vermutung drängt sich uns Psychiatern auf, daß wir die Sprache des Traumes besser verstehen und leichter übersetzen würden, wenn wir von der Entwicklung der Sprache mehr wüßten.[⁴](#freud-08-09-0025)
 
 <!-- id: freud-08-09-0025 -->
 
@@ -287,6 +293,8 @@ In der Übereinstimmung zwischen der eingangs hervorgehobenen Eigentümlichkeit 
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
 <!-- gw-note-anchor: freud-08-09-0021 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-09-0021) Es liegt auch nahe anzunehmen, daß der ursprüngliche Gegensinn der Worte den vorgebildeten Mechanismus darstellt, der von dem Versprechen zum Gegenteile im Dienste mannigfacher Tendenzen ausgenützt wird.
+> [4)](#freud-08-09-0021) Es liegt auch nahe anzunehmen, daß der ursprüngliche Gegensinn der Worte den vorgebildeten Mechanismus darstellt, der von dem Versprechen zum Gegenteile im Dienste mannigfacher Tendenzen ausgenützt wird.

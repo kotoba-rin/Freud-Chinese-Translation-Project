@@ -86,6 +86,8 @@ O. Rank und H. Sachs haben 1913 in einer überaus gedankenreichen Schrift („Di
 <!-- gw-status: read -->
 <!-- gw-order: 7 -->
 <!-- gw-note-anchor: freud-12-14-0006 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-12-14-0006) O. Rank: Das Inzestmotiv in Dichtung und Sage. Leipzig und Wien, 1912.

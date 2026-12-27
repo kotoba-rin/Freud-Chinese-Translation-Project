@@ -738,47 +738,39 @@ Und nun fragt man sich, was hat diesen Charakter zerbrochen, der aus dem härtes
 
 Ich halte es für unmöglich, hier eine Entscheidung zu treffen. Shakespeares Macbeth ist ein Gelegenheitsstück, zur Thronbesteigung des bisherigen Schottenkönigs James gedichtet. Der Stoff war gegeben und gleichzeitig von anderen Autoren behandelt worden, deren Arbeit Shakespeare wahrscheinlich in gewohnter Weise genützt hat. Er bot merkwürdige Anspielungen an die gegenwärtige Situation. Die „jungfräuliche“ Elisabeth, von der ein Gerede wissen wollte, daß sie nie imstande gewesen wäre, ein Kind zu gebären, die sich einst bei der Nachricht von James’ Geburt im schmerzlichen Aufschrei als „einen dürren Stamm“ bezeichnet hatte,[¹](#freud-10-18-0114) war eben durch ihre Kinderlosigkeit genötigt worden, den Schottenkönig zu ihrem Nachfolger werden zu lassen. Der war aber der Sohn jener Maria, deren Hinrichtung sie, wenn auch widerwillig, angeordnet hatte, und die trotz aller Trübung der Beziehungen durch politische Rücksichten doch ihre Blutsverwandte und ihr Gast genannt werden konnte.
 
-<!-- id: freud-10-18-0035 -->
-
-<a id="freud-10-18-0035"></a>
-
-<!-- gw-pages: 375,376 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 67 -->
-<!-- gw-type: body -->
-
-Die Thronbesteigung Jakobs I. war wie eine Demonstration des Fluches der Unfruchtbarkeit und der Segnungen der fortlaufenden Generation. Und auf diesen nämlichen Gegensatz ist die Entwicklung in Shakespeares Macbeth eingestellt. Die Schicksalsschwestern haben ihm verheißen, daß er selbst König werden, dem Banquo aber, daß seine Kinder die Krone überkommen sollen. Macbeth empört sich gegen diesen Schicksalsspruch, er begnügt sich nicht mit der Befriedigung des eigenen Ehrgeizes, er will Gründer einer Dynastie sein und nicht zum Vorteile Fremder gemordet haben. Man übersieht diesen Punkt, wenn man in Shakespeares Stück nur die Tragödie des Ehrgeizes erblicken will. Es ist klar, da Macbeth selbst nicht ewig leben kann, so gibt es für ihn nur einen Weg, den Teil der Prophezeiung, der ihm widerstrebt, zu entkräften, wenn er nämlich selbst Kinder hat, die ihm nachfolgen können. Er scheint sie auch von seinem starken Weibe zu erwarten:
-
 <!-- id: freud-10-18-0114 -->
 
 <a id="freud-10-18-0114"></a>
 
 <!-- gw-pages: 375 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 68 -->
+<!-- gw-order: 67 -->
 <!-- gw-note-anchor: freud-10-18-0034 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-18-0034) Vgl. Macbeth (Akt II, Szene 1):
+>
+> <!-- id: freud-10-18-0115 -->
+> <!-- gw-pages: 375 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 68 -->
+> <!-- gw-note-anchor: freud-10-18-0034 -->
+> <!-- gw-note-head: freud-10-18-0114 -->
+> <!-- gw-type: note -->
+> <a id="freud-10-18-0115"></a>„Auf mein Haupt setzten sie unfruchtbar Gold,<br>Ein dürres Zepter reichten sie der Faust,<br>Daß es entgleite dann in fremde Hand,<br>Da nicht mein Sohn mir nachfolgt.“ — — —
 
-<!-- gw-navigation -->
-[↪](#freud-10-18-0115)
+<!-- id: freud-10-18-0035 -->
 
-<!-- id: freud-10-18-0115 -->
+<a id="freud-10-18-0035"></a>
 
-<a id="freud-10-18-0115"></a>
-
-<!-- gw-pages: 375 -->
+<!-- gw-pages: 375,376 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 69 -->
-<!-- gw-note-anchor: freud-10-18-0034 -->
-<!-- gw-note-head: freud-10-18-0114 -->
-<!-- gw-type: note -->
+<!-- gw-type: body -->
 
-> „Auf mein Haupt setzten sie unfruchtbar Gold,<br>Ein dürres Zepter reichten sie der Faust,<br>Daß es entgleite dann in fremde Hand,<br>Da nicht mein Sohn mir nachfolgt.“ — — —
-
-<!-- gw-navigation -->
-[↩](#freud-10-18-0114)
+Die Thronbesteigung Jakobs I. war wie eine Demonstration des Fluches der Unfruchtbarkeit und der Segnungen der fortlaufenden Generation. Und auf diesen nämlichen Gegensatz ist die Entwicklung in Shakespeares Macbeth eingestellt. Die Schicksalsschwestern haben ihm verheißen, daß er selbst König werden, dem Banquo aber, daß seine Kinder die Krone überkommen sollen. Macbeth empört sich gegen diesen Schicksalsspruch, er begnügt sich nicht mit der Befriedigung des eigenen Ehrgeizes, er will Gründer einer Dynastie sein und nicht zum Vorteile Fremder gemordet haben. Man übersieht diesen Punkt, wenn man in Shakespeares Stück nur die Tragödie des Ehrgeizes erblicken will. Es ist klar, da Macbeth selbst nicht ewig leben kann, so gibt es für ihn nur einen Weg, den Teil der Prophezeiung, der ihm widerstrebt, zu entkräften, wenn er nämlich selbst Kinder hat, die ihm nachfolgen können. Er scheint sie auch von seinem starken Weibe zu erwarten:
 
 <!-- id: freud-10-18-0120 -->
 
@@ -888,18 +880,7 @@ Es wäre nun durchaus im Sinne der auf Talion aufgebauten poetischen Gerechtigke
 <!-- gw-order: 79 -->
 <!-- gw-type: body -->
 
-In der Chronik von Holinshed (1577), aus welcher Shakespeare den Stoff des Macbeth schöpfte, findet die Lady nur eine einzige Erwähnung als Ehrgeizige, die ihren Mann zum Morde aufstachelt, um selbst Königin zu werden. Von ihren weiteren Schicksalen und von einer Entwicklung ihres Charakters ist nicht die Rede. Dagegen scheint es, als ob dort die Wandlung im Charakter Macbeths zum blutigen Wüterich ähnlich motiviert werden sollte, wie wir es eben versucht haben. Denn bei Holinshed liegen zwischen dem Morde an Duncan, durch den Macbeth König wird, und seinen weiteren Missetaten zehn Jahre, in denen er sich als strenger, aber gerechter Herrscher erweist. Erst nach diesem Zeitraume tritt bei ihm die Änderung ein, unter dem Einflusse der quälenden Befürchtung, daß die Banquo erteilte Prophezeiung sich ebenso erfüllen könne wie die seines eigenen Schicksals. Nun erst läßt er Banquo töten und wird wie bei Shakespeare von einem Verbrechen zum andern fortgerissen. Es wird auch bei Holinshed nicht ausdrücklich gesagt, daß es seine Kinderlosigkeit ist, welche ihn auf diesen Weg treibt, aber es bleibt Zeit und Raum für diese naheliegende Motivierung. Anders bei Shakespeare. In atemraubender Hast jagen in der Tragödie die Ereignisse an uns vorüber, so daß sich aus den Angaben der Personen im Stücke etwa eine Woche als die Zeitdauer ihres Ablaufes berechnen läßt.[¹](#freud-10-18-0126) Durch diese Beschleunigung wird all unseren Konstruktionen über die Motivierung des Umschwungs im Charakter Macbeths und seiner Lady der Boden entzogen. Es fehlt die Zeit, innerhalb welcher die fortgesetzte Enttäuschung der Kinderhoffnung das Weib zermürben und den Mann in trotzige Raserei treiben könnte, und es bleibt der Widerspruch bestehen, daß so viele feine Zusammenhänge innerhalb des Stückes und zwischen ihm und seinem Anlaß ein Zusammentreffen im Motiv der Kinderlosigkeit anstreben, während die zeitliche Ökonomie der Tragödie eine Charakterentwicklung aus anderen als den innerlichsten Motiven ausdrücklich ablehnt.
-
-<!-- id: freud-10-18-0042 -->
-
-<a id="freud-10-18-0042"></a>
-
-<!-- gw-pages: 378,379 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 80 -->
-<!-- gw-type: body -->
-
-Welches aber diese Motive sein können, die in so kurzer Zeit aus dem zaghaften Ehrgeizigen einen hemmungslosen Wüterich und aus der stahlharten Anstifterin eine von Reue zerknirschte Kranke machen, das läßt sich meines Erachtens nicht erraten. Ich meine, wir müssen darauf verzichten, das dreifach geschichtete Dunkel zu durchdringen, zu dem sich die schlechte Erhaltung des Textes, die unbekannte Intention des Dichters und der geheime Sinn der Sage hier verdichtet haben. Ich möchte es auch nicht gelten lassen, daß jemand einwende, solche Untersuchungen seien müßig angesichts der großartigen Wirkung, die die Tragödie auf den Zuschauer ausübt. Der Dichter kann uns zwar durch seine Kunst während der Darstellung überwältigen und unser Denken dabei lähmen, aber er kann uns nicht daran hindern, daß wir uns nachträglich bemühen, diese Wirkung aus ihrem psychologischen Mechanismus zu begreifen. Auch die Bemerkung, es stehe dem Dichter frei, die natürliche Zeitfolge der von ihm vorgeführten Begebenheiten in beliebiger Weise zu verkürzen, wenn er durch das Opfer der gemeinen Wahrscheinlichkeit eine Steigerung des dramatischen Effekts erzielen kann, scheint mir hier nicht an ihrem Platze. Denn ein solches Opfer ist doch nur zu rechtfertigen, wo es bloß die Wahrscheinlichkeit stört,[¹](#freud-10-18-0127) aber nicht, wo es die kausale Verknüpfung aufhebt, und der dramatischen Wirkung wäre kaum Abbruch geschehen, wenn der Zeitablauf unbestimmt gelassen wäre, anstatt durch ausdrückliche Äußerungen auf wenige Tage eingeengt zu werden.
+In der Chronik von Holinshed (1577), aus welcher Shakespeare den Stoff des Macbeth schöpfte, findet die Lady nur eine einzige Erwähnung als Ehrgeizige, die ihren Mann zum Morde aufstachelt, um selbst Königin zu werden. Von ihren weiteren Schicksalen und von einer Entwicklung ihres Charakters ist nicht die Rede. Dagegen scheint es, als ob dort die Wandlung im Charakter Macbeths zum blutigen Wüterich ähnlich motiviert werden sollte, wie wir es eben versucht haben. Denn bei Holinshed liegen zwischen dem Morde an Duncan, durch den Macbeth König wird, und seinen weiteren Missetaten zehn Jahre, in denen er sich als strenger, aber gerechter Herrscher erweist. Erst nach diesem Zeitraume tritt bei ihm die Änderung ein, unter dem Einflusse der quälenden Befürchtung, daß die Banquo erteilte Prophezeiung sich ebenso erfüllen könne wie die seines eigenen Schicksals. Nun erst läßt er Banquo töten und wird wie bei Shakespeare von einem Verbrechen zum andern fortgerissen. Es wird auch bei Holinshed nicht ausdrücklich gesagt, daß es seine Kinderlosigkeit ist, welche ihn auf diesen Weg treibt, aber es bleibt Zeit und Raum für diese naheliegende Motivierung. Anders bei Shakespeare. In atemraubender Hast jagen in der Tragödie die Ereignisse an uns vorüber, so daß sich aus den Angaben der Personen im Stücke etwa eine Woche als die Zeitdauer ihres Ablaufes berechnen läßt.[²](#freud-10-18-0126) Durch diese Beschleunigung wird all unseren Konstruktionen über die Motivierung des Umschwungs im Charakter Macbeths und seiner Lady der Boden entzogen. Es fehlt die Zeit, innerhalb welcher die fortgesetzte Enttäuschung der Kinderhoffnung das Weib zermürben und den Mann in trotzige Raserei treiben könnte, und es bleibt der Widerspruch bestehen, daß so viele feine Zusammenhänge innerhalb des Stückes und zwischen ihm und seinem Anlaß ein Zusammentreffen im Motiv der Kinderlosigkeit anstreben, während die zeitliche Ökonomie der Tragödie eine Charakterentwicklung aus anderen als den innerlichsten Motiven ausdrücklich ablehnt.
 
 <!-- id: freud-10-18-0126 -->
 
@@ -907,22 +888,24 @@ Welches aber diese Motive sein können, die in so kurzer Zeit aus dem zaghaften 
 
 <!-- gw-pages: 378 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 81 -->
+<!-- gw-order: 80 -->
 <!-- gw-note-anchor: freud-10-18-0041 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-18-0041) J. Darmstetter, Macbeth, Edition classique, p. LXXV, Paris 1887.
+> [2)](#freud-10-18-0041) J. Darmstetter, Macbeth, Edition classique, p. LXXV, Paris 1887.
 
-<!-- id: freud-10-18-0043 -->
+<!-- id: freud-10-18-0042 -->
 
-<a id="freud-10-18-0043"></a>
+<a id="freud-10-18-0042"></a>
 
-<!-- gw-pages: 379,380 -->
+<!-- gw-pages: 378,379 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 82 -->
+<!-- gw-order: 81 -->
 <!-- gw-type: body -->
 
-Es fällt so schwer, ein Problem wie das des Macbeth als unlösbar zu verlassen, daß ich noch den Versuch wage, eine Bemerkung anzufügen, die nach einem neuen Ausweg weist. Ludwig Jekels hat kürzlich in einer Shakespeare-Studie ein Stück der Technik des Dichters zu erraten geglaubt, welches auch für Macbeth in Betracht kommen könnte. Er meint, daß Shakespeare häufig einen Charakter in zwei Personen zerlegt, von denen dann jede unvollkommen begreiflich erscheint, solange man sie nicht mit der anderen wiederum zur Einheit zusammensetzt. So könnte es auch mit Macbeth und der Lady sein, und dann würde es natürlich zu nichts führen, wollte man sie als selbständige Person fassen und nach der Motivierung ihrer Umwandlung forschen, ohne auf den sie ergänzenden Macbeth Rücksicht zu nehmen. Ich folge dieser Spur nicht weiter, aber ich will doch anführen, was in so auffälliger Weise diese Auffassung stützt, daß die Angstkeime, die in der Mordnacht bei Macbeth hervorbrechen, nicht bei ihm, sondern bei der Lady zur Entwicklung gelangen.[¹](#freud-10-18-0128) Er ist es, der vor der Tat die Halluzination des Dolches gehabt hat, aber sie, die später der geistigen Erkrankung verfällt; er hat nach dem Morde im Hause schreien gehört: Schlaft nicht mehr, Macbeth mordet den Schlaf und also soll Macbeth nicht mehr schlafen, aber wir vernehmen nichts davon, daß König Macbeth nicht mehr schläft, während wir sehen, daß die Königin aus ihrem Schlafe aufsteht und nachtwandelnd ihre Schuld verrät; er stand hilflos da mit blutigen Händen und klagte, daß all des Meergottes Flut nicht reinwasche seine Hand; sie tröstete damals: Ein wenig Wasser spült uns ab die Tat, aber dann ist sie es, die eine Viertelstunde lang ihre Hände wäscht und die Befleckung des Blutes nicht beseitigen kann. „Alle Wohlgerüche Arabiens machen nicht süßduftend diese kleine Hand.“ (Akt V, Szene 1.) So erfüllt sich an ihr, was er in seiner Gewissensangst gefürchtet; sie wird die Reue nach der Tat, er wird der Trotz, sie erschöpfen miteinander die Möglichkeiten der Reaktion auf das Verbrechen, wie zwei uneinige Anteile einer einzigen psychischen Individualität und vielleicht Nachbilder eines einzigen Vorbildes.
+Welches aber diese Motive sein können, die in so kurzer Zeit aus dem zaghaften Ehrgeizigen einen hemmungslosen Wüterich und aus der stahlharten Anstifterin eine von Reue zerknirschte Kranke machen, das läßt sich meines Erachtens nicht erraten. Ich meine, wir müssen darauf verzichten, das dreifach geschichtete Dunkel zu durchdringen, zu dem sich die schlechte Erhaltung des Textes, die unbekannte Intention des Dichters und der geheime Sinn der Sage hier verdichtet haben. Ich möchte es auch nicht gelten lassen, daß jemand einwende, solche Untersuchungen seien müßig angesichts der großartigen Wirkung, die die Tragödie auf den Zuschauer ausübt. Der Dichter kann uns zwar durch seine Kunst während der Darstellung überwältigen und unser Denken dabei lähmen, aber er kann uns nicht daran hindern, daß wir uns nachträglich bemühen, diese Wirkung aus ihrem psychologischen Mechanismus zu begreifen. Auch die Bemerkung, es stehe dem Dichter frei, die natürliche Zeitfolge der von ihm vorgeführten Begebenheiten in beliebiger Weise zu verkürzen, wenn er durch das Opfer der gemeinen Wahrscheinlichkeit eine Steigerung des dramatischen Effekts erzielen kann, scheint mir hier nicht an ihrem Platze. Denn ein solches Opfer ist doch nur zu rechtfertigen, wo es bloß die Wahrscheinlichkeit stört,[³](#freud-10-18-0127) aber nicht, wo es die kausale Verknüpfung aufhebt, und der dramatischen Wirkung wäre kaum Abbruch geschehen, wenn der Zeitablauf unbestimmt gelassen wäre, anstatt durch ausdrückliche Äußerungen auf wenige Tage eingeengt zu werden.
 
 <!-- id: freud-10-18-0127 -->
 
@@ -930,11 +913,38 @@ Es fällt so schwer, ein Problem wie das des Macbeth als unlösbar zu verlassen,
 
 <!-- gw-pages: 379 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 83 -->
+<!-- gw-order: 82 -->
 <!-- gw-note-anchor: freud-10-18-0042 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-18-0042) Wie in der Werbung Richards III. um Anna, an der Bahre des von ihm ermordeten Königs.
+> [3)](#freud-10-18-0042) Wie in der Werbung Richards III. um Anna, an der Bahre des von ihm ermordeten Königs.
+
+<!-- id: freud-10-18-0043 -->
+
+<a id="freud-10-18-0043"></a>
+
+<!-- gw-pages: 379,380 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 83 -->
+<!-- gw-type: body -->
+
+Es fällt so schwer, ein Problem wie das des Macbeth als unlösbar zu verlassen, daß ich noch den Versuch wage, eine Bemerkung anzufügen, die nach einem neuen Ausweg weist. Ludwig Jekels hat kürzlich in einer Shakespeare-Studie ein Stück der Technik des Dichters zu erraten geglaubt, welches auch für Macbeth in Betracht kommen könnte. Er meint, daß Shakespeare häufig einen Charakter in zwei Personen zerlegt, von denen dann jede unvollkommen begreiflich erscheint, solange man sie nicht mit der anderen wiederum zur Einheit zusammensetzt. So könnte es auch mit Macbeth und der Lady sein, und dann würde es natürlich zu nichts führen, wollte man sie als selbständige Person fassen und nach der Motivierung ihrer Umwandlung forschen, ohne auf den sie ergänzenden Macbeth Rücksicht zu nehmen. Ich folge dieser Spur nicht weiter, aber ich will doch anführen, was in so auffälliger Weise diese Auffassung stützt, daß die Angstkeime, die in der Mordnacht bei Macbeth hervorbrechen, nicht bei ihm, sondern bei der Lady zur Entwicklung gelangen.[⁴](#freud-10-18-0128) Er ist es, der vor der Tat die Halluzination des Dolches gehabt hat, aber sie, die später der geistigen Erkrankung verfällt; er hat nach dem Morde im Hause schreien gehört: Schlaft nicht mehr, Macbeth mordet den Schlaf und also soll Macbeth nicht mehr schlafen, aber wir vernehmen nichts davon, daß König Macbeth nicht mehr schläft, während wir sehen, daß die Königin aus ihrem Schlafe aufsteht und nachtwandelnd ihre Schuld verrät; er stand hilflos da mit blutigen Händen und klagte, daß all des Meergottes Flut nicht reinwasche seine Hand; sie tröstete damals: Ein wenig Wasser spült uns ab die Tat, aber dann ist sie es, die eine Viertelstunde lang ihre Hände wäscht und die Befleckung des Blutes nicht beseitigen kann. „Alle Wohlgerüche Arabiens machen nicht süßduftend diese kleine Hand.“ (Akt V, Szene 1.) So erfüllt sich an ihr, was er in seiner Gewissensangst gefürchtet; sie wird die Reue nach der Tat, er wird der Trotz, sie erschöpfen miteinander die Möglichkeiten der Reaktion auf das Verbrechen, wie zwei uneinige Anteile einer einzigen psychischen Individualität und vielleicht Nachbilder eines einzigen Vorbildes.
+
+<!-- id: freud-10-18-0128 -->
+
+<a id="freud-10-18-0128"></a>
+
+<!-- gw-pages: 380 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 84 -->
+<!-- gw-note-anchor: freud-10-18-0043 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [4)](#freud-10-18-0043) Vgl. Darmstetter a. a. O.
 
 <!-- id: freud-10-18-0044 -->
 
@@ -942,7 +952,7 @@ Es fällt so schwer, ein Problem wie das des Macbeth als unlösbar zu verlassen,
 
 <!-- gw-pages: 380 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 84 -->
+<!-- gw-order: 85 -->
 <!-- gw-type: body -->
 
 Haben wir an der Gestalt der Lady Macbeth die Frage nicht beantworten können, warum sie nach dem Erfolge als Kranke zusammenbricht, so winkt uns vielleicht eine bessere Aussicht bei der Schöpfung eines anderen großen Dramatikers, der die Aufgabe der psychologischen Rechenschaft mit unnachsichtiger Strenge zu verfolgen liebt.
@@ -953,22 +963,10 @@ Haben wir an der Gestalt der Lady Macbeth die Frage nicht beantworten können, w
 
 <!-- gw-pages: 380,381 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 85 -->
+<!-- gw-order: 86 -->
 <!-- gw-type: body -->
 
 Rebekka Gamvik, die Tochter einer Hebamme, ist von ihrem Adoptivvater Doktor West zur Freidenkerin und Verächterin jener Fesseln erzogen worden, welche eine auf religiösem Glauben gegründete Sittlichkeit den Lebenswünschen anlegen möchte. Nach dem Tode des Doktors verschafft sie sich Aufnahme in Rosmersholm, dem Stammsitze eines alten Geschlechtes, dessen Mitglieder das Lachen nicht kennen und die Freude einer starren Pflichterfüllung geopfert haben. Auf Rosmersholm hausen der Pastor Johannes Rosmer und seine kränkliche, kinderlose Gattin Beate. „Von wildem, unbezwinglichem Gelüst“ nach der Liebe des adeligen Mannes ergriffen, beschließt Rebekka, die Frau, die ihr im Wege steht, wegzuräumen, und bedient sich dabei ihres „mutigen, freigeborenen“, durch keine Rücksichten gehemmten Willens. Sie spielt ihr ein ärztliches Buch in die Hand, in dem die Kindererzeugung als der Zweck der Ehe hingestellt wird, so daß die Arme an der Berechtigung ihrer Ehe irre wird, sie läßt sie erraten, daß Rosmer, dessen Lektüre und Gedankengänge sie teilt, im Begriffe ist, sich vom alten Glauben loszumachen und die Partei der Aufklärung zu nehmen, und nachdem sie so das Vertrauen der Frau in die sittliche Verläßlichkeit ihres Mannes erschüttert hat, gibt sie ihr endlich zu verstehen, daß sie selbst, Rebekka, bald das Haus verlassen wird, um die Folgen eines unerlaubten Verkehrs mit Rosmer zu verheimlichen. Der verbrecherische Plan gelingt. Die arme Frau, die für schwermütig und unzurechnungsfähig gegolten hat, stürzt sich vom Mühlensteg herab ins Wasser, im Gefühle des eigenen Unwertes und um dem Glücke des geliebten Mannes nicht im Wege zu sein.
-
-<!-- id: freud-10-18-0128 -->
-
-<a id="freud-10-18-0128"></a>
-
-<!-- gw-pages: 380 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 86 -->
-<!-- gw-note-anchor: freud-10-18-0043 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-18-0043) Vgl. Darmstetter a. a. O.
 
 <!-- id: freud-10-18-0046 -->
 
@@ -1243,7 +1241,21 @@ Und darum ist das Schuldgefühl, das sie zuerst die Werbung Rosmers abweisen lä
 <!-- gw-order: 111 -->
 <!-- gw-type: body -->
 
-Der psychoanalytisch arbeitende Arzt weiß, wie häufig oder wie regelmäßig das Mädchen, welches als Dienerin, Gesellschafterin, Erzieherin in ein Haus eintritt, dort bewußt oder unbewußt am Tagtraum spinnt, dessen Inhalt dem Ödipus-Komplex entnommen ist, daß die Frau des Hauses irgendwie wegfallen und der Herr an deren Stelle sie zur Frau nehmen wird. „Rosmersholm“ ist das höchste Kunstwerk der Gattung, welche diese alltägliche Phantasie der Mädchen behandelt. Es wird eine tragische Dichtung durch den Zusatz, daß dem Tagtraum der Heldin die ganz entsprechende Wirklichkeit in ihrer Vorgeschichte vorausgegangen ist.[¹](#freud-10-18-0131)
+Der psychoanalytisch arbeitende Arzt weiß, wie häufig oder wie regelmäßig das Mädchen, welches als Dienerin, Gesellschafterin, Erzieherin in ein Haus eintritt, dort bewußt oder unbewußt am Tagtraum spinnt, dessen Inhalt dem Ödipus-Komplex entnommen ist, daß die Frau des Hauses irgendwie wegfallen und der Herr an deren Stelle sie zur Frau nehmen wird. „Rosmersholm“ ist das höchste Kunstwerk der Gattung, welche diese alltägliche Phantasie der Mädchen behandelt. Es wird eine tragische Dichtung durch den Zusatz, daß dem Tagtraum der Heldin die ganz entsprechende Wirklichkeit in ihrer Vorgeschichte vorausgegangen ist.[⁵](#freud-10-18-0131)
+
+<!-- id: freud-10-18-0131 -->
+
+<a id="freud-10-18-0131"></a>
+
+<!-- gw-pages: 389 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 112 -->
+<!-- gw-note-anchor: freud-10-18-0069 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [5)](#freud-10-18-0069) Der Nachweis des Inzestthemas in „Rosmersholm“ ist bereits mit denselben Mitteln wie hier, in dem überaus reichhaltigen Werke von O. Rank, Das Inzestmotiv in Dichtung und Sage, 1912, erbracht worden.
 
 <!-- id: freud-10-18-0070 -->
 
@@ -1251,7 +1263,7 @@ Der psychoanalytisch arbeitende Arzt weiß, wie häufig oder wie regelmäßig da
 
 <!-- gw-pages: 389 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 112 -->
+<!-- gw-order: 113 -->
 <!-- gw-type: body -->
 
 Nach langern Aufenthalte bei der Dichtung kehren wir nun zur ärztlichen Erfahrung zurück. Aber nur, um mit wenigen Worten die volle Übereinstimmung beider festzustellen. Die psychoanalytische Arbeit lehrt, daß die Gewissenskräfte, welche am Erfolg erkranken lassen anstatt wie sonst an der Versagung, in intimer Weise mit dem Ödipus-Komplex zusammenhängen, mit dem Verhältnis zu Vater und Mutter, wie vielleicht unser Schuldbewußtsein überhaupt.
@@ -1262,7 +1274,7 @@ Nach langern Aufenthalte bei der Dichtung kehren wir nun zur ärztlichen Erfahru
 
 <!-- gw-pages: 389 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 113 -->
+<!-- gw-order: 114 -->
 <!-- gw-type: heading -->
 
 ## III
@@ -1273,7 +1285,7 @@ Nach langern Aufenthalte bei der Dichtung kehren wir nun zur ärztlichen Erfahru
 
 <!-- gw-pages: 389 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 114 -->
+<!-- gw-order: 115 -->
 <!-- gw-type: heading -->
 
 ## Die Verbrecher aus Schuldbewußtsein
@@ -1284,22 +1296,10 @@ Nach langern Aufenthalte bei der Dichtung kehren wir nun zur ärztlichen Erfahru
 
 <!-- gw-pages: 389,390 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 115 -->
+<!-- gw-order: 116 -->
 <!-- gw-type: body -->
 
 In den Mitteilungen über ihre Jugend, besonders über die Jahre der Vorpubertät, haben mir oft später sehr anständige Personen von unerlaubten Handlungen berichtet, die sie sich damals hatten zu Schulden kommen lassen, von Diebstählen, Betrügereien und selbst Brandstiftungen. Ich pflegte über diese Angaben mit der Auskunft hinwegzugehen, daß die Schwäche der moralischen Hemmungen in dieser Lebenszeit bekannt sei, und versuchte nicht, sie in einen bedeutsameren Zusammenhang einzureihen. Aber endlich wurde ich durch grelle und günstigere Fälle, bei denen solche Vergehen begangen wurden, während die Kranken sich in meiner Behandlung befanden, und wo es sich um Personen jenseits jener jungen Jahre handelte, zum gründlicheren Studium solcher Vorfälle aufgefordert. Die analytische Arbeit brachte dann das überraschende Ergebnis, daß solche Taten vor allem darum vollzogen wurden, weil sie verboten und weil mit ihrer Ausführung eine seelische Erleichterung für den Täter verbunden war. Er litt an einem drückenden Schuldbewußtsein unbekannter Herkunft, und nachdem er ein Vergehen begangen hatte, war der Druck gemildert. Das Schuldbewußtsein war wenigstens irgendwie untergebracht.
-
-<!-- id: freud-10-18-0131 -->
-
-<a id="freud-10-18-0131"></a>
-
-<!-- gw-pages: 389 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 116 -->
-<!-- gw-note-anchor: freud-10-18-0069 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-18-0069) Der Nachweis des Inzestthemas in „Rosmersholm“ ist bereits mit denselben Mitteln wie hier, in dem überaus reichhaltigen Werke von O. Rank, Das Inzestmotiv in Dichtung und Sage, 1912, erbracht worden.
 
 <!-- id: freud-10-18-0073 -->
 

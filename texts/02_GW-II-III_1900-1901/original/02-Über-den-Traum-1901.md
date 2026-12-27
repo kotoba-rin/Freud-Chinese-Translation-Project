@@ -804,28 +804,30 @@ Die Alternative „Entweder—Oder“ drückt der Traum niemals aus, sondern nim
 
 Vorstellungen, die im Gegensatz zu einander stehen, werden mit Vorliebe im Traume durch das nämliche Element ausgedrückt.[¹](#freud-02-02-0074) Das „nicht“ scheint für den Traum nicht zu existieren. Opposition zwischen zwei Gedanken, die Relation der Umkehrung, findet eine höchst bemerkenswerte Darstellung in Traum. Sie wird dadurch ausgedrückt, daß ein anderes Stück des Trauminhaltes — gleichsam wie nachträglich — in sein Gegenteil verkehrt wird. Eine andere Art, Widerspruch auszudrücken, werden wir später kennen lernen. Auch die im Traum so häufige Sensation der gehemmten Bewegung dient dazu, einen Widerspruch zwischen Impulsen, einen Willenskonflikt, darzustellen.
 
-<!-- id: freud-02-02-0073 -->
-
-<a id="freud-02-02-0073"></a>
-
-<!-- gw-pages: 674,675 -->
-<!-- gw-status: read -->
-<!-- gw-order: 73 -->
-<!-- gw-type: body -->
-
-Einer einzigen unter den logischen Relationen, der der nlichkeit, Gemeinsamkeit, Übereinstimmung, kommt der Mechanismus der Traumbildung im höchsten Ausmaße zugute. Die Traumarbeit bedient sich dieser Fälle als Stützpunkte für die Traumverdichtung, indem sie alles, was solche Übereinstimmung zeigt, zu einer neuen Einheit zusammenzieht.
-
 <!-- id: freud-02-02-0074 -->
 
 <a id="freud-02-02-0074"></a>
 
 <!-- gw-pages: 674 -->
 <!-- gw-status: read -->
-<!-- gw-order: 74 -->
+<!-- gw-order: 73 -->
 <!-- gw-note-anchor: freud-02-02-0072 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-02-02-0072) Es ist bemerkenswert, daß namhafte Sprachforscher behaupten, die ältesten menschlichen Sprachen hätten ganz allgemein kontradiktorische Gegensätze durch das nämliche Wort zum Ausdruck gebracht (stark— schwach; innen—außen usw.: „Gegensinn der Urworte").
+
+<!-- id: freud-02-02-0073 -->
+
+<a id="freud-02-02-0073"></a>
+
+<!-- gw-pages: 674,675 -->
+<!-- gw-status: read -->
+<!-- gw-order: 74 -->
+<!-- gw-type: body -->
+
+Einer einzigen unter den logischen Relationen, der der nlichkeit, Gemeinsamkeit, Übereinstimmung, kommt der Mechanismus der Traumbildung im höchsten Ausmaße zugute. Die Traumarbeit bedient sich dieser Fälle als Stützpunkte für die Traumverdichtung, indem sie alles, was solche Übereinstimmung zeigt, zu einer neuen Einheit zusammenzieht.
 
 <!-- id: freud-02-02-0075 -->
 
@@ -1375,18 +1377,7 @@ Wer an dem Gesichtspunkte der Zensur als dem Hauptmotiv der Traumentstellung fes
 <!-- gw-order: 124 -->
 <!-- gw-type: body -->
 
-Zur Aufklärung dieses theoretisch nicht postulierten Sachverhaltes sei darauf hingewiesen, daß keine andere Gruppe von Trieben eine so weitgehende Unterdrückung durch die Anforderung der Erziehung zur Kultur erfahren hat wie gerade die sexuellen, daß aber auch die sexuellen Triebe sich bei den meisten Menschen der Beherrschung durch die höchsten Seeleninstanzen am ehesten zu entziehen verstehen. Seitdem wir die in ihren Äußerungen oft so unscheinbare, regelmäßig übersehene und mißverstandene infantile Sexualität kennen gelernt haben, sind wir berechtigt zu sagen, daß fast jeder Kulturmensch die infantile Gestaltung des Sexuallebens in irgend einem Punkte festgehalten hat, und begreifen so, daß die verdrängten infantilen Sexualwünsche die häufigsten und stärksten Triebkräfte für die Bildung der Träume ergeben.[¹](#freud-02-02-0126)
-
-<!-- id: freud-02-02-0125 -->
-
-<a id="freud-02-02-0125"></a>
-
-<!-- gw-pages: 696,697 -->
-<!-- gw-status: read -->
-<!-- gw-order: 125 -->
-<!-- gw-type: body -->
-
-Wenn es dem Traume, welcher erotische Wünsche zum Ausdrucke bringt, gelingen kann, in seinem manifesten Inhalt harmlos asexuell zu erscheinen, so kann dies nur auf eine Weise möglich werden. Das Material von sexuellen Vorstellungen darf nicht als solches dargestellt werden, sondern muß im Trauminhalt durch Andeutungen, Anspielungen und ähnliche Arten der indirekten Darstellung ersetzt werden, aber zum Unterschied von anderen Fällen indirekter Darstellung muß die im Traum verwendete der unmittelbaren Verständlichkeit entzogen sein. Man hat sich gewöhnt, die Darstellungsmittel, welche diesen Bedingungen entsprechen, als Symbole des durch sie Dargestellten zu bezeichnen. Ein besonderes Interesse hat sich ihnen zugewendet, seitdem man bemerkt hat, daß die Träumer derselben Sprache sich der nämlichen Symbole bedienen, ja, daß in einzelnen Fällen die Symbolgemeinschaft über die Sprachgemeinschaft hinausreicht. Da die Träumer die Bedeutung der von ihnen verwendeten Symbole selbst nicht kennen, bleibt es zunächst rätselhaft, woher deren Beziehung zu dem durch sie Ersetzten und Bezeichneten rührt. Die Tatsache selbst ist aber unzweifelhaft und wird für die Technik der Traumdeutung bedeutsam, denn mit Hilfe einer Kenntnis der Traumsymbolik ist es möglich, den Sinn einzelner Elemente des Trauminhaltes, oder einzelner Stücke des Traumes, oder mitunter selbst ganzer Träume zu verstehen, ohne den Träumer nach seinen Einfällen befragen zu müssen. Wir nähern uns so dem populären Ideal einer Traumübersetzung und greifen anderseits auf die Deutungstechnik der alten Völker zurück, denen Traumdeutung mit Deutung durch Symbolik identisch war.
+Zur Aufklärung dieses theoretisch nicht postulierten Sachverhaltes sei darauf hingewiesen, daß keine andere Gruppe von Trieben eine so weitgehende Unterdrückung durch die Anforderung der Erziehung zur Kultur erfahren hat wie gerade die sexuellen, daß aber auch die sexuellen Triebe sich bei den meisten Menschen der Beherrschung durch die höchsten Seeleninstanzen am ehesten zu entziehen verstehen. Seitdem wir die in ihren Äußerungen oft so unscheinbare, regelmäßig übersehene und mißverstandene infantile Sexualität kennen gelernt haben, sind wir berechtigt zu sagen, daß fast jeder Kulturmensch die infantile Gestaltung des Sexuallebens in irgend einem Punkte festgehalten hat, und begreifen so, daß die verdrängten infantilen Sexualwünsche die häufigsten und stärksten Triebkräfte für die Bildung der Träume ergeben.[²](#freud-02-02-0126)
 
 <!-- id: freud-02-02-0126 -->
 
@@ -1394,11 +1385,24 @@ Wenn es dem Traume, welcher erotische Wünsche zum Ausdrucke bringt, gelingen ka
 
 <!-- gw-pages: 696 -->
 <!-- gw-status: read -->
-<!-- gw-order: 126 -->
+<!-- gw-order: 125 -->
 <!-- gw-note-anchor: freud-02-02-0124 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-02-02-0124) Vergl. hiezu des Verfassers „Drei Abhandlungen zur Sexualtheorie" 1905, fünfte Auflage 1922. (Ges. Werke, Bd. V.)
+> [2)](#freud-02-02-0124) Vergl. hiezu des Verfassers „Drei Abhandlungen zur Sexualtheorie" 1905, fünfte Auflage 1922. (Ges. Werke, Bd. V.)
+
+<!-- id: freud-02-02-0125 -->
+
+<a id="freud-02-02-0125"></a>
+
+<!-- gw-pages: 696,697 -->
+<!-- gw-status: read -->
+<!-- gw-order: 126 -->
+<!-- gw-type: body -->
+
+Wenn es dem Traume, welcher erotische Wünsche zum Ausdrucke bringt, gelingen kann, in seinem manifesten Inhalt harmlos asexuell zu erscheinen, so kann dies nur auf eine Weise möglich werden. Das Material von sexuellen Vorstellungen darf nicht als solches dargestellt werden, sondern muß im Trauminhalt durch Andeutungen, Anspielungen und ähnliche Arten der indirekten Darstellung ersetzt werden, aber zum Unterschied von anderen Fällen indirekter Darstellung muß die im Traum verwendete der unmittelbaren Verständlichkeit entzogen sein. Man hat sich gewöhnt, die Darstellungsmittel, welche diesen Bedingungen entsprechen, als Symbole des durch sie Dargestellten zu bezeichnen. Ein besonderes Interesse hat sich ihnen zugewendet, seitdem man bemerkt hat, daß die Träumer derselben Sprache sich der nämlichen Symbole bedienen, ja, daß in einzelnen Fällen die Symbolgemeinschaft über die Sprachgemeinschaft hinausreicht. Da die Träumer die Bedeutung der von ihnen verwendeten Symbole selbst nicht kennen, bleibt es zunächst rätselhaft, woher deren Beziehung zu dem durch sie Ersetzten und Bezeichneten rührt. Die Tatsache selbst ist aber unzweifelhaft und wird für die Technik der Traumdeutung bedeutsam, denn mit Hilfe einer Kenntnis der Traumsymbolik ist es möglich, den Sinn einzelner Elemente des Trauminhaltes, oder einzelner Stücke des Traumes, oder mitunter selbst ganzer Träume zu verstehen, ohne den Träumer nach seinen Einfällen befragen zu müssen. Wir nähern uns so dem populären Ideal einer Traumübersetzung und greifen anderseits auf die Deutungstechnik der alten Völker zurück, denen Traumdeutung mit Deutung durch Symbolik identisch war.
 
 <!-- id: freud-02-02-0127 -->
 
@@ -1442,7 +1446,21 @@ Es wäre übrigens irrtümlich zu erwarten, eine noch gründlichere Kenntnis der
 <!-- gw-order: 130 -->
 <!-- gw-type: body -->
 
-Die Traumsymbolik erweist sich als unentbehrlich auch für das Verständnis der sogenannten „typischen“ Träume der Menschen und der „wiederkehrenden‘ Träume des Einzelnen. Wenn die Würdigung der symbolischen Ausdrucksweise des Traumes in dieser kurzen Darstellung so unvollständig ausgefallen ist, so rechtfertigt sich diese Vernachlässigung durch den Hinweis auf eine Einsicht, die zu dem Wichtigsten gehört, was wir über diesen Gegenstand aussagen können. Die Traumsymbolik führt weit über den Traum hinaus; sie gehört nicht dem Traume zu eigen an, sondern beherrscht in gleicher Weise die Darstellung in den Märchen, Mythen und Sagen, in den Witzen und im Folklore. Sie gestattet uns, die innigen Beziehungen des Traumes zu diesen Produktionen zu verfolgen; wir müssen uns aber sagen, daß sie nicht von der Traumarbeit hergestellt wird, sondern eine Eigentümlichkeit — wahrscheinlich unseres unbewußten Denkens ist, welches der- Traumarbeit das Material zur Verdichtung, Verschiebung und Dramatisierung liefert.[¹](#freud-02-02-0133)
+Die Traumsymbolik erweist sich als unentbehrlich auch für das Verständnis der sogenannten „typischen“ Träume der Menschen und der „wiederkehrenden‘ Träume des Einzelnen. Wenn die Würdigung der symbolischen Ausdrucksweise des Traumes in dieser kurzen Darstellung so unvollständig ausgefallen ist, so rechtfertigt sich diese Vernachlässigung durch den Hinweis auf eine Einsicht, die zu dem Wichtigsten gehört, was wir über diesen Gegenstand aussagen können. Die Traumsymbolik führt weit über den Traum hinaus; sie gehört nicht dem Traume zu eigen an, sondern beherrscht in gleicher Weise die Darstellung in den Märchen, Mythen und Sagen, in den Witzen und im Folklore. Sie gestattet uns, die innigen Beziehungen des Traumes zu diesen Produktionen zu verfolgen; wir müssen uns aber sagen, daß sie nicht von der Traumarbeit hergestellt wird, sondern eine Eigentümlichkeit — wahrscheinlich unseres unbewußten Denkens ist, welches der- Traumarbeit das Material zur Verdichtung, Verschiebung und Dramatisierung liefert.[³](#freud-02-02-0133)
+
+<!-- id: freud-02-02-0133 -->
+
+<a id="freud-02-02-0133"></a>
+
+<!-- gw-pages: 699 -->
+<!-- gw-status: read -->
+<!-- gw-order: 131 -->
+<!-- gw-note-anchor: freud-02-02-0130 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-02-02-0130) Weiteres über die Traumsymbolik findet man außer in den alten Schriften zur Traumdeutung (Artemidorus von Daldis, Scherner, „Das Leben des Traumes", 1861) in der „Traumdeutung“ des Verfassers, in den mythologischen Arbeiten der psychoanalytischen Schule und auch in den Arbeiten von W. Stekel („Die Sprache des Traumes“, 1911).
 
 <!-- id: freud-02-02-0131 -->
 
@@ -1450,7 +1468,7 @@ Die Traumsymbolik erweist sich als unentbehrlich auch für das Verständnis der 
 
 <!-- gw-pages: 699 -->
 <!-- gw-status: read -->
-<!-- gw-order: 131 -->
+<!-- gw-order: 132 -->
 <!-- gw-type: heading -->
 
 ## XIII
@@ -1461,22 +1479,10 @@ Die Traumsymbolik erweist sich als unentbehrlich auch für das Verständnis der 
 
 <!-- gw-pages: 699 -->
 <!-- gw-status: read -->
-<!-- gw-order: 132 -->
+<!-- gw-order: 133 -->
 <!-- gw-type: body -->
 
 Ich erhebe weder den Anspruch, hier auf alle Traumprobleme Licht geworfen, noch die hier erörterten überzeugend erledigt zu haben. Wer sich für den ganzen Umfang der Traumliteratur interessiert, der sei auf das Buch Sante de Sanctis: I sogni, Torino 1899, verwiesen; wer die eingehendere Begründung der von mir vorgetragenen Auffassung des Traumes sucht, der wende sich an meine Schrift: Die Traumdeutung, Leipzig und Wien 1900.
-
-<!-- id: freud-02-02-0133 -->
-
-<a id="freud-02-02-0133"></a>
-
-<!-- gw-pages: 699 -->
-<!-- gw-status: read -->
-<!-- gw-order: 133 -->
-<!-- gw-note-anchor: freud-02-02-0130 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-02-02-0130) Weiteres über die Traumsymbolik findet man außer in den alten Schriften zur Traumdeutung (Artemidorus von Daldis, Scherner, „Das Leben des Traumes", 1861) in der „Traumdeutung“ des Verfassers, in den mythologischen Arbeiten der psychoanalytischen Schule und auch in den Arbeiten von W. Stekel („Die Sprache des Traumes“, 1911).
 
 <!-- id: freud-02-02-0134 -->
 

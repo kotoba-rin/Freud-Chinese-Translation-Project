@@ -1,7 +1,6 @@
 # Abriss der Psychoanalyse
 
 <a id="freud-17-09-title"></a>
-[↪](#freud-17-09-0021)
 
 Sigmund Freud
 
@@ -26,9 +25,6 @@ GW XVII, 63–138 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n
 <!-- gw-type: note -->
 
 > Der „Abriss der Psychoanalyse“ ist im Juli 1938 begonnen worden und ist unfertig geblieben. Die Arbeit bricht im III. Teil ab ohne Hinweis darauf, wie weit oder in welcher Richtung ihre Forsetzung beabsichtigt war. Das 3. Kapitel ist im Gegensatz zum übrigen Manuskript schlagwortartig mit Gebrauch vieler Abkürzungen niedergeschrieben. Es ist hier zu Sätzen ergänzt worden. Der Titel des I. Teils ist einer späteren Fassung (Oktober 1938) entnommen. Die Arbeit wurde in der Internationalen Zeitschrift für Psychoanalyse und Imago, Bd. XXV, 1940, Heft 1, abgedruckt.
-
-<!-- gw-navigation -->
-[↩](#freud-17-09-title)
 
 <!-- id: freud-17-09-0022 -->
 
@@ -107,13 +103,27 @@ Unsere beiden Annahmen setzen an diesen Enden oder Anfängen unseres Wissens an.
 
 Zur Kenntnis dieses psychischen Apparates sind wir durch das Studium der individuellen Entwicklung des menschlichen Wesens gekommen. Die älteste dieser psychischen Provinzen oder Instanzen nennen wir das Es; sein Inhalt ist alles, was ererbt, bei Geburt mitgebracht, konstitutionell festgelegt ist, vor allem also die aus der Körperorganisation stammenden Triebe, die hier einen ersten uns in seinen Formen unbekannten psychischen Ausdruck finden.[¹](#freud-17-09-0031)
 
+<!-- id: freud-17-09-0031 -->
+
+<a id="freud-17-09-0031"></a>
+
+<!-- gw-pages: 68 -->
+<!-- gw-status: read -->
+<!-- gw-order: 9 -->
+<!-- gw-note-anchor: freud-17-09-0028 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-17-09-0028) Dieser älteste Teil des psychischen Apparates bleibt durchs ganze Leben der wichtigste. An ihm hat auch die Forschungsarbeit der Psychoanalyse eingesetzt.
+
 <!-- id: freud-17-09-0029 -->
 
 <a id="freud-17-09-0029"></a>
 
 <!-- gw-pages: 68 -->
 <!-- gw-status: read -->
-<!-- gw-order: 9 -->
+<!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
 Unter dem Einfluss der uns umgebenden realen Aussenwelt hat ein Teil des Es eine besondere Entwicklung erfahren. Ursprünglich als Rindenschicht mit den Organen zur Reizaufnahme und den Einrichtungen zum Reizschutz ausgestattet, hat sich eine besondere Organisation hergestellt, die von nun an zwischen Es und Aussenwelt vermittelt. Diesem Bezirk unseres Seelenlebens lassen wir den Namen des Ichs.
@@ -124,22 +134,10 @@ Unter dem Einfluss der uns umgebenden realen Aussenwelt hat ein Teil des Es eine
 
 <!-- gw-pages: 68,69 -->
 <!-- gw-status: read -->
-<!-- gw-order: 10 -->
+<!-- gw-order: 11 -->
 <!-- gw-type: body -->
 
 Die hauptsächlichen Charaktere des Ichs. Infolge der vorgebildeten Beziehung zwischen Sinneswahrnehmung und Muskelaktion hat das Ich die Verfügung über die willkürlichen Bewegungen. Es hat die Aufgabe der Selbstbehauptung, erfüllt sie, indem es nach aussen die Reize kennen lernt, Erfahrungen über sie aufspeichert (im Gedächtnis), überstarke Reize vermeidet (durch Flucht), mässigen Reizen begegnet (durch Anpassung) und endlich lernt, die Aussenwelt in zweckmässiger Weise zu seinem Vorteil zu verändern (Aktivität); nach innen gegen das Es, indem es die Herrschaft über die Triebansprüche gewinnt, entscheidet, ob sie zur Befriedigung zugelassen werden sollen, diese Befriedigung auf die in der Aussenwelt günstigen Zeiten und Umstände verschiebt oder ihre Erregungen überhaupt unterdrückt. In seiner Tätigkeit wird es durch die Beachtungen der in ihm vorhandenen oder in dasselbe eingetragenen Reizspannungen geleitet. Deren Erhöhung wird allgemein als Unlust, deren Herabsetzung als Lust empfunden. Wahrscheinlich sind es aber nicht die absoluten Höhen dieser Reizspannung, sondern etwas im Rhythmus ihrer Veränderung, was als Lust und Unlust empfunden wird. Das Ich strebt nach Lust, will der Unlust ausweichen. Eine erwartete, vorausgesehene Unluststeigerung wird mit dem Angstsignal beantwortet, ihr Anlass, ob er von aussen oder innen droht, heisst eine Gefahr. Von Zeit zu Zeit löst das Ich seine Verbindung mit der Aussenwelt und zieht sich in den Schlafzustand zurück, in dem es seine Organisation weitgehend verändert. Aus dem Schlafzustand ist zu schliessen, dass diese Organisation in einer besonderen Verteilung der seelischen Energie besteht.
-
-<!-- id: freud-17-09-0031 -->
-
-<a id="freud-17-09-0031"></a>
-
-<!-- gw-pages: 68 -->
-<!-- gw-status: read -->
-<!-- gw-order: 11 -->
-<!-- gw-note-anchor: freud-17-09-0028 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-17-09-0028) Dieser älteste Teil des psychischen Apparates bleibt durchs ganze Leben der wichtigste. An ihm hat auch die Forschungsarbeit der Psychoanalyse eingesetzt.
 
 <!-- id: freud-17-09-0032 -->
 
@@ -227,7 +225,21 @@ Die Macht des Es drückt die eigentliche Lebensabsicht des Einzelwesens aus. Sie
 <!-- gw-order: 19 -->
 <!-- gw-type: body -->
 
-Die Kräfte, die wir hinter den Bedürfnisspannungen des Es annehmen, heissen wir Triebe. Sie repräsentieren die körperlichen Anforderungen an das Seelenleben. Obwohl letzte Ursache jeder Aktivität, sind sie konservativer Natur; aus jedem Zustand, den ein Wesen erreicht hat, geht ein Bestreben hervor, diesen Zustand wiederherzustellen, sobald er verlassen worden ist. Man kann also eine unbestimmte Anzahl von Trieben unterscheiden, tut es auch in der gewöhnlichen Übung. Für uns ist die Möglichkeit bedeutsam, ob man nicht all diese vielfachen Triebe auf einige wenige Grundtriebe zurückführen könne. Wir haben erfahren, dass die Triebe ihr Ziel verändern können (durch Verschiebung), auch dass sie einander ersetzen können, indem die Energie des einen Triebs auf einen anderen übergeht. Der letztere Vorgang ist noch wenig gut verstanden. Nach langem Zögern und Schwanken haben wir uns entschlossen, nur zwei Grundtriebe anzunehmen, den Eros und den Destruktionstrieb. (Der Gegensatz von Selbsterhaltungs- und Arterhaltungstrieb sowie der andere von Ichliebe und Objektliebe fällt noch innerhalb des Eros.) Das Ziel des ersten ist, immer grössere Einheiten herzustellen und so zu erhalten, also Bindung, das Ziel des anderen im Gegenteil, Zusammenhänge aufzulösen und so die Dinge zu zerstören. Beim Destruktionstrieb können wir daran denken, dass als sein letztes Ziel erscheint, das Lebende in den anorganischen Zustand zu überführen. Wir heissen ihn darum auch Todestrieb. Wenn wir annehmen, dass das Lebende später als das Leblose gekommen und aus ihm entstanden ist, so fügt sich der Todestrieb der erwähnten Formel, dass ein Trieb die Rückkehr zu einem früheren Zustand anstrebt. Für den Eros (oder Liebestrieb) können wir eine solche Anwendung nicht durchführen. Es würde voraussetzen, dass die lebende Substanz einmal eine Einheit war, die dann zerrissen wurde und die nun die Wiedervereinigung anstrebt.[¹](#freud-17-09-0043)
+Die Kräfte, die wir hinter den Bedürfnisspannungen des Es annehmen, heissen wir Triebe. Sie repräsentieren die körperlichen Anforderungen an das Seelenleben. Obwohl letzte Ursache jeder Aktivität, sind sie konservativer Natur; aus jedem Zustand, den ein Wesen erreicht hat, geht ein Bestreben hervor, diesen Zustand wiederherzustellen, sobald er verlassen worden ist. Man kann also eine unbestimmte Anzahl von Trieben unterscheiden, tut es auch in der gewöhnlichen Übung. Für uns ist die Möglichkeit bedeutsam, ob man nicht all diese vielfachen Triebe auf einige wenige Grundtriebe zurückführen könne. Wir haben erfahren, dass die Triebe ihr Ziel verändern können (durch Verschiebung), auch dass sie einander ersetzen können, indem die Energie des einen Triebs auf einen anderen übergeht. Der letztere Vorgang ist noch wenig gut verstanden. Nach langem Zögern und Schwanken haben wir uns entschlossen, nur zwei Grundtriebe anzunehmen, den Eros und den Destruktionstrieb. (Der Gegensatz von Selbsterhaltungs- und Arterhaltungstrieb sowie der andere von Ichliebe und Objektliebe fällt noch innerhalb des Eros.) Das Ziel des ersten ist, immer grössere Einheiten herzustellen und so zu erhalten, also Bindung, das Ziel des anderen im Gegenteil, Zusammenhänge aufzulösen und so die Dinge zu zerstören. Beim Destruktionstrieb können wir daran denken, dass als sein letztes Ziel erscheint, das Lebende in den anorganischen Zustand zu überführen. Wir heissen ihn darum auch Todestrieb. Wenn wir annehmen, dass das Lebende später als das Leblose gekommen und aus ihm entstanden ist, so fügt sich der Todestrieb der erwähnten Formel, dass ein Trieb die Rückkehr zu einem früheren Zustand anstrebt. Für den Eros (oder Liebestrieb) können wir eine solche Anwendung nicht durchführen. Es würde voraussetzen, dass die lebende Substanz einmal eine Einheit war, die dann zerrissen wurde und die nun die Wiedervereinigung anstrebt.[²](#freud-17-09-0043)
+
+<!-- id: freud-17-09-0043 -->
+
+<a id="freud-17-09-0043"></a>
+
+<!-- gw-pages: 71 -->
+<!-- gw-status: read -->
+<!-- gw-order: 20 -->
+<!-- gw-note-anchor: freud-17-09-0039 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-17-09-0039) Dichter haben Ähnliches phantasiert, aus der Geschichte der lebendne Substanz ist uns nichts Entsprechendes bekannt.
 
 <!-- id: freud-17-09-0040 -->
 
@@ -235,10 +247,24 @@ Die Kräfte, die wir hinter den Bedürfnisspannungen des Es annehmen, heissen wi
 
 <!-- gw-pages: 71 -->
 <!-- gw-status: read -->
-<!-- gw-order: 20 -->
+<!-- gw-order: 21 -->
 <!-- gw-type: body -->
 
-In den biologischen Funktionen wirken die beiden Grundtriebe gegeneinander oder kombinieren sich miteinander. So ist der Akt des Essens eine Zerstörung des Objekts mit dem Endziel der Einverleibung, der Sexualakt eine Aggression mit der Absicht der innigsten Vereinigung. Dieses Mit- und Gegeneinanderwirken der beiden Grundtriebe ergibt die ganze Buntheit der Lebenserscheinungen. Über den Bereich des Lebenden hinaus führt die Analogie unserer beiden Grundtriebe zu dem im Anorganischen herrschenden Gegensatzpaar von Anziehung und Abstossung.[²](#freud-17-09-0044)
+In den biologischen Funktionen wirken die beiden Grundtriebe gegeneinander oder kombinieren sich miteinander. So ist der Akt des Essens eine Zerstörung des Objekts mit dem Endziel der Einverleibung, der Sexualakt eine Aggression mit der Absicht der innigsten Vereinigung. Dieses Mit- und Gegeneinanderwirken der beiden Grundtriebe ergibt die ganze Buntheit der Lebenserscheinungen. Über den Bereich des Lebenden hinaus führt die Analogie unserer beiden Grundtriebe zu dem im Anorganischen herrschenden Gegensatzpaar von Anziehung und Abstossung.[³](#freud-17-09-0044)
+
+<!-- id: freud-17-09-0044 -->
+
+<a id="freud-17-09-0044"></a>
+
+<!-- gw-pages: 71 -->
+<!-- gw-status: read -->
+<!-- gw-order: 22 -->
+<!-- gw-note-anchor: freud-17-09-0040 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-17-09-0040) Die Darstellung der Grundkräfte oder Triebe, gegen die sich die Analytiker noch vielfach sträuben, war bereits dem Philosophen Empedokles von Akragas vertraut.
 
 <!-- id: freud-17-09-0041 -->
 
@@ -246,7 +272,7 @@ In den biologischen Funktionen wirken die beiden Grundtriebe gegeneinander oder 
 
 <!-- gw-pages: 71 -->
 <!-- gw-status: read -->
-<!-- gw-order: 21 -->
+<!-- gw-order: 23 -->
 <!-- gw-type: body -->
 
 Veränderungen im Mischungsverhältnis der Triebe haben die greifbarsten Folgen. Ein stärkerer Zusatz zur sexuellen Aggression führt vom Liebhaber zum Lustmörder, eine starke Herabsetzung des aggressiven Faktors macht ihn scheu oder impotent.
@@ -257,34 +283,10 @@ Veränderungen im Mischungsverhältnis der Triebe haben die greifbarsten Folgen.
 
 <!-- gw-pages: 71,72 -->
 <!-- gw-status: read -->
-<!-- gw-order: 22 -->
+<!-- gw-order: 24 -->
 <!-- gw-type: body -->
 
 Es kann keine Rede davon sein, den einen oder anderen der Grundtriebe auf eine der seelischen Provinzen einzuschränken. Sie müssen überall anzutreffen sein. Einen Anfangszustand stellen wir uns in der Art vor, dass die gesamte verfügbare Energie des Eros, die wir von nun ab Libido heissen werden, im noch undifferenzierten Ich-Es vorhanden ist und dazu dient, die gleichzeitig vorhandenen Destruktionsneigungen zu neutralisieren. (Für die Energie des Destruktionstriebes fehlt uns ein der Libido analoger Terminus.) Späterhin wird es uns verhältnismässig leicht, die Schicksale der Libido zu verfolgen, beim Destruktionstrieb ist es schwerer.
-
-<!-- id: freud-17-09-0043 -->
-
-<a id="freud-17-09-0043"></a>
-
-<!-- gw-pages: 71 -->
-<!-- gw-status: read -->
-<!-- gw-order: 23 -->
-<!-- gw-note-anchor: freud-17-09-0039 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-17-09-0039) Dichter haben Ähnliches phantasiert, aus der Geschichte der lebendne Substanz ist uns nichts Entsprechendes bekannt.
-
-<!-- id: freud-17-09-0044 -->
-
-<a id="freud-17-09-0044"></a>
-
-<!-- gw-pages: 71 -->
-<!-- gw-status: read -->
-<!-- gw-order: 24 -->
-<!-- gw-note-anchor: freud-17-09-0040 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-17-09-0040) Die Darstellung der Grundkräfte oder Triebe, gegen die sich die Analytiker noch vielfach sträuben, war bereits dem Philosophen Empedokles von Akragas vertraut.
 
 <!-- id: freud-17-09-0045 -->
 
@@ -405,7 +407,7 @@ c) Das Sexualleben umfasst die Funktion der Lustgewinnung aus Körperzonen, die 
 <!-- gw-order: 35 -->
 <!-- gw-type: body -->
 
-Das Hauptinteresse richtet sich natürlich auf die erste Behauptung, die unerwartetste von allen. Es hat sich gezeigt, dass es im frühen Kindesalter Anzeichen von körperlicher Tätigkeit gibt, denen nur ein altes Vorurteil den Namen sexuell verweigern konnte und die mit psychischen Phänomenen verbunden sind, die wir später im erwachsenen Liebesleben finden, wie etwa die Fixierung an bestimmte Objekte, Eifersucht usw. Es zeigt sich aber darüber hinaus, dass diese in der frühen Kindheit auftauchenden Phänomene einer gesetzmässigen Entwicklung angehören, eine regelmässige Steigerung durchmachen, etwa gegen Ende des fünften Lebensjahres einen Höhepunkt erreichen, dem dann eine Ruhepause folgt. Während dieser steht der Fortschritt stille, vieles wird verlernt und wieder rückgebildet. Nach Ablauf dieser sogenannten Latenzzeit setzt sich mit der Pubertät das Sexualleben fort, wir könnten sagen, es blüht wieder auf. Wir stossen hier auf die Tatsache eines zweizeitigen Ansatzes des Sexuallebens, die ausser beim Menschen nicht bekannt und offenbar sehr wichtig für die Menschwerdung ist.[¹](#freud-17-09-0056) Es ist nicht gleichgiltig, dass die Ereignisse dieser Frühzeit der Sexualität der infantilen Amnesie bis auf Reste zum Opfer fallen. Unsere Anschauungen über die Ätiologie der Neurosen und unsere Technik der analytischen Therapie knüpft an diese Auffassungen an. Die Verfolgung der Entwicklungsvorgänge dieser Frühzeit hat auch Beweise für andere Behauptungen geliefert.
+Das Hauptinteresse richtet sich natürlich auf die erste Behauptung, die unerwartetste von allen. Es hat sich gezeigt, dass es im frühen Kindesalter Anzeichen von körperlicher Tätigkeit gibt, denen nur ein altes Vorurteil den Namen sexuell verweigern konnte und die mit psychischen Phänomenen verbunden sind, die wir später im erwachsenen Liebesleben finden, wie etwa die Fixierung an bestimmte Objekte, Eifersucht usw. Es zeigt sich aber darüber hinaus, dass diese in der frühen Kindheit auftauchenden Phänomene einer gesetzmässigen Entwicklung angehören, eine regelmässige Steigerung durchmachen, etwa gegen Ende des fünften Lebensjahres einen Höhepunkt erreichen, dem dann eine Ruhepause folgt. Während dieser steht der Fortschritt stille, vieles wird verlernt und wieder rückgebildet. Nach Ablauf dieser sogenannten Latenzzeit setzt sich mit der Pubertät das Sexualleben fort, wir könnten sagen, es blüht wieder auf. Wir stossen hier auf die Tatsache eines zweizeitigen Ansatzes des Sexuallebens, die ausser beim Menschen nicht bekannt und offenbar sehr wichtig für die Menschwerdung ist.[⁴](#freud-17-09-0056) Es ist nicht gleichgiltig, dass die Ereignisse dieser Frühzeit der Sexualität der infantilen Amnesie bis auf Reste zum Opfer fallen. Unsere Anschauungen über die Ätiologie der Neurosen und unsere Technik der analytischen Therapie knüpft an diese Auffassungen an. Die Verfolgung der Entwicklungsvorgänge dieser Frühzeit hat auch Beweise für andere Behauptungen geliefert.
 
 <!-- id: freud-17-09-0056 -->
 
@@ -415,9 +417,11 @@ Das Hauptinteresse richtet sich natürlich auf die erste Behauptung, die unerwar
 <!-- gw-status: read -->
 <!-- gw-order: 36 -->
 <!-- gw-note-anchor: freud-17-09-0055 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-17-09-0055) S. die Vermutung, dass der Mensch von einem Säugetier abstammt, das mit 5 Jahren geschlechtsreif wurde. Irgendein grosser äusserer Einfluss auf die Art hat dann die gradlinige Entwicklung der Sexualität gestört. Damit könnten andere Umwandlungen des Sexuallebens beim Menschen im Vergleich zum Tier zusammenhängen, etwa die Aufhebung der Periodizität der Libido und die Verwendung der Rolle der Menstruation in der Beziehung der Geschlechter
+> [4)](#freud-17-09-0055) S. die Vermutung, dass der Mensch von einem Säugetier abstammt, das mit 5 Jahren geschlechtsreif wurde. Irgendein grosser äusserer Einfluss auf die Art hat dann die gradlinige Entwicklung der Sexualität gestört. Damit könnten andere Umwandlungen des Sexuallebens beim Menschen im Vergleich zum Tier zusammenhängen, etwa die Aufhebung der Periodizität der Libido und die Verwendung der Rolle der Menstruation in der Beziehung der Geschlechter
 
 <!-- id: freud-17-09-0057 -->
 
@@ -439,18 +443,7 @@ Das erste Organ, das als erogene Zone auftritt und einen libidinösen Anspruch a
 <!-- gw-order: 38 -->
 <!-- gw-type: body -->
 
-Schon während dieser oralen Phase treten mit Erscheinen der Zähne sadistische Impulse isoliert auf. In viel grösserem Umfang in der zweiten Phase, die wir die sadistisch-anale heissen, weil hier die Befriedigung in der Aggression und in der Funktion der Exkretion gesucht wird. Wir begründen das Recht, die aggressiven Strebungen unter der Libido anzuführen auf die Auffassung, dass der Sadismus eine Triebmischung von rein libidinösen mit rein destruktiven Strebungen ist, eine Mischung, die von da an nicht aufhören wird.[¹](#freud-17-09-0060)
-
-<!-- id: freud-17-09-0059 -->
-
-<a id="freud-17-09-0059"></a>
-
-<!-- gw-pages: 76 -->
-<!-- gw-status: read -->
-<!-- gw-order: 39 -->
-<!-- gw-type: body -->
-
-Die dritte ist die sogenannte phallische Phase, die, gleichsam als Vorläufer, der Endgestaltung des Sexuallebens bereits recht ähnlich ist. Es ist bemerkenswert, dass nicht die Genitalien beider Geschlechter hier eine Rolle spielen, sondern nur das männliche (Phallus). Das weibliche Genitale bleibt lange unbekannt, das Kind huldigt in seinem Versuch, die sexuellen Vorgänge zu verstehen, der ehrwürdigen Cloakentheorie, die genetisch ihre Berechtigung hat.[²](#freud-17-09-0061)
+Schon während dieser oralen Phase treten mit Erscheinen der Zähne sadistische Impulse isoliert auf. In viel grösserem Umfang in der zweiten Phase, die wir die sadistisch-anale heissen, weil hier die Befriedigung in der Aggression und in der Funktion der Exkretion gesucht wird. Wir begründen das Recht, die aggressiven Strebungen unter der Libido anzuführen auf die Auffassung, dass der Sadismus eine Triebmischung von rein libidinösen mit rein destruktiven Strebungen ist, eine Mischung, die von da an nicht aufhören wird.[⁵](#freud-17-09-0060)
 
 <!-- id: freud-17-09-0060 -->
 
@@ -458,11 +451,24 @@ Die dritte ist die sogenannte phallische Phase, die, gleichsam als Vorläufer, d
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: read -->
-<!-- gw-order: 40 -->
+<!-- gw-order: 39 -->
 <!-- gw-note-anchor: freud-17-09-0058 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-17-09-0058) Es entsteht die Frage, ob die Befriedigung rein destruktiver Triebregungen als Lust verspürt werden kann, ob reine Destruktion ohne libidinösen Zusatz vorkommt. Befriedigung des im Ich verbliebenen Todestriebs scheint Lustempfindungen nicht zu ergeben, obwohl der Masochismus eine ganz analoge Mischung wie der Sadismus darstellt.
+> [5)](#freud-17-09-0058) Es entsteht die Frage, ob die Befriedigung rein destruktiver Triebregungen als Lust verspürt werden kann, ob reine Destruktion ohne libidinösen Zusatz vorkommt. Befriedigung des im Ich verbliebenen Todestriebs scheint Lustempfindungen nicht zu ergeben, obwohl der Masochismus eine ganz analoge Mischung wie der Sadismus darstellt.
+
+<!-- id: freud-17-09-0059 -->
+
+<a id="freud-17-09-0059"></a>
+
+<!-- gw-pages: 76 -->
+<!-- gw-status: read -->
+<!-- gw-order: 40 -->
+<!-- gw-type: body -->
+
+Die dritte ist die sogenannte phallische Phase, die, gleichsam als Vorläufer, der Endgestaltung des Sexuallebens bereits recht ähnlich ist. Es ist bemerkenswert, dass nicht die Genitalien beider Geschlechter hier eine Rolle spielen, sondern nur das männliche (Phallus). Das weibliche Genitale bleibt lange unbekannt, das Kind huldigt in seinem Versuch, die sexuellen Vorgänge zu verstehen, der ehrwürdigen Cloakentheorie, die genetisch ihre Berechtigung hat.[⁶](#freud-17-09-0061)
 
 <!-- id: freud-17-09-0061 -->
 
@@ -472,9 +478,11 @@ Die dritte ist die sogenannte phallische Phase, die, gleichsam als Vorläufer, d
 <!-- gw-status: read -->
 <!-- gw-order: 41 -->
 <!-- gw-note-anchor: freud-17-09-0059 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-17-09-0059) Frühzeitige Vaginalerregungen werden vielfach behauptet, sehr wahrscheinlich handelt es sich aber um Erregungen an der Klitoris, also einem dem Penis analogen Organ, was die Berechtigung, die Phase die phallische zu nennen, nicht aufhebt.
+> [6)](#freud-17-09-0059) Frühzeitige Vaginalerregungen werden vielfach behauptet, sehr wahrscheinlich handelt es sich aber um Erregungen an der Klitoris, also einem dem Penis analogen Organ, was die Berechtigung, die Phase die phallische zu nennen, nicht aufhebt.
 
 <!-- id: freud-17-09-0062 -->
 
@@ -562,7 +570,7 @@ Wir haben den Bau des psychischen Apparats beschrieben, die Energien oder Kräft
 <!-- gw-order: 49 -->
 <!-- gw-type: body -->
 
-Den Ausgang für diese Untersuchung gibt die unvergleichliche, jeder Erklärung und Beschreibung trotzende Tatsache des Bewusstseins. Spricht man von Bewusstsein, so weiss man trotzdem unmittelbar aus eigenster Erfahrung, was damit gemeint ist.[¹](#freud-17-09-0070) Vielen innerhalb wie ausserhalb der Wissenschaft genügt es anzunehmen, das Bewusstsein sei allein das Psychische und dann bleibt in der Psychologie nichts anderes zu tun, als innerhalb der psychischen Phänomenologie Wahrnehmungen, Gefühle, Denkvorgänge und Willensakte zu unterscheiden. Diese bewussten Vorgänge bilden aber nach allgemeiner Übereinstimmung keine lückenlosen, in sich abgeschlossenen Reihen, so dass nichts anderes übrig bliebe als physische oder somatische Begleitvorgänge des Psychischen anzunehmen, denen man eine grössere Vollständigkeit als den psychischen Reihen zugestehen muss, da einige von ihnen bewusste Parallelvorgänge haben, andere aber nicht. Es liegt dann natürlich nahe, in der Psychologie den Akzent auf diese somatischen Vorgänge zu legen, in ihnen das eigentlich Psychische anzuerkennen und für die bewussten Vorgänge eine andere Würdigung zu suchen. Dagegen sträuben sich nun die meisten Philosophen sowie viele andere und erklären ein unbewusst Psychisches für einen Widersinn.
+Den Ausgang für diese Untersuchung gibt die unvergleichliche, jeder Erklärung und Beschreibung trotzende Tatsache des Bewusstseins. Spricht man von Bewusstsein, so weiss man trotzdem unmittelbar aus eigenster Erfahrung, was damit gemeint ist.[⁷](#freud-17-09-0070) Vielen innerhalb wie ausserhalb der Wissenschaft genügt es anzunehmen, das Bewusstsein sei allein das Psychische und dann bleibt in der Psychologie nichts anderes zu tun, als innerhalb der psychischen Phänomenologie Wahrnehmungen, Gefühle, Denkvorgänge und Willensakte zu unterscheiden. Diese bewussten Vorgänge bilden aber nach allgemeiner Übereinstimmung keine lückenlosen, in sich abgeschlossenen Reihen, so dass nichts anderes übrig bliebe als physische oder somatische Begleitvorgänge des Psychischen anzunehmen, denen man eine grössere Vollständigkeit als den psychischen Reihen zugestehen muss, da einige von ihnen bewusste Parallelvorgänge haben, andere aber nicht. Es liegt dann natürlich nahe, in der Psychologie den Akzent auf diese somatischen Vorgänge zu legen, in ihnen das eigentlich Psychische anzuerkennen und für die bewussten Vorgänge eine andere Würdigung zu suchen. Dagegen sträuben sich nun die meisten Philosophen sowie viele andere und erklären ein unbewusst Psychisches für einen Widersinn.
 
 <!-- id: freud-17-09-0070 -->
 
@@ -572,9 +580,11 @@ Den Ausgang für diese Untersuchung gibt die unvergleichliche, jeder Erklärung 
 <!-- gw-status: read -->
 <!-- gw-order: 50 -->
 <!-- gw-note-anchor: freud-17-09-0069 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-17-09-0069) Eine extreme Richtung wie der in Amerika entstandene Behaviourismus glaubt eine Psychologie aufbauen zu können, die von dieser Grundtatsache absieht!
+> [7)](#freud-17-09-0069) Eine extreme Richtung wie der in Amerika entstandene Behaviourismus glaubt eine Psychologie aufbauen zu können, die von dieser Grundtatsache absieht!
 
 <!-- id: freud-17-09-0071 -->
 
@@ -794,7 +804,21 @@ Was aber den Traum so unschätzbar für unsere Einsicht macht, ist der Umstand, 
 <!-- gw-order: 70 -->
 <!-- gw-type: body -->
 
-Die Gesetze des Ablaufes im Unbewussten, die auf solche Art zum Vorschein kommen, sind sonderbar genug und ausreichend, das meiste, was uns am Traum fremdartig ist, zu erklären. Da ist vor allem eine auffällige Tendenz zur Verdichtung, eine Neigung, neue Einheiten zu bilden aus Elementen, die wir im Wachdenken gewiss auseinander gehalten hätten. Demzufolge vertritt oft ein einziges Element des manifesten Traumes eine ganze Anzahl von latenten Traumgedanken, als wäre es eine allen gemeinsame Anspielung, und ist überhaupt der Umfang des manifesten Traumes ausserordentlich verkürzt im Vergleich zu dem reichen Stoff, aus dem er hervorgegangen ist. Eine andere von der früheren nicht ganz unabhängige Eigentümlichkeit der Traumarbeit ist die Leichtigkeit der Verschiebung psychischer Intensitäten (Besetzungen) von einem Element auf ein anderes, so dass oft im manifesten Traum ein Element als das deutlichste und dementsprechend wichtigste erscheint, das in den Traumgedanken nebensächlich war, und umgekehrt wesentliche Elemente der Traumgedanken im manifesten Traum nur durch geringfügige Andeutungen vertreten werden. Ausserdem genügen der Traumarbeit meist recht unscheinbare Gemeinsamkeiten, um ein Element für alle weiteren Operationen durch ein anderes zu ersetzen. Man begreift leicht, wie sehr durch diese Mechanismen der Verdichtung und Verschiebung die Deutung des Traumes und die Aufdeckung der Beziehungen zwischen manifestem Traum und latenten Traumgedanken erschwert werden kann. Unsere Theorie zieht aus dem Nachweis dieser beiden Tendenzen zur Verdichtung und Verschiebung den Schluss, dass im unbewussten Es die Energie sich in einem Zustand freier Beweglichkeit befindet und dass es dem Es auf die Möglichkeit der Abfuhr für Erregungsquantitäten mehr ankommt als auf alles andere,[¹](#freud-17-09-0093) und sie verwendet beide Eigentümlichkeiten zur Charakteristik des dem Es zugeschriebenen Primärvorgangs.
+Die Gesetze des Ablaufes im Unbewussten, die auf solche Art zum Vorschein kommen, sind sonderbar genug und ausreichend, das meiste, was uns am Traum fremdartig ist, zu erklären. Da ist vor allem eine auffällige Tendenz zur Verdichtung, eine Neigung, neue Einheiten zu bilden aus Elementen, die wir im Wachdenken gewiss auseinander gehalten hätten. Demzufolge vertritt oft ein einziges Element des manifesten Traumes eine ganze Anzahl von latenten Traumgedanken, als wäre es eine allen gemeinsame Anspielung, und ist überhaupt der Umfang des manifesten Traumes ausserordentlich verkürzt im Vergleich zu dem reichen Stoff, aus dem er hervorgegangen ist. Eine andere von der früheren nicht ganz unabhängige Eigentümlichkeit der Traumarbeit ist die Leichtigkeit der Verschiebung psychischer Intensitäten (Besetzungen) von einem Element auf ein anderes, so dass oft im manifesten Traum ein Element als das deutlichste und dementsprechend wichtigste erscheint, das in den Traumgedanken nebensächlich war, und umgekehrt wesentliche Elemente der Traumgedanken im manifesten Traum nur durch geringfügige Andeutungen vertreten werden. Ausserdem genügen der Traumarbeit meist recht unscheinbare Gemeinsamkeiten, um ein Element für alle weiteren Operationen durch ein anderes zu ersetzen. Man begreift leicht, wie sehr durch diese Mechanismen der Verdichtung und Verschiebung die Deutung des Traumes und die Aufdeckung der Beziehungen zwischen manifestem Traum und latenten Traumgedanken erschwert werden kann. Unsere Theorie zieht aus dem Nachweis dieser beiden Tendenzen zur Verdichtung und Verschiebung den Schluss, dass im unbewussten Es die Energie sich in einem Zustand freier Beweglichkeit befindet und dass es dem Es auf die Möglichkeit der Abfuhr für Erregungsquantitäten mehr ankommt als auf alles andere,[⁸](#freud-17-09-0093) und sie verwendet beide Eigentümlichkeiten zur Charakteristik des dem Es zugeschriebenen Primärvorgangs.
+
+<!-- id: freud-17-09-0093 -->
+
+<a id="freud-17-09-0093"></a>
+
+<!-- gw-pages: 91 -->
+<!-- gw-status: read -->
+<!-- gw-order: 71 -->
+<!-- gw-note-anchor: freud-17-09-0090 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [8)](#freud-17-09-0090) Die Analogie wäre, wie wenn der Unteroffizier, der eben einen Verweis vom Vorgesetzten stumm entgegengenommen hat, seiner Wut darüber an dem nächsten unschuldigen Gemeinen einen Ausweg schafft.
 
 <!-- id: freud-17-09-0091 -->
 
@@ -802,7 +826,7 @@ Die Gesetze des Ablaufes im Unbewussten, die auf solche Art zum Vorschein kommen
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: read -->
-<!-- gw-order: 71 -->
+<!-- gw-order: 72 -->
 <!-- gw-type: body -->
 
 Durch das Studium der Traumarbeit haben wir noch viele andere, ebenso merkwürdige wie wichtige Besonderheiten der Vorgänge im Unbewussten kennen gelernt, von denen nur wenige hier erwähnt werden sollen. Die entscheidenden Regeln der Logik haben im Unbewussten keine Geltung, man kann sagen, es ist das Reich der Unlogik. Strebungen mit entgegengesetzten Zielen bestehen im Unbewussten nebeneinander, ohne dass ein Bedürfnis nach deren Abgleichung sich regte. Entweder sie beeinflussen einander überhaupt nicht oder wenn, so kommt keine Entscheidung, sondern ein Kompromiss zustande, das unsinnig wird, weil es miteinander unverträgliche Einzelheiten einschliesst. Dem steht nahe, dass Gegensätze nicht auseinandergehalten, sondern wie identisch behandelt werden, so dass im manifesten Traum jedes Element auch sein Gegenteil bedeuten kann. Einige Sprachforscher haben erkannt, dass es in den ältesten Sprachen ebenso war und dass Gegensätze wie stark-schwach, hell-dunkel, hoch-tief ursprünglich durch dieselbe Wurzel ausgedrückt wurden, bis zwei verschiedene Modifikationen des Urwortes die beiden Bedeutungen von einander sonderten. Reste des ursprünglichen Doppelsinns sollen noch in einer so hoch entwickelten Sprache wie dem Lateinischen im Gebrauch von altus (hoch und tief), sacer (heilig und verrucht) u.a. erhalten sein.
@@ -813,22 +837,10 @@ Durch das Studium der Traumarbeit haben wir noch viele andere, ebenso merkwürdi
 
 <!-- gw-pages: 91,92 -->
 <!-- gw-status: read -->
-<!-- gw-order: 72 -->
+<!-- gw-order: 73 -->
 <!-- gw-type: body -->
 
 Angesichts der Komplikation und der Vieldeutigkeit der Beziehungen zwischen manifestem Traum und dahinter liegendem latenten Inhalt ist man natürlich berechtigt zu fragen, auf welchem Weg man überhaupt dazu kommt, aus dem einen das andere abzuleiten, und ob man dabei allein auf ein glückliches Erraten, etwa unterstützt durch die Übersetzung der im manifesten Traum erscheinenden Symbole, angewiesen ist. Man darf die Auskunft geben, diese Aufgabe ist in den allermeisten Fällen in befriedigender Weise lösbar, aber nur mit Hilfe der Assoziationen, die der Träumer selbst zu den Elementen des manifesten Inhaltes liefert. Jedes andere Verfahren ist willkürlich und ergibt keine Sicherheit. Die Assoziationen des Träumers aber bringen die Mittelglieder zum Vorschein, die wir in die Lücke zwischen beiden einfügen und mit deren Hilfe wir den latenten Inhalt des Traumes wiederherstellen, den Traum „deuten” können. Es ist nicht zu verwundern, wenn diese der Traumarbeit entgegengesetzte Deutungsarbeit gelegentlich nicht die volle Sicherheit erzielt.
-
-<!-- id: freud-17-09-0093 -->
-
-<a id="freud-17-09-0093"></a>
-
-<!-- gw-pages: 91 -->
-<!-- gw-status: read -->
-<!-- gw-order: 73 -->
-<!-- gw-note-anchor: freud-17-09-0090 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-17-09-0090) Die Analogie wäre, wie wenn der Unteroffizier, der eben einen Verweis vom Vorgesetzten stumm entgegengenommen hat, seiner Wut darüber an dem nächsten unschuldigen Gemeinen einen Ausweg schafft.
 
 <!-- id: freud-17-09-0094 -->
 
@@ -1290,18 +1302,7 @@ Diese Einleitung ist nicht überflüssig, sie kann uns das Verständnis für die
 <!-- gw-order: 115 -->
 <!-- gw-type: body -->
 
-Die Mutter hat sehr wohl verstanden, dass die sexuelle Erregung des Knaben ihrer eigenen Person gilt. Irgendeinmal besinnt sie sich darauf, dass es nicht recht ist, sie gewähren zu lassen. Sie glaubt das Richtige zu tun, wenn sie ihm die manuelle Beschäftigung mit seinem Glied verbietet. Das Verbot nützt wenig, bringt höchstens eine Modifikation in der Art der Selbstbefriedigung zustande. Endlich greift die Mutter zum schärfsten Mittel, sie droht, dass sie ihm das Ding wegnehmen wird, mit dem er ihr trotzt. Gewöhnlich schiebt sie die Ausführung der Drohung dem Vater zu, um sie schreckhafter und glaubwürdiger zu machen. Sie wird es dem Vater sagen und er wird das Glied abschneiden. Merkwürdigerweise wirkt diese Drohung nur, wenn auch vorher und nachher eine andere Bedingung erfüllt ist. An sich erscheint es dem Knaben allzu unvorstellbar, dass etwas derartiges geschehen könnte. Aber wenn er sich bei dieser Drohung an den Anblick eines weiblichen Genitales erinnern kann oder kurz nachher ein solches Genitale zu Gesicht bekommt, ein Genitale, dem dies über alles geschätzte Stück wirklich fehlt, dann glaubt er an den Ernst dessen, was er gehört hat, und erlebt, indem er unter den Einfluss des Kastrationskomplexes gerät, das stärkste Trauma seines jungen Lebens.[¹](#freud-17-09-0118)
-
-<!-- id: freud-17-09-0117 -->
-
-<a id="freud-17-09-0117"></a>
-
-<!-- gw-pages: 117,118 -->
-<!-- gw-status: read -->
-<!-- gw-order: 116 -->
-<!-- gw-type: body -->
-
-Die Wirkungen der Kastrationsdrohung sind mannigfaltig und unübersehbar, sie betreffen alle Beziehungen des Knaben zu Vater und Mutter, späterhin zu Mann und Weib überhaupt. Meist hält die Männlichkeit des Kindes dieser ersten Erschütterung nicht stand. Um sein Geschlechtsglied zu retten, verzichtet er mehr oder weniger vollständig auf den Besitz der Mutter, häufig bleibt sein Geschlechtsleben für alle Zeit von dem Verbot belastet. Wenn eine starke feminine Komponente, wie wir es ausdrücken, bei ihm vorhanden ist, gewinnt sie durch die Einschüchterung der Männlichkeit an Stärke. Er gerät in eine passive Einstellung zum Vater, wie er sie der Mutter zuschreibt. Er hat zwar infolge der Drohung die Masturbation aufgegeben, aber nicht die sie begleitende Phantasietätigkeit. Diese wird vielmehr, da sie jetzt die einzige ihm verbliebene Form der sexuellen Befriedigung ist, mehr als vorhin gepflegt werden und in solchen Phantasien wird er sich zwar noch immer mit dem Vater, aber auch gleichzeitig und vielleicht vorwiegend mit der Mutter identifizieren. Abkömmlinge und Umwandlungsprodukte dieser frühen Onaniephantasien pflegen sich den Einlass in sein späteres Ich zu verschaffen und werden Anteil an seiner Charakterbildung bekommen. Unabhängig von solcher Förderung seiner Weiblichkeit werden Angst vor dem Vater und Hass gegen ihn eine grosse Steigerung erfahren. Die Männlichkeit des Knaben zieht sich gleichsam in eine Trotzeinstellung zum Vater zurück, die sein späteres Verhalten in der menschlichen Gemeinschaft zwangsmässig beherrschen wird. Als Rest der erotischen Fixierung an die Mutter stellt sich oft eine übergrosse Abhängigkeit von ihr her, die sich später als Hörigkeit gegen das Weib fortsetzen wird. Er getraut sich nicht mehr die Mutter zu lieben, aber er kann es nicht riskieren, nicht von ihr geliebt zu werden, denn dann ist er in Gefahr, von ihr an den Vater verraten und der Kastration ausgeliefert zu werden. Das ganze Erlebnis mit allen seinen Vorbedingungen und Folgen, von denen unsere Darstellung nur eine Auswahl geben konnte, verfällt einer höchst energischen Verdrängung, und wie es die Gesetze des unbewussten Es gestatten, bleiben alle miteinander widerstreitenden Gefühlsregungen und Reaktionen, die damals aktivert wurden, im Unbewussten erhalten und bereit, die spätere Ichentwicklung nach der Pubertät zu stören. Wenn der somatische Prozess der sexuellen Reifung die alten anscheinend überwundenen Libidofixierungen neu belebt, wird sich das Sexualleben gehemmt erweisen, uneinheitlich, in einander widerstreitende Strebungen zerfallen.
+Die Mutter hat sehr wohl verstanden, dass die sexuelle Erregung des Knaben ihrer eigenen Person gilt. Irgendeinmal besinnt sie sich darauf, dass es nicht recht ist, sie gewähren zu lassen. Sie glaubt das Richtige zu tun, wenn sie ihm die manuelle Beschäftigung mit seinem Glied verbietet. Das Verbot nützt wenig, bringt höchstens eine Modifikation in der Art der Selbstbefriedigung zustande. Endlich greift die Mutter zum schärfsten Mittel, sie droht, dass sie ihm das Ding wegnehmen wird, mit dem er ihr trotzt. Gewöhnlich schiebt sie die Ausführung der Drohung dem Vater zu, um sie schreckhafter und glaubwürdiger zu machen. Sie wird es dem Vater sagen und er wird das Glied abschneiden. Merkwürdigerweise wirkt diese Drohung nur, wenn auch vorher und nachher eine andere Bedingung erfüllt ist. An sich erscheint es dem Knaben allzu unvorstellbar, dass etwas derartiges geschehen könnte. Aber wenn er sich bei dieser Drohung an den Anblick eines weiblichen Genitales erinnern kann oder kurz nachher ein solches Genitale zu Gesicht bekommt, ein Genitale, dem dies über alles geschätzte Stück wirklich fehlt, dann glaubt er an den Ernst dessen, was er gehört hat, und erlebt, indem er unter den Einfluss des Kastrationskomplexes gerät, das stärkste Trauma seines jungen Lebens.[⁹](#freud-17-09-0118)
 
 <!-- id: freud-17-09-0118 -->
 
@@ -1309,11 +1310,24 @@ Die Wirkungen der Kastrationsdrohung sind mannigfaltig und unübersehbar, sie be
 
 <!-- gw-pages: 117 -->
 <!-- gw-status: read -->
-<!-- gw-order: 117 -->
+<!-- gw-order: 116 -->
 <!-- gw-note-anchor: freud-17-09-0116 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-17-09-0116) Die Kastration fehlt auch in der Ödipus-Sage nicht, denn die Blendung, durch die sich Ödipus nach der Aufdeckung seines Verbrechens bestraft, ist nach dem Zeugnis der Träume ein symbolischer Ersatz der Kastration. Dass an der ausserordentlichen Schreckwirkung der Drohung eine phylogenetische Erinnerungsspur mitschuldig ist an die Vorzeit der prähistorischen Familie, da der eifersüchtige Vater den Sohn wirklich des Genitales beraubte, wenn er ihm als Rivale beim Weib lästig wurde, ist nicht auszuschliessen. Die uralte Sitte der Beschneidung, ein anderer Symbolersatz der Kastration, lässt sich nur verstehen als Ausdruck der Unterwerfung unter den Willen des Vaters. (Siehe die Pubertätsriten der Primitiven.) Wie sich der oben beschriebene Ablauf bei den Völkern und in den Kulturen gestaltet, die die kindliche Masturbation nicht unterdrücken, ist noch nicht untersucht worden.
+> [9)](#freud-17-09-0116) Die Kastration fehlt auch in der Ödipus-Sage nicht, denn die Blendung, durch die sich Ödipus nach der Aufdeckung seines Verbrechens bestraft, ist nach dem Zeugnis der Träume ein symbolischer Ersatz der Kastration. Dass an der ausserordentlichen Schreckwirkung der Drohung eine phylogenetische Erinnerungsspur mitschuldig ist an die Vorzeit der prähistorischen Familie, da der eifersüchtige Vater den Sohn wirklich des Genitales beraubte, wenn er ihm als Rivale beim Weib lästig wurde, ist nicht auszuschliessen. Die uralte Sitte der Beschneidung, ein anderer Symbolersatz der Kastration, lässt sich nur verstehen als Ausdruck der Unterwerfung unter den Willen des Vaters. (Siehe die Pubertätsriten der Primitiven.) Wie sich der oben beschriebene Ablauf bei den Völkern und in den Kulturen gestaltet, die die kindliche Masturbation nicht unterdrücken, ist noch nicht untersucht worden.
+
+<!-- id: freud-17-09-0117 -->
+
+<a id="freud-17-09-0117"></a>
+
+<!-- gw-pages: 117,118 -->
+<!-- gw-status: read -->
+<!-- gw-order: 117 -->
+<!-- gw-type: body -->
+
+Die Wirkungen der Kastrationsdrohung sind mannigfaltig und unübersehbar, sie betreffen alle Beziehungen des Knaben zu Vater und Mutter, späterhin zu Mann und Weib überhaupt. Meist hält die Männlichkeit des Kindes dieser ersten Erschütterung nicht stand. Um sein Geschlechtsglied zu retten, verzichtet er mehr oder weniger vollständig auf den Besitz der Mutter, häufig bleibt sein Geschlechtsleben für alle Zeit von dem Verbot belastet. Wenn eine starke feminine Komponente, wie wir es ausdrücken, bei ihm vorhanden ist, gewinnt sie durch die Einschüchterung der Männlichkeit an Stärke. Er gerät in eine passive Einstellung zum Vater, wie er sie der Mutter zuschreibt. Er hat zwar infolge der Drohung die Masturbation aufgegeben, aber nicht die sie begleitende Phantasietätigkeit. Diese wird vielmehr, da sie jetzt die einzige ihm verbliebene Form der sexuellen Befriedigung ist, mehr als vorhin gepflegt werden und in solchen Phantasien wird er sich zwar noch immer mit dem Vater, aber auch gleichzeitig und vielleicht vorwiegend mit der Mutter identifizieren. Abkömmlinge und Umwandlungsprodukte dieser frühen Onaniephantasien pflegen sich den Einlass in sein späteres Ich zu verschaffen und werden Anteil an seiner Charakterbildung bekommen. Unabhängig von solcher Förderung seiner Weiblichkeit werden Angst vor dem Vater und Hass gegen ihn eine grosse Steigerung erfahren. Die Männlichkeit des Knaben zieht sich gleichsam in eine Trotzeinstellung zum Vater zurück, die sein späteres Verhalten in der menschlichen Gemeinschaft zwangsmässig beherrschen wird. Als Rest der erotischen Fixierung an die Mutter stellt sich oft eine übergrosse Abhängigkeit von ihr her, die sich später als Hörigkeit gegen das Weib fortsetzen wird. Er getraut sich nicht mehr die Mutter zu lieben, aber er kann es nicht riskieren, nicht von ihr geliebt zu werden, denn dann ist er in Gefahr, von ihr an den Vater verraten und der Kastration ausgeliefert zu werden. Das ganze Erlebnis mit allen seinen Vorbedingungen und Folgen, von denen unsere Darstellung nur eine Auswahl geben konnte, verfällt einer höchst energischen Verdrängung, und wie es die Gesetze des unbewussten Es gestatten, bleiben alle miteinander widerstreitenden Gefühlsregungen und Reaktionen, die damals aktivert wurden, im Unbewussten erhalten und bereit, die spätere Ichentwicklung nach der Pubertät zu stören. Wenn der somatische Prozess der sexuellen Reifung die alten anscheinend überwundenen Libidofixierungen neu belebt, wird sich das Sexualleben gehemmt erweisen, uneinheitlich, in einander widerstreitende Strebungen zerfallen.
 
 <!-- id: freud-17-09-0119 -->
 
@@ -1324,18 +1338,7 @@ Die Wirkungen der Kastrationsdrohung sind mannigfaltig und unübersehbar, sie be
 <!-- gw-order: 118 -->
 <!-- gw-type: body -->
 
-Gewiss hat der Eingriff der Kastrationsdrohung in das keimende Sexualleben des Knaben nicht immer diese gefürchteten Folgen. Es wird wiederum von quantitativen Beziehungen abhängen, wieviel Schaden angerichtet und wieviel verhütet wird. Die ganze Begebenheit, in der man wohl das zentrale Erlebnis der Kinderjahre erblicken darf, das grösste Problem der Frühzeit und die stärkste Quelle späterer Unzulänglichkeit, wird so gründlich vergessen, dass dessen Rekonstruktion in der analytischen Arbeit auf den entschiedensten Unglauben des Erwachsenen stösst. Ja die Abwendung geht soweit, dass man jede Erwähnung des verpönten Gegenstandes zum Schweigen bringen will und in seltsamer intellektueller Verblendung die nächstliegenden Mahnungen an denselben verkennt. So hat man den Einwand hören können, die Sage vom König Ödipus habe eigentlich nichts mit der Konstruktion der Analyse zu tun, es sei ein ganz anderer Fall, denn Ödipus habe ja nicht gewusst, dass es sein Vater sei, den er getötet, und seine Mutter, die er geheiratet habe. Man übersieht dabei nur, dass eine solche Entstellung unerlässlich ist, wenn eine poetische Gestaltung des Stoffes versucht wird, und dass sie nichts Fremdes einträgt, sondern nur die im Thema gegebenen Momente geschickt verwertet. Die Unwissenheit des Öpidus ist die legitime Darstellung der Unbewusstheit, in die für den Erwachsenen das ganze Erlebnis versunken ist, und der Zwang des Orakels, der den Helden schuldlos macht oder schuldlos machen sollte, die Anerkennung der Unerlässlichkeit des Schicksals, das alle Söhne verurteilt hat, den Ödipuskomplex zu durchleben. Als ein andermal von psychoanalytischer Seite darauf aufmerksam gemacht wurde, wie leicht sich das Rätsel eines anderen Helden der Dichtung, des von Shakespeare geschilderten Zauderers Hamlet, durch die Verweisung auf den Öpiduskomplex lösen lässt, da der Prinz ja an der Aufgabe scheitert, an einem anderen zu strafen, was sich mit dem Inhalt seiner eigenen Ödipuswünsche deckt, da zeigte die allgemeine Verständnislosigkeit der literarischen Welt, wie sehr die Masse der Menschen bereit war, an ihren infantilen Verdrängungen festzuhalten.[¹](#freud-17-09-0121)
-
-<!-- id: freud-17-09-0120 -->
-
-<a id="freud-17-09-0120"></a>
-
-<!-- gw-pages: 119,120 -->
-<!-- gw-status: read -->
-<!-- gw-order: 119 -->
-<!-- gw-type: body -->
-
-Und doch hatte mehr als ein Jahrhundert vor dem Auftauchen der Psychoanalyse der Franzose Diderot die Bedeutung des Ödipuskomplexes bezeugt, indem er den Unterschied zwischen Urzeit und Kultur in dem Satz ausdrückte: Si le petit sauvage était abandonné à lui-même qu’il conserva toute son imbécillité, et qu’il réunit au peu de raison de l’enfant au berceau la violence des passions de l’homme de trente ans, il tordrait le cou à son père et coucherait avec sa mère. Ich getraue mich zu sagen, wenn die Psychoanalyse sich keiner anderen Leistung rühmen könnte als der Aufdeckung des verdrängten Ödipuskomplexes, dies allein würde ihr den Anspruch geben, unter die wertvollen Neuerwerbungen der Menschheit eingereiht zu werden.
+Gewiss hat der Eingriff der Kastrationsdrohung in das keimende Sexualleben des Knaben nicht immer diese gefürchteten Folgen. Es wird wiederum von quantitativen Beziehungen abhängen, wieviel Schaden angerichtet und wieviel verhütet wird. Die ganze Begebenheit, in der man wohl das zentrale Erlebnis der Kinderjahre erblicken darf, das grösste Problem der Frühzeit und die stärkste Quelle späterer Unzulänglichkeit, wird so gründlich vergessen, dass dessen Rekonstruktion in der analytischen Arbeit auf den entschiedensten Unglauben des Erwachsenen stösst. Ja die Abwendung geht soweit, dass man jede Erwähnung des verpönten Gegenstandes zum Schweigen bringen will und in seltsamer intellektueller Verblendung die nächstliegenden Mahnungen an denselben verkennt. So hat man den Einwand hören können, die Sage vom König Ödipus habe eigentlich nichts mit der Konstruktion der Analyse zu tun, es sei ein ganz anderer Fall, denn Ödipus habe ja nicht gewusst, dass es sein Vater sei, den er getötet, und seine Mutter, die er geheiratet habe. Man übersieht dabei nur, dass eine solche Entstellung unerlässlich ist, wenn eine poetische Gestaltung des Stoffes versucht wird, und dass sie nichts Fremdes einträgt, sondern nur die im Thema gegebenen Momente geschickt verwertet. Die Unwissenheit des Öpidus ist die legitime Darstellung der Unbewusstheit, in die für den Erwachsenen das ganze Erlebnis versunken ist, und der Zwang des Orakels, der den Helden schuldlos macht oder schuldlos machen sollte, die Anerkennung der Unerlässlichkeit des Schicksals, das alle Söhne verurteilt hat, den Ödipuskomplex zu durchleben. Als ein andermal von psychoanalytischer Seite darauf aufmerksam gemacht wurde, wie leicht sich das Rätsel eines anderen Helden der Dichtung, des von Shakespeare geschilderten Zauderers Hamlet, durch die Verweisung auf den Öpiduskomplex lösen lässt, da der Prinz ja an der Aufgabe scheitert, an einem anderen zu strafen, was sich mit dem Inhalt seiner eigenen Ödipuswünsche deckt, da zeigte die allgemeine Verständnislosigkeit der literarischen Welt, wie sehr die Masse der Menschen bereit war, an ihren infantilen Verdrängungen festzuhalten.[¹⁰](#freud-17-09-0121)
 
 <!-- id: freud-17-09-0121 -->
 
@@ -1343,11 +1346,24 @@ Und doch hatte mehr als ein Jahrhundert vor dem Auftauchen der Psychoanalyse der
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: read -->
-<!-- gw-order: 120 -->
+<!-- gw-order: 119 -->
 <!-- gw-note-anchor: freud-17-09-0119 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-17-09-0119) Der Name William Shakespeare ist sehr wahrscheinlich ein Pseudonym, hinter dem sich ein grosser Unbekannter verbirgt. Ein Mann, in dem man den Autor der Shakespearischen Dichtungen zu erkennen glaubt, Edward de Vere, Earl of Oxford, hatte noch als Knabe einen geliebten und bewunderten Vater verloren und sich völlig von seiner Mutter losgesagt, die sehr bald nach dem Tode ihres Mannes eine neue Ehe eingegangen war.
+> [10)](#freud-17-09-0119) Der Name William Shakespeare ist sehr wahrscheinlich ein Pseudonym, hinter dem sich ein grosser Unbekannter verbirgt. Ein Mann, in dem man den Autor der Shakespearischen Dichtungen zu erkennen glaubt, Edward de Vere, Earl of Oxford, hatte noch als Knabe einen geliebten und bewunderten Vater verloren und sich völlig von seiner Mutter losgesagt, die sehr bald nach dem Tode ihres Mannes eine neue Ehe eingegangen war.
+
+<!-- id: freud-17-09-0120 -->
+
+<a id="freud-17-09-0120"></a>
+
+<!-- gw-pages: 119,120 -->
+<!-- gw-status: read -->
+<!-- gw-order: 120 -->
+<!-- gw-type: body -->
+
+Und doch hatte mehr als ein Jahrhundert vor dem Auftauchen der Psychoanalyse der Franzose Diderot die Bedeutung des Ödipuskomplexes bezeugt, indem er den Unterschied zwischen Urzeit und Kultur in dem Satz ausdrückte: Si le petit sauvage était abandonné à lui-même qu’il conserva toute son imbécillité, et qu’il réunit au peu de raison de l’enfant au berceau la violence des passions de l’homme de trente ans, il tordrait le cou à son père et coucherait avec sa mère. Ich getraue mich zu sagen, wenn die Psychoanalyse sich keiner anderen Leistung rühmen könnte als der Aufdeckung des verdrängten Ödipuskomplexes, dies allein würde ihr den Anspruch geben, unter die wertvollen Neuerwerbungen der Menschheit eingereiht zu werden.
 
 <!-- id: freud-17-09-0122 -->
 

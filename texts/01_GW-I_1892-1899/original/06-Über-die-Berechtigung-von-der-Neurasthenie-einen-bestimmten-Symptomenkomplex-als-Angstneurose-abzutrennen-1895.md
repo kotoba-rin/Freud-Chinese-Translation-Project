@@ -42,6 +42,8 @@ Ich nenne diesen Symptomenkomplex „Angstneurose“, weil dessen sämtliche Bes
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
 <!-- gw-note-anchor: freud-01-06-0002 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-01-06-0002) E. Hecker: Über larvierte und abortive Angstzustände bei Neurasthenie. Zentralblatt für Nervenheilkunde, Dezember 1893. — Die Angst wird geradezu unter den Hauptsymptomen der Neurasthenie angeführt in der Studie von Kaan: Der neurasthenische Angstaffekt bei Zwangsvorstellungen und der primordiale Grübelzwang, Wien 1893.
@@ -341,18 +343,7 @@ Die andere Gruppe enthält die Agoraphobie mit allen ihren Nebenarten, sämtlich
 <!-- gw-order: 30 -->
 <!-- gw-type: body -->
 
-Das Verhältnis dieser Phobien zu den Phobien der Zwangsneurose, deren Mechanismus ich in einem früheren Aufsatze[¹](#freud-01-06-0090) in diesem Blatte aufgedeckt habe, ist folgender Art: Die Übereinstimmung liegt darin, daß hier wie dort eine Vorstellung zwangsartig wird durch die Verknüpfung mit einem disponiblen Affekt. Der Mechanismus der Affektversetzung gilt also für beide Arten von Phobien. Bei den Phobien der Angstneurose ist aber 1 ) dieser Affekt ein monotoner, stets der der Angst; 2) stammt er nicht von einer verdrängten Vorstellung her, sondern erweist sich bei psychologischer Analyse als nicht weiter reduzierbar, wie er auch durch Psychotherapie nicht anfechtbar ist. Der Mechanismus der Substitution gilt also für die Phobien der Angstneurose nicht.
-
-<!-- id: freud-01-06-0029 -->
-
-<a id="freud-01-06-0029"></a>
-
-<!-- gw-pages: 322,323 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 31 -->
-<!-- gw-type: body -->
-
-Beiderlei Arten von Phobien (oder Zwangsvorstellungen) kommen häufig nebeneinander vor, obwohl die atypischen Phobien, die auf Zwangsvorstellungen beruhen, nicht notwendig auf dem Boden der Angstneurose erwachsen müssen. Ein sehr häufiger, anscheinend komplizierter Mechanismus stellt sich heraus, wenn bei einer ursprünglich einfachen Phobie der Angstneurose der Inhalt der Phobie durch eine andere Vorstellung substituiert wird, die Substitution also nachträglich zur Phobie hinzukommt. Zur Substitution werden am häufigsten die „Schutzmaßregeln“ benützt, die ursprünglich zur Bekämpfung der Phobie versucht worden sind. So entsteht z. B. die Grübelsucht aus dem Bestreben, sich den Gegenbeweis zu liefern, daß man nicht verrückt ist, wie die hypochondrische Phobie behauptet: das Zaudern und Zweifeln, noch vielmehr das Repetieren der folie de doute entspringt dem berechtigten Zweifel in die Sicherheit des eigenen Gedankenablaufes, da man sich doch so hartnäckiger Störung durch die zwangsartige Vorstellung bewußt ist u. dgl. Man kann daher behaupten, daß auch viele Syndrome der Zwangsneurose, wie die folie de doute und Ähnliches, klinisch, wenn auch nicht begrifflich, der Angstneurose zuzurechnen sind.[¹](#freud-01-06-0091)
+Das Verhältnis dieser Phobien zu den Phobien der Zwangsneurose, deren Mechanismus ich in einem früheren Aufsatze[²](#freud-01-06-0090) in diesem Blatte aufgedeckt habe, ist folgender Art: Die Übereinstimmung liegt darin, daß hier wie dort eine Vorstellung zwangsartig wird durch die Verknüpfung mit einem disponiblen Affekt. Der Mechanismus der Affektversetzung gilt also für beide Arten von Phobien. Bei den Phobien der Angstneurose ist aber 1 ) dieser Affekt ein monotoner, stets der der Angst; 2) stammt er nicht von einer verdrängten Vorstellung her, sondern erweist sich bei psychologischer Analyse als nicht weiter reduzierbar, wie er auch durch Psychotherapie nicht anfechtbar ist. Der Mechanismus der Substitution gilt also für die Phobien der Angstneurose nicht.
 
 <!-- id: freud-01-06-0090 -->
 
@@ -360,22 +351,24 @@ Beiderlei Arten von Phobien (oder Zwangsvorstellungen) kommen häufig nebeneinan
 
 <!-- gw-pages: 322 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 32 -->
+<!-- gw-order: 31 -->
 <!-- gw-note-anchor: freud-01-06-0028 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-01-06-0028) Die Abwehr-Neuropsychosen. Neurol. Zentralbl., 1894, Nr. 10 und 11, S. 57 ff. dieses Bandes.
+> [2)](#freud-01-06-0028) Die Abwehr-Neuropsychosen. Neurol. Zentralbl., 1894, Nr. 10 und 11, S. 57 ff. dieses Bandes.
 
-<!-- id: freud-01-06-0030 -->
+<!-- id: freud-01-06-0029 -->
 
-<a id="freud-01-06-0030"></a>
+<a id="freud-01-06-0029"></a>
 
-<!-- gw-pages: 323,324 -->
+<!-- gw-pages: 322,323 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 33 -->
+<!-- gw-order: 32 -->
 <!-- gw-type: body -->
 
-8&#41; Die Verdauungstätigkeit erfährt bei der Angstneurose nur wenige, aber charakteristische Störungen. Sensationen wie Brechneigung und Übligkeiten sind nichts Seltenes, und das Symptom des Heißhungers kann allein oder mit anderen (Kongestionen) einen rudimentären Angstanfall abgeben; als chronische Veränderung, analog der ängstlichen Erwartung, findet man eine Neigung zur Diarrhöe, die zu den seltsamsten diagnostischen Irrtümern Anlaß gegeben hat. Wenn ich nicht irre, ist es diese Diarrhöe, auf welche Möbius[²](#freud-01-06-0092) unlängst in einem kleinen Aufsatze die Aufmerksamkeit gelenkt hat. Ich vermute ferner, Peyers reflektorische Diarrhöe, die er von Erkrankungen der Prostata ableitet,[³](#freud-01-06-0093) ist nichts anderes als diese Diarrhöe der Angstneurose. Eine reflektorische Beziehung wird dadurch vorgetäuscht, daß in der Ätiologie der Angstneurose dieselben Faktoren ins Spiel kommen, die bei der Entstehung von solchen Prostataaffektionen u. dgl. tätig sind.
+Beiderlei Arten von Phobien (oder Zwangsvorstellungen) kommen häufig nebeneinander vor, obwohl die atypischen Phobien, die auf Zwangsvorstellungen beruhen, nicht notwendig auf dem Boden der Angstneurose erwachsen müssen. Ein sehr häufiger, anscheinend komplizierter Mechanismus stellt sich heraus, wenn bei einer ursprünglich einfachen Phobie der Angstneurose der Inhalt der Phobie durch eine andere Vorstellung substituiert wird, die Substitution also nachträglich zur Phobie hinzukommt. Zur Substitution werden am häufigsten die „Schutzmaßregeln“ benützt, die ursprünglich zur Bekämpfung der Phobie versucht worden sind. So entsteht z. B. die Grübelsucht aus dem Bestreben, sich den Gegenbeweis zu liefern, daß man nicht verrückt ist, wie die hypochondrische Phobie behauptet: das Zaudern und Zweifeln, noch vielmehr das Repetieren der folie de doute entspringt dem berechtigten Zweifel in die Sicherheit des eigenen Gedankenablaufes, da man sich doch so hartnäckiger Störung durch die zwangsartige Vorstellung bewußt ist u. dgl. Man kann daher behaupten, daß auch viele Syndrome der Zwangsneurose, wie die folie de doute und Ähnliches, klinisch, wenn auch nicht begrifflich, der Angstneurose zuzurechnen sind.[³](#freud-01-06-0091)
 
 <!-- id: freud-01-06-0091 -->
 
@@ -383,11 +376,24 @@ Beiderlei Arten von Phobien (oder Zwangsvorstellungen) kommen häufig nebeneinan
 
 <!-- gw-pages: 323 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 34 -->
+<!-- gw-order: 33 -->
 <!-- gw-note-anchor: freud-01-06-0029 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-01-06-0029) Obsessions et phobies. Revue neurologique, 1895.
+> [3)](#freud-01-06-0029) Obsessions et phobies. Revue neurologique, 1895.
+
+<!-- id: freud-01-06-0030 -->
+
+<a id="freud-01-06-0030"></a>
+
+<!-- gw-pages: 323,324 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 34 -->
+<!-- gw-type: body -->
+
+8&#41; Die Verdauungstätigkeit erfährt bei der Angstneurose nur wenige, aber charakteristische Störungen. Sensationen wie Brechneigung und Übligkeiten sind nichts Seltenes, und das Symptom des Heißhungers kann allein oder mit anderen (Kongestionen) einen rudimentären Angstanfall abgeben; als chronische Veränderung, analog der ängstlichen Erwartung, findet man eine Neigung zur Diarrhöe, die zu den seltsamsten diagnostischen Irrtümern Anlaß gegeben hat. Wenn ich nicht irre, ist es diese Diarrhöe, auf welche Möbius[⁴](#freud-01-06-0092) unlängst in einem kleinen Aufsatze die Aufmerksamkeit gelenkt hat. Ich vermute ferner, Peyers reflektorische Diarrhöe, die er von Erkrankungen der Prostata ableitet,[⁵](#freud-01-06-0093) ist nichts anderes als diese Diarrhöe der Angstneurose. Eine reflektorische Beziehung wird dadurch vorgetäuscht, daß in der Ätiologie der Angstneurose dieselben Faktoren ins Spiel kommen, die bei der Entstehung von solchen Prostataaffektionen u. dgl. tätig sind.
 
 <!-- id: freud-01-06-0092 -->
 
@@ -397,9 +403,11 @@ Beiderlei Arten von Phobien (oder Zwangsvorstellungen) kommen häufig nebeneinan
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
 <!-- gw-note-anchor: freud-01-06-0030 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-01-06-0030) Möbius: Neuropathologische Beiträge, 1894, 2. Heft.
+> [4)](#freud-01-06-0030) Möbius: Neuropathologische Beiträge, 1894, 2. Heft.
 
 <!-- id: freud-01-06-0093 -->
 
@@ -409,9 +417,11 @@ Beiderlei Arten von Phobien (oder Zwangsvorstellungen) kommen häufig nebeneinan
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
 <!-- gw-note-anchor: freud-01-06-0030 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-01-06-0030) Peyer: Die nervösen Affektionen des Darmes. Wiener Klinik, Jänner 1893.
+> [5)](#freud-01-06-0030) Peyer: Die nervösen Affektionen des Darmes. Wiener Klinik, Jänner 1893.
 
 <!-- id: freud-01-06-0031 -->
 
@@ -433,18 +443,7 @@ Das Verhalten der Magendarmtätigkeit bei der Angstneurose zeigt einen scharfen 
 <!-- gw-order: 38 -->
 <!-- gw-type: body -->
 
-9&#41; Die Parästhesien, die den Schwindel- oder Angstanfall begleiten können, werden dadurch interessant, daß sie sich, ähnlich wie die Sensationen der hysterischen Aura, zu einer festen Reihenfolge assoziieren; doch finde ich diese assoziierten Empfindungen im Gegensatze zu den hysterischen atypisch und wechselnd. Eine weitere Ähnlichkeit mit der Hysterie wird dadurch erzeugt, daß bei der Angstneurose eine Art von Konversion[¹](#freud-01-06-0094) auf körperliche Sensationen stattfindet, die sonst nach Belieben übersehen werden können, z. B. auf die rheumatischen Muskeln. Eine ganze Anzahl sogenannter Rheumatiker, die übrigens auch als solche nachweisbar sind, leidet eigentlich an — Angstneurose. Neben dieser Steigerung der Schmerzempfindlichkeit habe ich bei einer Anzahl von Fällen der Angstneurose eine Neigung zu Halluzinationen beobachtet, welch letztere sich nicht als hysterische deuten ließen.
-
-<!-- id: freud-01-06-0033 -->
-
-<a id="freud-01-06-0033"></a>
-
-<!-- gw-pages: 324 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 39 -->
-<!-- gw-type: body -->
-
-10&#41; Mehrere der genannten Symptome, welche den Angstanfall begleiten oder vertreten, kommen auch in chronischer Weise vor. Sie sind dann noch weniger leicht kenntlich, da die sie begleitende ängstliche Empfindung undeutlicher ausfällt als beim Angstanfall. Dies gilt besonders für die Diarrhöe, den Schwindel und die Parästhesien. Wie der Schwindelanfall durch einen Ohnmachtsanfall, so kann der chronische Schwindel durch die andauernde Empfindung großer Hinfälligkeit, Mattigkeit u. dgl. vertreten werden.
+9&#41; Die Parästhesien, die den Schwindel- oder Angstanfall begleiten können, werden dadurch interessant, daß sie sich, ähnlich wie die Sensationen der hysterischen Aura, zu einer festen Reihenfolge assoziieren; doch finde ich diese assoziierten Empfindungen im Gegensatze zu den hysterischen atypisch und wechselnd. Eine weitere Ähnlichkeit mit der Hysterie wird dadurch erzeugt, daß bei der Angstneurose eine Art von Konversion[⁶](#freud-01-06-0094) auf körperliche Sensationen stattfindet, die sonst nach Belieben übersehen werden können, z. B. auf die rheumatischen Muskeln. Eine ganze Anzahl sogenannter Rheumatiker, die übrigens auch als solche nachweisbar sind, leidet eigentlich an — Angstneurose. Neben dieser Steigerung der Schmerzempfindlichkeit habe ich bei einer Anzahl von Fällen der Angstneurose eine Neigung zu Halluzinationen beobachtet, welch letztere sich nicht als hysterische deuten ließen.
 
 <!-- id: freud-01-06-0094 -->
 
@@ -452,11 +451,24 @@ Das Verhalten der Magendarmtätigkeit bei der Angstneurose zeigt einen scharfen 
 
 <!-- gw-pages: 324 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 40 -->
+<!-- gw-order: 39 -->
 <!-- gw-note-anchor: freud-01-06-0032 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-01-06-0032) Freud: Abwehr-Neuropsychosen.
+> [6)](#freud-01-06-0032) Freud: Abwehr-Neuropsychosen.
+
+<!-- id: freud-01-06-0033 -->
+
+<a id="freud-01-06-0033"></a>
+
+<!-- gw-pages: 324 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 40 -->
+<!-- gw-type: body -->
+
+10&#41; Mehrere der genannten Symptome, welche den Angstanfall begleiten oder vertreten, kommen auch in chronischer Weise vor. Sie sind dann noch weniger leicht kenntlich, da die sie begleitende ängstliche Empfindung undeutlicher ausfällt als beim Angstanfall. Dies gilt besonders für die Diarrhöe, den Schwindel und die Parästhesien. Wie der Schwindelanfall durch einen Ohnmachtsanfall, so kann der chronische Schwindel durch die andauernde Empfindung großer Hinfälligkeit, Mattigkeit u. dgl. vertreten werden.
 
 <!-- id: freud-01-06-0095 -->
 

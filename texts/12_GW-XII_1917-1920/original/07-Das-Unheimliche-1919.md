@@ -56,13 +56,27 @@ Ein solches ist das „Unheimliche“. Kein Zweifel, daß es zum Schreckhaften, 
 
 Darüber findet man nun so viel wie nichts in den ausführlichen Darstellungen der Ästhetik, die sich überhaupt lieber mit den schönen, großartigen, anziehenden, also mit den positiven Gefühlsarten, ihren Bedingungen und den Gegenständen, die sie hervorrufen, als mit den gegensätzlichen, abstoßenden, peinlichen beschäftigen. Von seiten der ärztlich-psychologischen Literatur kenne ich nur die eine, inhaltsreiche, aber nicht erschöpfende Abhandlung von E. Jentsch.[¹](#freud-12-07-0092) Allerdings muß ich gestehen, daß aus leicht zu erratenden, in der Zeit liegenden Gründen die Literatur zu diesem kleinen Beitrag, insbesondere die fremdsprachige, nicht gründlich herausgesucht wurde, weshalb er denn auch ohne jeden Anspruch auf Priorität vor den Leser tritt.
 
+<!-- id: freud-12-07-0092 -->
+
+<a id="freud-12-07-0092"></a>
+
+<!-- gw-pages: 230 -->
+<!-- gw-status: read -->
+<!-- gw-order: 5 -->
+<!-- gw-note-anchor: freud-12-07-0091 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-12-07-0091) Zur Psychologie des Unheimlichen, Psychiatr.-neurolog. Wochenschrift 1906, Nr. 22 und 23.
+
 <!-- id: freud-12-07-0004 -->
 
 <a id="freud-12-07-0004"></a>
 
 <!-- gw-pages: 230 -->
 <!-- gw-status: read -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
 Als Schwierigkeit beim Studium des Unheimlichen betont Jentsch mit vollem Recht, daß die Empfindlichkeit für diese Gefühlsqualität bei verschiedenen Menschen so sehr verschieden angetroffen wird. Ja, der Autor dieser neuen Unternehmung muß sich einer besonderen Stumpfheit in dieser Sache anklagen, wo große Feinfühligkeit eher am Platze wäre. Er hat schon lange nichts erlebt oder kennen gelernt, was ihm den Eindruck des Unheimlichen gemacht hätte, muß sich erst in das Gefühl hineinversetzen, die Möglichkeit desselben in sich wachrufen. Indes sind Schwierigkeiten dieser Art auch auf vielen anderen Gebieten der Ästhetik mächtig; man braucht darum die Erwartung nicht aufzugeben, daß sich die Fälle werden herausheben lassen, in denen der fragliche Charakter von den meisten widerspruchslos anerkannt wird.
@@ -73,22 +87,10 @@ Als Schwierigkeit beim Studium des Unheimlichen betont Jentsch mit vollem Recht,
 
 <!-- gw-pages: 230,231 -->
 <!-- gw-status: read -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
 Man kann nun zwei Wege einschlagen: nachsuchen, welche Bedeutung die Sprachentwicklung in dem Worte „unheimlich“ niedergelegt hat, oder zusammentragen, was an Personen und Dingen, Sinneseindrücken, Erlebnissen und Situationen das Gefühl des Unheimlichen in uns wachruft, und den verhüllten Charakter des Unheimlichen aus einem allen Fällen Gemeinsamen erschließen. Ich will gleich verraten, daß beide Wege zum nämlichen Ergebnis führen, das Unheimliche sei jene Art des Schreckhaften, welche auf das Altbekannte, Längstvertraute zurückgeht. Wie das möglich ist, unter welchen Bedingungen das Vertraute unheimlich, schreckhaft werden kann, das wird aus dem Weiteren ersichtlich werden. Ich bemerke noch, daß diese Untersuchung in Wirklichkeit den Weg über eine Sammlung von Einzelfällen genommen und erst später die Bestätigung durch die Aussage des Sprachgebrauches gefunden hat. In dieser Darstellung werde ich aber den umgekehrten Weg gehen.
-
-<!-- id: freud-12-07-0092 -->
-
-<a id="freud-12-07-0092"></a>
-
-<!-- gw-pages: 230 -->
-<!-- gw-status: read -->
-<!-- gw-order: 7 -->
-<!-- gw-note-anchor: freud-12-07-0091 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-07-0091) Zur Psychologie des Unheimlichen, Psychiatr.-neurolog. Wochenschrift 1906, Nr. 22 und 23.
 
 <!-- id: freud-12-07-0006 -->
 
@@ -121,7 +123,21 @@ Jentsch ist im ganzen bei dieser Beziehung des Unheimlichen zum Neuartigen, Nich
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
-Wir haben es leicht zu urteilen, daß diese Kennzeichnung nicht erschöpfend ist, und versuchen darum, über die Gleichung unheimlich = nicht vertraut hinauszugehen. Wir wenden uns zunächst an andere Sprachen. Aber die Wörterbücher, in denen wir nachschlagen, sagen uns nichts Neues, vielleicht nur darum nicht, weil wir selbst Fremdsprachige sind. Ja, wir gewinnen den Eindruck, daß vielen Sprachen ein Wort für diese besondere Nuance des Schreckhaften abgeht.[¹](#freud-12-07-0093)
+Wir haben es leicht zu urteilen, daß diese Kennzeichnung nicht erschöpfend ist, und versuchen darum, über die Gleichung unheimlich = nicht vertraut hinauszugehen. Wir wenden uns zunächst an andere Sprachen. Aber die Wörterbücher, in denen wir nachschlagen, sagen uns nichts Neues, vielleicht nur darum nicht, weil wir selbst Fremdsprachige sind. Ja, wir gewinnen den Eindruck, daß vielen Sprachen ein Wort für diese besondere Nuance des Schreckhaften abgeht.[²](#freud-12-07-0093)
+
+<!-- id: freud-12-07-0093 -->
+
+<a id="freud-12-07-0093"></a>
+
+<!-- gw-pages: 232 -->
+<!-- gw-status: read -->
+<!-- gw-order: 11 -->
+<!-- gw-note-anchor: freud-12-07-0008 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-12-07-0008) Für die nachstehenden Auszüge bin ich Herrn Dr. Th. Reik zu Dank verpflichtet.
 
 <!-- id: freud-12-07-0009 -->
 
@@ -129,7 +145,7 @@ Wir haben es leicht zu urteilen, daß diese Kennzeichnung nicht erschöpfend ist
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: read -->
-<!-- gw-order: 11 -->
+<!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
 Lateinisch (nach K. E. Georges, Kl. Deutschlatein. Wörterbuch 1898): ein unheimlicher Ort — locus suspectus; in unheimlicher Nachtzeit — intempesta nocte.
@@ -140,7 +156,7 @@ Lateinisch (nach K. E. Georges, Kl. Deutschlatein. Wörterbuch 1898): ein unheim
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: read -->
-<!-- gw-order: 12 -->
+<!-- gw-order: 13 -->
 <!-- gw-type: body -->
 
 Griechisch (Wörterbücher von Rost und von Schenkl): ξένος — also fremd, fremdartig.
@@ -151,7 +167,7 @@ Griechisch (Wörterbücher von Rost und von Schenkl): ξένος — also fremd,
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: read -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 14 -->
 <!-- gw-type: body -->
 
 Englisch (aus den Wörterbüchern von Lucas, Bellow, Flügel, Muret-Sanders): uncomfortable, uneasy, gloomy, dismal, uncanny, ghastly, von einem Hause: haunted, von einem Menschen: a repulsive fellow.
@@ -162,7 +178,7 @@ Englisch (aus den Wörterbüchern von Lucas, Bellow, Flügel, Muret-Sanders): un
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: read -->
-<!-- gw-order: 14 -->
+<!-- gw-order: 15 -->
 <!-- gw-type: body -->
 
 Französisch (Sachs-Villatte): inquiétant, sinistre, lugubre, mal à son aise.
@@ -173,7 +189,7 @@ Französisch (Sachs-Villatte): inquiétant, sinistre, lugubre, mal à son aise.
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: read -->
-<!-- gw-order: 15 -->
+<!-- gw-order: 16 -->
 <!-- gw-type: body -->
 
 Spanisch (Tollhausen 1889): sospechoso, de mal aguëro, lugubre, siniestro.
@@ -184,7 +200,7 @@ Spanisch (Tollhausen 1889): sospechoso, de mal aguëro, lugubre, siniestro.
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: read -->
-<!-- gw-order: 16 -->
+<!-- gw-order: 17 -->
 <!-- gw-type: body -->
 
 Das Italienische und Portugiesische scheinen sich mit Worten zu begnügen, die wir als Umschreibungen bezeichnen würden. Im Arabischen und Hebräischen fällt unheimlich mit dämonisch, schaurig zusammen.
@@ -195,7 +211,7 @@ Das Italienische und Portugiesische scheinen sich mit Worten zu begnügen, die w
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: read -->
-<!-- gw-order: 17 -->
+<!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
 Kehren wir darum zur deutschen Sprache zurück.
@@ -206,7 +222,7 @@ Kehren wir darum zur deutschen Sprache zurück.
 
 <!-- gw-pages: 232 -->
 <!-- gw-status: read -->
-<!-- gw-order: 18 -->
+<!-- gw-order: 19 -->
 <!-- gw-type: body -->
 
 In Daniel Sanders’ Wörterbuch der Deutschen Sprache 1860 finden sich folgende Angaben zum Worte heimlich, die ich hier ungekürzt abschreiben und aus denen ich die eine und die andere Stelle durch Unterstreichung hervorheben will (I. Bd., p. 729):
@@ -217,22 +233,10 @@ In Daniel Sanders’ Wörterbuch der Deutschen Sprache 1860 finden sich folgende
 
 <!-- gw-pages: 232,233,234,235 -->
 <!-- gw-status: read -->
-<!-- gw-order: 19 -->
+<!-- gw-order: 20 -->
 <!-- gw-type: body -->
 
-Heimlich, a. (-keit, f. -en): 1. auch Heimelich, heimelig, zum Hause gehörig, nicht fremd, vertraut, zahm, traut und traulich, anheimelnd etc. a) (veralt.) zum Haus, zur Familie gehörig, oder: wie dazu gehörig betrachtet, vgl. lat. familiaris, vertraut. Die Heimlichen, die Hausgenossen; Der heimliche Rat. 1. Mos. 41, 45; 2. Sam. 23, 23. 1. Chr. 12, 25. Weish. 8, 4., wofür jetzt: Geheimer (s. d 1.) Rat üblich ist, s. Heimlicher — b) von Thieren zahm, sich den Menschen traulich anschließend. Ggstz. wild, z. B. Tier, die weder wild noch heimlich sind etc. Eppendorf. 88; Wilde Thier . . . so man sie h. und gewohnsam um die Leute aufzeucht. 92. So diese Thierle von Jugend bei den Menschen erzogen, werden sie ganz h., freundlich etc. Stumpf 608a etc. — So noch: So h. ist’s (das Lamm) und frißt aus meiner Hand. Hölty; Ein schöner, heimelicher (s. c) Vogel bleibt der Storch immerhin. Linck. Schl. 146. s. Häuslich. 1 etc. — c) traut, traulich anheimelnd; das Wohlgefühl stiller Befriedigung etc., behaglicher Ruhe u. sichern Schutzes, wie das umschlossne wohnliche Haus erregend (vgl. Geheuer): Ist dir’s h. noch im Lande, wo die Fremden deine Wälder roden? Alexis H. 1, 1, 289. Es war ihr nicht allzu h. bei ihm. Brentano Wehm. 92; Auf einem hohen h—en Schattenpfade . . ., längs dem rieselnden rauschenden und plätschernden Waldbach. Forster B. 1, 417. Die H—keit der Heimath zerstören. Gervinus Lit. 5, 375. So vertraulich und heimlich habe ich nicht leicht ein Plätzchen gefunden. G. 14, 14; Wir dachten es uns so bequem, so artig, so gemütlich und h. 15, 9; In stiller H—keit, umzielt von engen Schranken. Haller; Einer sorglichen Hausfrau, die mit dem Wenigsten eine vergnügliche H—keit (Häuslichkeit) zu schaffen versteht. Hartmann Unst. 1, 188; Desto h—er kam ihm jetzt der ihm erst kurz noch so fremde Mann vor. Kerner 540; Die protestantischen Besitzer fühlen sich . . . nicht h. unter ihren katholischen Unterthanen. Kohl. Irl. 1, 172; Wenns h. wird und leise / die Abendstille nur an deiner Zelle lauscht. Tiedge 2, 39; Still und lieb und h., als sie sich / zum Ruhen einen Platz nur wünschen möchten. W. 11, 144; Es war ihm garnicht h. dabei 27, 170 etc. — Auch: Der Platz war so still, so einsam, so schatten-h. Scherr Pilg. 1, 170; Die ab- und zuströmenden Fluthwellen, träumend und wiegenlied-h. Körner, Sch. 3, 320 etc. — Vgl. namentl. Un-h. — Namentl. bei schwäb., schwzr. Schriftst. oft dreisilbig: Wie „heimelich“ war es dann Ivo Abends wieder, als er zu Hause lag. Auerbach, D. 1, 249; In dem Haus ist mir’s so heimelig gewesen. 4. 307; Die warme Stube, der heimelige Nachmittag. Gotthelf, Sch. 127, 148; Das ist das wahre Heimelig, wenn der Mensch so von Herzen fühlt, wie wenig er ist, wie groß der Herr ist. 147; Wurde man nach und nach recht gemütlich und heimelig mit einander, U. 1, 297; Die trauliche Heimeligkeit. 380, 2, 86; Heimelicher wird es mir wohl nirgends werden als hier. 327; Pestalozzi 4, 240; Was von ferne herkommt . . . lebt gw. nicht ganz heimelig (heimatlich, freundnachbarlich) mit den Leuten. 325; Die Hütte, wo / er sonst so heimelig, so froh / . . . im Kreis der Seinen oft gesessen. Reithard 20; Da klingt das Horn des Wächters so heimelig vom Thurm — da ladet seine Stimme so gastlich. 49; Es schläft sich da so lind und warm / so wunderheim’lig ein. 23 etc. — Diese Weise verdiente allgemein zu werden, um das gute Wort vor dem Veralten wegen nahe liegender Verwechslung mit 2 zu bewahren. vgl: „Die Zecks sind alle h. (2)“ H . . .? Was verstehen sie unter h . . .? — „Nun . . . es kommt mir mit ihnen vor, wie mit einem zugegrabenen Brunnen oder einem ausgetrockneten Teich. Man kann nicht darüber gehen ohne daß es Einem immer ist, als könnte da wieder einmal Wasser zum Vorschein kommen.“ Wir nennen das un—h.; Sie nennen’s h. Worin finden Sie denn, daß diese Familie etwas Verstecktes und Unzuverlässiges hat? etc. Gutzkow R. 2, 61.[¹](#freud-12-07-0094) — d) (s. c) namentl. schles.: fröhlich, heiter, auch vom Wetter, s. Adelung und Weinhold. — 2. versteckt, verborgen gehalten, so daß man Andre nicht davon oder darum wissen lassen, es ihnen verbergen will, vgl. Geheim (2), von welchem erst nhd. Ew. es doch zumal in der älteren Sprache, z. B. in der Bibel, wie Hiob 11, 6; 15, 8, Weish. 2, 22; 1. Korr. 2, 7 etc. und so auch H—keit statt Geheimnis. Math. 13, 35 etc. nicht immer genau geschieden wird: H. (hinter Jemandes Rücken) Etwas thun, treiben; Sich h. davon schleichen; H—e Zusammenkünfte, Verabredungen; Mit h—er Schadenfreude zusehen; H. seufzen, weinen; H. thun, als ob man etwas zu verbergen hätte; H—e Liebe, Liebschaft, Sünde; H—e Orte (die der Wohlstand zu verhüllen gebietet). 1. Sam. 5, 6; Das h—e Gemach (Abtritt) 2. Kön. 10, 27; W. 5, 256 etc., auch: Der h—e Stuhl, Zinkgräf 1, 249; In Graben, in H—keiten werfen. 3, 75; Rollenhagen Fr. 83 etc. — Führte, h. vor Laomedon / die Stuten vor. B. 161 b etc. — Ebenso versteckt, h., hinterlistig und boshaft gegen grausame Herren . . . wie offen, frei, theilnehmend und dienstwillig gegen den leidenden Freund. Burmeister gB 2, 157; Du sollst mein h. Heiligstes noch wissen. Chamisso 4, 56; Die h—e Kunst (der Zauberei). 3, 224; Wo die öffentliche Ventilation aufhören muß, fängt die h—e Machination an. Forster, Br. 2, 135; Freiheit ist die leise Parole h. Verschworener, das laute Feldgeschrei der öffentlich Umwälzenden. G. 4, 222; Ein heilig, h. Wirken. 15; Ich habe Wurzeln / die sind gar h., / im tiefen Boden / bin ich gegründet. 2, 109; Meine h—e Tücke (vgl. Heimtücke). 30, 344; Empfängt er es nicht offenbar und gewissenhaft, so mag er es h. und gewissenlos ergreifen. 39, 22; Ließ h. und geheimnisvoll achromatische Fernröhre zusammensetzen. 375; Von nun an, will ich, sei nichts H—es mehr unter uns. Sch. 369 b. — Jemandes H—keiten entdecken, offenbaren, verrathen; H—keiten hinter meinem Rücken zu brauen. Alexis. H. 2, 3, 168; Zu meiner Zeit / befliß man sich der H—keit. Hagedorn 3, 92; Die H—keit und das Gepuschele unter der Hand. Immermann, M. 3, 289; Der H—keit (des verborgnen Golds) unmächtigen Bann / kann nur die Hand der Einsicht lösen. Novalis. 1, 69; / Sag an, wo du sie verbirgst . . . in welches Ortes verschwiegener H. Schr. 495b; Ihr Bienen, die ihr knetet / der H—keiten Schloß (Wachs zum Siegeln). Tieck, Cymb. 3, 2; Erfahren in seltnen H—keiten (Zauberkünsten). Schlegel Sh. 6, 102 etc. vgl. Geheimnis L. 10: 291 ff.
-
-<!-- id: freud-12-07-0093 -->
-
-<a id="freud-12-07-0093"></a>
-
-<!-- gw-pages: 232 -->
-<!-- gw-status: read -->
-<!-- gw-order: 20 -->
-<!-- gw-note-anchor: freud-12-07-0008 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-07-0008) Für die nachstehenden Auszüge bin ich Herrn Dr. Th. Reik zu Dank verpflichtet.
+Heimlich, a. (-keit, f. -en): 1. auch Heimelich, heimelig, zum Hause gehörig, nicht fremd, vertraut, zahm, traut und traulich, anheimelnd etc. a) (veralt.) zum Haus, zur Familie gehörig, oder: wie dazu gehörig betrachtet, vgl. lat. familiaris, vertraut. Die Heimlichen, die Hausgenossen; Der heimliche Rat. 1. Mos. 41, 45; 2. Sam. 23, 23. 1. Chr. 12, 25. Weish. 8, 4., wofür jetzt: Geheimer (s. d 1.) Rat üblich ist, s. Heimlicher — b) von Thieren zahm, sich den Menschen traulich anschließend. Ggstz. wild, z. B. Tier, die weder wild noch heimlich sind etc. Eppendorf. 88; Wilde Thier . . . so man sie h. und gewohnsam um die Leute aufzeucht. 92. So diese Thierle von Jugend bei den Menschen erzogen, werden sie ganz h., freundlich etc. Stumpf 608a etc. — So noch: So h. ist’s (das Lamm) und frißt aus meiner Hand. Hölty; Ein schöner, heimelicher (s. c) Vogel bleibt der Storch immerhin. Linck. Schl. 146. s. Häuslich. 1 etc. — c) traut, traulich anheimelnd; das Wohlgefühl stiller Befriedigung etc., behaglicher Ruhe u. sichern Schutzes, wie das umschlossne wohnliche Haus erregend (vgl. Geheuer): Ist dir’s h. noch im Lande, wo die Fremden deine Wälder roden? Alexis H. 1, 1, 289. Es war ihr nicht allzu h. bei ihm. Brentano Wehm. 92; Auf einem hohen h—en Schattenpfade . . ., längs dem rieselnden rauschenden und plätschernden Waldbach. Forster B. 1, 417. Die H—keit der Heimath zerstören. Gervinus Lit. 5, 375. So vertraulich und heimlich habe ich nicht leicht ein Plätzchen gefunden. G. 14, 14; Wir dachten es uns so bequem, so artig, so gemütlich und h. 15, 9; In stiller H—keit, umzielt von engen Schranken. Haller; Einer sorglichen Hausfrau, die mit dem Wenigsten eine vergnügliche H—keit (Häuslichkeit) zu schaffen versteht. Hartmann Unst. 1, 188; Desto h—er kam ihm jetzt der ihm erst kurz noch so fremde Mann vor. Kerner 540; Die protestantischen Besitzer fühlen sich . . . nicht h. unter ihren katholischen Unterthanen. Kohl. Irl. 1, 172; Wenns h. wird und leise / die Abendstille nur an deiner Zelle lauscht. Tiedge 2, 39; Still und lieb und h., als sie sich / zum Ruhen einen Platz nur wünschen möchten. W. 11, 144; Es war ihm garnicht h. dabei 27, 170 etc. — Auch: Der Platz war so still, so einsam, so schatten-h. Scherr Pilg. 1, 170; Die ab- und zuströmenden Fluthwellen, träumend und wiegenlied-h. Körner, Sch. 3, 320 etc. — Vgl. namentl. Un-h. — Namentl. bei schwäb., schwzr. Schriftst. oft dreisilbig: Wie „heimelich“ war es dann Ivo Abends wieder, als er zu Hause lag. Auerbach, D. 1, 249; In dem Haus ist mir’s so heimelig gewesen. 4. 307; Die warme Stube, der heimelige Nachmittag. Gotthelf, Sch. 127, 148; Das ist das wahre Heimelig, wenn der Mensch so von Herzen fühlt, wie wenig er ist, wie groß der Herr ist. 147; Wurde man nach und nach recht gemütlich und heimelig mit einander, U. 1, 297; Die trauliche Heimeligkeit. 380, 2, 86; Heimelicher wird es mir wohl nirgends werden als hier. 327; Pestalozzi 4, 240; Was von ferne herkommt . . . lebt gw. nicht ganz heimelig (heimatlich, freundnachbarlich) mit den Leuten. 325; Die Hütte, wo / er sonst so heimelig, so froh / . . . im Kreis der Seinen oft gesessen. Reithard 20; Da klingt das Horn des Wächters so heimelig vom Thurm — da ladet seine Stimme so gastlich. 49; Es schläft sich da so lind und warm / so wunderheim’lig ein. 23 etc. — Diese Weise verdiente allgemein zu werden, um das gute Wort vor dem Veralten wegen nahe liegender Verwechslung mit 2 zu bewahren. vgl: „Die Zecks sind alle h. (2)“ H . . .? Was verstehen sie unter h . . .? — „Nun . . . es kommt mir mit ihnen vor, wie mit einem zugegrabenen Brunnen oder einem ausgetrockneten Teich. Man kann nicht darüber gehen ohne daß es Einem immer ist, als könnte da wieder einmal Wasser zum Vorschein kommen.“ Wir nennen das un—h.; Sie nennen’s h. Worin finden Sie denn, daß diese Familie etwas Verstecktes und Unzuverlässiges hat? etc. Gutzkow R. 2, 61.[³](#freud-12-07-0094) — d) (s. c) namentl. schles.: fröhlich, heiter, auch vom Wetter, s. Adelung und Weinhold. — 2. versteckt, verborgen gehalten, so daß man Andre nicht davon oder darum wissen lassen, es ihnen verbergen will, vgl. Geheim (2), von welchem erst nhd. Ew. es doch zumal in der älteren Sprache, z. B. in der Bibel, wie Hiob 11, 6; 15, 8, Weish. 2, 22; 1. Korr. 2, 7 etc. und so auch H—keit statt Geheimnis. Math. 13, 35 etc. nicht immer genau geschieden wird: H. (hinter Jemandes Rücken) Etwas thun, treiben; Sich h. davon schleichen; H—e Zusammenkünfte, Verabredungen; Mit h—er Schadenfreude zusehen; H. seufzen, weinen; H. thun, als ob man etwas zu verbergen hätte; H—e Liebe, Liebschaft, Sünde; H—e Orte (die der Wohlstand zu verhüllen gebietet). 1. Sam. 5, 6; Das h—e Gemach (Abtritt) 2. Kön. 10, 27; W. 5, 256 etc., auch: Der h—e Stuhl, Zinkgräf 1, 249; In Graben, in H—keiten werfen. 3, 75; Rollenhagen Fr. 83 etc. — Führte, h. vor Laomedon / die Stuten vor. B. 161 b etc. — Ebenso versteckt, h., hinterlistig und boshaft gegen grausame Herren . . . wie offen, frei, theilnehmend und dienstwillig gegen den leidenden Freund. Burmeister gB 2, 157; Du sollst mein h. Heiligstes noch wissen. Chamisso 4, 56; Die h—e Kunst (der Zauberei). 3, 224; Wo die öffentliche Ventilation aufhören muß, fängt die h—e Machination an. Forster, Br. 2, 135; Freiheit ist die leise Parole h. Verschworener, das laute Feldgeschrei der öffentlich Umwälzenden. G. 4, 222; Ein heilig, h. Wirken. 15; Ich habe Wurzeln / die sind gar h., / im tiefen Boden / bin ich gegründet. 2, 109; Meine h—e Tücke (vgl. Heimtücke). 30, 344; Empfängt er es nicht offenbar und gewissenhaft, so mag er es h. und gewissenlos ergreifen. 39, 22; Ließ h. und geheimnisvoll achromatische Fernröhre zusammensetzen. 375; Von nun an, will ich, sei nichts H—es mehr unter uns. Sch. 369 b. — Jemandes H—keiten entdecken, offenbaren, verrathen; H—keiten hinter meinem Rücken zu brauen. Alexis. H. 2, 3, 168; Zu meiner Zeit / befliß man sich der H—keit. Hagedorn 3, 92; Die H—keit und das Gepuschele unter der Hand. Immermann, M. 3, 289; Der H—keit (des verborgnen Golds) unmächtigen Bann / kann nur die Hand der Einsicht lösen. Novalis. 1, 69; / Sag an, wo du sie verbirgst . . . in welches Ortes verschwiegener H. Schr. 495b; Ihr Bienen, die ihr knetet / der H—keiten Schloß (Wachs zum Siegeln). Tieck, Cymb. 3, 2; Erfahren in seltnen H—keiten (Zauberkünsten). Schlegel Sh. 6, 102 etc. vgl. Geheimnis L. 10: 291 ff.
 
 <!-- id: freud-12-07-0094 -->
 
@@ -242,9 +246,11 @@ Heimlich, a. (-keit, f. -en): 1. auch Heimelich, heimelig, zum Hause gehörig, n
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
 <!-- gw-note-anchor: freud-12-07-0017 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-07-0017) Sperrdruck (auch im folgenden) vom Referenten.
+> [3)](#freud-12-07-0017) Sperrdruck (auch im folgenden) vom Referenten.
 
 <!-- id: freud-12-07-0019 -->
 
@@ -519,7 +525,7 @@ Diese Schreckgestalt seiner Kinderjahre glaubt nun der Student Nathaniel in eine
 <!-- gw-order: 46 -->
 <!-- gw-type: body -->
 
-Aus langer, schwerer Krankheit erwacht, scheint Nathaniel endlich genesen. Er gedenkt, seine wiedergefundene Braut zu heiraten. Sie ziehen beide eines Tages durch die Stadt, auf deren Markt der hohe Ratsturm seinen Riesenschatten wirft. Das Mädchen schlägt ihrem Bräutigam vor, auf den Turm zu steigen, während der das Paar begleitende Bruder der Braut unten verbleibt. Oben zieht eine merkwürdige Erscheinung von etwas, was sich auf der Straße heranbewegt, die Aufmerksamkeit Claras auf sich. Nathaniel betrachtet dasselbe Ding durch Coppolas Perspektiv, das er in seiner Tasche findet, wird neuerlich vom Wahnsinn ergriffen und mit den Worten: Holzpüppchen, dreh’ dich, will er das Mädchen in die Tiefe schleudern. Der durch ihr Geschrei herbeigeholte Bruder rettet sie und eilt mit ihr herab. Oben läuft der Rasende mit dem Ausruf herum: Feuerkreis, dreh’ dich, dessen Herkunft wir ja verstehen. Unter den Menschen, die sich unten ansammeln, ragt der Advokat Coppelius hervor, der plötzlich wieder erschienen ist. Wir dürfen annehmen, daß es der Anblick seiner Annäherung war, der den Wahnsinn bei Nathaniel zum Ausbruch brachte. Man will hinauf, um sich des Rasenden zn bemächtigen, aber Coppelius[¹](#freud-12-07-0096) lacht: „wartet nur, der kommt schon herunter von selbst.“ Nathaniel bleibt plötzlich stehen, wird den Coppelius gewahr und wirft sich mit dem gellenden Schrei: Ja! „Sköne Oke — Sköne Oke“ über das Geländer herab. Sowie er mit zerschmettertem Kopf auf dem Straßenpflaster liegt, ist der Sandmann im Gewühl verschwunden.
+Aus langer, schwerer Krankheit erwacht, scheint Nathaniel endlich genesen. Er gedenkt, seine wiedergefundene Braut zu heiraten. Sie ziehen beide eines Tages durch die Stadt, auf deren Markt der hohe Ratsturm seinen Riesenschatten wirft. Das Mädchen schlägt ihrem Bräutigam vor, auf den Turm zu steigen, während der das Paar begleitende Bruder der Braut unten verbleibt. Oben zieht eine merkwürdige Erscheinung von etwas, was sich auf der Straße heranbewegt, die Aufmerksamkeit Claras auf sich. Nathaniel betrachtet dasselbe Ding durch Coppolas Perspektiv, das er in seiner Tasche findet, wird neuerlich vom Wahnsinn ergriffen und mit den Worten: Holzpüppchen, dreh’ dich, will er das Mädchen in die Tiefe schleudern. Der durch ihr Geschrei herbeigeholte Bruder rettet sie und eilt mit ihr herab. Oben läuft der Rasende mit dem Ausruf herum: Feuerkreis, dreh’ dich, dessen Herkunft wir ja verstehen. Unter den Menschen, die sich unten ansammeln, ragt der Advokat Coppelius hervor, der plötzlich wieder erschienen ist. Wir dürfen annehmen, daß es der Anblick seiner Annäherung war, der den Wahnsinn bei Nathaniel zum Ausbruch brachte. Man will hinauf, um sich des Rasenden zn bemächtigen, aber Coppelius[⁴](#freud-12-07-0096) lacht: „wartet nur, der kommt schon herunter von selbst.“ Nathaniel bleibt plötzlich stehen, wird den Coppelius gewahr und wirft sich mit dem gellenden Schrei: Ja! „Sköne Oke — Sköne Oke“ über das Geländer herab. Sowie er mit zerschmettertem Kopf auf dem Straßenpflaster liegt, ist der Sandmann im Gewühl verschwunden.
 
 <!-- id: freud-12-07-0096 -->
 
@@ -529,9 +535,11 @@ Aus langer, schwerer Krankheit erwacht, scheint Nathaniel endlich genesen. Er ge
 <!-- gw-status: read -->
 <!-- gw-order: 47 -->
 <!-- gw-note-anchor: freud-12-07-0044 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-07-0044) Zur Ableitung des Namens: Coppella = Probiertiegel (die chemischen Operationen, bei denen der Vater verunglückt); coppo = Augenhöhle (nach einer Bemerkung von Frau Dr. Rank).
+> [4)](#freud-12-07-0044) Zur Ableitung des Namens: Coppella = Probiertiegel (die chemischen Operationen, bei denen der Vater verunglückt); coppo = Augenhöhle (nach einer Bemerkung von Frau Dr. Rank).
 
 <!-- id: freud-12-07-0045 -->
 
@@ -575,7 +583,7 @@ Hingegen mahnt uns die psychoanalytische Erfahrung daran, daß es eine schreckli
 <!-- gw-order: 51 -->
 <!-- gw-type: body -->
 
-Auch würde ich keinem Gegner der psychoanalytischen Auffassung raten, sich für die Behauptung, die Augenangst sei etwas vom Kastrationskomplex Unabhängiges, gerade auf die Hoffmannsche Erzählung vom „Sandmann“ zu berufen. Denn warum ist die Augenangst hier mit dem Tode des Vaters in innigste Beziehung gebracht? Warum tritt der Sandmann jedesmal als Störer der Liebe auf? Er entzweit den unglücklichen Studenten mit seiner Braut und ihrem Bruder, der sein bester Freund ist, er vernichtet sein zweites Liebesobjekt, die schöne Puppe Olimpia, und zwingt ihn selbst zum Selbstmord, wie er unmittelbar vor der beglückenden Vereinigung mit seiner wiedergewonnenen Clara steht. Diese sowie viele andere Züge der Erzählung erscheinen willkürlich und bedeutungslos, wenn man die Beziehung der Augenangst zur Kastration ablehnt, und werden sinnreich, sowie man für den Sandmann den gefürchteten Vater einsetzt, von dem man die Kastration erwartet.[¹](#freud-12-07-0097)
+Auch würde ich keinem Gegner der psychoanalytischen Auffassung raten, sich für die Behauptung, die Augenangst sei etwas vom Kastrationskomplex Unabhängiges, gerade auf die Hoffmannsche Erzählung vom „Sandmann“ zu berufen. Denn warum ist die Augenangst hier mit dem Tode des Vaters in innigste Beziehung gebracht? Warum tritt der Sandmann jedesmal als Störer der Liebe auf? Er entzweit den unglücklichen Studenten mit seiner Braut und ihrem Bruder, der sein bester Freund ist, er vernichtet sein zweites Liebesobjekt, die schöne Puppe Olimpia, und zwingt ihn selbst zum Selbstmord, wie er unmittelbar vor der beglückenden Vereinigung mit seiner wiedergewonnenen Clara steht. Diese sowie viele andere Züge der Erzählung erscheinen willkürlich und bedeutungslos, wenn man die Beziehung der Augenangst zur Kastration ablehnt, und werden sinnreich, sowie man für den Sandmann den gefürchteten Vater einsetzt, von dem man die Kastration erwartet.[⁵](#freud-12-07-0097)
 
 <!-- id: freud-12-07-0097 -->
 
@@ -585,12 +593,20 @@ Auch würde ich keinem Gegner der psychoanalytischen Auffassung raten, sich für
 <!-- gw-status: read -->
 <!-- gw-order: 52 -->
 <!-- gw-note-anchor: freud-12-07-0048 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-07-0048) In der Tat hat die Phantasiebearbeitung des Dichters die Elemente des Stoffes nicht so wild herumgewirbelt, daß man ihre ursprüngliche Anordnung nicht wiederherstellen könnte. In der Kindergeschichte stellen der Vater und Coppelius die durch Ambivalenz in zwei Gegensätze zerlegte Vater-Imago dar; der eine droht mit der Blendung (Kastration), der andere, der gute Vater, bittet die Augen des Kindes frei. Das von der Verdrängung am stärksten betroffene Stück des Komplexes, der Todeswunsch gegen den bösen Vater, findet seine Darstellung in dem Tod des guten Vaters, der dem Coppelius zur Last gelegt wird. Diesem Väterpaar entsprechen in der späteren Lebensgeschichte des Studenten der Professor Spalanzani und der Optiker Coppola, der Professor an sich eine Figur der Vaterreihe, Coppola als identisch mit dem Advokaten Coppelius erkannt. Wie sie damals zusammen am geheimnisvollen Herd arbeiteten, so haben sie nun gemeinsam die Puppe Olimpia verfertigt; der Professor heißt auch der Vater Olimpias. Durch diese zweimalige Gemeinsamkeit verraten sie sich als Spaltungen der Vater-Imago, d. h. sowohl der Mechaniker als auch der Optiker sind der Vater der Olimpia wie des Nathaniel. In der Schreckensszene der Kinderzeit hatte Coppelius, nachdem er auf die Blendung des Kleinen verzichtet, ihm probeweise Arme und Beine abgeschraubt, also wie ein Mechaniker an einer Puppe an ihm gearbeitet. Dieser sonderbare Zug, der ganz aus dem Rahmen der Sandmannvorstellung heraustritt, bringt ein neues Äquivalent der Kastration ins Spiel; er weist aber auch auf die innere Identität des Coppelius mit seinem späteren Widerpart, dem Mechaniker Spalanzani, hin und bereitet uns für die Deutung der Olimpia vor. Diese automatische Puppe kann nichts anderes sein als die Materialisation von Nathaniels femininer Einstellung zu seinem Vater in früher Kindheit. Ihre Väter — Spalanzani und Coppola — sind ja nur neue Auflagen, Reinkarnationen von Nathaniels Väterpaar; die sonst unverständliche Angabe des Spalanzani, daß der Optiker dem Nathaniel die Augen gestohlen (s. o.), um sie der Puppe einzusetzen, gewinnt so als Beweis für die Identität von Olimpia und Nathaniel ihre Bedeutung. Olimpia ist sozusagen ein von Nathaniel losgelöster Komplex, der ihm als Person entgegentritt; die Beherrschung durch diesen Komplex findet in der unsinnig zwanghaften Liebe zur Olimpia ihren Ausdruck. Wir haben das Recht, diese Liebe eine narzißtische zu heißen, und verstehen, daß der ihr Verfallene sich dem realen Liebesobjekt entfremdet. Wie psychologisch richtig es aber ist, daß der durch den Kastrationskomplex an den Vater fixierte Jüngling der Liebe zum Weibe unfähig wird, zeigen zahlreiche Krankenanalysen, deren Inhalt zwar weniger phantastisch, aber kaum minder traurig ist als die Geschichte des Studenten Nathaniel.
-
-<!-- gw-navigation -->
-[↪](#freud-12-07-0098)
+> [5)](#freud-12-07-0048) In der Tat hat die Phantasiebearbeitung des Dichters die Elemente des Stoffes nicht so wild herumgewirbelt, daß man ihre ursprüngliche Anordnung nicht wiederherstellen könnte. In der Kindergeschichte stellen der Vater und Coppelius die durch Ambivalenz in zwei Gegensätze zerlegte Vater-Imago dar; der eine droht mit der Blendung (Kastration), der andere, der gute Vater, bittet die Augen des Kindes frei. Das von der Verdrängung am stärksten betroffene Stück des Komplexes, der Todeswunsch gegen den bösen Vater, findet seine Darstellung in dem Tod des guten Vaters, der dem Coppelius zur Last gelegt wird. Diesem Väterpaar entsprechen in der späteren Lebensgeschichte des Studenten der Professor Spalanzani und der Optiker Coppola, der Professor an sich eine Figur der Vaterreihe, Coppola als identisch mit dem Advokaten Coppelius erkannt. Wie sie damals zusammen am geheimnisvollen Herd arbeiteten, so haben sie nun gemeinsam die Puppe Olimpia verfertigt; der Professor heißt auch der Vater Olimpias. Durch diese zweimalige Gemeinsamkeit verraten sie sich als Spaltungen der Vater-Imago, d. h. sowohl der Mechaniker als auch der Optiker sind der Vater der Olimpia wie des Nathaniel. In der Schreckensszene der Kinderzeit hatte Coppelius, nachdem er auf die Blendung des Kleinen verzichtet, ihm probeweise Arme und Beine abgeschraubt, also wie ein Mechaniker an einer Puppe an ihm gearbeitet. Dieser sonderbare Zug, der ganz aus dem Rahmen der Sandmannvorstellung heraustritt, bringt ein neues Äquivalent der Kastration ins Spiel; er weist aber auch auf die innere Identität des Coppelius mit seinem späteren Widerpart, dem Mechaniker Spalanzani, hin und bereitet uns für die Deutung der Olimpia vor. Diese automatische Puppe kann nichts anderes sein als die Materialisation von Nathaniels femininer Einstellung zu seinem Vater in früher Kindheit. Ihre Väter — Spalanzani und Coppola — sind ja nur neue Auflagen, Reinkarnationen von Nathaniels Väterpaar; die sonst unverständliche Angabe des Spalanzani, daß der Optiker dem Nathaniel die Augen gestohlen (s. o.), um sie der Puppe einzusetzen, gewinnt so als Beweis für die Identität von Olimpia und Nathaniel ihre Bedeutung. Olimpia ist sozusagen ein von Nathaniel losgelöster Komplex, der ihm als Person entgegentritt; die Beherrschung durch diesen Komplex findet in der unsinnig zwanghaften Liebe zur Olimpia ihren Ausdruck. Wir haben das Recht, diese Liebe eine narzißtische zu heißen, und verstehen, daß der ihr Verfallene sich dem realen Liebesobjekt entfremdet. Wie psychologisch richtig es aber ist, daß der durch den Kastrationskomplex an den Vater fixierte Jüngling der Liebe zum Weibe unfähig wird, zeigen zahlreiche Krankenanalysen, deren Inhalt zwar weniger phantastisch, aber kaum minder traurig ist als die Geschichte des Studenten Nathaniel.
+>
+> <!-- id: freud-12-07-0098 -->
+> <!-- gw-pages: 245 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 53 -->
+> <!-- gw-note-anchor: freud-12-07-0048 -->
+> <!-- gw-note-head: freud-12-07-0097 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-07-0098"></a>E. T. A. Hoffmann war das Kind einer unglücklichen Ehe. Als er drei Jahre war, trennte sich der Vater von seiner kleinen Familie und lebte nie wieder mit ihr vereint. Nach den Belegen, die E. Grisebach in der biographischen Einleitung zu Hoffmanns Werken beibringt, war die Beziehung zum Vater immer eine der wundesten Stellen in des Dichters Gefühlsleben.
 
 <!-- id: freud-12-07-0049 -->
 
@@ -598,26 +614,10 @@ Auch würde ich keinem Gegner der psychoanalytischen Auffassung raten, sich für
 
 <!-- gw-pages: 245,246 -->
 <!-- gw-status: read -->
-<!-- gw-order: 53 -->
+<!-- gw-order: 54 -->
 <!-- gw-type: body -->
 
 Wir würden es also wagen, das Unheimliche des Sandmannes auf die Angst des kindlichen Kastrationskomplexes zurückzuführen. Sowie aber die Idee auftaucht, ein solches infantiles Moment für die Entstehung des unheimlichen Gefühls in Anspruch zu nehmen, werden wir auch zum Versuch getrieben, dieselbe Ableitung für andere Beispiele des Unheimlichen in Betracht zu ziehen. Im Sandmann findet sich noch das Motiv der belebt scheinenden Puppe, das Jentsch hervorgehoben hat. Nach diesem Autor ist es eine besonders günstige Bedingung für die Erzeugung unheimlicher Gefühle, wenn eine intellektuelle Unsicherheit geweckt wird, ob etwas belebt oder leblos sei, und wenn das Leblose die Ähnlichkeit mit dem Lebenden zu weit treibt. Natürlich sind wir aber gerade mit den Puppen vom Kindlichen nicht weit entfernt. Wir erinnern uns, daß das Kind im frühen Alter des Spielens überhaupt nicht scharf zwischen Belebtem und Leblosem unterscheidet und daß es besonders gern seine Puppe wie ein lebendes Wesen behandelt. Ja, man hört gelegentlich von einer Patientin erzählen, sie habe noch im Alter von acht Jahren die Überzeugung gehabt, wenn sie ihre Puppen auf eine gewisse Art, möglichst eindringlich, anschauen würde, müßten diese lebendig werden. Das infantile Moment ist also auch hier leicht nachzuweisen; aber merkwürdig, im Falle des Sandmannes handelte es sich um die Erweckung einer alten Kinderangst, bei der lebenden Puppe ist von Angst keine Rede, das Kind hat sich vor dem Beleben seiner Puppen nicht gefürchtet, vielleicht es sogar gewünscht. Die Quelle des unheimlichen Gefühls wäre also hier nicht eine Kinderangst, sondern ein Kinderwunsch oder auch nur ein Kinderglaube. Das scheint ein Widerspruch; möglicherweise ist es nur eine Mannigfaltigkeit, die späterhin unserem Verständnis förderlich werden kann.
-
-<!-- id: freud-12-07-0098 -->
-
-<a id="freud-12-07-0098"></a>
-
-<!-- gw-pages: 245 -->
-<!-- gw-status: read -->
-<!-- gw-order: 54 -->
-<!-- gw-note-anchor: freud-12-07-0048 -->
-<!-- gw-note-head: freud-12-07-0097 -->
-<!-- gw-type: note -->
-
-> E. T. A. Hoffmann war das Kind einer unglücklichen Ehe. Als er drei Jahre war, trennte sich der Vater von seiner kleinen Familie und lebte nie wieder mit ihr vereint. Nach den Belegen, die E. Grisebach in der biographischen Einleitung zu Hoffmanns Werken beibringt, war die Beziehung zum Vater immer eine der wundesten Stellen in des Dichters Gefühlsleben.
-
-<!-- gw-navigation -->
-[↩](#freud-12-07-0097)
 
 <!-- id: freud-12-07-0050 -->
 
@@ -639,18 +639,7 @@ E. T. A. Hoffmann ist der unerreichte Meister des Unheimlichen in der Dichtung. 
 <!-- gw-order: 56 -->
 <!-- gw-type: body -->
 
-Das Motiv des Doppelgängers hat in einer gleichnamigen Arbeit von O. Rank eine eingehende Würdigung gefunden.[¹](#freud-12-07-0099) Dort werden die Beziehungen des Doppelgängers zum Spiegel- und Schattenbild, zum Schutzgeist, zur Seelenlehre und zur Todesfurcht untersucht, es fällt aber auch helles Licht auf die überraschende Entwicklungsgeschichte des Motivs. Denn der Doppelgänger war ursprünglich eine Versicherung gegen den Untergang des Ichs, eine „energische Dementierung der Macht des Todes“ (O. Rank) und wahrscheinlich war die „unsterbliche“ Seele der erste Doppelgänger des Leibes. Die Schöpfung einer solchen Verdopplung zur Abwehr gegen die Vernichtung hat ihr Gegenstück in einer Darstellung der Traumsprache, welche die Kastration durch Verdopplung oder Vervielfältigung des Genitalsymbols auszudrücken liebt; sie wird in der Kultur der alten Ägypter ein Antrieb für die Kunst, das Bild des Verstorbenen in dauerhaftem Stoff zu formen. Aber diese Vorstellungen sind auf dem Boden der uneingeschränkten Selbstliebe entstanden, des primären Narzißmus, welcher das Seelenleben des Kindes wie des Primitiven beherrscht, und mit der Überwindung dieser Phase ändert sich das Vorzeichen des Doppelgängers, aus einer Versicherung des Fortlebens wird er zum unheimlichen Vorboten des Todes.
-
-<!-- id: freud-12-07-0052 -->
-
-<a id="freud-12-07-0052"></a>
-
-<!-- gw-pages: 247,248 -->
-<!-- gw-status: read -->
-<!-- gw-order: 57 -->
-<!-- gw-type: body -->
-
-Die Vorstellung des Doppelgängers braucht nicht mit diesem uranfänglichen Narzißmus unterzugehen; denn sie kann aus den späteren Entwicklungsstufen des Ichs neuen Inhalt gewinnen. Im Ich bildet sich langsam eine besondere Instanz heraus, welche sich dem übrigen Ich entgegenstellen kann, die der Selbstbeobachtung und Selbstkritik dient, die Arbeit der psychischen Zensur leistet und unserem Bewußtsein als „Gewissen“ bekannt wird. Im pathologischen Falle des Beachtungswahnes wird sie isoliert, vom Ich abgespalten, dem Arzte bemerkbar. Die Tatsache, daß eine solche Instanz vorhanden ist, welche das übrige Ich wie ein Objekt behandeln kann, also daß der Mensch der Selbstbeobachtung fähig ist, macht es möglich, die alte Doppelgängervorstellung mit neuem Inhalt zu erfüllen und ihr mancherlei zuzuweisen, vor allem all das, was der Selbstkritik als zugehörig zum alten überwundenen Narzißmus der Urzeit erscheint.[¹](#freud-12-07-0100)
+Das Motiv des Doppelgängers hat in einer gleichnamigen Arbeit von O. Rank eine eingehende Würdigung gefunden.[⁶](#freud-12-07-0099) Dort werden die Beziehungen des Doppelgängers zum Spiegel- und Schattenbild, zum Schutzgeist, zur Seelenlehre und zur Todesfurcht untersucht, es fällt aber auch helles Licht auf die überraschende Entwicklungsgeschichte des Motivs. Denn der Doppelgänger war ursprünglich eine Versicherung gegen den Untergang des Ichs, eine „energische Dementierung der Macht des Todes“ (O. Rank) und wahrscheinlich war die „unsterbliche“ Seele der erste Doppelgänger des Leibes. Die Schöpfung einer solchen Verdopplung zur Abwehr gegen die Vernichtung hat ihr Gegenstück in einer Darstellung der Traumsprache, welche die Kastration durch Verdopplung oder Vervielfältigung des Genitalsymbols auszudrücken liebt; sie wird in der Kultur der alten Ägypter ein Antrieb für die Kunst, das Bild des Verstorbenen in dauerhaftem Stoff zu formen. Aber diese Vorstellungen sind auf dem Boden der uneingeschränkten Selbstliebe entstanden, des primären Narzißmus, welcher das Seelenleben des Kindes wie des Primitiven beherrscht, und mit der Überwindung dieser Phase ändert sich das Vorzeichen des Doppelgängers, aus einer Versicherung des Fortlebens wird er zum unheimlichen Vorboten des Todes.
 
 <!-- id: freud-12-07-0099 -->
 
@@ -658,33 +647,24 @@ Die Vorstellung des Doppelgängers braucht nicht mit diesem uranfänglichen Narz
 
 <!-- gw-pages: 247 -->
 <!-- gw-status: read -->
-<!-- gw-order: 58 -->
+<!-- gw-order: 57 -->
 <!-- gw-note-anchor: freud-12-07-0051 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-07-0051) O. Rank, Der Doppelgänger. Imago III, 1914.
+> [6)](#freud-12-07-0051) O. Rank, Der Doppelgänger. Imago III, 1914.
 
-<!-- id: freud-12-07-0053 -->
+<!-- id: freud-12-07-0052 -->
 
-<a id="freud-12-07-0053"></a>
+<a id="freud-12-07-0052"></a>
 
-<!-- gw-pages: 248 -->
+<!-- gw-pages: 247,248 -->
 <!-- gw-status: read -->
-<!-- gw-order: 59 -->
+<!-- gw-order: 58 -->
 <!-- gw-type: body -->
 
-Aber nicht nur dieser der Ich-Kritik anstößige Inhalt kann dem Doppelgänger einverleibt werden, sondern ebenso alle unterbliebenen Möglichkeiten der Geschicksgestaltung, an denen die Phantasie noch festhalten will, und alle Ich-Strebungen, die sich infolge äußerer Ungunst nicht durchsetzen konnten, sowie alle die unterdrückten Willensentscheidungen, die die Illusion des freien Willens ergeben haben.[²](#freud-12-07-0101)
-
-<!-- id: freud-12-07-0054 -->
-
-<a id="freud-12-07-0054"></a>
-
-<!-- gw-pages: 248 -->
-<!-- gw-status: read -->
-<!-- gw-order: 60 -->
-<!-- gw-type: body -->
-
-Nachdem wir aber so die manifeste Motivierung der Doppelgängergestalt betrachtet haben, müssen wir uns sagen: Nichts von alledem macht uns den außerordentlich hohen Grad von Unheimlichkeit, der ihr anhaftet, verständlich, und aus unserer Kenntnis der pathologischen Seelenvorgänge dürfen wir hinzusetzen, nichts von diesem Inhalt könnte das Abwehrbestreben erklären, das ihn als etwas Fremdes aus dem Ich hinausprojiziert. Der Charakter des Unheimlichen kann doch nur daher rühren, daß der Doppelgänger eine den überwundenen seelischen Urzeiten angehörige Bildung ist, die damals allerdings einen freundlicheren Sinn hatte. Der Doppelgänger ist zum Schreckbild geworden, wie die Götter nach dem Sturz ihrer Religion zu Dämonen werden (Heine, Die Götter im Exil).
+Die Vorstellung des Doppelgängers braucht nicht mit diesem uranfänglichen Narzißmus unterzugehen; denn sie kann aus den späteren Entwicklungsstufen des Ichs neuen Inhalt gewinnen. Im Ich bildet sich langsam eine besondere Instanz heraus, welche sich dem übrigen Ich entgegenstellen kann, die der Selbstbeobachtung und Selbstkritik dient, die Arbeit der psychischen Zensur leistet und unserem Bewußtsein als „Gewissen“ bekannt wird. Im pathologischen Falle des Beachtungswahnes wird sie isoliert, vom Ich abgespalten, dem Arzte bemerkbar. Die Tatsache, daß eine solche Instanz vorhanden ist, welche das übrige Ich wie ein Objekt behandeln kann, also daß der Mensch der Selbstbeobachtung fähig ist, macht es möglich, die alte Doppelgängervorstellung mit neuem Inhalt zu erfüllen und ihr mancherlei zuzuweisen, vor allem all das, was der Selbstkritik als zugehörig zum alten überwundenen Narzißmus der Urzeit erscheint.[⁷](#freud-12-07-0100)
 
 <!-- id: freud-12-07-0100 -->
 
@@ -692,11 +672,24 @@ Nachdem wir aber so die manifeste Motivierung der Doppelgängergestalt betrachte
 
 <!-- gw-pages: 248 -->
 <!-- gw-status: read -->
-<!-- gw-order: 61 -->
+<!-- gw-order: 59 -->
 <!-- gw-note-anchor: freud-12-07-0052 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-07-0052) Ich glaube, wenn die Dichter klagen, daß zwei Seelen in des Menschen Brust wohnen, und wenn die Populärpsychologen von der Spaltung des Ichs im Menschen reden, so schwebt ihnen diese Entzweiung, der Ich-Psychologie angehörig, zwischen der kritischen Instanz und dem Ich-Rest vor und nicht die von der Psychoanalyse aufgedeckte Gegensätzlichkeit zwischen dem Ich und dem unbewußten Verdrängten. Der Unterschied wird allerdings dadurch verwischt, daß sich unter dem von der Ich-Kritik Verworfenen zunächst die Abkömmlinge des Verdrängten befinden.
+> [7)](#freud-12-07-0052) Ich glaube, wenn die Dichter klagen, daß zwei Seelen in des Menschen Brust wohnen, und wenn die Populärpsychologen von der Spaltung des Ichs im Menschen reden, so schwebt ihnen diese Entzweiung, der Ich-Psychologie angehörig, zwischen der kritischen Instanz und dem Ich-Rest vor und nicht die von der Psychoanalyse aufgedeckte Gegensätzlichkeit zwischen dem Ich und dem unbewußten Verdrängten. Der Unterschied wird allerdings dadurch verwischt, daß sich unter dem von der Ich-Kritik Verworfenen zunächst die Abkömmlinge des Verdrängten befinden.
+
+<!-- id: freud-12-07-0053 -->
+
+<a id="freud-12-07-0053"></a>
+
+<!-- gw-pages: 248 -->
+<!-- gw-status: read -->
+<!-- gw-order: 60 -->
+<!-- gw-type: body -->
+
+Aber nicht nur dieser der Ich-Kritik anstößige Inhalt kann dem Doppelgänger einverleibt werden, sondern ebenso alle unterbliebenen Möglichkeiten der Geschicksgestaltung, an denen die Phantasie noch festhalten will, und alle Ich-Strebungen, die sich infolge äußerer Ungunst nicht durchsetzen konnten, sowie alle die unterdrückten Willensentscheidungen, die die Illusion des freien Willens ergeben haben.[⁸](#freud-12-07-0101)
 
 <!-- id: freud-12-07-0101 -->
 
@@ -704,11 +697,24 @@ Nachdem wir aber so die manifeste Motivierung der Doppelgängergestalt betrachte
 
 <!-- gw-pages: 248 -->
 <!-- gw-status: read -->
-<!-- gw-order: 62 -->
+<!-- gw-order: 61 -->
 <!-- gw-note-anchor: freud-12-07-0053 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-07-0053) In der H. H. Ewersschen Dichtung „Der Student von Prag“, von welcher die Ranksche Studie über den Doppelgänger ausgegangen ist, hat der Held der Geliebten versprochen, seinen Duellgegner nicht zu töten. Auf dem Wege zum Duellplatz begegnet ihm aber der Doppelgänger, welcher den Nebenbuhler bereits erledigt hat.
+> [8)](#freud-12-07-0053) In der H. H. Ewersschen Dichtung „Der Student von Prag“, von welcher die Ranksche Studie über den Doppelgänger ausgegangen ist, hat der Held der Geliebten versprochen, seinen Duellgegner nicht zu töten. Auf dem Wege zum Duellplatz begegnet ihm aber der Doppelgänger, welcher den Nebenbuhler bereits erledigt hat.
+
+<!-- id: freud-12-07-0054 -->
+
+<a id="freud-12-07-0054"></a>
+
+<!-- gw-pages: 248 -->
+<!-- gw-status: read -->
+<!-- gw-order: 62 -->
+<!-- gw-type: body -->
+
+Nachdem wir aber so die manifeste Motivierung der Doppelgängergestalt betrachtet haben, müssen wir uns sagen: Nichts von alledem macht uns den außerordentlich hohen Grad von Unheimlichkeit, der ihr anhaftet, verständlich, und aus unserer Kenntnis der pathologischen Seelenvorgänge dürfen wir hinzusetzen, nichts von diesem Inhalt könnte das Abwehrbestreben erklären, das ihn als etwas Fremdes aus dem Ich hinausprojiziert. Der Charakter des Unheimlichen kann doch nur daher rühren, daß der Doppelgänger eine den überwundenen seelischen Urzeiten angehörige Bildung ist, die damals allerdings einen freundlicheren Sinn hatte. Der Doppelgänger ist zum Schreckbild geworden, wie die Götter nach dem Sturz ihrer Religion zu Dämonen werden (Heine, Die Götter im Exil).
 
 <!-- id: freud-12-07-0055 -->
 
@@ -741,7 +747,21 @@ Das Moment der Wiederholung des Gleichartigen wird als Quelle des unheimlichen G
 <!-- gw-order: 65 -->
 <!-- gw-type: body -->
 
-An einer anderen Reihe von Erfahrungen erkennen wir auch mühelos, daß es nur das Moment der unbeabsichtigten Wiederholung ist, welches das sonst Harmlose unheimlich macht und uns die Idee des Verhängnisvollen, Unentrinnbaren aufdrängt, wo wir sonst nur von „Zufall“ gesprochen hätten. So ist es z. B. gewiß ein gleichgültiges Erlebnis, wenn man für seine in einer Garderobe abgegebenen Kleider einen Schein mit einer gewissen Zahl — sagen wir: 62 — erhält oder wenn man findet, daß die zugewiesene Schiffskabine diese Nummer trägt. Aber dieser Eindruck ändert sich, wenn beide an sich indifferenten Begebenheiten nahe aneinanderrücken, so daß einem die Zahl 62 mehrmals an demselben Tage entgegentritt, und wenn man dann etwa gar die Beobachtung machen sollte, daß alles, was eine Zahlenbezeichnung trägt, Adressen, Hotelzimmer, Eisenbahnwagen u. dgl. immer wieder die nämliche Zahl, wenigstens als Bestandteil, wiederbringt. Man findet das „unheimlich“, und wer nicht stich- und hiebfest gegen die Versuchungen des Aberglaubens ist, wird sich geneigt finden, dieser hartnäckigen Wiederkehr der einen Zahl eine geheime Bedeutung zuzuschreiben, etwa einen Hinweis auf das ihm bestimmte Lebensalter darin zu sehen. Oder wenn man eben mit dem Studium der Schriften des großen Physiologen H. Hering beschäftigt ist, und nun wenige Tage auseinander Briefe von zwei Personen dieses Namens aus verschiedenen Ländern empfängt, während man bis dahin niemals mit Leuten, die so heißen, in Beziehung getreten war. Ein geistvoller Naturforscher hat vor kurzem den Versuch unternommen, Vorkommnisse solcher Art gewissen Gesetzen unterzuordnen, wodurch der Eindruck des Unheimlichen aufgehoben werden müßte. Ich getraue mich nicht zu entscheiden, ob es ihm gelungen ist.[¹](#freud-12-07-0102)
+An einer anderen Reihe von Erfahrungen erkennen wir auch mühelos, daß es nur das Moment der unbeabsichtigten Wiederholung ist, welches das sonst Harmlose unheimlich macht und uns die Idee des Verhängnisvollen, Unentrinnbaren aufdrängt, wo wir sonst nur von „Zufall“ gesprochen hätten. So ist es z. B. gewiß ein gleichgültiges Erlebnis, wenn man für seine in einer Garderobe abgegebenen Kleider einen Schein mit einer gewissen Zahl — sagen wir: 62 — erhält oder wenn man findet, daß die zugewiesene Schiffskabine diese Nummer trägt. Aber dieser Eindruck ändert sich, wenn beide an sich indifferenten Begebenheiten nahe aneinanderrücken, so daß einem die Zahl 62 mehrmals an demselben Tage entgegentritt, und wenn man dann etwa gar die Beobachtung machen sollte, daß alles, was eine Zahlenbezeichnung trägt, Adressen, Hotelzimmer, Eisenbahnwagen u. dgl. immer wieder die nämliche Zahl, wenigstens als Bestandteil, wiederbringt. Man findet das „unheimlich“, und wer nicht stich- und hiebfest gegen die Versuchungen des Aberglaubens ist, wird sich geneigt finden, dieser hartnäckigen Wiederkehr der einen Zahl eine geheime Bedeutung zuzuschreiben, etwa einen Hinweis auf das ihm bestimmte Lebensalter darin zu sehen. Oder wenn man eben mit dem Studium der Schriften des großen Physiologen H. Hering beschäftigt ist, und nun wenige Tage auseinander Briefe von zwei Personen dieses Namens aus verschiedenen Ländern empfängt, während man bis dahin niemals mit Leuten, die so heißen, in Beziehung getreten war. Ein geistvoller Naturforscher hat vor kurzem den Versuch unternommen, Vorkommnisse solcher Art gewissen Gesetzen unterzuordnen, wodurch der Eindruck des Unheimlichen aufgehoben werden müßte. Ich getraue mich nicht zu entscheiden, ob es ihm gelungen ist.[⁹](#freud-12-07-0102)
+
+<!-- id: freud-12-07-0102 -->
+
+<a id="freud-12-07-0102"></a>
+
+<!-- gw-pages: 251 -->
+<!-- gw-status: read -->
+<!-- gw-order: 66 -->
+<!-- gw-note-anchor: freud-12-07-0057 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [9)](#freud-12-07-0057) P. Kammerer, Das Gesetz der Serie. Wien 1919.
 
 <!-- id: freud-12-07-0058 -->
 
@@ -749,7 +769,7 @@ An einer anderen Reihe von Erfahrungen erkennen wir auch mühelos, daß es nur d
 
 <!-- gw-pages: 251 -->
 <!-- gw-status: read -->
-<!-- gw-order: 66 -->
+<!-- gw-order: 67 -->
 <!-- gw-type: body -->
 
 Wie das Unheimliche der gleichartigen Wiederkehr aus dem infantilen Seelenleben abzuleiten ist, kann ich hier nur andeuten und muß dafür auf eine bereitliegende ausführliche Darstellung in anderem Zusammenhange verweisen. Im seelisch Unbewußten läßt sich nämlich die Herrschaft eines von den Triebregungen ausgehenden Wiederholungszwanges erkennen, der wahrscheinlich von der innersten Natur der Triebe selbst abhängt, stark genug ist, sich über das Lustprinzip hinauszusetzen, gewissen Seiten des Seelenlebens den dämonischen Charakter verleiht, sich in den Strebungen des kleinen Kindes noch sehr deutlich äußert und ein Stück vom Ablauf der Psychoanalyse des Neurotikers beherrscht. Wir sind durch alle vorstehenden Erörterungen darauf vorbereitet, daß dasjenige als unheimlich verspürt werden wird, was an diesen inneren Wiederholungszwang mahnen kann.
@@ -760,7 +780,7 @@ Wie das Unheimliche der gleichartigen Wiederkehr aus dem infantilen Seelenleben 
 
 <!-- gw-pages: 251 -->
 <!-- gw-status: read -->
-<!-- gw-order: 67 -->
+<!-- gw-order: 68 -->
 <!-- gw-type: body -->
 
 Nun, denke ich aber, ist es Zeit, uns von diesen immerhin schwierig zu beurteilenden Verhältnissen abzuwenden und unzweifelhafte Fälle des Unheimlichen aufzusuchen, von deren Analyse wir die endgültige Entscheidung über die Geltung unserer Annahme erwarten dürfen.
@@ -771,33 +791,10 @@ Nun, denke ich aber, ist es Zeit, uns von diesen immerhin schwierig zu beurteile
 
 <!-- gw-pages: 251,252 -->
 <!-- gw-status: read -->
-<!-- gw-order: 68 -->
-<!-- gw-type: body -->
-
-Im „Ring des Polykrates“ wendet sich der Gast mit Grausen, weil er merkt, daß jeder Wunsch des Freundes sofort in Erfüllung geht, jede seiner Sorgen vom Schicksal unverzüglich aufgehoben wird. Der Gastfreund ist ihm „unheimlich“ geworden. Die Auskunft, die er selbst gibt, daß der allzu Glückliche den Neid der Götter zu fürchten habe, erscheint uns noch undurchsichtig, ihr Sinn ist mythologisch verschleiert. Greifen wir darum ein anderes Beispiel aus weit schlichteren Verhältnissen heraus: In der Krankengeschichte eines Zwangsneurotikers[¹](#freud-12-07-0103) habe ich erzählt, daß dieser Kranke einst einen Aufenthalt in einer Wasserheilanstalt genommen hatte, aus dem er sich eine große Besserung holte. Er war aber so klug, diesen Erfolg nicht der Heilkraft des Wassers, sondern der Lage seines Zimmers zuzuschreiben, welches der Kammer einer liebenswürdigen Pflegerin unmittelbar benachbart war. Als er dann zum zweitenmal in diese Anstalt kam, verlangte er dasselbe Zimmer wieder, mußte aber hören, daß es bereits von einem alten Herrn besetzt sei, und gab seinem Unmut darüber in den Worten Ausdruck: Dafür soll ihn aber der Schlag treffen. Vierzehn Tage später erlitt der alte Herr wirklich einen Schlaganfall. Für meinen Patienten war dies ein „unheimliches“ Erlebnis. Der Eindruck des Unheimlichen wäre noch stärker gewesen, wenn eine viel kürzere Zeit zwischen jener Äußerung und dem Unfall gelegen wäre, oder wenn der Patient über zahlreiche ganz ähnliche Erlebnisse hätte berichten können. In der Tat war er um solche Bestätigungen nicht verlegen, aber nicht er allein, alle Zwangsneurotiker, die ich studiert habe, wußten Analoges von sich zu erzählen. Sie waren gar nicht überrascht, regelmäßig der Person zu begegnen, an die sie eben — vielleicht nach langer Pause — gedacht hatten; sie pflegten regelmäßig am Morgen einen Brief von einem Freund zu bekommen, wenn sie am Abend vorher geäußert hatten: Von dem hat man aber jetzt lange nichts gehört, und besonders Unglücks- oder Todesfälle ereigneten sich nur selten, ohne eine Weile vorher durch ihre Gedanken gehuscht zu sein. Sie pflegten diesem Sachverhalt in der bescheidensten Weise Ausdruck zu geben, indem sie behaupteten, „Ahnungen“ zu haben, die „meistens“ eintreffen.
-
-<!-- id: freud-12-07-0102 -->
-
-<a id="freud-12-07-0102"></a>
-
-<!-- gw-pages: 251 -->
-<!-- gw-status: read -->
 <!-- gw-order: 69 -->
-<!-- gw-note-anchor: freud-12-07-0057 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-07-0057) P. Kammerer, Das Gesetz der Serie. Wien 1919.
-
-<!-- id: freud-12-07-0061 -->
-
-<a id="freud-12-07-0061"></a>
-
-<!-- gw-pages: 252,253 -->
-<!-- gw-status: read -->
-<!-- gw-order: 70 -->
 <!-- gw-type: body -->
 
-Eine der unheimlichsten und verbreitetsten Formen des Aberglaubens ist die Angst vor dem „bösen Blick“, welcher bei dem Hamburger Augenarzt S. Seligmann[¹](#freud-12-07-0104) eine gründliche Behandlung gefunden hat. Die Quelle, aus welcher diese Angst schöpft, scheint niemals verkannt worden zu sein. Wer etwas Kostbares und doch Hinfälliges besitzt, fürchtet sich vor dem Neid der anderen, indem er jenen Neid auf sie projiziert, den er im umgekehrten Falle empfunden hätte. Solche Regungen verrät man durch den Blick, auch wenn man ihnen den Ausdruck in Worten versagt, und wenn jemand durch auffällige Kennzeichen, besonders unerwünschter Art, vor den anderen hervorsticht, traut man ihm zu, daß sein Neid eine besondere Stärke erreichen und dann auch diese Stärke in Wirkung umsetzen wird. Man fürchtet also eine geheime Absicht zu schaden, und auf gewisse Anzeichen hin nimmt man an, daß dieser Absicht auch die Kraft zu Gebote steht.
+Im „Ring des Polykrates“ wendet sich der Gast mit Grausen, weil er merkt, daß jeder Wunsch des Freundes sofort in Erfüllung geht, jede seiner Sorgen vom Schicksal unverzüglich aufgehoben wird. Der Gastfreund ist ihm „unheimlich“ geworden. Die Auskunft, die er selbst gibt, daß der allzu Glückliche den Neid der Götter zu fürchten habe, erscheint uns noch undurchsichtig, ihr Sinn ist mythologisch verschleiert. Greifen wir darum ein anderes Beispiel aus weit schlichteren Verhältnissen heraus: In der Krankengeschichte eines Zwangsneurotikers[¹⁰](#freud-12-07-0103) habe ich erzählt, daß dieser Kranke einst einen Aufenthalt in einer Wasserheilanstalt genommen hatte, aus dem er sich eine große Besserung holte. Er war aber so klug, diesen Erfolg nicht der Heilkraft des Wassers, sondern der Lage seines Zimmers zuzuschreiben, welches der Kammer einer liebenswürdigen Pflegerin unmittelbar benachbart war. Als er dann zum zweitenmal in diese Anstalt kam, verlangte er dasselbe Zimmer wieder, mußte aber hören, daß es bereits von einem alten Herrn besetzt sei, und gab seinem Unmut darüber in den Worten Ausdruck: Dafür soll ihn aber der Schlag treffen. Vierzehn Tage später erlitt der alte Herr wirklich einen Schlaganfall. Für meinen Patienten war dies ein „unheimliches“ Erlebnis. Der Eindruck des Unheimlichen wäre noch stärker gewesen, wenn eine viel kürzere Zeit zwischen jener Äußerung und dem Unfall gelegen wäre, oder wenn der Patient über zahlreiche ganz ähnliche Erlebnisse hätte berichten können. In der Tat war er um solche Bestätigungen nicht verlegen, aber nicht er allein, alle Zwangsneurotiker, die ich studiert habe, wußten Analoges von sich zu erzählen. Sie waren gar nicht überrascht, regelmäßig der Person zu begegnen, an die sie eben — vielleicht nach langer Pause — gedacht hatten; sie pflegten regelmäßig am Morgen einen Brief von einem Freund zu bekommen, wenn sie am Abend vorher geäußert hatten: Von dem hat man aber jetzt lange nichts gehört, und besonders Unglücks- oder Todesfälle ereigneten sich nur selten, ohne eine Weile vorher durch ihre Gedanken gehuscht zu sein. Sie pflegten diesem Sachverhalt in der bescheidensten Weise Ausdruck zu geben, indem sie behaupteten, „Ahnungen“ zu haben, die „meistens“ eintreffen.
 
 <!-- id: freud-12-07-0103 -->
 
@@ -805,22 +802,24 @@ Eine der unheimlichsten und verbreitetsten Formen des Aberglaubens ist die Angst
 
 <!-- gw-pages: 252 -->
 <!-- gw-status: read -->
-<!-- gw-order: 71 -->
+<!-- gw-order: 70 -->
 <!-- gw-note-anchor: freud-12-07-0060 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-07-0060) Bemerkungen über einen Fall von Zwangsneurose &#91;Ges. Werke, Bd. VII&#93;.
+> [10)](#freud-12-07-0060) Bemerkungen über einen Fall von Zwangsneurose &#91;Ges. Werke, Bd. VII&#93;.
 
-<!-- id: freud-12-07-0062 -->
+<!-- id: freud-12-07-0061 -->
 
-<a id="freud-12-07-0062"></a>
+<a id="freud-12-07-0061"></a>
 
-<!-- gw-pages: 253,254 -->
+<!-- gw-pages: 252,253 -->
 <!-- gw-status: read -->
-<!-- gw-order: 72 -->
+<!-- gw-order: 71 -->
 <!-- gw-type: body -->
 
-Die letzterwähnten Beispiele des Unheimlichen hängen von dem Prinzip ab, das ich, der Anregung eines Patienten folgend, die „Allmacht der Gedanken“ benannt habe. Wir können nun nicht mehr verkennen, auf welchem Boden wir uns befinden. Die Analyse der Fälle des Unheimlichen hat uns zur alten Weltauffassung des Animismus zurückgeführt, die ausgezeichnet war durch die Erfüllung der Welt mit Menschengeistern, durch die narzißtische Überschätzung der eigenen seelischen Vorgänge, die Allmacht der Gedanken und die darauf aufgebaute Technik der Magie, die Zuteilung von sorgfältig abgestuften Zauberkräften an fremde Personen und Dinge (Mana), sowie durch alle die Schöpfungen, mit denen sich der uneingeschränkte Narzißmus jener Entwicklungsperiode gegen den unverkennbaren Einspruch der Realität zur Wehr setzte. Es scheint, daß wir alle in unserer individuellen Entwicklung eine diesem Animismus der Primitiven entsprechende Phase durchgemacht haben, daß sie bei keinem von uns abgelaufen ist, ohne noch äußerungsfähige Reste und Spuren zu hinterlassen, und daß alles, was uns heute als „unheimlich“ erscheint, die Bedingung erfüllt, daß es an diese Reste animistischer Seelentätigkeit rührt und sie zur Äußerung anregt.[¹](#freud-12-07-0105)
+Eine der unheimlichsten und verbreitetsten Formen des Aberglaubens ist die Angst vor dem „bösen Blick“, welcher bei dem Hamburger Augenarzt S. Seligmann[¹¹](#freud-12-07-0104) eine gründliche Behandlung gefunden hat. Die Quelle, aus welcher diese Angst schöpft, scheint niemals verkannt worden zu sein. Wer etwas Kostbares und doch Hinfälliges besitzt, fürchtet sich vor dem Neid der anderen, indem er jenen Neid auf sie projiziert, den er im umgekehrten Falle empfunden hätte. Solche Regungen verrät man durch den Blick, auch wenn man ihnen den Ausdruck in Worten versagt, und wenn jemand durch auffällige Kennzeichen, besonders unerwünschter Art, vor den anderen hervorsticht, traut man ihm zu, daß sein Neid eine besondere Stärke erreichen und dann auch diese Stärke in Wirkung umsetzen wird. Man fürchtet also eine geheime Absicht zu schaden, und auf gewisse Anzeichen hin nimmt man an, daß dieser Absicht auch die Kraft zu Gebote steht.
 
 <!-- id: freud-12-07-0104 -->
 
@@ -828,11 +827,38 @@ Die letzterwähnten Beispiele des Unheimlichen hängen von dem Prinzip ab, das i
 
 <!-- gw-pages: 253 -->
 <!-- gw-status: read -->
-<!-- gw-order: 73 -->
+<!-- gw-order: 72 -->
 <!-- gw-note-anchor: freud-12-07-0061 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-07-0061) Der böse Blick und Verwandtes. 2 Bde., Berlin 1910 u. 1911.
+> [11)](#freud-12-07-0061) Der böse Blick und Verwandtes. 2 Bde., Berlin 1910 u. 1911.
+
+<!-- id: freud-12-07-0062 -->
+
+<a id="freud-12-07-0062"></a>
+
+<!-- gw-pages: 253,254 -->
+<!-- gw-status: read -->
+<!-- gw-order: 73 -->
+<!-- gw-type: body -->
+
+Die letzterwähnten Beispiele des Unheimlichen hängen von dem Prinzip ab, das ich, der Anregung eines Patienten folgend, die „Allmacht der Gedanken“ benannt habe. Wir können nun nicht mehr verkennen, auf welchem Boden wir uns befinden. Die Analyse der Fälle des Unheimlichen hat uns zur alten Weltauffassung des Animismus zurückgeführt, die ausgezeichnet war durch die Erfüllung der Welt mit Menschengeistern, durch die narzißtische Überschätzung der eigenen seelischen Vorgänge, die Allmacht der Gedanken und die darauf aufgebaute Technik der Magie, die Zuteilung von sorgfältig abgestuften Zauberkräften an fremde Personen und Dinge (Mana), sowie durch alle die Schöpfungen, mit denen sich der uneingeschränkte Narzißmus jener Entwicklungsperiode gegen den unverkennbaren Einspruch der Realität zur Wehr setzte. Es scheint, daß wir alle in unserer individuellen Entwicklung eine diesem Animismus der Primitiven entsprechende Phase durchgemacht haben, daß sie bei keinem von uns abgelaufen ist, ohne noch äußerungsfähige Reste und Spuren zu hinterlassen, und daß alles, was uns heute als „unheimlich“ erscheint, die Bedingung erfüllt, daß es an diese Reste animistischer Seelentätigkeit rührt und sie zur Äußerung anregt.[¹²](#freud-12-07-0105)
+
+<!-- id: freud-12-07-0105 -->
+
+<a id="freud-12-07-0105"></a>
+
+<!-- gw-pages: 254 -->
+<!-- gw-status: read -->
+<!-- gw-order: 74 -->
+<!-- gw-note-anchor: freud-12-07-0062 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [12)](#freud-12-07-0062) Vgl. hiezu den Abschnitt III „Animismus, Magie und Allmacht der Gedanken“ in des Verf. Buch „Totem und Tabu“, 1913. Dort auch die Bemerkung: „Es scheint, daß wir den Charakter des ‚Unheimlichen‘ solchen Eindrücken verleihen, welche die Allmacht der Gedanken und die animistische Denkweise überhaupt bestätigen wollen, während wir uns bereits im Urteil von ihr abgewendet haben.“
 
 <!-- id: freud-12-07-0063 -->
 
@@ -840,7 +866,7 @@ Die letzterwähnten Beispiele des Unheimlichen hängen von dem Prinzip ab, das i
 
 <!-- gw-pages: 254 -->
 <!-- gw-status: read -->
-<!-- gw-order: 74 -->
+<!-- gw-order: 75 -->
 <!-- gw-type: body -->
 
 Hier ist nun der Platz für zwei Bemerkungen, in denen ich den wesentlichen Inhalt dieser kleinen Untersuchung niederlegen möchte. Erstens, wenn die psychoanalytische Theorie in der Behauptung recht hat, daß jeder Affekt einer Gefühlsregung, gleichgültig von welcher Art, durch die Verdrängung in Angst verwandelt wird, so muß es unter den Fällen des Ängstlichen eine Gruppe geben, in der sich zeigen läßt, daß dies Ängstliche etwas wiederkehrendes Verdrängtes ist. Diese Art des Ängstlichen wäre eben das Unheimliche und dabei muß es gleichgültig sein, ob es ursprünglich selbst ängstlich war oder von einem anderen Affekt getragen. Zweitens, wenn dies wirklich die geheime Natur des Unheimlichen ist, so verstehen wir, daß der Sprachgebrauch das Heimliche in seinen Gegensatz, das Unheimliche übergehen läßt (S. 242 f.), denn dies Unheimliche ist wirklich nichts Neues oder Fremdes, sondern etwas dem Seelenleben von alters her Vertrautes, das ihm nur durch den Prozeß der Verdrängung entfremdet worden ist. Die Beziehung auf die Verdrängung erhellt uns jetzt auch die Schellingsche Definition, das Unheimliche sei etwas, was im Verborgenen hätte bleiben sollen und hervorgetreten ist.
@@ -851,7 +877,7 @@ Hier ist nun der Platz für zwei Bemerkungen, in denen ich den wesentlichen Inha
 
 <!-- gw-pages: 254 -->
 <!-- gw-status: read -->
-<!-- gw-order: 75 -->
+<!-- gw-order: 76 -->
 <!-- gw-type: body -->
 
 Es erübrigt uns nur noch, die Einsicht, die wir gewonnen haben, an der Erklärung einiger anderer Fälle des Unheimlichen zu erproben.
@@ -862,22 +888,24 @@ Es erübrigt uns nur noch, die Einsicht, die wir gewonnen haben, an der Erkläru
 
 <!-- gw-pages: 254,255,256 -->
 <!-- gw-status: read -->
-<!-- gw-order: 76 -->
+<!-- gw-order: 77 -->
 <!-- gw-type: body -->
 
-Im allerhöchsten Grade unheimlich erscheint vielen Menschen, was mit dem Tod, mit Leichen und mit der Wiederkehr der Toten, mit Geistern und Gespenstern, zusammenhängt. Wir haben ja gehört, daß manche moderne Sprachen unseren Ausdruck: ein unheimliches Haus gar nicht anders wiedergeben können als durch die Umschreibung: ein Haus, in dem es spukt. Wir hätten eigentlich unsere Untersuchung mit diesem, vielleicht stärksten Beispiel von Unheimlichkeit beginnen können, aber wir taten es nicht, weil hier das Unheimliche zu sehr mit dem Grauenhaften vermengt und zum Teil von ihm gedeckt ist. Aber auf kaum einem anderen Gebiete hat sich unser Denken und Fühlen seit den Urzeiten so wenig verändert, ist das Alte unter dünner Decke so gut erhalten geblieben, wie in unserer Beziehung zum Tode. Zwei Momente geben für diesen Stillstand gute Auskunft: Die Stärke unserer ursprünglichen Gefühlsreaktionen und die Unsicherheit unserer wissenschaftlichen Erkenntnis. Unsere Biologie hat es noch nicht entscheiden können, ob der Tod das notwendige Schicksal jedes Lebewesens oder nur ein regelmäßiger, vielleicht aber vermeidlicher Zufall innerhalb des Lebens ist. Der Satz: alle Menschen müssen sterben, paradiert zwar in den Lehrbüchern der Logik als Vorbild einer allgemeinen Behauptung, aber keinem Menschen leuchtet er ein, und unser Unbewußtes hat jetzt so wenig Raum wie vormals für die Vorstellung der eigenen Sterblichkeit. Die Religionen bestreiten noch immer der unableugbaren Tatsache des individuellen Todes ihre Bedeutung und setzen die Existenz über das Lebensende hinaus fort; die staatlichen Gewalten meinen die moralische Ordnung unter den Lebenden nicht aufrecht erhalten zu können, wenn man auf die Korrektur des Erdenlebens durch ein besseres Jenseits verzichten soll; auf den Anschlagsäulen unserer Großstädte werden Vorträge angekündigt, welche Belehrungen spenden wollen, wie man sich mit den Seelen der Verstorbenen in Verbindung setzen kann, und es ist unleugbar, daß mehrere der feinsten Köpfe und schärfsten Denker unter den Männern der Wissenschaft, zumal gegen das Ende ihrer eigenen Lebenszeit, geurteilt haben, daß es an Möglichkeiten für solchen Verkehr nicht fehle. Da fast alle von uns in diesem Punkt noch so denken wie die Wilden, ist es auch nicht zu verwundern, daß die primitive Angst vor dem Toten bei uns noch so mächtig ist und bereit liegt, sich zu äußern, sowie irgend etwas ihr entgegenkommt. Wahrscheinlich hat sie auch noch den alten Sinn, der Tote sei zum Feind des Überlebenden geworden und beabsichtige, ihn mit sich zu nehmen, als Genossen seiner neuen Existenz. Eher könnte man bei dieser Unveränderlichkeit der Einstellung zum Tode fragen, wo die Bedingung der Verdrängung bleibt, die erfordert wird, damit das Primitive als etwas Unheimliches wiederkehren könne. Aber die besteht doch auch; offiziell glauben die sogenannten Gebildeten nicht mehr an das Sichtbarwerden der Verstorbenen als Seelen, haben deren Erscheinung an entlegene und selten verwirklichte Bedingungen geknüpft, und die ursprünglich höchst zweideutige, ambivalente Gefühlseinstellung zum Toten ist für die höheren Schichten des Seelenlebens zur eindeutigen der Pietät abgeschwächt worden.[¹](#freud-12-07-0106)
+Im allerhöchsten Grade unheimlich erscheint vielen Menschen, was mit dem Tod, mit Leichen und mit der Wiederkehr der Toten, mit Geistern und Gespenstern, zusammenhängt. Wir haben ja gehört, daß manche moderne Sprachen unseren Ausdruck: ein unheimliches Haus gar nicht anders wiedergeben können als durch die Umschreibung: ein Haus, in dem es spukt. Wir hätten eigentlich unsere Untersuchung mit diesem, vielleicht stärksten Beispiel von Unheimlichkeit beginnen können, aber wir taten es nicht, weil hier das Unheimliche zu sehr mit dem Grauenhaften vermengt und zum Teil von ihm gedeckt ist. Aber auf kaum einem anderen Gebiete hat sich unser Denken und Fühlen seit den Urzeiten so wenig verändert, ist das Alte unter dünner Decke so gut erhalten geblieben, wie in unserer Beziehung zum Tode. Zwei Momente geben für diesen Stillstand gute Auskunft: Die Stärke unserer ursprünglichen Gefühlsreaktionen und die Unsicherheit unserer wissenschaftlichen Erkenntnis. Unsere Biologie hat es noch nicht entscheiden können, ob der Tod das notwendige Schicksal jedes Lebewesens oder nur ein regelmäßiger, vielleicht aber vermeidlicher Zufall innerhalb des Lebens ist. Der Satz: alle Menschen müssen sterben, paradiert zwar in den Lehrbüchern der Logik als Vorbild einer allgemeinen Behauptung, aber keinem Menschen leuchtet er ein, und unser Unbewußtes hat jetzt so wenig Raum wie vormals für die Vorstellung der eigenen Sterblichkeit. Die Religionen bestreiten noch immer der unableugbaren Tatsache des individuellen Todes ihre Bedeutung und setzen die Existenz über das Lebensende hinaus fort; die staatlichen Gewalten meinen die moralische Ordnung unter den Lebenden nicht aufrecht erhalten zu können, wenn man auf die Korrektur des Erdenlebens durch ein besseres Jenseits verzichten soll; auf den Anschlagsäulen unserer Großstädte werden Vorträge angekündigt, welche Belehrungen spenden wollen, wie man sich mit den Seelen der Verstorbenen in Verbindung setzen kann, und es ist unleugbar, daß mehrere der feinsten Köpfe und schärfsten Denker unter den Männern der Wissenschaft, zumal gegen das Ende ihrer eigenen Lebenszeit, geurteilt haben, daß es an Möglichkeiten für solchen Verkehr nicht fehle. Da fast alle von uns in diesem Punkt noch so denken wie die Wilden, ist es auch nicht zu verwundern, daß die primitive Angst vor dem Toten bei uns noch so mächtig ist und bereit liegt, sich zu äußern, sowie irgend etwas ihr entgegenkommt. Wahrscheinlich hat sie auch noch den alten Sinn, der Tote sei zum Feind des Überlebenden geworden und beabsichtige, ihn mit sich zu nehmen, als Genossen seiner neuen Existenz. Eher könnte man bei dieser Unveränderlichkeit der Einstellung zum Tode fragen, wo die Bedingung der Verdrängung bleibt, die erfordert wird, damit das Primitive als etwas Unheimliches wiederkehren könne. Aber die besteht doch auch; offiziell glauben die sogenannten Gebildeten nicht mehr an das Sichtbarwerden der Verstorbenen als Seelen, haben deren Erscheinung an entlegene und selten verwirklichte Bedingungen geknüpft, und die ursprünglich höchst zweideutige, ambivalente Gefühlseinstellung zum Toten ist für die höheren Schichten des Seelenlebens zur eindeutigen der Pietät abgeschwächt worden.[¹³](#freud-12-07-0106)
 
-<!-- id: freud-12-07-0105 -->
+<!-- id: freud-12-07-0106 -->
 
-<a id="freud-12-07-0105"></a>
+<a id="freud-12-07-0106"></a>
 
-<!-- gw-pages: 254 -->
+<!-- gw-pages: 256 -->
 <!-- gw-status: read -->
-<!-- gw-order: 77 -->
-<!-- gw-note-anchor: freud-12-07-0062 -->
+<!-- gw-order: 78 -->
+<!-- gw-note-anchor: freud-12-07-0065 -->
+<!-- gw-note-number: 13 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-07-0062) Vgl. hiezu den Abschnitt III „Animismus, Magie und Allmacht der Gedanken“ in des Verf. Buch „Totem und Tabu“, 1913. Dort auch die Bemerkung: „Es scheint, daß wir den Charakter des ‚Unheimlichen‘ solchen Eindrücken verleihen, welche die Allmacht der Gedanken und die animistische Denkweise überhaupt bestätigen wollen, während wir uns bereits im Urteil von ihr abgewendet haben.“
+> [13)](#freud-12-07-0065) Vgl.: Das Tabu und die Ambivalenz in „Totem und Tabu“.
 
 <!-- id: freud-12-07-0066 -->
 
@@ -885,7 +913,7 @@ Im allerhöchsten Grade unheimlich erscheint vielen Menschen, was mit dem Tod, m
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: read -->
-<!-- gw-order: 78 -->
+<!-- gw-order: 79 -->
 <!-- gw-type: body -->
 
 Es bedarf jetzt nur noch weniger Ergänzungen, denn mit dem Animismus, der Magie und Zauberei, der Allmacht der Gedanken, der Beziehung zum Tode, der unbeabsichtigten Wiederholung und dem Kastrationskomplex haben wir den Umfang der Momente, die das Ängstliche zum Unheimlichen machen, so ziemlich erschöpft.
@@ -896,22 +924,10 @@ Es bedarf jetzt nur noch weniger Ergänzungen, denn mit dem Animismus, der Magie
 
 <!-- gw-pages: 256,257 -->
 <!-- gw-status: read -->
-<!-- gw-order: 79 -->
+<!-- gw-order: 80 -->
 <!-- gw-type: body -->
 
 Wir heißen auch einen lebenden Menschen unheimlich, und zwar dann, wenn wir ihm böse Absichten zutrauen. Aber das reicht nicht hin, wir müssen noch hinzutun, daß diese seine Absichten, uns zu schaden, sich mit Hilfe besonderer Kräfte verwirklichen werden. Der „Gettatore“ ist ein gutes Beispiel hiefür, diese unheimliche Gestalt des romanischen Aberglaubens, die Albrecht Schäffer in dem Buche „Josef Montfort“ mit poetischer Intuition und tiefem psychoanalytischen Verständnis zu einer sympathischen Figur umgeschaffen hat. Aber mit diesen geheimen Kräften stehen wir bereits wieder auf dem Boden des Animismus. Die Ahnung solcher Geheimkräfte ist es, die dem frommen Gretchen den Mephisto so unheimlich werden läßt:
-
-<!-- id: freud-12-07-0106 -->
-
-<a id="freud-12-07-0106"></a>
-
-<!-- gw-pages: 256 -->
-<!-- gw-status: read -->
-<!-- gw-order: 80 -->
-<!-- gw-note-anchor: freud-12-07-0065 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-07-0065) Vgl.: Das Tabu und die Ambivalenz in „Totem und Tabu“.
 
 <!-- id: freud-12-07-0068 -->
 
@@ -1065,7 +1081,7 @@ Das Unheimliche des Erlebens hat weit einfachere Bedingungen, umfaßt aber wenig
 <!-- gw-order: 94 -->
 <!-- gw-type: body -->
 
-Greifen wir das Unheimliche der Allmacht der Gedanken, der prompten Wunscherfüllung, der geheimen schädigenden Kräfte, der Wiederkehr der Toten heraus. Die Bedingung, unter der hier das Gefühl des Unheimlichen entsteht, ist nicht zu verkennen. Wir — oder unsere primitiven Urahnen — haben dereinst diese Möglichkeiten für Wirklichkeit gehalten, waren von der Realität dieser Vorgänge überzeugt. Heute glauben wir nicht mehr daran, wir haben diese Denkweisen überwunden, aber wir fühlen uns dieser neuen Überzeugungen nicht ganz sicher, die alten leben noch in uns fort und lauern auf Bestätigung. Sowie sich nun etwas in unserem Leben ereignet, was diesen alten abgelegten Überzeugungen eine Bestätigung zuzuführen scheint, haben wir das Gefühl des Unheimlichen, zu dem man das Urteil ergänzen kann: Also ist es doch wahr, daß man einen anderen durch den bloßen Wunsch töten kann, daß die Toten weiterleben und an der Stätte ihrer früheren Tätigkeit sichtbar werden u. dgl.! Wer im Gegenteil diese animistischen Überzeugungen bei sich gründlich und endgültig erledigt hat, für den entfällt das Unheimliche dieser Art. Das merkwürdigste Zusammentreffen von Wunsch und Erfüllung, die rätselhafteste Wiederholung ähnlicher Erlebnisse an demselben Ort oder zum gleichen Datum, die täuschendsten Gesichtswahrnehmungen und verdächtigsten Geräusche werden ihn nicht irre machen, keine Angst in ihm erwecken, die man als Angst vor dem „Unheimlichen“ bezeichnen kann. Es handelt sich hier also rein um eine Angelegenheit der Realitätsprüfung, um eine Frage der materiellen Realität.[¹](#freud-12-07-0107)
+Greifen wir das Unheimliche der Allmacht der Gedanken, der prompten Wunscherfüllung, der geheimen schädigenden Kräfte, der Wiederkehr der Toten heraus. Die Bedingung, unter der hier das Gefühl des Unheimlichen entsteht, ist nicht zu verkennen. Wir — oder unsere primitiven Urahnen — haben dereinst diese Möglichkeiten für Wirklichkeit gehalten, waren von der Realität dieser Vorgänge überzeugt. Heute glauben wir nicht mehr daran, wir haben diese Denkweisen überwunden, aber wir fühlen uns dieser neuen Überzeugungen nicht ganz sicher, die alten leben noch in uns fort und lauern auf Bestätigung. Sowie sich nun etwas in unserem Leben ereignet, was diesen alten abgelegten Überzeugungen eine Bestätigung zuzuführen scheint, haben wir das Gefühl des Unheimlichen, zu dem man das Urteil ergänzen kann: Also ist es doch wahr, daß man einen anderen durch den bloßen Wunsch töten kann, daß die Toten weiterleben und an der Stätte ihrer früheren Tätigkeit sichtbar werden u. dgl.! Wer im Gegenteil diese animistischen Überzeugungen bei sich gründlich und endgültig erledigt hat, für den entfällt das Unheimliche dieser Art. Das merkwürdigste Zusammentreffen von Wunsch und Erfüllung, die rätselhafteste Wiederholung ähnlicher Erlebnisse an demselben Ort oder zum gleichen Datum, die täuschendsten Gesichtswahrnehmungen und verdächtigsten Geräusche werden ihn nicht irre machen, keine Angst in ihm erwecken, die man als Angst vor dem „Unheimlichen“ bezeichnen kann. Es handelt sich hier also rein um eine Angelegenheit der Realitätsprüfung, um eine Frage der materiellen Realität.[¹⁴](#freud-12-07-0107)
 
 <!-- id: freud-12-07-0107 -->
 
@@ -1075,9 +1091,11 @@ Greifen wir das Unheimliche der Allmacht der Gedanken, der prompten Wunscherfül
 <!-- gw-status: read -->
 <!-- gw-order: 95 -->
 <!-- gw-note-anchor: freud-12-07-0081 -->
+<!-- gw-note-number: 14 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-07-0081) Da auch das Unheimliche des Doppelgängers von dieser Gattung ist, wird es interessant, die Wirkung zu erfahren, wenn uns einmal das Bild der eigenen Persönlichkeit ungerufen und unvermutet entgegentritt. E. Mach berichtet zwei solcher Beobachtungen in der „Analyse der Empfindungen“, 1900, Seite 3. Er erschrak das eine Mal nicht wenig, als er erkannte, daß das gesehene Gesicht das eigene sei, das andere Mal fällte er ein sehr ungünstiges Urteil über den anscheinend Fremden, der in seinen Omnibus einstieg, „Was steigt doch da für ein herabgekommener Schulmeister ein.“ — Ich kann ein ähnliches Abenteuer erzählen: Ich saß allein im Abteil des Schlafwagens, als bei einem heftigeren Ruck der Fahrtbewegung die zur anstoßenden Toilette führende Tür aufging und ein älterer Herr im Schlafrock, die Reisemütze auf dem Kopfe, bei mir eintrat. Ich nahm an, daß er sich beim Verlassen des zwischen zwei Abteilen befindlichen Kabinetts in der Richtung geirrt hatte und fälschlich in mein Abteil gekommen war, sprang auf, um ihn aufzuklären, erkannte aber bald verdutzt, daß der Eindringling mein eigenes, vom Spiegel in der Verbindungstür entworfenes Bild war. Ich weiß noch, daß mir die Erscheinung gründlich mißfallen hatte. Anstatt also über den Doppelgänger zu erschrecken, hatten beide — Mach wie ich — ihn einfach nicht agnosziert. Ob aber das Mißfallen dabei nicht doch ein Rest jener archaischen Reaktion war, die den Doppelgänger als unheimlich empfindet?
+> [14)](#freud-12-07-0081) Da auch das Unheimliche des Doppelgängers von dieser Gattung ist, wird es interessant, die Wirkung zu erfahren, wenn uns einmal das Bild der eigenen Persönlichkeit ungerufen und unvermutet entgegentritt. E. Mach berichtet zwei solcher Beobachtungen in der „Analyse der Empfindungen“, 1900, Seite 3. Er erschrak das eine Mal nicht wenig, als er erkannte, daß das gesehene Gesicht das eigene sei, das andere Mal fällte er ein sehr ungünstiges Urteil über den anscheinend Fremden, der in seinen Omnibus einstieg, „Was steigt doch da für ein herabgekommener Schulmeister ein.“ — Ich kann ein ähnliches Abenteuer erzählen: Ich saß allein im Abteil des Schlafwagens, als bei einem heftigeren Ruck der Fahrtbewegung die zur anstoßenden Toilette führende Tür aufging und ein älterer Herr im Schlafrock, die Reisemütze auf dem Kopfe, bei mir eintrat. Ich nahm an, daß er sich beim Verlassen des zwischen zwei Abteilen befindlichen Kabinetts in der Richtung geirrt hatte und fälschlich in mein Abteil gekommen war, sprang auf, um ihn aufzuklären, erkannte aber bald verdutzt, daß der Eindringling mein eigenes, vom Spiegel in der Verbindungstür entworfenes Bild war. Ich weiß noch, daß mir die Erscheinung gründlich mißfallen hatte. Anstatt also über den Doppelgänger zu erschrecken, hatten beide — Mach wie ich — ihn einfach nicht agnosziert. Ob aber das Mißfallen dabei nicht doch ein Rest jener archaischen Reaktion war, die den Doppelgänger als unheimlich empfindet?
 
 <!-- id: freud-12-07-0082 -->
 

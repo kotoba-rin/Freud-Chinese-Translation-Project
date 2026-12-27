@@ -17,13 +17,27 @@ GW I, 37–55 · [Imago](https://archive.org/details/freud-1952-gw-1/page/n50/mo
 
 > **项目编者注 · 法文原作**　弗洛伊德用法文撰写此文，1893 年 7 月初刊于 *Archives de neurologie* 第 26 卷第 77 期，第 29–43 页。GW I 第 39 页原注说明，编者在保留原意的前提下，校正了本卷三篇法文论文中的排印和法语错误。参见[弗洛伊德的文集自序](16-Vorwort-zur-ersten-Auflage-der-Sammlung-kleiner-Schriften-zur-Neurosenlehre-1906.md#freud-01-16-0001)和[《修订标准版》卷 I 编者说明](https://stage.pep-web.org/content/RSE.001.0185A)。
 
+<!-- id: freud-01-03-0004 -->
+
+<a id="freud-01-03-0004"></a>
+
+<!-- gw-pages: 39 -->
+<!-- gw-status: read -->
+<!-- gw-order: 1 -->
+<!-- gw-note-anchor: freud-01-03-title -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-01-03-title) Les trois articles en français ont été revus et corrigés sur le texte original quant aux fautes de typographie et de français, tout en respectant strictement le sens.
+
 <!-- id: freud-01-03-0001 -->
 
 <a id="freud-01-03-0001"></a>
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: read -->
-<!-- gw-order: 1 -->
+<!-- gw-order: 2 -->
 <!-- gw-type: body -->
 
 M. Charcot, dont j’ai été l’élève en 1885 et 1886, a bien voulu, à cette époque, me confier le soin de faire une étude comparative des paralysies motrices organiques et hystériques, basée sur les observations de la Salpêtrière, qui pourrait servir à saisir quelques caractères généraux de la névrose et conduire à une conception sur la nature de cette dernière. Des causes accidentelles et personnelles m’ont empêché pendant longtemps d’obéir à son inspiration; aussi je ne veux apporter maintenant que quelques résultats de mes recherches, laissant de côté les détails nécessaires pour une démonstration complète de mes opinions.
@@ -34,7 +48,7 @@ M. Charcot, dont j’ai été l’élève en 1885 et 1886, a bien voulu, à cett
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: read -->
-<!-- gw-order: 2 -->
+<!-- gw-order: 3 -->
 <!-- gw-type: heading -->
 
 ## I
@@ -45,22 +59,10 @@ M. Charcot, dont j’ai été l’élève en 1885 et 1886, a bien voulu, à cett
 
 <!-- gw-pages: 39,40 -->
 <!-- gw-status: read -->
-<!-- gw-order: 3 -->
+<!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
 Il faudra commencer par quelques remarques sur les paralysies motrices organiques, d’ailleurs généralement admises. La clinique nerveuse reconnaît deux sortes de paralysies motrices, la paralysie périphéro-spinale (ou bulbaire) et la paralysie cérébrale. Cette distinction est parfaitement en accord avec les données de l’anatomie du système nerveux qui nous montrent qu’il n’y a que deux segments sur le parcours des fibres motrices conductrices, le premier qui va de la périphérie jusqu’aux cellules des cornes antérieures dans la moelle, et le second qui va de là jusqu’à l’écorce cérébrale. La nouvelle histologie du système nerveux, fondée sur les travaux de Golgi, Ramón y Cajal, Kölliker etc., traduit ce fait par les mots: „le trajet des fibres de conduction motrices est constitué par deux neurones (unités nerveuses cellulo-fibrillaires), qui se rencontrent pour entrer en relation au niveau des cellules dites motrices des cornes antérieures.“ La différence essentielle de ces deux sortes de paralysies, en clinique, est la suivante: La paralysie périphéro-spinale est une paralysie détaillée, la paralysie cérébrale est une paralysie en masse. Le type de la première est la paralysie faciale dans la maladie de Bell, la paralysie dans la poliomyélite aiguë de l’enfance, etc. Or, dans ces affections, chaque muscle, on pourrait dire chaque fibre musculaire, peut être paralysée individuellement et isolément. Cela ne dépend que du siège et de l’étendue de la lésion nerveuse, et il n’y a pas de règle fixe pour que l’un des éléments périphériques échappe à la paralysie, tandis que l’autre en souffre d’une manière constante.
-
-<!-- id: freud-01-03-0004 -->
-
-<a id="freud-01-03-0004"></a>
-
-<!-- gw-pages: 39 -->
-<!-- gw-status: read -->
-<!-- gw-order: 4 -->
-<!-- gw-note-anchor: freud-01-03-title -->
-<!-- gw-type: note -->
-
-> [1)](#freud-01-03-title) Les trois articles en français ont été revus et corrigés sur le texte original quant aux fautes de typographie et de français, tout en respectant strictement le sens.
 
 <!-- id: freud-01-03-0005 -->
 
@@ -170,7 +172,21 @@ Si la paralysie hystérique se rattache ainsi à la paralysie cérébrale et par
 <!-- gw-order: 14 -->
 <!-- gw-type: body -->
 
-Sous ce rapport important, la paralysie hystérique est pour ainsi dire intermédiaire entre la paralysie de projection et la paralysie de représentation organique. Si elle ne possède pas tous les caractères de dissociation et d’isolement propres à la première, elle n’est pas, tant s’en faut, sujette aux strictes lois qui régissent la dernière, la paralysie cérébrale. Ces restrictions faites, on peut soutenir que la paralysie hystérique est aussi une paralysie de représentation, mais d’une représentation spéciale dont la caractéristique reste à trouver.[¹](#freud-01-03-0017)
+Sous ce rapport important, la paralysie hystérique est pour ainsi dire intermédiaire entre la paralysie de projection et la paralysie de représentation organique. Si elle ne possède pas tous les caractères de dissociation et d’isolement propres à la première, elle n’est pas, tant s’en faut, sujette aux strictes lois qui régissent la dernière, la paralysie cérébrale. Ces restrictions faites, on peut soutenir que la paralysie hystérique est aussi une paralysie de représentation, mais d’une représentation spéciale dont la caractéristique reste à trouver.[²](#freud-01-03-0017)
+
+<!-- id: freud-01-03-0017 -->
+
+<a id="freud-01-03-0017"></a>
+
+<!-- gw-pages: 43 -->
+<!-- gw-status: read -->
+<!-- gw-order: 15 -->
+<!-- gw-note-anchor: freud-01-03-0014 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-01-03-0014) Chemin faisant, je ferai remarquer que ce caractère important de la paralysie hystérique de la jambe que M. Charcot a relevé d’après Todd, à savoir que l’hystérique traîne la jambe comme une masse morte au lieu d’exécuter la circumduction avec la hanche que fait l’hémiplégique ordinaire, s’explique facilement par la propriété de la névrose que j’ai mentionnée. Pour l’hémiplégie organique, le partie centrale de l’extrémité est toujours un peu indemne, le malade peut remuer la hanche et il en fait usage pour ce mouvement de circumduction, qui fait avancer la jambe. Dans l’hystérie, la partie centrale (la hanche) ne jouit pas de ce privilège, la paralysie y est aussi complète que dans la partie périphérique et, en conséquence, la jambe doit être traînée en masse.
 
 <!-- id: freud-01-03-0015 -->
 
@@ -178,7 +194,7 @@ Sous ce rapport important, la paralysie hystérique est pour ainsi dire intermé
 
 <!-- gw-pages: 43 -->
 <!-- gw-status: read -->
-<!-- gw-order: 15 -->
+<!-- gw-order: 16 -->
 <!-- gw-type: heading -->
 
 ## II
@@ -189,22 +205,10 @@ Sous ce rapport important, la paralysie hystérique est pour ainsi dire intermé
 
 <!-- gw-pages: 43,44 -->
 <!-- gw-status: read -->
-<!-- gw-order: 16 -->
+<!-- gw-order: 17 -->
 <!-- gw-type: body -->
 
 Pour avancer dans cette direction je me propose d’étudier les autres traits distinctifs entre la paralysie hystérique et la paralysie corticale, type le plus parfait de la paralysie cérébrale organique. Le premier de ces caractères distinctifs, nous l’avons déjà mentionné, c’est que la paralysie hystérique peut être beaucoup plus dissociée, systématisée que la paralysie cérébrale. Les symptômes de la paralysie organique se retrouvent comme morcelés dans l’hystérie. De l’hémiplégie commune organique (paralysie des membres supérieur et inférieur et du facial inférieur) l’hystérie ne reproduit que la paralysie des membres et dissocie même assez souvent, et avec la plus grande facilité, la paralysie du bras de celle de la jambe sous forme de monoplégies. Du syndrome de l’aphasie organique, elle reproduit l’aphasie motrice à l’état d’isolement, et ce qui est chose inouïe dans l’aphasie organique, elle peut créer une aphasie totale (motrice et sensitive) pour telle langue, sans attaquer le moins du monde la faculté de comprendre et d’articuler telle autre, comme je l’ai observé dans quelques cas inédits. Ce même pouvoir de dissociation se manifeste dans les paralysies isolées d’un segment de membre avec intégrité complète des autres parties du même membre, ou encore dans l’abolition complète d’une fonction (abasie, astasie) avec intégrité d’une autre fonction exécutée par les mêmes organes. Cette dissociation est d’autant plus frappante, quand la fonction respectée est la plus complexe. Dans la symptomatologie organique, quand il y a affaiblissement inégal de plusieurs fonctions, c’est toujours la fonction la plus complexe, celle d’une acquisition postérieure, qui est la plus atteinte en conséquence de la paralysie.
-
-<!-- id: freud-01-03-0017 -->
-
-<a id="freud-01-03-0017"></a>
-
-<!-- gw-pages: 43 -->
-<!-- gw-status: read -->
-<!-- gw-order: 17 -->
-<!-- gw-note-anchor: freud-01-03-0014 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-01-03-0014) Chemin faisant, je ferai remarquer que ce caractère important de la paralysie hystérique de la jambe que M. Charcot a relevé d’après Todd, à savoir que l’hystérique traîne la jambe comme une masse morte au lieu d’exécuter la circumduction avec la hanche que fait l’hémiplégique ordinaire, s’explique facilement par la propriété de la névrose que j’ai mentionnée. Pour l’hémiplégie organique, le partie centrale de l’extrémité est toujours un peu indemne, le malade peut remuer la hanche et il en fait usage pour ce mouvement de circumduction, qui fait avancer la jambe. Dans l’hystérie, la partie centrale (la hanche) ne jouit pas de ce privilège, la paralysie y est aussi complète que dans la partie périphérique et, en conséquence, la jambe doit être traînée en masse.
 
 <!-- id: freud-01-03-0018 -->
 

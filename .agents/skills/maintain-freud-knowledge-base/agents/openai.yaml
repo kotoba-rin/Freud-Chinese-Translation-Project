@@ -1,0 +1,4 @@
+interface:
+  display_name: "弗洛伊德知识库检索与维护"
+  short_description: "按术语和段号检索弗洛伊德原文与知识卡，核实出处、维护互链和索引"
+  default_prompt: "用 $maintain-freud-knowledge-base 查找相关知识卡与原文，列出篇名、GW 卷页和段号，只在我要求入库时补卡并核对索引。"

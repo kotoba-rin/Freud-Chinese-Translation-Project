@@ -1,7 +1,6 @@
 # Ergebnisse, Ideen, Probleme
 
 <a id="freud-17-11-title"></a>
-[↪](#freud-17-11-0002)
 
 Sigmund Freud
 
@@ -15,31 +14,28 @@ Sigmund Freud
 
 GW XVII, 149–152 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n168/mode/1up)
 
-<!-- id: freud-17-11-0001 -->
-
-<a id="freud-17-11-0001"></a>
-
-<!-- gw-pages: 149 -->
-<!-- gw-status: read -->
-<!-- gw-order: 1 -->
-<!-- gw-type: heading -->
-
-## (LONDON, JUNI 1938)
-
 <!-- id: freud-17-11-0002 -->
 
 <a id="freud-17-11-0002"></a>
 
 <!-- gw-pages: 150 -->
 <!-- gw-status: read -->
-<!-- gw-order: 2 -->
+<!-- gw-order: 1 -->
 <!-- gw-note-anchor: freud-17-11-title -->
 <!-- gw-type: note -->
 
 > Unter diesem Titel finden sich einige chronologisch geordnete Aufzeichnungen, aus denen die Herausgeber die folgenden ausgewählt haben.
 
-<!-- gw-navigation -->
-[↩](#freud-17-11-title)
+<!-- id: freud-17-11-0001 -->
+
+<a id="freud-17-11-0001"></a>
+
+<!-- gw-pages: 149 -->
+<!-- gw-status: read -->
+<!-- gw-order: 2 -->
+<!-- gw-type: heading -->
+
+## (LONDON, JUNI 1938)
 
 <!-- id: freud-17-11-0003 -->
 

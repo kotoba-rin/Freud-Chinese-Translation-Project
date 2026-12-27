@@ -56,28 +56,30 @@ Wenn man eine Hysterika, deren Leiden sich in Anfällen äußert, der Psychoanal
 
 2.) Der Anfall wird dadurch undurchsichtig, daß die Kranke die Tätigkeiten beider in der Phantasie auftretenden Personen auszuführen unternimmt, also durch mehrfache Identifizierung. Vergleiche etwa das Beispiel, welches ich in dem Aufsatze „Hysterische Phantasien und ihre Beziehung zur Bisexualität“ in Hirschfelds Zeitschrift für Sexualwissenschaft, Bd. I, Nr. 1,[¹](#freud-07-11-0017) erwähnt habe, indem die Kranke mit der einen Hand (als Mann) das Kleid herunterreißt, während sie es mit der anderen (als Weib) an den Leib preßt.
 
-<!-- id: freud-07-11-0005 -->
-
-<a id="freud-07-11-0005"></a>
-
-<!-- gw-pages: 236,237 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 5 -->
-<!-- gw-type: body -->
-
-3.) Ganz außerordentlich entstellend wirkt die antagonistische Verkehrung der Innervationen, welche der in der Traumarbeit üblichen Verwandlung eines Elementes in sein Gegenteil analog ist, z. B. wenn im Anfall eine Umarmung dadurch dargestellt wird, daß die Arme krampfhaft nach rückwärts gezogen werden, bis sich die Hände über der Wirbelsäule begegnen. — Möglicherweise ist der bekannte Arc de cercle der großen hysterischen Attacke nichts anderes als eine solche energische Verleugnung einer für den sexuellen Verkehr geeigneten Körperstellung durch antagonistische Innervation.
-
 <!-- id: freud-07-11-0017 -->
 
 <a id="freud-07-11-0017"></a>
 
 <!-- gw-pages: 236 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-07-11-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-07-11-0004) S, 191 ff. dieses Bandes.
+
+<!-- id: freud-07-11-0005 -->
+
+<a id="freud-07-11-0005"></a>
+
+<!-- gw-pages: 236,237 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 6 -->
+<!-- gw-type: body -->
+
+3.) Ganz außerordentlich entstellend wirkt die antagonistische Verkehrung der Innervationen, welche der in der Traumarbeit üblichen Verwandlung eines Elementes in sein Gegenteil analog ist, z. B. wenn im Anfall eine Umarmung dadurch dargestellt wird, daß die Arme krampfhaft nach rückwärts gezogen werden, bis sich die Hände über der Wirbelsäule begegnen. — Möglicherweise ist der bekannte Arc de cercle der großen hysterischen Attacke nichts anderes als eine solche energische Verleugnung einer für den sexuellen Verkehr geeigneten Körperstellung durch antagonistische Innervation.
 
 <!-- id: freud-07-11-0006 -->
 

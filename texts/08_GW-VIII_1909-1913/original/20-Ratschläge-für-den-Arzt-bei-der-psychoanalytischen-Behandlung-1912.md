@@ -78,28 +78,30 @@ Was man auf diese Weise bei sich erreicht, genügt allen Anforderungen während 
 
 Irrtümer in diesem Erinnern ereignen sich nur zu Zeiten und an Stellen, wo man durch die Eigenbeziehung gestört wird (siehe unten), hinter dem Ideale des Analytikers also in arger Weise zurückbleibt. Verwechslungen mit dem Materiale anderer Patienten kommen recht selten zustande. In einem Streite mit dem Analysierten, ob und wie er etwas einzelnes gesagt habe, bleibt der Arzt zumeist im Rechte.[¹](#freud-08-20-0022)
 
-<!-- id: freud-08-20-0007 -->
-
-<a id="freud-08-20-0007"></a>
-
-<!-- gw-pages: 378,379 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 7 -->
-<!-- gw-type: body -->
-
-b) Ich kann es nicht empfehlen, während der Sitzungen mit dem Analysierten Notizen in größerem Umfange zu machen, Protokolle anzulegen u. dgl. Abgesehen von dem ungünstigen Eindruck, den dies bei manchen Patienten hervorruft, gelten dagegen die nämlichen Gesichtspunkte, die wir beim Merken gewürdigt haben. Man trifft notgedrungen eine schädliche Auswahl aus dem Stoffe, während man nachschreibt oder stenographiert, und man bindet ein Stück seiner eigenen Geistestätigkeit, das in der Deutung des Angehörten eine bessere Verwendung finden soll. Man kann ohne Vorwurf Ausnahmen von dieser Regel zulassen für Daten, Traumtexte oder einzelne bemerkenswerte Ergebnisse, die sich leicht aus dem Zusammenhange lösen lassen und für eine selbständige Verwendung als Beispiele geeignet sind. Aber ich pflege auch dies nicht zu tun. Beispiele schreibe ich am Abend nach Abschluß der Arbeit aus dem Gedächtnis nieder; Traumtexte, an denen mir gelegen ist, lasse ich von den Patienten nach der Erzählung des Traumes fixieren.
-
 <!-- id: freud-08-20-0022 -->
 
 <a id="freud-08-20-0022"></a>
 
 <!-- gw-pages: 378 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 8 -->
+<!-- gw-order: 7 -->
 <!-- gw-note-anchor: freud-08-20-0006 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-08-20-0006) Der Analysierte behauptet oft, eine gewisse Mitteilung bereits früher gemacht zu haben, während man ihm mit ruhiger Überlegenheit versichern kann, sie erfolge jetzt zum erstenmal. Es stellt sich dann heraus, daß der Analysierte früher einmal die Intention zu dieser Mitteilung gehabt hat, an ihrer Ausführung aber durch einen noch bestehenden Widerstand gehindert wurde. Die Erinnerung an diese Intention ist für ihn ununterscheidbar von der Erinnerung an deren Ausführung.
+
+<!-- id: freud-08-20-0007 -->
+
+<a id="freud-08-20-0007"></a>
+
+<!-- gw-pages: 378,379 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 8 -->
+<!-- gw-type: body -->
+
+b) Ich kann es nicht empfehlen, während der Sitzungen mit dem Analysierten Notizen in größerem Umfange zu machen, Protokolle anzulegen u. dgl. Abgesehen von dem ungünstigen Eindruck, den dies bei manchen Patienten hervorruft, gelten dagegen die nämlichen Gesichtspunkte, die wir beim Merken gewürdigt haben. Man trifft notgedrungen eine schädliche Auswahl aus dem Stoffe, während man nachschreibt oder stenographiert, und man bindet ein Stück seiner eigenen Geistestätigkeit, das in der Deutung des Angehörten eine bessere Verwendung finden soll. Man kann ohne Vorwurf Ausnahmen von dieser Regel zulassen für Daten, Traumtexte oder einzelne bemerkenswerte Ergebnisse, die sich leicht aus dem Zusammenhange lösen lassen und für eine selbständige Verwendung als Beispiele geeignet sind. Aber ich pflege auch dies nicht zu tun. Beispiele schreibe ich am Abend nach Abschluß der Arbeit aus dem Gedächtnis nieder; Traumtexte, an denen mir gelegen ist, lasse ich von den Patienten nach der Erzählung des Traumes fixieren.
 
 <!-- id: freud-08-20-0008 -->
 

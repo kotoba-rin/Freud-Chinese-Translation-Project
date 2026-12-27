@@ -53,6 +53,8 @@ Einen anderen Weg, um den Ablauf einer analytischen Kur zu beschleunigen, hatte 
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-16-06-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-16-06-0003) Siehe die mit Einwilligung des Patienten veröffentlichte Schrift „Aus der Geschichte einer infantilen Neurose“, 1918. Die spätere Erkrankung des jungen Mannes wird dort nicht ausführlich dargestellt, sondern nur gestreift, wo es der Zusammenhang mit der Kindheitsneurose unbedingt erfordert.
@@ -242,7 +244,7 @@ Von den drei Momenten, die wir als maßgebend für die Chancen der analytischen 
 <!-- gw-order: 21 -->
 <!-- gw-type: body -->
 
-Wenn wir jetzt zu unserer ersten Frage zurückkehren, so finden wir, daß unser neuer Gesichtspunkt uns eine bestimmte Entscheidung aufdrängt. Die Frage hat gelautet, ob es möglich ist, einen Triebkonflikt dauernd und endgültig zu erledigen, d. h.: den Triebanspruch in solcher Weise zu „bändigen“. In dieser Fragestellung wird die Triebstärke überhaupt nicht erwähnt, aber gerade von ihr hängt der Ausgang ab. Gehen wir davon aus, daß die Analyse beim Neurotiker nichts anderes leistet, als was der Gesunde ohne diese Hilfe zustande bringt. Beim Gesunden aber, lehrt die tägliche Erfahrung, gilt jede Entscheidung eines Triebkonflikts nur für eine bestimmte Triebstärke, richtiger gesagt, nur innerhalb einer bestimmten Relation zwischen Stärke des Triebs und Stärke des Ichs.[¹](#freud-16-06-0074) Läßt die Stärke des Ichs nach, durch Krankheit, Erschöpfung u. dgl., so können alle bis dahin glücklich gebändigten Triebe ihre Ansprüche wieder anmelden und auf abnormen Wegen ihre Ersatzbefriedigungen anstreben.[¹](#freud-16-06-0075) Den unwiderleglichen Beweis für diese Behauptung gibt schon der nächtliche Traum, der auf die Schlafeinstellung des Ichs mit dem Erwachen der Triebansprüche reagiert.
+Wenn wir jetzt zu unserer ersten Frage zurückkehren, so finden wir, daß unser neuer Gesichtspunkt uns eine bestimmte Entscheidung aufdrängt. Die Frage hat gelautet, ob es möglich ist, einen Triebkonflikt dauernd und endgültig zu erledigen, d. h.: den Triebanspruch in solcher Weise zu „bändigen“. In dieser Fragestellung wird die Triebstärke überhaupt nicht erwähnt, aber gerade von ihr hängt der Ausgang ab. Gehen wir davon aus, daß die Analyse beim Neurotiker nichts anderes leistet, als was der Gesunde ohne diese Hilfe zustande bringt. Beim Gesunden aber, lehrt die tägliche Erfahrung, gilt jede Entscheidung eines Triebkonflikts nur für eine bestimmte Triebstärke, richtiger gesagt, nur innerhalb einer bestimmten Relation zwischen Stärke des Triebs und Stärke des Ichs.[²](#freud-16-06-0074) Läßt die Stärke des Ichs nach, durch Krankheit, Erschöpfung u. dgl., so können alle bis dahin glücklich gebändigten Triebe ihre Ansprüche wieder anmelden und auf abnormen Wegen ihre Ersatzbefriedigungen anstreben.[³](#freud-16-06-0075) Den unwiderleglichen Beweis für diese Behauptung gibt schon der nächtliche Traum, der auf die Schlafeinstellung des Ichs mit dem Erwachen der Triebansprüche reagiert.
 
 <!-- id: freud-16-06-0074 -->
 
@@ -252,9 +254,25 @@ Wenn wir jetzt zu unserer ersten Frage zurückkehren, so finden wir, daß unser 
 <!-- gw-status: collated -->
 <!-- gw-order: 22 -->
 <!-- gw-note-anchor: freud-16-06-0020 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-06-0020) In gewissenhafter Korrektur: für eine gewisse Breite dieser Relation.
+> [2)](#freud-16-06-0020) In gewissenhafter Korrektur: für eine gewisse Breite dieser Relation.
+
+<!-- id: freud-16-06-0075 -->
+
+<a id="freud-16-06-0075"></a>
+
+<!-- gw-pages: 70 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 23 -->
+<!-- gw-note-anchor: freud-16-06-0020 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-16-06-0020) Dies zur Rechtfertigung des ätiologischen Anspruchs so unspezifischer Momente wie Überarbeitung, Schockwirkung usw., die immer der allgemeinen Anerkennung sicher waren und grade von der Psychoanalyse in den Hintergrund gedrängt werden mußten. Gesundheit läßt sich eben nicht anders denn metapsychologisch beschreiben, bezogen auf Kräfteverhältnisse zwischen den von uns erkannten, wenn man will, erschlossenen, vermuteten, Instanzen des seelischen Apparats.
 
 <!-- id: freud-16-06-0021 -->
 
@@ -262,7 +280,7 @@ Wenn wir jetzt zu unserer ersten Frage zurückkehren, so finden wir, daß unser 
 
 <!-- gw-pages: 70 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 23 -->
+<!-- gw-order: 24 -->
 <!-- gw-type: body -->
 
 Ebenso unzweifelhaft ist das Material von der anderen Seite. Zweimal im Laufe der individuellen Entwicklung treten erhebliche Verstärkungen gewisser Triebe auf, zur Pubertät und um die Menopause bei Frauen. Wir sind nicht im geringsten überrascht, wenn Personen, die vorher nicht neurotisch waren, es um diese Zeiten werden. Die Bändigung der Triebe, die ihnen bei geringerer Stärke derselben gelungen war, mißlingt nun bei deren Verstärkung. Die Verdrängungen benehmen sich wie Dämme gegen den Andrang der Gewässer. Dasselbe, was diese beiden physiologischen Triebverstärkungen leisten, kann in irregulärer Weise zu jeder anderen Lebenszeit durch akzidentelle Einflüsse herbeigeführt werden. Es kommt zu Triebverstärkungen durch neue Traumen, aufgezwungene Versagungen, kollaterale Beeinflussungen der Triebe untereinander. Der Erfolg ist alle Male der gleiche und erhärtet die unwiderstehliche Macht des quantitativen Moments in der Krankheitsverursachung.
@@ -273,22 +291,10 @@ Ebenso unzweifelhaft ist das Material von der anderen Seite. Zweimal im Laufe de
 
 <!-- gw-pages: 70,71 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 24 -->
+<!-- gw-order: 25 -->
 <!-- gw-type: body -->
 
 Ich bekomme hier den Eindruck, als müßte ich mich all dieser schwerfälligen Erörterungen schämen, da doch das, was sie sagen, längst bekannt und selbstverständlich ist. Wirklich, wir haben uns immer so benommen, als wüßten wir es; nur, daß wir in unseren theoretischen Vorstellungen zumeist versäumt haben, dem ökonomischen Gesichtspunkt in demselben Maß Rechnung zu tragen wie dem dynamischen und dem topischen. Meine Entschuldigung ist also, daß ich an dieses Versäumnis mahne.
-
-<!-- id: freud-16-06-0075 -->
-
-<a id="freud-16-06-0075"></a>
-
-<!-- gw-pages: 70 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 25 -->
-<!-- gw-note-anchor: freud-16-06-0020 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-16-06-0020) Dies zur Rechtfertigung des ätiologischen Anspruchs so unspezifischer Momente wie Überarbeitung, Schockwirkung usw., die immer der allgemeinen Anerkennung sicher waren und grade von der Psychoanalyse in den Hintergrund gedrängt werden mußten. Gesundheit läßt sich eben nicht anders denn metapsychologisch beschreiben, bezogen auf Kräfteverhältnisse zwischen den von uns erkannten, wenn man will, erschlossenen, vermuteten, Instanzen des seelischen Apparats.
 
 <!-- id: freud-16-06-0023 -->
 
@@ -464,18 +470,7 @@ Wir sind von der Frage ausgegangen, wie man die beschwerlich lange Dauer einer a
 <!-- gw-order: 41 -->
 <!-- gw-type: body -->
 
-Fragen wir, woher die so mannigfaltigen Arten und Grade der Ichveränderung rühren mögen, so ist die nächste unvermeidliche Alternative, sie sind entweder ursprünglich oder erworben. Der zweite Fall wird leichter zu behandeln sein. Wenn erworben, dann gewiß im Laufe der Entwicklung von den ersten Lebenszeiten an. Von allem Anfang an muß ja das Ich seine Aufgabe zu erfüllen suchen, zwischen seinem Es und der Außenwelt im Dienste des Lustprinzips vermitteln, das Es gegen die Gefahren der Außenwelt behüten. Wenn es im Laufe dieser Bemühung lernt, sich auch gegen das eigene Es defensiv einzustellen und dessen Triebansprüche wie äußere Gefahren zu behandeln, so geschieht dies wenigstens zum Teil darum, weil es versteht, daß die Triebbefriedigung zu Konflikten mit der Außenwelt führen würde. Das Ich gewöhnt sich dann unter dem Einfluß der Erziehung, den Schauplatz des Kampfes von außen nach innen zu verlegen, die innere Gefahr zu bewältigen, ehe sie zur äußeren geworden ist, und tut wahrscheinlich zumeist gut daran. Während dieses Kampfes auf zwei Fronten — später wird eine dritte Front hinzukommen — bedient sich das Ich verschiedener Verfahren, um seiner Aufgabe zu genügen, allgemein ausgedrückt, um Gefahr, Angst, Unlust zu vermeiden. Wir nennen diese Verfahren „Abwehrmechanismen‘. Sie sind uns noch nicht erschöpfend genug bekannt. Das Buch von Anna Freud hat uns einen ersten Einblick in ihre Mannigfaltigkeit und vielseitige Bedeutung gestattet.[¹](#freud-16-06-0082)
-
-<!-- id: freud-16-06-0039 -->
-
-<a id="freud-16-06-0039"></a>
-
-<!-- gw-pages: 81,82 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 42 -->
-<!-- gw-type: body -->
-
-Von einem dieser Mechanismen, von der Verdrängung, hat das Studium der neurotischen Vorgänge überhaupt seinen Ausgang genommen. Es war nie ein Zweifel daran, daß die Verdrängung nicht das einzige Verfahren ist, das dem Ich für seine Absichten zu Gebote steht. Immerhin ist sie etwas ganze Besonderes, das von den anderen Mechanismen schärfer geschieden ist als diese untereinander. Ich möchte ihr Verhältnis zu diesen anderen durch einen Vergleich deutlich machen, weiß aber, daß in diesen Gebieten Vergleichungen nie weit tragen. Man denke also an die möglichen Schicksale eines Buches zur Zeit, als Bücher noch nicht in Auflagen gedruckt, sondern einzeln geschrieben wurden. Ein solches Buch enthalte Angaben, die in späteren Zeiten als unerwünscht betrachtet werden. Etwa wie nach Robert Eisler[²](#freud-16-06-0083) die Schriften des Flavius Josephus Stellen über Jesus Christus enthalten haben müssen, an denen die spätere Christenheit Anstoß nahm. Die amtliche Zensur würde in der Jetztzeit keinen anderen Abwehrmechanismus anwenden als die Konfiskation und Vernichtung jedes Exemplars der ganzen Auflage. Damals wandte man verschiedene Methoden zur Unschädlichmachung an. Entweder die anstößigen Stellen wurden dick durchgestrichen, so daß sie unleserlich waren; sie konnten dann auch nicht abgeschrieben werden und der nächste Kopist des Buches lieferte einen tadellosen Text, aber an einigen Stellen lückenhaft und vielleicht dort unverständlich. Oder man begnügte sich nicht damit, wollte auch den Hinweis auf die Verstümmelung des Textes vermeiden; man ging also dazu über, den Text zu entstellen. Man ließ einzelne Worte aus oder ersetzte sie durch andere, man schaltete neue Sätze ein; am besten strich man die ganze Stelle heraus und fügte an ihrer Statt eine andere ein, die das genaue Gegenteil besagte. Der nächste Abschreiber des Buches konnte dann einen unverdächtigen Text herstellen, der aber verfälscht war; er enthielt nicht mehr, was der Autor hatte mitteilen wollen, und sehr wahrscheinlich war er nicht zur Wahrheit korrigiert worden.
+Fragen wir, woher die so mannigfaltigen Arten und Grade der Ichveränderung rühren mögen, so ist die nächste unvermeidliche Alternative, sie sind entweder ursprünglich oder erworben. Der zweite Fall wird leichter zu behandeln sein. Wenn erworben, dann gewiß im Laufe der Entwicklung von den ersten Lebenszeiten an. Von allem Anfang an muß ja das Ich seine Aufgabe zu erfüllen suchen, zwischen seinem Es und der Außenwelt im Dienste des Lustprinzips vermitteln, das Es gegen die Gefahren der Außenwelt behüten. Wenn es im Laufe dieser Bemühung lernt, sich auch gegen das eigene Es defensiv einzustellen und dessen Triebansprüche wie äußere Gefahren zu behandeln, so geschieht dies wenigstens zum Teil darum, weil es versteht, daß die Triebbefriedigung zu Konflikten mit der Außenwelt führen würde. Das Ich gewöhnt sich dann unter dem Einfluß der Erziehung, den Schauplatz des Kampfes von außen nach innen zu verlegen, die innere Gefahr zu bewältigen, ehe sie zur äußeren geworden ist, und tut wahrscheinlich zumeist gut daran. Während dieses Kampfes auf zwei Fronten — später wird eine dritte Front hinzukommen — bedient sich das Ich verschiedener Verfahren, um seiner Aufgabe zu genügen, allgemein ausgedrückt, um Gefahr, Angst, Unlust zu vermeiden. Wir nennen diese Verfahren „Abwehrmechanismen‘. Sie sind uns noch nicht erschöpfend genug bekannt. Das Buch von Anna Freud hat uns einen ersten Einblick in ihre Mannigfaltigkeit und vielseitige Bedeutung gestattet.[⁴](#freud-16-06-0082)
 
 <!-- id: freud-16-06-0082 -->
 
@@ -483,11 +478,24 @@ Von einem dieser Mechanismen, von der Verdrängung, hat das Studium der neurotis
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 43 -->
+<!-- gw-order: 42 -->
 <!-- gw-note-anchor: freud-16-06-0038 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-06-0038) Anna Freud: Das Ich und die Abwehrmechanismen, Imago Publishing Co., London, 1946; 1. Auflage, Wien, 1936.
+> [4)](#freud-16-06-0038) Anna Freud: Das Ich und die Abwehrmechanismen, Imago Publishing Co., London, 1946; 1. Auflage, Wien, 1936.
+
+<!-- id: freud-16-06-0039 -->
+
+<a id="freud-16-06-0039"></a>
+
+<!-- gw-pages: 81,82 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 43 -->
+<!-- gw-type: body -->
+
+Von einem dieser Mechanismen, von der Verdrängung, hat das Studium der neurotischen Vorgänge überhaupt seinen Ausgang genommen. Es war nie ein Zweifel daran, daß die Verdrängung nicht das einzige Verfahren ist, das dem Ich für seine Absichten zu Gebote steht. Immerhin ist sie etwas ganze Besonderes, das von den anderen Mechanismen schärfer geschieden ist als diese untereinander. Ich möchte ihr Verhältnis zu diesen anderen durch einen Vergleich deutlich machen, weiß aber, daß in diesen Gebieten Vergleichungen nie weit tragen. Man denke also an die möglichen Schicksale eines Buches zur Zeit, als Bücher noch nicht in Auflagen gedruckt, sondern einzeln geschrieben wurden. Ein solches Buch enthalte Angaben, die in späteren Zeiten als unerwünscht betrachtet werden. Etwa wie nach Robert Eisler[⁵](#freud-16-06-0083) die Schriften des Flavius Josephus Stellen über Jesus Christus enthalten haben müssen, an denen die spätere Christenheit Anstoß nahm. Die amtliche Zensur würde in der Jetztzeit keinen anderen Abwehrmechanismus anwenden als die Konfiskation und Vernichtung jedes Exemplars der ganzen Auflage. Damals wandte man verschiedene Methoden zur Unschädlichmachung an. Entweder die anstößigen Stellen wurden dick durchgestrichen, so daß sie unleserlich waren; sie konnten dann auch nicht abgeschrieben werden und der nächste Kopist des Buches lieferte einen tadellosen Text, aber an einigen Stellen lückenhaft und vielleicht dort unverständlich. Oder man begnügte sich nicht damit, wollte auch den Hinweis auf die Verstümmelung des Textes vermeiden; man ging also dazu über, den Text zu entstellen. Man ließ einzelne Worte aus oder ersetzte sie durch andere, man schaltete neue Sätze ein; am besten strich man die ganze Stelle heraus und fügte an ihrer Statt eine andere ein, die das genaue Gegenteil besagte. Der nächste Abschreiber des Buches konnte dann einen unverdächtigen Text herstellen, der aber verfälscht war; er enthielt nicht mehr, was der Autor hatte mitteilen wollen, und sehr wahrscheinlich war er nicht zur Wahrheit korrigiert worden.
 
 <!-- id: freud-16-06-0083 -->
 
@@ -497,9 +505,11 @@ Von einem dieser Mechanismen, von der Verdrängung, hat das Studium der neurotis
 <!-- gw-status: collated -->
 <!-- gw-order: 44 -->
 <!-- gw-note-anchor: freud-16-06-0039 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-06-0039) Robert Eisler: Jesus Basileus. Religionswissenschaftliche Bibliothek, begründet von W. Streitberg, Band 9, Heidelberg bei Carl Winter, 1929.
+> [5)](#freud-16-06-0039) Robert Eisler: Jesus Basileus. Religionswissenschaftliche Bibliothek, begründet von W. Streitberg, Band 9, Heidelberg bei Carl Winter, 1929.
 
 <!-- id: freud-16-06-0084 -->
 
@@ -664,18 +674,7 @@ Wenn man den hier erörterten Fall als Äußerung des Destruktions- oder Aggress
 <!-- gw-order: 59 -->
 <!-- gw-type: body -->
 
-Empedokles aus Akragas (Girgenti),[¹](#freud-16-06-0086) etwa 495 a. Chr. geboren, erscheint als eine der großartigsten und merkwürdigsten Gestalten der griechischen Kulturgeschichte. Seine vielseitige Persönlichkeit betätigte sich in den verschiedensten Richtungen; er war Forscher und Denker, Prophet und Magier, Politiker, Menschenfreund und naturkundiger Arzt; er soll die Stadt Selinunt von der Malaria befreit haben, von seinen Zeitgenossen wurde er wie ein Gott verehrt. Sein Geist scheint die schärfsten Gegensätze in sich vereinigt zu haben; exakt und nüchtern in seinen physikalischen und physiologischen Forschungen, scheut er doch vor dunkler Mystik nicht zurück, baut kosmische Spekulation auf von erstaunlich phantastischer Kühnheit. Capelle vergleicht ihn dem Dr. Faust, „dem gar manch Geheimnis wurde kund‘“. Zu einer Zeit entstanden, da das Reich des Wissens noch nicht in so viele Provinzen zerfiel, müssen manche seiner Lehren uns primitiv anmuten. Er erklärte die Verschiedenheiten der Dinge durch Mischungen der vier Elemente, Erde, Wasser, Feuer und Luft, glaubte an die Allbelebtheit der Natur und an die Seelenwanderung, aber auch so moderne Ideen wie die stufenweise Entwicklung der Lebewesen, das Überbleiben des Tauglichsten und die Anerkennung der Rolle des Zufalls (τύχη) bei dieser Entwicklung gehen in sein Lehrgebäude ein.
-
-<!-- id: freud-16-06-0054 -->
-
-<a id="freud-16-06-0054"></a>
-
-<!-- gw-pages: 91 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 60 -->
-<!-- gw-type: body -->
-
-Unser Interesse gebührt aber jener Lehre des Empedokles, die der psychoanalytischen Triebtheorie so nahe kommt, daß man versucht wird zu behaupten, die beiden wären identisch, bestünde nicht der Unterschied, daß die des Griechen eine kosmische Phantasie ist, während unsere sich mit dem Anspruch auf biologische Geltung bescheidet. Der Umstand freilich, daß Empedokles dem Weltall dieselbe Beseelung zuspricht wie dem einzelnen Lebewesen, entzieht dieser Differenz ein großes Stück ihrer Bedeutung.
+Empedokles aus Akragas (Girgenti),[⁶](#freud-16-06-0086) etwa 495 a. Chr. geboren, erscheint als eine der großartigsten und merkwürdigsten Gestalten der griechischen Kulturgeschichte. Seine vielseitige Persönlichkeit betätigte sich in den verschiedensten Richtungen; er war Forscher und Denker, Prophet und Magier, Politiker, Menschenfreund und naturkundiger Arzt; er soll die Stadt Selinunt von der Malaria befreit haben, von seinen Zeitgenossen wurde er wie ein Gott verehrt. Sein Geist scheint die schärfsten Gegensätze in sich vereinigt zu haben; exakt und nüchtern in seinen physikalischen und physiologischen Forschungen, scheut er doch vor dunkler Mystik nicht zurück, baut kosmische Spekulation auf von erstaunlich phantastischer Kühnheit. Capelle vergleicht ihn dem Dr. Faust, „dem gar manch Geheimnis wurde kund‘“. Zu einer Zeit entstanden, da das Reich des Wissens noch nicht in so viele Provinzen zerfiel, müssen manche seiner Lehren uns primitiv anmuten. Er erklärte die Verschiedenheiten der Dinge durch Mischungen der vier Elemente, Erde, Wasser, Feuer und Luft, glaubte an die Allbelebtheit der Natur und an die Seelenwanderung, aber auch so moderne Ideen wie die stufenweise Entwicklung der Lebewesen, das Überbleiben des Tauglichsten und die Anerkennung der Rolle des Zufalls (τύχη) bei dieser Entwicklung gehen in sein Lehrgebäude ein.
 
 <!-- id: freud-16-06-0086 -->
 
@@ -683,11 +682,24 @@ Unser Interesse gebührt aber jener Lehre des Empedokles, die der psychoanalytis
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 61 -->
+<!-- gw-order: 60 -->
 <!-- gw-note-anchor: freud-16-06-0053 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-06-0053) Das Folgende nach Wilhelm Capelle: Die Vorsokratiker, Alfred Kröner, Leipzig, 1935.
+> [6)](#freud-16-06-0053) Das Folgende nach Wilhelm Capelle: Die Vorsokratiker, Alfred Kröner, Leipzig, 1935.
+
+<!-- id: freud-16-06-0054 -->
+
+<a id="freud-16-06-0054"></a>
+
+<!-- gw-pages: 91 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 61 -->
+<!-- gw-type: body -->
+
+Unser Interesse gebührt aber jener Lehre des Empedokles, die der psychoanalytischen Triebtheorie so nahe kommt, daß man versucht wird zu behaupten, die beiden wären identisch, bestünde nicht der Unterschied, daß die des Griechen eine kosmische Phantasie ist, während unsere sich mit dem Anspruch auf biologische Geltung bescheidet. Der Umstand freilich, daß Empedokles dem Weltall dieselbe Beseelung zuspricht wie dem einzelnen Lebewesen, entzieht dieser Differenz ein großes Stück ihrer Bedeutung.
 
 <!-- id: freud-16-06-0055 -->
 
@@ -698,18 +710,7 @@ Unser Interesse gebührt aber jener Lehre des Empedokles, die der psychoanalytis
 <!-- gw-order: 62 -->
 <!-- gw-type: body -->
 
-Der Philosoph lehrt also, daß es zwei Prinzipien des Geschehens im weltlichen wie im seelischen Leben gibt, die in ewigem Kampf mit einander liegen. Er nennt sie φιλία — Liebe — und νεῖκος — Streit. Die eine dieser Mächte, die für ihn im Grunde „triebhaft wirkende Naturkräfte, durchaus keine zweckbewußten Intelligenzen“[¹](#freud-16-06-0087) sind, strebt darnach, die Ur-Teilchen der vier Elemente zu einer Einheit zusammenzuballen, die andere im Gegenteil will all diese Mischungen rückgängig machen und die Ur-Teilchen der Elemente von einander sondern. Den Weltprozeß denkt er sich als fortgesetzte, niemals aufhörende Abwechslung von Perioden, in denen die eine oder die andere der beiden Grundkräfte den Sieg davonträgt, so daß einmal die Liebe, das nächste Mal der Streit seine Absicht voll durchsetzt und die Welt beherrscht, worauf der andere, unterlegene, Teil einsetzt und nun seinerseits den Partner niederringt.
-
-<!-- id: freud-16-06-0056 -->
-
-<a id="freud-16-06-0056"></a>
-
-<!-- gw-pages: 92,93 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 63 -->
-<!-- gw-type: body -->
-
-Die beiden Grundprinzipien des Empedokles — φιλία und νεῖκος — sind dem Namen wie der Funktion nach das Gleiche wie unsere beiden Urtriebe Eros und Destruktion, der eine bemüht, das Vorhandene zu immer größeren Einheiten zusammenzufassen, der andere, diese Vereinigungen aufzulösen und die durch sie entstandenen Gebilde zu zerstören. Wir werden uns aber auch nicht verwundern, daß diese Theorie in manchen Zügen verändert ist, wenn sie nach zweiundeinhalb Jahrtausenden wieder auftaucht. Von der Einschränkung auf das Biopsychische abgesehen, die uns auferlegt ist, unsere Grundstoffe sind nicht mehr die vier Elemente des Empedokles, das Leben hat sich für uns scharf vom Unbelebten gesondert, wir denken nicht mehr an Vermengung und Trennung von Stoffteilchen, sondern an Verlötung und Entmischung von Triebkomponenten. Auch haben wir das Prinzip des „Streites‘‘ gewissermaßen biologisch unterbaut, indem wir unseren Destruktionstrieb auf den Todestrieb zurückführten, den Drang des Lebenden, zum Leblosen zurückzukehren. Das will nicht in Abrede stellen, daß ein analoger Trieb schon vorher bestanden hat, und natürlich nicht behaupten, daß ein solcher Trieb erst mit dem Erscheinen des Lebens entstanden ist. Und niemand kann vorhersehen, in welcher Einkleidung der Wahrheitskern in der Lehre des Empedokles sich späterer Einsicht zeigen wird.
+Der Philosoph lehrt also, daß es zwei Prinzipien des Geschehens im weltlichen wie im seelischen Leben gibt, die in ewigem Kampf mit einander liegen. Er nennt sie φιλία — Liebe — und νεῖκος — Streit. Die eine dieser Mächte, die für ihn im Grunde „triebhaft wirkende Naturkräfte, durchaus keine zweckbewußten Intelligenzen“[⁷](#freud-16-06-0087) sind, strebt darnach, die Ur-Teilchen der vier Elemente zu einer Einheit zusammenzuballen, die andere im Gegenteil will all diese Mischungen rückgängig machen und die Ur-Teilchen der Elemente von einander sondern. Den Weltprozeß denkt er sich als fortgesetzte, niemals aufhörende Abwechslung von Perioden, in denen die eine oder die andere der beiden Grundkräfte den Sieg davonträgt, so daß einmal die Liebe, das nächste Mal der Streit seine Absicht voll durchsetzt und die Welt beherrscht, worauf der andere, unterlegene, Teil einsetzt und nun seinerseits den Partner niederringt.
 
 <!-- id: freud-16-06-0087 -->
 
@@ -717,11 +718,24 @@ Die beiden Grundprinzipien des Empedokles — φιλία und νεῖκος — s
 
 <!-- gw-pages: 92 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 64 -->
+<!-- gw-order: 63 -->
 <!-- gw-note-anchor: freud-16-06-0055 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-06-0055) l.c., S. 186.
+> [7)](#freud-16-06-0055) l.c., S. 186.
+
+<!-- id: freud-16-06-0056 -->
+
+<a id="freud-16-06-0056"></a>
+
+<!-- gw-pages: 92,93 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 64 -->
+<!-- gw-type: body -->
+
+Die beiden Grundprinzipien des Empedokles — φιλία und νεῖκος — sind dem Namen wie der Funktion nach das Gleiche wie unsere beiden Urtriebe Eros und Destruktion, der eine bemüht, das Vorhandene zu immer größeren Einheiten zusammenzufassen, der andere, diese Vereinigungen aufzulösen und die durch sie entstandenen Gebilde zu zerstören. Wir werden uns aber auch nicht verwundern, daß diese Theorie in manchen Zügen verändert ist, wenn sie nach zweiundeinhalb Jahrtausenden wieder auftaucht. Von der Einschränkung auf das Biopsychische abgesehen, die uns auferlegt ist, unsere Grundstoffe sind nicht mehr die vier Elemente des Empedokles, das Leben hat sich für uns scharf vom Unbelebten gesondert, wir denken nicht mehr an Vermengung und Trennung von Stoffteilchen, sondern an Verlötung und Entmischung von Triebkomponenten. Auch haben wir das Prinzip des „Streites‘‘ gewissermaßen biologisch unterbaut, indem wir unseren Destruktionstrieb auf den Todestrieb zurückführten, den Drang des Lebenden, zum Leblosen zurückzukehren. Das will nicht in Abrede stellen, daß ein analoger Trieb schon vorher bestanden hat, und natürlich nicht behaupten, daß ein solcher Trieb erst mit dem Erscheinen des Lebens entstanden ist. Und niemand kann vorhersehen, in welcher Einkleidung der Wahrheitskern in der Lehre des Empedokles sich späterer Einsicht zeigen wird.
 
 <!-- id: freud-16-06-0089 -->
 
@@ -743,18 +757,7 @@ Die beiden Grundprinzipien des Empedokles — φιλία und νεῖκος — s
 <!-- gw-order: 66 -->
 <!-- gw-type: body -->
 
-Ein inhaltreicher Vortrag, den S. Ferenczi 1927 gehalten, „Das Problem der Beendigung der Analysen“,[¹](#freud-16-06-0091) schließt mit der tröstlichen Versicherung, „‚daß die Analyse kein endloser Prozeß ist, sondern bei entsprechender Sachkenntnis und Geduld des Analytikers zu einem natürlichen Abschluß gebracht werden kann“. Ich meine, im ganzen kommt dieser Aufsatz doch einer Mahnung gleich, sich nicht die Abkürzung, sondern die Vertiefung der Analyse zum Ziel zu setzen. Ferenczi fügt noch die wertvolle Bemerkung an, es sei so sehr entscheidend für den Erfolg, daß der Analytiker aus seinen eigenen „Irrungen und Irrtümern‘‘ genügend gelernt und die „schwachen Punkte der eigenen Persönlichkeit‘‘ in seine Gewalt bekommen habe. Das ergibt eine wichtige Ergänzung zu unserem Thema. Nicht nur die Ichbeschaffenheit des Patienten, auch die Eigenart des Analytikers fordert ihre Stelle unter den Momenten, die die Aussichten der analytischen Kur beeinflussen und dieselbe nach Art der Widerstände erschweren.
-
-<!-- id: freud-16-06-0059 -->
-
-<a id="freud-16-06-0059"></a>
-
-<!-- gw-pages: 93,94 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 67 -->
-<!-- gw-type: body -->
-
-Es ist unbestreitbar, daß die Analytiker in ihrer eigenen Persönlichkeit nicht durchwegs das Maß von psychischer Normalität erreicht haben, zu dem sie ihre Patienten erziehen wollen. Gegner der Analyse pflegen auf diese Tatsache höhnend hinzuweisen und sie als Argument für die Nutzlosigkeit der analytischen Bemühung zu verwerten. Man könnte diese Kritik als ungerechte Anforderung zurückweisen. Analytiker sind Personen, die eine bestimmte Kunst auszuüben gelernt haben und daneben Menschen sein dürfen wie auch andere. Man behauptet doch sonst nicht, daß jemand zum Arzt für interne Krankheiten nicht taugt, wenn seine internen Organe nicht gesund sind; man kann im Gegenteil gewisse Vorteile dabei finden, wenn ein selbst von Tuberkulose Bedrohter sich in der Behandlung von Tuberkulösen spezialisiert. Aber die Fälle liegen doch nicht gleich. Der lungen- oder herzkranke Arzt wird, insoweit er überhaupt leistungsfähig geblieben ist, durch sein Kranksein weder in der Diagnostik noch in der Therapie interner Leiden behindert sein, während der Analytiker infolge der besonderen Bedingungen der analytischen Arbeit durch seine eigenen Defekte wirklich darin gestört wird, die Verhältnisse des Patienten richtig zu erfassen und in zweckdienlicher Weise auf sie zu reagieren. Es hat also seinen guten Sinn, wenn man vom Analytiker als Teil seines Befähigungsnachweises ein höheres Maß von seelischer Normalität und Korrektheit fordert; dazu kommt noch, daß er auch eine gewisse Überlegenheit benötigt, um auf den Patienten in gewissen analytischen Situationen als Vorbild, in anderen als Lehrer zu wirken. Und endlich ist nicht zu vergessen, daß die analytische Beziehung auf Wahrheitsliebe, d. h. auf die Anerkennung der Realität gegründet ist und jeden Schein und Trug ausschließt.
+Ein inhaltreicher Vortrag, den S. Ferenczi 1927 gehalten, „Das Problem der Beendigung der Analysen“,[⁸](#freud-16-06-0091) schließt mit der tröstlichen Versicherung, „‚daß die Analyse kein endloser Prozeß ist, sondern bei entsprechender Sachkenntnis und Geduld des Analytikers zu einem natürlichen Abschluß gebracht werden kann“. Ich meine, im ganzen kommt dieser Aufsatz doch einer Mahnung gleich, sich nicht die Abkürzung, sondern die Vertiefung der Analyse zum Ziel zu setzen. Ferenczi fügt noch die wertvolle Bemerkung an, es sei so sehr entscheidend für den Erfolg, daß der Analytiker aus seinen eigenen „Irrungen und Irrtümern‘‘ genügend gelernt und die „schwachen Punkte der eigenen Persönlichkeit‘‘ in seine Gewalt bekommen habe. Das ergibt eine wichtige Ergänzung zu unserem Thema. Nicht nur die Ichbeschaffenheit des Patienten, auch die Eigenart des Analytikers fordert ihre Stelle unter den Momenten, die die Aussichten der analytischen Kur beeinflussen und dieselbe nach Art der Widerstände erschweren.
 
 <!-- id: freud-16-06-0091 -->
 
@@ -762,11 +765,24 @@ Es ist unbestreitbar, daß die Analytiker in ihrer eigenen Persönlichkeit nicht
 
 <!-- gw-pages: 93 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 68 -->
+<!-- gw-order: 67 -->
 <!-- gw-note-anchor: freud-16-06-0058 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-06-0058) Internationale Zeitschrift für Psychoanalyse, Bd. XIV, 1928.
+> [8)](#freud-16-06-0058) Internationale Zeitschrift für Psychoanalyse, Bd. XIV, 1928.
+
+<!-- id: freud-16-06-0059 -->
+
+<a id="freud-16-06-0059"></a>
+
+<!-- gw-pages: 93,94 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 68 -->
+<!-- gw-type: body -->
+
+Es ist unbestreitbar, daß die Analytiker in ihrer eigenen Persönlichkeit nicht durchwegs das Maß von psychischer Normalität erreicht haben, zu dem sie ihre Patienten erziehen wollen. Gegner der Analyse pflegen auf diese Tatsache höhnend hinzuweisen und sie als Argument für die Nutzlosigkeit der analytischen Bemühung zu verwerten. Man könnte diese Kritik als ungerechte Anforderung zurückweisen. Analytiker sind Personen, die eine bestimmte Kunst auszuüben gelernt haben und daneben Menschen sein dürfen wie auch andere. Man behauptet doch sonst nicht, daß jemand zum Arzt für interne Krankheiten nicht taugt, wenn seine internen Organe nicht gesund sind; man kann im Gegenteil gewisse Vorteile dabei finden, wenn ein selbst von Tuberkulose Bedrohter sich in der Behandlung von Tuberkulösen spezialisiert. Aber die Fälle liegen doch nicht gleich. Der lungen- oder herzkranke Arzt wird, insoweit er überhaupt leistungsfähig geblieben ist, durch sein Kranksein weder in der Diagnostik noch in der Therapie interner Leiden behindert sein, während der Analytiker infolge der besonderen Bedingungen der analytischen Arbeit durch seine eigenen Defekte wirklich darin gestört wird, die Verhältnisse des Patienten richtig zu erfassen und in zweckdienlicher Weise auf sie zu reagieren. Es hat also seinen guten Sinn, wenn man vom Analytiker als Teil seines Befähigungsnachweises ein höheres Maß von seelischer Normalität und Korrektheit fordert; dazu kommt noch, daß er auch eine gewisse Überlegenheit benötigt, um auf den Patienten in gewissen analytischen Situationen als Vorbild, in anderen als Lehrer zu wirken. Und endlich ist nicht zu vergessen, daß die analytische Beziehung auf Wahrheitsliebe, d. h. auf die Anerkennung der Realität gegründet ist und jeden Schein und Trug ausschließt.
 
 <!-- id: freud-16-06-0060 -->
 
@@ -788,7 +804,7 @@ Machen wir einen Moment halt, um den Analytiker unserer aufrichtigen Anteilnahme
 <!-- gw-order: 70 -->
 <!-- gw-type: body -->
 
-Es ist bedauerlich, daß außerdem noch anderes geschieht. Man bleibt auf Eindrücke angewiesen, wenn man dies beschreiben will; Feindseligkeit auf der einen, Parteilichkeit auf der anderen Seite schaffen eine Atmosphäre, die der objektiven Erforschung nicht günstig ist. Es scheint also, daß zahlreiche Analytiker es erlernen, Abwehrmechanismen anzuwenden, die ihnen gestatten, Folgerungen und Forderungen der Analyse von der eigenen Person abzulenken, wahrscheinlich indem sie sie gegen andere richten, so daß sie selbst bleiben, wie sie sind, und sich dem kritisierenden und korrigierenden Einfluß der Analyse entziehen können. Es mag sein, daß dieser Vorgang dem Dichter recht gibt, der uns mahnt, wenn einem Menschen Macht verliehen wird, falle es ihm schwer, sie nicht zu mißbrauchen.[¹](#freud-16-06-0092) Mitunter drängt sich dem um ein Verständnis Bemühten die unliebsame Analogie mit der Wirkung der Röntgenstrahlen auf, wenn man ohne besondere Vorsichten mit ihnen hantiert. Es wäre nicht zu verwundern, wenn durch die unausgesetzte Beschäftigung mit all dem Verdrängten, was in der menschlichen Seele nach Befreiung ringt, auch beim Analytiker alle jene Triebansprüche wachgerüttelt würden, die er sonst in der Unterdrückung erhalten kann. Auch dies sind „‚„Gefahren der Analyse“, die zwar nicht dem passiven, sondern dem aktiven Partner der analytischen Situation drohen, und man sollte es nicht unterlassen, ihnen zu begegnen. Es kann nicht zweifelhaft sein, auf welche Weise. Jeder Analytiker sollte periodisch, etwa nach Verlauf von fünf Jahren, sich wieder zum Objekt der Analyse machen, ohne sich dieses Schrittes zu schämen. Das hieße also, auch die Eigenanalyse würde aus einer endlichen eine unendliche Aufgabe, nicht nur die therapeutische Analyse am Kranken.
+Es ist bedauerlich, daß außerdem noch anderes geschieht. Man bleibt auf Eindrücke angewiesen, wenn man dies beschreiben will; Feindseligkeit auf der einen, Parteilichkeit auf der anderen Seite schaffen eine Atmosphäre, die der objektiven Erforschung nicht günstig ist. Es scheint also, daß zahlreiche Analytiker es erlernen, Abwehrmechanismen anzuwenden, die ihnen gestatten, Folgerungen und Forderungen der Analyse von der eigenen Person abzulenken, wahrscheinlich indem sie sie gegen andere richten, so daß sie selbst bleiben, wie sie sind, und sich dem kritisierenden und korrigierenden Einfluß der Analyse entziehen können. Es mag sein, daß dieser Vorgang dem Dichter recht gibt, der uns mahnt, wenn einem Menschen Macht verliehen wird, falle es ihm schwer, sie nicht zu mißbrauchen.[⁹](#freud-16-06-0092) Mitunter drängt sich dem um ein Verständnis Bemühten die unliebsame Analogie mit der Wirkung der Röntgenstrahlen auf, wenn man ohne besondere Vorsichten mit ihnen hantiert. Es wäre nicht zu verwundern, wenn durch die unausgesetzte Beschäftigung mit all dem Verdrängten, was in der menschlichen Seele nach Befreiung ringt, auch beim Analytiker alle jene Triebansprüche wachgerüttelt würden, die er sonst in der Unterdrückung erhalten kann. Auch dies sind „‚„Gefahren der Analyse“, die zwar nicht dem passiven, sondern dem aktiven Partner der analytischen Situation drohen, und man sollte es nicht unterlassen, ihnen zu begegnen. Es kann nicht zweifelhaft sein, auf welche Weise. Jeder Analytiker sollte periodisch, etwa nach Verlauf von fünf Jahren, sich wieder zum Objekt der Analyse machen, ohne sich dieses Schrittes zu schämen. Das hieße also, auch die Eigenanalyse würde aus einer endlichen eine unendliche Aufgabe, nicht nur die therapeutische Analyse am Kranken.
 
 <!-- id: freud-16-06-0092 -->
 
@@ -798,9 +814,11 @@ Es ist bedauerlich, daß außerdem noch anderes geschieht. Man bleibt auf Eindr�
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
 <!-- gw-note-anchor: freud-16-06-0061 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-06-0061) Anatole France: La revolte des anges.
+> [9)](#freud-16-06-0061) Anatole France: La revolte des anges.
 
 <!-- id: freud-16-06-0062 -->
 
@@ -866,18 +884,7 @@ Beim Versuch einer Einfügung in unser theoretisches Lehrgebäude darf man nicht
 <!-- gw-order: 77 -->
 <!-- gw-type: body -->
 
-Wie man aus dem Vorstehenden ersieht, ist es in beiden Fällen das Gegengeschlechtliche, das der Verdrängung verfällt. Ich habe bereits an anderer Stelle erwähnt,[¹](#freud-16-06-0095) daß mir dieser Gesichtspunkt seinerzeit von Wilhelm Fließ vorgetragen wurde, der geneigt war, den Gegensatz der Geschlechter für den eigentlichen Anlaß und das Urmotiv der Verdrängung zu erklären. Ich wiederhole nur meinen damaligen Widerspruch, wenn ich es ablehne, die Verdrängung in solcher Art zu sexualisieren, also sie biologisch anstatt nur psychologisch zu begründen.
-
-<!-- id: freud-16-06-0068 -->
-
-<a id="freud-16-06-0068"></a>
-
-<!-- gw-pages: 98,99 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 78 -->
-<!-- gw-type: body -->
-
-Die hervorragende Bedeutung dieser beiden Themen — des Peniswunsches beim Weibe und des Sträubens gegen die passive Einstellung beim Manne — ist der Aufmerksamkeit Ferenczis nicht entgangen. In seinem 1927 gehaltenen Vortrag stellt er die Forderung auf, daß jede erfolgreiche Analyse diese beiden Komplexe bewältigt haben müßte.[²](#freud-16-06-0096) Ich möchte aus eigener Erfahrung hinzufügen, daß ich Ferenczi hier besonders anspruchsvoll finde. Zu keiner Zeit der analytischen Arbeit leidet man mehr unter dem bedrückenden Gefühl erfolglos wiederholter Anstrengung, unter dem Verdacht, daß man „Fischpredigten‘‘ abhält, als wenn man die Frauen bewegen will, ihren Peniswunsch als undurchsetzbar aufzugeben, und wenn man die Männer überzeugen möchte, daß eine passive Einstellung zum Mann nicht immer die Bedeutung einer Kastration hat und in vielen Lebensbeziehungen unerläßlich ist. Aus der trotzigen Überkompensation des Mannes leitet sich einer der stärksten Übertragungswiderstände ab. Der Mann will sich einem Vaterersatz nicht unterwerfen, will ihm nicht zu Dank verpflichtet sein, will also auch vom Arzt die Heilung nicht annehmen. Eine analoge Übertragung kann sich aus dem Peniswunsch des Weibes nicht herstellen, dagegen stammen aus dieser Quelle Ausbrüche von schwerer Depression um die innere Sicherheit, daß die analytische Kur nichts nützen wird und daß der Kranken nicht geholfen werden kann. Man wird ihr nicht unrecht geben, wenn man erfährt, daß die Hoffnung, das schmerzlich vermißte männliche Organ doch noch zu bekommen, das stärkste Motiv war, das sie in die Kur gedrängt hat.
+Wie man aus dem Vorstehenden ersieht, ist es in beiden Fällen das Gegengeschlechtliche, das der Verdrängung verfällt. Ich habe bereits an anderer Stelle erwähnt,[¹⁰](#freud-16-06-0095) daß mir dieser Gesichtspunkt seinerzeit von Wilhelm Fließ vorgetragen wurde, der geneigt war, den Gegensatz der Geschlechter für den eigentlichen Anlaß und das Urmotiv der Verdrängung zu erklären. Ich wiederhole nur meinen damaligen Widerspruch, wenn ich es ablehne, die Verdrängung in solcher Art zu sexualisieren, also sie biologisch anstatt nur psychologisch zu begründen.
 
 <!-- id: freud-16-06-0095 -->
 
@@ -885,11 +892,24 @@ Die hervorragende Bedeutung dieser beiden Themen — des Peniswunsches beim Weib
 
 <!-- gw-pages: 98 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 79 -->
+<!-- gw-order: 78 -->
 <!-- gw-note-anchor: freud-16-06-0067 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-06-0067) „Ein Kind wird geschlagen“, Ges. Werke, Bd. XII, S. 222.
+> [10)](#freud-16-06-0067) „Ein Kind wird geschlagen“, Ges. Werke, Bd. XII, S. 222.
+
+<!-- id: freud-16-06-0068 -->
+
+<a id="freud-16-06-0068"></a>
+
+<!-- gw-pages: 98,99 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 79 -->
+<!-- gw-type: body -->
+
+Die hervorragende Bedeutung dieser beiden Themen — des Peniswunsches beim Weibe und des Sträubens gegen die passive Einstellung beim Manne — ist der Aufmerksamkeit Ferenczis nicht entgangen. In seinem 1927 gehaltenen Vortrag stellt er die Forderung auf, daß jede erfolgreiche Analyse diese beiden Komplexe bewältigt haben müßte.[¹¹](#freud-16-06-0096) Ich möchte aus eigener Erfahrung hinzufügen, daß ich Ferenczi hier besonders anspruchsvoll finde. Zu keiner Zeit der analytischen Arbeit leidet man mehr unter dem bedrückenden Gefühl erfolglos wiederholter Anstrengung, unter dem Verdacht, daß man „Fischpredigten‘‘ abhält, als wenn man die Frauen bewegen will, ihren Peniswunsch als undurchsetzbar aufzugeben, und wenn man die Männer überzeugen möchte, daß eine passive Einstellung zum Mann nicht immer die Bedeutung einer Kastration hat und in vielen Lebensbeziehungen unerläßlich ist. Aus der trotzigen Überkompensation des Mannes leitet sich einer der stärksten Übertragungswiderstände ab. Der Mann will sich einem Vaterersatz nicht unterwerfen, will ihm nicht zu Dank verpflichtet sein, will also auch vom Arzt die Heilung nicht annehmen. Eine analoge Übertragung kann sich aus dem Peniswunsch des Weibes nicht herstellen, dagegen stammen aus dieser Quelle Ausbrüche von schwerer Depression um die innere Sicherheit, daß die analytische Kur nichts nützen wird und daß der Kranken nicht geholfen werden kann. Man wird ihr nicht unrecht geben, wenn man erfährt, daß die Hoffnung, das schmerzlich vermißte männliche Organ doch noch zu bekommen, das stärkste Motiv war, das sie in die Kur gedrängt hat.
 
 <!-- id: freud-16-06-0096 -->
 
@@ -899,9 +919,11 @@ Die hervorragende Bedeutung dieser beiden Themen — des Peniswunsches beim Weib
 <!-- gw-status: collated -->
 <!-- gw-order: 80 -->
 <!-- gw-note-anchor: freud-16-06-0068 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-06-0068) „... jeder männliche Patient muß dem Arzt gegenüber als Zeichen der Überwindung der Kastrationsangst ein Gefühl der Gleichberechtigung erlangen; alle weiblichen Kranken müssen, soll ihre Neurose als eine vollständig erledigte gelten, mit ihrem Männlichkeitskomplex fertig werden und sich ohne Ranküne den Denkmöglichkeiten der weiblichen Rolle hingeben.“ (l. c., S. 8.)
+> [11)](#freud-16-06-0068) „... jeder männliche Patient muß dem Arzt gegenüber als Zeichen der Überwindung der Kastrationsangst ein Gefühl der Gleichberechtigung erlangen; alle weiblichen Kranken müssen, soll ihre Neurose als eine vollständig erledigte gelten, mit ihrem Männlichkeitskomplex fertig werden und sich ohne Ranküne den Denkmöglichkeiten der weiblichen Rolle hingeben.“ (l. c., S. 8.)
 
 <!-- id: freud-16-06-0069 -->
 
@@ -912,7 +934,7 @@ Die hervorragende Bedeutung dieser beiden Themen — des Peniswunsches beim Weib
 <!-- gw-order: 81 -->
 <!-- gw-type: body -->
 
-Man lernt aber auch daraus, daß es nicht wichtig ist, in welcher Form der Widerstand auftritt, ob als Übertragung oder nicht. Entscheidend bleibt, daß der Widerstand keine Änderung zustande kommen läßt, daß alles so bleibt, wie es ist. Man hat oft den Eindruck, mit dem Peniswunsch und dem männlichen Protest sei man durch alle psychologische Schichtung hindurch zum „gewachsenen Fels‘ durchgedrungen und so am Ende seiner Tätigkeit. Das muß wohl so sein, denn für das Psychische spielt das Biologische wirklich die Rolle des unterliegenden gewachsenen Felsens. Die Ablehnung der Weiblichkeit kann ja nichts anderes sein als eine biologische Tatsache, ein Stück jenes großen Rätsels der Geschlechtlichkeit.[¹](#freud-16-06-0097) Ob und wann es uns in einer analytischen Kur gelungen ist, diesen Faktor zu bewältigen, wird schwer zu sagen sein. Wir trösten uns mit der Sicherheit, daß wir dem Analysierten jede mögliche Anregung geboten haben, seine Einstellung zu ihm zu überprüfen und zu ändern.
+Man lernt aber auch daraus, daß es nicht wichtig ist, in welcher Form der Widerstand auftritt, ob als Übertragung oder nicht. Entscheidend bleibt, daß der Widerstand keine Änderung zustande kommen läßt, daß alles so bleibt, wie es ist. Man hat oft den Eindruck, mit dem Peniswunsch und dem männlichen Protest sei man durch alle psychologische Schichtung hindurch zum „gewachsenen Fels‘ durchgedrungen und so am Ende seiner Tätigkeit. Das muß wohl so sein, denn für das Psychische spielt das Biologische wirklich die Rolle des unterliegenden gewachsenen Felsens. Die Ablehnung der Weiblichkeit kann ja nichts anderes sein als eine biologische Tatsache, ein Stück jenes großen Rätsels der Geschlechtlichkeit.[¹²](#freud-16-06-0097) Ob und wann es uns in einer analytischen Kur gelungen ist, diesen Faktor zu bewältigen, wird schwer zu sagen sein. Wir trösten uns mit der Sicherheit, daß wir dem Analysierten jede mögliche Anregung geboten haben, seine Einstellung zu ihm zu überprüfen und zu ändern.
 
 <!-- id: freud-16-06-0097 -->
 
@@ -922,6 +944,8 @@ Man lernt aber auch daraus, daß es nicht wichtig ist, in welcher Form der Wider
 <!-- gw-status: collated -->
 <!-- gw-order: 82 -->
 <!-- gw-note-anchor: freud-16-06-0069 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-06-0069) Man darf sich durch die Bezeichnung „männlicher Protest‘ nicht zur Annahme verleiten lassen, die Ablehnung des Mannes gelte der passiven Einstellung, dem sozusagen sozialen Aspekt der Femininität. Dem widerspricht die leicht zu bestätigende Beobachtung, daß solche Männer häufig ein masochistisches Verhalten gegen das Weib, gradezu eine Hörigkeit zur Schau tragen. Der Mann wehrt sich nur gegen die Passivität im Verhältnis zum Mann, nicht gegen die Passivität überhaupt. Mit anderen Worten, der „männliche Protest‘ ist in der Tat nichts anderes als Kastrationsangst.
+> [12)](#freud-16-06-0069) Man darf sich durch die Bezeichnung „männlicher Protest‘ nicht zur Annahme verleiten lassen, die Ablehnung des Mannes gelte der passiven Einstellung, dem sozusagen sozialen Aspekt der Femininität. Dem widerspricht die leicht zu bestätigende Beobachtung, daß solche Männer häufig ein masochistisches Verhalten gegen das Weib, gradezu eine Hörigkeit zur Schau tragen. Der Mann wehrt sich nur gegen die Passivität im Verhältnis zum Mann, nicht gegen die Passivität überhaupt. Mit anderen Worten, der „männliche Protest‘ ist in der Tat nichts anderes als Kastrationsangst.

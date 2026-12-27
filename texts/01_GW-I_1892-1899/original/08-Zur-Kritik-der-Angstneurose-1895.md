@@ -31,6 +31,8 @@ In Nummer 2 des „Neurologischen Zentralblattes“ von Mendel, 1895, habe ich e
 <!-- gw-status: read -->
 <!-- gw-order: 2 -->
 <!-- gw-note-anchor: freud-01-08-0001 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-01-08-0001) Über die Berechtigung, von der Neurasthenie einen bestimmten Symptomenkomplex als „Angstneurose“ abzutrennen: (S. 515 ff. dieses Bandes.)
@@ -43,6 +45,8 @@ In Nummer 2 des „Neurologischen Zentralblattes“ von Mendel, 1895, habe ich e
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
 <!-- gw-note-anchor: freud-01-08-0001 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-01-08-0001) E. Hecker. Über larvierte und abortive Angstzustände bei Neurasthenie. Zentralblatt für Nervenheilkunde. Dez. 1893.
@@ -78,7 +82,21 @@ Es wäre bei solcher Sachlage vielleicht zweckmäßiger, auf kritische Einwendun
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
-Löwenfeld[¹](#freud-01-08-0010) findet mit sicherem Blick als das Wesentliche meiner Arbeit heraus, daß ich für die Angstsymptome eine spezifische und einheitliche Ätiologie sexueller Natur behaupte. Ist dies nicht als Tatsache festzustellen, so entfällt auch der Hauptgrund für die Abtrennung einer selbständigen Angstneurose von der Neurasthenie. Es erübrigt dann allerdings eine Schwierigkeit, auf die ich aufmerksam gemacht habe, daß nämlich die Angstsymptome so unverkennbare Beziehungen auch zur Hysterie haben, so daß durch die Entscheidung im Sinne Löwenfelds die Sonderung von Hysterie und Neurasthenie zu Schaden kommt; allein dieser Schwierigkeit wird durch die später zu würdigende Berufung auf die Heredität als gemeinsame Ursache all dieser Neurosen begegnet.
+Löwenfeld[³](#freud-01-08-0010) findet mit sicherem Blick als das Wesentliche meiner Arbeit heraus, daß ich für die Angstsymptome eine spezifische und einheitliche Ätiologie sexueller Natur behaupte. Ist dies nicht als Tatsache festzustellen, so entfällt auch der Hauptgrund für die Abtrennung einer selbständigen Angstneurose von der Neurasthenie. Es erübrigt dann allerdings eine Schwierigkeit, auf die ich aufmerksam gemacht habe, daß nämlich die Angstsymptome so unverkennbare Beziehungen auch zur Hysterie haben, so daß durch die Entscheidung im Sinne Löwenfelds die Sonderung von Hysterie und Neurasthenie zu Schaden kommt; allein dieser Schwierigkeit wird durch die später zu würdigende Berufung auf die Heredität als gemeinsame Ursache all dieser Neurosen begegnet.
+
+<!-- id: freud-01-08-0010 -->
+
+<a id="freud-01-08-0010"></a>
+
+<!-- gw-pages: 360 -->
+<!-- gw-status: read -->
+<!-- gw-order: 7 -->
+<!-- gw-note-anchor: freud-01-08-0006 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-01-08-0006) L. Löwenfeld: Über die Verknüpfung neurasthenischer und hysterischer Symptome in Anfallsform nebst Bemerkungen über die Freudsche Angstneurose. Münchener med. Wochenschr. Nr. 13, 1895.
 
 <!-- id: freud-01-08-0007 -->
 
@@ -86,7 +104,7 @@ Löwenfeld[¹](#freud-01-08-0010) findet mit sicherem Blick als das Wesentliche 
 
 <!-- gw-pages: 360 -->
 <!-- gw-status: read -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 8 -->
 <!-- gw-type: body -->
 
 Durch welche Argumente stützt nun Löwenfeld den Einspruch gegen meine Lehre?
@@ -97,7 +115,7 @@ Durch welche Argumente stützt nun Löwenfeld den Einspruch gegen meine Lehre?
 
 <!-- gw-pages: 360 -->
 <!-- gw-status: read -->
-<!-- gw-order: 8 -->
+<!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
 1&#41; Ich habe als wesentlich für das Verständnis der Angstneurose hervorgehoben, daß die Angst derselben eine psychische Ableitung nicht zuläßt, das heißt, daß man die Angstbereitschaft, die den Kern der Neurose bildet, nicht durch einen einmaligen oder wiederholten, psychisch berechtigten Schreckaffekt erwerben kann. Durch Schreck entstünde wohl eine Hysterie oder traumatische Neurose, aber keine Angstneurose. Es ist diese Leugnung, wie man leicht einsieht, nichts anderes als das Gegenstück zu meiner Behauptung positiven Inhalts, die Angst meiner Neurose entspreche somatischer und vom Psychischen abgelenkter Sexualspannung, die sich sonst als Libido geltend gemacht hätte.
@@ -108,22 +126,10 @@ Durch welche Argumente stützt nun Löwenfeld den Einspruch gegen meine Lehre?
 
 <!-- gw-pages: 360,361 -->
 <!-- gw-status: read -->
-<!-- gw-order: 9 -->
+<!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
 Dagegen betont nun Löwenfeld, daß in einer Anzahl von Fällen „Angstzustände unmittelbar oder einige Zeit nach einem psychischen Schock (bloßem Schreck oder Unfällen, die mit Schrecken verbunden waren) auftreten, und daß zum Teil hiebei Verhältnisse bestehen, welche die Mitwirkung sexueller Schädlichkeiten der angegebenen Art höchst unwahrscheinlich machen“. Er teilt als besonders prägnantes Beispiel eine Krankenbeobachtung (anstatt vieler) in Kürze mit. In diesem Beispiel handelt es sich um eine dreißigjährige, seit vier Jahren verheiratete Frau, erblich belastet, die vor einem Jahre eine erste schwierige Entbindung hatte. Wenige Wochen nach ihrer Niederkunft erschrak sie über einen Krankheitsanfall ihres Mannes, lief in ihrer Aufregung im Hemd im kalten Zimmer herum. Von da an krank, zuerst mit abendlichen Angstzuständen und Herzklopfen, später kamen Anfälle von konvulsivischem Zittern und in weiterer Folge Phobien u. dgl.: das Bild einer voll entwickelten Angstneurose. „Hier sind die Angstzustände“, schließt Löwenfeld, „offenbar psychisch abgeleitet, durch den einmaligen Schrecken herbeigeführt.“
-
-<!-- id: freud-01-08-0010 -->
-
-<a id="freud-01-08-0010"></a>
-
-<!-- gw-pages: 360 -->
-<!-- gw-status: read -->
-<!-- gw-order: 10 -->
-<!-- gw-note-anchor: freud-01-08-0006 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-01-08-0006) L. Löwenfeld: Über die Verknüpfung neurasthenischer und hysterischer Symptome in Anfallsform nebst Bemerkungen über die Freudsche Angstneurose. Münchener med. Wochenschr. Nr. 13, 1895.
 
 <!-- id: freud-01-08-0011 -->
 
@@ -222,7 +228,7 @@ Das sind doch gewiß einwurfsfreie und gesicherte Erwägungen. Wem sie noch nich
 <!-- gw-order: 19 -->
 <!-- gw-type: body -->
 
-Übrigens, ich hätte mir die Verteidigung gegen die beiden angeführten Einwände von Löwenfeld ersparen können, wenn mein geehrter Gegner meiner Arbeit selbst größere Aufmerksamkeit geschenkt hätte. Die beiden Einwendungen sind in meiner Arbeit selbst vorgesehen und beantwortet (S. 68 ff.)[¹](#freud-01-08-0020); ich könnte die Ausführungen von dort hier nur wiederholen, ich habe mit Absicht selbst die nämlichen Krankheitsfälle hier neuerdings analysiert. Auch die ätiologischen Formeln, auf die ich eben vorhin Wert legte, sind im Texte meiner Abhandlung enthalten. Ich will sie hier nochmals wiederholen. Ich behaupte: Es gibt für die Angstneurose ein spezifisches ätiologisches Moment, welches in seiner Wirkung von banalen Schädlichkeiten zwar quantitativ vertreten, aber nicht qualitativ ersetzt werden kann. Ferner: Dieses spezifische Moment bestimmt vor allem die Form der Neurose; ob eine neurotische Erkrankung überhaupt zustande kommt, hängt von der Gesamtbelastung des Nervensystems (im Verhältnis zu dessen Tragfähigkeit) ab. In der Regel sind die Neurosen überdeterminiert, d. h. es wirken in ihrer Ätiologie mehrere Faktoren zusammen.
+Übrigens, ich hätte mir die Verteidigung gegen die beiden angeführten Einwände von Löwenfeld ersparen können, wenn mein geehrter Gegner meiner Arbeit selbst größere Aufmerksamkeit geschenkt hätte. Die beiden Einwendungen sind in meiner Arbeit selbst vorgesehen und beantwortet (S. 68 ff.)[⁴](#freud-01-08-0020); ich könnte die Ausführungen von dort hier nur wiederholen, ich habe mit Absicht selbst die nämlichen Krankheitsfälle hier neuerdings analysiert. Auch die ätiologischen Formeln, auf die ich eben vorhin Wert legte, sind im Texte meiner Abhandlung enthalten. Ich will sie hier nochmals wiederholen. Ich behaupte: Es gibt für die Angstneurose ein spezifisches ätiologisches Moment, welches in seiner Wirkung von banalen Schädlichkeiten zwar quantitativ vertreten, aber nicht qualitativ ersetzt werden kann. Ferner: Dieses spezifische Moment bestimmt vor allem die Form der Neurose; ob eine neurotische Erkrankung überhaupt zustande kommt, hängt von der Gesamtbelastung des Nervensystems (im Verhältnis zu dessen Tragfähigkeit) ab. In der Regel sind die Neurosen überdeterminiert, d. h. es wirken in ihrer Ätiologie mehrere Faktoren zusammen.
 
 <!-- id: freud-01-08-0020 -->
 
@@ -232,9 +238,11 @@ Das sind doch gewiß einwurfsfreie und gesicherte Erwägungen. Wem sie noch nich
 <!-- gw-status: read -->
 <!-- gw-order: 20 -->
 <!-- gw-note-anchor: freud-01-08-0019 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-01-08-0019) S. 558 ff. dieses Bandes.
+> [4)](#freud-01-08-0019) S. 558 ff. dieses Bandes.
 
 <!-- id: freud-01-08-0021 -->
 

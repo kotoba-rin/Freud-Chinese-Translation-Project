@@ -32,7 +32,7 @@ Die alte Griechenstadt Ephesos in Kleinasien, um deren Ruinen sich gerade die ö
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
 
-Um das Jahr 54 unserer Zeitrechnung kam der Apostel Paulus zu mehrjährigem Aufenthalt nach Ephesos. Er predigte, tat Wunder und gewann einen grossen Anhang im Volke. Von den Juden verfolgt und verklagt, trennte er sich von ihnen ab und gründete eine unabhängige Christengemeinde. Unter der Ausbreitung seiner Lehre begann das Gewerbe der Goldschmiede zu leiden, die für die Gläubigen und Pilger aus aller Welt die Andenken an den Gnadenort, die kleinen Nachbildungen der Artemis und ihres Tempels fabriziert hatten.[¹](#freud-08-18-0003) Paulus war viel zu sehr starrer Jude, um die alte Gottheit unter anderem Namen neben seiner Gottheit fortbestehen zu lassen, sie umzutaufen, wie die jonischen Eroberer mit der Göttin Oupis verfahren hatten. Da musste es den frommen Handwerkern und Künstlern der Stadt um ihre Göttin wie um ihren Erwerb bange werden. Sie empörten sich und strömten unter dem unaufhörlich wiederholten Ruf „Gross ist die Diana der Epheser“ durch die Hauptstrasse Arkadiane zum Theater, wo ihr Führer Demetrios eine Brandrede gegen die Juden und gegen Paulus hielt. Mit Mühe gelang es der Behörde, den Aufruhr durch die Versicherung zu dämpfen, dass die Majestät der grossen Göttin unantastbar und über jeden Angriff erhaben sei.[¹](#freud-08-18-0004)
+Um das Jahr 54 unserer Zeitrechnung kam der Apostel Paulus zu mehrjährigem Aufenthalt nach Ephesos. Er predigte, tat Wunder und gewann einen grossen Anhang im Volke. Von den Juden verfolgt und verklagt, trennte er sich von ihnen ab und gründete eine unabhängige Christengemeinde. Unter der Ausbreitung seiner Lehre begann das Gewerbe der Goldschmiede zu leiden, die für die Gläubigen und Pilger aus aller Welt die Andenken an den Gnadenort, die kleinen Nachbildungen der Artemis und ihres Tempels fabriziert hatten.[¹](#freud-08-18-0003) Paulus war viel zu sehr starrer Jude, um die alte Gottheit unter anderem Namen neben seiner Gottheit fortbestehen zu lassen, sie umzutaufen, wie die jonischen Eroberer mit der Göttin Oupis verfahren hatten. Da musste es den frommen Handwerkern und Künstlern der Stadt um ihre Göttin wie um ihren Erwerb bange werden. Sie empörten sich und strömten unter dem unaufhörlich wiederholten Ruf „Gross ist die Diana der Epheser“ durch die Hauptstrasse Arkadiane zum Theater, wo ihr Führer Demetrios eine Brandrede gegen die Juden und gegen Paulus hielt. Mit Mühe gelang es der Behörde, den Aufruhr durch die Versicherung zu dämpfen, dass die Majestät der grossen Göttin unantastbar und über jeden Angriff erhaben sei.[²](#freud-08-18-0004)
 
 <!-- id: freud-08-18-0003 -->
 
@@ -42,6 +42,8 @@ Um das Jahr 54 unserer Zeitrechnung kam der Apostel Paulus zu mehrjährigem Aufe
 <!-- gw-status: read -->
 <!-- gw-order: 3 -->
 <!-- gw-note-anchor: freud-08-18-0002 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-08-18-0002) Siehe auch Goethes Gedicht, Bd. 2 der Sophien-Ausgabe, S. 195.
@@ -54,9 +56,11 @@ Um das Jahr 54 unserer Zeitrechnung kam der Apostel Paulus zu mehrjährigem Aufe
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-08-18-0002 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-18-0002) Apostelgeschichte, Kap. XIX.
+> [2)](#freud-08-18-0002) Apostelgeschichte, Kap. XIX.
 
 <!-- id: freud-08-18-0005 -->
 

@@ -1,7 +1,6 @@
 # Brief an den Bürgermeister der Stadt Přibor
 
 <a id="freud-14-25-title"></a>
-[↪](#freud-14-25-0001)
 
 Sigmund Freud
 
@@ -26,9 +25,6 @@ GW XIV, 561 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n574/mo
 <!-- gw-type: note -->
 
 > Am 25. Oktober 1931 wurde in Freiberg (Přibor) in Mähren am Geburtshause des Verfassers eine Gedenktafel enthüllt. Der nachfolgende Brief des Verfassers an den Bürgermeister der Stadt wurde von Anna Freud bei der Enthüllungsfeier verlesen.
-
-<!-- gw-navigation -->
-[↩](#freud-14-25-title)
 
 <!-- id: freud-14-25-0002 -->
 

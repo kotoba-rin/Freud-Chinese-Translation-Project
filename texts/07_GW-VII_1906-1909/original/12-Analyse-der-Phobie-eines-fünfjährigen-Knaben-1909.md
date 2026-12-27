@@ -133,13 +133,27 @@ Im gleichen Alter kommt er einmal in einen Stall und sieht, wie eine Kuh gemolke
 
 Schon diese ersten Beobachtungen machen die Erwartung rege, daß vieles, wenn nicht das meiste, was uns der kleine Hans zeigt, sich als typisch für die Sexualentwicklung des Kindes herausstellen wird. Ich habe einmal ausgeführt[¹](#freud-07-12-1053), daß man nicht zu sehr entsetzt zu sein braucht, wenn man bei einem weiblichen Wesen die Vorstellung vom Saugen am männlichen Gliede findet. Diese anstößige Regung habe eine sehr harmlose Abkunft, da sie sich vom Saugen an der Mutterbrust ableitet, wobei das Euter der Kuh, — seiner Natur nach eine Mamma, seiner Gestalt und Lage nach ein Penis — eine passende Vermittlung übernimmt. Die Entdeckung des kleinen Hans bestätigt den letzten Teil meiner Aufstellung.
 
+<!-- id: freud-07-12-1053 -->
+
+<a id="freud-07-12-1053"></a>
+
+<!-- gw-pages: 245 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 12 -->
+<!-- gw-note-anchor: freud-07-12-0010 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-07-12-0010) Bruchstück einer Hysterie-Analyse, 1905. &#91;Ges. Werke, Bd. V.&#93;
+
 <!-- id: freud-07-12-0011 -->
 
 <a id="freud-07-12-0011"></a>
 
 <!-- gw-pages: 245 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 12 -->
+<!-- gw-order: 13 -->
 <!-- gw-type: body -->
 
 Sein Interesse für den Wiwimacher ist indes kein bloß theoretisches; wie zu vermuten stand, reizt es ihn auch zu Berührungen des Gliedes. Im Alter von $3\frac{1}{2}$ Jahren wird er von der Mutter, die Hand am Penis, betroffen. Diese droht: „Wenn du das machst, lass’ ich den Dr. A. kommen, der schneidet dir den Wiwimacher ab. Womit wirst du dann Wiwi machen?“
@@ -150,22 +164,10 @@ Sein Interesse für den Wiwimacher ist indes kein bloß theoretisches; wie zu ve
 
 <!-- gw-pages: 245 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 14 -->
 <!-- gw-type: body -->
 
 Hans: „Mit dem Popo.“
-
-<!-- id: freud-07-12-1053 -->
-
-<a id="freud-07-12-1053"></a>
-
-<!-- gw-pages: 245 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 14 -->
-<!-- gw-note-anchor: freud-07-12-0010 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0010) Bruchstück einer Hysterie-Analyse, 1905. &#91;Ges. Werke, Bd. V.&#93;
 
 <!-- id: freud-07-12-0013 -->
 
@@ -176,7 +178,21 @@ Hans: „Mit dem Popo.“
 <!-- gw-order: 15 -->
 <!-- gw-type: body -->
 
-Er antwortet noch ohne Schuldbewustsein, aber er erwirbt bei diesem Anlasse den „Kastrationskomplex“, den man in den Analysen der Neurotiker so oft erschließen muß, während sie sich sämtlich gegen die Anerkennung desselben heftig sträuben. Über die Bedeutung dieses Elements der Kindergeschichte wäre viel Wichtiges zu sagen. Der „Kastrationskomplex“ hat im Mythus (und zwar nicht nur im griechischen) auffällige Spuren hinterlassen; ich habe seine Rolle in einer Stelle der „Traumdeutung“ (p. 385 der zweiten Auflage, 7. Aufl. p. 456) und noch anderwärts gestreift.[¹](#freud-07-12-1054)
+Er antwortet noch ohne Schuldbewustsein, aber er erwirbt bei diesem Anlasse den „Kastrationskomplex“, den man in den Analysen der Neurotiker so oft erschließen muß, während sie sich sämtlich gegen die Anerkennung desselben heftig sträuben. Über die Bedeutung dieses Elements der Kindergeschichte wäre viel Wichtiges zu sagen. Der „Kastrationskomplex“ hat im Mythus (und zwar nicht nur im griechischen) auffällige Spuren hinterlassen; ich habe seine Rolle in einer Stelle der „Traumdeutung“ (p. 385 der zweiten Auflage, 7. Aufl. p. 456) und noch anderwärts gestreift.[²](#freud-07-12-1054)
+
+<!-- id: freud-07-12-1054 -->
+
+<a id="freud-07-12-1054"></a>
+
+<!-- gw-pages: 246 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 16 -->
+<!-- gw-note-anchor: freud-07-12-0013 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-07-12-0013) &#91;Zusatz 1923:&#93; Die Lehre vom Kastrationskomplex hat seither durch die Beiträge von Lou Andreas, A. Stärcke, F. Alexander u. a. einen weiteren Ausbau erfahren. Man hat geltend gemacht, daß der Säugling schon das jedesmalige Zurückziehen der Mutterbrust als Kastration d. h. als Verlust eines bedeutsamen, zu seinem Besitz gerechneten Körperteils empfinden mußte, daß er die regelmäßige Abgabe des Stuhlgangs nicht anders werten kann, ja daß der Geburtsakt als Trennung von der Mutter, mit der man bis dahin eins war, das Urbild jeder Kastration ist. Unter Anerkennung all dieser Wurzeln des Komplexes habe ich doch die Forderung aufgestellt, daß der Name Kastrationskomplex auf die Erregungen und Wirkungen zu beschränken sei, die mit dem Verlust des Penis verknüpft sind. Wer sich in den Analysen Erwachsener von der Unausbleiblichkeit des Kastrationskomplexes überzeugt hat, wird es natürlich schwierig finden, ihn auf eine zufällige und doch nicht so allgemein vorkommende Androhung zurückzuführen, und wird annehmen müssen, daß das Kind sich diese Gefahr auf die leisesten Andeutungen hin, an denen es ja niemals fehlt, konstruiert. Dies ist ja auch das Motiv, das den Anstoß gegeben hat, nach den allgemein vorfindlichen tieferen Wurzeln des Komplexes zu suchen. Umso wertvoller wird es aber, daß im Falle des kleinen Hans die Kastrationsandrohung von den Eltern berichtet wird und zwar aus einer Zeit, da seine Phobie noch nicht in Frage kam.
 
 <!-- id: freud-07-12-0014 -->
 
@@ -184,7 +200,7 @@ Er antwortet noch ohne Schuldbewustsein, aber er erwirbt bei diesem Anlasse den 
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 16 -->
+<!-- gw-order: 17 -->
 <!-- gw-type: body -->
 
 Etwa im gleichen Alter ($3\frac{1}{2}$ Jahre) ruft er in Schönbrunn vor dem Löwenkäfige freudig erregt aus. „Ich hab’ den Wiwimacher vom Löwen gesehen.“
@@ -195,7 +211,7 @@ Etwa im gleichen Alter ($3\frac{1}{2}$ Jahre) ruft er in Schönbrunn vor dem Lö
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 17 -->
+<!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
 Die Tiere verdanken ein gutes Stück der Bedeutung, die sie im Mythus und im Märchen haben, der Offenheit, mit der sie dem kleinen, wißbegierigen Menschenkinde ihre Genitalien und ihre sexuellen Funktionen zeigen. Die sexuelle Neugierde unseres Hans leidet wohl keinen Zweifel, aber sie macht ihn auch zum Forscher, gestattet ihm richtige begriffliche Erkenntnisse.
@@ -206,22 +222,10 @@ Die Tiere verdanken ein gutes Stück der Bedeutung, die sie im Mythus und im Mä
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 18 -->
+<!-- gw-order: 19 -->
 <!-- gw-type: body -->
 
 Er sieht auf dem Bahnhofe, $3\frac{3}{4}$ Jahre alt, wie aus einer Lokomotive Wasser ausgelassen wird. „Schau, die Lokomotive macht Wiwi. Wo hat sie denn den Wiwimacher?“
-
-<!-- id: freud-07-12-1054 -->
-
-<a id="freud-07-12-1054"></a>
-
-<!-- gw-pages: 246 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 19 -->
-<!-- gw-note-anchor: freud-07-12-0013 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0013) &#91;Zusatz 1923:&#93; Die Lehre vom Kastrationskomplex hat seither durch die Beiträge von Lou Andreas, A. Stärcke, F. Alexander u. a. einen weiteren Ausbau erfahren. Man hat geltend gemacht, daß der Säugling schon das jedesmalige Zurückziehen der Mutterbrust als Kastration d. h. als Verlust eines bedeutsamen, zu seinem Besitz gerechneten Körperteils empfinden mußte, daß er die regelmäßige Abgabe des Stuhlgangs nicht anders werten kann, ja daß der Geburtsakt als Trennung von der Mutter, mit der man bis dahin eins war, das Urbild jeder Kastration ist. Unter Anerkennung all dieser Wurzeln des Komplexes habe ich doch die Forderung aufgestellt, daß der Name Kastrationskomplex auf die Erregungen und Wirkungen zu beschränken sei, die mit dem Verlust des Penis verknüpft sind. Wer sich in den Analysen Erwachsener von der Unausbleiblichkeit des Kastrationskomplexes überzeugt hat, wird es natürlich schwierig finden, ihn auf eine zufällige und doch nicht so allgemein vorkommende Androhung zurückzuführen, und wird annehmen müssen, daß das Kind sich diese Gefahr auf die leisesten Andeutungen hin, an denen es ja niemals fehlt, konstruiert. Dies ist ja auch das Motiv, das den Anstoß gegeben hat, nach den allgemein vorfindlichen tieferen Wurzeln des Komplexes zu suchen. Umso wertvoller wird es aber, daß im Falle des kleinen Hans die Kastrationsandrohung von den Eltern berichtet wird und zwar aus einer Zeit, da seine Phobie noch nicht in Frage kam.
 
 <!-- id: freud-07-12-0017 -->
 
@@ -386,29 +390,7 @@ Das große Ereignis in Hansens Leben ist aber die Geburt seiner kleinen Schweste
 <!-- gw-order: 34 -->
 <!-- gw-type: body -->
 
-Hans ist auf den neuen Ankömmling sehr eifersüchtig und sagt, wenn irgend wer sie lobt, schön findet usw., sofort höhnisch: „Aber sie hat noch keine Zähne[¹](#freud-07-12-1055).“ Als er sie nämlich zum erstenmal sah, war er sehr überrascht, daß sie nicht sprechen kann, und meinte, sie könne nicht sprechen, weil sie keine Zähne habe. Er wird in den ersten Tagen selbstverständlich sehr zurückgesetzt und erkrankt plötzlich an Angina. Im Fieber hört man ihn sagen: „Aber ich will kein Schwesterl haben!“
-
-<!-- id: freud-07-12-0033 -->
-
-<a id="freud-07-12-0033"></a>
-
-<!-- gw-pages: 248 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 35 -->
-<!-- gw-type: body -->
-
-„Nach etwa einem halben Jahre ist die Eifersucht überwunden, und er wird ein ebenso zärtlicher wie seiner Überlegenheit bewußter Bruder[²](#freud-07-12-1056).“
-
-<!-- id: freud-07-12-0034 -->
-
-<a id="freud-07-12-0034"></a>
-
-<!-- gw-pages: 248,249 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 36 -->
-<!-- gw-type: body -->
-
-„Ein wenig später sieht Hans zu, wie man seine einwöchentliche Schwester badet. Er bemerkt: „Aber ihr Wiwimacher ist noch klein,“ und setzt wie tröstend hinzu: „Wenn sie wachst, wird er schon größer werden[¹](#freud-07-12-1058).“
+Hans ist auf den neuen Ankömmling sehr eifersüchtig und sagt, wenn irgend wer sie lobt, schön findet usw., sofort höhnisch: „Aber sie hat noch keine Zähne[³](#freud-07-12-1055).“ Als er sie nämlich zum erstenmal sah, war er sehr überrascht, daß sie nicht sprechen kann, und meinte, sie könne nicht sprechen, weil sie keine Zähne habe. Er wird in den ersten Tagen selbstverständlich sehr zurückgesetzt und erkrankt plötzlich an Angina. Im Fieber hört man ihn sagen: „Aber ich will kein Schwesterl haben!“
 
 <!-- id: freud-07-12-1055 -->
 
@@ -416,11 +398,24 @@ Hans ist auf den neuen Ankömmling sehr eifersüchtig und sagt, wenn irgend wer 
 
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 37 -->
+<!-- gw-order: 35 -->
 <!-- gw-note-anchor: freud-07-12-0032 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0032) Wiederum ein typisches Verhalten. Ein anderer, nur um zwei Jahre älterer Bruder pflegte unter den gleichen Verhältnissen ärgerlich mit dem Ausrufe „zu k(l)ein, zu k(l)ein“ abzuwehren.
+> [3)](#freud-07-12-0032) Wiederum ein typisches Verhalten. Ein anderer, nur um zwei Jahre älterer Bruder pflegte unter den gleichen Verhältnissen ärgerlich mit dem Ausrufe „zu k(l)ein, zu k(l)ein“ abzuwehren.
+
+<!-- id: freud-07-12-0033 -->
+
+<a id="freud-07-12-0033"></a>
+
+<!-- gw-pages: 248 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 36 -->
+<!-- gw-type: body -->
+
+„Nach etwa einem halben Jahre ist die Eifersucht überwunden, und er wird ein ebenso zärtlicher wie seiner Überlegenheit bewußter Bruder[⁴](#freud-07-12-1056).“
 
 <!-- id: freud-07-12-1056 -->
 
@@ -428,11 +423,47 @@ Hans ist auf den neuen Ankömmling sehr eifersüchtig und sagt, wenn irgend wer 
 
 <!-- gw-pages: 248 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 38 -->
+<!-- gw-order: 37 -->
 <!-- gw-note-anchor: freud-07-12-0033 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-12-0033) „Der Storch soll ihn wieder mitnehmen,“ äußerte ein anderes, etwas älteres, Kind zum Willkomm des Brüderchens. Vergleiche hiezu, was ich in der „Traumdeutung“ über die Träume vom Tode teuerer Verwandter bemerkt habe (p. 173 ff., 8. Aufl. Ges Werke, Bd. II/TIE).
+> [4)](#freud-07-12-0033) „Der Storch soll ihn wieder mitnehmen,“ äußerte ein anderes, etwas älteres, Kind zum Willkomm des Brüderchens. Vergleiche hiezu, was ich in der „Traumdeutung“ über die Träume vom Tode teuerer Verwandter bemerkt habe (p. 173 ff., 8. Aufl. Ges Werke, Bd. II/III).
+
+<!-- id: freud-07-12-0034 -->
+
+<a id="freud-07-12-0034"></a>
+
+<!-- gw-pages: 248,249 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 38 -->
+<!-- gw-type: body -->
+
+„Ein wenig später sieht Hans zu, wie man seine einwöchentliche Schwester badet. Er bemerkt: „Aber ihr Wiwimacher ist noch klein,“ und setzt wie tröstend hinzu: „Wenn sie wachst, wird er schon größer werden[⁵](#freud-07-12-1058).“
+
+<!-- id: freud-07-12-1058 -->
+
+<a id="freud-07-12-1058"></a>
+
+<!-- gw-pages: 249 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 39 -->
+<!-- gw-note-anchor: freud-07-12-0034 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [5)](#freud-07-12-0034) Das nämliche Urteil, in den identischen Worten ausgedrückt und von der gleichen Erwartung gefolgt, wurde mir von zwei anderen Knaben berichtet, als sie den Leib eines kleinen Schwesterchens zuerst neugierig beschauen konnten. Man könnte über diese frühzeitige Verderbnis des kindlichen Intellekts erschrecken. Warum konstatieren diese jugendlichen Forscher nicht, was sie wirklich sehen, nämlich, daß kein Wiwimacher vorhanden ist? Für unseren kleinen Hans können wir allerdings die volle Aufklärung seiner fehlerhaften Wahrnehmung geben. Wir wissen, er hat sich durch sorgfältige Induktion den allgemeinen Satz erworben, daß jedes belebte Wesen im Gegensatze zum Unbelebten einen Wiwimacher besitzt; die Mutter hat ihn in dieser Überzeugung bestärkt, indem sie ihm bejahende Auskünfte über solche Personen gab, die sich seiner eigenen Beobachtung entzogen. Er ist nun ganz und gar unfähig, seine Errungenschaft wegen der einen Beobachtung an der kleinen Schwester wieder aufzugeben. Er urteilt also, der Wiwimacher ist auch hier vorhanden, er ist nur noch sehr klein, aber er wird wachsen, bis er so groß geworden ist wie der eines Pferdes.
+>
+> <!-- id: freud-07-12-1059 -->
+> <!-- gw-pages: 249 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 40 -->
+> <!-- gw-note-anchor: freud-07-12-0034 -->
+> <!-- gw-note-head: freud-07-12-1058 -->
+> <!-- gw-type: note -->
+> <a id="freud-07-12-1059"></a>Wir wollen zur Ehrenrettung unseres kleinen Hans ein Weiteres tun. Er benimmt sich eigentlich nicht schlechter als ein Philosoph der Wundtschen Schule. Für einen solchen ist das Bewußtsein der nie fehlende Charakter des Seelischen, wie für Hans der Wiwimacher das unentbehrliche Kennzeichen alles Lebenden. Stößt der Philosoph nun auf seelische Vorgänge, die man erschließen muß, an denen aber wirklich nichts von Bewußtsein wahrzunehmen ist — man weiß nämlich nichts von ihnen und kann doch nicht umhin, sie zu erschließen — so sagt er nicht etwa, dies seien unbewußte seelische Vorgänge, sondern er heißt sie dunkelbewußte. Der Wiwimacher ist noch sehr klein! Und bei diesem Vergleiche ist der Vorteil noch auf Seiten unseres kleinen Hans. Denn, wie so häufig bei den Sexualforschungen der Kinder, ist auch hier hinter dem Irrtume ein Stück richtiger Erkenntnis verborgen. Das kleine Mädchen besitzt allerdings auch einen kleinen Wiwimacher, den wir Klitoris heißen, wenn er auch nicht wächst, sondern verkümmert bleibt. (Vgl. meine kleine Arbeit „Über infantile Sexualtheorien,‘“ Sexualprobleme, 1908; enthalten in Band VII dieser Gesamtausgabe.)
 
 <!-- id: freud-07-12-0037 -->
 
@@ -440,7 +471,7 @@ Hans ist auf den neuen Ankömmling sehr eifersüchtig und sagt, wenn irgend wer 
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 39 -->
+<!-- gw-order: 41 -->
 <!-- gw-type: body -->
 
 „Im gleichen Alter, zu $3\frac{3}{4}$ Jahren, liefert Hans die erste Erzählung eines Traumes. „Heute, wie ich geschlafen habe, habe ich geglaubt, ich bin in Gmunden mit der Mariedl.“
@@ -451,7 +482,7 @@ Hans ist auf den neuen Ankömmling sehr eifersüchtig und sagt, wenn irgend wer 
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 40 -->
+<!-- gw-order: 42 -->
 <!-- gw-type: body -->
 
 „Mariedl ist die 13jährige Tochter des Hausherrn, die oft mit ihm gespielt hat.“
@@ -462,7 +493,7 @@ Hans ist auf den neuen Ankömmling sehr eifersüchtig und sagt, wenn irgend wer 
 
 <!-- gw-pages: 249 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 41 -->
+<!-- gw-order: 43 -->
 <!-- gw-type: body -->
 
 Wie nun der Vater den Traum der Mutter in seiner Gegenwart, erzählt, bemerkt Hans richtigstellend: „Nicht mit der Mariedl, ganz allein mit der Mariedl.“
@@ -473,41 +504,10 @@ Wie nun der Vater den Traum der Mutter in seiner Gegenwart, erzählt, bemerkt Ha
 
 <!-- gw-pages: 249,250 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 42 -->
+<!-- gw-order: 44 -->
 <!-- gw-type: body -->
 
 Hiezu ist zu bemerken: „Hans war im Sommer 1906 in Gmunden, wo er sich den Tag über mit den Hausherrnkindern herumtrieb. Als wir von Gmunden abreisten, glaubten wir, daß ihm der Abschied und die Übersiedlung in die Stadt schwer fallen würden. Dies war überraschenderweise nicht der Fall. Er freute sich offenbar über die Abwechslung und erzählte durch mehrere Wochen sehr wenig von Gmunden. Erst nach Ablauf von Wochen stiegen öfter lebhaft gefärbte Erinnerungen an die in Gmunden verbrachte Zeit in ihm auf. Seit etwa 4 Wochen verarbeitet er diese Erinnerungen zu Phantasien. Er phantasiert, daß er mit den Kindern Berta, Olga und Fritzl spielt, spricht mit ihnen, als ob sie gegenwärtig wären, und ist imstande, sich stundenlang so zu unterhalten. Jetzt, wo er eine Schwester bekommen hat und ihn offenbar das Problem des Kinderkriegens beschäftigt, nennt er Berta und Olga nur mehr „seine Kinder“ und fügt einmal hinzu: „Auch meine Kinder, Berta und Olga, hat der Storch gebracht.“ Der Traum, jetzt nach 6monatlicher Abwesenheit von Gmunden, ist offenbar als Ausdruck seiner Sehnsucht, nach Gmunden zu fahren, zu verstehen.“
-
-<!-- id: freud-07-12-1058 -->
-
-<a id="freud-07-12-1058"></a>
-
-<!-- gw-pages: 249 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 43 -->
-<!-- gw-note-anchor: freud-07-12-0034 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0034) Das nämliche Urteil, in den identischen Worten ausgedrückt und von der gleichen Erwartung gefolgt, wurde mir von zwei anderen Knaben berichtet, als sie den Leib eines kleinen Schwesterchens zuerst neugierig beschauen konnten. Man könnte über diese frühzeitige Verderbnis des kindlichen Intellekts erschrecken. Warum konstatieren diese jugendlichen Forscher nicht, was sie wirklich sehen, nämlich, daß kein Wiwimacher vorhanden ist? Für unseren kleinen Hans können wir allerdings die volle Aufklärung seiner fehlerhaften Wahrnehmung geben. Wir wissen, er hat sich durch sorgfältige Induktion den allgemeinen Satz erworben, daß jedes belebte Wesen im Gegensatze zum Unbelebten einen Wiwimacher besitzt; die Mutter hat ihn in dieser Überzeugung bestärkt, indem sie ihm bejahende Auskünfte über solche Personen gab, die sich seiner eigenen Beobachtung entzogen. Er ist nun ganz und gar unfähig, seine Errungenschaft wegen der einen Beobachtung an der kleinen Schwester wieder aufzugeben. Er urteilt also, der Wiwimacher ist auch hier vorhanden, er ist nur noch sehr klein, aber er wird wachsen, bis er so groß geworden ist wie der eines Pferdes.
-
-<!-- gw-navigation -->
-[↪](#freud-07-12-1059)
-
-<!-- id: freud-07-12-1059 -->
-
-<a id="freud-07-12-1059"></a>
-
-<!-- gw-pages: 249 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 44 -->
-<!-- gw-note-anchor: freud-07-12-0034 -->
-<!-- gw-note-head: freud-07-12-1058 -->
-<!-- gw-type: note -->
-
-> Wir wollen zur Ehrenrettung unseres kleinen Hans ein Weiteres tun. Er benimmt sich eigentlich nicht schlechter als ein Philosoph der Wundtschen Schule. Für einen solchen ist das Bewußtsein der nie fehlende Charakter des Seelischen, wie für Hans der Wiwimacher das unentbehrliche Kennzeichen alles Lebenden. Stößt der Philosoph nun auf seelische Vorgänge, die man erschließen muß, an denen aber wirklich nichts von Bewußtsein wahrzunehmen ist — man weiß nämlich nichts von ihnen und kann doch nicht umhin, sie zu erschließen — so sagt er nicht etwa, dies seien unbewußte seelische Vorgänge, sondern er heißt sie dunkelbewußte. Der Wiwimacher ist noch sehr klein! Und bei diesem Vergleiche ist der Vorteil noch auf Seiten unseres kleinen Hans. Denn, wie so häufig bei den Sexualforschungen der Kinder, ist auch hier hinter dem Irrtume ein Stück richtiger Erkenntnis verborgen. Das kleine Mädchen besitzt allerdings auch einen kleinen Wiwimacher, den wir Klitoris heißen, wenn er auch nicht wächst, sondern verkümmert bleibt. (Vgl. meine kleine Arbeit „Über infantile Sexualtheorien,‘“ Sexualprobleme, 1908; enthalten in Band VII dieser Gesamtausgabe.)
-
-<!-- gw-navigation -->
-[↩](#freud-07-12-1058)
 
 <!-- id: freud-07-12-0042 -->
 
@@ -666,18 +666,7 @@ Es ist dies der erste, aber nicht der letzte Zug von Homosexualität, dem wir be
 <!-- gw-order: 58 -->
 <!-- gw-type: body -->
 
-„Wir sind in eine neue Wohnung eingezogen. (Hans ist 4 Jahre alt.) Von der Küche führt die Tür auf einen Klopfbalkon, von wo aus man in eine vis-à-vis gelegene Hofwohnung sieht. Hier hat Hans ein etwa 7—8jähriges Mäderl entdeckt. Er setzt sich nun, um sie zu bewundern, auf die Stufe, die zum Klopfbalkon führt, und bleibt dort stundenlang sitzen. Speziell um 4 Uhr p. m., wenn das Mäderl aus der Schule kommt, ist er nicht im Zimmer zu halten und läßt sich nicht abbringen, seinen Beobachtungsposten zu beziehen. Einmal, als das Mäderl sich nicht zur gewohnten Stunde beim Fenster zeigt, wird Hans ganz unruhig und belästigt die Hausleute mit Fragen: „Wann kommt das Mäderl? Wo ist das Mäderl?“ usw. Wenn sie dann erscheint, ist er ganz selig und wendet den Blick von der Wohnung gegenüber nicht mehr ab. Die Heftigkeit, mit der diese „Liebe per Distanz“[¹](#freud-07-12-1062) auftrat, findet ihre Erklärung darin, daß Hans keinen Kameraden und keine Gespielin hat. Zur normalen Entwicklung des Kindes gehört offenbar reichlicher Verkehr mit anderen Kindern.“
-
-<!-- id: freud-07-12-0056 -->
-
-<a id="freud-07-12-0056"></a>
-
-<!-- gw-pages: 252,253 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 59 -->
-<!-- gw-type: body -->
-
-„Dieser wird dann Hans zuteil, als wir kurz darauf ($4\frac{1}{2}$ Jahre) zum Sommeraufenthalte nach Gmunden übersiedeln. In unserem Hause sind seine Spielgefährten die Kinder des Hausherrn: Franzl (etwa 12 Jahre), Fritzl (8 Jahre), Olga (7 Jahre), Berta (5 Jahre) und überdies die Nachbarkinder: Anna (10 Jahre) und noch zwei Mäderl im Alter von 9 und 7 Jahren, deren Namen ich nicht mehr weiß. Sein Liebling ist Fritzl, den er oft umarmt und seiner Liebe versichert. Er wird einmal gefragt: „Welches von den Mäderln hast du denn am liebsten?“ Er antwortet: „Den Fritzl.“ Gleichzeitig ist er gegen die Mädchen sehr aggressiv, männlich, erobernd, umarmt sie und küßt sie ab, was sich namentlich Berta ganz gerne gefallen läßt. Als Berta eines Abends aus dem Zimmer kommt, umhalst er sie und sagt im zärtlichsten Tone: „Berta, du bist aber lieb“, was ihn übrigens nicht hindert, auch die anderen zu küssen und seiner Liebe zu versichern. Auch die etwa 14 Jahre alte Mariedl, ebenfalls eine Tochter des Hausherrn, die mit ihm spielt, hat er gerne und sagt eines Abends, als er zu Bette gebracht wird: „Die Mariedl soll bei mir schlafen.“ Auf die Antwort: „Das geht nicht,“ sagt er: „So soll sie bei der Mammi oder dem Vatti schlafen.“ Man erwidert ihm: „Auch das geht nicht, die Mariedl muß bei ihren Eltern schlafen“, und nun entwickelt sich folgender Dialog:
+„Wir sind in eine neue Wohnung eingezogen. (Hans ist 4 Jahre alt.) Von der Küche führt die Tür auf einen Klopfbalkon, von wo aus man in eine vis-à-vis gelegene Hofwohnung sieht. Hier hat Hans ein etwa 7—8jähriges Mäderl entdeckt. Er setzt sich nun, um sie zu bewundern, auf die Stufe, die zum Klopfbalkon führt, und bleibt dort stundenlang sitzen. Speziell um 4 Uhr p. m., wenn das Mäderl aus der Schule kommt, ist er nicht im Zimmer zu halten und läßt sich nicht abbringen, seinen Beobachtungsposten zu beziehen. Einmal, als das Mäderl sich nicht zur gewohnten Stunde beim Fenster zeigt, wird Hans ganz unruhig und belästigt die Hausleute mit Fragen: „Wann kommt das Mäderl? Wo ist das Mäderl?“ usw. Wenn sie dann erscheint, ist er ganz selig und wendet den Blick von der Wohnung gegenüber nicht mehr ab. Die Heftigkeit, mit der diese „Liebe per Distanz“[⁶](#freud-07-12-1062) auftrat, findet ihre Erklärung darin, daß Hans keinen Kameraden und keine Gespielin hat. Zur normalen Entwicklung des Kindes gehört offenbar reichlicher Verkehr mit anderen Kindern.“
 
 <!-- id: freud-07-12-1062 -->
 
@@ -685,30 +674,33 @@ Es ist dies der erste, aber nicht der letzte Zug von Homosexualität, dem wir be
 
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 60 -->
+<!-- gw-order: 59 -->
 <!-- gw-note-anchor: freud-07-12-0055 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0055) W. Busch: Und die Liebe per Distanz,
+> [6)](#freud-07-12-0055) W. Busch: Und die Liebe per Distanz,
+>
+> <!-- id: freud-07-12-1063 -->
+> <!-- gw-pages: 252 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 60 -->
+> <!-- gw-note-anchor: freud-07-12-0055 -->
+> <!-- gw-note-head: freud-07-12-1062 -->
+> <!-- gw-type: note -->
+> <a id="freud-07-12-1063"></a>Kurzgesagt, mißfällt mir ganz.
 
-<!-- gw-navigation -->
-[↪](#freud-07-12-1063)
+<!-- id: freud-07-12-0056 -->
 
-<!-- id: freud-07-12-1063 -->
+<a id="freud-07-12-0056"></a>
 
-<a id="freud-07-12-1063"></a>
-
-<!-- gw-pages: 252 -->
+<!-- gw-pages: 252,253 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
-<!-- gw-note-anchor: freud-07-12-0055 -->
-<!-- gw-note-head: freud-07-12-1062 -->
-<!-- gw-type: note -->
+<!-- gw-type: body -->
 
-> Kurzgesagt, mißfällt mir ganz.
-
-<!-- gw-navigation -->
-[↩](#freud-07-12-1062)
+„Dieser wird dann Hans zuteil, als wir kurz darauf ($4\frac{1}{2}$ Jahre) zum Sommeraufenthalte nach Gmunden übersiedeln. In unserem Hause sind seine Spielgefährten die Kinder des Hausherrn: Franzl (etwa 12 Jahre), Fritzl (8 Jahre), Olga (7 Jahre), Berta (5 Jahre) und überdies die Nachbarkinder: Anna (10 Jahre) und noch zwei Mäderl im Alter von 9 und 7 Jahren, deren Namen ich nicht mehr weiß. Sein Liebling ist Fritzl, den er oft umarmt und seiner Liebe versichert. Er wird einmal gefragt: „Welches von den Mäderln hast du denn am liebsten?“ Er antwortet: „Den Fritzl.“ Gleichzeitig ist er gegen die Mädchen sehr aggressiv, männlich, erobernd, umarmt sie und küßt sie ab, was sich namentlich Berta ganz gerne gefallen läßt. Als Berta eines Abends aus dem Zimmer kommt, umhalst er sie und sagt im zärtlichsten Tone: „Berta, du bist aber lieb“, was ihn übrigens nicht hindert, auch die anderen zu küssen und seiner Liebe zu versichern. Auch die etwa 14 Jahre alte Mariedl, ebenfalls eine Tochter des Hausherrn, die mit ihm spielt, hat er gerne und sagt eines Abends, als er zu Bette gebracht wird: „Die Mariedl soll bei mir schlafen.“ Auf die Antwort: „Das geht nicht,“ sagt er: „So soll sie bei der Mammi oder dem Vatti schlafen.“ Man erwidert ihm: „Auch das geht nicht, die Mariedl muß bei ihren Eltern schlafen“, und nun entwickelt sich folgender Dialog:
 
 <!-- id: freud-07-12-0057 -->
 
@@ -884,18 +876,7 @@ Mama: „Weil es unanständig ist.“
 <!-- gw-order: 77 -->
 <!-- gw-type: body -->
 
-Hans (lachend): „Aber lustig!“[¹](#freud-07-12-1064)
-
-<!-- id: freud-07-12-0073 -->
-
-<a id="freud-07-12-0073"></a>
-
-<!-- gw-pages: 255,256 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 78 -->
-<!-- gw-type: body -->
-
-Ein etwa gleichzeitiger Traum unseres Hans kontrastiert recht auffällig mit der Dreistigkeit, die er gegen die Mutter gezeigt hat. Es ist der erste durch Entstellung unkenntliche Traum des Kindes. Dem Scharfsinne des Vaters ist es aber gelungen, ihm die Lösung abzugewinnen.
+Hans (lachend): „Aber lustig!“[⁷](#freud-07-12-1064)
 
 <!-- id: freud-07-12-1064 -->
 
@@ -903,11 +884,24 @@ Ein etwa gleichzeitiger Traum unseres Hans kontrastiert recht auffällig mit der
 
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 79 -->
+<!-- gw-order: 78 -->
 <!-- gw-note-anchor: freud-07-12-0072 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0072) Einen ähnlichen Verführungsversuch berichtete mir eine selbst neurotische Mutter, die an die infantile Masturbation nicht glauben wollte, von ihrem $3\frac{1}{2}$ Jahre alten Töchterchen. Sie hatte der Kleinen Unterhöschen anfertigen lassen und probierte nun, ob sie nicht im Schritt zu eng seien, indem sie mit ihrer Hand an der Innenfläche des Oberschenkels nach aufwärts strich. Die Kleine schloß plötzlich die Beine über die Hand zusammen und bat: „Mama, laß die Hand doch da. Das tut so gut.“
+> [7)](#freud-07-12-0072) Einen ähnlichen Verführungsversuch berichtete mir eine selbst neurotische Mutter, die an die infantile Masturbation nicht glauben wollte, von ihrem $3\frac{1}{2}$ Jahre alten Töchterchen. Sie hatte der Kleinen Unterhöschen anfertigen lassen und probierte nun, ob sie nicht im Schritt zu eng seien, indem sie mit ihrer Hand an der Innenfläche des Oberschenkels nach aufwärts strich. Die Kleine schloß plötzlich die Beine über die Hand zusammen und bat: „Mama, laß die Hand doch da. Das tut so gut.“
+
+<!-- id: freud-07-12-0073 -->
+
+<a id="freud-07-12-0073"></a>
+
+<!-- gw-pages: 255,256 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 79 -->
+<!-- gw-type: body -->
+
+Ein etwa gleichzeitiger Traum unseres Hans kontrastiert recht auffällig mit der Dreistigkeit, die er gegen die Mutter gezeigt hat. Es ist der erste durch Entstellung unkenntliche Traum des Kindes. Dem Scharfsinne des Vaters ist es aber gelungen, ihm die Lösung abzugewinnen.
 
 <!-- id: freud-07-12-0074 -->
 
@@ -1138,18 +1132,7 @@ Die ersten Mitteilungen aber, die aus den ersten Jännertagen dieses Jahres, 190
 <!-- gw-order: 100 -->
 <!-- gw-type: body -->
 
-„Etwa am 5. Jänner kam er früh zur Mama ins Bett und sagte bei diesem Anlasse: „Weißt du, was Tante M. gesagt hat: „Er hat aber ein liebes Pischl[¹](#freud-07-12-1067).“ (Tante M. hatte vor 4 Wochen bei uns gewohnt; sie sah einmal zu, wie meine Frau den Knaben badete, und sagte Obiges tatsächlich leise zu meiner Frau. Hans hat es gehört und suchte es zu verwerten.)“
-
-<!-- id: freud-07-12-0096 -->
-
-<a id="freud-07-12-0096"></a>
-
-<!-- gw-pages: 259,260 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 101 -->
-<!-- gw-type: body -->
-
-„Am 7. Jänner geht er mit dem Kindermädchen wie gewöhnlich in den Stadtpark, fängt auf der Straße an zu weinen und verlangt, daß man mit ihm nach Hause gehe, er wolle mit der Mammi „schmeicheln“. Zu Hause befragt, weshalb er nicht weiter gehen wollte und geweint hat, will er es nicht sagen. Bis zum Abend ist er heiter wie gewöhnlich; abends bekommt er sichtlich Angst, weint und ist von der Mama nicht fortzubringen; er will wieder schmeicheln. Dann wird er wieder heiter und schläft gut.“
+„Etwa am 5. Jänner kam er früh zur Mama ins Bett und sagte bei diesem Anlasse: „Weißt du, was Tante M. gesagt hat: „Er hat aber ein liebes Pischl[⁸](#freud-07-12-1067).“ (Tante M. hatte vor 4 Wochen bei uns gewohnt; sie sah einmal zu, wie meine Frau den Knaben badete, und sagte Obiges tatsächlich leise zu meiner Frau. Hans hat es gehört und suchte es zu verwerten.)“
 
 <!-- id: freud-07-12-1067 -->
 
@@ -1157,11 +1140,24 @@ Die ersten Mitteilungen aber, die aus den ersten Jännertagen dieses Jahres, 190
 
 <!-- gw-pages: 259 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 102 -->
+<!-- gw-order: 101 -->
 <!-- gw-note-anchor: freud-07-12-0095 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0095) Pischl = Genitale. Liebkosungen der Kindergenitalien in Worten oder auch Tätlichkeiten von seiten zärtlicher Verwandter, mitunter auch der Eltern selbst, gehören zu den gewöhnlichsten Vorkommnissen, von denen die Psychoanalysen voll sind.
+> [8)](#freud-07-12-0095) Pischl = Genitale. Liebkosungen der Kindergenitalien in Worten oder auch Tätlichkeiten von seiten zärtlicher Verwandter, mitunter auch der Eltern selbst, gehören zu den gewöhnlichsten Vorkommnissen, von denen die Psychoanalysen voll sind.
+
+<!-- id: freud-07-12-0096 -->
+
+<a id="freud-07-12-0096"></a>
+
+<!-- gw-pages: 259,260 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 102 -->
+<!-- gw-type: body -->
+
+„Am 7. Jänner geht er mit dem Kindermädchen wie gewöhnlich in den Stadtpark, fängt auf der Straße an zu weinen und verlangt, daß man mit ihm nach Hause gehe, er wolle mit der Mammi „schmeicheln“. Zu Hause befragt, weshalb er nicht weiter gehen wollte und geweint hat, will er es nicht sagen. Bis zum Abend ist er heiter wie gewöhnlich; abends bekommt er sichtlich Angst, weint und ist von der Mama nicht fortzubringen; er will wieder schmeicheln. Dann wird er wieder heiter und schläft gut.“
 
 <!-- id: freud-07-12-0097 -->
 
@@ -1216,7 +1212,7 @@ Auch seine, an zwei Abenden hintereinander vor dem Schlafengehen wiederholten, �
 <!-- gw-order: 107 -->
 <!-- gw-type: body -->
 
-Die Angst entspricht also verdrängter Sehnsucht, aber sie ist nicht dasselbe wie die Sehnsucht; die Verdrängung steht auch für etwas. Die Sehnsucht läßt sich voll in Befriedigung verwandeln, wenn man ihr das ersehnte Objekt zuführt; bei der Angst nützt diese Therapie nichts mehr, sie bleibt, auch wenn die Sehnsucht befriedigt sein könnte, sie ist nicht mehr voll in Libido zurückzuverwandeln; die Libido wird durch irgend etwas in der Verdrängung zurückgehalten[¹](#freud-07-12-1068). Dies zeigt sich bei Hans auf dem nächsten Spaziergange, den die Mutter mit ihm macht. Er ist jetzt mit der Mutter und hat doch Angst, d. h. ungestillte Sehnsucht nach ihr. Freilich, die Angst ist geringer, er läßt sich ja doch zum Spaziergange bewegen, während er das Dienstmädchen zum Umkehren gezwungen hat; auch ist die Straße nicht der richtige Ort fürs „Schmeicheln“, oder was der kleine Verliebte sonst möchte. Aber die Angst hat die Probe bestanden und muß jetzt ein Objekt finden. Auf diesem Spaziergange äußert er zunächst die Furcht, daß ihn ein Pferd beißen werde. Woher das Material dieser Phobie stammt? Wahrscheinlich aus jenen noch unbekannten Komplexen, die zur Verdrängung beigetragen haben und die Libido zur Mutter im verdrängten Zustand erhalten. Das ist noch ein Rätsel des Falles, dessen weitere Entwicklung wir nun verfolgen müssen, um die Lösung zu finden. Gewisse. Anhaltspunkte, die wahrscheinlich verläßlich sind, hat uns der Vater schon gegeben, daß er die Pferde wegen ihrer großen Wiwimacher immer mit Interesse beobachtet, daß er angenommen, die Mama müsse einen Wiwimacher haben wie ein Pferd u. dgl. So könnte man meinen, das Pferd sei nur ein Ersatz für die Mama. Aber was soll es heißen, daß Hans am Abend die Furcht äußert, das Pferd werde ins Zimmer kommen? Eine dumme Angstidee eines kleinen Kindes, wird man sagen. Aber die Neurose sagt nichts Dummes, so wenig wie der Traum. Wir schimpfen immer dann, wenn wir nichts verstehen. Das heißt, sich die Aufgabe leicht machen.
+Die Angst entspricht also verdrängter Sehnsucht, aber sie ist nicht dasselbe wie die Sehnsucht; die Verdrängung steht auch für etwas. Die Sehnsucht läßt sich voll in Befriedigung verwandeln, wenn man ihr das ersehnte Objekt zuführt; bei der Angst nützt diese Therapie nichts mehr, sie bleibt, auch wenn die Sehnsucht befriedigt sein könnte, sie ist nicht mehr voll in Libido zurückzuverwandeln; die Libido wird durch irgend etwas in der Verdrängung zurückgehalten[⁹](#freud-07-12-1068). Dies zeigt sich bei Hans auf dem nächsten Spaziergange, den die Mutter mit ihm macht. Er ist jetzt mit der Mutter und hat doch Angst, d. h. ungestillte Sehnsucht nach ihr. Freilich, die Angst ist geringer, er läßt sich ja doch zum Spaziergange bewegen, während er das Dienstmädchen zum Umkehren gezwungen hat; auch ist die Straße nicht der richtige Ort fürs „Schmeicheln“, oder was der kleine Verliebte sonst möchte. Aber die Angst hat die Probe bestanden und muß jetzt ein Objekt finden. Auf diesem Spaziergange äußert er zunächst die Furcht, daß ihn ein Pferd beißen werde. Woher das Material dieser Phobie stammt? Wahrscheinlich aus jenen noch unbekannten Komplexen, die zur Verdrängung beigetragen haben und die Libido zur Mutter im verdrängten Zustand erhalten. Das ist noch ein Rätsel des Falles, dessen weitere Entwicklung wir nun verfolgen müssen, um die Lösung zu finden. Gewisse. Anhaltspunkte, die wahrscheinlich verläßlich sind, hat uns der Vater schon gegeben, daß er die Pferde wegen ihrer großen Wiwimacher immer mit Interesse beobachtet, daß er angenommen, die Mama müsse einen Wiwimacher haben wie ein Pferd u. dgl. So könnte man meinen, das Pferd sei nur ein Ersatz für die Mama. Aber was soll es heißen, daß Hans am Abend die Furcht äußert, das Pferd werde ins Zimmer kommen? Eine dumme Angstidee eines kleinen Kindes, wird man sagen. Aber die Neurose sagt nichts Dummes, so wenig wie der Traum. Wir schimpfen immer dann, wenn wir nichts verstehen. Das heißt, sich die Aufgabe leicht machen.
 
 <!-- id: freud-07-12-1068 -->
 
@@ -1226,9 +1222,11 @@ Die Angst entspricht also verdrängter Sehnsucht, aber sie ist nicht dasselbe wi
 <!-- gw-status: collated -->
 <!-- gw-order: 108 -->
 <!-- gw-note-anchor: freud-07-12-0101 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0101) Ehrlich gesagt, wir heißen eben eine ängstlich-sehnsüchtige Empfindung von dem Momente an eine pathologische Angst, wenn sie nicht mehr durch die Zuführung des ersehnten Objektes aufzuheben ist..
+> [9)](#freud-07-12-0101) Ehrlich gesagt, wir heißen eben eine ängstlich-sehnsüchtige Empfindung von dem Momente an eine pathologische Angst, wenn sie nicht mehr durch die Zuführung des ersehnten Objektes aufzuheben ist..
 
 <!-- id: freud-07-12-0102 -->
 
@@ -1283,18 +1281,7 @@ Die nächsten Nachrichten über unsern Hans umfassen die Zeit vom 1. bis zum 17.
 <!-- gw-order: 113 -->
 <!-- gw-type: body -->
 
-„Der Aufklärung[¹](#freud-07-12-1069) folgt eine ruhigere Zeit, in der Hans ohne besondere Schwierigkeit zu bewegen ist, täglich in den Stadtpark spazieren zu gehen. Seine Furcht vor Pferden verwandelt sich mehr und mehr in den Zwang, auf Pferde hinzusehen. Er sagt: „Ich muß auf die Pferde sehen und dann fürchte ich mich.“
-
-<!-- id: freud-07-12-0107 -->
-
-<a id="freud-07-12-0107"></a>
-
-<!-- gw-pages: 264,265 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 114 -->
-<!-- gw-type: body -->
-
-„Nach einer Influenza, die ihn für zwei Wochen ans Bett fesselt, verstärkt sich die Phobie wieder so sehr, daß er nicht zu bewegen ist, auszugehen; höchstens geht er auf den Balkon. Sonntags fährt er jede Woche mit mir nach Lainz[²](#freud-07-12-1070), weil an diesem Tage wenig Wagen auf der Straße zu sehen sind, und er zur Bahnstation nur einen kurzen Weg hat. In Lainz weigert er sich einmal, aus dem Garten heraus spazieren zu gehen, weil ein Wagen vor dem Garten steht. Nach einer weiteren Woche, die er zu Hause bleiben muß, weil ihm die Mandeln geschnitten wurden, verstärkt sich die Phobie wieder sehr. Er geht zwar auf den Balkon, aber nicht spazieren, d. h. er kehrt, wenn er zum Haustor kommt, rasch wieder um.“
+„Der Aufklärung[¹⁰](#freud-07-12-1069) folgt eine ruhigere Zeit, in der Hans ohne besondere Schwierigkeit zu bewegen ist, täglich in den Stadtpark spazieren zu gehen. Seine Furcht vor Pferden verwandelt sich mehr und mehr in den Zwang, auf Pferde hinzusehen. Er sagt: „Ich muß auf die Pferde sehen und dann fürchte ich mich.“
 
 <!-- id: freud-07-12-1069 -->
 
@@ -1302,11 +1289,24 @@ Die nächsten Nachrichten über unsern Hans umfassen die Zeit vom 1. bis zum 17.
 
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 115 -->
+<!-- gw-order: 114 -->
 <!-- gw-note-anchor: freud-07-12-0106 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0106) Was seine Angst bedeute; noch nichts über den Wiwimacher der Frauen.
+> [10)](#freud-07-12-0106) Was seine Angst bedeute; noch nichts über den Wiwimacher der Frauen.
+
+<!-- id: freud-07-12-0107 -->
+
+<a id="freud-07-12-0107"></a>
+
+<!-- gw-pages: 264,265 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 115 -->
+<!-- gw-type: body -->
+
+„Nach einer Influenza, die ihn für zwei Wochen ans Bett fesselt, verstärkt sich die Phobie wieder so sehr, daß er nicht zu bewegen ist, auszugehen; höchstens geht er auf den Balkon. Sonntags fährt er jede Woche mit mir nach Lainz[¹¹](#freud-07-12-1070), weil an diesem Tage wenig Wagen auf der Straße zu sehen sind, und er zur Bahnstation nur einen kurzen Weg hat. In Lainz weigert er sich einmal, aus dem Garten heraus spazieren zu gehen, weil ein Wagen vor dem Garten steht. Nach einer weiteren Woche, die er zu Hause bleiben muß, weil ihm die Mandeln geschnitten wurden, verstärkt sich die Phobie wieder sehr. Er geht zwar auf den Balkon, aber nicht spazieren, d. h. er kehrt, wenn er zum Haustor kommt, rasch wieder um.“
 
 <!-- id: freud-07-12-1070 -->
 
@@ -1316,9 +1316,11 @@ Die nächsten Nachrichten über unsern Hans umfassen die Zeit vom 1. bis zum 17.
 <!-- gw-status: collated -->
 <!-- gw-order: 116 -->
 <!-- gw-note-anchor: freud-07-12-0107 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-12-0107) Vorort von Wien, wo die Großeltern wohnen.
+> [11)](#freud-07-12-0107) Vorort von Wien, wo die Großeltern wohnen.
 
 <!-- id: freud-07-12-0108 -->
 
@@ -1351,7 +1353,21 @@ Er: „Aber ein Wiwimacher beißt doch nicht.“
 <!-- gw-order: 119 -->
 <!-- gw-type: body -->
 
-Ich: „Vielleicht doch,“ worauf er mir lebhaft beweisen will, daß es wirklich ein weißes Pferd war[¹](#freud-07-12-1071).“
+Ich: „Vielleicht doch,“ worauf er mir lebhaft beweisen will, daß es wirklich ein weißes Pferd war[¹²](#freud-07-12-1071).“
+
+<!-- id: freud-07-12-1071 -->
+
+<a id="freud-07-12-1071"></a>
+
+<!-- gw-pages: 265 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 120 -->
+<!-- gw-note-anchor: freud-07-12-0110 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [12)](#freud-07-12-0110) Der Vater hat keinen Grund zu bezweifeln, daß Hans hier eine wirkliche Begebenheit erzählt hat. — Die Juckempfindungen an der Eichel, welche die Kinder zur Berührung veranlassen, werden übrigens in der Regel so beschrieben: Es beißt mich.
 
 <!-- id: freud-07-12-0111 -->
 
@@ -1359,7 +1375,7 @@ Ich: „Vielleicht doch,“ worauf er mir lebhaft beweisen will, daß es wirklic
 
 <!-- gw-pages: 265 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 120 -->
+<!-- gw-order: 121 -->
 <!-- gw-type: body -->
 
 Am 2. März sage ich ihm, wie er sich wieder fürchtet: „Weißt du was? Die Dummheit“ — so nennt er seine Phobie — wird schwächer werden, wenn du öfter spazieren gehst. Jetzt ist sie so stark, weil du nicht aus dem Hause herausgekommen bist, weil du krank warst.“
@@ -1370,22 +1386,10 @@ Am 2. März sage ich ihm, wie er sich wieder fürchtet: „Weißt du was? Die Du
 
 <!-- gw-pages: 265 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 121 -->
+<!-- gw-order: 122 -->
 <!-- gw-type: body -->
 
 Er: „O nein, sie ist so stark, weil ich immer wieder die Hand zum Wiwimacher gebe jede Nacht.“
-
-<!-- id: freud-07-12-1071 -->
-
-<a id="freud-07-12-1071"></a>
-
-<!-- gw-pages: 265 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 122 -->
-<!-- gw-note-anchor: freud-07-12-0110 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0110) Der Vater hat keinen Grund zu bezweifeln, daß Hans hier eine wirkliche Begebenheit erzählt hat. — Die Juckempfindungen an der Eichel, welche die Kinder zur Berührung veranlassen, werden übrigens in der Regel so beschrieben: Es beißt mich.
 
 <!-- id: freud-07-12-0113 -->
 
@@ -1583,7 +1587,7 @@ Ich: „Sie haben keinen solchen Wiwimacher wie du. Hast du noch nicht gesehen, 
 <!-- gw-order: 140 -->
 <!-- gw-type: body -->
 
-„Abends ist der nervöse Anfall und das Bedürfnis nach Schmeicheln schwächer als an früheren Tagen. Am nächsten Tage wird er von der Mama in die Stadt mitgenommen, hat auf der Gasse große Furcht. Tags darauf bleibt er zu Hause und ist sehr lustig. Am nächsten Morgen kommt er gegen 6 Uhr ängstlich auf. Auf die Frage, was er habe, erzählt er: „Ich habe den Finger ganz wenig zum Wiwimacher gegeben. Da hab’ ich die Mammi ganz nackt im Hemde gesehen und sie hat den Wiwimacher sehen lassen. Ich hab’ der Grete[¹](#freud-07-12-1072), meiner Grete, gezeigt, was die Mama macht, und hab’ ihr meinen Wiwimacher gezeigt. Dann hab’ ich die Hand schnell vom Wiwimacher weggegeben.“ Auf meinen Einwand, es kann nur heißen: im Hemd oder ganz nackt, sagt Hans: „Sie war im Hemd, aber das Hemd war so kurz, daß ich den Wiwimacher gesehen hab’.“
+„Abends ist der nervöse Anfall und das Bedürfnis nach Schmeicheln schwächer als an früheren Tagen. Am nächsten Tage wird er von der Mama in die Stadt mitgenommen, hat auf der Gasse große Furcht. Tags darauf bleibt er zu Hause und ist sehr lustig. Am nächsten Morgen kommt er gegen 6 Uhr ängstlich auf. Auf die Frage, was er habe, erzählt er: „Ich habe den Finger ganz wenig zum Wiwimacher gegeben. Da hab’ ich die Mammi ganz nackt im Hemde gesehen und sie hat den Wiwimacher sehen lassen. Ich hab’ der Grete[¹³](#freud-07-12-1072), meiner Grete, gezeigt, was die Mama macht, und hab’ ihr meinen Wiwimacher gezeigt. Dann hab’ ich die Hand schnell vom Wiwimacher weggegeben.“ Auf meinen Einwand, es kann nur heißen: im Hemd oder ganz nackt, sagt Hans: „Sie war im Hemd, aber das Hemd war so kurz, daß ich den Wiwimacher gesehen hab’.“
 
 <!-- id: freud-07-12-1072 -->
 
@@ -1593,9 +1597,11 @@ Ich: „Sie haben keinen solchen Wiwimacher wie du. Hast du noch nicht gesehen, 
 <!-- gw-status: collated -->
 <!-- gw-order: 141 -->
 <!-- gw-note-anchor: freud-07-12-0130 -->
+<!-- gw-note-number: 13 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0130) Grete ist eines der Gmundner Mäderl, von der Hans gerade jetzt phantasiert; er spricht und spielt mit ihr.
+> [13)](#freud-07-12-0130) Grete ist eines der Gmundner Mäderl, von der Hans gerade jetzt phantasiert; er spricht und spielt mit ihr.
 
 <!-- id: freud-07-12-0131 -->
 
@@ -1694,7 +1700,21 @@ Ich: „Aber er hat ein sehr schönes Mäderl.“ — Darauf hat er bereitwillig
 <!-- gw-order: 150 -->
 <!-- gw-type: body -->
 
-Hans: „Aber ich habe noch nie von den großen Tieren den Wiwimacher gesehen[¹](#freud-07-12-1073).“
+Hans: „Aber ich habe noch nie von den großen Tieren den Wiwimacher gesehen[¹⁴](#freud-07-12-1073).“
+
+<!-- id: freud-07-12-1073 -->
+
+<a id="freud-07-12-1073"></a>
+
+<!-- gw-pages: 269 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 151 -->
+<!-- gw-note-anchor: freud-07-12-0140 -->
+<!-- gw-note-number: 14 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [14)](#freud-07-12-0140) Das ist falsch. Vergleiche seinen Ausruf beim Löwenkäfig, p. 246. Wahrscheinlich beginnendes Vergessen infolge der Verdrängung.
 
 <!-- id: freud-07-12-0141 -->
 
@@ -1702,7 +1722,7 @@ Hans: „Aber ich habe noch nie von den großen Tieren den Wiwimacher gesehen[¹
 
 <!-- gw-pages: 269 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 151 -->
+<!-- gw-order: 152 -->
 <!-- gw-type: body -->
 
 Ich: „Aber vom Pferde doch und das Pferd ist auch ein großes Tier.“
@@ -1713,7 +1733,7 @@ Ich: „Aber vom Pferde doch und das Pferd ist auch ein großes Tier.“
 
 <!-- gw-pages: 269 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 152 -->
+<!-- gw-order: 153 -->
 <!-- gw-type: body -->
 
 Hans: „Oh, vom Pferd oft. Einmal in Gmunden, wie der Wagen vor dem Hause gestanden ist, einmal vor dem Hauptzollamt.“
@@ -1724,7 +1744,7 @@ Hans: „Oh, vom Pferd oft. Einmal in Gmunden, wie der Wagen vor dem Hause gesta
 
 <!-- gw-pages: 269 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 153 -->
+<!-- gw-order: 154 -->
 <!-- gw-type: body -->
 
 Ich: „Wie du klein warst, bist du wahrscheinlich in Gmunden in einen Stall gegangen ......
@@ -1735,7 +1755,7 @@ Ich: „Wie du klein warst, bist du wahrscheinlich in Gmunden in einen Stall geg
 
 <!-- gw-pages: 269 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 154 -->
+<!-- gw-order: 155 -->
 <!-- gw-type: body -->
 
 Hans (unterbrechend): „Ja, jeden Tag, wenn in Gmunden die Pferde nach Haus gekommen sind, bin ich in den Stall gegangen.“
@@ -1746,7 +1766,7 @@ Hans (unterbrechend): „Ja, jeden Tag, wenn in Gmunden die Pferde nach Haus gek
 
 <!-- gw-pages: 269 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 155 -->
+<!-- gw-order: 156 -->
 <!-- gw-type: body -->
 
 Ich: „— und hast dich wahrscheinlich gefürchtet, wie du einmal den großen Wiwimacher vom Pferde gesehen hast, aber davor brauchst du dich nicht zu fürchten. Große Tiere haben große Wiwimacher, kleine Tiere kleine Wiwimacher.“
@@ -1757,7 +1777,7 @@ Ich: „— und hast dich wahrscheinlich gefürchtet, wie du einmal den großen 
 
 <!-- gw-pages: 269 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 156 -->
+<!-- gw-order: 157 -->
 <!-- gw-type: body -->
 
 Hans: „Und alle Menschen haben Wiwimacher, und der Wiwimacher wächst mit mir, wenn ich größer werde; er ist ja angewachsen.“
@@ -1768,22 +1788,10 @@ Hans: „Und alle Menschen haben Wiwimacher, und der Wiwimacher wächst mit mir,
 
 <!-- gw-pages: 269 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 157 -->
+<!-- gw-order: 158 -->
 <!-- gw-type: body -->
 
 „Damit schloß das Gespräch. In den folgenden Tagen scheint die Furcht wieder etwas größer; er traut sich kaum vors Haustor, wohin man ihn nach dem Essen führt.“
-
-<!-- id: freud-07-12-1073 -->
-
-<a id="freud-07-12-1073"></a>
-
-<!-- gw-pages: 269 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 158 -->
-<!-- gw-note-anchor: freud-07-12-0140 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0140) Das ist falsch. Vergleiche seinen Ausruf beim Löwenkäfig, p. 246. Wahrscheinlich beginnendes Vergessen infolge der Verdrängung.
 
 <!-- id: freud-07-12-0148 -->
 
@@ -1816,18 +1824,7 @@ Die sonderbare Bemerkung Hansens: „er ist ja angewachsen,“ läßt im Zusamme
 <!-- gw-order: 161 -->
 <!-- gw-type: body -->
 
-Die Aufklärung, die Hans vor kurzem erhalten hat, daß Frauen wirklich keinen Wiwimacher haben, kann nur erschütternd auf sein Selbstvertrauen und erweckend auf den Kastrationskomplex gewirkt haben. Darum sträubte er sich auch gegen sie, und darum blieb ein therapeutischer Erfolg dieser Mitteilung aus: Soll es also wirklich lebende Wesen geben, die keinen Wiwimacher besitzen? Dann wäre es ja nicht mehr so unglaublich, daß man ihm den Wiwimacher wegnehmen, ihn gleichsam zum Weibe machen könnte&#33;[¹](#freud-07-12-1074)
-
-<!-- id: freud-07-12-0151 -->
-
-<a id="freud-07-12-0151"></a>
-
-<!-- gw-pages: 271,272 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 162 -->
-<!-- gw-type: body -->
-
-„In der Nacht vom 27. zum 28. überrascht uns Hans dadurch, daß er mitten im Dunkel aus seinem Bette aufsteht und zu uns ins Bett kommt. Sein Zimmer ist durch ein Kabinett von unserem Schlafzimmer getrennt. Wir fragen ihn, weshalb; ob er sich vielleicht gefürchtet habe. Er sagt: „Nein, ich werde es morgen sagen,“ schläft in unserem Bette ein und wird dann in seines zurückgetragen.“
+Die Aufklärung, die Hans vor kurzem erhalten hat, daß Frauen wirklich keinen Wiwimacher haben, kann nur erschütternd auf sein Selbstvertrauen und erweckend auf den Kastrationskomplex gewirkt haben. Darum sträubte er sich auch gegen sie, und darum blieb ein therapeutischer Erfolg dieser Mitteilung aus: Soll es also wirklich lebende Wesen geben, die keinen Wiwimacher besitzen? Dann wäre es ja nicht mehr so unglaublich, daß man ihm den Wiwimacher wegnehmen, ihn gleichsam zum Weibe machen könnte&#33;[¹⁵](#freud-07-12-1074)
 
 <!-- id: freud-07-12-1074 -->
 
@@ -1835,11 +1832,24 @@ Die Aufklärung, die Hans vor kurzem erhalten hat, daß Frauen wirklich keinen W
 
 <!-- gw-pages: 271 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 163 -->
+<!-- gw-order: 162 -->
 <!-- gw-note-anchor: freud-07-12-0150 -->
+<!-- gw-note-number: 15 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0150) Ich kann den Zusammenhang nicht so weit unterbrechen, um darzutun, wieviel Typisches an diesen unbewußten Gedankengängen ist, die ich hier dem kleinen Hans zumute. Der Kastrationskomplex ist die tiefste unbewußte Wurzel des Antisemitismus, denn schon in der Kinderstube hört der Knabe, daß dem Juden etwas am Penis — er meint, ein Stück des Penis — abgeschnitten werde, und dies gibt ihm das Recht, den Juden zu verachten. Auch die Überhebung über das Weib hat keine stärkere unbewußte Wurzel. Weininger, jener hochbegabte und sexuell gestörte junge Philosoph, der nach seinem merkwürdigen Buche „Geschlecht und Charakter“ sein Leben durch Selbstmord beendigte, hat in einem vielbemerkten Kapitel den Juden und das Weib mit der gleichen Feindschaft bedacht und mit den nämlichen Schmähungen überhäuft. Weininger stand als Neurotiker völlig unter der Herrschaft infantiler Komplexe; die Beziehung zum Kastrationskomplex ist das dem Juden und dem Weibe dort Gemeinsame.
+> [15)](#freud-07-12-0150) Ich kann den Zusammenhang nicht so weit unterbrechen, um darzutun, wieviel Typisches an diesen unbewußten Gedankengängen ist, die ich hier dem kleinen Hans zumute. Der Kastrationskomplex ist die tiefste unbewußte Wurzel des Antisemitismus, denn schon in der Kinderstube hört der Knabe, daß dem Juden etwas am Penis — er meint, ein Stück des Penis — abgeschnitten werde, und dies gibt ihm das Recht, den Juden zu verachten. Auch die Überhebung über das Weib hat keine stärkere unbewußte Wurzel. Weininger, jener hochbegabte und sexuell gestörte junge Philosoph, der nach seinem merkwürdigen Buche „Geschlecht und Charakter“ sein Leben durch Selbstmord beendigte, hat in einem vielbemerkten Kapitel den Juden und das Weib mit der gleichen Feindschaft bedacht und mit den nämlichen Schmähungen überhäuft. Weininger stand als Neurotiker völlig unter der Herrschaft infantiler Komplexe; die Beziehung zum Kastrationskomplex ist das dem Juden und dem Weibe dort Gemeinsame.
+
+<!-- id: freud-07-12-0151 -->
+
+<a id="freud-07-12-0151"></a>
+
+<!-- gw-pages: 271,272 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 163 -->
+<!-- gw-type: body -->
+
+„In der Nacht vom 27. zum 28. überrascht uns Hans dadurch, daß er mitten im Dunkel aus seinem Bette aufsteht und zu uns ins Bett kommt. Sein Zimmer ist durch ein Kabinett von unserem Schlafzimmer getrennt. Wir fragen ihn, weshalb; ob er sich vielleicht gefürchtet habe. Er sagt: „Nein, ich werde es morgen sagen,“ schläft in unserem Bette ein und wird dann in seines zurückgetragen.“
 
 <!-- id: freud-07-12-0152 -->
 
@@ -1993,7 +2003,7 @@ Ich: „Was soll das heißen: eine zerwutzelte Giraffe? Du weißt ja, daß man e
 <!-- gw-order: 177 -->
 <!-- gw-type: body -->
 
-Er: „Ich weiß’ ja. Ich hab's halt geglaubt. Es gibt’s ja eh net auf der Welt.[¹](#freud-07-12-1075) Die zerwutzelte ist ganz gelegen auf dem Fußboden, und ich hab’ sie weggenommen, mit den Händen genommen.“
+Er: „Ich weiß’ ja. Ich hab's halt geglaubt. Es gibt’s ja eh net auf der Welt.[¹⁶](#freud-07-12-1075) Die zerwutzelte ist ganz gelegen auf dem Fußboden, und ich hab’ sie weggenommen, mit den Händen genommen.“
 
 <!-- id: freud-07-12-1075 -->
 
@@ -2003,9 +2013,11 @@ Er: „Ich weiß’ ja. Ich hab's halt geglaubt. Es gibt’s ja eh net auf der W
 <!-- gw-status: collated -->
 <!-- gw-order: 178 -->
 <!-- gw-note-anchor: freud-07-12-0165 -->
+<!-- gw-note-number: 16 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0165) Hans sagt es ganz bestimmt in seiner Sprache, es war eine Phantasie.
+> [16)](#freud-07-12-0165) Hans sagt es ganz bestimmt in seiner Sprache, es war eine Phantasie.
 
 <!-- id: freud-07-12-0166 -->
 
@@ -2203,18 +2215,7 @@ Ich: „Was noch?“
 <!-- gw-order: 196 -->
 <!-- gw-type: body -->
 
-Er: „Ein Gewehr zum Totschießen.[¹](#freud-07-12-1079)
-
-<!-- id: freud-07-12-1164 -->
-
-<a id="freud-07-12-1164"></a>
-
-<!-- gw-pages: 273 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 197 -->
-<!-- gw-type: body -->
-
-Seine Wünsche
+Er: „Ein Gewehr zum Totschießen.[¹⁷](#freud-07-12-1079)
 
 <!-- id: freud-07-12-1079 -->
 
@@ -2222,11 +2223,24 @@ Seine Wünsche
 
 <!-- gw-pages: 273 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 198 -->
+<!-- gw-order: 197 -->
 <!-- gw-note-anchor: freud-07-12-0183 -->
+<!-- gw-note-number: 17 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0183) Der Vater versucht hier in seiner Ratlosigkeit, die klassische Technik der Psychoanalyse zu üben. Diese führt nicht weit, aber was sie ergibt, kann doch im Lichte späterer Eröffnungen sinnvoll werden.
+> [17)](#freud-07-12-0183) Der Vater versucht hier in seiner Ratlosigkeit, die klassische Technik der Psychoanalyse zu üben. Diese führt nicht weit, aber was sie ergibt, kann doch im Lichte späterer Eröffnungen sinnvoll werden.
+
+<!-- id: freud-07-12-1164 -->
+
+<a id="freud-07-12-1164"></a>
+
+<!-- gw-pages: 273 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 198 -->
+<!-- gw-type: body -->
+
+Seine Wünsche
 
 <!-- id: freud-07-12-0184 -->
 
@@ -2391,7 +2405,21 @@ Am nächsten Morgen holt sich der Vater die Bestätigung seiner Deutung.
 <!-- gw-order: 213 -->
 <!-- gw-type: body -->
 
-„Auf der Bahn erkläre ich ihm die Giraffenphantasie, worauf er sagt: Ja, das ist richtig, und wie ich ihm sage, ich sei die große Giraffe, der lange Hals habe ihn an einen Wiwimacher erinnert, sagt er: „Die Mammi hat auch einen Hals wie eine Giraffe, das hab’ ich gesehen, wie sie sich den weißen Hals gewaschen hat.“[¹](#freud-07-12-1080)
+„Auf der Bahn erkläre ich ihm die Giraffenphantasie, worauf er sagt: Ja, das ist richtig, und wie ich ihm sage, ich sei die große Giraffe, der lange Hals habe ihn an einen Wiwimacher erinnert, sagt er: „Die Mammi hat auch einen Hals wie eine Giraffe, das hab’ ich gesehen, wie sie sich den weißen Hals gewaschen hat.“[¹⁸](#freud-07-12-1080)
+
+<!-- id: freud-07-12-1080 -->
+
+<a id="freud-07-12-1080"></a>
+
+<!-- gw-pages: 275 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 214 -->
+<!-- gw-note-anchor: freud-07-12-0198 -->
+<!-- gw-note-number: 18 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [18)](#freud-07-12-0198) Hans bestätigt nur die Deutung der beiden Giraffen auf Vater und Mutter, nicht die sexuelle Symbolik, die in der Giraffe selbst eine Vertretung des Penis erblicken will. Wahrscheinlich hat diese Symbolik recht, aber von Hans kann man wahrlich nicht mehr verlangen.
 
 <!-- id: freud-07-12-0199 -->
 
@@ -2399,7 +2427,7 @@ Am nächsten Morgen holt sich der Vater die Bestätigung seiner Deutung.
 
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 214 -->
+<!-- gw-order: 215 -->
 <!-- gw-type: body -->
 
 „Am Montag, 30. März, früh, kommt Hans zu mir und sagt: „Du, heut hab’ ich mir zwei Sachen gedacht. Die erste? Ich bin mit dir in Schönbrunn gewesen bei den Schafen, und dann sind wir unter den Stricken durchgekrochen, und das haben wir dann dem Wachmanne beim Eingang des Gartens gesagt, und der hat uns zusammengepackt.“ Das zweite hat er vergessen.
@@ -2410,22 +2438,10 @@ Am nächsten Morgen holt sich der Vater die Bestätigung seiner Deutung.
 
 <!-- gw-pages: 275,276 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 215 -->
+<!-- gw-order: 216 -->
 <!-- gw-type: body -->
 
 „Ich bemerke dazu: Als wir am Sonntag zu den Schafen gehen wollten, war dieser Raum durch einen Strick abgesperrt, so daß wir nicht hingehen konnten. Hans war sehr verwundert, daß man einen Raum nur mit einem Stricke absperrt, unter dem man doch leicht durchschlüpfen kann. Ich sagte ihm, anständige Menschen kriechen nicht unter den Strick. Er meinte, es ist ja ganz leicht, worauf ich erwiderte, es kann dann ein Wachmann kommen, der einen fortführt. Am Eingange von Schönbrunn steht ein Leibgardist, von dem ich Hans einmal gesagt habe, der arretiert schlimme Kinder.“
-
-<!-- id: freud-07-12-1080 -->
-
-<a id="freud-07-12-1080"></a>
-
-<!-- gw-pages: 275 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 216 -->
-<!-- gw-note-anchor: freud-07-12-0198 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0198) Hans bestätigt nur die Deutung der beiden Giraffen auf Vater und Mutter, nicht die sexuelle Symbolik, die in der Giraffe selbst eine Vertretung des Penis erblicken will. Wahrscheinlich hat diese Symbolik recht, aber von Hans kann man wahrlich nicht mehr verlangen.
 
 <!-- id: freud-07-12-0201 -->
 
@@ -2458,7 +2474,7 @@ Die richtige Fortsetzung der Giraffenphantasie. Er ahnt, daß es verboten ist, s
 <!-- gw-order: 219 -->
 <!-- gw-type: body -->
 
-An diesem Nachmittage besuchten mich Vater und Sohn in meiner ärztlichen Ordination. Ich kannte den drolligen Knirps schon und hatte ihn, der in seiner Selbstsicherheit doch so liebenswürdig war, jedesmal gern gesehen. Ob er sich meiner erinnerte, weiß ich nicht, aber er benahm sich tadellos, wie ein ganz vernünftiges Mitglied der menschlichen Gesellschaft. Die Konsultation war kurz. Der Vater knüpfte daran an, daß trotz aller Aufklärungen die Angst vor den Pferden sich noch nicht gemindert habe. Wir mußten uns auch eingestehen, daß die Beziehungen zwischen den Pferden, vor denen er sich ängstigte, und den aufgedeckten Regungen von Zärtlichkeit für die Mutter wenig ausgiebige waren. Details, wie ich sie jetzt erfuhr, daß ihn besonders geniere, was die Pferde vor den Augen haben, und das Schwarze um deren Mund, ließen sich von dem aus, was wir wußten, gewiß nicht erklären. Aber als ich die beiden so vor mir sitzen sah und dabei die Schilderung seiner Angstpferde hörte, schoß mir ein weiteres Stück der Auflösung durch den Sinn, von dem ich verstand, daß es gerade dem Vater entgehen konnte. Ich fragte Hans scherzend, ob seine Pferde Augengläser tragen, was er verneinte, dann ob sein Vater Augengläser trage, was er gegen alle Evidenz wiederum verneinte, ob er mit dem Schwarzen um den „Mund“ den Schnurrbart meine, und eröffnete ihm dann, er fürchte sich vor seinem Vater, eben weil er die Mutter so lieb habe. Er müsse ja glauben, daß ihm der Vater darob böse sei, aber das sei nicht wahr, der Vater habe ihn doch gern, er könne ihm furchtlos alles bekennen. Lange, ehe er auf der Welt war, hätte ich schon gewußt, daß ein kleiner Hans kommen werde, der seine Mutter so lieb hätte, daß er sich darum vor dem Vater fürchten müßte, und hätte es seinem Vater erzählt. „Warum glaubst du denn, daß ich böse auf dich bin,“ unterbrach mich hier der Vater, „habe ich dich denn je geschimpft oder geschlagen?“ „O ja, du hast mich geschlagen,“ verbesserte Hans. „Das ist nicht wahr. Wann denn?“ „Heute Vormittag“ mahnte der Kleine, und der Vater erinnerte sich, daß Hans ihn ganz unerwartet mit dem Kopfe in den Bauch gestoßen, worauf er ihm wie reflektorisch einen Schlag mit der Hand gegeben. Es war bemerkenswert, daß er dieses Detail nicht in den Zusammenhang der Neurose aufgenommen hatte; er verstand es aber jetzt als Ausdruck der feindseligen Disposition des Kleinen gegen ihn, vielleicht auch als Äußerung des Bedürfnisses, sich dafür eine Bestrafung zu holen.[¹](#freud-07-12-1081)
+An diesem Nachmittage besuchten mich Vater und Sohn in meiner ärztlichen Ordination. Ich kannte den drolligen Knirps schon und hatte ihn, der in seiner Selbstsicherheit doch so liebenswürdig war, jedesmal gern gesehen. Ob er sich meiner erinnerte, weiß ich nicht, aber er benahm sich tadellos, wie ein ganz vernünftiges Mitglied der menschlichen Gesellschaft. Die Konsultation war kurz. Der Vater knüpfte daran an, daß trotz aller Aufklärungen die Angst vor den Pferden sich noch nicht gemindert habe. Wir mußten uns auch eingestehen, daß die Beziehungen zwischen den Pferden, vor denen er sich ängstigte, und den aufgedeckten Regungen von Zärtlichkeit für die Mutter wenig ausgiebige waren. Details, wie ich sie jetzt erfuhr, daß ihn besonders geniere, was die Pferde vor den Augen haben, und das Schwarze um deren Mund, ließen sich von dem aus, was wir wußten, gewiß nicht erklären. Aber als ich die beiden so vor mir sitzen sah und dabei die Schilderung seiner Angstpferde hörte, schoß mir ein weiteres Stück der Auflösung durch den Sinn, von dem ich verstand, daß es gerade dem Vater entgehen konnte. Ich fragte Hans scherzend, ob seine Pferde Augengläser tragen, was er verneinte, dann ob sein Vater Augengläser trage, was er gegen alle Evidenz wiederum verneinte, ob er mit dem Schwarzen um den „Mund“ den Schnurrbart meine, und eröffnete ihm dann, er fürchte sich vor seinem Vater, eben weil er die Mutter so lieb habe. Er müsse ja glauben, daß ihm der Vater darob böse sei, aber das sei nicht wahr, der Vater habe ihn doch gern, er könne ihm furchtlos alles bekennen. Lange, ehe er auf der Welt war, hätte ich schon gewußt, daß ein kleiner Hans kommen werde, der seine Mutter so lieb hätte, daß er sich darum vor dem Vater fürchten müßte, und hätte es seinem Vater erzählt. „Warum glaubst du denn, daß ich böse auf dich bin,“ unterbrach mich hier der Vater, „habe ich dich denn je geschimpft oder geschlagen?“ „O ja, du hast mich geschlagen,“ verbesserte Hans. „Das ist nicht wahr. Wann denn?“ „Heute Vormittag“ mahnte der Kleine, und der Vater erinnerte sich, daß Hans ihn ganz unerwartet mit dem Kopfe in den Bauch gestoßen, worauf er ihm wie reflektorisch einen Schlag mit der Hand gegeben. Es war bemerkenswert, daß er dieses Detail nicht in den Zusammenhang der Neurose aufgenommen hatte; er verstand es aber jetzt als Ausdruck der feindseligen Disposition des Kleinen gegen ihn, vielleicht auch als Äußerung des Bedürfnisses, sich dafür eine Bestrafung zu holen.[¹⁹](#freud-07-12-1081)
 
 <!-- id: freud-07-12-1081 -->
 
@@ -2468,9 +2484,11 @@ An diesem Nachmittage besuchten mich Vater und Sohn in meiner ärztlichen Ordina
 <!-- gw-status: collated -->
 <!-- gw-order: 220 -->
 <!-- gw-note-anchor: freud-07-12-0203 -->
+<!-- gw-note-number: 19 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0203) Der Knabe wiederholte diese Reaktion gegen den Vater später in deutlicherer und vollständigerer Weise, indem er dem Vater zuerst einen Schlag auf die Hand gab und dann dieselbe Hand zärtlich küßte.
+> [19)](#freud-07-12-0203) Der Knabe wiederholte diese Reaktion gegen den Vater später in deutlicherer und vollständigerer Weise, indem er dem Vater zuerst einen Schlag auf die Hand gab und dann dieselbe Hand zärtlich küßte.
 
 <!-- id: freud-07-12-0204 -->
 
@@ -3261,7 +3279,21 @@ Ich: „Die Dummheit war doch, daß du dir gedacht hast, ein Pferd wird dich bei
 <!-- gw-order: 291 -->
 <!-- gw-type: body -->
 
-Hans: „Umfallen und beißen wird.“[¹](#freud-07-12-1085)
+Hans: „Umfallen und beißen wird.“[²⁰](#freud-07-12-1085)
+
+<!-- id: freud-07-12-1085 -->
+
+<a id="freud-07-12-1085"></a>
+
+<!-- gw-pages: 285 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 292 -->
+<!-- gw-note-anchor: freud-07-12-0278 -->
+<!-- gw-note-number: 20 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [20)](#freud-07-12-0278) Hans hat recht, so unwahrscheinlich diese Vereinigung auch klingt. Der Zusammenhang ist nämlich, wie sich zeigen wird, daß das Pferd (der Vater) ihn beißen werde wegen seines Wunsches, daß es (der Vater) umfallen möge.
 
 <!-- id: freud-07-12-0279 -->
 
@@ -3269,7 +3301,7 @@ Hans: „Umfallen und beißen wird.“[¹](#freud-07-12-1085)
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 292 -->
+<!-- gw-order: 293 -->
 <!-- gw-type: body -->
 
 Ich: „Weshalb bist du so erschrocken?“
@@ -3280,7 +3312,7 @@ Ich: „Weshalb bist du so erschrocken?“
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 293 -->
+<!-- gw-order: 294 -->
 <!-- gw-type: body -->
 
 Hans: „Weil das Pferd mit den Füßen so gemacht hat (legt sich auf die Erde hin und macht mir das Zappeln vor). Ich hab’ mich erschrocken, weil es einen ‚Krawall‘ gemacht hat mit den Füßen“
@@ -3291,7 +3323,7 @@ Hans: „Weil das Pferd mit den Füßen so gemacht hat (legt sich auf die Erde h
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 294 -->
+<!-- gw-order: 295 -->
 <!-- gw-type: body -->
 
 Ich: „Wo warst du damals mit der Mammi?“
@@ -3302,7 +3334,7 @@ Ich: „Wo warst du damals mit der Mammi?“
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 295 -->
+<!-- gw-order: 296 -->
 <!-- gw-type: body -->
 
 Hans: „Zuerst am Eislaufplatze, dann im Kaffeehause, dann eine Weste kaufen, dann beim Zuckerbäcker mit der Mammi und dann nach Hause am Abend; da sind wir durch den Stadtpark durchgegangen.“
@@ -3313,7 +3345,7 @@ Hans: „Zuerst am Eislaufplatze, dann im Kaffeehause, dann eine Weste kaufen, d
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 296 -->
+<!-- gw-order: 297 -->
 <!-- gw-type: body -->
 
 „(Das alles wird von meiner Frau bestätigt, auch daß unmittelbar nachher die Angst ausgebrochen ist).“
@@ -3324,7 +3356,7 @@ Hans: „Zuerst am Eislaufplatze, dann im Kaffeehause, dann eine Weste kaufen, d
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 297 -->
+<!-- gw-order: 298 -->
 <!-- gw-type: body -->
 
 Ich: „War das Pferd tot, wie es umgefallen ist?“
@@ -3335,7 +3367,7 @@ Ich: „War das Pferd tot, wie es umgefallen ist?“
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 298 -->
+<!-- gw-order: 299 -->
 <!-- gw-type: body -->
 
 Hans: „Ja!“
@@ -3346,7 +3378,7 @@ Hans: „Ja!“
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 299 -->
+<!-- gw-order: 300 -->
 <!-- gw-type: body -->
 
 Ich: „Woher weißt du das?“
@@ -3357,7 +3389,7 @@ Ich: „Woher weißt du das?“
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 300 -->
+<!-- gw-order: 301 -->
 <!-- gw-type: body -->
 
 Hans: „Weil ich’s gesehen hab’ (lacht). Nein, es war gar nicht tot.“
@@ -3368,7 +3400,7 @@ Hans: „Weil ich’s gesehen hab’ (lacht). Nein, es war gar nicht tot.“
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 301 -->
+<!-- gw-order: 302 -->
 <!-- gw-type: body -->
 
 Ich: „Vielleicht hast du dir gedacht, daß es tot ist.“
@@ -3379,7 +3411,7 @@ Ich: „Vielleicht hast du dir gedacht, daß es tot ist.“
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 302 -->
+<!-- gw-order: 303 -->
 <!-- gw-type: body -->
 
 Hans: „Nein, gewiß nicht. Ich hab’s nur im Spaße gesagt.“ „(Seine Miene war aber damals ernst.)“
@@ -3390,7 +3422,7 @@ Hans: „Nein, gewiß nicht. Ich hab’s nur im Spaße gesagt.“ „(Seine Mien
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 303 -->
+<!-- gw-order: 304 -->
 <!-- gw-type: body -->
 
 „Da er müde ist, lasse ich ihn laufen. Er erzählt mir nur noch, daß er sich zuerst vor Stellwagenpferden, dann vor allen anderen und zuletzt erst vor Möbelwagenpferden gefürchtet habe.“
@@ -3401,22 +3433,10 @@ Hans: „Nein, gewiß nicht. Ich hab’s nur im Spaße gesagt.“ „(Seine Mien
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 304 -->
+<!-- gw-order: 305 -->
 <!-- gw-type: body -->
 
 Auf dem Rückwege nach Lainz noch einige Fragen:
-
-<!-- id: freud-07-12-1085 -->
-
-<a id="freud-07-12-1085"></a>
-
-<!-- gw-pages: 285 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 305 -->
-<!-- gw-note-anchor: freud-07-12-0278 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0278) Hans hat recht, so unwahrscheinlich diese Vereinigung auch klingt. Der Zusammenhang ist nämlich, wie sich zeigen wird, daß das Pferd (der Vater) ihn beißen werde wegen seines Wunsches, daß es (der Vater) umfallen möge.
 
 <!-- id: freud-07-12-0292 -->
 
@@ -3845,7 +3865,7 @@ Ich: „Warum?“
 <!-- gw-order: 344 -->
 <!-- gw-type: body -->
 
-Hans: „Weil ich die gelbe Hose gesehen habe, und bei der schwarzen Hose[¹](#freud-07-12-1086) habe ich auch so etwas gemacht. Die schwarze ist auch so eine Hose, nur schwarz war sie.“ (Sich unterbrechend). „Du, ich bin froh; wenn ich dem Professor schreiben kann, bin ich immer so froh.“
+Hans: „Weil ich die gelbe Hose gesehen habe, und bei der schwarzen Hose[²¹](#freud-07-12-1086) habe ich auch so etwas gemacht. Die schwarze ist auch so eine Hose, nur schwarz war sie.“ (Sich unterbrechend). „Du, ich bin froh; wenn ich dem Professor schreiben kann, bin ich immer so froh.“
 
 <!-- id: freud-07-12-1086 -->
 
@@ -3855,9 +3875,11 @@ Hans: „Weil ich die gelbe Hose gesehen habe, und bei der schwarzen Hose[¹](#f
 <!-- gw-status: collated -->
 <!-- gw-order: 345 -->
 <!-- gw-note-anchor: freud-07-12-0330 -->
+<!-- gw-note-number: 21 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0330) „Meine Frau ist seit einigen Wochen im Besitze einer schwarzen Reformhose für Radfahrpartien.“
+> [21)](#freud-07-12-0330) „Meine Frau ist seit einigen Wochen im Besitze einer schwarzen Reformhose für Radfahrpartien.“
 
 <!-- id: freud-07-12-1168 -->
 
@@ -4176,7 +4198,21 @@ Ich: „Bist du vielleicht gefallen, wie du Pferdl warst?“
 <!-- gw-order: 374 -->
 <!-- gw-type: body -->
 
-Hans: „Nein! Wenn die Berta gesagt hat: Hüh, bin ich schnell gelaufen, sogar gerannt.“[¹](#freud-07-12-1087)
+Hans: „Nein! Wenn die Berta gesagt hat: Hüh, bin ich schnell gelaufen, sogar gerannt.“[²²](#freud-07-12-1087)
+
+<!-- id: freud-07-12-1087 -->
+
+<a id="freud-07-12-1087"></a>
+
+<!-- gw-pages: 293 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 375 -->
+<!-- gw-note-anchor: freud-07-12-0359 -->
+<!-- gw-note-number: 22 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [22)](#freud-07-12-0359) „Er hatte auch ein Pferdchenspiel mit Glöckchen.“
 
 <!-- id: freud-07-12-0360 -->
 
@@ -4184,7 +4220,7 @@ Hans: „Nein! Wenn die Berta gesagt hat: Hüh, bin ich schnell gelaufen, sogar 
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 375 -->
+<!-- gw-order: 376 -->
 <!-- gw-type: body -->
 
 Ich: „Stellwagen habt ihr nie gespielt?“
@@ -4195,7 +4231,7 @@ Ich: „Stellwagen habt ihr nie gespielt?“
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 376 -->
+<!-- gw-order: 377 -->
 <!-- gw-type: body -->
 
 Hans: „Nein, gewöhnlichen Wagen und Pferd ohne Wagen. Wenn das Pferd einen Wagen hat, kann es ja auch ohne Wagen gehen und der Wagen kann ja zu Hause sein.“
@@ -4206,7 +4242,7 @@ Hans: „Nein, gewöhnlichen Wagen und Pferd ohne Wagen. Wenn das Pferd einen Wa
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 377 -->
+<!-- gw-order: 378 -->
 <!-- gw-type: body -->
 
 Ich: „Habt ihr oft Pferdl gespielt?“
@@ -4217,7 +4253,7 @@ Ich: „Habt ihr oft Pferdl gespielt?“
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 378 -->
+<!-- gw-order: 379 -->
 <!-- gw-type: body -->
 
 Hans: „Sehr oft. Der Fritzl (wie bekannt auch ein Hausherrnkind) ist auch einmal Pferdl gewesen und der Franzl Kutscher, und der Fritzl ist so stark gelaufen und auf einmal ist er auf einen Stein getreten und hat geblutet.“
@@ -4228,7 +4264,7 @@ Hans: „Sehr oft. Der Fritzl (wie bekannt auch ein Hausherrnkind) ist auch einm
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 379 -->
+<!-- gw-order: 380 -->
 <!-- gw-type: body -->
 
 Ich: „Ist er vielleicht gefallen?“
@@ -4239,10 +4275,24 @@ Ich: „Ist er vielleicht gefallen?“
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 380 -->
+<!-- gw-order: 381 -->
 <!-- gw-type: body -->
 
-Hans: „Nein, er hat den Fuß in ein Wasser hineingegeben und dann hat er sich ein Tuch daraufgegeben.“[²](#freud-07-12-1088)
+Hans: „Nein, er hat den Fuß in ein Wasser hineingegeben und dann hat er sich ein Tuch daraufgegeben.“[²³](#freud-07-12-1088)
+
+<!-- id: freud-07-12-1088 -->
+
+<a id="freud-07-12-1088"></a>
+
+<!-- gw-pages: 293 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 382 -->
+<!-- gw-note-anchor: freud-07-12-0365 -->
+<!-- gw-note-number: 23 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [23)](#freud-07-12-0365) Siehe darüber später. Der Vater vermutet ganz richtig, daß Fritzl damals gefallen ist.
 
 <!-- id: freud-07-12-0366 -->
 
@@ -4250,7 +4300,7 @@ Hans: „Nein, er hat den Fuß in ein Wasser hineingegeben und dann hat er sich 
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 381 -->
+<!-- gw-order: 383 -->
 <!-- gw-type: body -->
 
 Ich: „Warst du oft Pferd?“
@@ -4261,7 +4311,7 @@ Ich: „Warst du oft Pferd?“
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 382 -->
+<!-- gw-order: 384 -->
 <!-- gw-type: body -->
 
 Hans: „O ja.“
@@ -4272,7 +4322,7 @@ Hans: „O ja.“
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 383 -->
+<!-- gw-order: 385 -->
 <!-- gw-type: body -->
 
 Ich: „Und da hast du die Dummheit gekriegt.“
@@ -4283,34 +4333,10 @@ Ich: „Und da hast du die Dummheit gekriegt.“
 
 <!-- gw-pages: 293 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 384 -->
+<!-- gw-order: 386 -->
 <!-- gw-type: body -->
 
-Hans: „Weil sie immer gesagt haben: „wegen dem Pferd“ und „wegen dem Pferd“ (er betont das „wegen“), und so hab’ ich vielleicht, weil sie so geredet haben „wegen dem Pferd“, hab ich vielleicht die Dummheit gekriegt.“[³](#freud-07-12-1089)
-
-<!-- id: freud-07-12-1087 -->
-
-<a id="freud-07-12-1087"></a>
-
-<!-- gw-pages: 293 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 385 -->
-<!-- gw-note-anchor: freud-07-12-0359 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0359) „Er hatte auch ein Pferdchenspiel mit Glöckchen.“
-
-<!-- id: freud-07-12-1088 -->
-
-<a id="freud-07-12-1088"></a>
-
-<!-- gw-pages: 293 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 386 -->
-<!-- gw-note-anchor: freud-07-12-0365 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-07-12-0365) Siehe darüber später. Der Vater vermutet ganz richtig, daß Fritzl damals gefallen ist.
+Hans: „Weil sie immer gesagt haben: „wegen dem Pferd“ und „wegen dem Pferd“ (er betont das „wegen“), und so hab’ ich vielleicht, weil sie so geredet haben „wegen dem Pferd“, hab ich vielleicht die Dummheit gekriegt.“[²⁴](#freud-07-12-1089)
 
 <!-- id: freud-07-12-1089 -->
 
@@ -4320,9 +4346,11 @@ Hans: „Weil sie immer gesagt haben: „wegen dem Pferd“ und „wegen dem Pfe
 <!-- gw-status: collated -->
 <!-- gw-order: 387 -->
 <!-- gw-note-anchor: freud-07-12-0369 -->
+<!-- gw-note-number: 24 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-07-12-0369) Ich erläutere, Hans will nicht behaupten, daß er damals die Dummheit gekriegt hat, sondern im Zusammenhange damit. Es muß ja wohl so zugehen, die Theorie fordert es, daß dasselbe einmal Gegenstand einer hohen Lust war, was heute das Objekt der Phobie ist. Und dann ergänze ich für ihn, was das Kind ja nicht zu sagen weiß, daß das Wörtchen „wegen“ der Ausbreitung der Phobie vom Pferde auf die Wagen (oder wie Hans zu hören und zu sprechen gewohnt ist: Wägen) den Weg eröffnet hat. Man darf nie daran vergessen, um wieviel dinglicher das Kind die Worte behandelt als der Erwachsene, wie bedeutungsvoll ihm darum Wortgleichklänge sind.
+> [24)](#freud-07-12-0369) Ich erläutere, Hans will nicht behaupten, daß er damals die Dummheit gekriegt hat, sondern im Zusammenhange damit. Es muß ja wohl so zugehen, die Theorie fordert es, daß dasselbe einmal Gegenstand einer hohen Lust war, was heute das Objekt der Phobie ist. Und dann ergänze ich für ihn, was das Kind ja nicht zu sagen weiß, daß das Wörtchen „wegen“ der Ausbreitung der Phobie vom Pferde auf die Wagen (oder wie Hans zu hören und zu sprechen gewohnt ist: Wägen) den Weg eröffnet hat. Man darf nie daran vergessen, um wieviel dinglicher das Kind die Worte behandelt als der Erwachsene, wie bedeutungsvoll ihm darum Wortgleichklänge sind.
 
 <!-- id: freud-07-12-0370 -->
 
@@ -4476,18 +4504,7 @@ Ich: „Ihr waret doch auch oft im Stalle, da habt ihr gewiß vom Pferde gesproc
 <!-- gw-order: 401 -->
 <!-- gw-type: body -->
 
-„Ich lasse das fallen, weil die Widerstände offenbar zu groß sind,[¹](#freud-07-12-1090) und frage: „Mit der Berta hast du gern gespielt?“
-
-<!-- id: freud-07-12-0384 -->
-
-<a id="freud-07-12-0384"></a>
-
-<!-- gw-pages: 294,295 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 402 -->
-<!-- gw-type: body -->
-
-Er: „Ja, sehr gern, mit der Olga nicht; weißt, was die Olga getan hat? Die Grete droben hat mir einmal einen Papierball geschenkt und die Olga hat ihn ganz zerrissen. Die Berta hätt’ mir den Ball nie zerrissen. Mit der Berta hab’ ich sehr gern gespielt.“
+„Ich lasse das fallen, weil die Widerstände offenbar zu groß sind,[²⁵](#freud-07-12-1090) und frage: „Mit der Berta hast du gern gespielt?“
 
 <!-- id: freud-07-12-1090 -->
 
@@ -4495,11 +4512,24 @@ Er: „Ja, sehr gern, mit der Olga nicht; weißt, was die Olga getan hat? Die Gr
 
 <!-- gw-pages: 294 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 403 -->
+<!-- gw-order: 402 -->
 <!-- gw-note-anchor: freud-07-12-0383 -->
+<!-- gw-note-number: 25 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0383) Es ist da nämlich nichts anderes zu holen als die Wortanknüpfung, die dem Vater entgeht. Ein gutes Beispiel von den Bedingungen, unter denen die analytische Bemühung fehlschlägt.
+> [25)](#freud-07-12-0383) Es ist da nämlich nichts anderes zu holen als die Wortanknüpfung, die dem Vater entgeht. Ein gutes Beispiel von den Bedingungen, unter denen die analytische Bemühung fehlschlägt.
+
+<!-- id: freud-07-12-0384 -->
+
+<a id="freud-07-12-0384"></a>
+
+<!-- gw-pages: 294,295 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 403 -->
+<!-- gw-type: body -->
+
+Er: „Ja, sehr gern, mit der Olga nicht; weißt, was die Olga getan hat? Die Grete droben hat mir einmal einen Papierball geschenkt und die Olga hat ihn ganz zerrissen. Die Berta hätt’ mir den Ball nie zerrissen. Mit der Berta hab’ ich sehr gern gespielt.“
 
 <!-- id: freud-07-12-0386 -->
 
@@ -4763,7 +4793,21 @@ Ich: „Hast du in Gmunden, wenn du im Bette gelegen bist, die Hand zum Wiwimach
 <!-- gw-order: 427 -->
 <!-- gw-type: body -->
 
-Er: „Nein, noch nicht. In Gmunden hab’ ich so gut geschlafen, daß ich gar nicht daran gedenkt hab’. Nur in der —gasse[¹](#freud-07-12-1091) und jetzt hab ich's getan.“
+Er: „Nein, noch nicht. In Gmunden hab’ ich so gut geschlafen, daß ich gar nicht daran gedenkt hab’. Nur in der —gasse[²⁶](#freud-07-12-1091) und jetzt hab ich's getan.“
+
+<!-- id: freud-07-12-1091 -->
+
+<a id="freud-07-12-1091"></a>
+
+<!-- gw-pages: 296 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 428 -->
+<!-- gw-note-anchor: freud-07-12-0410 -->
+<!-- gw-note-number: 26 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [26)](#freud-07-12-0410) In der früheren Wohnung vor dem Umzuge.
 
 <!-- id: freud-07-12-0411 -->
 
@@ -4771,7 +4815,7 @@ Er: „Nein, noch nicht. In Gmunden hab’ ich so gut geschlafen, daß ich gar n
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 428 -->
+<!-- gw-order: 429 -->
 <!-- gw-type: body -->
 
 Ich: „Die Berta hat aber nie die Hand zu deinem Wiwimacher gegeben ?“
@@ -4782,7 +4826,7 @@ Ich: „Die Berta hat aber nie die Hand zu deinem Wiwimacher gegeben ?“
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 429 -->
+<!-- gw-order: 430 -->
 <!-- gw-type: body -->
 
 Er: „Sie hat es nie getan, nein, weil ich ihr's nie gesagt hab’.“ Ich: „Wann hast du dir’s denn gewünscht?“
@@ -4793,7 +4837,7 @@ Er: „Sie hat es nie getan, nein, weil ich ihr's nie gesagt hab’.“ Ich: „
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 430 -->
+<!-- gw-order: 431 -->
 <!-- gw-type: body -->
 
 Er: „Einen Tag halt in Gmunden.“
@@ -4804,7 +4848,7 @@ Er: „Einen Tag halt in Gmunden.“
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 431 -->
+<!-- gw-order: 432 -->
 <!-- gw-type: body -->
 
 Ich: „Nur einmal?“
@@ -4815,7 +4859,7 @@ Ich: „Nur einmal?“
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 432 -->
+<!-- gw-order: 433 -->
 <!-- gw-type: body -->
 
 Er: „Ja, öfters.“
@@ -4826,7 +4870,7 @@ Er: „Ja, öfters.“
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 433 -->
+<!-- gw-order: 434 -->
 <!-- gw-type: body -->
 
 Ich: „Immer wenn du Wiwi gemacht hast, hat sie hergeschaut; sie war vielleicht neugierig, wie du Wiwi machen tust.“
@@ -4837,7 +4881,7 @@ Ich: „Immer wenn du Wiwi gemacht hast, hat sie hergeschaut; sie war vielleicht
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 434 -->
+<!-- gw-order: 435 -->
 <!-- gw-type: body -->
 
 Er: „Vielleicht war sie neugierig, wie mein Wiwimacher aussieht.“
@@ -4848,7 +4892,7 @@ Er: „Vielleicht war sie neugierig, wie mein Wiwimacher aussieht.“
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 435 -->
+<!-- gw-order: 436 -->
 <!-- gw-type: body -->
 
 Ich: „Du warst aber auch neugierig; nur auf die Berta?“
@@ -4859,7 +4903,7 @@ Ich: „Du warst aber auch neugierig; nur auf die Berta?“
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 436 -->
+<!-- gw-order: 437 -->
 <!-- gw-type: body -->
 
 Er: „Auf die Berta, auf die Olga.“
@@ -4870,7 +4914,7 @@ Er: „Auf die Berta, auf die Olga.“
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 437 -->
+<!-- gw-order: 438 -->
 <!-- gw-type: body -->
 
 Ich: „Auf wen noch?“
@@ -4881,7 +4925,7 @@ Ich: „Auf wen noch?“
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 438 -->
+<!-- gw-order: 439 -->
 <!-- gw-type: body -->
 
 Er: „Auf niemand andern.“
@@ -4892,7 +4936,7 @@ Er: „Auf niemand andern.“
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 439 -->
+<!-- gw-order: 440 -->
 <!-- gw-type: body -->
 
 Ich: „Das ist ja nicht wahr. Auf die Mammi auch.“
@@ -4903,22 +4947,10 @@ Ich: „Das ist ja nicht wahr. Auf die Mammi auch.“
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 440 -->
+<!-- gw-order: 441 -->
 <!-- gw-type: body -->
 
 Er: „Auf die Mammi schon.“
-
-<!-- id: freud-07-12-1091 -->
-
-<a id="freud-07-12-1091"></a>
-
-<!-- gw-pages: 296 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 441 -->
-<!-- gw-note-anchor: freud-07-12-0410 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0410) In der früheren Wohnung vor dem Umzuge.
 
 <!-- id: freud-07-12-0425 -->
 
@@ -4940,7 +4972,21 @@ Ich: „Jetzt bist du doch nicht mehr neugierig. Du weißt doch wie der Wiwimach
 <!-- gw-order: 443 -->
 <!-- gw-type: body -->
 
-Er: „Er wird aber wachsen, nicht?“[¹](#freud-07-12-1092)
+Er: „Er wird aber wachsen, nicht?“[²⁷](#freud-07-12-1092)
+
+<!-- id: freud-07-12-1092 -->
+
+<a id="freud-07-12-1092"></a>
+
+<!-- gw-pages: 297 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 444 -->
+<!-- gw-note-anchor: freud-07-12-0426 -->
+<!-- gw-note-number: 27 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [27)](#freud-07-12-0426) Er will die Sicherheit haben, daß sein eigener Wiwimacher wachsen wird.
 
 <!-- id: freud-07-12-0427 -->
 
@@ -4948,7 +4994,7 @@ Er: „Er wird aber wachsen, nicht?“[¹](#freud-07-12-1092)
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 444 -->
+<!-- gw-order: 445 -->
 <!-- gw-type: body -->
 
 Ich: „Ja gewiß, aber wann er wächst, wird er nicht ausschaun wie deiner.“
@@ -4959,7 +5005,7 @@ Ich: „Ja gewiß, aber wann er wächst, wird er nicht ausschaun wie deiner.“
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 445 -->
+<!-- gw-order: 446 -->
 <!-- gw-type: body -->
 
 Er: „Das weiß ich. Er wird so sein &#91;sc. wie er jetzt ist&#93;, nur größer.“
@@ -4970,7 +5016,7 @@ Er: „Das weiß ich. Er wird so sein &#91;sc. wie er jetzt ist&#93;, nur größ
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 446 -->
+<!-- gw-order: 447 -->
 <!-- gw-type: body -->
 
 Ich: „Warst du neugierig in Gmunden, wenn die Mama sich ausgezogen hat?“
@@ -4981,7 +5027,7 @@ Ich: „Warst du neugierig in Gmunden, wenn die Mama sich ausgezogen hat?“
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 447 -->
+<!-- gw-order: 448 -->
 <!-- gw-type: body -->
 
 Er: „Ja, auch bei der Hanna beim Baden hab ich den Wiwimacher gesehen.“
@@ -4992,7 +5038,7 @@ Er: „Ja, auch bei der Hanna beim Baden hab ich den Wiwimacher gesehen.“
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 448 -->
+<!-- gw-order: 449 -->
 <!-- gw-type: body -->
 
 Ich: „Bei der Mammi auch?“
@@ -5003,7 +5049,7 @@ Ich: „Bei der Mammi auch?“
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 449 -->
+<!-- gw-order: 450 -->
 <!-- gw-type: body -->
 
 Er: „Nein!“
@@ -5014,7 +5060,7 @@ Er: „Nein!“
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 450 -->
+<!-- gw-order: 451 -->
 <!-- gw-type: body -->
 
 Ich: „Du hast dich geekelt, wenn du die Hose von der Mammi gesehen hast.“
@@ -5025,7 +5071,7 @@ Ich: „Du hast dich geekelt, wenn du die Hose von der Mammi gesehen hast.“
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 451 -->
+<!-- gw-order: 452 -->
 <!-- gw-type: body -->
 
 Er: „Nur wenn ich die schwarze gesehen hab’, wenn sie sie gekauft hat, dann spei ich, aber wenn sie sich die Hose anzieht oder auszieht, dann spei ich nicht. Dann spei ich, weil die schwarze Hose doch schwarz ist wie ein Lumpf und die gelbe wie ein Wiwi, und da glaub’ ich, ich muß Wiwi machen. Wenn die Mammi die Hose trägt, dann seh’ ich sie nicht, dann hat sie doch die Kleider vor.“
@@ -5036,7 +5082,7 @@ Er: „Nur wenn ich die schwarze gesehen hab’, wenn sie sie gekauft hat, dann 
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 452 -->
+<!-- gw-order: 453 -->
 <!-- gw-type: body -->
 
 Ich: „Und wenn sie sich die Kleider auszieht?“
@@ -5047,7 +5093,7 @@ Ich: „Und wenn sie sich die Kleider auszieht?“
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 453 -->
+<!-- gw-order: 454 -->
 <!-- gw-type: body -->
 
 Er: „Dann spei ich nicht. Wenn sie aber neu ist, dann sieht sie aus wie ein Lumpf. Wenn sie: alt ist, geht die Farbe herunter und sie wird schmutzig. Wenn man sie gekauft hat, ist sie ganz rein, zu Hause hat man sie schon schmutzig gemacht. Wenn sie gekauft ist, ist sie neu, und wenn sie nicht gekauft ist, ist sie alt.“
@@ -5058,22 +5104,10 @@ Er: „Dann spei ich nicht. Wenn sie aber neu ist, dann sieht sie aus wie ein Lu
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 454 -->
+<!-- gw-order: 455 -->
 <!-- gw-type: body -->
 
 Ich: „Vor der alten ekelt dich also nicht?“
-
-<!-- id: freud-07-12-1092 -->
-
-<a id="freud-07-12-1092"></a>
-
-<!-- gw-pages: 297 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 455 -->
-<!-- gw-note-anchor: freud-07-12-0426 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0426) Er will die Sicherheit haben, daß sein eigener Wiwimacher wachsen wird.
 
 <!-- id: freud-07-12-0438 -->
 
@@ -5084,7 +5118,21 @@ Ich: „Vor der alten ekelt dich also nicht?“
 <!-- gw-order: 456 -->
 <!-- gw-type: body -->
 
-Er: „Wenn sie alt ist, ist sie ja viel schwärzer als ein Lumpf nicht wahr? Ein bissel schwärzer ist sie.“[¹](#freud-07-12-1093)
+Er: „Wenn sie alt ist, ist sie ja viel schwärzer als ein Lumpf nicht wahr? Ein bissel schwärzer ist sie.“[²⁸](#freud-07-12-1093)
+
+<!-- id: freud-07-12-1093 -->
+
+<a id="freud-07-12-1093"></a>
+
+<!-- gw-pages: 298 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 457 -->
+<!-- gw-note-anchor: freud-07-12-0438 -->
+<!-- gw-note-number: 28 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [28)](#freud-07-12-0438) Unser Hans ringt da mit einem Thema, das er nicht darzustellen weiß, und wir haben es schwer, ihn zu verstehen. Vielleicht meint er, daß die Hosen die Ekelerinnerung nur dann erwecken, wenn er sie für sich sieht; sobald sie am Leibe der Mutter sind, bringt er sie nicht mehr mit Lumpf oder Wiwi in Zusammenhang, dann interessieren sie ihn in anderer Weise.
 
 <!-- id: freud-07-12-0439 -->
 
@@ -5092,7 +5140,7 @@ Er: „Wenn sie alt ist, ist sie ja viel schwärzer als ein Lumpf nicht wahr? Ei
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 457 -->
+<!-- gw-order: 458 -->
 <!-- gw-type: body -->
 
 Ich: „Mit der Mammi warst du oft im Klosett?“
@@ -5103,7 +5151,7 @@ Ich: „Mit der Mammi warst du oft im Klosett?“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 458 -->
+<!-- gw-order: 459 -->
 <!-- gw-type: body -->
 
 Er: „Sehr oft.“
@@ -5114,7 +5162,7 @@ Er: „Sehr oft.“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 459 -->
+<!-- gw-order: 460 -->
 <!-- gw-type: body -->
 
 Ich: „Da hast du dich geekelt?“
@@ -5125,7 +5173,7 @@ Ich: „Da hast du dich geekelt?“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 460 -->
+<!-- gw-order: 461 -->
 <!-- gw-type: body -->
 
 Er: „Ja... Nein!“
@@ -5136,7 +5184,7 @@ Er: „Ja... Nein!“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 461 -->
+<!-- gw-order: 462 -->
 <!-- gw-type: body -->
 
 Ich: „Du bist gerne dabei, wenn die Mammi Wiwi oder Lumpf macht?“
@@ -5147,7 +5195,7 @@ Ich: „Du bist gerne dabei, wenn die Mammi Wiwi oder Lumpf macht?“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 462 -->
+<!-- gw-order: 463 -->
 <!-- gw-type: body -->
 
 Er: „Sehr gerne.“
@@ -5158,7 +5206,7 @@ Er: „Sehr gerne.“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 463 -->
+<!-- gw-order: 464 -->
 <!-- gw-type: body -->
 
 Ich: „Warum so gerne?“
@@ -5169,7 +5217,7 @@ Ich: „Warum so gerne?“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 464 -->
+<!-- gw-order: 465 -->
 <!-- gw-type: body -->
 
 Er: „Das weiß ich nicht.“
@@ -5180,7 +5228,7 @@ Er: „Das weiß ich nicht.“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 465 -->
+<!-- gw-order: 466 -->
 <!-- gw-type: body -->
 
 Ich: „Weil du glaubst, daß du den Wiwimacher sehen wirst.“ Er: „Ja, das glaub’ ich auch.“
@@ -5191,7 +5239,7 @@ Ich: „Weil du glaubst, daß du den Wiwimacher sehen wirst.“ Er: „Ja, das g
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 466 -->
+<!-- gw-order: 467 -->
 <!-- gw-type: body -->
 
 Ich: „Warum willst du aber in Lainz nie ins Klosett gehen?“ „(Er bittet in Lainz immer, ich soll ihn nicht ins Klosett führen; er fürchtete sich einmal vor dem Lärme, den das herabstürzende Spülwasser macht.)“
@@ -5202,7 +5250,7 @@ Ich: „Warum willst du aber in Lainz nie ins Klosett gehen?“ „(Er bittet in
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 467 -->
+<!-- gw-order: 468 -->
 <!-- gw-type: body -->
 
 Er: „Vielleicht, weil es einen Krawall macht, wenn man herunterzieht.“
@@ -5213,7 +5261,7 @@ Er: „Vielleicht, weil es einen Krawall macht, wenn man herunterzieht.“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 468 -->
+<!-- gw-order: 469 -->
 <!-- gw-type: body -->
 
 Ich: „Da fürchtest du dich.“
@@ -5224,7 +5272,7 @@ Ich: „Da fürchtest du dich.“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 469 -->
+<!-- gw-order: 470 -->
 <!-- gw-type: body -->
 
 Er: „Ja!“
@@ -5235,7 +5283,7 @@ Er: „Ja!“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 470 -->
+<!-- gw-order: 471 -->
 <!-- gw-type: body -->
 
 Ich: „Und in unserem Klosett hier?“
@@ -5246,7 +5294,7 @@ Ich: „Und in unserem Klosett hier?“
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 471 -->
+<!-- gw-order: 472 -->
 <!-- gw-type: body -->
 
 Er: „Hier nicht. In Lainz erschreck ich, wenn du herunterläßt. Wenn ich drin bin und es geht herunter, dann erschrecke ich auch.“
@@ -5257,7 +5305,7 @@ Er: „Hier nicht. In Lainz erschreck ich, wenn du herunterläßt. Wenn ich drin
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 472 -->
+<!-- gw-order: 473 -->
 <!-- gw-type: body -->
 
 Um mir zu zeigen, daß er sich in unserer Wohnung nicht fürchte, fordert er mich auf, ins Klosett zu gehen und die Wasserspülung in Bewegung zu setzen. Dann erklärt er mir:
@@ -5268,22 +5316,10 @@ Um mir zu zeigen, daß er sich in unserer Wohnung nicht fürchte, fordert er mic
 
 <!-- gw-pages: 298,299 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 473 -->
+<!-- gw-order: 474 -->
 <!-- gw-type: body -->
 
 „Zuerst ist ein starker, dann ein lockerer Krawall (wenn das Wasser herabstürzt). Wenn es einen starken Krawall macht, bleib’ ich lieber drin, wenn es einen schwachen macht, geh’ ich lieber hinaus.“
-
-<!-- id: freud-07-12-1093 -->
-
-<a id="freud-07-12-1093"></a>
-
-<!-- gw-pages: 298 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 474 -->
-<!-- gw-note-anchor: freud-07-12-0438 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0438) Unser Hans ringt da mit einem Thema, das er nicht darzustellen weiß, und wir haben es schwer, ihn zu verstehen. Vielleicht meint er, daß die Hosen die Ekelerinnerung nur dann erwecken, wenn er sie für sich sieht; sobald sie am Leibe der Mutter sind, bringt er sie nicht mehr mit Lumpf oder Wiwi in Zusammenhang, dann interessieren sie ihn in anderer Weise.
 
 <!-- id: freud-07-12-0458 -->
 
@@ -5415,7 +5451,35 @@ Ich muß da einige Worte einschalten. Der Vater fragt zu viel und forscht nach e
 <!-- gw-order: 486 -->
 <!-- gw-type: body -->
 
-„Ich bin in der Badewanne,[¹](#freud-07-12-1094) da kommt der Schlosser und schraubt sie los.[²](#freud-07-12-1095) Da nimmt er einen großen Bohrer und stoßt mich in den Bauch.“
+„Ich bin in der Badewanne,[²⁹](#freud-07-12-1094) da kommt der Schlosser und schraubt sie los.[³⁰](#freud-07-12-1095) Da nimmt er einen großen Bohrer und stoßt mich in den Bauch.“
+
+<!-- id: freud-07-12-1094 -->
+
+<a id="freud-07-12-1094"></a>
+
+<!-- gw-pages: 300 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 487 -->
+<!-- gw-note-anchor: freud-07-12-0469 -->
+<!-- gw-note-number: 29 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [29)](#freud-07-12-0469) „Hans wird von der Mama gebadet.“
+
+<!-- id: freud-07-12-1095 -->
+
+<a id="freud-07-12-1095"></a>
+
+<!-- gw-pages: 300 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 488 -->
+<!-- gw-note-anchor: freud-07-12-0469 -->
+<!-- gw-note-number: 30 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [30)](#freud-07-12-0469) „Um sie in Reparatur zu nehmen.“
 
 <!-- id: freud-07-12-0471 -->
 
@@ -5423,7 +5487,7 @@ Ich muß da einige Worte einschalten. Der Vater fragt zu viel und forscht nach e
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 487 -->
+<!-- gw-order: 489 -->
 <!-- gw-type: body -->
 
 Der Vater übersetzt sich diese Phantasie. „Ich bin im Bette bei der Mama. Da kommt der Papa und treibt mich weg. Mit seinem großen Penis verdrängt er mich von der Mama.“
@@ -5434,7 +5498,7 @@ Der Vater übersetzt sich diese Phantasie. „Ich bin im Bette bei der Mama. Da 
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 488 -->
+<!-- gw-order: 490 -->
 <!-- gw-type: body -->
 
 Wir wollen unser Urteil noch aufgeschoben halten.
@@ -5445,7 +5509,7 @@ Wir wollen unser Urteil noch aufgeschoben halten.
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 489 -->
+<!-- gw-order: 491 -->
 <!-- gw-type: body -->
 
 „Ferner erzählt er etwas zweites, was er sich ausgedacht: „Wir fahren im Zuge nach Gmunden. In der Station ziehen wir die Kleider an, werden damit aber nicht fertig und der Zug fährt mit uns davon.“
@@ -5456,7 +5520,7 @@ Wir wollen unser Urteil noch aufgeschoben halten.
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 490 -->
+<!-- gw-order: 492 -->
 <!-- gw-type: body -->
 
 „Später frage ich: „Hast du schon einmal ein Pferd Lumpf machen gesehen?“
@@ -5467,7 +5531,7 @@ Wir wollen unser Urteil noch aufgeschoben halten.
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 491 -->
+<!-- gw-order: 493 -->
 <!-- gw-type: body -->
 
 Hans: „Ja, sehr oft.“
@@ -5478,7 +5542,7 @@ Hans: „Ja, sehr oft.“
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 492 -->
+<!-- gw-order: 494 -->
 <!-- gw-type: body -->
 
 Ich: „Macht es einen starken Krawall beim Lumpfmachen?“ Hans: „Ja!“
@@ -5489,7 +5553,7 @@ Ich: „Macht es einen starken Krawall beim Lumpfmachen?“ Hans: „Ja!“
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 493 -->
+<!-- gw-order: 495 -->
 <!-- gw-type: body -->
 
 Ich: „An was erinnert dich der Krawall?“
@@ -5500,7 +5564,7 @@ Ich: „An was erinnert dich der Krawall?“
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 494 -->
+<!-- gw-order: 496 -->
 <!-- gw-type: body -->
 
 Hans: „Wie wenn der Lumpf in den Topf fällt.“
@@ -5511,7 +5575,7 @@ Hans: „Wie wenn der Lumpf in den Topf fällt.“
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 495 -->
+<!-- gw-order: 497 -->
 <!-- gw-type: body -->
 
 „Das Stellwagenpferd, das umfällt und Krawall mit den Füßen macht, ist wohl — ein Lumpf, der herabfällt und dabei Geräusch macht. Die Furcht vor der Defäkation, die Furcht vor schwer beladenen Wagen ist überhaupt gleich der Furcht vor schwerbeladenem Bauche.“
@@ -5522,7 +5586,7 @@ Hans: „Wie wenn der Lumpf in den Topf fällt.“
 
 <!-- gw-pages: 300 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 496 -->
+<!-- gw-order: 498 -->
 <!-- gw-type: body -->
 
 Auf diesen Umwegen dämmert dem Vater der richtige Sachverhalt.
@@ -5533,34 +5597,10 @@ Auf diesen Umwegen dämmert dem Vater der richtige Sachverhalt.
 
 <!-- gw-pages: 300,301 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 497 -->
+<!-- gw-order: 499 -->
 <!-- gw-type: body -->
 
 „11. April. Hans sagt beim Mittagessen: „Wenn wir nur in Gmunden eine Badewanne hätten, damit ich nicht in die Badeanstalt gehen muß.“ Er wurde in Gmunden nämlich, um ihn warm zu baden, immer in die nahe gelegene Badeanstalt geführt, wogegen er mit heftigem Weinen zu protestieren pflegte. Auch in Wien schreit er immer, wenn er zum Baden in die große Wanne gesetzt oder gelegt wird. Er muß knieend oder stehend gebadet werden.“
-
-<!-- id: freud-07-12-1094 -->
-
-<a id="freud-07-12-1094"></a>
-
-<!-- gw-pages: 300 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 498 -->
-<!-- gw-note-anchor: freud-07-12-0469 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0469) „Hans wird von der Mama gebadet.“
-
-<!-- id: freud-07-12-1095 -->
-
-<a id="freud-07-12-1095"></a>
-
-<!-- gw-pages: 300 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 499 -->
-<!-- gw-note-anchor: freud-07-12-0469 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-07-12-0469) „Um sie in Reparatur zu nehmen.“
 
 <!-- id: freud-07-12-0483 -->
 
@@ -5890,7 +5930,21 @@ Er: „Und die Pferde sind die Lumpfe!“ Seitdem sagt er immer, wenn er einen W
 <!-- gw-order: 529 -->
 <!-- gw-type: body -->
 
-„14. April. Das Thema Hanna steht im Vordergrund. Er hatte, wie aus früheren Aufzeichnungen erinnerlich, gegen das neugeborene Kind, das ihm einen Teil der Liebe der Eltern raubte, eine große Aversion, die auch jetzt noch nicht ganz geschwunden und durch übergroße Zärtlichkeit nur zum Teil überkompensiert ist.[¹](#freud-07-12-1099) Er äußerte sich öfter schon, der Storch solle kein Kind mehr bringen, wir sollen ihm Geld geben, daß er keines mehr aus der großen Kiste, worin die Kinder sind, bringe. (Vgl. die Furcht vor dem Möbelwagen. Sieht nicht ein Stellwagen wie ein große Kiste aus?) Die Hanna mache soviel Geschrei, das sei ihm lästig.“
+„14. April. Das Thema Hanna steht im Vordergrund. Er hatte, wie aus früheren Aufzeichnungen erinnerlich, gegen das neugeborene Kind, das ihm einen Teil der Liebe der Eltern raubte, eine große Aversion, die auch jetzt noch nicht ganz geschwunden und durch übergroße Zärtlichkeit nur zum Teil überkompensiert ist.[³¹](#freud-07-12-1099) Er äußerte sich öfter schon, der Storch solle kein Kind mehr bringen, wir sollen ihm Geld geben, daß er keines mehr aus der großen Kiste, worin die Kinder sind, bringe. (Vgl. die Furcht vor dem Möbelwagen. Sieht nicht ein Stellwagen wie ein große Kiste aus?) Die Hanna mache soviel Geschrei, das sei ihm lästig.“
+
+<!-- id: freud-07-12-1099 -->
+
+<a id="freud-07-12-1099"></a>
+
+<!-- gw-pages: 303 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 530 -->
+<!-- gw-note-anchor: freud-07-12-0512 -->
+<!-- gw-note-number: 31 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [31)](#freud-07-12-0512) Wenn das Thema „Hanna‘‘ das Thema „Lumpf“ direkt ablöst, so leuchtet uns der Grund dafür endlich ein. Die Hanna ist selbst ein „Lumpf“, Kinder sind Lumpfe!
 
 <!-- id: freud-07-12-0513 -->
 
@@ -5898,7 +5952,7 @@ Er: „Und die Pferde sind die Lumpfe!“ Seitdem sagt er immer, wenn er einen W
 
 <!-- gw-pages: 303 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 530 -->
+<!-- gw-order: 531 -->
 <!-- gw-type: body -->
 
 „Einmal sagt er plötzlich: „Kannst du dich erinnern, wie die Hanna gekommen ist? Sie ist bei der Mammi im Bette gelegen, so lieb und brav.“ (Dieses Lob hat verdächtig falsch geklungen!)“
@@ -5909,22 +5963,10 @@ Er: „Und die Pferde sind die Lumpfe!“ Seitdem sagt er immer, wenn er einen W
 
 <!-- gw-pages: 303,304 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 531 -->
+<!-- gw-order: 532 -->
 <!-- gw-type: body -->
 
 „Dann unten vor dem Hause. Es ist abermals ein großer Fortschritt zu bemerken. Selbst Lastwagen flößen ihm geringere Furcht ein. Einmal ruft er fast freudig: „Da kommt ein Pferd mit was Schwarzem am Munde“ und ich kann endlich konstatieren, daß es ein Pferd mit einem Maulkorbe aus Leder ist. Hans hat aber gar keine Angst vor diesem Pferde.“
-
-<!-- id: freud-07-12-1099 -->
-
-<a id="freud-07-12-1099"></a>
-
-<!-- gw-pages: 303 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 532 -->
-<!-- gw-note-anchor: freud-07-12-0512 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0512) Wenn das Thema „Hanna‘‘ das Thema „Lumpf“ direkt ablöst, so leuchtet uns der Grund dafür endlich ein. Die Hanna ist selbst ein „Lumpf“, Kinder sind Lumpfe!
 
 <!-- id: freud-07-12-0515 -->
 
@@ -5946,7 +5988,21 @@ Er: „Und die Pferde sind die Lumpfe!“ Seitdem sagt er immer, wenn er einen W
 <!-- gw-order: 534 -->
 <!-- gw-type: body -->
 
-„Zurückgekehrt sehe ich eine Kiste im Vorzimmer stehen und Hans sagt: „Hanna ist in so einer Kiste nach Gmunden mitgefahren. Immer wenn wir nach Gmunden gefahren sind, ist sie mitgefahren in der Kiste. Du glaubst mir schon wieder nicht? Wirklich, Vatti. Glaub’ mir. Wir haben eine große Kiste gekriegt und da sind lauter Kinder drin, in der Badewanne sitzen sie drin. (In der Kiste ist eine kleine Badewanne eingepackt worden.) Ich hab’ sie hineingesetzt, wirklich. Ich kann mich gut erinnern.“[¹](#freud-07-12-1100)
+„Zurückgekehrt sehe ich eine Kiste im Vorzimmer stehen und Hans sagt: „Hanna ist in so einer Kiste nach Gmunden mitgefahren. Immer wenn wir nach Gmunden gefahren sind, ist sie mitgefahren in der Kiste. Du glaubst mir schon wieder nicht? Wirklich, Vatti. Glaub’ mir. Wir haben eine große Kiste gekriegt und da sind lauter Kinder drin, in der Badewanne sitzen sie drin. (In der Kiste ist eine kleine Badewanne eingepackt worden.) Ich hab’ sie hineingesetzt, wirklich. Ich kann mich gut erinnern.“[³²](#freud-07-12-1100)
+
+<!-- id: freud-07-12-1100 -->
+
+<a id="freud-07-12-1100"></a>
+
+<!-- gw-pages: 304 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 535 -->
+<!-- gw-note-anchor: freud-07-12-0516 -->
+<!-- gw-note-number: 32 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [32)](#freud-07-12-0516) Er beginnt nun zu phantasieren. Wir erfahren, daß Kiste und Badewanne ihm das gleiche bedeuten, Vertretungen des Raumes, in dem sich die Kinder befinden. Beachten wir seine wiederholten Beteuerungen!
 
 <!-- id: freud-07-12-0517 -->
 
@@ -5954,7 +6010,7 @@ Er: „Und die Pferde sind die Lumpfe!“ Seitdem sagt er immer, wenn er einen W
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 535 -->
+<!-- gw-order: 536 -->
 <!-- gw-type: body -->
 
 Ich: „Was kannst du dich erinnern?“
@@ -5965,7 +6021,7 @@ Ich: „Was kannst du dich erinnern?“
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 536 -->
+<!-- gw-order: 537 -->
 <!-- gw-type: body -->
 
 Hans: „Daß die Hanna in der Kiste gefahren ist, weil ich's nicht vergessen hab’. Mein Ehrenwort!“
@@ -5976,7 +6032,7 @@ Hans: „Daß die Hanna in der Kiste gefahren ist, weil ich's nicht vergessen ha
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 537 -->
+<!-- gw-order: 538 -->
 <!-- gw-type: body -->
 
 Ich: „Aber voriges Jahr ist doch die Hanna im Coupé mitgefahren.“
@@ -5987,7 +6043,7 @@ Ich: „Aber voriges Jahr ist doch die Hanna im Coupé mitgefahren.“
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 538 -->
+<!-- gw-order: 539 -->
 <!-- gw-type: body -->
 
 Hans: „Aber immer früher ist sie in der Kiste mitgefahren.“
@@ -5998,7 +6054,7 @@ Hans: „Aber immer früher ist sie in der Kiste mitgefahren.“
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 539 -->
+<!-- gw-order: 540 -->
 <!-- gw-type: body -->
 
 Ich: „Hat die Mammi nicht die Kiste gehabt?“
@@ -6009,7 +6065,7 @@ Ich: „Hat die Mammi nicht die Kiste gehabt?“
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 540 -->
+<!-- gw-order: 541 -->
 <!-- gw-type: body -->
 
 Hans: „Ja, die Mammi hat sie gehabt!“
@@ -6020,7 +6076,7 @@ Hans: „Ja, die Mammi hat sie gehabt!“
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 541 -->
+<!-- gw-order: 542 -->
 <!-- gw-type: body -->
 
 Ich: „Wo denn?“
@@ -6031,7 +6087,7 @@ Ich: „Wo denn?“
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 542 -->
+<!-- gw-order: 543 -->
 <!-- gw-type: body -->
 
 Hans: „Zu Hause am Boden.“
@@ -6042,22 +6098,10 @@ Hans: „Zu Hause am Boden.“
 
 <!-- gw-pages: 304 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 543 -->
+<!-- gw-order: 544 -->
 <!-- gw-type: body -->
 
-Ich: „Hat sie sie vielleicht mit sich herumgetragen?“[²](#freud-07-12-1101)
-
-<!-- id: freud-07-12-1100 -->
-
-<a id="freud-07-12-1100"></a>
-
-<!-- gw-pages: 304 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 544 -->
-<!-- gw-note-anchor: freud-07-12-0516 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0516) Er beginnt nun zu phantasieren. Wir erfahren, daß Kiste und Badewanne ihm das gleiche bedeuten, Vertretungen des Raumes, in dem sich die Kinder befinden. Beachten wir seine wiederholten Beteuerungen!
+Ich: „Hat sie sie vielleicht mit sich herumgetragen?“[³³](#freud-07-12-1101)
 
 <!-- id: freud-07-12-1101 -->
 
@@ -6067,9 +6111,11 @@ Ich: „Hat sie sie vielleicht mit sich herumgetragen?“[²](#freud-07-12-1101)
 <!-- gw-status: collated -->
 <!-- gw-order: 545 -->
 <!-- gw-note-anchor: freud-07-12-0525 -->
+<!-- gw-note-number: 33 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-12-0525) Die Kiste ist natürlich der Mutterleib. Der Vater will Hans andeuten, daß er dies versteht. Auch das Kästchen, in dem die Helden des Mythus ausgesetzt werden, von König Sargon von Agade an, ist nichts anderes. — &#91;Zusatz 1923:&#93; Vgl. Rank’s Studie: Der Mythus von der Geburt des Helden 1909 (zweite Auflage 1922).
+> [33)](#freud-07-12-0525) Die Kiste ist natürlich der Mutterleib. Der Vater will Hans andeuten, daß er dies versteht. Auch das Kästchen, in dem die Helden des Mythus ausgesetzt werden, von König Sargon von Agade an, ist nichts anderes. — &#91;Zusatz 1923:&#93; Vgl. Rank’s Studie: Der Mythus von der Geburt des Helden 1909 (zweite Auflage 1922).
 
 <!-- id: freud-07-12-0526 -->
 
@@ -6234,7 +6280,21 @@ Da kann er nun loslegen und den Vater „frotzeln.“
 <!-- gw-order: 560 -->
 <!-- gw-type: body -->
 
-Hans: „Die Hanna ist halt gekommen. Die Frau Kraus (die Hebamme) hat sie ins Bett gelegt. Sie hat ja nicht gehen können. Aber der Storch hat sie im Schnabel getragen. Gehen hat sie ja nicht können. (In einem Zuge fortfahrend). Der Storch ist bis im Gang gegangen auf der Stiegen und dann hat er geklopft und da haben alle geschlafen und er hat den richtigen Schlüssel gehabt und hat aufgesperrt und hat die Hanna in dein[¹](#freud-07-12-1103) Bett gelegt und die Mammi hat geschlafen — nein, der Storch hat sie in ihr Bett gelegt. Es war schon ganz Nacht, und dann hat sie der Storch ganz ruhig ins Bett gelegt, hat gar nicht gestrampelt, und dann hat er sich den Hut genommen, und dann ist er wieder weggegangen. Nein, Hut hat er nicht gehabt.“
+Hans: „Die Hanna ist halt gekommen. Die Frau Kraus (die Hebamme) hat sie ins Bett gelegt. Sie hat ja nicht gehen können. Aber der Storch hat sie im Schnabel getragen. Gehen hat sie ja nicht können. (In einem Zuge fortfahrend). Der Storch ist bis im Gang gegangen auf der Stiegen und dann hat er geklopft und da haben alle geschlafen und er hat den richtigen Schlüssel gehabt und hat aufgesperrt und hat die Hanna in dein[³⁴](#freud-07-12-1103) Bett gelegt und die Mammi hat geschlafen — nein, der Storch hat sie in ihr Bett gelegt. Es war schon ganz Nacht, und dann hat sie der Storch ganz ruhig ins Bett gelegt, hat gar nicht gestrampelt, und dann hat er sich den Hut genommen, und dann ist er wieder weggegangen. Nein, Hut hat er nicht gehabt.“
+
+<!-- id: freud-07-12-1103 -->
+
+<a id="freud-07-12-1103"></a>
+
+<!-- gw-pages: 306 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 561 -->
+<!-- gw-note-anchor: freud-07-12-0540 -->
+<!-- gw-note-number: 34 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [34)](#freud-07-12-0540) Hohn natürlich! Sowie die spätere Bitte, der Mama nichts von dem Geheimnis zu verraten.
 
 <!-- id: freud-07-12-0541 -->
 
@@ -6242,7 +6302,7 @@ Hans: „Die Hanna ist halt gekommen. Die Frau Kraus (die Hebamme) hat sie ins B
 
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 561 -->
+<!-- gw-order: 562 -->
 <!-- gw-type: body -->
 
 Ich: „Wer hat sich den Hut genommen? Der Doktor vielleicht?“
@@ -6253,7 +6313,7 @@ Ich: „Wer hat sich den Hut genommen? Der Doktor vielleicht?“
 
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 562 -->
+<!-- gw-order: 563 -->
 <!-- gw-type: body -->
 
 Hans: „Dann ist der Storch weggegangen, nach Hause gegangen und dann hat er angeläutet und alle Leute im Hause haben nicht mehr geschlafen. Aber erzähl’ das nicht der Mammi und der Tinni (der Köchin). Das ist Geheimnis!“
@@ -6264,7 +6324,7 @@ Hans: „Dann ist der Storch weggegangen, nach Hause gegangen und dann hat er an
 
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 563 -->
+<!-- gw-order: 564 -->
 <!-- gw-type: body -->
 
 Ich: „Hast du die Hanna gerne?“
@@ -6275,7 +6335,7 @@ Ich: „Hast du die Hanna gerne?“
 
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 564 -->
+<!-- gw-order: 565 -->
 <!-- gw-type: body -->
 
 Hans: „O ja, sehr gerne.“
@@ -6286,22 +6346,10 @@ Hans: „O ja, sehr gerne.“
 
 <!-- gw-pages: 306 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 565 -->
+<!-- gw-order: 566 -->
 <!-- gw-type: body -->
 
 Ich: „Wäre es dir lieber, wenn die Hanna nicht auf die Welt gekommen wäre, oder ist es dir lieber, daß sie auf der Welt ist?“
-
-<!-- id: freud-07-12-1103 -->
-
-<a id="freud-07-12-1103"></a>
-
-<!-- gw-pages: 306 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 566 -->
-<!-- gw-note-anchor: freud-07-12-0540 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0540) Hohn natürlich! Sowie die spätere Bitte, der Mama nichts von dem Geheimnis zu verraten.
 
 <!-- id: freud-07-12-0546 -->
 
@@ -6532,7 +6580,7 @@ Ich: „Das ist aber nicht gut.“
 <!-- gw-order: 587 -->
 <!-- gw-type: body -->
 
-Hans: „Wenn er’s denken tut, ist es doch gut, damit man’s dem Professor schreibt.“[¹](#freud-07-12-1104)
+Hans: „Wenn er’s denken tut, ist es doch gut, damit man’s dem Professor schreibt.“[³⁵](#freud-07-12-1104)
 
 <!-- id: freud-07-12-1104 -->
 
@@ -6542,9 +6590,11 @@ Hans: „Wenn er’s denken tut, ist es doch gut, damit man’s dem Professor sc
 <!-- gw-status: collated -->
 <!-- gw-order: 588 -->
 <!-- gw-note-anchor: freud-07-12-0566 -->
+<!-- gw-note-number: 35 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0566) Wacker, kleiner Hans! Ich wünschte mir bei keinem Erwachsenen ein besseres Verständnis der Psychoanalyse.
+> [35)](#freud-07-12-0566) Wacker, kleiner Hans! Ich wünschte mir bei keinem Erwachsenen ein besseres Verständnis der Psychoanalyse.
 
 <!-- id: freud-07-12-0567 -->
 
@@ -6786,7 +6836,21 @@ Ich: „Warum?“
 <!-- gw-order: 610 -->
 <!-- gw-type: body -->
 
-Hans: „Das kann er nicht. Das kann ein Storch nicht. Weißt warum? Daß die Leute nicht sehen, und auf einmal, wenn Früh ist, ist ein Mädel da.“[¹](#freud-07-12-1106)
+Hans: „Das kann er nicht. Das kann ein Storch nicht. Weißt warum? Daß die Leute nicht sehen, und auf einmal, wenn Früh ist, ist ein Mädel da.“[³⁶](#freud-07-12-1106)
+
+<!-- id: freud-07-12-1106 -->
+
+<a id="freud-07-12-1106"></a>
+
+<!-- gw-pages: 309 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 611 -->
+<!-- gw-note-anchor: freud-07-12-0588 -->
+<!-- gw-note-number: 36 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [36)](#freud-07-12-0588) Man halte sich über Hansens Inkonsequenz nicht auf. Im vorigen Gespräch ist der Unglaube an den Storch aus seinem Unbewußten zum Vorschein gekommen, der mit seiner Erbitterung gegen den geheimtuerischen Vater verknüpft war. Jetzt ist er ruhiger geworden und antwortet mit offiziellen Gedanken, in denen er sich für die vielen mit der Storchhypothese verbundenen Schwierigkeiten Erklärungen zurecht gemacht hat.
 
 <!-- id: freud-07-12-0589 -->
 
@@ -6794,7 +6858,7 @@ Hans: „Das kann er nicht. Das kann ein Storch nicht. Weißt warum? Daß die Le
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 611 -->
+<!-- gw-order: 612 -->
 <!-- gw-type: body -->
 
 Ich: „Du warst aber damals doch neugierig, wie das der Storch gemacht hat?“
@@ -6805,7 +6869,7 @@ Ich: „Du warst aber damals doch neugierig, wie das der Storch gemacht hat?“
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 612 -->
+<!-- gw-order: 613 -->
 <!-- gw-type: body -->
 
 Hans: „O ja!“
@@ -6816,7 +6880,7 @@ Hans: „O ja!“
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 613 -->
+<!-- gw-order: 614 -->
 <!-- gw-type: body -->
 
 Ich: „Wie hat die Hanna ausgesehen, wie sie gekommen ist?“
@@ -6827,7 +6891,7 @@ Ich: „Wie hat die Hanna ausgesehen, wie sie gekommen ist?“
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 614 -->
+<!-- gw-order: 615 -->
 <!-- gw-type: body -->
 
 Hans (falsch): „Ganz weiß und lieb. Wie goldig.“
@@ -6838,7 +6902,7 @@ Hans (falsch): „Ganz weiß und lieb. Wie goldig.“
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 615 -->
+<!-- gw-order: 616 -->
 <!-- gw-type: body -->
 
 Ich: „Wie du sie aber das erstemal gesehen hast, hat sie dir aber nicht gefallen.“
@@ -6849,7 +6913,7 @@ Ich: „Wie du sie aber das erstemal gesehen hast, hat sie dir aber nicht gefall
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 616 -->
+<!-- gw-order: 617 -->
 <!-- gw-type: body -->
 
 Hans: „O sehr!“
@@ -6860,7 +6924,7 @@ Hans: „O sehr!“
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 617 -->
+<!-- gw-order: 618 -->
 <!-- gw-type: body -->
 
 Ich: „Du warst doch überrascht, daß sie so klein ist?“
@@ -6871,7 +6935,7 @@ Ich: „Du warst doch überrascht, daß sie so klein ist?“
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 618 -->
+<!-- gw-order: 619 -->
 <!-- gw-type: body -->
 
 Hans: „Ja!“
@@ -6882,7 +6946,7 @@ Hans: „Ja!“
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 619 -->
+<!-- gw-order: 620 -->
 <!-- gw-type: body -->
 
 Ich: „Wie klein war sie?“
@@ -6893,7 +6957,7 @@ Ich: „Wie klein war sie?“
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 620 -->
+<!-- gw-order: 621 -->
 <!-- gw-type: body -->
 
 Hans: „Wie ein junger Storch.“
@@ -6904,7 +6968,7 @@ Hans: „Wie ein junger Storch.“
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 621 -->
+<!-- gw-order: 622 -->
 <!-- gw-type: body -->
 
 Ich: „Wie war's noch? Wie ein Lumpf vielleicht?“
@@ -6915,7 +6979,7 @@ Ich: „Wie war's noch? Wie ein Lumpf vielleicht?“
 
 <!-- gw-pages: 309 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 622 -->
+<!-- gw-order: 623 -->
 <!-- gw-type: body -->
 
 Hans: „O nein, ein Lumpf ist viel größer... bissel kleiner, wie die Hanna wirklich.“
@@ -6926,22 +6990,10 @@ Hans: „O nein, ein Lumpf ist viel größer... bissel kleiner, wie die Hanna wi
 
 <!-- gw-pages: 309,310 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 623 -->
+<!-- gw-order: 624 -->
 <!-- gw-type: body -->
 
 Ich hatte dem Vater vorhergesagt, daß die Phobie des Kleinen sich auf die Gedanken und Wünsche aus Anlaß der Geburt des Schwesterchens werde zurückführen lassen, aber ich hatte versäumt, ihn aufmerksam zu machen, daß ein Kind ein „Lumpf” für die infantile Sexualtheorie sei, so daß Hans den Exkrementalkomplex passieren werde. Aus dieser meiner Nachlässigkeit entsprang die zeitweise Verdunkelung der Kur. Jetzt nach erfolgter Klärung versucht der Vater, Hans über diesen wichtigen Punkt ein zweitesmal zu vernehmen.
-
-<!-- id: freud-07-12-1106 -->
-
-<a id="freud-07-12-1106"></a>
-
-<!-- gw-pages: 309 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 624 -->
-<!-- gw-note-anchor: freud-07-12-0588 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0588) Man halte sich über Hansens Inkonsequenz nicht auf. Im vorigen Gespräch ist der Unglaube an den Storch aus seinem Unbewußten zum Vorschein gekommen, der mit seiner Erbitterung gegen den geheimtuerischen Vater verknüpft war. Jetzt ist er ruhiger geworden und antwortet mit offiziellen Gedanken, in denen er sich für die vielen mit der Storchhypothese verbundenen Schwierigkeiten Erklärungen zurecht gemacht hat.
 
 <!-- id: freud-07-12-0602 -->
 
@@ -7337,7 +7389,7 @@ Ich: „Was ist nicht wahr?“
 <!-- gw-order: 660 -->
 <!-- gw-type: body -->
 
-Hans: „Alles nicht. Du, wir setzen sie und mich in die Kiste[¹](#freud-07-12-1108) und ich werde in die Kiste Wiwi machen. Ich werd’ halt in die Hosen Wiwi machen, liegt mir gar nichts d’ran, ist gar keine Schand’. Du, das ist aber kein Spaß, aber lustig ist es schon!“
+Hans: „Alles nicht. Du, wir setzen sie und mich in die Kiste[³⁷](#freud-07-12-1108) und ich werde in die Kiste Wiwi machen. Ich werd’ halt in die Hosen Wiwi machen, liegt mir gar nichts d’ran, ist gar keine Schand’. Du, das ist aber kein Spaß, aber lustig ist es schon!“
 
 <!-- id: freud-07-12-1108 -->
 
@@ -7347,9 +7399,11 @@ Hans: „Alles nicht. Du, wir setzen sie und mich in die Kiste[¹](#freud-07-12-
 <!-- gw-status: collated -->
 <!-- gw-order: 661 -->
 <!-- gw-note-anchor: freud-07-12-0638 -->
+<!-- gw-note-number: 37 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0638) Die Kiste für das Gmundner Gepäck, die im Vorzimmer steht.
+> [37)](#freud-07-12-0638) Die Kiste für das Gmundner Gepäck, die im Vorzimmer steht.
 
 <!-- id: freud-07-12-0639 -->
 
@@ -7635,7 +7689,21 @@ Ich: „Wie neckt man denn Pferde?“
 <!-- gw-order: 687 -->
 <!-- gw-type: body -->
 
-Hans: „Wenn man mit ihnen schimpft, dann neckt man sie, wenn man Hühü schreit.“[¹](#freud-07-12-1113)
+Hans: „Wenn man mit ihnen schimpft, dann neckt man sie, wenn man Hühü schreit.“[³⁸](#freud-07-12-1113)
+
+<!-- id: freud-07-12-1113 -->
+
+<a id="freud-07-12-1113"></a>
+
+<!-- gw-pages: 314 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 688 -->
+<!-- gw-note-anchor: freud-07-12-0664 -->
+<!-- gw-note-number: 38 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [38)](#freud-07-12-0664) „Es hat ihm oft große Furcht eingejagt, wenn Kutscher die Pferde schlugen und Hü schrien.“
 
 <!-- id: freud-07-12-0665 -->
 
@@ -7643,7 +7711,7 @@ Hans: „Wenn man mit ihnen schimpft, dann neckt man sie, wenn man Hühü schrei
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 688 -->
+<!-- gw-order: 689 -->
 <!-- gw-type: body -->
 
 Ich: „Hast du Pferde schon geneckt?“
@@ -7654,7 +7722,7 @@ Ich: „Hast du Pferde schon geneckt?“
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 689 -->
+<!-- gw-order: 690 -->
 <!-- gw-type: body -->
 
 Hans: „Ja, schon öfter. Fürchten tu ich mich, daß ich's tu, aber wahr ist es nicht.“
@@ -7665,7 +7733,7 @@ Hans: „Ja, schon öfter. Fürchten tu ich mich, daß ich's tu, aber wahr ist e
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 690 -->
+<!-- gw-order: 691 -->
 <!-- gw-type: body -->
 
 Ich: „Hast du schon in Gmunden Pferde geneckt?“
@@ -7676,7 +7744,7 @@ Ich: „Hast du schon in Gmunden Pferde geneckt?“
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 691 -->
+<!-- gw-order: 692 -->
 <!-- gw-type: body -->
 
 Hans: „Nein!“
@@ -7687,7 +7755,7 @@ Hans: „Nein!“
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 692 -->
+<!-- gw-order: 693 -->
 <!-- gw-type: body -->
 
 Ich: „Du neckst aber gerne Pferde?“
@@ -7698,7 +7766,7 @@ Ich: „Du neckst aber gerne Pferde?“
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 693 -->
+<!-- gw-order: 694 -->
 <!-- gw-type: body -->
 
 Hans: „O ja, sehr gerne!“
@@ -7709,7 +7777,7 @@ Hans: „O ja, sehr gerne!“
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 694 -->
+<!-- gw-order: 695 -->
 <!-- gw-type: body -->
 
 Ich: „Möchtest du sie gerne peitschen?“
@@ -7720,7 +7788,7 @@ Ich: „Möchtest du sie gerne peitschen?“
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 695 -->
+<!-- gw-order: 696 -->
 <!-- gw-type: body -->
 
 Hans: „Ja!“
@@ -7731,22 +7799,10 @@ Hans: „Ja!“
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 696 -->
+<!-- gw-order: 697 -->
 <!-- gw-type: body -->
 
 Ich: „Möchtest du die Pferde so schlagen, wie die Mammi die Hanna? Das hast du ja auch gerne.“
-
-<!-- id: freud-07-12-1113 -->
-
-<a id="freud-07-12-1113"></a>
-
-<!-- gw-pages: 314 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 697 -->
-<!-- gw-note-anchor: freud-07-12-0664 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0664) „Es hat ihm oft große Furcht eingejagt, wenn Kutscher die Pferde schlugen und Hü schrien.“
 
 <!-- id: freud-07-12-0674 -->
 
@@ -8340,7 +8396,21 @@ Er: „Ja, der Fritzl.“
 <!-- gw-order: 751 -->
 <!-- gw-type: body -->
 
-Ich: „Wie der Fritzl hingefallen ist, was hast du dir gedacht?“[¹](#freud-07-12-1115)
+Ich: „Wie der Fritzl hingefallen ist, was hast du dir gedacht?“[³⁹](#freud-07-12-1115)
+
+<!-- id: freud-07-12-1115 -->
+
+<a id="freud-07-12-1115"></a>
+
+<!-- gw-pages: 318 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 752 -->
+<!-- gw-note-anchor: freud-07-12-0730 -->
+<!-- gw-note-number: 39 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [39)](#freud-07-12-0730) Fritzl ist also tatsächlich gefallen, was er seinerzeit geleugnet hat.
 
 <!-- id: freud-07-12-0731 -->
 
@@ -8348,7 +8418,7 @@ Ich: „Wie der Fritzl hingefallen ist, was hast du dir gedacht?“[¹](#freud-0
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 752 -->
+<!-- gw-order: 753 -->
 <!-- gw-type: body -->
 
 Er: „Daß du am Steine hinfliegen sollst.“
@@ -8359,7 +8429,7 @@ Er: „Daß du am Steine hinfliegen sollst.“
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 753 -->
+<!-- gw-order: 754 -->
 <!-- gw-type: body -->
 
 Ich: „Du möchtest also gerne zur Mammi?“
@@ -8370,7 +8440,7 @@ Ich: „Du möchtest also gerne zur Mammi?“
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 754 -->
+<!-- gw-order: 755 -->
 <!-- gw-type: body -->
 
 Er: „Ja!“
@@ -8381,7 +8451,7 @@ Er: „Ja!“
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 755 -->
+<!-- gw-order: 756 -->
 <!-- gw-type: body -->
 
 Ich: „Weshalb schimpf’ ich denn eigentlich?“
@@ -8392,7 +8462,7 @@ Ich: „Weshalb schimpf’ ich denn eigentlich?“
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 756 -->
+<!-- gw-order: 757 -->
 <!-- gw-type: body -->
 
 Er: „Das weiß ich nicht.“ (!!)
@@ -8403,7 +8473,7 @@ Er: „Das weiß ich nicht.“ (!!)
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 757 -->
+<!-- gw-order: 758 -->
 <!-- gw-type: body -->
 
 Ich: „Warum?“
@@ -8414,7 +8484,7 @@ Ich: „Warum?“
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 758 -->
+<!-- gw-order: 759 -->
 <!-- gw-type: body -->
 
 Er: „Weil du eifern tust.“
@@ -8425,7 +8495,7 @@ Er: „Weil du eifern tust.“
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 759 -->
+<!-- gw-order: 760 -->
 <!-- gw-type: body -->
 
 Ich: „Das ist doch nicht wahr!“
@@ -8436,7 +8506,7 @@ Ich: „Das ist doch nicht wahr!“
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 760 -->
+<!-- gw-order: 761 -->
 <!-- gw-type: body -->
 
 Er: „Ja, das ist wahr, du tust eifern, das weiß ich. Das muß wahr sein.“
@@ -8447,7 +8517,7 @@ Er: „Ja, das ist wahr, du tust eifern, das weiß ich. Das muß wahr sein.“
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 761 -->
+<!-- gw-order: 762 -->
 <!-- gw-type: body -->
 
 „Meine Erklärung, daß nur kleine Buben zur Mammi ins Bett kommen, große in ihrem eigenen Bett schlafen, hat ihm also nicht sehr imponiert.“
@@ -8458,7 +8528,7 @@ Er: „Ja, das ist wahr, du tust eifern, das weiß ich. Das muß wahr sein.“
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 762 -->
+<!-- gw-order: 763 -->
 <!-- gw-type: body -->
 
 „Ich vermute, daß der Wunsch, das Pferd zu „necken“ i. e. schlagen, anschreien, nicht, wie er angab, auf die Mama, sondern auf mich geht. Er hat die Mama wohl nur vorgeschoben, weil er mir das andere nicht eingestehen wollte. In den letzten Tagen ist er von besonderer Zärtlichkeit gegen mich.“
@@ -8469,22 +8539,10 @@ Er: „Ja, das ist wahr, du tust eifern, das weiß ich. Das muß wahr sein.“
 
 <!-- gw-pages: 318,319 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 763 -->
+<!-- gw-order: 764 -->
 <!-- gw-type: body -->
 
 Mit der Überlegenheit, die man „nachträglich“ so leicht erwirbt, wollen wir den Vater korrigieren, daß der Wunsch Hansens, das Pferd zu „necken“, doppelt gefügt ist, zusammengesetzt aus einem dunkeln, sadistischen Gelüste auf die Mutter und einem klaren Rachedrange gegen den Vater. Der letztere konnte nicht eher reproduziert werden, als bis im Zusammenhange des Graviditätskomplexes das erstere an die Reihe gekommen war. Bei der Bildung der Phobie aus den unbewußten Gedanken findet ja eine Verdichtung statt; darum kann der Weg der Analyse niemals den Entwicklungsgang der Neurose wiederholen.
-
-<!-- id: freud-07-12-1115 -->
-
-<a id="freud-07-12-1115"></a>
-
-<!-- gw-pages: 318 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 764 -->
-<!-- gw-note-anchor: freud-07-12-0730 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0730) Fritzl ist also tatsächlich gefallen, was er seinerzeit geleugnet hat.
 
 <!-- id: freud-07-12-0743 -->
 
@@ -9078,7 +9136,21 @@ Ich: „Du kannst aber kein Mäderl bekommen.“
 <!-- gw-order: 818 -->
 <!-- gw-type: body -->
 
-Hans: „O ja, ein Bub kriegt ein Mäderl und ein Mäderl kriegt einen Buben.“[¹](#freud-07-12-1118)
+Hans: „O ja, ein Bub kriegt ein Mäderl und ein Mäderl kriegt einen Buben.“[⁴⁰](#freud-07-12-1118)
+
+<!-- id: freud-07-12-1118 -->
+
+<a id="freud-07-12-1118"></a>
+
+<!-- gw-pages: 322 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 819 -->
+<!-- gw-note-anchor: freud-07-12-0799 -->
+<!-- gw-note-number: 40 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [40)](#freud-07-12-0799) Wiederum ein Stück infantiler Sexualtheorie mit ungeahntem Sinne.
 
 <!-- id: freud-07-12-0800 -->
 
@@ -9086,7 +9158,7 @@ Hans: „O ja, ein Bub kriegt ein Mäderl und ein Mäderl kriegt einen Buben.“
 
 <!-- gw-pages: 322 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 819 -->
+<!-- gw-order: 820 -->
 <!-- gw-type: body -->
 
 Ich: „Ein Bub bekommt keine Kinder. Kinder bekommen nur Frauen, Mammis.“
@@ -9097,22 +9169,10 @@ Ich: „Ein Bub bekommt keine Kinder. Kinder bekommen nur Frauen, Mammis.“
 
 <!-- gw-pages: 322 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 820 -->
+<!-- gw-order: 821 -->
 <!-- gw-type: body -->
 
 Hans: „Warum denn ich nicht?“
-
-<!-- id: freud-07-12-1118 -->
-
-<a id="freud-07-12-1118"></a>
-
-<!-- gw-pages: 322 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 821 -->
-<!-- gw-note-anchor: freud-07-12-0799 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0799) Wiederum ein Stück infantiler Sexualtheorie mit ungeahntem Sinne.
 
 <!-- id: freud-07-12-0802 -->
 
@@ -9640,7 +9700,21 @@ Ich: „Aber, daß die Hanna der Storch gebracht hat, hast du dir gedacht?“
 <!-- gw-order: 869 -->
 <!-- gw-type: body -->
 
-Hans: „In der Früh (der Entbindung) hab’ ich mir’s gedacht. — Du Vatti, war der Herr Reisenbichler (der Hausherr) dabei, wie das Kalberl von der Kuh gekommen ist?“[¹](#freud-07-12-1122)
+Hans: „In der Früh (der Entbindung) hab’ ich mir’s gedacht. — Du Vatti, war der Herr Reisenbichler (der Hausherr) dabei, wie das Kalberl von der Kuh gekommen ist?“[⁴¹](#freud-07-12-1122)
+
+<!-- id: freud-07-12-1122 -->
+
+<a id="freud-07-12-1122"></a>
+
+<!-- gw-pages: 326 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 870 -->
+<!-- gw-note-anchor: freud-07-12-0848 -->
+<!-- gw-note-number: 41 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [41)](#freud-07-12-0848) Hans, der Grund hat, gegen die Mitteilungen der Erwachsenen mißtrauisch zu sein, erwägt hier, ob der Hausherr glaubwürdiger sei als der Vater.
 
 <!-- id: freud-07-12-0849 -->
 
@@ -9648,7 +9722,7 @@ Hans: „In der Früh (der Entbindung) hab’ ich mir’s gedacht. — Du Vatti,
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 870 -->
+<!-- gw-order: 871 -->
 <!-- gw-type: body -->
 
 Ich: „Ich weiß nicht. Glaubst du?“
@@ -9659,7 +9733,7 @@ Ich: „Ich weiß nicht. Glaubst du?“
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 871 -->
+<!-- gw-order: 872 -->
 <!-- gw-type: body -->
 
 Hans: „Ich glaub’ schon ... Vatti hast du schon öfter gesehen, wie ein Pferd etwas Schwarzes am Mund hat?“
@@ -9670,10 +9744,24 @@ Hans: „Ich glaub’ schon ... Vatti hast du schon öfter gesehen, wie ein Pfer
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 872 -->
+<!-- gw-order: 873 -->
 <!-- gw-type: body -->
 
-Ich: „Ich hab’s schon öfter gesehen auf der Straße in Gmunden.“[²](#freud-07-12-1123) Ich: „In Gmunden warst du oft im Bett bei der Mammi?“ Hans: „Ja“
+Ich: „Ich hab’s schon öfter gesehen auf der Straße in Gmunden.“[⁴²](#freud-07-12-1123) Ich: „In Gmunden warst du oft im Bett bei der Mammi?“ Hans: „Ja“
+
+<!-- id: freud-07-12-1123 -->
+
+<a id="freud-07-12-1123"></a>
+
+<!-- gw-pages: 326 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 874 -->
+<!-- gw-note-anchor: freud-07-12-0851 -->
+<!-- gw-note-number: 42 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [42)](#freud-07-12-0851) Der Zusammenhang ist der: Das mit dem Schwarzen am Munde der Pferde hat ihm der Vater lange nicht glauben wollen, bis es sich endlich hat verifizieren lassen.
 
 <!-- id: freud-07-12-0854 -->
 
@@ -9681,7 +9769,7 @@ Ich: „Ich hab’s schon öfter gesehen auf der Straße in Gmunden.“[²](#fre
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 873 -->
+<!-- gw-order: 875 -->
 <!-- gw-type: body -->
 
 Ich: „Und dann hast dir gedacht, du bist der Vatti?"
@@ -9692,7 +9780,7 @@ Ich: „Und dann hast dir gedacht, du bist der Vatti?"
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 874 -->
+<!-- gw-order: 876 -->
 <!-- gw-type: body -->
 
 Hans: „Ja.“
@@ -9703,7 +9791,7 @@ Hans: „Ja.“
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 875 -->
+<!-- gw-order: 877 -->
 <!-- gw-type: body -->
 
 Ich: „Und dann hast du dich vor dem Vatti gefürchtet?“ Hans: „Du weißt ja alles, ich hab’ nichts gewußt.“
@@ -9714,7 +9802,7 @@ Ich: „Und dann hast du dich vor dem Vatti gefürchtet?“ Hans: „Du weißt j
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 876 -->
+<!-- gw-order: 878 -->
 <!-- gw-type: body -->
 
 Ich: „Wie der Fritzl gefallen ist, hast du dir gedacht, wenn der Vatti so fallen möchte, und wie dich das Lamperl gestoßen hat, wenn es den Vatti stoßen möcht’. Kannst du dich an das Begräbnis in Gmunden erinnern?“ (Das erste Begräbnis, das Hans sah. Er erinnert sich öfter daran, eine zweifellose Deckerinnerung.)
@@ -9725,7 +9813,7 @@ Ich: „Wie der Fritzl gefallen ist, hast du dir gedacht, wenn der Vatti so fall
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 877 -->
+<!-- gw-order: 879 -->
 <!-- gw-type: body -->
 
 Hans: „Ja, was war da?“
@@ -9736,7 +9824,7 @@ Hans: „Ja, was war da?“
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 878 -->
+<!-- gw-order: 880 -->
 <!-- gw-type: body -->
 
 Ich: „Da hast du gedacht, wenn der Vatti sterben möcht’, wärst du der Vatti.“
@@ -9747,7 +9835,7 @@ Ich: „Da hast du gedacht, wenn der Vatti sterben möcht’, wärst du der Vatt
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 879 -->
+<!-- gw-order: 881 -->
 <!-- gw-type: body -->
 
 Hans: „Ja.“
@@ -9758,7 +9846,7 @@ Hans: „Ja.“
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 880 -->
+<!-- gw-order: 882 -->
 <!-- gw-type: body -->
 
 Ich: „Vor welchen Wagen fürchtest du dich eigentlich noch?“ Hans: „Vor allen.“
@@ -9769,7 +9857,7 @@ Ich: „Vor welchen Wagen fürchtest du dich eigentlich noch?“ Hans: „Vor al
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 881 -->
+<!-- gw-order: 883 -->
 <!-- gw-type: body -->
 
 Ich: „Das ist doch nicht wahr.“
@@ -9780,34 +9868,10 @@ Ich: „Das ist doch nicht wahr.“
 
 <!-- gw-pages: 326,327 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 882 -->
+<!-- gw-order: 884 -->
 <!-- gw-type: body -->
 
 Hans: „Vor Fiakern, Einspännern nicht. Vor Stellwagen, vor Gepäckwagen, aber nur, wenn sie aufgeladen haben, wenn sie aber leer sind, nicht. Wenn es ein Pferd ist und voll aufgeladen hat, da fürcht’ ich mich, und wenn’s zwei Pferde sind und voll aufgeladen haben, da fürcht’ ich mich nicht.“
-
-<!-- id: freud-07-12-1122 -->
-
-<a id="freud-07-12-1122"></a>
-
-<!-- gw-pages: 326 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 883 -->
-<!-- gw-note-anchor: freud-07-12-0848 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0848) Hans, der Grund hat, gegen die Mitteilungen der Erwachsenen mißtrauisch zu sein, erwägt hier, ob der Hausherr glaubwürdiger sei als der Vater.
-
-<!-- id: freud-07-12-1123 -->
-
-<a id="freud-07-12-1123"></a>
-
-<!-- gw-pages: 326 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 884 -->
-<!-- gw-note-anchor: freud-07-12-0851 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-07-12-0851) Der Zusammenhang ist der: Das mit dem Schwarzen am Munde der Pferde hat ihm der Vater lange nicht glauben wollen, bis es sich endlich hat verifizieren lassen.
 
 <!-- id: freud-07-12-0866 -->
 
@@ -9917,7 +9981,21 @@ Hans: „Aber die Mammi hat mir gesagt, wenn sie nicht will, wird keins mehr wac
 <!-- gw-order: 894 -->
 <!-- gw-type: body -->
 
-„Ich sagte ihm also, daß es so ist, wie ich gesagt habe, worauf er bemerkt: „Du warst doch dabei? Du weißt es gewiß besser.“ — Er stellte also die Mama zur Rede, und die stellte die Konkordanz her, indem sie erklärte, wenn sie nicht wolle, wolle auch der liebe Gott nicht.[¹](#freud-07-12-1125)
+„Ich sagte ihm also, daß es so ist, wie ich gesagt habe, worauf er bemerkt: „Du warst doch dabei? Du weißt es gewiß besser.“ — Er stellte also die Mama zur Rede, und die stellte die Konkordanz her, indem sie erklärte, wenn sie nicht wolle, wolle auch der liebe Gott nicht.[⁴³](#freud-07-12-1125)
+
+<!-- id: freud-07-12-1125 -->
+
+<a id="freud-07-12-1125"></a>
+
+<!-- gw-pages: 327 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 895 -->
+<!-- gw-note-anchor: freud-07-12-0876 -->
+<!-- gw-note-number: 43 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [43)](#freud-07-12-0876) Ce que femme veut Dieu veut. Hans hat hier in seinem Scharfsinne wieder ein sehr ernsthaftes Problem entdeckt.
 
 <!-- id: freud-07-12-0878 -->
 
@@ -9925,7 +10003,7 @@ Hans: „Aber die Mammi hat mir gesagt, wenn sie nicht will, wird keins mehr wac
 
 <!-- gw-pages: 327 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 895 -->
+<!-- gw-order: 896 -->
 <!-- gw-type: body -->
 
 Ich: „Mir scheint, du wünschest doch, die Mammi soll ein Kind bekommen?“
@@ -9936,22 +10014,10 @@ Ich: „Mir scheint, du wünschest doch, die Mammi soll ein Kind bekommen?“
 
 <!-- gw-pages: 327 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 896 -->
+<!-- gw-order: 897 -->
 <!-- gw-type: body -->
 
 Hans: „Aber haben will ich’s nicht.“
-
-<!-- id: freud-07-12-1125 -->
-
-<a id="freud-07-12-1125"></a>
-
-<!-- gw-pages: 327 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 897 -->
-<!-- gw-note-anchor: freud-07-12-0876 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0876) Ce que femme veut Dieu veut. Hans hat hier in seinem Scharfsinne wieder ein sehr ernsthaftes Problem entdeckt.
 
 <!-- id: freud-07-12-0880 -->
 
@@ -10094,7 +10160,7 @@ Man merkt es deutlich, wie das Glück in der Phantasie noch durch die Unsicherhe
 <!-- gw-order: 910 -->
 <!-- gw-type: body -->
 
-„Aus den früheren Aufzeichnungen ergibt sich, daß Hans seit seiner Rückkehr von Gmunden immer von seinen „Kindern“ phantasiert, er führt mit ihnen Gespräche usw.“[¹](#freud-07-12-1126)
+„Aus den früheren Aufzeichnungen ergibt sich, daß Hans seit seiner Rückkehr von Gmunden immer von seinen „Kindern“ phantasiert, er führt mit ihnen Gespräche usw.“[⁴⁴](#freud-07-12-1126)
 
 <!-- id: freud-07-12-1126 -->
 
@@ -10104,9 +10170,11 @@ Man merkt es deutlich, wie das Glück in der Phantasie noch durch die Unsicherhe
 <!-- gw-status: collated -->
 <!-- gw-order: 911 -->
 <!-- gw-note-anchor: freud-07-12-0892 -->
+<!-- gw-note-number: 44 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0892) Es ist keine Nötigung, hier bei Hans einen femininen Zug von Sehnsucht nach Kinderhaben anzunehmen. Da er seine beseligenden Erlebnisse als Kind bei der Mutter gehabt hat, wiederholt er diese nun in aktiver Rolle, wobei er selbst die Mutter spielen muß.
+> [44)](#freud-07-12-0892) Es ist keine Nötigung, hier bei Hans einen femininen Zug von Sehnsucht nach Kinderhaben anzunehmen. Da er seine beseligenden Erlebnisse als Kind bei der Mutter gehabt hat, wiederholt er diese nun in aktiver Rolle, wobei er selbst die Mutter spielen muß.
 
 <!-- id: freud-07-12-0893 -->
 
@@ -10128,7 +10196,21 @@ Man merkt es deutlich, wie das Glück in der Phantasie noch durch die Unsicherhe
 <!-- gw-order: 913 -->
 <!-- gw-type: body -->
 
-Hans: „Warum? Weil ich so gerne Kinder haben mag, aber ich wünsch’ mir’s nie, haben mag ich sie nicht.“[¹](#freud-07-12-1127)
+Hans: „Warum? Weil ich so gerne Kinder haben mag, aber ich wünsch’ mir’s nie, haben mag ich sie nicht.“[⁴⁵](#freud-07-12-1127)
+
+<!-- id: freud-07-12-1127 -->
+
+<a id="freud-07-12-1127"></a>
+
+<!-- gw-pages: 329 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 914 -->
+<!-- gw-note-anchor: freud-07-12-0894 -->
+<!-- gw-note-number: 45 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [45)](#freud-07-12-0894) Der so auffällige Widerspruch ist der zwischen Phantasie und Wirklichkeit — wünschen und haben. Er weiß, daß er in Wirklichkeit Kind ist, da würden ihn andere Kinder nur stören, in der Phantasie ist er Mutter und braucht Kinder, mit denen er die selbst erlebten Zärtlichkeiten wiederholen kann.
 
 <!-- id: freud-07-12-0895 -->
 
@@ -10136,7 +10218,7 @@ Hans: „Warum? Weil ich so gerne Kinder haben mag, aber ich wünsch’ mir’s 
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 914 -->
+<!-- gw-order: 915 -->
 <!-- gw-type: body -->
 
 Ich: „Hast du dir immer vorgestellt, die Berta, die Olga usw. sind deine Kinder?“
@@ -10147,7 +10229,7 @@ Ich: „Hast du dir immer vorgestellt, die Berta, die Olga usw. sind deine Kinde
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 915 -->
+<!-- gw-order: 916 -->
 <!-- gw-type: body -->
 
 Hans: „Ja, der Franzl, der Fritzl und der Paul (sein Gespiele in Lainz) auch und die Lodi.“ Ein fingierter Name. Sein Lieblingskind, von dem er am öftesten spricht. — Ich betone hier, daß die Persönlichkeit der Lodi nicht erst seit einigen Tagen, seit dem Datum der letzten Aufklärung (24. April) besteht.“
@@ -10158,7 +10240,7 @@ Hans: „Ja, der Franzl, der Fritzl und der Paul (sein Gespiele in Lainz) auch u
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 916 -->
+<!-- gw-order: 917 -->
 <!-- gw-type: body -->
 
 Ich: „Wer ist die Lodi? Ist sie in Gmunden?“
@@ -10169,7 +10251,7 @@ Ich: „Wer ist die Lodi? Ist sie in Gmunden?“
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 917 -->
+<!-- gw-order: 918 -->
 <!-- gw-type: body -->
 
 Hans: „Nein.“
@@ -10180,7 +10262,7 @@ Hans: „Nein.“
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 918 -->
+<!-- gw-order: 919 -->
 <!-- gw-type: body -->
 
 Ich; „Gibts eine Lodi ?“
@@ -10191,7 +10273,7 @@ Ich; „Gibts eine Lodi ?“
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 919 -->
+<!-- gw-order: 920 -->
 <!-- gw-type: body -->
 
 Hans: „Ja, ich kenn’ sie schon.“
@@ -10202,7 +10284,7 @@ Hans: „Ja, ich kenn’ sie schon.“
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 920 -->
+<!-- gw-order: 921 -->
 <!-- gw-type: body -->
 
 Ich: „Welche denn?“
@@ -10213,7 +10295,7 @@ Ich: „Welche denn?“
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 921 -->
+<!-- gw-order: 922 -->
 <!-- gw-type: body -->
 
 Hans: „Die da, die ich hab’.“
@@ -10224,7 +10306,7 @@ Hans: „Die da, die ich hab’.“
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 922 -->
+<!-- gw-order: 923 -->
 <!-- gw-type: body -->
 
 Ich; „Wie sieht sie denn aus?“
@@ -10235,7 +10317,7 @@ Ich; „Wie sieht sie denn aus?“
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 923 -->
+<!-- gw-order: 924 -->
 <!-- gw-type: body -->
 
 Hans: „Wie? Schwarze Augen, schwarze Haare... ich hab’ sie einmal mit der Mariedl (in Gmunden) getroffen, wie ich in die Stadt gegangen bin.“
@@ -10246,10 +10328,24 @@ Hans: „Wie? Schwarze Augen, schwarze Haare... ich hab’ sie einmal mit der Ma
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 924 -->
+<!-- gw-order: 925 -->
 <!-- gw-type: body -->
 
-„Wie ich Näheres wissen will, stellt sich heraus, daß dies erfunden ist.“[²](#freud-07-12-1128)
+„Wie ich Näheres wissen will, stellt sich heraus, daß dies erfunden ist.“[⁴⁶](#freud-07-12-1128)
+
+<!-- id: freud-07-12-1128 -->
+
+<a id="freud-07-12-1128"></a>
+
+<!-- gw-pages: 329 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 926 -->
+<!-- gw-note-anchor: freud-07-12-0905 -->
+<!-- gw-note-number: 46 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [46)](#freud-07-12-0905) Es könnte doch sein, daß Hans eine zufällige Begegnung in Gmunden zum Ideal erhoben hat, das übrigens in der Farbe von Augen und Haaren der Mutter nachgebildet ist.
 
 <!-- id: freud-07-12-0906 -->
 
@@ -10257,7 +10353,7 @@ Hans: „Wie? Schwarze Augen, schwarze Haare... ich hab’ sie einmal mit der Ma
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 925 -->
+<!-- gw-order: 927 -->
 <!-- gw-type: body -->
 
 Ich: „Du hast also gedacht, du bist die Mammi?“
@@ -10268,7 +10364,7 @@ Ich: „Du hast also gedacht, du bist die Mammi?“
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 926 -->
+<!-- gw-order: 928 -->
 <!-- gw-type: body -->
 
 Hans: „Ich war auch wirklich die Mammi.“
@@ -10279,7 +10375,7 @@ Hans: „Ich war auch wirklich die Mammi.“
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 927 -->
+<!-- gw-order: 929 -->
 <!-- gw-type: body -->
 
 Ich: „Was hast du denn mit den Kindern gemacht?“
@@ -10290,34 +10386,10 @@ Ich: „Was hast du denn mit den Kindern gemacht?“
 
 <!-- gw-pages: 329 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 928 -->
+<!-- gw-order: 930 -->
 <!-- gw-type: body -->
 
 Hans: „Bei mir hab’ ich sie schlafen lassen, Mädeln und Buben.“ Ich: „Jeden Tag?“
-
-<!-- id: freud-07-12-1127 -->
-
-<a id="freud-07-12-1127"></a>
-
-<!-- gw-pages: 329 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 929 -->
-<!-- gw-note-anchor: freud-07-12-0894 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0894) Der so auffällige Widerspruch ist der zwischen Phantasie und Wirklichkeit — wünschen und haben. Er weiß, daß er in Wirklichkeit Kind ist, da würden ihn andere Kinder nur stören, in der Phantasie ist er Mutter und braucht Kinder, mit denen er die selbst erlebten Zärtlichkeiten wiederholen kann.
-
-<!-- id: freud-07-12-1128 -->
-
-<a id="freud-07-12-1128"></a>
-
-<!-- gw-pages: 329 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 930 -->
-<!-- gw-note-anchor: freud-07-12-0905 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-07-12-0905) Es könnte doch sein, daß Hans eine zufällige Begegnung in Gmunden zum Ideal erhoben hat, das übrigens in der Farbe von Augen und Haaren der Mutter nachgebildet ist.
 
 <!-- id: freud-07-12-0911 -->
 
@@ -10405,7 +10477,21 @@ Ich: „Aber von wem hast du dir gedacht, daß du die Kinder bekommen hast?“
 <!-- gw-order: 938 -->
 <!-- gw-type: body -->
 
-Hans: „No, von mir.“[¹](#freud-07-12-1129)
+Hans: „No, von mir.“[⁴⁷](#freud-07-12-1129)
+
+<!-- id: freud-07-12-1129 -->
+
+<a id="freud-07-12-1129"></a>
+
+<!-- gw-pages: 330 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 939 -->
+<!-- gw-note-anchor: freud-07-12-0919 -->
+<!-- gw-note-number: 47 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [47)](#freud-07-12-0919) Hans kann nicht anders als vom Standpunkte des Autoerotismus antworten.
 
 <!-- id: freud-07-12-0920 -->
 
@@ -10413,7 +10499,7 @@ Hans: „No, von mir.“[¹](#freud-07-12-1129)
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 939 -->
+<!-- gw-order: 940 -->
 <!-- gw-type: body -->
 
 Ich: „Damals hast du aber noch gar nicht gewußt, daß die Kinder von einem kommen.“
@@ -10424,10 +10510,24 @@ Ich: „Damals hast du aber noch gar nicht gewußt, daß die Kinder von einem ko
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 940 -->
+<!-- gw-order: 941 -->
 <!-- gw-type: body -->
 
-Hans: „Ich hab’ mir gedacht, der Storch hat sie gebracht.“ (Offenbar Lüge und Ausflucht).[²](#freud-07-12-1130)
+Hans: „Ich hab’ mir gedacht, der Storch hat sie gebracht.“ (Offenbar Lüge und Ausflucht).[⁴⁸](#freud-07-12-1130)
+
+<!-- id: freud-07-12-1130 -->
+
+<a id="freud-07-12-1130"></a>
+
+<!-- gw-pages: 330 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 942 -->
+<!-- gw-note-anchor: freud-07-12-0921 -->
+<!-- gw-note-number: 48 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [48)](#freud-07-12-0921) Es sind Phantasie-, d. h. Onaniekinder.
 
 <!-- id: freud-07-12-0922 -->
 
@@ -10435,7 +10535,7 @@ Hans: „Ich hab’ mir gedacht, der Storch hat sie gebracht.“ (Offenbar Lüge
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 941 -->
+<!-- gw-order: 943 -->
 <!-- gw-type: body -->
 
 Ich: „Gestern war die Grete bei dir, aber du weißt doch schon, daß ein Bub keine Kinder haben kann.“
@@ -10446,7 +10546,7 @@ Ich: „Gestern war die Grete bei dir, aber du weißt doch schon, daß ein Bub k
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 942 -->
+<!-- gw-order: 944 -->
 <!-- gw-type: body -->
 
 Hans: „No ja, ich glaub’s aber doch.“
@@ -10457,7 +10557,7 @@ Hans: „No ja, ich glaub’s aber doch.“
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 943 -->
+<!-- gw-order: 945 -->
 <!-- gw-type: body -->
 
 Ich: „Wie bist du auf den Namen Lodi gekommen? So heißt doch kein Mäderl. Vielleicht Lotti?“
@@ -10468,7 +10568,7 @@ Ich: „Wie bist du auf den Namen Lodi gekommen? So heißt doch kein Mäderl. Vi
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 944 -->
+<!-- gw-order: 946 -->
 <!-- gw-type: body -->
 
 Hans: „O nein, Lodi. Ich weiß nicht, aber ein schöner Name ist es doch.“
@@ -10479,7 +10579,7 @@ Hans: „O nein, Lodi. Ich weiß nicht, aber ein schöner Name ist es doch.“
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 945 -->
+<!-- gw-order: 947 -->
 <!-- gw-type: body -->
 
 Ich (scherzend): „Meinst du vielleicht eine Schokolodi?“
@@ -10490,34 +10590,10 @@ Ich (scherzend): „Meinst du vielleicht eine Schokolodi?“
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 946 -->
+<!-- gw-order: 948 -->
 <!-- gw-type: body -->
 
-Hans (sofort): „Nein, eine Saffalodi[³](#freud-07-12-1131) . . . weil ich so gern Wurst essen tu, Salami auch.“
-
-<!-- id: freud-07-12-1129 -->
-
-<a id="freud-07-12-1129"></a>
-
-<!-- gw-pages: 330 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 947 -->
-<!-- gw-note-anchor: freud-07-12-0919 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0919) Hans kann nicht anders als vom Standpunkte des Autoerotismus antworten.
-
-<!-- id: freud-07-12-1130 -->
-
-<a id="freud-07-12-1130"></a>
-
-<!-- gw-pages: 330 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 948 -->
-<!-- gw-note-anchor: freud-07-12-0921 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-07-12-0921) Es sind Phantasie-, d. h. Onaniekinder.
+Hans (sofort): „Nein, eine Saffalodi[⁴⁹](#freud-07-12-1131) . . . weil ich so gern Wurst essen tu, Salami auch.“
 
 <!-- id: freud-07-12-1131 -->
 
@@ -10527,9 +10603,11 @@ Hans (sofort): „Nein, eine Saffalodi[³](#freud-07-12-1131) . . . weil ich so 
 <!-- gw-status: collated -->
 <!-- gw-order: 949 -->
 <!-- gw-note-anchor: freud-07-12-0927 -->
+<!-- gw-note-number: 49 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-07-12-0927) „Saffaladi = Zervelatwurst. Meine Frau erzählt gern, daß ihre Tante immer Soffilodi sagt, das mag er gehört haben.“
+> [49)](#freud-07-12-0927) „Saffaladi = Zervelatwurst. Meine Frau erzählt gern, daß ihre Tante immer Soffilodi sagt, das mag er gehört haben.“
 
 <!-- id: freud-07-12-0928 -->
 
@@ -10683,18 +10761,7 @@ Hans: „Na, wenn ich mich nicht will am Topf setzen und lieber spielen, dann ma
 <!-- gw-order: 963 -->
 <!-- gw-type: body -->
 
-„Hans spielt heute fortwährend Gepäckkisten auf- und abladen, wünscht sich auch einen Leiterwagen mit solchen Kisten als Spielzeug. Im Hofe des Hauptzollamtes gegenüber interessierte ihn am meisten das Auf- und Abladen der Wagen. Er erschrak auch am heftigsten, wenn ein Wagen aufgeladen hatte und fortfahren sollte. „Die Pferde werden fallen[¹](#freud-07-12-1135)“. Die Türen des Hauptzollamtsschuppens nannte er „Loch“ (das erste, zweite, dritte.... Loch). Jetzt sagt er „Podlloch“.
-
-<!-- id: freud-07-12-0942 -->
-
-<a id="freud-07-12-0942"></a>
-
-<!-- gw-pages: 331,332 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 964 -->
-<!-- gw-type: body -->
-
-„Die Angst ist fast gänzlich geschwunden, nur will er in der Nähe des Hauses bleiben, um einen Rückzug zu haben, wenn er sich fürchten sollte. Er flüchtet aber nie mehr ins Haus hinein, bleibt immer auf der Straße. Bekanntlich hat das Kranksein damit begonnen, daß er auf dem Spaziergange weinend umkehrte, und als man ihn ein zweites Mal zwang, spazieren zu gehen, nur bis zur Stadtbahnstation „Hauptzollamt“ ging, von der aus man unsere Wohnung noch sieht. Bei der Entbindung der Frau war er natürlich von ihr getrennt, und die jetzige Angst, die ihn hindert, die Nähe des Hauses aufzugeben, ist noch die damalige Sehnsucht.“
+„Hans spielt heute fortwährend Gepäckkisten auf- und abladen, wünscht sich auch einen Leiterwagen mit solchen Kisten als Spielzeug. Im Hofe des Hauptzollamtes gegenüber interessierte ihn am meisten das Auf- und Abladen der Wagen. Er erschrak auch am heftigsten, wenn ein Wagen aufgeladen hatte und fortfahren sollte. „Die Pferde werden fallen[⁵⁰](#freud-07-12-1135)“. Die Türen des Hauptzollamtsschuppens nannte er „Loch“ (das erste, zweite, dritte.... Loch). Jetzt sagt er „Podlloch“.
 
 <!-- id: freud-07-12-1135 -->
 
@@ -10702,11 +10769,24 @@ Hans: „Na, wenn ich mich nicht will am Topf setzen und lieber spielen, dann ma
 
 <!-- gw-pages: 331 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 965 -->
+<!-- gw-order: 964 -->
 <!-- gw-note-anchor: freud-07-12-0941 -->
+<!-- gw-note-number: 50 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0941) Heißt man es nicht „niederkommen“, wenn eine Frau gebärt?
+> [50)](#freud-07-12-0941) Heißt man es nicht „niederkommen“, wenn eine Frau gebärt?
+
+<!-- id: freud-07-12-0942 -->
+
+<a id="freud-07-12-0942"></a>
+
+<!-- gw-pages: 331,332 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 965 -->
+<!-- gw-type: body -->
+
+„Die Angst ist fast gänzlich geschwunden, nur will er in der Nähe des Hauses bleiben, um einen Rückzug zu haben, wenn er sich fürchten sollte. Er flüchtet aber nie mehr ins Haus hinein, bleibt immer auf der Straße. Bekanntlich hat das Kranksein damit begonnen, daß er auf dem Spaziergange weinend umkehrte, und als man ihn ein zweites Mal zwang, spazieren zu gehen, nur bis zur Stadtbahnstation „Hauptzollamt“ ging, von der aus man unsere Wohnung noch sieht. Bei der Entbindung der Frau war er natürlich von ihr getrennt, und die jetzige Angst, die ihn hindert, die Nähe des Hauses aufzugeben, ist noch die damalige Sehnsucht.“
 
 <!-- id: freud-07-12-0943 -->
 
@@ -10915,7 +10995,21 @@ Hans: „Ja, und so einen Schnurrbart wie du möcht’ ich auch haben und solche
 <!-- gw-order: 984 -->
 <!-- gw-type: body -->
 
-„Die Deutung der vor einiger Zeit erzählten Phantasie: Der Installateur ist gekommen und hat die Badewanne abgeschraubt und hat mir dann einen Bohrer in den Bauch eingesetzt, rektifiziert sich demnach: Die große Badewanne bedeutet den „Podl“, der Bohrer oder Schraubenzieher, wie damals schon gedeutet, den Wiwimacher.[¹](#freud-07-12-1136) Es sind identische Phantasien. Es eröffnet sich auch ein neuer Zugang zu Hansens Furcht vor der großen Badewanne, die übrigens auch bereits abgenommen hat. Es ist ihm unlieb, daß sein „Podl“ zu klein ist für die große Wanne.“
+„Die Deutung der vor einiger Zeit erzählten Phantasie: Der Installateur ist gekommen und hat die Badewanne abgeschraubt und hat mir dann einen Bohrer in den Bauch eingesetzt, rektifiziert sich demnach: Die große Badewanne bedeutet den „Podl“, der Bohrer oder Schraubenzieher, wie damals schon gedeutet, den Wiwimacher.[⁵¹](#freud-07-12-1136) Es sind identische Phantasien. Es eröffnet sich auch ein neuer Zugang zu Hansens Furcht vor der großen Badewanne, die übrigens auch bereits abgenommen hat. Es ist ihm unlieb, daß sein „Podl“ zu klein ist für die große Wanne.“
+
+<!-- id: freud-07-12-1136 -->
+
+<a id="freud-07-12-1136"></a>
+
+<!-- gw-pages: 334 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 985 -->
+<!-- gw-note-anchor: freud-07-12-0961 -->
+<!-- gw-note-number: 51 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [51)](#freud-07-12-0961) Vielleicht darf man hinzusetzen, daß der „Bohrer“ nicht ohne Beziehung auf das Wort „geboren“, „Geburt“ gewählt worden ist. Das Kind würde so zwischen „gebohrt“ und „geboren“ keinen Unterschied machen. Ich akzeptiere diese mir von einem kundigen Kollegen mitgeteilte Vermutung, weiß aber nicht zu sagen, ob hier ein tieferer allgemeiner Zusammenhang oder die Ausnützung eines dem Deutschen eigentümlichen Sprachzufalles vorliegt. Auch Prometheus (Pramantha), der Menschenschöpfer, ist etymologisch der „Bohrer“. Vgl. Abraham, Traum und Mythus. 4. Heft der „Schriften zur angewandten Seelenkunde“, 1908.
 
 <!-- id: freud-07-12-0962 -->
 
@@ -10923,7 +11017,7 @@ Hans: „Ja, und so einen Schnurrbart wie du möcht’ ich auch haben und solche
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 985 -->
+<!-- gw-order: 986 -->
 <!-- gw-type: body -->
 
 In den nächsten Tagen nimmt die Mutter wiederholt das Wort, um ihrer Freude über die Herstellung des Kleinen Ausdruck zu geben.
@@ -10934,7 +11028,7 @@ In den nächsten Tagen nimmt die Mutter wiederholt das Wort, um ihrer Freude üb
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 986 -->
+<!-- gw-order: 987 -->
 <!-- gw-type: body -->
 
 Nachtrag des Vaters eine Woche später:
@@ -10945,7 +11039,7 @@ Nachtrag des Vaters eine Woche später:
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 987 -->
+<!-- gw-order: 988 -->
 <!-- gw-type: body -->
 
 „Geehrter Herr Professor! Ich möchte die Krankengeschichte Hansens noch durch folgendes ergänzen:
@@ -10956,7 +11050,7 @@ Nachtrag des Vaters eine Woche später:
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 988 -->
+<!-- gw-order: 989 -->
 <!-- gw-type: body -->
 
 1&#41; Die Remission nach der ersten Aufklärung war nicht so vollständig, wie ich sie vielleicht dargestellt habe. Hans ging allerdings spazieren, aber nur gezwungen und mit großer Angst. Einmal ging er mit mir bis zur Station „Hauptzollamt“, von wo man noch die Wohnung sieht, und war nicht weiter zu bringen.“
@@ -10967,7 +11061,7 @@ Nachtrag des Vaters eine Woche später:
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 989 -->
+<!-- gw-order: 990 -->
 <!-- gw-type: body -->
 
 2&#41; Ad: Himbeersaft, Schießgewehr. Himbeersaft bekommt Hans bei der Verstopfung. Schießen und Scheißen ist eine auch ihm geläufige Wortvertauschung.“
@@ -10978,7 +11072,7 @@ Nachtrag des Vaters eine Woche später:
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 990 -->
+<!-- gw-order: 991 -->
 <!-- gw-type: body -->
 
 3&#41; Als Hans aus unserem Schlafzimmer in ein eigenes Zimmer separiert wurde, war er ungefähr 4 Jahre alt.“
@@ -10989,22 +11083,10 @@ Nachtrag des Vaters eine Woche später:
 
 <!-- gw-pages: 334,335 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 991 -->
+<!-- gw-order: 992 -->
 <!-- gw-type: body -->
 
 4&#41; Ein Rest ist noch jetzt da, der sich nicht mehr in Furcht, sondern in normalem Fragetrieb äußert. Die Fragen beziehen sich meist darauf, woraus die Dinge verfertigt sind (Tramways, Maschinen usw.), wer die Dinge macht usw. Charakteristisch für die meisten Fragen ist, daß Hans fragt, obzwar er sich die Antwort bereits selbst gegeben hat. Er will sich nur vergewissern. Als er mich einmal mit Fragen zu sehr ermüdet hatte und ich ihm sagte: „Glaubst du denn, daß ich dir auf alles antworten kann, was du fragst?“, meinte er: „No, ich hab’ geglaubt, weil du das vom Pferd gewußt hast, daß du das auch weißt.“
-
-<!-- id: freud-07-12-1136 -->
-
-<a id="freud-07-12-1136"></a>
-
-<!-- gw-pages: 334 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 992 -->
-<!-- gw-note-anchor: freud-07-12-0961 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0961) Vielleicht darf man hinzusetzen, daß der „Bohrer“ nicht ohne Beziehung auf das Wort „geboren“, „Geburt“ gewählt worden ist. Das Kind würde so zwischen „gebohrt“ und „geboren“ keinen Unterschied machen. Ich akzeptiere diese mir von einem kundigen Kollegen mitgeteilte Vermutung, weiß aber nicht zu sagen, ob hier ein tieferer allgemeiner Zusammenhang oder die Ausnützung eines dem Deutschen eigentümlichen Sprachzufalles vorliegt. Auch Prometheus (Pramantha), der Menschenschöpfer, ist etymologisch der „Bohrer“. Vgl. Abraham, Traum und Mythus. 4. Heft der „Schriften zur angewandten Seelenkunde“, 1908.
 
 <!-- id: freud-07-12-0969 -->
 
@@ -11191,7 +11273,7 @@ Der erste dem Sexualleben zuzurechnende Zug bei dem kleinen Hans ist ein ganz be
 <!-- gw-order: 1009 -->
 <!-- gw-type: body -->
 
-In einer Weise, die Alf. Adler sehr passend als „Triebverschränkung‘ “ bezeichnet hat,[¹](#freud-07-12-1139) verknüpft sich die Lust am eigenen Geschlechtsgliede mit der Schaulust in ihrer aktiven und ihrer passiven Ausbildung. Der Kleine sucht den Wiwimacher anderer Personen zu Gesicht zu bekommen, er entwickelt sexuelle Neugierde und liebt es, seinen eigenen zu zeigen. Einer seiner Träume aus der ersten Zeit der Verdrängung hat den Wunsch zum Inhalte, daß eine seiner kleinen Freundinnen ihm beim Wiwimachen behilflich sein, also dieses Anblickes teilhaftig werden solle. Der Traum bezeugt so, daß der Wunsch bis dahin unverdrängt bestanden hat, sowie spätere Mitteilungen bestätigen, daß er seine Befriedigung zu finden pflegte. Die aktive Richtung der sexuellen Schaulust verbindet sich bei ihm bald mit einem bestimmten Motiv. Wenn er sowohl dem Vater wie der Mutter wiederholt sein Bedauern zu erkennen gibt, daß er deren Wiwimacher noch nie gesehen habe, so drängt ihn dazu wahrscheinlich das Bedürfnis zu vergleichen. Das Ich bleibt der Maßstab, mit dem man die Welt ausmißt; durch beständiges Vergleichen mit der eigenen Person lernt man sie verstehen. Hans hat beobachtet, daß die großen Tiere soviel größere Wiwimacher haben als er; darum vermutet er das gleiche Verhältnis auch bei seinen Eltern und möchte sich davon überzeugen. Die Mama, meint er, hat gewiß einen Wiwimacher „wie ein Pferd“. Er hat dann den Trost bereit, daß der Wiwimacher mit ihm wachsen werde; es ist, als ob der Größenwunsch des Kindes sich aufs Genitale geworfen hätte.
+In einer Weise, die Alf. Adler sehr passend als „Triebverschränkung‘ “ bezeichnet hat,[⁵²](#freud-07-12-1139) verknüpft sich die Lust am eigenen Geschlechtsgliede mit der Schaulust in ihrer aktiven und ihrer passiven Ausbildung. Der Kleine sucht den Wiwimacher anderer Personen zu Gesicht zu bekommen, er entwickelt sexuelle Neugierde und liebt es, seinen eigenen zu zeigen. Einer seiner Träume aus der ersten Zeit der Verdrängung hat den Wunsch zum Inhalte, daß eine seiner kleinen Freundinnen ihm beim Wiwimachen behilflich sein, also dieses Anblickes teilhaftig werden solle. Der Traum bezeugt so, daß der Wunsch bis dahin unverdrängt bestanden hat, sowie spätere Mitteilungen bestätigen, daß er seine Befriedigung zu finden pflegte. Die aktive Richtung der sexuellen Schaulust verbindet sich bei ihm bald mit einem bestimmten Motiv. Wenn er sowohl dem Vater wie der Mutter wiederholt sein Bedauern zu erkennen gibt, daß er deren Wiwimacher noch nie gesehen habe, so drängt ihn dazu wahrscheinlich das Bedürfnis zu vergleichen. Das Ich bleibt der Maßstab, mit dem man die Welt ausmißt; durch beständiges Vergleichen mit der eigenen Person lernt man sie verstehen. Hans hat beobachtet, daß die großen Tiere soviel größere Wiwimacher haben als er; darum vermutet er das gleiche Verhältnis auch bei seinen Eltern und möchte sich davon überzeugen. Die Mama, meint er, hat gewiß einen Wiwimacher „wie ein Pferd“. Er hat dann den Trost bereit, daß der Wiwimacher mit ihm wachsen werde; es ist, als ob der Größenwunsch des Kindes sich aufs Genitale geworfen hätte.
 
 <!-- id: freud-07-12-1139 -->
 
@@ -11201,9 +11283,11 @@ In einer Weise, die Alf. Adler sehr passend als „Triebverschränkung‘ “ be
 <!-- gw-status: collated -->
 <!-- gw-order: 1010 -->
 <!-- gw-note-anchor: freud-07-12-0984 -->
+<!-- gw-note-number: 52 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0984) „Der Aggressionstrieb im Leben und in der Neurose“. Fortschritte der Medizin. 1908. Nr. 19.
+> [52)](#freud-07-12-0984) „Der Aggressionstrieb im Leben und in der Neurose“. Fortschritte der Medizin. 1908. Nr. 19.
 
 <!-- id: freud-07-12-0985 -->
 
@@ -11247,7 +11331,21 @@ Eine Sexualkonstitution wie die unseres kleinen Hans scheint die Disposition zur
 <!-- gw-order: 1014 -->
 <!-- gw-type: body -->
 
-Es ist ganz und gar unzulässig, einen besonderen homosexuellen Trieb zu unterscheiden; es ist nicht eine Besonderheit des Trieblebens, sondern der Objektwahl, die den Homosexuellen ausmacht. Ich verweise darauf, was ich in der „Sexualtheorie“ ausgeführt habe, daß wir uns irrigerweise die Vereinigung von Trieb und Objekt im Sexualleben als eine zu innige vorgestellt haben. Der Homosexuelle kommt mit seinen — vielleicht normalen — Trieben von einem, durch eine bestimmte Bedingung ausgezeichneten Objekt nicht mehr los; in seiner Kindheit kann er sich, weil diese Bedingung überall als selbstverständlich erfüllt gilt, benehmen wie unser kleiner Hans, der unterschiedslos zärtlich ist mit Buben wie mit Mädchen und gelegentlich seinen Freund Fritzl für „sein liebstes Mäderl“ erklärt. Hans ist homosexuell, wie es alle Kinder sein können, ganz im Einklange mit der nicht zu übersehenden Tatsache, daß er nur eine Art von Genitale kennt, ein Genitale wie das seinige.[¹](#freud-07-12-1140)
+Es ist ganz und gar unzulässig, einen besonderen homosexuellen Trieb zu unterscheiden; es ist nicht eine Besonderheit des Trieblebens, sondern der Objektwahl, die den Homosexuellen ausmacht. Ich verweise darauf, was ich in der „Sexualtheorie“ ausgeführt habe, daß wir uns irrigerweise die Vereinigung von Trieb und Objekt im Sexualleben als eine zu innige vorgestellt haben. Der Homosexuelle kommt mit seinen — vielleicht normalen — Trieben von einem, durch eine bestimmte Bedingung ausgezeichneten Objekt nicht mehr los; in seiner Kindheit kann er sich, weil diese Bedingung überall als selbstverständlich erfüllt gilt, benehmen wie unser kleiner Hans, der unterschiedslos zärtlich ist mit Buben wie mit Mädchen und gelegentlich seinen Freund Fritzl für „sein liebstes Mäderl“ erklärt. Hans ist homosexuell, wie es alle Kinder sein können, ganz im Einklange mit der nicht zu übersehenden Tatsache, daß er nur eine Art von Genitale kennt, ein Genitale wie das seinige.[⁵³](#freud-07-12-1140)
+
+<!-- id: freud-07-12-1140 -->
+
+<a id="freud-07-12-1140"></a>
+
+<!-- gw-pages: 345 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 1015 -->
+<!-- gw-note-anchor: freud-07-12-0988 -->
+<!-- gw-note-number: 53 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [53)](#freud-07-12-0988) &#91;Zusatz 1923:&#93; Ich habe später (1923) hervorgehoben, daß die Periode der Sexualentwicklung, in der sich auch unser kleiner Patient befindet, ganz allgemein dadurch ausgezeichnet ist, daß sie nur ein Genitale, das männliche, kennt; zum Unterschied von der späteren Periode der Reife besteht in ihr nicht ein Genitalprimat, sondern das Primat des Phallus.
 
 <!-- id: freud-07-12-0989 -->
 
@@ -11255,7 +11353,7 @@ Es ist ganz und gar unzulässig, einen besonderen homosexuellen Trieb zu untersc
 
 <!-- gw-pages: 345 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1015 -->
+<!-- gw-order: 1016 -->
 <!-- gw-type: body -->
 
 Die weitere Entwickelung unseres kleinen Erotikers geht aber nicht zur Homosexualität, sondern zu einer energischen, sich polygam gebärdenden Männlichkeit, die sich je nach ihren wechselnden weiblichen Objekten anders zu benehmen weiß, hier dreist zugreift und dort sehnsüchtig und verschämt schmachtet. In einer Zeit der Armut an anderen Objekten zur Liebe geht diese Neigung auf die Mutter zurück, von der her sie sich zu anderen gewendet hatte, um bei der Mutter in der Neurose zu scheitern. Erst dann erfahren wir, zu welcher Intensität die Liebe zur Mutter sich entwickelt und welche Schicksale sie durchgemacht hatte. Das Sexualziel, das er bei seinen Gespielinnen verfolgte, bei ihnen zu schlafen, rührte bereits von der Mutter her; es ist in die Worte gefaßt, die es auch im reifen Leben beibehalten kann, wenngleich der Inhalt dieser Worte eine Bereicherung erfahren wird. Der Knabe hatte auf dem gewöhnlichen Wege, von der Kinderpflege aus, den Weg zur Objektliebe gefunden und ein neues Lusterlebnis war für ihn bestimmend geworden, das Schlafen neben der Mutter, auf dessen Zusammensetzung wir die Berührungslust der Haut, die uns allen konstitutionell eignet, herausheben würden, während es nach der uns artifiziell erscheinenden Nomenklatur von Moll als Befriedigung des Kontrektationstriebes zu bezeichnen wäre.
@@ -11266,33 +11364,10 @@ Die weitere Entwickelung unseres kleinen Erotikers geht aber nicht zur Homosexua
 
 <!-- gw-pages: 345,346 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1016 -->
-<!-- gw-type: body -->
-
-In seinem Verhältnisse zu Vater und Mutter bestätigt Hans aufs grellste und greifbarste alles, was ich in der „Traumdeutung“ und in der „Sexualtheorie“ über die Sexualbeziehungen der Kinder zu den Eltern behauptet habe. Er ist wirklich ein kleiner Ödipus, der den Vater „weg“, beseitigt haben möchte, um mit der schönen Mutter allein zu sein, bei ihr zu schlafen. Dieser Wunsch entstand im Sommeraufenthalte, als die Abwechslungen von Anwesenheit und Abwesenheit des Vaters ihn auf die Bedingung hinwiesen, an welche die ersehnte Intimität mit der Mutter gebunden war. Er begnügte sich damals mit der Fassung, der Vater solle „wegfahren“, an welche später die Angst, von einem weißen Pferde gebissen zu werden, unmittelbar anknüpfen konnte, dank einem akzidentellen Eindrucke bei einer anderen Abreise. Er erhob sich später, wahrscheinlich erst in Wien, wo auf Verreisen des Vaters nicht mehr zu rechnen war, zum Inhalte, der Vater solle dauernd weg, solle „tot“ sein. Die aus diesem Todeswunsche gegen den Vater entspringende, also normal zu motivierende Angst vor dem Vater bildete das größte Hindernis der Analyse, bis sie in der Aussprache in meiner Ordination beseitigt wurde.[¹](#freud-07-12-1141)
-
-<!-- id: freud-07-12-1140 -->
-
-<a id="freud-07-12-1140"></a>
-
-<!-- gw-pages: 345 -->
-<!-- gw-status: collated -->
 <!-- gw-order: 1017 -->
-<!-- gw-note-anchor: freud-07-12-0988 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0988) &#91;Zusatz 1923:&#93; Ich habe später (1923) hervorgehoben, daß die Periode der Sexualentwicklung, in der sich auch unser kleiner Patient befindet, ganz allgemein dadurch ausgezeichnet ist, daß sie nur ein Genitale, das männliche, kennt; zum Unterschied von der späteren Periode der Reife besteht in ihr nicht ein Genitalprimat, sondern das Primat des Phallus.
-
-<!-- id: freud-07-12-0991 -->
-
-<a id="freud-07-12-0991"></a>
-
-<!-- gw-pages: 346,347 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 1018 -->
 <!-- gw-type: body -->
 
-Unser Hans ist aber wahrlich kein Bösewicht, nicht einmal ein Kind, bei welchem die grausamen und gewalttätigen Neigungen der menschlichen Natur um diese Zeit des Lebens noch ungehemmt entfaltet sind. Er ist im Gegenteit von ungewöhnlich gutmütigem und zärtlichem Wesen; der Vater hat notiert, daß sich die Verwandlung der Aggressionsneigung in Mitleiden bei ihm sehr frühzeitig vollzogen hat. Lange vor der Phobie wurde er unruhig, wenn er im Ringelspiele die Pferde schlagen sah, und er blieb nie ungerührt, wenn jemand in seiner Gegenwart weinte. An einer Stelle der Analyse kommt in einem gewissen Zusammenhange ein unterdrücktes Stück Sadismus bei ihm zum Vorschein;[²](#freud-07-12-1142) aber es war unterdrückt, und wir werden später aus dem Zusammenhange zu erraten haben, wofür es steht und was es ersetzen soll. Hans liebt auch den Vater innig, gegen den er diese Todeswünsche hegt, und während seine Intelligenz den Widerspruch beanständet,[³](#freud-07-12-1143) muß er dessen tatsächliches Vorhandensein demonstrieren, indem er den Vater schlägt und sofort darauf die geschlagene Stelle küßt. Auch wir wollen uns hüten, diesen Widerspruch anstößig zu finden; aus solchen Gegensatzpaaren ist das Gefühlsleben der Menschen überhaupt zusammengesetzt;[¹](#freud-07-12-1144) ja, es käme vielleicht nicht zur Verdrängung und zur Neurose, wenn es anders wäre. Diese Gefühlsgegensätze, die dem Erwachsenen gewöhnlich nur in der höchsten Liebesleidenschaft gleichzeitig bewußt werden, sonst einander zu unterdrücken pflegen, bis es dem einen gelingt, das andere verdeckt zu halten, finden im Seelenleben des Kindes eine ganze Weile über friedlich nebeneinander Raum.
+In seinem Verhältnisse zu Vater und Mutter bestätigt Hans aufs grellste und greifbarste alles, was ich in der „Traumdeutung“ und in der „Sexualtheorie“ über die Sexualbeziehungen der Kinder zu den Eltern behauptet habe. Er ist wirklich ein kleiner Ödipus, der den Vater „weg“, beseitigt haben möchte, um mit der schönen Mutter allein zu sein, bei ihr zu schlafen. Dieser Wunsch entstand im Sommeraufenthalte, als die Abwechslungen von Anwesenheit und Abwesenheit des Vaters ihn auf die Bedingung hinwiesen, an welche die ersehnte Intimität mit der Mutter gebunden war. Er begnügte sich damals mit der Fassung, der Vater solle „wegfahren“, an welche später die Angst, von einem weißen Pferde gebissen zu werden, unmittelbar anknüpfen konnte, dank einem akzidentellen Eindrucke bei einer anderen Abreise. Er erhob sich später, wahrscheinlich erst in Wien, wo auf Verreisen des Vaters nicht mehr zu rechnen war, zum Inhalte, der Vater solle dauernd weg, solle „tot“ sein. Die aus diesem Todeswunsche gegen den Vater entspringende, also normal zu motivierende Angst vor dem Vater bildete das größte Hindernis der Analyse, bis sie in der Aussprache in meiner Ordination beseitigt wurde.[⁵⁴](#freud-07-12-1141)
 
 <!-- id: freud-07-12-1141 -->
 
@@ -11300,11 +11375,24 @@ Unser Hans ist aber wahrlich kein Bösewicht, nicht einmal ein Kind, bei welchem
 
 <!-- gw-pages: 346 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1019 -->
+<!-- gw-order: 1018 -->
 <!-- gw-note-anchor: freud-07-12-0990 -->
+<!-- gw-note-number: 54 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0990) Die beiden Einfälle Hansens: Himbeersaft und Gewehr zum Totschießen werden gewiß nicht nur einseitig determiniert gewesen sein. Sie haben wahrscheinlich mit dem Hasse gegen den Vater ebensoviel zu tun wie mit dem Verstopfungskomplex. Der Vater, der die letztere Zurückführung selbst errät, denkt bei „Himbeersaft‘“ auch an „Blut“.
+> [54)](#freud-07-12-0990) Die beiden Einfälle Hansens: Himbeersaft und Gewehr zum Totschießen werden gewiß nicht nur einseitig determiniert gewesen sein. Sie haben wahrscheinlich mit dem Hasse gegen den Vater ebensoviel zu tun wie mit dem Verstopfungskomplex. Der Vater, der die letztere Zurückführung selbst errät, denkt bei „Himbeersaft‘“ auch an „Blut“.
+
+<!-- id: freud-07-12-0991 -->
+
+<a id="freud-07-12-0991"></a>
+
+<!-- gw-pages: 346,347 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 1019 -->
+<!-- gw-type: body -->
+
+Unser Hans ist aber wahrlich kein Bösewicht, nicht einmal ein Kind, bei welchem die grausamen und gewalttätigen Neigungen der menschlichen Natur um diese Zeit des Lebens noch ungehemmt entfaltet sind. Er ist im Gegenteit von ungewöhnlich gutmütigem und zärtlichem Wesen; der Vater hat notiert, daß sich die Verwandlung der Aggressionsneigung in Mitleiden bei ihm sehr frühzeitig vollzogen hat. Lange vor der Phobie wurde er unruhig, wenn er im Ringelspiele die Pferde schlagen sah, und er blieb nie ungerührt, wenn jemand in seiner Gegenwart weinte. An einer Stelle der Analyse kommt in einem gewissen Zusammenhange ein unterdrücktes Stück Sadismus bei ihm zum Vorschein;[⁵⁵](#freud-07-12-1142) aber es war unterdrückt, und wir werden später aus dem Zusammenhange zu erraten haben, wofür es steht und was es ersetzen soll. Hans liebt auch den Vater innig, gegen den er diese Todeswünsche hegt, und während seine Intelligenz den Widerspruch beanständet,[⁵⁶](#freud-07-12-1143) muß er dessen tatsächliches Vorhandensein demonstrieren, indem er den Vater schlägt und sofort darauf die geschlagene Stelle küßt. Auch wir wollen uns hüten, diesen Widerspruch anstößig zu finden; aus solchen Gegensatzpaaren ist das Gefühlsleben der Menschen überhaupt zusammengesetzt;[⁵⁷](#freud-07-12-1144) ja, es käme vielleicht nicht zur Verdrängung und zur Neurose, wenn es anders wäre. Diese Gefühlsgegensätze, die dem Erwachsenen gewöhnlich nur in der höchsten Liebesleidenschaft gleichzeitig bewußt werden, sonst einander zu unterdrücken pflegen, bis es dem einen gelingt, das andere verdeckt zu halten, finden im Seelenleben des Kindes eine ganze Weile über friedlich nebeneinander Raum.
 
 <!-- id: freud-07-12-1142 -->
 
@@ -11314,9 +11402,11 @@ Unser Hans ist aber wahrlich kein Bösewicht, nicht einmal ein Kind, bei welchem
 <!-- gw-status: collated -->
 <!-- gw-order: 1020 -->
 <!-- gw-note-anchor: freud-07-12-0991 -->
+<!-- gw-note-number: 55 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-12-0991) Die Pferde schlagen und necken wollen.
+> [55)](#freud-07-12-0991) Die Pferde schlagen und necken wollen.
 
 <!-- id: freud-07-12-1143 -->
 
@@ -11326,20 +11416,11 @@ Unser Hans ist aber wahrlich kein Bösewicht, nicht einmal ein Kind, bei welchem
 <!-- gw-status: collated -->
 <!-- gw-order: 1021 -->
 <!-- gw-note-anchor: freud-07-12-0991 -->
+<!-- gw-note-number: 56 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-07-12-0991) Vgl. die kritischen Fragen an den Vater (oben p. 279).
-
-<!-- id: freud-07-12-0993 -->
-
-<a id="freud-07-12-0993"></a>
-
-<!-- gw-pages: 347,348 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 1022 -->
-<!-- gw-type: body -->
-
-Die größte Bedeutung für die psychosexuelle Entwicklung unseres Knaben hat die Geburt einer kleinen Schwester gehabt, als er $3\frac{1}{2}$ Jahre alt war. Dieses Ereignis hat seine Beziehungen zu den Eltern verschärft, seinem Denken unlösliche Aufgaben gestellt, und das Zuschauen bei der Kinderpflege hat dann die Erinnerungsspuren seiner eigenen frühesten Lusterlebnisse wiederbelebt. Auch dieser Einfluß ist ein typischer; in einer unerwartet großen Anzahl von Lebens- und Krankengeschichten muß man dieses Aufflammen der sexuellen Lust und der sexuellen Wißbegierde, das an die Geburt des nächsten Kindes anknüpft, zum Ausgangspunkte nehmen. Hansens Benehmen gegen den Ankömmling ist das in der „Traumdeutung“[²](#freud-07-12-1147) geschilderte. Im Fieber wenige Tage nachher verrät er, wie wenig er mit diesem Zuwachs einverstanden ist. Hier ist die Feindseligkeit das zeitlich Vorangehende, die Zärtlichkeit mag nachfolgen.[³](#freud-07-12-1148) Die Angst, daß noch ein neues Kind nachkommen könne, hat seither eine Stelle in seinem bewußten Denken. In der Neurose ist die bereits unterdrückte Feindseligkeit durch eine besondere Angst, die vor der Badewanne, vertreten; in der Analyse bringt er den Todeswunsch gegen die Schwester unverhohlen zum Ausdrucke, nicht bloß in Anspielungen, die der Vater vervollständigen muß. Seine Selbstkritik läßt ihm diesen Wunsch nicht so arg erscheinen wie den analogen gegen den Vater; aber er hat offenbar beide Personen in gleicher Weise im Unbewußten behandelt, weil sie beide ihm die Mammi wegnehmen, ihn im Alleinsein mit ihr stören.
+> [56)](#freud-07-12-0991) Vgl. die kritischen Fragen an den Vater (oben p. 279).
 
 <!-- id: freud-07-12-1144 -->
 
@@ -11347,46 +11428,42 @@ Die größte Bedeutung für die psychosexuelle Entwicklung unseres Knaben hat di
 
 <!-- gw-pages: 347 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1023 -->
+<!-- gw-order: 1022 -->
 <!-- gw-note-anchor: freud-07-12-0991 -->
+<!-- gw-note-number: 57 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0991) „Das macht, ich bin kein ausgeklügelt Buch.
+> [57)](#freud-07-12-0991) „Das macht, ich bin kein ausgeklügelt Buch.
+>
+> <!-- id: freud-07-12-1145 -->
+> <!-- gw-pages: 347 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 1023 -->
+> <!-- gw-note-anchor: freud-07-12-0991 -->
+> <!-- gw-note-head: freud-07-12-1144 -->
+> <!-- gw-type: note -->
+> <a id="freud-07-12-1145"></a>Ich bin ein Mensch mit seinem Widerspruch.“
+>
+> <!-- id: freud-07-12-1146 -->
+> <!-- gw-pages: 347 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 1024 -->
+> <!-- gw-note-anchor: freud-07-12-0991 -->
+> <!-- gw-note-head: freud-07-12-1144 -->
+> <!-- gw-type: note -->
+> <a id="freud-07-12-1146"></a>C. F. Meyer, Huttens letzte Tage.
 
-<!-- gw-navigation -->
-[↪](#freud-07-12-1145) [↪](#freud-07-12-1146)
+<!-- id: freud-07-12-0993 -->
 
-<!-- id: freud-07-12-1145 -->
+<a id="freud-07-12-0993"></a>
 
-<a id="freud-07-12-1145"></a>
-
-<!-- gw-pages: 347 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 1024 -->
-<!-- gw-note-anchor: freud-07-12-0991 -->
-<!-- gw-note-head: freud-07-12-1144 -->
-<!-- gw-type: note -->
-
-> Ich bin ein Mensch mit seinem Widerspruch.“
-
-<!-- gw-navigation -->
-[↩](#freud-07-12-1144)
-
-<!-- id: freud-07-12-1146 -->
-
-<a id="freud-07-12-1146"></a>
-
-<!-- gw-pages: 347 -->
+<!-- gw-pages: 347,348 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 1025 -->
-<!-- gw-note-anchor: freud-07-12-0991 -->
-<!-- gw-note-head: freud-07-12-1144 -->
-<!-- gw-type: note -->
+<!-- gw-type: body -->
 
-> C. F. Meyer, Huttens letzte Tage.
-
-<!-- gw-navigation -->
-[↩](#freud-07-12-1144)
+Die größte Bedeutung für die psychosexuelle Entwicklung unseres Knaben hat die Geburt einer kleinen Schwester gehabt, als er $3\frac{1}{2}$ Jahre alt war. Dieses Ereignis hat seine Beziehungen zu den Eltern verschärft, seinem Denken unlösliche Aufgaben gestellt, und das Zuschauen bei der Kinderpflege hat dann die Erinnerungsspuren seiner eigenen frühesten Lusterlebnisse wiederbelebt. Auch dieser Einfluß ist ein typischer; in einer unerwartet großen Anzahl von Lebens- und Krankengeschichten muß man dieses Aufflammen der sexuellen Lust und der sexuellen Wißbegierde, das an die Geburt des nächsten Kindes anknüpft, zum Ausgangspunkte nehmen. Hansens Benehmen gegen den Ankömmling ist das in der „Traumdeutung“[⁵⁸](#freud-07-12-1147) geschilderte. Im Fieber wenige Tage nachher verrät er, wie wenig er mit diesem Zuwachs einverstanden ist. Hier ist die Feindseligkeit das zeitlich Vorangehende, die Zärtlichkeit mag nachfolgen.[⁵⁹](#freud-07-12-1148) Die Angst, daß noch ein neues Kind nachkommen könne, hat seither eine Stelle in seinem bewußten Denken. In der Neurose ist die bereits unterdrückte Feindseligkeit durch eine besondere Angst, die vor der Badewanne, vertreten; in der Analyse bringt er den Todeswunsch gegen die Schwester unverhohlen zum Ausdrucke, nicht bloß in Anspielungen, die der Vater vervollständigen muß. Seine Selbstkritik läßt ihm diesen Wunsch nicht so arg erscheinen wie den analogen gegen den Vater; aber er hat offenbar beide Personen in gleicher Weise im Unbewußten behandelt, weil sie beide ihm die Mammi wegnehmen, ihn im Alleinsein mit ihr stören.
 
 <!-- id: freud-07-12-1147 -->
 
@@ -11396,9 +11473,11 @@ Die größte Bedeutung für die psychosexuelle Entwicklung unseres Knaben hat di
 <!-- gw-status: collated -->
 <!-- gw-order: 1026 -->
 <!-- gw-note-anchor: freud-07-12-0993 -->
+<!-- gw-note-number: 58 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-12-0993) p. 172, 8. Aufl.
+> [58)](#freud-07-12-0993) p. 172, 8. Aufl.
 
 <!-- id: freud-07-12-1148 -->
 
@@ -11408,9 +11487,11 @@ Die größte Bedeutung für die psychosexuelle Entwicklung unseres Knaben hat di
 <!-- gw-status: collated -->
 <!-- gw-order: 1027 -->
 <!-- gw-note-anchor: freud-07-12-0993 -->
+<!-- gw-note-number: 59 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-07-12-0993) Vgl. seine Vorsätze, wenn die Kleine erst sprechen kann (oben p. 308).
+> [59)](#freud-07-12-0993) Vgl. seine Vorsätze, wenn die Kleine erst sprechen kann (oben p. 308).
 
 <!-- id: freud-07-12-0994 -->
 
@@ -11465,18 +11546,7 @@ Wir benennen einen solchen Krankheitszustand eine „Phobie“ und könnten den 
 <!-- gw-order: 1032 -->
 <!-- gw-type: body -->
 
-Die Stellung der „Phobien“ im System der Neurosen ist bisher eine unbestimmte gewesen. Sicher scheint, daß man in den Phobien nur Syndrome erblicken darf, die verschiedenen Neurosen angehören können, ihnen nicht die Bedeutung besonderer Krankheitsprozesse einzuräumen braucht. Für die Phobien von der Art wie die unseres kleinen Patienten, die ja die häufigsten sind, scheint mir die Bezeichnung „Angsthysterie“ nicht unzweckmäßig; ich habe sie Herrn Dr. W. Stekel vorgeschlagen, als er die Darstellung der nervösen Angstzustände unternahm, und ich hoffe, daß sie sich einbürgern wird.[¹](#freud-07-12-1149) Sie rechtfertigt sich durch die vollkommene Übereinstimmung im psychischen Mechanismus dieser Phobien mit der Hysterie bis auf einen, aber entscheidenden und zur Sonderung geeigneten Punkt. Die aus dem pathogenen Material durch die Verdrängung entbundene Libido wird nämlich nicht konvertiert, aus dem Seelischen heraus zu einer körperlichen Innervation verwendet, sondern wird als Angst frei. In den vorkommenden Krankheitsfällen kann sich diese „Angsthysterie“ mit der „Konversionshysterie“ in beliebigem Ausmaße vermengen. Es gibt auch reine Konversionshysterie ohne jede Angst sowie bloße Angsthysterie, die sich in Angstempfindungen und Phobien äußert, ohne Konversionszusatz; ein Fall letzterer Art ist der unseres kleinen Hans.
-
-<!-- id: freud-07-12-0999 -->
-
-<a id="freud-07-12-0999"></a>
-
-<!-- gw-pages: 349,350 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 1033 -->
-<!-- gw-type: body -->
-
-Die Angsthysterien sind die häufigsten aller psychoneurotischen Erkrankungen, vor allem aber die zuerst im Leben auftretenden, es sind geradezu die Neurosen der Kinderzeit. Wenn eine Mutter etwa von ihrem Kind erzählt, es sei sehr „nervös“, so kann man in 9 unter 10 Fällen darauf rechnen, daß das Kind irgend eme Art von Angst oder viele Ängstlichkeiten zugleich hat. Leider ist der feinere Mechanismus dieser so bedeutsamen Erkrankungen noch nicht genügend studiert; es ist noch nicht festgestellt, ob die Angsthysterie zum Unterschiede von der Konversionshysterie und von anderen Neurosen ihre einzige Bedingung in konstitutionellen Momenten oder im akzidentellen Erleben hat, oder in welcher Vereinigung von beiden sie sie findet.[¹](#freud-07-12-1150) Es scheint mir, daß es diejenige neurotische Erkrankung ist, welche die geringsten Ansprüche auf eine besondere Konstitution erhebt und im Zusammenhange damit am leichtesten zu jeder Lebenszeit akquiriert werden kann.
+Die Stellung der „Phobien“ im System der Neurosen ist bisher eine unbestimmte gewesen. Sicher scheint, daß man in den Phobien nur Syndrome erblicken darf, die verschiedenen Neurosen angehören können, ihnen nicht die Bedeutung besonderer Krankheitsprozesse einzuräumen braucht. Für die Phobien von der Art wie die unseres kleinen Patienten, die ja die häufigsten sind, scheint mir die Bezeichnung „Angsthysterie“ nicht unzweckmäßig; ich habe sie Herrn Dr. W. Stekel vorgeschlagen, als er die Darstellung der nervösen Angstzustände unternahm, und ich hoffe, daß sie sich einbürgern wird.[⁶⁰](#freud-07-12-1149) Sie rechtfertigt sich durch die vollkommene Übereinstimmung im psychischen Mechanismus dieser Phobien mit der Hysterie bis auf einen, aber entscheidenden und zur Sonderung geeigneten Punkt. Die aus dem pathogenen Material durch die Verdrängung entbundene Libido wird nämlich nicht konvertiert, aus dem Seelischen heraus zu einer körperlichen Innervation verwendet, sondern wird als Angst frei. In den vorkommenden Krankheitsfällen kann sich diese „Angsthysterie“ mit der „Konversionshysterie“ in beliebigem Ausmaße vermengen. Es gibt auch reine Konversionshysterie ohne jede Angst sowie bloße Angsthysterie, die sich in Angstempfindungen und Phobien äußert, ohne Konversionszusatz; ein Fall letzterer Art ist der unseres kleinen Hans.
 
 <!-- id: freud-07-12-1149 -->
 
@@ -11484,11 +11554,38 @@ Die Angsthysterien sind die häufigsten aller psychoneurotischen Erkrankungen, v
 
 <!-- gw-pages: 349 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1034 -->
+<!-- gw-order: 1033 -->
 <!-- gw-note-anchor: freud-07-12-0998 -->
+<!-- gw-note-number: 60 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-0998) W. Stekel. Nervöse Angstzustände und ihre Behandlung. 1908.
+> [60)](#freud-07-12-0998) W. Stekel. Nervöse Angstzustände und ihre Behandlung. 1908.
+
+<!-- id: freud-07-12-0999 -->
+
+<a id="freud-07-12-0999"></a>
+
+<!-- gw-pages: 349,350 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 1034 -->
+<!-- gw-type: body -->
+
+Die Angsthysterien sind die häufigsten aller psychoneurotischen Erkrankungen, vor allem aber die zuerst im Leben auftretenden, es sind geradezu die Neurosen der Kinderzeit. Wenn eine Mutter etwa von ihrem Kind erzählt, es sei sehr „nervös“, so kann man in 9 unter 10 Fällen darauf rechnen, daß das Kind irgend eme Art von Angst oder viele Ängstlichkeiten zugleich hat. Leider ist der feinere Mechanismus dieser so bedeutsamen Erkrankungen noch nicht genügend studiert; es ist noch nicht festgestellt, ob die Angsthysterie zum Unterschiede von der Konversionshysterie und von anderen Neurosen ihre einzige Bedingung in konstitutionellen Momenten oder im akzidentellen Erleben hat, oder in welcher Vereinigung von beiden sie sie findet.[⁶¹](#freud-07-12-1150) Es scheint mir, daß es diejenige neurotische Erkrankung ist, welche die geringsten Ansprüche auf eine besondere Konstitution erhebt und im Zusammenhange damit am leichtesten zu jeder Lebenszeit akquiriert werden kann.
+
+<!-- id: freud-07-12-1150 -->
+
+<a id="freud-07-12-1150"></a>
+
+<!-- gw-pages: 350 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 1035 -->
+<!-- gw-note-anchor: freud-07-12-0999 -->
+<!-- gw-note-number: 61 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [61)](#freud-07-12-0999) &#91;Zusatz 1923:&#93; Die hier aufgeworfene Frage ist zwar nicht weiter verfolgt worden. Es besteht aber kein Grund, für die Angsthysterie eine Ausnahme von der Regel anzunehmen, daß Anlage und Erleben für die Ätiologie einer Neurose zusammenwirken müssen. Ein besonderes Licht auf die in der Kindheit so starke Disposition zur Angsthysterie scheint die Auffassung Rank’s von der Wirkung des Geburtstraumas zu werfen.
 
 <!-- id: freud-07-12-1000 -->
 
@@ -11496,7 +11593,7 @@ Die Angsthysterien sind die häufigsten aller psychoneurotischen Erkrankungen, v
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1035 -->
+<!-- gw-order: 1036 -->
 <!-- gw-type: body -->
 
 Ein wesentlicher Charakter der Angsthysterien läßt sich leicht hervorheben. Die Angsthysterie entwickelt sich immer mehr zur „Phobie“; am Ende kann der Kranke angstfrei geworden sein, aber nur auf Kosten von Hemmungen und Einschränkungen, denen er sich unterwerfen mußte. Es gibt bei der Angsthysterie eine von Anfang an fortgesetzte psychische Arbeit, um die frei gewordene Angst wieder psychisch zu binden, aber diese Arbeit kann weder die Rückverwandlung der Angst in Libido herbeiführen noch an dieselben Komplexe anknüpfen, von denen die Libido herrührt. Es bleibt ihr nichts anderes übrig, als jeden der möglichen Anlässe zur Angstentwicklung durch einen psychischen Vorbau von der Art einer Vorsicht, einer Hemmung, eines Verbots zu sperren, und diese Schutzbauten sind es, die uns als Phobien erscheinen und für unsere Wahrnehmung das Wesen der Krankheit ausmachen.
@@ -11507,22 +11604,10 @@ Ein wesentlicher Charakter der Angsthysterien läßt sich leicht hervorheben. Di
 
 <!-- gw-pages: 350,351 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1036 -->
+<!-- gw-order: 1037 -->
 <!-- gw-type: body -->
 
 Man darf sagen, daß die Behandlung der Angsthysterie bisher eine rein negative gewesen ist. Die Erfahrung hat gezeigt, daß es unmöglich, ja unter Umständen gefährlich ist, die Heilung der Phobie auf gewalttätige Art zu erreichen, indem man den Kranken in eine Situation bringt, in welcher er die Angstentbindung durchmachen muß, nachdem man ihm seine Deckung entzogen hat. So läßt man ihn notgedrungen Schutz suchen, wo er ihn zu finden glaubt, und bezeugt ihm eine wirkungslose Verachtung wegen seiner „unbegreiflichen Feigheit“.
-
-<!-- id: freud-07-12-1150 -->
-
-<a id="freud-07-12-1150"></a>
-
-<!-- gw-pages: 350 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 1037 -->
-<!-- gw-note-anchor: freud-07-12-0999 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-0999) &#91;Zusatz 1923:&#93; Die hier aufgeworfene Frage ist zwar nicht weiter verfolgt worden. Es besteht aber kein Grund, für die Angsthysterie eine Ausnahme von der Regel anzunehmen, daß Anlage und Erleben für die Ätiologie einer Neurose zusammenwirken müssen. Ein besonderes Licht auf die in der Kindheit so starke Disposition zur Angsthysterie scheint die Auffassung Rank’s von der Wirkung des Geburtstraumas zu werfen.
 
 <!-- id: freud-07-12-1002 -->
 
@@ -11588,7 +11673,7 @@ Von dem Benehmen des Kindes in der ersten Zeit der Angst haben wir schon gehört
 <!-- gw-order: 1043 -->
 <!-- gw-type: body -->
 
-Ich hatte die Vermutung geäußert, daß sein verdrängter Wunsch jetzt lauten könnte. er wolle durchaus den Wiwimacher der Mutter sehen. Da sein Benehmen gegen ein neu eingetretenes Hausmädchen dazu stimmt, wird ihm vom Vater die erste Aufklärung erteilt: Frauen haben keinen Wiwimacher. Er reagiert auf diese erste Hilfeleistung mit der Mitteilung einer Phantasie, er habe die Mama gesehen, wie sie ihren Wiwimacher gezeigt habe.[¹](#freud-07-12-1151) Diese Phantasie und eine im Gespräch geäußerte Bemerkung, sein Wiwimacher sei doch angewachsen, gestatten den ersten Einblick in die unbewußten Gedankengänge des Patienten. Er stand wirklich unter dem nachträglichen Eindruck der Kastrationsdrohung der Mutter, die $1\frac{1}{4}$ Jahre früher vorgefallen war, denn die Phantasie, daß die Mutter das gleiche tue, die gewöhnliche „Retourkutsche“ beschuldigter Kinder, soll ja seiner Entlastung dienen; sie ist eine Schutz- und Abwehrphantasie. Indes müssen wir uns sagen, daß es die Eltern waren, welche aus dem in Hans wirksamen pathogenen Material das Thema der Beschäftigung mit dem Wiwimacher hervorgeholt haben. Er ist ihnen darin gefolgt, hat aber noch nicht selbsttätig in die Analyse eingegriffen. Ein therapeutischer Erfolg ist nicht zu beobachten. Die Analyse ist weit weg von den Pferden, und die Mitteilung, daß Frauen keinen Wiwimacher haben, ist durch ihren Inhalt eher geeignet, seine Besorgnis um die Erhaltung des eigenen Wiwimachers zu steigern.
+Ich hatte die Vermutung geäußert, daß sein verdrängter Wunsch jetzt lauten könnte. er wolle durchaus den Wiwimacher der Mutter sehen. Da sein Benehmen gegen ein neu eingetretenes Hausmädchen dazu stimmt, wird ihm vom Vater die erste Aufklärung erteilt: Frauen haben keinen Wiwimacher. Er reagiert auf diese erste Hilfeleistung mit der Mitteilung einer Phantasie, er habe die Mama gesehen, wie sie ihren Wiwimacher gezeigt habe.[⁶²](#freud-07-12-1151) Diese Phantasie und eine im Gespräch geäußerte Bemerkung, sein Wiwimacher sei doch angewachsen, gestatten den ersten Einblick in die unbewußten Gedankengänge des Patienten. Er stand wirklich unter dem nachträglichen Eindruck der Kastrationsdrohung der Mutter, die $1\frac{1}{4}$ Jahre früher vorgefallen war, denn die Phantasie, daß die Mutter das gleiche tue, die gewöhnliche „Retourkutsche“ beschuldigter Kinder, soll ja seiner Entlastung dienen; sie ist eine Schutz- und Abwehrphantasie. Indes müssen wir uns sagen, daß es die Eltern waren, welche aus dem in Hans wirksamen pathogenen Material das Thema der Beschäftigung mit dem Wiwimacher hervorgeholt haben. Er ist ihnen darin gefolgt, hat aber noch nicht selbsttätig in die Analyse eingegriffen. Ein therapeutischer Erfolg ist nicht zu beobachten. Die Analyse ist weit weg von den Pferden, und die Mitteilung, daß Frauen keinen Wiwimacher haben, ist durch ihren Inhalt eher geeignet, seine Besorgnis um die Erhaltung des eigenen Wiwimachers zu steigern.
 
 <!-- id: freud-07-12-1151 -->
 
@@ -11598,9 +11683,11 @@ Ich hatte die Vermutung geäußert, daß sein verdrängter Wunsch jetzt lauten k
 <!-- gw-status: collated -->
 <!-- gw-order: 1044 -->
 <!-- gw-note-anchor: freud-07-12-1007 -->
+<!-- gw-note-number: 62 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-1007) Aus dem Zusammenhange ist zu ergänzen: und dabei berührt habe (S. 267). Er kann ja seinen Wiwimacher nicht zeigen, ohne ihn zu berühren.
+> [62)](#freud-07-12-1007) Aus dem Zusammenhange ist zu ergänzen: und dabei berührt habe (S. 267). Er kann ja seinen Wiwimacher nicht zeigen, ohne ihn zu berühren.
 
 <!-- id: freud-07-12-1008 -->
 
@@ -11611,7 +11698,21 @@ Ich hatte die Vermutung geäußert, daß sein verdrängter Wunsch jetzt lauten k
 <!-- gw-order: 1045 -->
 <!-- gw-type: body -->
 
-Es ist aber nicht der therapeutische Erfolg, den wir an erster Stelle anstreben, sondern wir wollen den Patienten in den Stand setzen, seine unbewußten Wunschregungen bewußt zu erfassen. Dies erreichen wir, indem wir auf Grund der Andeutungen, die er uns macht, mit Hilfe unserer Deutekunst den unbewußten Komplex mit unseren Worten vor sein Bewußtsein bringen. Das Stück Ähnlichkeit zwischen dem, was er gehört hat, und dem, was er sucht, das sich selbst, trotz aller Widerstände, zum Bewußtsein durchdrängen will, setzt ihn in den Stand, das Unbewußte zu finden. Der Arzt ist ihm im Verständnisse um ein Stück voraus; er kommt auf seinen eigenen Wegen nach, bis sie sich am bezeichneten Ziel treffen. Anfänger in der Psychoanalyse pflegen diese beiden: Momente zu verschmelzen und den Zeitpunkt, in dem ihnen ein unbewußter Komplex des Kranken kenntlich geworden ist, auch für den zu halten, in dem der Kranke ihn erfaßt. Sie erwarten zu viel, wenn sie mit der Mitteilung dieser Erkenntnis den Kranken heilen wollen, während er das Mitgeteilte nur dazu verwenden kann, mit dessen Hilfe den unbewußten Komplex in seinem Unbewußten, dort wo er verankert ist, aufzufinden. Einen ersten Erfolg dieser Art erzielen wir nun bei Hans. Er ist jetzt nach der partiellen Bewältigung des Kastrationskomplexes imstande, seine Wünsche auf die Mutter mitzuteilen, und er tut dies in noch entstellter Form durch die Phantasie von den beiden Giraffen, von denen die eine erfolglos schreit, weil er von der anderen Besitz ergreift. Die Besitzergreifung stellt er unter dem Bilde des Sichdaraufsetzens dar. Der Vater erkennt in dieser Phantasie eine Reproduktion einer Szene, die sich morgens im Schlafzimmer zwischen den Eltern und dem Kinde abgespielt hat, und versäumt nicht, dem Wunsche die ihm noch anhaftende Entstellung abzustreifen. Er und die Mutter sind die beiden Giraffen. Die Einkleidung in die Giraffenphantasie ist hinreichend determiniert durch den Besuch bei diesen großen Tieren in Schönbrunn wenige Tage vorher, durch die Giraffenzeichnung, die der Vater aus früheren Zeiten aufbewahrt hat, vielleicht auch durch eine unbewußte Vergleichung, die an den langen und steifen Hals der Giraffe anknüpft.[¹](#freud-07-12-1152) Wir merken, daß die Giraffe als großes und durch seinen Wiwimacher interessantes Tier ein Konkurrent der Pferde in ihrer Angstrolle hätte werden können, und auch daß Vater und Mutter beide als Giraffen vorgeführt werden, gibt einen vorläufig noch nicht verwerteten Wink für die Deutung der Angstpferde.
+Es ist aber nicht der therapeutische Erfolg, den wir an erster Stelle anstreben, sondern wir wollen den Patienten in den Stand setzen, seine unbewußten Wunschregungen bewußt zu erfassen. Dies erreichen wir, indem wir auf Grund der Andeutungen, die er uns macht, mit Hilfe unserer Deutekunst den unbewußten Komplex mit unseren Worten vor sein Bewußtsein bringen. Das Stück Ähnlichkeit zwischen dem, was er gehört hat, und dem, was er sucht, das sich selbst, trotz aller Widerstände, zum Bewußtsein durchdrängen will, setzt ihn in den Stand, das Unbewußte zu finden. Der Arzt ist ihm im Verständnisse um ein Stück voraus; er kommt auf seinen eigenen Wegen nach, bis sie sich am bezeichneten Ziel treffen. Anfänger in der Psychoanalyse pflegen diese beiden: Momente zu verschmelzen und den Zeitpunkt, in dem ihnen ein unbewußter Komplex des Kranken kenntlich geworden ist, auch für den zu halten, in dem der Kranke ihn erfaßt. Sie erwarten zu viel, wenn sie mit der Mitteilung dieser Erkenntnis den Kranken heilen wollen, während er das Mitgeteilte nur dazu verwenden kann, mit dessen Hilfe den unbewußten Komplex in seinem Unbewußten, dort wo er verankert ist, aufzufinden. Einen ersten Erfolg dieser Art erzielen wir nun bei Hans. Er ist jetzt nach der partiellen Bewältigung des Kastrationskomplexes imstande, seine Wünsche auf die Mutter mitzuteilen, und er tut dies in noch entstellter Form durch die Phantasie von den beiden Giraffen, von denen die eine erfolglos schreit, weil er von der anderen Besitz ergreift. Die Besitzergreifung stellt er unter dem Bilde des Sichdaraufsetzens dar. Der Vater erkennt in dieser Phantasie eine Reproduktion einer Szene, die sich morgens im Schlafzimmer zwischen den Eltern und dem Kinde abgespielt hat, und versäumt nicht, dem Wunsche die ihm noch anhaftende Entstellung abzustreifen. Er und die Mutter sind die beiden Giraffen. Die Einkleidung in die Giraffenphantasie ist hinreichend determiniert durch den Besuch bei diesen großen Tieren in Schönbrunn wenige Tage vorher, durch die Giraffenzeichnung, die der Vater aus früheren Zeiten aufbewahrt hat, vielleicht auch durch eine unbewußte Vergleichung, die an den langen und steifen Hals der Giraffe anknüpft.[⁶³](#freud-07-12-1152) Wir merken, daß die Giraffe als großes und durch seinen Wiwimacher interessantes Tier ein Konkurrent der Pferde in ihrer Angstrolle hätte werden können, und auch daß Vater und Mutter beide als Giraffen vorgeführt werden, gibt einen vorläufig noch nicht verwerteten Wink für die Deutung der Angstpferde.
+
+<!-- id: freud-07-12-1152 -->
+
+<a id="freud-07-12-1152"></a>
+
+<!-- gw-pages: 355 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 1046 -->
+<!-- gw-note-anchor: freud-07-12-1008 -->
+<!-- gw-note-number: 63 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [63)](#freud-07-12-1008) Dazu stimmt die spätere Bewunderung Hansens für den Hals seines Vaters.
 
 <!-- id: freud-07-12-1009 -->
 
@@ -11619,7 +11720,7 @@ Es ist aber nicht der therapeutische Erfolg, den wir an erster Stelle anstreben,
 
 <!-- gw-pages: 355 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1046 -->
+<!-- gw-order: 1047 -->
 <!-- gw-type: body -->
 
 Zwei kleinere Phantasien, die Hans unmittelbar nach der Giraffendichtung bringt, daß er in Schönbrunn sich in einen verbotenen Raum drängt, daß er in der Stadtbahn ein Fenster zerschlägt, wobei beide Male das Strafbare der Handlung betont ist und der Vater als Mitschuldiger erscheint, entziehen sich leider der Deutung des Vaters. Ihre Mitteilung bringt darum auch Hans keinen Nutzen. Aber was so unverstanden geblieben ist, das kommt wieder; es ruht nicht, wie ein unerlöster Geist, bis es zur Lösung und Erlösung gekommen ist.
@@ -11630,22 +11731,10 @@ Zwei kleinere Phantasien, die Hans unmittelbar nach der Giraffendichtung bringt,
 
 <!-- gw-pages: 355 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1047 -->
+<!-- gw-order: 1048 -->
 <!-- gw-type: body -->
 
 Das Verständnis der beiden verbrecherischen Phantasien bietet uns keine Schwierigkeiten. Sie gehören zum Komplex des Besitzergreifens von der Mutter. In dem Kinde ringt es wie eine Ahnung von etwas, was er mit der Mutter machen könnte, womit die Besitzergreifung vollzogen wäre, und er findet für das Unfaßbare gewisse bildliche Vertretungen, denen das Gewalttätige, Verbotene gemeinsam ist, deren Inhalt uns so merkwürdig gut zur verborgenen Wirklichkeit zu stimmen scheint. Wir können nur sagen, es sind symbolische Koitusphantasien, und es ist keineswegs nebensächlich, daß der Vater dabei mittut: „Ich möchte mit der Mama etwas tun, etwas Verbotenes, ich weiß nicht was, aber ich weiß, du tust es auch.“
-
-<!-- id: freud-07-12-1152 -->
-
-<a id="freud-07-12-1152"></a>
-
-<!-- gw-pages: 355 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 1048 -->
-<!-- gw-note-anchor: freud-07-12-1008 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-1008) Dazu stimmt die spätere Bewunderung Hansens für den Hals seines Vaters.
 
 <!-- id: freud-07-12-1011 -->
 
@@ -11667,18 +11756,7 @@ Die Giraffenphantasie hatte bei mir eine Überzeugung verstärkt, die sich berei
 <!-- gw-order: 1050 -->
 <!-- gw-type: body -->
 
-Mit dieser Aufklärung hatte ich den wirksamsten Widerstand gegen die Bewußtmachung der unbewußten Gedanken bei Hans beseitigt, da ja der Vater selbst die Rolle des Arztes bei ihm spielte. Die Höhe des Zustandes war von da an überschritten, das Material floß reichlich, der kleine Patient zeigte Mut, die Einzelheiten seiner Phobie mitzuteilen, und griff bald selbständig in den Ablauf der Analyse ein.[¹](#freud-07-12-1153)
-
-<!-- id: freud-07-12-1013 -->
-
-<a id="freud-07-12-1013"></a>
-
-<!-- gw-pages: 356,357 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 1051 -->
-<!-- gw-type: body -->
-
-Man erfährt erst jetzt, vor welchen Objekten und Eindrücken Hans Angst hat. Nicht allein vor Pferden und daß Pferde ihn beißen, davon wird es bald stille, sondern auch vor Wagen, Möbelwagen und Stellwagen, als deren Gemeinsames sich alsbald die schwere Belastung herausstellt, vor Pferden, die sich in Bewegung setzen, Pferden, die groß und schwer aussehen, Pferden, die schnell fahren. Den Sinn dieser Bestimmungen gibt Hans dann selbst an; er hat Angst, daß die Pferde umfallen, und macht so alles zum Inhalte seiner Phobie, was dies Umfallen der Pferde zu erleichtern scheint.
+Mit dieser Aufklärung hatte ich den wirksamsten Widerstand gegen die Bewußtmachung der unbewußten Gedanken bei Hans beseitigt, da ja der Vater selbst die Rolle des Arztes bei ihm spielte. Die Höhe des Zustandes war von da an überschritten, das Material floß reichlich, der kleine Patient zeigte Mut, die Einzelheiten seiner Phobie mitzuteilen, und griff bald selbständig in den Ablauf der Analyse ein.[⁶⁴](#freud-07-12-1153)
 
 <!-- id: freud-07-12-1153 -->
 
@@ -11686,11 +11764,24 @@ Man erfährt erst jetzt, vor welchen Objekten und Eindrücken Hans Angst hat. Ni
 
 <!-- gw-pages: 356 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1052 -->
+<!-- gw-order: 1051 -->
 <!-- gw-note-anchor: freud-07-12-1012 -->
+<!-- gw-note-number: 64 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-1012) Die Angst vor dem Vater spielt noch in den Analysen, die man als Arzt mit Fremden vornimmt, eine der bedeutsamsten Rollen als Widerstand gegen die Reproduktion des unbewußten pathogenen Materials. Die Widerstände sind zum Teil von der Natur der „Motive“, überdies ist, wie in diesem Beispiel, ein Stück des unbewußten Materials inhaltlich befähigt, als Hemmung gegen die Reproduktion eines andern Stückes zu dienen.
+> [64)](#freud-07-12-1012) Die Angst vor dem Vater spielt noch in den Analysen, die man als Arzt mit Fremden vornimmt, eine der bedeutsamsten Rollen als Widerstand gegen die Reproduktion des unbewußten pathogenen Materials. Die Widerstände sind zum Teil von der Natur der „Motive“, überdies ist, wie in diesem Beispiel, ein Stück des unbewußten Materials inhaltlich befähigt, als Hemmung gegen die Reproduktion eines andern Stückes zu dienen.
+
+<!-- id: freud-07-12-1013 -->
+
+<a id="freud-07-12-1013"></a>
+
+<!-- gw-pages: 356,357 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 1052 -->
+<!-- gw-type: body -->
+
+Man erfährt erst jetzt, vor welchen Objekten und Eindrücken Hans Angst hat. Nicht allein vor Pferden und daß Pferde ihn beißen, davon wird es bald stille, sondern auch vor Wagen, Möbelwagen und Stellwagen, als deren Gemeinsames sich alsbald die schwere Belastung herausstellt, vor Pferden, die sich in Bewegung setzen, Pferden, die groß und schwer aussehen, Pferden, die schnell fahren. Den Sinn dieser Bestimmungen gibt Hans dann selbst an; er hat Angst, daß die Pferde umfallen, und macht so alles zum Inhalte seiner Phobie, was dies Umfallen der Pferde zu erleichtern scheint.
 
 <!-- id: freud-07-12-1014 -->
 
@@ -11822,7 +11913,21 @@ Nun haben wir nicht mehr viel Rätsel zu erwarten. Eine dunkle Phantasie vom Zug
 <!-- gw-order: 1064 -->
 <!-- gw-type: body -->
 
-Was nun noch folgt, sind solche von Hans ausgehende Bestätigungen der für unsere Deutung bereits gesicherten analytischen Ergebnisse. Er zeigt in einer unzweideutigen Symptomhandlung, die er nur vor dem Hausmädchen, nicht vor dem Vater, leicht verkleidet, wie er sich eine Geburt vorstellt; aber wenn wir genauer zusehen, zeigt er noch mehr, deutet auf etwas hin, was in der Analyse nicht mehr zur Sprache kommt. Durch die runde Lücke im Gummileibe einer Puppe steckt er ein kleines Messerchen hinein, das der Mama gehört, und läßt es wieder herausfallen, indem er ihr die Beine auseinanderreißt. Die darauffolgende Aufklärung durch die Eltern, daß Kinder tatsächlich im Leibe der Mutter wachsen und wie ein Lumpf herausbefördert werden, kommt zu spät; sie kann ihm nichts mehr Neues sagen. Durch eine andere, wie zufällig erfolgende Symptomhandlung gibt er zu, daß er den Vater tot gewünscht hat, indem er ein Pferd, mit dem er spielt, umfallen läßt, d. h. umwirft, in dem Momente, da der Vater von diesem Todeswunsche spricht. Mit Worten bekräftigt er, daß die schwer beladenen Wagen ihm die Gravidität der Mutter vorstellten, und daß das Umfallen des Pferdes so war, wie wenn man ein Kind bekommt. Die köstlichste Bestätigung in diesem Zusammenhange, der Beweis, daß Kinder „Lumpfe“ sind, durch die Erfindung des Namens „Lodi“ für sein Lieblingskind kommt nur verspätet zu unserer Kenntnis, denn wir hören, daß er mit diesem Wurstkinde schon die längste Zeit gespielt hat.[¹](#freud-07-12-1154)
+Was nun noch folgt, sind solche von Hans ausgehende Bestätigungen der für unsere Deutung bereits gesicherten analytischen Ergebnisse. Er zeigt in einer unzweideutigen Symptomhandlung, die er nur vor dem Hausmädchen, nicht vor dem Vater, leicht verkleidet, wie er sich eine Geburt vorstellt; aber wenn wir genauer zusehen, zeigt er noch mehr, deutet auf etwas hin, was in der Analyse nicht mehr zur Sprache kommt. Durch die runde Lücke im Gummileibe einer Puppe steckt er ein kleines Messerchen hinein, das der Mama gehört, und läßt es wieder herausfallen, indem er ihr die Beine auseinanderreißt. Die darauffolgende Aufklärung durch die Eltern, daß Kinder tatsächlich im Leibe der Mutter wachsen und wie ein Lumpf herausbefördert werden, kommt zu spät; sie kann ihm nichts mehr Neues sagen. Durch eine andere, wie zufällig erfolgende Symptomhandlung gibt er zu, daß er den Vater tot gewünscht hat, indem er ein Pferd, mit dem er spielt, umfallen läßt, d. h. umwirft, in dem Momente, da der Vater von diesem Todeswunsche spricht. Mit Worten bekräftigt er, daß die schwer beladenen Wagen ihm die Gravidität der Mutter vorstellten, und daß das Umfallen des Pferdes so war, wie wenn man ein Kind bekommt. Die köstlichste Bestätigung in diesem Zusammenhange, der Beweis, daß Kinder „Lumpfe“ sind, durch die Erfindung des Namens „Lodi“ für sein Lieblingskind kommt nur verspätet zu unserer Kenntnis, denn wir hören, daß er mit diesem Wurstkinde schon die längste Zeit gespielt hat.[⁶⁵](#freud-07-12-1154)
+
+<!-- id: freud-07-12-1154 -->
+
+<a id="freud-07-12-1154"></a>
+
+<!-- gw-pages: 363 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 1065 -->
+<!-- gw-note-anchor: freud-07-12-1025 -->
+<!-- gw-note-number: 65 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [65)](#freud-07-12-1025) Ein zunächst befremdender Einfall des genialen Zeichners Th. Th. Heine, der auf einem Blatte im Simplizissimus darstellt, wie das Kind des Selchermeisters in die Wurstmaschine gerät und dann als Würstchen von den Eltern betrauert, eingesegnet wird und gen Himmel fliegt, findet durch die Lodiepisode unserer Analyse seine Zurückführung auf eine infantile Wurzel.
 
 <!-- id: freud-07-12-1026 -->
 
@@ -11830,7 +11935,7 @@ Was nun noch folgt, sind solche von Hans ausgehende Bestätigungen der für unse
 
 <!-- gw-pages: 363 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1065 -->
+<!-- gw-order: 1066 -->
 <!-- gw-type: body -->
 
 Die beiden abschließenden Phantasien Hansens, mit denen seine Herstellung vollkommen wird, haben wir bereits gewürdigt. Die eine, vom Installateur, der ihm einen neuen und, wie der Vater errät, größeren Wiwimacher ansetzt, ist doch nicht bloß die Wiederholung der früheren, die sich mit dem Installateur und der Badewanne beschäftigte. Sie ist eine siegreiche Wunschphantasie und enthält die Überwindung der Kastrationsangst. Die zweite Phantasie, die den Wunsch eingesteht, mit der Mutter verheiratet zu sein und viele Kinder mit ihr zu haben, erschöpft nicht bloß den Inhalt jener unbewußten Komplexe, die sich beim Anblicke des fallenden Pferdes gerührt und Angst entwickelt hatten, — sie korrigiert auch, was an jenen Gedanken schlechterdings unannehmbar war, indem sie, anstatt den Vater zu töten, ihn durch Erhöhung zur Ehe mit der Großmutter unschädlich macht. Mit dieser Phantasie schließen Krankheit und Analyse berechtigterweise ab.
@@ -11841,22 +11946,10 @@ Die beiden abschließenden Phantasien Hansens, mit denen seine Herstellung vollk
 
 <!-- gw-pages: 363,364 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1066 -->
+<!-- gw-order: 1067 -->
 <!-- gw-type: body -->
 
 Während der Analyse eines Krankheitsfalles kann man einen anschaulichen Eindruck von der Struktur und Entwicklung der Neurose nicht gewinnen. Es ist das die Sache einer synthetischen Arbeit, der man sich nachher unterziehen muß. Wenn wir diese Synthese bei der Phobie unseres kleinen Hans unternehmen, so knüpfen wir an die Schilderung seiner Konstitution, seiner leitenden sexuellen Wünsche und seiner Erlebnisse bis zur Geburt der Schwester an, die wir auf früheren Seiten dieser Abhandlung gegeben haben.
-
-<!-- id: freud-07-12-1154 -->
-
-<a id="freud-07-12-1154"></a>
-
-<!-- gw-pages: 363 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 1067 -->
-<!-- gw-note-anchor: freud-07-12-1025 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-12-1025) Ein zunächst befremdender Einfall des genialen Zeichners Th. Th. Heine, der auf einem Blatte im Simplizissimus darstellt, wie das Kind des Selchermeisters in die Wurstmaschine gerät und dann als Würstchen von den Eltern betrauert, eingesegnet wird und gen Himmel fliegt, findet durch die Lodiepisode unserer Analyse seine Zurückführung auf eine infantile Wurzel.
 
 <!-- id: freud-07-12-1028 -->
 
@@ -11988,18 +12081,7 @@ In anderen Krankheitsfällen fände sich weit mehr über die Struktur einer Neur
 <!-- gw-order: 1079 -->
 <!-- gw-type: body -->
 
-Ehe ich diese Synthese für beendigt erkläre, muß ich noch einen andern Gesichtspunkt würdigen, bei dem wir mitten in die Schwierigkeiten der Auffassung neurotischer Zustände geraten werden. Wir sehen, wie unser kleiner Patient von einem wichtigen Verdrängungsschube befallen wird, der gerade seine herrschenden sexuellen Komponenten betrifft.[¹](#freud-07-12-1155) Er entäußert sich der Onanie, er weist mit Ekel von sich, was an Exkremente und an Zuschauen bei den Verrichtungen erinnert. Es sind aber nicht diese Komponenten, welche beim Krankheitsanlasse (beim Anblicke des fallenden Pferdes) angeregt werden, und die das Material für die Symptome, den Inhalt der Phobie, liefern.
-
-<!-- id: freud-07-12-1040 -->
-
-<a id="freud-07-12-1040"></a>
-
-<!-- gw-pages: 369,370,371 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 1080 -->
-<!-- gw-type: body -->
-
-Man hat also da Anlaß, eine prinzipielle Unterscheidung aufzustellen. Wahrscheinlich gelangt man zu einem tieferen Verständnisse des Krankheitsfalles, wenn man sich jenen anderen Komponenten zuwendet, welche die beiden letztgenannten Bedingungen erfüllen. Dies sind bei Hans Regungen, die bereits vorher unterdrückt waren und sich, soviel wir erfahren, niemals ungehemmt äußern konnten, feindselig-eifersüchtige Gefühle gegen den Vater und sadistische, Koitusahnungen entsprechende, Antriebe gegen die Mutter. In diesen frühzeitigen Unterdrückungen liegt vielleicht die Disposition für die spätere Erkrankung. Diese aggressiven Neigungen haben bei Hans keinen Ausweg gefunden, und sobald sie in einer Zeit der Entbehrung und gesteigerten sexuellen Erregung verstärkt hervorbrechen wollen, entbrennt jener Kampf, den wir die „Phobie“ nennen. Während derselben dringt ein Teil der verdrängten Vorstellungen als Inhalt der Phobie, entstellt und auf einen anderen Komplex überschrieben, ins Bewußtsein; aber kein Zweifel, daß dies ein kümmerlicher Erfolg ist. Der Sieg verbleibt der Verdrängung, die bei dieser Gelegenheit auf andere als die vordringliche Komponente übergreift. Das ändert nichts daran, daß das Wesen des Krankheitszustandes durchaus an die Natur der zurückzuweisenden Triebkomponenten gebunden bleibt. Absicht und Inhalt der Phobie ist eine weitgehende Einschränkung der Bewegungsfreiheit, sie ist also eine machtvolle Reaktion gegen die dunklen Bewegungsimpulse, die sich besonders gegen die Mutter wenden wollten. Das Pferd war für den Knaben immer das Vorbild der Bewegungslust („Ich bin ein junges Pferd“, sagt Hans im Herumspringen), aber da diese Bewegungslust den Koitusimpuls einschließt, wird die Bewegungslust von der Neurose eingeschränkt und das Pferd zum Sinnbild des Schreckens erhoben. Es scheint, daß den verdrängten Trieben in der Neurose nichts anderes verbleibt als die Ehre, der Angst im Bewußtsein die Vorwände zu liefern. Aber so deutlich auch der Sieg der Sexualablehnung in der Phobie ist, so läßt doch die Kompromißnatur der Krankheit nicht zu, daß das Verdrängte nichts anderes erreiche. Die Phobie vor dem Pferde ist doch wieder ein Hindernis, auf die Gasse zu gehen, und kann als Mittel dienen, um bei der geliebten Mutter im Hause zu bleiben. Darin hat sich also die Zärtlichkeit für die Mutter siegreich durchgesetzt; der Liebhaber klammert sich infolge der Phobie an sein geliebtes Objekt, aber freilich ist nun dafür gesorgt, daß er unschädlich bleibt. In diesen beiden Wirkungen offenbart sich die eigentliche Natur einer neurotischen Erkrankung.
+Ehe ich diese Synthese für beendigt erkläre, muß ich noch einen andern Gesichtspunkt würdigen, bei dem wir mitten in die Schwierigkeiten der Auffassung neurotischer Zustände geraten werden. Wir sehen, wie unser kleiner Patient von einem wichtigen Verdrängungsschube befallen wird, der gerade seine herrschenden sexuellen Komponenten betrifft.[⁶⁶](#freud-07-12-1155) Er entäußert sich der Onanie, er weist mit Ekel von sich, was an Exkremente und an Zuschauen bei den Verrichtungen erinnert. Es sind aber nicht diese Komponenten, welche beim Krankheitsanlasse (beim Anblicke des fallenden Pferdes) angeregt werden, und die das Material für die Symptome, den Inhalt der Phobie, liefern.
 
 <!-- id: freud-07-12-1155 -->
 
@@ -12007,11 +12089,24 @@ Man hat also da Anlaß, eine prinzipielle Unterscheidung aufzustellen. Wahrschei
 
 <!-- gw-pages: 369 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1081 -->
+<!-- gw-order: 1080 -->
 <!-- gw-note-anchor: freud-07-12-1039 -->
+<!-- gw-note-number: 66 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-1039) Der Vater hat sogar beobachtet, daß gleichzeitig mit dieser Verdrängung ein Stück Sublimierung bei ihm eintritt. Er zeigt vom Beginne der Ängstlichkeit an ein gesteigertes Interesse für Musik und entwickelt seine hereditäre musikalische Begabung.
+> [66)](#freud-07-12-1039) Der Vater hat sogar beobachtet, daß gleichzeitig mit dieser Verdrängung ein Stück Sublimierung bei ihm eintritt. Er zeigt vom Beginne der Ängstlichkeit an ein gesteigertes Interesse für Musik und entwickelt seine hereditäre musikalische Begabung.
+
+<!-- id: freud-07-12-1040 -->
+
+<a id="freud-07-12-1040"></a>
+
+<!-- gw-pages: 369,370,371 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 1081 -->
+<!-- gw-type: body -->
+
+Man hat also da Anlaß, eine prinzipielle Unterscheidung aufzustellen. Wahrscheinlich gelangt man zu einem tieferen Verständnisse des Krankheitsfalles, wenn man sich jenen anderen Komponenten zuwendet, welche die beiden letztgenannten Bedingungen erfüllen. Dies sind bei Hans Regungen, die bereits vorher unterdrückt waren und sich, soviel wir erfahren, niemals ungehemmt äußern konnten, feindselig-eifersüchtige Gefühle gegen den Vater und sadistische, Koitusahnungen entsprechende, Antriebe gegen die Mutter. In diesen frühzeitigen Unterdrückungen liegt vielleicht die Disposition für die spätere Erkrankung. Diese aggressiven Neigungen haben bei Hans keinen Ausweg gefunden, und sobald sie in einer Zeit der Entbehrung und gesteigerten sexuellen Erregung verstärkt hervorbrechen wollen, entbrennt jener Kampf, den wir die „Phobie“ nennen. Während derselben dringt ein Teil der verdrängten Vorstellungen als Inhalt der Phobie, entstellt und auf einen anderen Komplex überschrieben, ins Bewußtsein; aber kein Zweifel, daß dies ein kümmerlicher Erfolg ist. Der Sieg verbleibt der Verdrängung, die bei dieser Gelegenheit auf andere als die vordringliche Komponente übergreift. Das ändert nichts daran, daß das Wesen des Krankheitszustandes durchaus an die Natur der zurückzuweisenden Triebkomponenten gebunden bleibt. Absicht und Inhalt der Phobie ist eine weitgehende Einschränkung der Bewegungsfreiheit, sie ist also eine machtvolle Reaktion gegen die dunklen Bewegungsimpulse, die sich besonders gegen die Mutter wenden wollten. Das Pferd war für den Knaben immer das Vorbild der Bewegungslust („Ich bin ein junges Pferd“, sagt Hans im Herumspringen), aber da diese Bewegungslust den Koitusimpuls einschließt, wird die Bewegungslust von der Neurose eingeschränkt und das Pferd zum Sinnbild des Schreckens erhoben. Es scheint, daß den verdrängten Trieben in der Neurose nichts anderes verbleibt als die Ehre, der Angst im Bewußtsein die Vorwände zu liefern. Aber so deutlich auch der Sieg der Sexualablehnung in der Phobie ist, so läßt doch die Kompromißnatur der Krankheit nicht zu, daß das Verdrängte nichts anderes erreiche. Die Phobie vor dem Pferde ist doch wieder ein Hindernis, auf die Gasse zu gehen, und kann als Mittel dienen, um bei der geliebten Mutter im Hause zu bleiben. Darin hat sich also die Zärtlichkeit für die Mutter siegreich durchgesetzt; der Liebhaber klammert sich infolge der Phobie an sein geliebtes Objekt, aber freilich ist nun dafür gesorgt, daß er unschädlich bleibt. In diesen beiden Wirkungen offenbart sich die eigentliche Natur einer neurotischen Erkrankung.
 
 <!-- id: freud-07-12-1041 -->
 
@@ -12022,7 +12117,7 @@ Man hat also da Anlaß, eine prinzipielle Unterscheidung aufzustellen. Wahrschei
 <!-- gw-order: 1082 -->
 <!-- gw-type: body -->
 
-Alf. Adler hat kürzlich in einer gedankenreichen Arbeit,[¹](#freud-07-12-1156) der ich vorhin die Bezeichnung Triebverschränkung entnommen habe, ausgeführt, daß die Angst durch die Unterdrückung des von ihm sogenannten „Aggressionstriebes“ entstehe, und in weitumfassender Synthese diesem Triebe die Hauptrolle im Geschehen, „im Leben und in der Neurose" zugewiesen. Wenn wir zum Schlusse gelangt sind, daß in unserem Falle von Phobie die Angst durch die Verdrängung jener Aggressionsneigungen, der feindseligen gegen den Vater und der sadistischen gegen die Mutter, zu erklären sei, scheinen wir eine eklatante Bestätigung für die Anschauung Adlers erbracht zu haben. Und doch kann ich derselben, die ich für eine irreführende Verallgemeinerung halte, nicht beipflichten. Ich kann mich nicht entschließen, einen besonderen Aggressionstrieb neben und gleichberechtigt mit den uns vertrauten Selbsterhaltungs- und Sexualtrieben anzunehmen.[²](#freud-07-12-1157) Es scheint mir, daß Adler einen allgemeinen und unerläßlichen Charakter aller Triebe, eben das „Triebhafte“, Drängende in ihnen, was wir als die Fähigkeit, der Motilität Anstoß zu gehen, beschreiben können, zu einem besonderen Triebe mit Unrecht hypostasiert habe. Von den anderen Trieben erübrigte dann nichts anderes als die Beziehung zu einem Ziele, nachdem ihnen die Beziehung zu den Mitteln, dieses Ziel zu erreichen, durch den „Aggressionstrieb“ abgenommen wird; trotz all der Unsicherheit und Ungeklärtheit unserer Trieblehre, möchte ich vorläufig an der gewohnten Auffassung festhalten, welche jedem Triebe sein eigenes Vermögen, aggressiv zu werden, beläßt, und in den beiden bei unserem Hans zur Verdrängung gelangenden Trieben würde ich altbekannte Komponenten der sexuellen Libido erkennen.
+Alf. Adler hat kürzlich in einer gedankenreichen Arbeit,[⁶⁷](#freud-07-12-1156) der ich vorhin die Bezeichnung Triebverschränkung entnommen habe, ausgeführt, daß die Angst durch die Unterdrückung des von ihm sogenannten „Aggressionstriebes“ entstehe, und in weitumfassender Synthese diesem Triebe die Hauptrolle im Geschehen, „im Leben und in der Neurose" zugewiesen. Wenn wir zum Schlusse gelangt sind, daß in unserem Falle von Phobie die Angst durch die Verdrängung jener Aggressionsneigungen, der feindseligen gegen den Vater und der sadistischen gegen die Mutter, zu erklären sei, scheinen wir eine eklatante Bestätigung für die Anschauung Adlers erbracht zu haben. Und doch kann ich derselben, die ich für eine irreführende Verallgemeinerung halte, nicht beipflichten. Ich kann mich nicht entschließen, einen besonderen Aggressionstrieb neben und gleichberechtigt mit den uns vertrauten Selbsterhaltungs- und Sexualtrieben anzunehmen.[⁶⁸](#freud-07-12-1157) Es scheint mir, daß Adler einen allgemeinen und unerläßlichen Charakter aller Triebe, eben das „Triebhafte“, Drängende in ihnen, was wir als die Fähigkeit, der Motilität Anstoß zu gehen, beschreiben können, zu einem besonderen Triebe mit Unrecht hypostasiert habe. Von den anderen Trieben erübrigte dann nichts anderes als die Beziehung zu einem Ziele, nachdem ihnen die Beziehung zu den Mitteln, dieses Ziel zu erreichen, durch den „Aggressionstrieb“ abgenommen wird; trotz all der Unsicherheit und Ungeklärtheit unserer Trieblehre, möchte ich vorläufig an der gewohnten Auffassung festhalten, welche jedem Triebe sein eigenes Vermögen, aggressiv zu werden, beläßt, und in den beiden bei unserem Hans zur Verdrängung gelangenden Trieben würde ich altbekannte Komponenten der sexuellen Libido erkennen.
 
 <!-- id: freud-07-12-1156 -->
 
@@ -12032,9 +12127,11 @@ Alf. Adler hat kürzlich in einer gedankenreichen Arbeit,[¹](#freud-07-12-1156)
 <!-- gw-status: collated -->
 <!-- gw-order: 1083 -->
 <!-- gw-note-anchor: freud-07-12-1041 -->
+<!-- gw-note-number: 67 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-1041) S. o.
+> [67)](#freud-07-12-1041) S. o.
 
 <!-- id: freud-07-12-1157 -->
 
@@ -12044,9 +12141,11 @@ Alf. Adler hat kürzlich in einer gedankenreichen Arbeit,[¹](#freud-07-12-1156)
 <!-- gw-status: collated -->
 <!-- gw-order: 1084 -->
 <!-- gw-note-anchor: freud-07-12-1041 -->
+<!-- gw-note-number: 68 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-12-1041) &#91;Zusatz 1923:&#93; Das im Text Stehende ist zu einer Zeit geschrieben worden, da Adler noch auf dem Boden der Psychoanalyse zu stehen schien, vor seiner Aufstellung des männlichen Protests und seiner Verleugnung der Verdrängung. Ich habe seither auch einen „Aggressionstrieb“ statuieren müssen, der nicht mit dem Adler’schen zusammenfällt. Ich ziehe es vor, ihn „Destruktions- oder „Todestrieb‘“ zu heißen („Jenseits des Lustprinzips“, „Das Ich und das Es“). Sein Gegensatz zu den libidinösen Trieben kommt in der bekannten Polarität von Lieben und Hassen zum Ausdruck. Auch mein Widerspruch gegen die Adler’sche Aufstellung, die einen allgemeinen Charakter der Triebe überhaupt zu Gunsten eines einzigen beeinträchtigt, bleibt aufrecht.
+> [68)](#freud-07-12-1041) &#91;Zusatz 1923:&#93; Das im Text Stehende ist zu einer Zeit geschrieben worden, da Adler noch auf dem Boden der Psychoanalyse zu stehen schien, vor seiner Aufstellung des männlichen Protests und seiner Verleugnung der Verdrängung. Ich habe seither auch einen „Aggressionstrieb“ statuieren müssen, der nicht mit dem Adler’schen zusammenfällt. Ich ziehe es vor, ihn „Destruktions- oder „Todestrieb‘“ zu heißen („Jenseits des Lustprinzips“, „Das Ich und das Es“). Sein Gegensatz zu den libidinösen Trieben kommt in der bekannten Polarität von Lieben und Hassen zum Ausdruck. Auch mein Widerspruch gegen die Adler’sche Aufstellung, die einen allgemeinen Charakter der Triebe überhaupt zu Gunsten eines einzigen beeinträchtigt, bleibt aufrecht.
 
 <!-- id: freud-07-12-1042 -->
 
@@ -12101,29 +12200,7 @@ Ferner mache ich in meiner eingestandenen Parteilichkeit für den kleinen Hans g
 <!-- gw-order: 1089 -->
 <!-- gw-type: body -->
 
-Ich muß aber fragen, was hat nun bei Hans das Anslichtziehen der nicht nur von den Kindern verdrängten, sondern auch von den Eltern gefürchteten Komplexe geschadet? Hat der Kleine nun etwa Ernst gemacht mit seinen Ansprüchen auf die Mutter, oder sind an Stelle der bösen Absichten gegen den Vater Tätlichkeiten getreten? Sicherlich werden das viele befürchtet haben, die das Wesen der Psychoanalyse verkennen und meinen, man verstärke die bösen Triebe, wenn man sie bewußt mache. Diese Weisen handeln dann nur konsequent, wenn sie um Gotteswillen von jeder Beschäftigung mit den bösen Dingen abraten, die hinter den Neurosen stecken. Sie vergessen dabei allerdings, daß sie Ärzte sind, und geraten in eine fatale Ähnlichkeit mit Shakespeares Holzapfel in „Viel Lärm um nichts“, der der ausgeschickten Wache gleichfalls den Rat gibt, sich von jeder Berührung mit den etwa angetroffenen Dieben, Einbrechern recht fernzuhalten. Solches Gesindel sei kein Umgang für ehrliche Leute.[¹](#freud-07-12-1158)
-
-<!-- id: freud-07-12-1047 -->
-
-<a id="freud-07-12-1047"></a>
-
-<!-- gw-pages: 375 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 1090 -->
-<!-- gw-type: body -->
-
-Die einzigen Folgen der Analyse sind vielmehr, daß Hans gesund wird, sich vor Pferden nicht mehr fürchtet, und daß er mit seinem Vater, wie dieser belustigt mitteilt, eher familär verkehrt. Aber was der Vater an Respekt etwa einbüßt, das gewinnt er an Vertrauen zurück: „Ich hab’ geglaubt, du weißt alles, weil du das vom Pferd gewußt hast.“ Die Analyse macht nämlich den Erfolg der Verdrängung nicht rückgängig; die Triebe, die damals unterdrückt wurden, bleiben die unterdrückten, aber sie erreicht diesen Erfolg auf anderem Weg, ersetzt den Prozeß der Verdrängung, der ein automatischer und exzessiver ist, durch die maß- und zielvolle Bewältigung mit Hilfe der höchsten seelischen Instanzen, mit einem Worte: sie ersetzt die Verdrängung durch die Verurteilung. Sie scheint uns den lang gehegten Beweis zu erbringen, daß das Bewußtsein eine biologische Funktion hat, daß mit seinem Insspieltreten ein bedeutsamer Vorteil verbunden ist.[²](#freud-07-12-1159)
-
-<!-- id: freud-07-12-1048 -->
-
-<a id="freud-07-12-1048"></a>
-
-<!-- gw-pages: 375,376 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 1091 -->
-<!-- gw-type: body -->
-
-Hätte ich allein die Verfügung darüber gehabt, so hätte ich’s gewagt, dem Kinde auch noch die eine Aufklärung zu geben, welche ihm von den Eltern vorenthalten wurde. Ich hätte seine triebhaften Ahnungen bestätigt, indem ich ihm von der Existenz der Vagina und des Koitus erzählt hätte, so den ungelösten Rest um ein weiteres Stück verkleinert und seinem Fragedrang ein Ende gemacht. Ich bin überzeugt, er hätte weder die Liebe zur Mutter noch sein kindliches Wesen infolge dieser Aufklärungen verloren und hätte eingesehen, daß seine Beschäftigung mit diesen wichtigen, ja imposanten Dingen nun ruhen muß, bis sich sein Wunsch, groß zu werden, erfüllt hat. Aber das pädagogische Experiment wurde nicht so weit geführt.
+Ich muß aber fragen, was hat nun bei Hans das Anslichtziehen der nicht nur von den Kindern verdrängten, sondern auch von den Eltern gefürchteten Komplexe geschadet? Hat der Kleine nun etwa Ernst gemacht mit seinen Ansprüchen auf die Mutter, oder sind an Stelle der bösen Absichten gegen den Vater Tätlichkeiten getreten? Sicherlich werden das viele befürchtet haben, die das Wesen der Psychoanalyse verkennen und meinen, man verstärke die bösen Triebe, wenn man sie bewußt mache. Diese Weisen handeln dann nur konsequent, wenn sie um Gotteswillen von jeder Beschäftigung mit den bösen Dingen abraten, die hinter den Neurosen stecken. Sie vergessen dabei allerdings, daß sie Ärzte sind, und geraten in eine fatale Ähnlichkeit mit Shakespeares Holzapfel in „Viel Lärm um nichts“, der der ausgeschickten Wache gleichfalls den Rat gibt, sich von jeder Berührung mit den etwa angetroffenen Dieben, Einbrechern recht fernzuhalten. Solches Gesindel sei kein Umgang für ehrliche Leute.[⁶⁹](#freud-07-12-1158)
 
 <!-- id: freud-07-12-1158 -->
 
@@ -12131,11 +12208,24 @@ Hätte ich allein die Verfügung darüber gehabt, so hätte ich’s gewagt, dem 
 
 <!-- gw-pages: 375 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1092 -->
+<!-- gw-order: 1090 -->
 <!-- gw-note-anchor: freud-07-12-1046 -->
+<!-- gw-note-number: 69 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-12-1046) Ich kann die verwunderte Frage hier nicht unterdrücken, woher diese Gegner meiner Anschauungen ihr so sicher vorgetragenes Wissen beziehen, ob die verdrängten Sexualtriebe eine Rolle in der Ätiologie der Neurosen spielen und welche, wenn sie den Patienten den Mund verschließen, sobald sie von ihren Komplexen und deren Abkömmlingen zu reden beginnen? Meine und meiner Anhänger Mitteilungen sind ja dann die einzige Wissenschaft, die ihnen zugänglich bleibt.
+> [69)](#freud-07-12-1046) Ich kann die verwunderte Frage hier nicht unterdrücken, woher diese Gegner meiner Anschauungen ihr so sicher vorgetragenes Wissen beziehen, ob die verdrängten Sexualtriebe eine Rolle in der Ätiologie der Neurosen spielen und welche, wenn sie den Patienten den Mund verschließen, sobald sie von ihren Komplexen und deren Abkömmlingen zu reden beginnen? Meine und meiner Anhänger Mitteilungen sind ja dann die einzige Wissenschaft, die ihnen zugänglich bleibt.
+
+<!-- id: freud-07-12-1047 -->
+
+<a id="freud-07-12-1047"></a>
+
+<!-- gw-pages: 375 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 1091 -->
+<!-- gw-type: body -->
+
+Die einzigen Folgen der Analyse sind vielmehr, daß Hans gesund wird, sich vor Pferden nicht mehr fürchtet, und daß er mit seinem Vater, wie dieser belustigt mitteilt, eher familär verkehrt. Aber was der Vater an Respekt etwa einbüßt, das gewinnt er an Vertrauen zurück: „Ich hab’ geglaubt, du weißt alles, weil du das vom Pferd gewußt hast.“ Die Analyse macht nämlich den Erfolg der Verdrängung nicht rückgängig; die Triebe, die damals unterdrückt wurden, bleiben die unterdrückten, aber sie erreicht diesen Erfolg auf anderem Weg, ersetzt den Prozeß der Verdrängung, der ein automatischer und exzessiver ist, durch die maß- und zielvolle Bewältigung mit Hilfe der höchsten seelischen Instanzen, mit einem Worte: sie ersetzt die Verdrängung durch die Verurteilung. Sie scheint uns den lang gehegten Beweis zu erbringen, daß das Bewußtsein eine biologische Funktion hat, daß mit seinem Insspieltreten ein bedeutsamer Vorteil verbunden ist.[⁷⁰](#freud-07-12-1159)
 
 <!-- id: freud-07-12-1159 -->
 
@@ -12143,11 +12233,24 @@ Hätte ich allein die Verfügung darüber gehabt, so hätte ich’s gewagt, dem 
 
 <!-- gw-pages: 375 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1093 -->
+<!-- gw-order: 1092 -->
 <!-- gw-note-anchor: freud-07-12-1047 -->
+<!-- gw-note-number: 70 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-12-1047) &#91;Zusatz 1923:&#93; Ich gebrauche hiedurch das Wort Bewußtsein in einem Sinne, den ich später vermieden habe, für unser normales bewußtseinsfähiges Denken. Wir wissen, daß auch solche Denkprozesse vorbewußt vor sich gehen können und tun gut, deren „Bewußtsein“ rein phänomenologisch zu werten. Natürlich wird der Erwartung, auch das Bewußtwerden erfülle eine biologische Funktion, hiemit nicht widersprochen.
+> [70)](#freud-07-12-1047) &#91;Zusatz 1923:&#93; Ich gebrauche hiedurch das Wort Bewußtsein in einem Sinne, den ich später vermieden habe, für unser normales bewußtseinsfähiges Denken. Wir wissen, daß auch solche Denkprozesse vorbewußt vor sich gehen können und tun gut, deren „Bewußtsein“ rein phänomenologisch zu werten. Natürlich wird der Erwartung, auch das Bewußtwerden erfülle eine biologische Funktion, hiemit nicht widersprochen.
+
+<!-- id: freud-07-12-1048 -->
+
+<a id="freud-07-12-1048"></a>
+
+<!-- gw-pages: 375,376 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 1093 -->
+<!-- gw-type: body -->
+
+Hätte ich allein die Verfügung darüber gehabt, so hätte ich’s gewagt, dem Kinde auch noch die eine Aufklärung zu geben, welche ihm von den Eltern vorenthalten wurde. Ich hätte seine triebhaften Ahnungen bestätigt, indem ich ihm von der Existenz der Vagina und des Koitus erzählt hätte, so den ungelösten Rest um ein weiteres Stück verkleinert und seinem Fragedrang ein Ende gemacht. Ich bin überzeugt, er hätte weder die Liebe zur Mutter noch sein kindliches Wesen infolge dieser Aufklärungen verloren und hätte eingesehen, daß seine Beschäftigung mit diesen wichtigen, ja imposanten Dingen nun ruhen muß, bis sich sein Wunsch, groß zu werden, erfüllt hat. Aber das pädagogische Experiment wurde nicht so weit geführt.
 
 <!-- id: freud-07-12-1049 -->
 

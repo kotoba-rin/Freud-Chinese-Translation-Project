@@ -53,6 +53,8 @@ Es ist dies der ehemalige sächsische Senatspräsident Dr. jur. Daniel Paul Schr
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-08-13-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-08-13-0003) Diese gewiß nicht unberechtigte Selbstcharakteristik findet sich auf S. 35 des Schreberschen Buches.
@@ -65,6 +67,8 @@ Es ist dies der ehemalige sächsische Senatspräsident Dr. jur. Daniel Paul Schr
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-08-13-0003 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-08-13-0003) Vorrede der „Denkwürdigkeiten“.
@@ -111,29 +115,7 @@ Wiewohl ich im folgenden alle Stellen der „Denkwürdigkeiten“, die meine Deu
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
-Dr. Schreber berichtet:[¹](#freud-08-13-0165) „Ich bin zweimal nervenkrank gewesen, beide Male infolge von geistiger Überanstrengung; das erstemal (als Landesgerichtsdirektor in Chemnitz) aus Anlaß einer Reichstagskandidatur, das zweitemal aus Anlaß der ungewöhnlichen Arbeitslast, die ich beim Antritt des mir neu übertragenen Amtes eines Senatspräsidenten beim Oberlandesgericht Dresden vorfand.“
-
-<!-- id: freud-08-13-0007 -->
-
-<a id="freud-08-13-0007"></a>
-
-<!-- gw-pages: 243 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 10 -->
-<!-- gw-type: body -->
-
-Die erste Erkrankung trat im Herbste 1884 hervor und war Ende 1885 vollkommen geheilt. Flechsig, auf dessen Klinik der Patient damals 6 Monate verbrachte, bezeichnete in einem später abgegebenen „Formulargutachten“ den Zustand als einen Anfall schwerer Hypochondrie. Dr. Schreber versichert, daß diese Krankheit „ohne jede an das Gebiet des Übersinnlichen anstreifenden Zwischenfälle“ verlief.[²](#freud-08-13-0166)
-
-<!-- id: freud-08-13-0008 -->
-
-<a id="freud-08-13-0008"></a>
-
-<!-- gw-pages: 243,244 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 11 -->
-<!-- gw-type: body -->
-
-Über die Vorgeschichte und die näheren Lebensumstände des Patienten geben weder seine Niederschriften noch die ihr angefügten Gutachten der Ärzte genügende Auskunft. Ich wäre nicht einmal in der Lage, sein Alter zur Zeit der Erkrankung anzugeben, wiewohl die vor der zweiten Erkrankung erreichte hohe Stellung im Justizdienst eine gewisse untere Grenze sichert. Wir erfahren, daß Dr. Schreber zur Zeit der „Hypochondrie“ bereits lange verheiratet war. Er schreibt: „Fast noch inniger wurde der Dank von meiner Frau empfunden, die in Professor Flechsig geradezu denjenigen verehrte, der ihr ihren Mann wiedergeschenkt habe und aus diesem Grunde sein Bildnis jahrelang auf ihrem Arbeitstische stehen hatte“ (S. 36). Und ebenda: „Nach der Genesung von meiner ersten Krankheit habe ich acht, im ganzen recht glückliche, auch an äußeren Ehren reiche und nur durch die mehrmalige Vereitlung der Hoffnung auf Kindersegen zeitweilig getrübte Jahre mit meiner Frau verlebt.“
+Dr. Schreber berichtet:[³](#freud-08-13-0165) „Ich bin zweimal nervenkrank gewesen, beide Male infolge von geistiger Überanstrengung; das erstemal (als Landesgerichtsdirektor in Chemnitz) aus Anlaß einer Reichstagskandidatur, das zweitemal aus Anlaß der ungewöhnlichen Arbeitslast, die ich beim Antritt des mir neu übertragenen Amtes eines Senatspräsidenten beim Oberlandesgericht Dresden vorfand.“
 
 <!-- id: freud-08-13-0165 -->
 
@@ -141,11 +123,24 @@ Die erste Erkrankung trat im Herbste 1884 hervor und war Ende 1885 vollkommen ge
 
 <!-- gw-pages: 243 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 12 -->
+<!-- gw-order: 10 -->
 <!-- gw-note-anchor: freud-08-13-0006 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0006) Denkwürdigkeiten, S. 34.
+> [3)](#freud-08-13-0006) Denkwürdigkeiten, S. 34.
+
+<!-- id: freud-08-13-0007 -->
+
+<a id="freud-08-13-0007"></a>
+
+<!-- gw-pages: 243 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 11 -->
+<!-- gw-type: body -->
+
+Die erste Erkrankung trat im Herbste 1884 hervor und war Ende 1885 vollkommen geheilt. Flechsig, auf dessen Klinik der Patient damals 6 Monate verbrachte, bezeichnete in einem später abgegebenen „Formulargutachten“ den Zustand als einen Anfall schwerer Hypochondrie. Dr. Schreber versichert, daß diese Krankheit „ohne jede an das Gebiet des Übersinnlichen anstreifenden Zwischenfälle“ verlief.[⁴](#freud-08-13-0166)
 
 <!-- id: freud-08-13-0166 -->
 
@@ -153,11 +148,24 @@ Die erste Erkrankung trat im Herbste 1884 hervor und war Ende 1885 vollkommen ge
 
 <!-- gw-pages: 243 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 12 -->
 <!-- gw-note-anchor: freud-08-13-0007 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0007) Denkwürdigkeiten, S. 35.
+> [4)](#freud-08-13-0007) Denkwürdigkeiten, S. 35.
+
+<!-- id: freud-08-13-0008 -->
+
+<a id="freud-08-13-0008"></a>
+
+<!-- gw-pages: 243,244 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 13 -->
+<!-- gw-type: body -->
+
+Über die Vorgeschichte und die näheren Lebensumstände des Patienten geben weder seine Niederschriften noch die ihr angefügten Gutachten der Ärzte genügende Auskunft. Ich wäre nicht einmal in der Lage, sein Alter zur Zeit der Erkrankung anzugeben, wiewohl die vor der zweiten Erkrankung erreichte hohe Stellung im Justizdienst eine gewisse untere Grenze sichert. Wir erfahren, daß Dr. Schreber zur Zeit der „Hypochondrie“ bereits lange verheiratet war. Er schreibt: „Fast noch inniger wurde der Dank von meiner Frau empfunden, die in Professor Flechsig geradezu denjenigen verehrte, der ihr ihren Mann wiedergeschenkt habe und aus diesem Grunde sein Bildnis jahrelang auf ihrem Arbeitstische stehen hatte“ (S. 36). Und ebenda: „Nach der Genesung von meiner ersten Krankheit habe ich acht, im ganzen recht glückliche, auch an äußeren Ehren reiche und nur durch die mehrmalige Vereitlung der Hoffnung auf Kindersegen zeitweilig getrübte Jahre mit meiner Frau verlebt.“
 
 <!-- id: freud-08-13-0009 -->
 
@@ -168,18 +176,7 @@ Die erste Erkrankung trat im Herbste 1884 hervor und war Ende 1885 vollkommen ge
 <!-- gw-order: 14 -->
 <!-- gw-type: body -->
 
-Im Juni 1893 wurde ihm seine bevorstehende Ernennung zum Senatspräsidenten angezeigt; er trat sein Amt am 1. Oktober desselben Jahres an. In die Zwischenzeit[¹](#freud-08-13-0167) fallen einige Träume, denen Bedeutung beizulegen er erst später veranlaßt wurde. Es träumte ihm einige Male, daß seine frühere Nervenkrankheit zurückgekehrt war, worüber er sich im Traume ebenso unglücklich fühlte, wie nach dem Erwachen glücklich, daß es eben nur ein Traum gewesen war: Ferner hatte er einmal gegen Morgen in einem Zustande zwischen Schlafen und Wachen „die Vorstellung, daß es doch eigentlich recht schön sein müsse, ein Weib zu sein, das dem Beischlaf unterliege“ (S. 36), eine Vorstellung, die er bei vollem Bewußtsein mit großer Entrüstung zurückgewiesen hätte.
-
-<!-- id: freud-08-13-0010 -->
-
-<a id="freud-08-13-0010"></a>
-
-<!-- gw-pages: 244,245 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 15 -->
-<!-- gw-type: body -->
-
-Die zweite Erkrankung setzte Ende Oktober 1893 mit quälender Schlaflosigkeit ein, die ihn die Flechsigsche Klinik von neuem aufsuchen ließ, wo sich aber sein Zustand rasch verschlechterte. Die weitere Entwicklung derselben schildert ein späteres Gutachten, welches von dem Direktor der Anstalt Sonnenstein abgegeben wurde (S. 380): „Im Beginn seines dortigen Aufenthaltes[²](#freud-08-13-0168) äußerte er mehr hypochondrische Ideen, klagte, daß er an Hirnerweichung leide, bald sterben müsse, p. p., doch mischten sich schon Verfolgungsideen in das Krankheitsbild, und zwar auf Grund von Sinnestäuschungen, die anfangs allerdings mehr vereinzelt aufzutreten schienen, während gleichzeitig hochgradige Hyperästhesie, große Empfindlichkeit gegen Licht und Geräusch sich geltend machte. Später häuften sich die Gesichts- und Gehörstäuschungen und beherrschten in Verbindung mit Gemeingefühlsstörungen sein ganzes Empfinden und Denken, er hielt sich für tot und angefault, für pestkrank, wähnte, daß an seinem Körper allerhand abscheuliche Manipulationen vorgenommen würden, und machte, wie er sich selbst noch jetzt ausspricht, entsetzlichere Dinge durch, als jemand geahnt, und zwar um eines heiligen Zweckes willen. Die krankhaften Eingebungen nahmen den Kranken so sehr in Anspruch, daß er, für jeden andern Eindruck unzugänglich, stundenlang völlig starr und unbeweglich da saß (halluzinatorischer Stupor), anderseits quälten sie ihn derartig, daß er sich den Tod herbeiwünschte, im Bade wiederholt Ertränkungsversuche machte und das „für ihn bestimmte Zyankalium“ verlangte. Allmählich nahmen die Wahnideen den Charakter des Mystischen, Religiösen an, er verkehrte direkt mit Gott, die Teufel trieben ihr Spiel mit ihm, er sah ‚Wundererscheinungen‘, hörte ‚heilige Musik‘ und glaubte schließlich sogar in einer andern Welt zu weilen.“
+Im Juni 1893 wurde ihm seine bevorstehende Ernennung zum Senatspräsidenten angezeigt; er trat sein Amt am 1. Oktober desselben Jahres an. In die Zwischenzeit[⁵](#freud-08-13-0167) fallen einige Träume, denen Bedeutung beizulegen er erst später veranlaßt wurde. Es träumte ihm einige Male, daß seine frühere Nervenkrankheit zurückgekehrt war, worüber er sich im Traume ebenso unglücklich fühlte, wie nach dem Erwachen glücklich, daß es eben nur ein Traum gewesen war: Ferner hatte er einmal gegen Morgen in einem Zustande zwischen Schlafen und Wachen „die Vorstellung, daß es doch eigentlich recht schön sein müsse, ein Weib zu sein, das dem Beischlaf unterliege“ (S. 36), eine Vorstellung, die er bei vollem Bewußtsein mit großer Entrüstung zurückgewiesen hätte.
 
 <!-- id: freud-08-13-0167 -->
 
@@ -187,11 +184,24 @@ Die zweite Erkrankung setzte Ende Oktober 1893 mit quälender Schlaflosigkeit ei
 
 <!-- gw-pages: 244 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 16 -->
+<!-- gw-order: 15 -->
 <!-- gw-note-anchor: freud-08-13-0009 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0009) Also noch vor der Einwirkung der von ihm beschuldigten Überarbeitung in seiner neuen Stellung.
+> [5)](#freud-08-13-0009) Also noch vor der Einwirkung der von ihm beschuldigten Überarbeitung in seiner neuen Stellung.
+
+<!-- id: freud-08-13-0010 -->
+
+<a id="freud-08-13-0010"></a>
+
+<!-- gw-pages: 244,245 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 16 -->
+<!-- gw-type: body -->
+
+Die zweite Erkrankung setzte Ende Oktober 1893 mit quälender Schlaflosigkeit ein, die ihn die Flechsigsche Klinik von neuem aufsuchen ließ, wo sich aber sein Zustand rasch verschlechterte. Die weitere Entwicklung derselben schildert ein späteres Gutachten, welches von dem Direktor der Anstalt Sonnenstein abgegeben wurde (S. 380): „Im Beginn seines dortigen Aufenthaltes[⁶](#freud-08-13-0168) äußerte er mehr hypochondrische Ideen, klagte, daß er an Hirnerweichung leide, bald sterben müsse, p. p., doch mischten sich schon Verfolgungsideen in das Krankheitsbild, und zwar auf Grund von Sinnestäuschungen, die anfangs allerdings mehr vereinzelt aufzutreten schienen, während gleichzeitig hochgradige Hyperästhesie, große Empfindlichkeit gegen Licht und Geräusch sich geltend machte. Später häuften sich die Gesichts- und Gehörstäuschungen und beherrschten in Verbindung mit Gemeingefühlsstörungen sein ganzes Empfinden und Denken, er hielt sich für tot und angefault, für pestkrank, wähnte, daß an seinem Körper allerhand abscheuliche Manipulationen vorgenommen würden, und machte, wie er sich selbst noch jetzt ausspricht, entsetzlichere Dinge durch, als jemand geahnt, und zwar um eines heiligen Zweckes willen. Die krankhaften Eingebungen nahmen den Kranken so sehr in Anspruch, daß er, für jeden andern Eindruck unzugänglich, stundenlang völlig starr und unbeweglich da saß (halluzinatorischer Stupor), anderseits quälten sie ihn derartig, daß er sich den Tod herbeiwünschte, im Bade wiederholt Ertränkungsversuche machte und das „für ihn bestimmte Zyankalium“ verlangte. Allmählich nahmen die Wahnideen den Charakter des Mystischen, Religiösen an, er verkehrte direkt mit Gott, die Teufel trieben ihr Spiel mit ihm, er sah ‚Wundererscheinungen‘, hörte ‚heilige Musik‘ und glaubte schließlich sogar in einer andern Welt zu weilen.“
 
 <!-- id: freud-08-13-0168 -->
 
@@ -201,9 +211,11 @@ Die zweite Erkrankung setzte Ende Oktober 1893 mit quälender Schlaflosigkeit ei
 <!-- gw-status: collated -->
 <!-- gw-order: 17 -->
 <!-- gw-note-anchor: freud-08-13-0010 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0010) Auf der Leipziger Klinik bei Prof. Flechsig.
+> [6)](#freud-08-13-0010) Auf der Leipziger Klinik bei Prof. Flechsig.
 
 <!-- id: freud-08-13-0011 -->
 
@@ -324,18 +336,7 @@ a) Als die beiden Hauptpunkte werden vom ärztlichen Begutachter die Erlöserrol
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
-Ich setze die beweisenden Stellen aus den „Denkwürdigkeiten“ ungekürzt hierher (S. 56): „Auf diese Weise wurde ein gegen mich gerichtetes Komplott fertig (etwa im März oder April 1894), welches dahin ging, nach einmal erkannter oder angenommener Unheilbarkeit meiner Nervenkrankheit mich einem Menschen in der Weise auszuliefern, daß meine Seele demselben überlassen, mein Körper aber — in mißverständlicher Auffassung der oben bezeichneten, der Weltordnung zugrunde liegenden Tendenz — in einen weiblichen Körper verwandelt, als solcher dem betreffenden Menschen[¹](#freud-08-13-0169) zum geschlechtlichen Mißbrauch überlassen und dann einfach ‚liegen gelassen‘, also wohl der Verwesung anheimgegeben werden sollte.“
-
-<!-- id: freud-08-13-0022 -->
-
-<a id="freud-08-13-0022"></a>
-
-<!-- gw-pages: 251 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 29 -->
-<!-- gw-type: body -->
-
-(S. 59): „Dabei war es vom menschlichen Gesichtspunkte aus, der mich damals noch vorzugsweise beherrschte, wohl durchaus natürlich, daß ich meinen eigentlichen Feind immer nur in Professor Flechsig oder dessen Seele erblickte (später kam noch die v. W.-sche Seele hinzu, worüber weiter unten das Nähere) und Gottes Allmacht als meine natürliche Bundesgenossin betrachtete, die ich nur dem Professor Flechsig gegenüber in einer Notlage wähnte und deshalb mit allen erdenklichen Mitteln bis zur Selbstaufopferung unterstützen zu müssen glaubte. Daß Gott selbst der Mitwisser, wenn nicht gar der Anstifter des auf den an mir zu verübenden Seelenmord und die Preisgabe meines Körpers als weibliche Dirne gerichteten Planes gewesen sei, ist ein Gedanke, der sich mir erst sehr viel später aufgedrängt hat, ja zum Teil, wie ich sagen darf, mir erst während der Niederschrift des gegenwärtigen Aufsatzes zu klarem Bewußtsein gekommen ist.“
+Ich setze die beweisenden Stellen aus den „Denkwürdigkeiten“ ungekürzt hierher (S. 56): „Auf diese Weise wurde ein gegen mich gerichtetes Komplott fertig (etwa im März oder April 1894), welches dahin ging, nach einmal erkannter oder angenommener Unheilbarkeit meiner Nervenkrankheit mich einem Menschen in der Weise auszuliefern, daß meine Seele demselben überlassen, mein Körper aber — in mißverständlicher Auffassung der oben bezeichneten, der Weltordnung zugrunde liegenden Tendenz — in einen weiblichen Körper verwandelt, als solcher dem betreffenden Menschen[⁷](#freud-08-13-0169) zum geschlechtlichen Mißbrauch überlassen und dann einfach ‚liegen gelassen‘, also wohl der Verwesung anheimgegeben werden sollte.“
 
 <!-- id: freud-08-13-0169 -->
 
@@ -343,11 +344,24 @@ Ich setze die beweisenden Stellen aus den „Denkwürdigkeiten“ ungekürzt hie
 
 <!-- gw-pages: 251 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 30 -->
+<!-- gw-order: 29 -->
 <!-- gw-note-anchor: freud-08-13-0021 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0021) Es geht aus dem Zusammenhange dieser und anderer Stellen hervor, daß der betreffende Mensch, von dem der Mißbrauch geübt werden sollte, kein anderer als Flechsig ist (vgl. unten).
+> [7)](#freud-08-13-0021) Es geht aus dem Zusammenhange dieser und anderer Stellen hervor, daß der betreffende Mensch, von dem der Mißbrauch geübt werden sollte, kein anderer als Flechsig ist (vgl. unten).
+
+<!-- id: freud-08-13-0022 -->
+
+<a id="freud-08-13-0022"></a>
+
+<!-- gw-pages: 251 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 30 -->
+<!-- gw-type: body -->
+
+(S. 59): „Dabei war es vom menschlichen Gesichtspunkte aus, der mich damals noch vorzugsweise beherrschte, wohl durchaus natürlich, daß ich meinen eigentlichen Feind immer nur in Professor Flechsig oder dessen Seele erblickte (später kam noch die v. W.-sche Seele hinzu, worüber weiter unten das Nähere) und Gottes Allmacht als meine natürliche Bundesgenossin betrachtete, die ich nur dem Professor Flechsig gegenüber in einer Notlage wähnte und deshalb mit allen erdenklichen Mitteln bis zur Selbstaufopferung unterstützen zu müssen glaubte. Daß Gott selbst der Mitwisser, wenn nicht gar der Anstifter des auf den an mir zu verübenden Seelenmord und die Preisgabe meines Körpers als weibliche Dirne gerichteten Planes gewesen sei, ist ein Gedanke, der sich mir erst sehr viel später aufgedrängt hat, ja zum Teil, wie ich sagen darf, mir erst während der Niederschrift des gegenwärtigen Aufsatzes zu klarem Bewußtsein gekommen ist.“
 
 <!-- id: freud-08-13-0023 -->
 
@@ -380,7 +394,35 @@ In der Anmerkung [34](#freud-08-13-0023) wird dann die spätere Umgestaltung des
 <!-- gw-order: 33 -->
 <!-- gw-type: body -->
 
-Diese Äußerungen sind entscheidend für die Auffassung des Entmannungswahnes und somit für das Verständnis des Falles überhaupt. Fügen wir hinzu, daß die „Stimmen“, die der Patient hörte, die Umwandlung in ein Weib nie anders denn als eine sexuelle Schmach behandelten, wegen welcher sie den Kranken höhnen durften. „Gottesstrahlen[¹](#freud-08-13-0171) glaubten mich nicht selten mit Rücksicht auf die angeblich bevorstehende Entmannung als ‚Miss Schreber‘ verhöhnen zu dürfen“ (S. 127). — „Das will ein Senatspräsident gewesen sein, der sich f . . . . .[²](#freud-08-13-0172) läßt.“ —
+Diese Äußerungen sind entscheidend für die Auffassung des Entmannungswahnes und somit für das Verständnis des Falles überhaupt. Fügen wir hinzu, daß die „Stimmen“, die der Patient hörte, die Umwandlung in ein Weib nie anders denn als eine sexuelle Schmach behandelten, wegen welcher sie den Kranken höhnen durften. „Gottesstrahlen[⁸](#freud-08-13-0171) glaubten mich nicht selten mit Rücksicht auf die angeblich bevorstehende Entmannung als ‚Miss Schreber‘ verhöhnen zu dürfen“ (S. 127). — „Das will ein Senatspräsident gewesen sein, der sich f . . . . .[⁹](#freud-08-13-0172) läßt.“ —
+
+<!-- id: freud-08-13-0171 -->
+
+<a id="freud-08-13-0171"></a>
+
+<!-- gw-pages: 252 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 34 -->
+<!-- gw-note-anchor: freud-08-13-0025 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [8)](#freud-08-13-0025) Die „Gottesstrahlen“ sind, wie sich ergeben wird, identisch mit den in der „Grundsprache“ redenden Stimmen.
+
+<!-- id: freud-08-13-0172 -->
+
+<a id="freud-08-13-0172"></a>
+
+<!-- gw-pages: 252 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 35 -->
+<!-- gw-note-anchor: freud-08-13-0025 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [9)](#freud-08-13-0025) Diese Auslassung sowie alle anderen Eigentümlichkeiten der Schreibweise kopiere ich nach den „Denkwürdigkeiten“. Ich selbst wüßte kein Motiv, in ernster Sache so schamhaft zu sein.
 
 <!-- id: freud-08-13-0170 -->
 
@@ -388,7 +430,7 @@ Diese Äußerungen sind entscheidend für die Auffassung des Entmannungswahnes u
 
 <!-- gw-pages: 252 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 34 -->
+<!-- gw-order: 36 -->
 <!-- gw-type: body -->
 
 „Schämen Sie sich denn nicht vor Ihrer Frau Gemahlin?“
@@ -399,34 +441,10 @@ Diese Äußerungen sind entscheidend für die Auffassung des Entmannungswahnes u
 
 <!-- gw-pages: 252,253 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 35 -->
+<!-- gw-order: 37 -->
 <!-- gw-type: body -->
 
 Die primäre Natur der Entmannungsphantasie und ihre anfängliche Unabhängigkeit von der Erlöseridee wird ferner durch die eingangs erwähnte, im Halbschlaf aufgetretene „Vorstellung“ bezeugt, daß es schön sein müsse, ein Weib zu sein, das dem Beischlaf unterliege (S. 36). Diese Phantasie war in der Inkubationszeit der Erkrankung, noch vor der Einwirkung der Überbürdung in Dresden bewußt worden.
-
-<!-- id: freud-08-13-0171 -->
-
-<a id="freud-08-13-0171"></a>
-
-<!-- gw-pages: 252 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 36 -->
-<!-- gw-note-anchor: freud-08-13-0025 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-13-0025) Die „Gottesstrahlen“ sind, wie sich ergeben wird, identisch mit den in der „Grundsprache“ redenden Stimmen.
-
-<!-- id: freud-08-13-0172 -->
-
-<a id="freud-08-13-0172"></a>
-
-<!-- gw-pages: 252 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 37 -->
-<!-- gw-note-anchor: freud-08-13-0025 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-08-13-0025) Diese Auslassung sowie alle anderen Eigentümlichkeiten der Schreibweise kopiere ich nach den „Denkwürdigkeiten“. Ich selbst wüßte kein Motiv, in ernster Sache so schamhaft zu sein.
 
 <!-- id: freud-08-13-0027 -->
 
@@ -470,7 +488,7 @@ b) Das Verhältnis unseres Kranken zu Gott ist so sonderbar und von einander wid
 <!-- gw-order: 41 -->
 <!-- gw-type: body -->
 
-Die menschliche Seele ist in den Nerven des Körpers enthalten, die als Gebilde von außerordentlicher Feinheit — den feinsten Zwirnfäden vergleichbar — vorzustellen sind. Einige dieser Nerven sind nur zur Aufnahme sinnlicher Wahrnehmungen geeignet, andere (die Verstandesnerven) leisten alles Psychische, wobei das Verhältnis stattfindet, daß jeder einzelne Verstandesnerv die gesamte geistige Individualität des Menschen repräsentiert und die größere oder geringere Zahl der vorhandenen Verstandesnerven nur von Einfluß ist auf die Zeitdauer, während deren die Eindrücke festgehalten werden können.[¹](#freud-08-13-0173)
+Die menschliche Seele ist in den Nerven des Körpers enthalten, die als Gebilde von außerordentlicher Feinheit — den feinsten Zwirnfäden vergleichbar — vorzustellen sind. Einige dieser Nerven sind nur zur Aufnahme sinnlicher Wahrnehmungen geeignet, andere (die Verstandesnerven) leisten alles Psychische, wobei das Verhältnis stattfindet, daß jeder einzelne Verstandesnerv die gesamte geistige Individualität des Menschen repräsentiert und die größere oder geringere Zahl der vorhandenen Verstandesnerven nur von Einfluß ist auf die Zeitdauer, während deren die Eindrücke festgehalten werden können.[¹⁰](#freud-08-13-0173)
 
 <!-- id: freud-08-13-0173 -->
 
@@ -480,9 +498,11 @@ Die menschliche Seele ist in den Nerven des Körpers enthalten, die als Gebilde 
 <!-- gw-status: collated -->
 <!-- gw-order: 42 -->
 <!-- gw-note-anchor: freud-08-13-0030 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0030) In der Anmerkung zu dieser von Schreber unterstrichenen Lehre wird deren Brauchbarkeit zur Erklärung der Erblichkeit betont. „Der männliche Samen enthält einen Nerv des Vaters und vereinigt sich mit einem aus dem Leib der Mutter entnommenen Nerven zu einer neuentstehenden Einheit“ (S. 7). Es ist also hier ein Charakter, den wir dem Spermatozoon zuschreiben müssen, auf die Nerven übertragen worden und dadurch die Herkunft der Schreberschen „Nerven“ aus dem sexuellen Vorstellungskreis wahrscheinlich gemacht. In den „Denkwürdigkeiten“ trifft es sich nicht so selten, daß eine beiläufige Anmerkung zu einer wahnhaften Lehre den erwünschten Hinweis auf die Genese und somit auf die Bedeutung des Wahnes enthält.
+> [10)](#freud-08-13-0030) In der Anmerkung zu dieser von Schreber unterstrichenen Lehre wird deren Brauchbarkeit zur Erklärung der Erblichkeit betont. „Der männliche Samen enthält einen Nerv des Vaters und vereinigt sich mit einem aus dem Leib der Mutter entnommenen Nerven zu einer neuentstehenden Einheit“ (S. 7). Es ist also hier ein Charakter, den wir dem Spermatozoon zuschreiben müssen, auf die Nerven übertragen worden und dadurch die Herkunft der Schreberschen „Nerven“ aus dem sexuellen Vorstellungskreis wahrscheinlich gemacht. In den „Denkwürdigkeiten“ trifft es sich nicht so selten, daß eine beiläufige Anmerkung zu einer wahnhaften Lehre den erwünschten Hinweis auf die Genese und somit auf die Bedeutung des Wahnes enthält.
 
 <!-- id: freud-08-13-0031 -->
 
@@ -493,18 +513,7 @@ Die menschliche Seele ist in den Nerven des Körpers enthalten, die als Gebilde 
 <!-- gw-order: 43 -->
 <!-- gw-type: body -->
 
-Während die Menschen aus Körper und Nerven bestehen, ist Gott von vornherein nur Nerv. Die Gottesnerven sind jedoch nicht wie im menschlichen Körper in beschränkter Zahl vorhanden, sondern unendlich oder ewig. Sie besitzen alle Eigenschaften der menschlichen Nerven in enorm gesteigertem Maße. In ihrer Fähigkeit zu schaffen, d. h. sich umzusetzen in alle möglichen Dinge der erschaffenen Welt, heißen sie Strahlen. Zwischen Gott und dem gestirnten Himmel oder der Sonne besteht eine innige Beziehung.[¹](#freud-08-13-0174)
-
-<!-- id: freud-08-13-0032 -->
-
-<a id="freud-08-13-0032"></a>
-
-<!-- gw-pages: 255 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 44 -->
-<!-- gw-type: body -->
-
-Nach dem Schöpfungswerk zog sich Gott in ungeheuere Entfernung zurück (S. 11, 252) und überließ die Welt im allgemeinen ihren Gesetzen. Er beschränkte sich darauf, die Seelen Verstorbener zu sich heraufzuziehen. Nur ausnahmsweise mochte er sich mit einzelnen hochbegabten Menschen in Verbindung setzen[²](#freud-08-13-0175) oder mit einem Wunder in die Geschicke der Welt eingreifen. Ein regelmäßiger Verkehr Gottes mit Menschenseelen findet nach der Weltordnung erst nach dem Tode statt.[³](#freud-08-13-0176) Wenn ein Mensch gestorben ist, so werden seine Seelenteile (Nerven) einem Läuterungsverfahren unterworfen, um endlich als „Vorhöfe des Himmels“ Gott selbst wieder angegliedert zu werden. Es entsteht so ein ewiger Kreislauf der Dinge, welcher der Weltordnung zugrunde liegt (S. 19). Indem Gott etwas schafft, entäußert er sich eines Teiles seiner selbst, gibt einem Teile seiner Nerven eine veränderte Gestalt. Der scheinbar hierdurch entstehende Verlust wird wiederum ersetzt, wenn nach Jahrhunderten und Jahrtausenden die selig gewordenen Nerven verstorbener Menschen als „Vorhöfe des Himmels“ ihm wieder zuwachsen.
+Während die Menschen aus Körper und Nerven bestehen, ist Gott von vornherein nur Nerv. Die Gottesnerven sind jedoch nicht wie im menschlichen Körper in beschränkter Zahl vorhanden, sondern unendlich oder ewig. Sie besitzen alle Eigenschaften der menschlichen Nerven in enorm gesteigertem Maße. In ihrer Fähigkeit zu schaffen, d. h. sich umzusetzen in alle möglichen Dinge der erschaffenen Welt, heißen sie Strahlen. Zwischen Gott und dem gestirnten Himmel oder der Sonne besteht eine innige Beziehung.[¹¹](#freud-08-13-0174)
 
 <!-- id: freud-08-13-0174 -->
 
@@ -512,11 +521,24 @@ Nach dem Schöpfungswerk zog sich Gott in ungeheuere Entfernung zurück (S. 11, 
 
 <!-- gw-pages: 255 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 45 -->
+<!-- gw-order: 44 -->
 <!-- gw-note-anchor: freud-08-13-0031 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0031) Über diese siehe weiter unten: Sonne. — Die Gleichstellung (oder vielmehr Verdichtung) von Nerven und Strahlen könnte leicht deren lineare Erscheinung zum Gemeinsamen genommen haben. — Die Strahlen-Nerven sind übrigens ebenso schöpferisch wie die Samenfäden-Nerven.
+> [11)](#freud-08-13-0031) Über diese siehe weiter unten: Sonne. — Die Gleichstellung (oder vielmehr Verdichtung) von Nerven und Strahlen könnte leicht deren lineare Erscheinung zum Gemeinsamen genommen haben. — Die Strahlen-Nerven sind übrigens ebenso schöpferisch wie die Samenfäden-Nerven.
+
+<!-- id: freud-08-13-0032 -->
+
+<a id="freud-08-13-0032"></a>
+
+<!-- gw-pages: 255 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 45 -->
+<!-- gw-type: body -->
+
+Nach dem Schöpfungswerk zog sich Gott in ungeheuere Entfernung zurück (S. 11, 252) und überließ die Welt im allgemeinen ihren Gesetzen. Er beschränkte sich darauf, die Seelen Verstorbener zu sich heraufzuziehen. Nur ausnahmsweise mochte er sich mit einzelnen hochbegabten Menschen in Verbindung setzen[¹²](#freud-08-13-0175) oder mit einem Wunder in die Geschicke der Welt eingreifen. Ein regelmäßiger Verkehr Gottes mit Menschenseelen findet nach der Weltordnung erst nach dem Tode statt.[¹³](#freud-08-13-0176) Wenn ein Mensch gestorben ist, so werden seine Seelenteile (Nerven) einem Läuterungsverfahren unterworfen, um endlich als „Vorhöfe des Himmels“ Gott selbst wieder angegliedert zu werden. Es entsteht so ein ewiger Kreislauf der Dinge, welcher der Weltordnung zugrunde liegt (S. 19). Indem Gott etwas schafft, entäußert er sich eines Teiles seiner selbst, gibt einem Teile seiner Nerven eine veränderte Gestalt. Der scheinbar hierdurch entstehende Verlust wird wiederum ersetzt, wenn nach Jahrhunderten und Jahrtausenden die selig gewordenen Nerven verstorbener Menschen als „Vorhöfe des Himmels“ ihm wieder zuwachsen.
 
 <!-- id: freud-08-13-0175 -->
 
@@ -526,9 +548,11 @@ Nach dem Schöpfungswerk zog sich Gott in ungeheuere Entfernung zurück (S. 11, 
 <!-- gw-status: collated -->
 <!-- gw-order: 46 -->
 <!-- gw-note-anchor: freud-08-13-0032 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0032) Das wird in der „Grundsprache“ (s. u.) als „Nervenanhang bei ihnen nehmen“ bezeichnet.
+> [12)](#freud-08-13-0032) Das wird in der „Grundsprache“ (s. u.) als „Nervenanhang bei ihnen nehmen“ bezeichnet.
 
 <!-- id: freud-08-13-0176 -->
 
@@ -538,9 +562,11 @@ Nach dem Schöpfungswerk zog sich Gott in ungeheuere Entfernung zurück (S. 11, 
 <!-- gw-status: collated -->
 <!-- gw-order: 47 -->
 <!-- gw-note-anchor: freud-08-13-0032 -->
+<!-- gw-note-number: 13 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-08-13-0032) Welche Einwürfe gegen Gott sich hieran knüpfen, werden wir später erfahren.
+> [13)](#freud-08-13-0032) Welche Einwürfe gegen Gott sich hieran knüpfen, werden wir später erfahren.
 
 <!-- id: freud-08-13-0033 -->
 
@@ -551,18 +577,7 @@ Nach dem Schöpfungswerk zog sich Gott in ungeheuere Entfernung zurück (S. 11, 
 <!-- gw-order: 48 -->
 <!-- gw-type: body -->
 
-Die durch den Läuterungsprozeß gereinigten Seelen befinden sich im Genusse der Seligkeit.[¹](#freud-08-13-0177) „Sie haben unterdes ihr Selbstbewußtsein abgeschwächt und sind mit anderen Seelen zu höheren Einheiten zusammengeschmolzen. Bedeutsame Seelen, wie die eines Goethe, Bismarck u. a., haben ihr Identitätsbewußtsein vielleicht noch durch Jahrhunderte zu bewahren, bis sie selbst in höheren Seelenkomplexen (wie „Jehovastrahlen“ für das alte Judentum, „Zoroasterstrahlen“ für das Persertum) aufgehen können. Während der Läuterung lernen die Seelen die von Gott selbst gesprochene Sprache, die sogenannte ‚Grundsprache‘, ein „etwas altertümliches, aber immerhin kraftvolles Deutsch, das sich namentlich durch einen großen Reichtum an Euphemismen auszeichnete“ (S. 13).[²](#freud-08-13-0178)
-
-<!-- id: freud-08-13-0034 -->
-
-<a id="freud-08-13-0034"></a>
-
-<!-- gw-pages: 256,257 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 49 -->
-<!-- gw-type: body -->
-
-Gott selbst ist kein einfaches Wesen. „Über den ‚Vorhöfen des Himmels‘ schwebte Gott selbst, dem im Gegensatze zu diesen ‚vorderen Gottesreichen‘ auch die Bezeichnung der ‚hinteren Gottesreiche‘ gegeben wurde. Die hinteren Gottesreiche unterlagen (und unterliegen noch jetzt) einer eigentümlichen Zweiteilung, nach der ein niederer Gott (Ariman) und ein oberer Gott (Ormuzd) unterschieden wurde“ (S. 19). Über die nähere Bedeutung dieser Zweiteilung weiß Schreber nichts anderes zu sagen, als daß der niedere Gott sich vorzugsweise den Völkern brünetter Rasse (den Semiten) und der obere den blonden Völkern (Ariern) zugeneigt hat. Doch wird man von menschlicher Erkenntnis in solchen Höhen auch nicht mehr fordern dürfen. Immerhin erfahren wir noch, „daß der niedere und der obere Gott ungeachtet der in gewisser Beziehung vorhandenen Einheit von Gottes Allmacht doch als verschiedene Wesen aufgefaßt werden müssen, die, ein jedes von ihnen, auch im Verhältnis untereinander, ihren besonderen Egoismus und ihren besonderen Selbsterhaltungstrieb haben und sich daher immer wechselseitig vorzuschieben trachten“ (S. 140). Die beiden göttlichen Wesen benahmen sich auch während des akuten Krankheitstadiums in ganz verschiedener Weise gegen den unglücklichen Schreber.[¹](#freud-08-13-0179)
+Die durch den Läuterungsprozeß gereinigten Seelen befinden sich im Genusse der Seligkeit.[¹⁴](#freud-08-13-0177) „Sie haben unterdes ihr Selbstbewußtsein abgeschwächt und sind mit anderen Seelen zu höheren Einheiten zusammengeschmolzen. Bedeutsame Seelen, wie die eines Goethe, Bismarck u. a., haben ihr Identitätsbewußtsein vielleicht noch durch Jahrhunderte zu bewahren, bis sie selbst in höheren Seelenkomplexen (wie „Jehovastrahlen“ für das alte Judentum, „Zoroasterstrahlen“ für das Persertum) aufgehen können. Während der Läuterung lernen die Seelen die von Gott selbst gesprochene Sprache, die sogenannte ‚Grundsprache‘, ein „etwas altertümliches, aber immerhin kraftvolles Deutsch, das sich namentlich durch einen großen Reichtum an Euphemismen auszeichnete“ (S. 13).[¹⁵](#freud-08-13-0178)
 
 <!-- id: freud-08-13-0177 -->
 
@@ -570,11 +585,13 @@ Gott selbst ist kein einfaches Wesen. „Über den ‚Vorhöfen des Himmels‘ s
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 50 -->
+<!-- gw-order: 49 -->
 <!-- gw-note-anchor: freud-08-13-0033 -->
+<!-- gw-note-number: 14 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0033) Diese besteht wesentlich in einem Wollustgefühl (s. u.).
+> [14)](#freud-08-13-0033) Diese besteht wesentlich in einem Wollustgefühl (s. u.).
 
 <!-- id: freud-08-13-0178 -->
 
@@ -582,33 +599,24 @@ Gott selbst ist kein einfaches Wesen. „Über den ‚Vorhöfen des Himmels‘ s
 
 <!-- gw-pages: 256 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 51 -->
+<!-- gw-order: 50 -->
 <!-- gw-note-anchor: freud-08-13-0033 -->
+<!-- gw-note-number: 15 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0033) Es war dem Patienten ein einziges Mal während seiner Krankheit vergönnt, Gottes Allmacht in ihrer vollständigen Reinheit vor seinem geistigen Auge zu sehen. Gott äußerte damals das in der Grundsprache ganz geläufige, kraftvolle, aber nicht freundlich klingende Wort: Luder! (S. 136.)
+> [15)](#freud-08-13-0033) Es war dem Patienten ein einziges Mal während seiner Krankheit vergönnt, Gottes Allmacht in ihrer vollständigen Reinheit vor seinem geistigen Auge zu sehen. Gott äußerte damals das in der Grundsprache ganz geläufige, kraftvolle, aber nicht freundlich klingende Wort: Luder! (S. 136.)
 
-<!-- id: freud-08-13-0035 -->
+<!-- id: freud-08-13-0034 -->
 
-<a id="freud-08-13-0035"></a>
+<a id="freud-08-13-0034"></a>
 
-<!-- gw-pages: 257 -->
+<!-- gw-pages: 256,257 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 52 -->
+<!-- gw-order: 51 -->
 <!-- gw-type: body -->
 
-Der Senatspräsident Schreber war in gesunden Tagen ein Zweifler in religiösen Dingen gewesen (S. 29, 64); er hatte sich zu einem festen Glauben an die Existenz eines persönlichen Gottes nicht aufzuschwingen vermocht. Ja, er zieht aus dieser Tatsache seiner Vorgeschichte ein Argument, um die volle Realität seines Wahnes zu stützen.[²](#freud-08-13-0180) Wer aber das Folgende über die Charaktereigenschaften des Schreberschen Gottes erfährt, wird sagen müssen, daß die durch die paranoische Erkrankung erzeugte Umwandlung keine sehr gründliche war, und daß in dem nunmehrigen Erlöser noch viel vom vormaligen Zweifler übrig geblieben ist.
-
-<!-- id: freud-08-13-0036 -->
-
-<a id="freud-08-13-0036"></a>
-
-<!-- gw-pages: 257,258 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 53 -->
-<!-- gw-type: body -->
-
-Die Weltordnung hat nämlich eine Lücke, infolge deren die Existenz Gottes selbst gefährdet erscheint. Vermöge eines nicht näher aufzuklärenden Zusammenhanges üben die Nerven lebender Menschen, namentlich im Zustand einer hochgradigen Erregung, eine derartige Anziehung auf die Gottesnerven aus, daß Gott nicht wieder von ihnen loskommen kann, also in seiner eigenen Existenz bedroht ist (S. 11). Dieser außerordentlich seltene Fall ereignete sich nun bei Schreber und hatte die größten Leiden für ihn zur Folge. Gottes Selbsterhaltungstrieb wurde dadurch rege gemacht (S. 30) und es ergab sich, daß Gott von der Vollkommenheit, die ihm die Religionen beilegen, weit entfernt ist. Durch das ganze Buch Schrebers zieht sich die bittere Anklage, daß Gott, nur an den Verkehr mit Verstorbenen gewöhnt, den lebenden Menschen nicht versteht.
+Gott selbst ist kein einfaches Wesen. „Über den ‚Vorhöfen des Himmels‘ schwebte Gott selbst, dem im Gegensatze zu diesen ‚vorderen Gottesreichen‘ auch die Bezeichnung der ‚hinteren Gottesreiche‘ gegeben wurde. Die hinteren Gottesreiche unterlagen (und unterliegen noch jetzt) einer eigentümlichen Zweiteilung, nach der ein niederer Gott (Ariman) und ein oberer Gott (Ormuzd) unterschieden wurde“ (S. 19). Über die nähere Bedeutung dieser Zweiteilung weiß Schreber nichts anderes zu sagen, als daß der niedere Gott sich vorzugsweise den Völkern brünetter Rasse (den Semiten) und der obere den blonden Völkern (Ariern) zugeneigt hat. Doch wird man von menschlicher Erkenntnis in solchen Höhen auch nicht mehr fordern dürfen. Immerhin erfahren wir noch, „daß der niedere und der obere Gott ungeachtet der in gewisser Beziehung vorhandenen Einheit von Gottes Allmacht doch als verschiedene Wesen aufgefaßt werden müssen, die, ein jedes von ihnen, auch im Verhältnis untereinander, ihren besonderen Egoismus und ihren besonderen Selbsterhaltungstrieb haben und sich daher immer wechselseitig vorzuschieben trachten“ (S. 140). Die beiden göttlichen Wesen benahmen sich auch während des akuten Krankheitstadiums in ganz verschiedener Weise gegen den unglücklichen Schreber.[¹⁶](#freud-08-13-0179)
 
 <!-- id: freud-08-13-0179 -->
 
@@ -616,11 +624,24 @@ Die Weltordnung hat nämlich eine Lücke, infolge deren die Existenz Gottes selb
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 54 -->
+<!-- gw-order: 52 -->
 <!-- gw-note-anchor: freud-08-13-0034 -->
+<!-- gw-note-number: 16 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0034) Eine Anmerkung S. 20 läßt erraten, daß eine Stelle in Byrons Manfred für die Wahl der persischen Gottesnamen den Ausschlag gegeben hat. Wir werden dem Einflusse dieser Dichtung noch ein anderes Mal begegnen.
+> [16)](#freud-08-13-0034) Eine Anmerkung S. 20 läßt erraten, daß eine Stelle in Byrons Manfred für die Wahl der persischen Gottesnamen den Ausschlag gegeben hat. Wir werden dem Einflusse dieser Dichtung noch ein anderes Mal begegnen.
+
+<!-- id: freud-08-13-0035 -->
+
+<a id="freud-08-13-0035"></a>
+
+<!-- gw-pages: 257 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 53 -->
+<!-- gw-type: body -->
+
+Der Senatspräsident Schreber war in gesunden Tagen ein Zweifler in religiösen Dingen gewesen (S. 29, 64); er hatte sich zu einem festen Glauben an die Existenz eines persönlichen Gottes nicht aufzuschwingen vermocht. Ja, er zieht aus dieser Tatsache seiner Vorgeschichte ein Argument, um die volle Realität seines Wahnes zu stützen.[¹⁷](#freud-08-13-0180) Wer aber das Folgende über die Charaktereigenschaften des Schreberschen Gottes erfährt, wird sagen müssen, daß die durch die paranoische Erkrankung erzeugte Umwandlung keine sehr gründliche war, und daß in dem nunmehrigen Erlöser noch viel vom vormaligen Zweifler übrig geblieben ist.
 
 <!-- id: freud-08-13-0180 -->
 
@@ -628,11 +649,24 @@ Die Weltordnung hat nämlich eine Lücke, infolge deren die Existenz Gottes selb
 
 <!-- gw-pages: 257 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 55 -->
+<!-- gw-order: 54 -->
 <!-- gw-note-anchor: freud-08-13-0035 -->
+<!-- gw-note-number: 17 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0035) „Daß bei mir bloße Sinnestäuschungen vorliegen sollen, erscheint mir schon von vornherein psychologisch undenkbar. Denn die Sinnestäuschung, mit Gott oder abgeschiedenen Seelen in Verkehr zu stehen, kann doch füglich nur in solchen Menschen entstehen, die in ihren krankhaft erregten Nervenzustand bereits einen sicheren Glauben an Gott und an die Unsterblichkeit der Seele mitgebracht haben. Dies ist aber bei mir nach dem im Eingang dieses Kapitels Erwähnten gar nicht der Fall gewesen‘ (S. 79).
+> [17)](#freud-08-13-0035) „Daß bei mir bloße Sinnestäuschungen vorliegen sollen, erscheint mir schon von vornherein psychologisch undenkbar. Denn die Sinnestäuschung, mit Gott oder abgeschiedenen Seelen in Verkehr zu stehen, kann doch füglich nur in solchen Menschen entstehen, die in ihren krankhaft erregten Nervenzustand bereits einen sicheren Glauben an Gott und an die Unsterblichkeit der Seele mitgebracht haben. Dies ist aber bei mir nach dem im Eingang dieses Kapitels Erwähnten gar nicht der Fall gewesen‘ (S. 79).
+
+<!-- id: freud-08-13-0036 -->
+
+<a id="freud-08-13-0036"></a>
+
+<!-- gw-pages: 257,258 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 55 -->
+<!-- gw-type: body -->
+
+Die Weltordnung hat nämlich eine Lücke, infolge deren die Existenz Gottes selbst gefährdet erscheint. Vermöge eines nicht näher aufzuklärenden Zusammenhanges üben die Nerven lebender Menschen, namentlich im Zustand einer hochgradigen Erregung, eine derartige Anziehung auf die Gottesnerven aus, daß Gott nicht wieder von ihnen loskommen kann, also in seiner eigenen Existenz bedroht ist (S. 11). Dieser außerordentlich seltene Fall ereignete sich nun bei Schreber und hatte die größten Leiden für ihn zur Folge. Gottes Selbsterhaltungstrieb wurde dadurch rege gemacht (S. 30) und es ergab sich, daß Gott von der Vollkommenheit, die ihm die Religionen beilegen, weit entfernt ist. Durch das ganze Buch Schrebers zieht sich die bittere Anklage, daß Gott, nur an den Verkehr mit Verstorbenen gewöhnt, den lebenden Menschen nicht versteht.
 
 <!-- id: freud-08-13-0037 -->
 
@@ -687,7 +721,7 @@ Eine besonders heftige Empörung wird durch das Benehmen Gottes in der Sache des
 <!-- gw-order: 60 -->
 <!-- gw-type: body -->
 
-„Zugleich äußert sich dabei aber auch die ganze Perfidie[¹](#freud-08-13-0181) der Politik, die mir gegenüber verfolgt wird. Nahezu jedesmal, wenn man mir das Ausleerungsbedürfnis wundert, schickt man — indem man die Nerven des betreffenden Menschen dazu anregt — irgend eine andere Person meiner Umgebung auf den Abtritt, um mich am Ausleeren zu verhindern; es ist dies eine Erscheinung, die ich seit Jahren in so unzähligen (Tausenden von) Malen und so regelmäßig beobachtet habe, daß jeder Gedanke an einen Zufall ausgeschlossen ist. Mir selbst gegenüber wird dann aber auf die Frage: ‚Warum sch... Sie denn nicht?‘ mit der famosen Antwort fortgefahren: ‚Weil ich dumm bin so etwa.‘ Die Feder sträubt sich fast dagegen, den formidablen Unsinn niederzuschreiben, daß Gott in der Tat in seiner auf Unkenntnis der Menschennatur beruhenden Verblendung so weit geht, anzunehmen, es könne einen Menschen geben, der — was doch jedes Tier zu tun vermag — vor Dummheit nicht sch... könne. Wenn ich dann im Fall eines Bedürfnisses wirklich ausleere — wozu ich mich, da ich den Abtritt fast stets besetzt finde, in der Regel eines Eimers bediene, — so ist dies jedesmal mit einer überaus kräftigen Entwicklung der Seelenwollust verbunden. Die Befreiung von dem Drucke, der durch den in den Därmen vorhandenen Kot verursacht wird, hat nämlich für die Wollustnerven ein intensives Wohlbehagen zur Folge; das gleiche ist auch beim Pissen der Fall. Aus diesem Grunde sind noch stets und ohne jede Ausnahme beim Ausleeren und Pissen alle Strahlen vereinigt gewesen; aus eben diesem Grunde sucht man auch stets, wenn ich mich zu diesen natürlichen Funktionen anschicke, den Ausleerungs- und Pißdrang, wenn auch meist vergeblich, wieder zurückzuwundern.“[²](#freud-08-13-0182)
+„Zugleich äußert sich dabei aber auch die ganze Perfidie[¹⁸](#freud-08-13-0181) der Politik, die mir gegenüber verfolgt wird. Nahezu jedesmal, wenn man mir das Ausleerungsbedürfnis wundert, schickt man — indem man die Nerven des betreffenden Menschen dazu anregt — irgend eine andere Person meiner Umgebung auf den Abtritt, um mich am Ausleeren zu verhindern; es ist dies eine Erscheinung, die ich seit Jahren in so unzähligen (Tausenden von) Malen und so regelmäßig beobachtet habe, daß jeder Gedanke an einen Zufall ausgeschlossen ist. Mir selbst gegenüber wird dann aber auf die Frage: ‚Warum sch... Sie denn nicht?‘ mit der famosen Antwort fortgefahren: ‚Weil ich dumm bin so etwa.‘ Die Feder sträubt sich fast dagegen, den formidablen Unsinn niederzuschreiben, daß Gott in der Tat in seiner auf Unkenntnis der Menschennatur beruhenden Verblendung so weit geht, anzunehmen, es könne einen Menschen geben, der — was doch jedes Tier zu tun vermag — vor Dummheit nicht sch... könne. Wenn ich dann im Fall eines Bedürfnisses wirklich ausleere — wozu ich mich, da ich den Abtritt fast stets besetzt finde, in der Regel eines Eimers bediene, — so ist dies jedesmal mit einer überaus kräftigen Entwicklung der Seelenwollust verbunden. Die Befreiung von dem Drucke, der durch den in den Därmen vorhandenen Kot verursacht wird, hat nämlich für die Wollustnerven ein intensives Wohlbehagen zur Folge; das gleiche ist auch beim Pissen der Fall. Aus diesem Grunde sind noch stets und ohne jede Ausnahme beim Ausleeren und Pissen alle Strahlen vereinigt gewesen; aus eben diesem Grunde sucht man auch stets, wenn ich mich zu diesen natürlichen Funktionen anschicke, den Ausleerungs- und Pißdrang, wenn auch meist vergeblich, wieder zurückzuwundern.“[¹⁹](#freud-08-13-0182)
 
 <!-- id: freud-08-13-0181 -->
 
@@ -697,9 +731,11 @@ Eine besonders heftige Empörung wird durch das Benehmen Gottes in der Sache des
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
 <!-- gw-note-anchor: freud-08-13-0041 -->
+<!-- gw-note-number: 18 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0041) Eine Anmerkung bemüht sich hier, das harte Wort „Perfidie‘‘ zu mildern, indem auf eine der noch zu erwähnenden Rechtfertigungen Gottes verwiesen wird.
+> [18)](#freud-08-13-0041) Eine Anmerkung bemüht sich hier, das harte Wort „Perfidie‘‘ zu mildern, indem auf eine der noch zu erwähnenden Rechtfertigungen Gottes verwiesen wird.
 
 <!-- id: freud-08-13-0182 -->
 
@@ -709,9 +745,11 @@ Eine besonders heftige Empörung wird durch das Benehmen Gottes in der Sache des
 <!-- gw-status: collated -->
 <!-- gw-order: 62 -->
 <!-- gw-note-anchor: freud-08-13-0041 -->
+<!-- gw-note-number: 19 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0041) Dies Eingeständnis der Exkretionslust, die wir als eine der autoerotischen Komponenten der infantilen Sexualität kennen gelernt haben, möge man mit den Äußerungen des kleinen Hans in der „Analyse der Phobie eines fünfjährigen Knaben‘ (S. 333, Band VIT) zusammenhalten.
+> [19)](#freud-08-13-0041) Dies Eingeständnis der Exkretionslust, die wir als eine der autoerotischen Komponenten der infantilen Sexualität kennen gelernt haben, möge man mit den Äußerungen des kleinen Hans in der „Analyse der Phobie eines fünfjährigen Knaben“ (S. 333, Band VII) zusammenhalten.
 
 <!-- id: freud-08-13-0042 -->
 
@@ -733,7 +771,21 @@ Der sonderbare Gott Schrebers ist auch nicht imstande, etwas aus der Erfahrung z
 <!-- gw-order: 64 -->
 <!-- gw-type: body -->
 
-(S. 333): „Daraus ergibt sich, daß Gott fast in allem, was mir gegenüber geschieht, nachdem die Wunder ihre frühere furchtbare Wirkung zum größten Teil eingebüßt haben, mir überwiegend lächerlich oder kindisch erscheint. Daraus folgt für mein Verhalten, daß ich häufig durch die Notwehr gezwungen bin, nach Befinden auch in lauten Worten den Gottesspötter zu spielen . . .“[¹](#freud-08-13-0183)
+(S. 333): „Daraus ergibt sich, daß Gott fast in allem, was mir gegenüber geschieht, nachdem die Wunder ihre frühere furchtbare Wirkung zum größten Teil eingebüßt haben, mir überwiegend lächerlich oder kindisch erscheint. Daraus folgt für mein Verhalten, daß ich häufig durch die Notwehr gezwungen bin, nach Befinden auch in lauten Worten den Gottesspötter zu spielen . . .“[²⁰](#freud-08-13-0183)
+
+<!-- id: freud-08-13-0183 -->
+
+<a id="freud-08-13-0183"></a>
+
+<!-- gw-pages: 261 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 65 -->
+<!-- gw-note-anchor: freud-08-13-0043 -->
+<!-- gw-note-number: 20 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [20)](#freud-08-13-0043) Auch in der „Grundsprache‘“ war Gott nicht immer der schimpfende Teil, sondern gelegentlich auch der beschimpfte, z. B. „Ei verflucht, das sagt sich schwer, daß der liebe Gott sich f... läßt“ (S. 194).
 
 <!-- id: freud-08-13-0044 -->
 
@@ -741,7 +793,7 @@ Der sonderbare Gott Schrebers ist auch nicht imstande, etwas aus der Erfahrung z
 
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 65 -->
+<!-- gw-order: 66 -->
 <!-- gw-type: body -->
 
 Diese Kritik Gottes und Auflehnung gegen Gott begegnet bei Schreber indes einer energischen Gegenströmung, welcher an zahlreichen Stellen Ausdruck gegeben wird. (S. 333): „Auf das allerentschiedenste habe ich aber auch hier zu betonen, daß es sich dabei nur um eine Episode handelt, die, wie ich hoffe, spätestens mit meinem Ableben ihre Endschaft erreichen wird, daß daher das Recht, Gottes zu spotten, nur mir, nicht aber anderen Menschen zusteht. Für andere Menschen bleibt Gott der allmächtige Schöpfer des Himmels und der Erde, der Urgrund aller Dinge und das Heil ihrer Zukunft, dem — mögen auch einzelne der herkömmlichen religiösen Vorstellungen einer Berichtigung bedürfen — Anbetung und höchste Verehrung gebührt.“
@@ -752,22 +804,10 @@ Diese Kritik Gottes und Auflehnung gegen Gott begegnet bei Schreber indes einer 
 
 <!-- gw-pages: 261,262 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 66 -->
+<!-- gw-order: 67 -->
 <!-- gw-type: body -->
 
 Es wird darum zu wiederholten Malen eine Rechtfertigung Gottes wegen seines Benehmens gegen den Patienten versucht, die, ebenso spitzfindig wie alle Theodiceen, bald in der allgemeinen Natur der Seelen, bald in der Nötigung Gottes, sich selbst zu erhalten und in dem irreführenden Einflusse der Flechsigschen Seele die Erklärung findet (S. 60 u. ff., S. 160). Im ganzen aber wird die Krankheit als ein Kampf des Menschen Schreber gegen Gott aufgefaßt, in welchem der schwache Mensch Sieger bleibt, weil er die Weltordnung auf seiner Seite hat (S. 61).
-
-<!-- id: freud-08-13-0183 -->
-
-<a id="freud-08-13-0183"></a>
-
-<!-- gw-pages: 261 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 67 -->
-<!-- gw-note-anchor: freud-08-13-0043 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-13-0043) Auch in der „Grundsprache‘“ war Gott nicht immer der schimpfende Teil, sondern gelegentlich auch der beschimpfte, z. B. „Ei verflucht, das sagt sich schwer, daß der liebe Gott sich f... läßt“ (S. 194).
 
 <!-- id: freud-08-13-0046 -->
 
@@ -800,29 +840,7 @@ Es wird kein Erklärungsversuch des Falles Schreber Aussicht auf Richtigkeit hab
 <!-- gw-order: 70 -->
 <!-- gw-type: body -->
 
-Die Seligkeit ist auch bei Schreber „das jenseitige Leben“, zu dem die Menschenseele durch die Läuterung nach dem Tod erhoben wird. Er beschreibt sie als einen Zustand ununterbrochenen Genießens, verbunden mit der Anschauung Gottes. Das ist nun wenig originell, aber dafür werden wir durch die Unterscheidung überrascht, die Schreber zwischen einer männlichen und einer weiblichen Seligkeit macht. (S. 18): „Die männliche Seligkeit stand höher als die weibliche Seligkeit, welch letztere vorzugsweise in einem ununterbrochenen Wollustgefühle bestanden zu haben scheint.[¹](#freud-08-13-0184) Andere Stellen verkünden das Zusammenfallen von Seligkeit und Wollust in deutlicherer Sprache und ohne Bezug auf den Geschlechtsunterschied, so wie auch von dem Bestandteile der Seligkeit, der Anschauung Gottes ist, weiter nicht gehandelt wird. So z. B. (S. 51): „... mit der Natur der Gottesnerven, vermöge deren die Seligkeit..., wenn auch nicht ausschließlich, so doch mindestens zugleich eine hochgesteigerte Wollustempfindung ist.“ Und (S. 281): „Die Wollust darf als ein Stück Seligkeit aufgefaßt werden, das dem Menschen und anderen lebenden Geschöpfen gewissermaßen im voraus verliehen ist,“ so daß die himmlische Seligkeit wesentlich als Steigerung und Fortsetzung der irdischen Sinneslust zu verstehen wäre!
-
-<!-- id: freud-08-13-0050 -->
-
-<a id="freud-08-13-0050"></a>
-
-<!-- gw-pages: 263 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 71 -->
-<!-- gw-type: body -->
-
-Diese Auffassung der Seligkeit ist keineswegs ein aus den ersten Stadien der Krankheit stammendes, später als unverträglich eliminiertes Stück des Schreberschen Wahnes. Noch in der „Berufungsbegründung“ ‚(Juli 1901) hebt der Kranke als eine seiner großen Einsichten hervor, „daß die Wollust nun einmal in einer — für andere Menschen bisher nicht erkennbar gewordenen — nahen Beziehung zu der Seligkeit der abgeschiedenen Geister steht.“[²](#freud-08-13-0187)
-
-<!-- id: freud-08-13-0051 -->
-
-<a id="freud-08-13-0051"></a>
-
-<!-- gw-pages: 263,264 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 72 -->
-<!-- gw-type: body -->
-
-Ja, wir werden hören, daß diese „nahe Beziehung“ der Fels ist, auf welchem der Kranke die Hoffnung einer endlichen Versöhnung mit Gott und eines Aufhörens seiner Leiden gebaut hat. Die Strahlen Gottes verlieren ihre feindselige Gesinnung, sobald sie versichert sind, mit Seelenwollust in seinem Körper aufzugehen (S. 133); Gott selbst verlangt danach, die Wollust bei ihm zu finden (S. 283) und droht mit dem Rückzuge seiner Strahlen, wenn er in der Pflege der Wollust nachläßt und Gott das Verlangte nicht bieten kann (S. 320).
+Die Seligkeit ist auch bei Schreber „das jenseitige Leben“, zu dem die Menschenseele durch die Läuterung nach dem Tod erhoben wird. Er beschreibt sie als einen Zustand ununterbrochenen Genießens, verbunden mit der Anschauung Gottes. Das ist nun wenig originell, aber dafür werden wir durch die Unterscheidung überrascht, die Schreber zwischen einer männlichen und einer weiblichen Seligkeit macht. (S. 18): „Die männliche Seligkeit stand höher als die weibliche Seligkeit, welch letztere vorzugsweise in einem ununterbrochenen Wollustgefühle bestanden zu haben scheint.[²¹](#freud-08-13-0184) Andere Stellen verkünden das Zusammenfallen von Seligkeit und Wollust in deutlicherer Sprache und ohne Bezug auf den Geschlechtsunterschied, so wie auch von dem Bestandteile der Seligkeit, der Anschauung Gottes ist, weiter nicht gehandelt wird. So z. B. (S. 51): „... mit der Natur der Gottesnerven, vermöge deren die Seligkeit..., wenn auch nicht ausschließlich, so doch mindestens zugleich eine hochgesteigerte Wollustempfindung ist.“ Und (S. 281): „Die Wollust darf als ein Stück Seligkeit aufgefaßt werden, das dem Menschen und anderen lebenden Geschöpfen gewissermaßen im voraus verliehen ist,“ so daß die himmlische Seligkeit wesentlich als Steigerung und Fortsetzung der irdischen Sinneslust zu verstehen wäre!
 
 <!-- id: freud-08-13-0184 -->
 
@@ -830,30 +848,33 @@ Ja, wir werden hören, daß diese „nahe Beziehung“ der Fels ist, auf welchem
 
 <!-- gw-pages: 263 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 73 -->
+<!-- gw-order: 71 -->
 <!-- gw-note-anchor: freud-08-13-0049 -->
+<!-- gw-note-number: 21 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0049) Es liegt doch ganz im Sinne der Wunscherfüllung vom Leben im Jenseits, daß man dort endlich des Geschlechtsunterschiedes ledig wird.
+> [21)](#freud-08-13-0049) Es liegt doch ganz im Sinne der Wunscherfüllung vom Leben im Jenseits, daß man dort endlich des Geschlechtsunterschiedes ledig wird.
+>
+> <!-- id: freud-08-13-0186 -->
+> <!-- gw-pages: 263 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 72 -->
+> <!-- gw-note-anchor: freud-08-13-0049 -->
+> <!-- gw-note-head: freud-08-13-0184 -->
+> <!-- gw-type: note -->
+> <a id="freud-08-13-0186"></a>„Und jene himmlischen Gestalten,<br>sie fragen nicht nach Mann und Weib.“ (Mignon)
 
-<!-- gw-navigation -->
-[↪](#freud-08-13-0186)
+<!-- id: freud-08-13-0050 -->
 
-<!-- id: freud-08-13-0186 -->
-
-<a id="freud-08-13-0186"></a>
+<a id="freud-08-13-0050"></a>
 
 <!-- gw-pages: 263 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 74 -->
-<!-- gw-note-anchor: freud-08-13-0049 -->
-<!-- gw-note-head: freud-08-13-0184 -->
-<!-- gw-type: note -->
+<!-- gw-order: 73 -->
+<!-- gw-type: body -->
 
-> „Und jene himmlischen Gestalten,<br>sie fragen nicht nach Mann und Weib.“ (Mignon)
-
-<!-- gw-navigation -->
-[↩](#freud-08-13-0184)
+Diese Auffassung der Seligkeit ist keineswegs ein aus den ersten Stadien der Krankheit stammendes, später als unverträglich eliminiertes Stück des Schreberschen Wahnes. Noch in der „Berufungsbegründung“ ‚(Juli 1901) hebt der Kranke als eine seiner großen Einsichten hervor, „daß die Wollust nun einmal in einer — für andere Menschen bisher nicht erkennbar gewordenen — nahen Beziehung zu der Seligkeit der abgeschiedenen Geister steht.“[²²](#freud-08-13-0187)
 
 <!-- id: freud-08-13-0187 -->
 
@@ -861,11 +882,24 @@ Ja, wir werden hören, daß diese „nahe Beziehung“ der Fels ist, auf welchem
 
 <!-- gw-pages: 263 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 75 -->
+<!-- gw-order: 74 -->
 <!-- gw-note-anchor: freud-08-13-0050 -->
+<!-- gw-note-number: 22 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0050) Über den möglichen Tiefsinn dieses Schreberschen Fundes vgl. unten.
+> [22)](#freud-08-13-0050) Über den möglichen Tiefsinn dieses Schreberschen Fundes vgl. unten.
+
+<!-- id: freud-08-13-0051 -->
+
+<a id="freud-08-13-0051"></a>
+
+<!-- gw-pages: 263,264 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 75 -->
+<!-- gw-type: body -->
+
+Ja, wir werden hören, daß diese „nahe Beziehung“ der Fels ist, auf welchem der Kranke die Hoffnung einer endlichen Versöhnung mit Gott und eines Aufhörens seiner Leiden gebaut hat. Die Strahlen Gottes verlieren ihre feindselige Gesinnung, sobald sie versichert sind, mit Seelenwollust in seinem Körper aufzugehen (S. 133); Gott selbst verlangt danach, die Wollust bei ihm zu finden (S. 283) und droht mit dem Rückzuge seiner Strahlen, wenn er in der Pflege der Wollust nachläßt und Gott das Verlangte nicht bieten kann (S. 320).
 
 <!-- id: freud-08-13-0054 -->
 
@@ -876,18 +910,7 @@ Ja, wir werden hören, daß diese „nahe Beziehung“ der Fels ist, auf welchem
 <!-- gw-order: 76 -->
 <!-- gw-type: body -->
 
-Diese überraschende Sexualisierung der himmlischen Seligkeit macht uns den Eindruck, als ob Schrebers Seligkeitsbegriff durch die Verdichtung der zwei Hauptbedeutungen des deutschen Wortes: verstorben und sinnlich glücklich entstanden wäre.[¹](#freud-08-13-0188) Wir werden in ihr aber auch den Anlaß finden, das Verhältnis unseres Patienten zur Erotik überhaupt, zu den Fragen des sexuellen Genießens, der Prüfung zu unterziehen, denn wir Psychoanalytiker huldigen bis jetzt der Meinung, daß die Wurzeln jeder nervösen und psychischen Erkrankung vorzugsweise im Sexualleben zu finden seien, und zwar die einen von uns nur aus Gründen der Erfahrung, die anderen überdies noch infolge theoretischer Erwägungen.
-
-<!-- id: freud-08-13-0055 -->
-
-<a id="freud-08-13-0055"></a>
-
-<!-- gw-pages: 264 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 77 -->
-<!-- gw-type: body -->
-
-Nach den bisher gegebenen Proben des Schreberschen Wahnes ist die Befürchtung, gerade diese paranoide Erkrankung könnte sich als der so lange gesuchte „negative Fall“ herausstellen, in dem die Sexualität eine allzu geringe Rolle spiele, ohneweiters abzuweisen. Schreber selbst äußert sich ungezählte Male in solcher Art, als ob er ein Anhänger unseres Vorurteils wäre. Er nennt „Nervosität“ und erotische Verfehlung stets in einem Atem, als ob die beiden nicht voneinander zu trennen wären.[²](#freud-08-13-0192)
+Diese überraschende Sexualisierung der himmlischen Seligkeit macht uns den Eindruck, als ob Schrebers Seligkeitsbegriff durch die Verdichtung der zwei Hauptbedeutungen des deutschen Wortes: verstorben und sinnlich glücklich entstanden wäre.[²³](#freud-08-13-0188) Wir werden in ihr aber auch den Anlaß finden, das Verhältnis unseres Patienten zur Erotik überhaupt, zu den Fragen des sexuellen Genießens, der Prüfung zu unterziehen, denn wir Psychoanalytiker huldigen bis jetzt der Meinung, daß die Wurzeln jeder nervösen und psychischen Erkrankung vorzugsweise im Sexualleben zu finden seien, und zwar die einen von uns nur aus Gründen der Erfahrung, die anderen überdies noch infolge theoretischer Erwägungen.
 
 <!-- id: freud-08-13-0188 -->
 
@@ -895,30 +918,33 @@ Nach den bisher gegebenen Proben des Schreberschen Wahnes ist die Befürchtung, 
 
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 78 -->
+<!-- gw-order: 77 -->
 <!-- gw-note-anchor: freud-08-13-0054 -->
+<!-- gw-note-number: 23 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0054) „Mein seliger Vater“ und der Text der Arie aus dem Don Juan:
+> [23)](#freud-08-13-0054) „Mein seliger Vater“ und der Text der Arie aus dem Don Juan:
+>
+> <!-- id: freud-08-13-0191 -->
+> <!-- gw-pages: 264 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 78 -->
+> <!-- gw-note-anchor: freud-08-13-0054 -->
+> <!-- gw-note-head: freud-08-13-0188 -->
+> <!-- gw-type: note -->
+> <a id="freud-08-13-0191"></a>„Ja, dein zu sein auf ewig,<br>wie selig werd’ ich sein“<br>als extreme Vertreter der beiden Bedeutungen. Es kann aber auch nicht ohne Sinn sein, daß unsere Sprache dasselbe Wort für so verschiedene Situationen verwendet.
 
-<!-- gw-navigation -->
-[↪](#freud-08-13-0191)
+<!-- id: freud-08-13-0055 -->
 
-<!-- id: freud-08-13-0191 -->
-
-<a id="freud-08-13-0191"></a>
+<a id="freud-08-13-0055"></a>
 
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
-<!-- gw-note-anchor: freud-08-13-0054 -->
-<!-- gw-note-head: freud-08-13-0188 -->
-<!-- gw-type: note -->
+<!-- gw-type: body -->
 
-> „Ja, dein zu sein auf ewig,<br>wie selig werd’ ich sein“<br>als extreme Vertreter der beiden Bedeutungen. Es kann aber auch nicht ohne Sinn sein, daß unsere Sprache dasselbe Wort für so verschiedene Situationen verwendet.
-
-<!-- gw-navigation -->
-[↩](#freud-08-13-0188)
+Nach den bisher gegebenen Proben des Schreberschen Wahnes ist die Befürchtung, gerade diese paranoide Erkrankung könnte sich als der so lange gesuchte „negative Fall“ herausstellen, in dem die Sexualität eine allzu geringe Rolle spiele, ohneweiters abzuweisen. Schreber selbst äußert sich ungezählte Male in solcher Art, als ob er ein Anhänger unseres Vorurteils wäre. Er nennt „Nervosität“ und erotische Verfehlung stets in einem Atem, als ob die beiden nicht voneinander zu trennen wären.[²⁴](#freud-08-13-0192)
 
 <!-- id: freud-08-13-0192 -->
 
@@ -928,9 +954,11 @@ Nach den bisher gegebenen Proben des Schreberschen Wahnes ist die Befürchtung, 
 <!-- gw-status: collated -->
 <!-- gw-order: 80 -->
 <!-- gw-note-anchor: freud-08-13-0055 -->
+<!-- gw-note-number: 24 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0055) (S. 52): „Wenn auf irgend einem Weltkörper sittliche Fäulnis („wollüstige Ausschweifungen“) oder vielleicht auch Nervosität die ganze Menschheit derart ergriffen hatten‘ — dann meint Schreber, in Anlehnung an die biblischen Berichte von Sodom und Gomorrha, von der Sündflut usw., könnte es zu einer Weltkatastrophe gekommen sein. — (S. 91.) „. . . habe Furcht und Schrecken unter den Menschen verbreitet, die Grundlagen der Religion zerstört und das Umsichgreifen einer allgemeinen Nervosität und Unsittlichkeit verursacht, in deren Folge dann verheerende Seuchen über die Menschheit hereingebrochen seien.“ — (S. 163): „Als „Höllenfürst‘ galt daher wahrscheinlich den Seelen die unheimliche Macht, die aus einem sittlichen Verfall der Menschheit oder aus allgemeiner Nervenüberreizung infolge von Überkultur als eine gottfeindliche sich entwickeln konnte.“
+> [24)](#freud-08-13-0055) (S. 52): „Wenn auf irgend einem Weltkörper sittliche Fäulnis („wollüstige Ausschweifungen“) oder vielleicht auch Nervosität die ganze Menschheit derart ergriffen hatten‘ — dann meint Schreber, in Anlehnung an die biblischen Berichte von Sodom und Gomorrha, von der Sündflut usw., könnte es zu einer Weltkatastrophe gekommen sein. — (S. 91.) „. . . habe Furcht und Schrecken unter den Menschen verbreitet, die Grundlagen der Religion zerstört und das Umsichgreifen einer allgemeinen Nervosität und Unsittlichkeit verursacht, in deren Folge dann verheerende Seuchen über die Menschheit hereingebrochen seien.“ — (S. 163): „Als „Höllenfürst‘ galt daher wahrscheinlich den Seelen die unheimliche Macht, die aus einem sittlichen Verfall der Menschheit oder aus allgemeiner Nervenüberreizung infolge von Überkultur als eine gottfeindliche sich entwickeln konnte.“
 
 <!-- id: freud-08-13-0056 -->
 
@@ -941,18 +969,7 @@ Nach den bisher gegebenen Proben des Schreberschen Wahnes ist die Befürchtung, 
 <!-- gw-order: 81 -->
 <!-- gw-type: body -->
 
-Vor seiner Erkrankung war der Senatspräsident Schreber ein sittenstrenger Mann gewesen. (S. 281): „Es wird wenige Menschen geben“ — behauptet er, und ich sehe keine Berechtigung, ihm zu mißtrauen —, „die in so strengen sittlichen Grundsätzen aufgewachsen sind wie ich und die sich ihr ganzes Leben hindurch, namentlich auch in geschlechtlicher Beziehung, eine diesen Grundsätzen entsprechende Zurückhaltung in dem Maße auferlegt haben, wie ich es von mir behaupten darf.“ Nach dem schweren Seelenkampfe, der sich nach außen durch die Erscheinungen der Krankheit kundgab, hatte sich das Verhältnis zur Erotik verändert. Er war zur Einsicht gekommen, daß die Pflege der Wollust eine Pflicht für ihn sei, deren Erfüllung allein den schweren in ihm, wie er meinte, um ihn, ausgebrochenen Konflikt beenden könne. Die Wollust war, wie ihm die Stimmen versicherten, „gottesfürchtig“ geworden (S. 285), und er bedauert nur, daß er nicht imstande sei, sich den ganzen Tag über der Pflege der Wöllust zu widmen[¹](#freud-08-13-0193) (S. 285).
-
-<!-- id: freud-08-13-0057 -->
-
-<a id="freud-08-13-0057"></a>
-
-<!-- gw-pages: 265 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 82 -->
-<!-- gw-type: body -->
-
-Das also war das Fazit der Krankheitsveränderung bei Schreber nach den beiden Hauptrichtungen seines Wahnes. Er war vorher ein zur sexuellen Askese Geneigter und ein Zweifler an Gott gewesen, er war nach Ablauf der Krankheit ein Gottesgläubiger und der Wollust Beflissener. Aber wie sein wiedergewonnener Gottesglaube von absonderlicher Art war, so zeigte auch das Stück Sexualgenießen, das er sich erobert hatte, einen ganz ungewöhnlichen Charakter. Es war nicht mehr männliche Sexualfreiheit, sondern weibliches Sexualgefühl, er stellte sich feminin gegen Gott ein, fühlte sich als Gottes Weib.[²](#freud-08-13-0194)
+Vor seiner Erkrankung war der Senatspräsident Schreber ein sittenstrenger Mann gewesen. (S. 281): „Es wird wenige Menschen geben“ — behauptet er, und ich sehe keine Berechtigung, ihm zu mißtrauen —, „die in so strengen sittlichen Grundsätzen aufgewachsen sind wie ich und die sich ihr ganzes Leben hindurch, namentlich auch in geschlechtlicher Beziehung, eine diesen Grundsätzen entsprechende Zurückhaltung in dem Maße auferlegt haben, wie ich es von mir behaupten darf.“ Nach dem schweren Seelenkampfe, der sich nach außen durch die Erscheinungen der Krankheit kundgab, hatte sich das Verhältnis zur Erotik verändert. Er war zur Einsicht gekommen, daß die Pflege der Wollust eine Pflicht für ihn sei, deren Erfüllung allein den schweren in ihm, wie er meinte, um ihn, ausgebrochenen Konflikt beenden könne. Die Wollust war, wie ihm die Stimmen versicherten, „gottesfürchtig“ geworden (S. 285), und er bedauert nur, daß er nicht imstande sei, sich den ganzen Tag über der Pflege der Wöllust zu widmen[²⁵](#freud-08-13-0193) (S. 285).
 
 <!-- id: freud-08-13-0193 -->
 
@@ -960,11 +977,24 @@ Das also war das Fazit der Krankheitsveränderung bei Schreber nach den beiden H
 
 <!-- gw-pages: 265 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 83 -->
+<!-- gw-order: 82 -->
 <!-- gw-note-anchor: freud-08-13-0056 -->
+<!-- gw-note-number: 25 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0056) Im Zusammenhange des Wahnes heißt es (S. 179): „Die Anziehung verlor jedoch ihre Schrecken für die betreffenden Nerven, wenn und so weit sie beim Eingehen in meinem Körper das Gefühl der Seelenwollust antrafen, an dem sie ihrerseits teilnahmen. Sie fanden dann für die verloren gegangene himmlische Seligkeit, die wohl ebenfalls in einem wollustartigen Genießen bestand, einen ganz oder mindestens annähernd gleichwertigen Ersatz in meinem Körper wieder.“
+> [25)](#freud-08-13-0056) Im Zusammenhange des Wahnes heißt es (S. 179): „Die Anziehung verlor jedoch ihre Schrecken für die betreffenden Nerven, wenn und so weit sie beim Eingehen in meinem Körper das Gefühl der Seelenwollust antrafen, an dem sie ihrerseits teilnahmen. Sie fanden dann für die verloren gegangene himmlische Seligkeit, die wohl ebenfalls in einem wollustartigen Genießen bestand, einen ganz oder mindestens annähernd gleichwertigen Ersatz in meinem Körper wieder.“
+
+<!-- id: freud-08-13-0057 -->
+
+<a id="freud-08-13-0057"></a>
+
+<!-- gw-pages: 265 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 83 -->
+<!-- gw-type: body -->
+
+Das also war das Fazit der Krankheitsveränderung bei Schreber nach den beiden Hauptrichtungen seines Wahnes. Er war vorher ein zur sexuellen Askese Geneigter und ein Zweifler an Gott gewesen, er war nach Ablauf der Krankheit ein Gottesgläubiger und der Wollust Beflissener. Aber wie sein wiedergewonnener Gottesglaube von absonderlicher Art war, so zeigte auch das Stück Sexualgenießen, das er sich erobert hatte, einen ganz ungewöhnlichen Charakter. Es war nicht mehr männliche Sexualfreiheit, sondern weibliches Sexualgefühl, er stellte sich feminin gegen Gott ein, fühlte sich als Gottes Weib.[²⁶](#freud-08-13-0194)
 
 <!-- id: freud-08-13-0194 -->
 
@@ -974,9 +1004,11 @@ Das also war das Fazit der Krankheitsveränderung bei Schreber nach den beiden H
 <!-- gw-status: collated -->
 <!-- gw-order: 84 -->
 <!-- gw-note-anchor: freud-08-13-0057 -->
+<!-- gw-note-number: 26 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0057) Anmerkung zu S. 4 der. Vorrede: „Etwas der. Empfängnis Jesu Christi von seiten einer unbefleckten Jungfrau — d. h. von einer solchen, die niemals Umgang mit einem Manne gepflogen hat — Ähnliches ist in meinem eigenen Leibe vorgegangen. Ich habe (und zwar zu der Zeit, als ich noch in der Flechsigschen Anstalt war) zu zwei verschiedenen Malen bereits einen, wenn auch etwas mangelhaft entwickelten weiblichen Geschlechtsteil gehabt und in meinem Leibe hüpfende Bewegungen, wie sie den ersten Lebensregungen des menschlichen Embryo entsprechen, empfunden: Durch göttliches Wunder waren dem männlichen Samen entsprechende Gottesnerven in meinen Leib geworfen worden; es hatte also eine Befruchtung stattgefunden.“
+> [26)](#freud-08-13-0057) Anmerkung zu S. 4 der. Vorrede: „Etwas der. Empfängnis Jesu Christi von seiten einer unbefleckten Jungfrau — d. h. von einer solchen, die niemals Umgang mit einem Manne gepflogen hat — Ähnliches ist in meinem eigenen Leibe vorgegangen. Ich habe (und zwar zu der Zeit, als ich noch in der Flechsigschen Anstalt war) zu zwei verschiedenen Malen bereits einen, wenn auch etwas mangelhaft entwickelten weiblichen Geschlechtsteil gehabt und in meinem Leibe hüpfende Bewegungen, wie sie den ersten Lebensregungen des menschlichen Embryo entsprechen, empfunden: Durch göttliches Wunder waren dem männlichen Samen entsprechende Gottesnerven in meinen Leib geworfen worden; es hatte also eine Befruchtung stattgefunden.“
 
 <!-- id: freud-08-13-0058 -->
 
@@ -1097,7 +1129,7 @@ Von zwei Seiten her könnte man den Versuch machen, zum Verständnis dieser para
 <!-- gw-order: 95 -->
 <!-- gw-type: body -->
 
-Der erste Weg erschiene verlockend, seitdem C. G. Jung uns das glänzende Beispiel der Deutung eines ungleich schwereren Falles von Dementia praecox, mit vom Normalen ungleich weiter abliegenden Symptomäußerungen gegeben hat.[¹](#freud-08-13-0197) Auch die hohe Intelligenz und Mitteilsamkeit des Kranken scheint uns die Lösung der Aufgabe auf diesem Wege zu erleichtern. Gar nicht so selten drückt er uns den Schlüssel selbst in die Hand, indem er zu einem wahnhaften Satz eine Erläuterung, ein Zitat oder Beispiel, wie beiläufig, hinzufügt oder eine ihm selbst auftauchende Ähnlichkeit ausdrücklich bestreitet. Man braucht dann nur im letzten Falle die negative Einkleidung wegzulassen, wie man es in der psychoanalytischen Technik zu tun gewohnt ist, das Beispiel für das Eigentliche, das Zitat oder die Bestätigung für die Quelle zu nehmen, und befindet sich im Besitze der gesuchten Übersetzung aus der paranoischen Ausdrucksweise ins Normale. Ein Beleg für diese Technik verdient vielleicht eine ausführlichere Darstellung. Schreber beklagt sich über die Belästigung durch die sogenannten „gewunderten Vögel“ oder, „sprechenden Vögel“, denen er eine Reihe recht auffälliger Eigenschaften zuschreibt (S. 208— 214). Sie sind nach seiner Überzeugung aus Resten ehemaliger „Vorhöfe des Himmels“, also selig gewesener Menschenseelen, gebildet und mit Leichengift beladen auf ihn gehetzt worden. Sie sind in den Stand versetzt, „sinnlos auswendig gelernte Redensarten“ herzusagen, die ihnen „eingebläut“ worden sind. Jedesmal, wenn sie das ihnen aufgepackte Leichengift bei ihm abgelagert, d. h. „die ihnen gewissermaßen eingebläuten Phrasen abgeleiert haben“, gehen sie mit den Worten „verfluchter Kerl“ oder „Ei verflucht“ einigermaßen in seiner Seele auf, den einzigen Worten, deren sie im Ausdruck einer echten Empfindung überhaupt noch fähig sind. Den Sinn der von ihnen gesprochenen Worte verstehen sie nicht, haben aber eine natürliche Empfänglichkeit für den Gleichklang der Laute, der kein vollständiger zu sein braucht. Es verschlägt daher für sie wenig, ob man sagt:
+Der erste Weg erschiene verlockend, seitdem C. G. Jung uns das glänzende Beispiel der Deutung eines ungleich schwereren Falles von Dementia praecox, mit vom Normalen ungleich weiter abliegenden Symptomäußerungen gegeben hat.[²⁷](#freud-08-13-0197) Auch die hohe Intelligenz und Mitteilsamkeit des Kranken scheint uns die Lösung der Aufgabe auf diesem Wege zu erleichtern. Gar nicht so selten drückt er uns den Schlüssel selbst in die Hand, indem er zu einem wahnhaften Satz eine Erläuterung, ein Zitat oder Beispiel, wie beiläufig, hinzufügt oder eine ihm selbst auftauchende Ähnlichkeit ausdrücklich bestreitet. Man braucht dann nur im letzten Falle die negative Einkleidung wegzulassen, wie man es in der psychoanalytischen Technik zu tun gewohnt ist, das Beispiel für das Eigentliche, das Zitat oder die Bestätigung für die Quelle zu nehmen, und befindet sich im Besitze der gesuchten Übersetzung aus der paranoischen Ausdrucksweise ins Normale. Ein Beleg für diese Technik verdient vielleicht eine ausführlichere Darstellung. Schreber beklagt sich über die Belästigung durch die sogenannten „gewunderten Vögel“ oder, „sprechenden Vögel“, denen er eine Reihe recht auffälliger Eigenschaften zuschreibt (S. 208— 214). Sie sind nach seiner Überzeugung aus Resten ehemaliger „Vorhöfe des Himmels“, also selig gewesener Menschenseelen, gebildet und mit Leichengift beladen auf ihn gehetzt worden. Sie sind in den Stand versetzt, „sinnlos auswendig gelernte Redensarten“ herzusagen, die ihnen „eingebläut“ worden sind. Jedesmal, wenn sie das ihnen aufgepackte Leichengift bei ihm abgelagert, d. h. „die ihnen gewissermaßen eingebläuten Phrasen abgeleiert haben“, gehen sie mit den Worten „verfluchter Kerl“ oder „Ei verflucht“ einigermaßen in seiner Seele auf, den einzigen Worten, deren sie im Ausdruck einer echten Empfindung überhaupt noch fähig sind. Den Sinn der von ihnen gesprochenen Worte verstehen sie nicht, haben aber eine natürliche Empfänglichkeit für den Gleichklang der Laute, der kein vollständiger zu sein braucht. Es verschlägt daher für sie wenig, ob man sagt:
 
 <!-- id: freud-08-13-0197 -->
 
@@ -1107,9 +1139,11 @@ Der erste Weg erschiene verlockend, seitdem C. G. Jung uns das glänzende Beispi
 <!-- gw-status: collated -->
 <!-- gw-order: 96 -->
 <!-- gw-note-anchor: freud-08-13-0067 -->
+<!-- gw-note-number: 27 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0067) C. G. Jung, Über die Psychologie der Dementia praecox. 1907.
+> [27)](#freud-08-13-0067) C. G. Jung, Über die Psychologie der Dementia praecox. 1907.
 
 <!-- id: freud-08-13-0198 -->
 
@@ -1175,7 +1209,7 @@ Während man diese Schilderung liest, kann man sich des Einfalles nicht erwehren
 <!-- gw-order: 102 -->
 <!-- gw-type: body -->
 
-Ich verkenne nicht, daß es jedesmal eines guten Stückes Takt und Zurückhaltung bedarf, wenn man die typischen Fälle der Deutung in der psychoanalytischen Arbeit verläßt, und daß der Hörer oder Leser nur so weit mitgeht, als die von ihm gewonnene Vertrautheit mit der analytischen Technik ihm gestattet. Man hat also allen Grund vorzusorgen, daß nicht dem gesteigerten Aufwand von Scharfsinn ein gemindertes Maß von Sicherheit und Glaubwürdigkeit parallel gehe. Es liegt dann in der Natur der Sache, daß der eine Arbeiter die Vorsicht, der andere die Kühnheit übertreiben wird. Die richtigen Grenzen der Berechtigung zur Deutung wird man erst nach vielerlei Versuchen und besserer Bekanntschaft mit dem Gegenstand abstecken können. Bei der Bearbeitung des Falles Schreber wird mir die Zurückhaltung durch den Umstand vorgeschrieben, daß die Widerstände gegen die Publikation der Denkwürdigkeiten doch den Erfolg gehabt haben, einen beträchtlichen Anteil des Materials und wahrscheinlich den für das Verständnis bedeutsamsten unserer Kenntnis zu entziehen.[¹](#freud-08-13-0201) So z. B. schließt das Kapitel III des Buches, das mit der vielversprechenden Ankündigung begonnen hat: „Ich behandle nun zunächst einige Vorkommnisse an anderen Mitgliedern meiner Familie, die denkbarerweise in Beziehung zu dem vorausgesetzten Seelenmorde stehen könnten, und die jedenfalls alle ein mehr oder weniger rätselhaftes, nach sonstigen menschlichen Erfahrungen schwer zu erklärendes Gepräge an sich tragen“ (S. 33) unmittelbar darauf mit dem Satze: „Der weitere Inhalt des Kapitels kommt als zur Veröffentlichung ungeeignet für den Druck in Wegfall.“ Ich werde also zufrieden sein müssen, wenn es mir gelingt, gerade den Kern der Wahnbildung mit einiger Sicherheit auf seine Herkunft aus bekannten menschlichen Motiven zurückzuführen.
+Ich verkenne nicht, daß es jedesmal eines guten Stückes Takt und Zurückhaltung bedarf, wenn man die typischen Fälle der Deutung in der psychoanalytischen Arbeit verläßt, und daß der Hörer oder Leser nur so weit mitgeht, als die von ihm gewonnene Vertrautheit mit der analytischen Technik ihm gestattet. Man hat also allen Grund vorzusorgen, daß nicht dem gesteigerten Aufwand von Scharfsinn ein gemindertes Maß von Sicherheit und Glaubwürdigkeit parallel gehe. Es liegt dann in der Natur der Sache, daß der eine Arbeiter die Vorsicht, der andere die Kühnheit übertreiben wird. Die richtigen Grenzen der Berechtigung zur Deutung wird man erst nach vielerlei Versuchen und besserer Bekanntschaft mit dem Gegenstand abstecken können. Bei der Bearbeitung des Falles Schreber wird mir die Zurückhaltung durch den Umstand vorgeschrieben, daß die Widerstände gegen die Publikation der Denkwürdigkeiten doch den Erfolg gehabt haben, einen beträchtlichen Anteil des Materials und wahrscheinlich den für das Verständnis bedeutsamsten unserer Kenntnis zu entziehen.[²⁸](#freud-08-13-0201) So z. B. schließt das Kapitel III des Buches, das mit der vielversprechenden Ankündigung begonnen hat: „Ich behandle nun zunächst einige Vorkommnisse an anderen Mitgliedern meiner Familie, die denkbarerweise in Beziehung zu dem vorausgesetzten Seelenmorde stehen könnten, und die jedenfalls alle ein mehr oder weniger rätselhaftes, nach sonstigen menschlichen Erfahrungen schwer zu erklärendes Gepräge an sich tragen“ (S. 33) unmittelbar darauf mit dem Satze: „Der weitere Inhalt des Kapitels kommt als zur Veröffentlichung ungeeignet für den Druck in Wegfall.“ Ich werde also zufrieden sein müssen, wenn es mir gelingt, gerade den Kern der Wahnbildung mit einiger Sicherheit auf seine Herkunft aus bekannten menschlichen Motiven zurückzuführen.
 
 <!-- id: freud-08-13-0201 -->
 
@@ -1185,9 +1219,11 @@ Ich verkenne nicht, daß es jedesmal eines guten Stückes Takt und Zurückhaltun
 <!-- gw-status: collated -->
 <!-- gw-order: 103 -->
 <!-- gw-note-anchor: freud-08-13-0070 -->
+<!-- gw-note-number: 28 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0070) Gutachten des Dr. Weber (S. 402): „Überblickt man den Inhalt seiner Schrift, berücksichtigt man die Fülle der Indiskretionen, die in Bezug auf ihn und andere in ihr enthalten sind, die ungenierte Ausmalung der bedenklichsten und ästhetisch geradezu unmöglichen Situationen und Vorgänge, die Verwendung der anstößigsten Kraftausdrücke usw., so würde man es ganz unverständlich finden, daß ein Mann, der sich sonst durch Takt und Feingefühl ausgezeichnet hat, eine ihn vor der Öffentlichkeit so schwer kompromittierende Handlung beabsichtigen könne, wenn eben nicht...“ usw. — Von einer Krankengeschichte, die die gestörte Menschlichkeit und deren Ringen nach Wiederherstellung schildern soll, wird man eben nicht fordern dürfen, daß sie „diskret“ und „ästhetisch“ ansprechend sei.
+> [28)](#freud-08-13-0070) Gutachten des Dr. Weber (S. 402): „Überblickt man den Inhalt seiner Schrift, berücksichtigt man die Fülle der Indiskretionen, die in Bezug auf ihn und andere in ihr enthalten sind, die ungenierte Ausmalung der bedenklichsten und ästhetisch geradezu unmöglichen Situationen und Vorgänge, die Verwendung der anstößigsten Kraftausdrücke usw., so würde man es ganz unverständlich finden, daß ein Mann, der sich sonst durch Takt und Feingefühl ausgezeichnet hat, eine ihn vor der Öffentlichkeit so schwer kompromittierende Handlung beabsichtigen könne, wenn eben nicht...“ usw. — Von einer Krankengeschichte, die die gestörte Menschlichkeit und deren Ringen nach Wiederherstellung schildern soll, wird man eben nicht fordern dürfen, daß sie „diskret“ und „ästhetisch“ ansprechend sei.
 
 <!-- id: freud-08-13-0071 -->
 
@@ -1209,18 +1245,7 @@ Ich werde in dieser Absicht ein Stückchen der Krankengeschichte nachtragen, wel
 <!-- gw-order: 105 -->
 <!-- gw-type: body -->
 
-Wir wissen bereits, daß der Fall Schrebers zu Anfang das Gepräge des Verfolgungswahnes an sich trug, welches erst von dem Wendepunkte der Krankheit an (der „Versöhnung“) verwischt wurde. Die Verfolgungen werden dann immer erträglicher, der weltordnungsmäßige Zweck der angedrohten Entmannung drängt das Schmachvolle derselben zurück. Der Urheber aller Verfolgungen aber ist Flechsig und er bleibt ihr Anstifter über den ganzen Verlauf der Krankheit.[¹](#freud-08-13-0202)
-
-<!-- id: freud-08-13-0073 -->
-
-<a id="freud-08-13-0073"></a>
-
-<!-- gw-pages: 272,273 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 106 -->
-<!-- gw-type: body -->
-
-Was nun eigentlich die Untat Flechsigs und welches seine Motive dabei waren, das wird von dem Kranken mit jener charakteristischen Unbestimmtheit und Unfaßbarkeit erzählt, welche als Kennzeichen einer besonders intensiven Wahnbildungsarbeit angesehen werden dürfen, wenn es gestattet ist, die Paranoia nach dem Vorbilde des um so viel besser bekannten Traumes zu beurteilen. Flechsig hat an dem Kranken einen „Seelenmord“ begangen oder versucht, ein Akt, der etwa den Bemühungen des Teufels und der Dämonen, sich einer Seele zu bemächtigen, gleichzustellen ist und der vielleicht in Vorgängen zwischen längst verstorbenen Mitgliedern der Familien Flechsig und Schreber vorgebildet war.[¹](#freud-08-13-0203) Gerne möchte man über den Sinn dieses Seelenmordes mehr erfahren, aber hier versagen wiederum in tendenziöser Weise die Quellen (S. 28): „Worin das eigentliche Wesen des Seelenmordes und sozusagen die Technik desselben besteht, vermag ich außer dem im obigen Angedeuteten nicht zu sagen. Hinzuzufügen wäre nur noch etwa (folgt eine Stelle, die sich zur Veröffentlichung nicht eignet).“ Infolge dieser Auslassung bleibt es für uns undurchsichtig, was unter dem „Seelenmord" gemeint ist. Den einzigen Hinweis, welcher der Zensur entgangen ist, werden wir an anderer Stelle erwähnen.
+Wir wissen bereits, daß der Fall Schrebers zu Anfang das Gepräge des Verfolgungswahnes an sich trug, welches erst von dem Wendepunkte der Krankheit an (der „Versöhnung“) verwischt wurde. Die Verfolgungen werden dann immer erträglicher, der weltordnungsmäßige Zweck der angedrohten Entmannung drängt das Schmachvolle derselben zurück. Der Urheber aller Verfolgungen aber ist Flechsig und er bleibt ihr Anstifter über den ganzen Verlauf der Krankheit.[²⁹](#freud-08-13-0202)
 
 <!-- id: freud-08-13-0202 -->
 
@@ -1228,22 +1253,24 @@ Was nun eigentlich die Untat Flechsigs und welches seine Motive dabei waren, das
 
 <!-- gw-pages: 272 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 107 -->
+<!-- gw-order: 106 -->
 <!-- gw-note-anchor: freud-08-13-0072 -->
+<!-- gw-note-number: 29 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0072) Vorrede S. VIII: „Noch jetzt wird mir an jedem Tage Ihr Name von den mit mir redenden Stimmen in stets wiederkehrenden Zusammenhängen insbesondere als Urheber jener Schädigungen zu Hunderten von Malen zugerufen, obwohl die persönlichen Beziehungen, die eine Zeitlang zwischen uns bestanden haben, für mich längst in den Hintergrund getreten sind und ich selbst daher schwerlich irgendwelchen Anlaß hätte, mich Ihrer immer von neuem, insbesondere mit irgendwelcher grollenden Empfindung zu erinnern.“
+> [29)](#freud-08-13-0072) Vorrede S. VIII: „Noch jetzt wird mir an jedem Tage Ihr Name von den mit mir redenden Stimmen in stets wiederkehrenden Zusammenhängen insbesondere als Urheber jener Schädigungen zu Hunderten von Malen zugerufen, obwohl die persönlichen Beziehungen, die eine Zeitlang zwischen uns bestanden haben, für mich längst in den Hintergrund getreten sind und ich selbst daher schwerlich irgendwelchen Anlaß hätte, mich Ihrer immer von neuem, insbesondere mit irgendwelcher grollenden Empfindung zu erinnern.“
 
-<!-- id: freud-08-13-0074 -->
+<!-- id: freud-08-13-0073 -->
 
-<a id="freud-08-13-0074"></a>
+<a id="freud-08-13-0073"></a>
 
-<!-- gw-pages: 273,274 -->
+<!-- gw-pages: 272,273 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 108 -->
+<!-- gw-order: 107 -->
 <!-- gw-type: body -->
 
-Wie dem immer sei, es erfolgte bald eine weitere Entwicklung des Wahnes, welche das Verhältnis des Kranken zu Gott betraf, ohne das zu Flechsig zu ändern. Hatte er bisher seinen eigentlichen Feind nur in Flechsig (oder vielmehr in dessen Seele) erblickt und Gottes Allmacht als seine Bundesgenossin betrachtet, so konnte er dann den Gedanken nicht abweisen, daß Gott selbst der Mitwisser, wenn nicht gar Anstifter des gegen ihn gerichteten Planes sei (S. 59). Flechsig aber blieb der erste Verführer, dessen Einfluß Gott unterlegen war (S. 60). Er hatte es verstanden, sich mit seiner ganzen Seele oder einem Teile derselben zum Himmel aufzuschwingen und sich damit selbst — ohne Tod und vorgängige Reinigung — zum „Strahlenführer“ zu machen (S. 56).[¹](#freud-08-13-0204) Diese Rolle behielt die Flechsigsche Seele bei, auch nachdem der Kranke die Leipziger Klinik mit der Piersonschen Anstalt vertauscht hatte. Der Einfluß der neuen Umgebung zeigte sich dann darin, daß zu ihr die Seele des Oberwärters, in dem der Kranke einen ehemaligen Hausgenossen erkannte, als v. W.sche Seele hinzutrat.[²](#freud-08-13-0205) Die Flechsigsche Seele führte dann die „Seelenteilung“ ein, die große Dimensionen annahm. Zu einer gewissen Zeit gab es 40 bis 60 solcher Abspaltungen der Flechsigschen Seele; zwei größere Seelenteile wurden der „obere Flechsig“ und der „mittlere Flechsig“ genannt (S. 111). Ebenso verhielt sich die v. W. sche Seele (die des Oberwärters). Dabei wirkte es zuweilen sehr drollig, wie die beiden Seelen sich trotz ihrer Bundesgenossenschaft befehdeten, der Adelsstolz der einen und der Professorendünkel der anderen sich gegenseitig abstießen (S. 113). In den ersten Wochen seines endgültigen Aufenthaltes auf dem Sonnenstein (Sommer 1894) trat die Seele des neuen Arztes Dr. Weber in Aktion, und bald darauf kam jener Umschwung in der Entwicklung des Wahnes, den wir als die „Versöhnung“ kennen gelernt haben.
+Was nun eigentlich die Untat Flechsigs und welches seine Motive dabei waren, das wird von dem Kranken mit jener charakteristischen Unbestimmtheit und Unfaßbarkeit erzählt, welche als Kennzeichen einer besonders intensiven Wahnbildungsarbeit angesehen werden dürfen, wenn es gestattet ist, die Paranoia nach dem Vorbilde des um so viel besser bekannten Traumes zu beurteilen. Flechsig hat an dem Kranken einen „Seelenmord“ begangen oder versucht, ein Akt, der etwa den Bemühungen des Teufels und der Dämonen, sich einer Seele zu bemächtigen, gleichzustellen ist und der vielleicht in Vorgängen zwischen längst verstorbenen Mitgliedern der Familien Flechsig und Schreber vorgebildet war.[³⁰](#freud-08-13-0203) Gerne möchte man über den Sinn dieses Seelenmordes mehr erfahren, aber hier versagen wiederum in tendenziöser Weise die Quellen (S. 28): „Worin das eigentliche Wesen des Seelenmordes und sozusagen die Technik desselben besteht, vermag ich außer dem im obigen Angedeuteten nicht zu sagen. Hinzuzufügen wäre nur noch etwa (folgt eine Stelle, die sich zur Veröffentlichung nicht eignet).“ Infolge dieser Auslassung bleibt es für uns undurchsichtig, was unter dem „Seelenmord" gemeint ist. Den einzigen Hinweis, welcher der Zensur entgangen ist, werden wir an anderer Stelle erwähnen.
 
 <!-- id: freud-08-13-0203 -->
 
@@ -1251,22 +1278,24 @@ Wie dem immer sei, es erfolgte bald eine weitere Entwicklung des Wahnes, welche 
 
 <!-- gw-pages: 273 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 109 -->
+<!-- gw-order: 108 -->
 <!-- gw-note-anchor: freud-08-13-0073 -->
+<!-- gw-note-number: 30 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0073) S. 22 und ff.
+> [30)](#freud-08-13-0073) S. 22 und ff.
 
-<!-- id: freud-08-13-0075 -->
+<!-- id: freud-08-13-0074 -->
 
-<a id="freud-08-13-0075"></a>
+<a id="freud-08-13-0074"></a>
 
-<!-- gw-pages: 274,275 -->
+<!-- gw-pages: 273,274 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 110 -->
+<!-- gw-order: 109 -->
 <!-- gw-type: body -->
 
-Während des späteren Aufenthaltes auf dem Sonnenstein, als Gott den Kranken besser zu würdigen begann, kam eine Razzia unter den lästigerweise vervielfältigten Seelen zustande, infolge deren die Flechsigsche Seele nur in ein oder zwei Gestalten, die v. W. sche in einziger Gestalt übrig blieb. Die letztere verschwand bald völlig; die Flechsigschen Seelenteile, die langsam ihre Intelligenz wie ihre Macht einbüßten, wurden dann als der „hintere Flechsig“ und als die „Je-nun-Partei“ bezeichnet. Daß die Flechsigsche Seele ihre Bedeutung bis zum Ende beibehielt, wissen wir aus der Vorrede, dem „offenen Brief an Herrn Geh. Rat Prof. Dr. Flechsig“.
+Wie dem immer sei, es erfolgte bald eine weitere Entwicklung des Wahnes, welche das Verhältnis des Kranken zu Gott betraf, ohne das zu Flechsig zu ändern. Hatte er bisher seinen eigentlichen Feind nur in Flechsig (oder vielmehr in dessen Seele) erblickt und Gottes Allmacht als seine Bundesgenossin betrachtet, so konnte er dann den Gedanken nicht abweisen, daß Gott selbst der Mitwisser, wenn nicht gar Anstifter des gegen ihn gerichteten Planes sei (S. 59). Flechsig aber blieb der erste Verführer, dessen Einfluß Gott unterlegen war (S. 60). Er hatte es verstanden, sich mit seiner ganzen Seele oder einem Teile derselben zum Himmel aufzuschwingen und sich damit selbst — ohne Tod und vorgängige Reinigung — zum „Strahlenführer“ zu machen (S. 56).[³¹](#freud-08-13-0204) Diese Rolle behielt die Flechsigsche Seele bei, auch nachdem der Kranke die Leipziger Klinik mit der Piersonschen Anstalt vertauscht hatte. Der Einfluß der neuen Umgebung zeigte sich dann darin, daß zu ihr die Seele des Oberwärters, in dem der Kranke einen ehemaligen Hausgenossen erkannte, als v. W.sche Seele hinzutrat.[³²](#freud-08-13-0205) Die Flechsigsche Seele führte dann die „Seelenteilung“ ein, die große Dimensionen annahm. Zu einer gewissen Zeit gab es 40 bis 60 solcher Abspaltungen der Flechsigschen Seele; zwei größere Seelenteile wurden der „obere Flechsig“ und der „mittlere Flechsig“ genannt (S. 111). Ebenso verhielt sich die v. W. sche Seele (die des Oberwärters). Dabei wirkte es zuweilen sehr drollig, wie die beiden Seelen sich trotz ihrer Bundesgenossenschaft befehdeten, der Adelsstolz der einen und der Professorendünkel der anderen sich gegenseitig abstießen (S. 113). In den ersten Wochen seines endgültigen Aufenthaltes auf dem Sonnenstein (Sommer 1894) trat die Seele des neuen Arztes Dr. Weber in Aktion, und bald darauf kam jener Umschwung in der Entwicklung des Wahnes, den wir als die „Versöhnung“ kennen gelernt haben.
 
 <!-- id: freud-08-13-0204 -->
 
@@ -1274,11 +1303,13 @@ Während des späteren Aufenthaltes auf dem Sonnenstein, als Gott den Kranken be
 
 <!-- gw-pages: 274 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 111 -->
+<!-- gw-order: 110 -->
 <!-- gw-note-anchor: freud-08-13-0074 -->
+<!-- gw-note-number: 31 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0074) Nach einer anderen bedeutungsvollen, aber bald abgewiesenen Version hatte sich Prof. Flechsig entweder zu Weißenburg im Elsaß oder im Polizeigefängnis zu Leipzig erschossen. Patient sah seinen Leichenzug, der sich aber nicht in der Richtung bewegte, die man nach der Lage der Universitätsklinik zum Friedhof erwarten sollte. Andere Male erschien ihm Flechsig in Begleitung eines Schutzmannes oder in der Unterhaltung mit seiner Frau, deren Zeuge er im Wege des Nervenanhanges wurde, und wobei sich Prof. Flechsig seiner Frau gegenüber „Gott Flechsig‘ nannte, so daß diese geneigt war, ihn für verrückt zu halten (S. 82).
+> [31)](#freud-08-13-0074) Nach einer anderen bedeutungsvollen, aber bald abgewiesenen Version hatte sich Prof. Flechsig entweder zu Weißenburg im Elsaß oder im Polizeigefängnis zu Leipzig erschossen. Patient sah seinen Leichenzug, der sich aber nicht in der Richtung bewegte, die man nach der Lage der Universitätsklinik zum Friedhof erwarten sollte. Andere Male erschien ihm Flechsig in Begleitung eines Schutzmannes oder in der Unterhaltung mit seiner Frau, deren Zeuge er im Wege des Nervenanhanges wurde, und wobei sich Prof. Flechsig seiner Frau gegenüber „Gott Flechsig‘ nannte, so daß diese geneigt war, ihn für verrückt zu halten (S. 82).
 
 <!-- id: freud-08-13-0205 -->
 
@@ -1286,11 +1317,24 @@ Während des späteren Aufenthaltes auf dem Sonnenstein, als Gott den Kranken be
 
 <!-- gw-pages: 274 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 112 -->
+<!-- gw-order: 111 -->
 <!-- gw-note-anchor: freud-08-13-0074 -->
+<!-- gw-note-number: 32 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0074) Von diesem v. W. sagten ihm die Stimmen, er habe bei einer Enquête vorsätzlich oder fahrlässigerweise unwahre Dinge über ihn ausgesagt, namentlich ihn der Onanie beschuldigt; zur Strafe sei ihm jetzt die Bedienung des Patienten auferlegt worden (S. 108).
+> [32)](#freud-08-13-0074) Von diesem v. W. sagten ihm die Stimmen, er habe bei einer Enquête vorsätzlich oder fahrlässigerweise unwahre Dinge über ihn ausgesagt, namentlich ihn der Onanie beschuldigt; zur Strafe sei ihm jetzt die Bedienung des Patienten auferlegt worden (S. 108).
+
+<!-- id: freud-08-13-0075 -->
+
+<a id="freud-08-13-0075"></a>
+
+<!-- gw-pages: 274,275 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 112 -->
+<!-- gw-type: body -->
+
+Während des späteren Aufenthaltes auf dem Sonnenstein, als Gott den Kranken besser zu würdigen begann, kam eine Razzia unter den lästigerweise vervielfältigten Seelen zustande, infolge deren die Flechsigsche Seele nur in ein oder zwei Gestalten, die v. W. sche in einziger Gestalt übrig blieb. Die letztere verschwand bald völlig; die Flechsigschen Seelenteile, die langsam ihre Intelligenz wie ihre Macht einbüßten, wurden dann als der „hintere Flechsig“ und als die „Je-nun-Partei“ bezeichnet. Daß die Flechsigsche Seele ihre Bedeutung bis zum Ende beibehielt, wissen wir aus der Vorrede, dem „offenen Brief an Herrn Geh. Rat Prof. Dr. Flechsig“.
 
 <!-- id: freud-08-13-0076 -->
 
@@ -1301,18 +1345,7 @@ Während des späteren Aufenthaltes auf dem Sonnenstein, als Gott den Kranken be
 <!-- gw-order: 113 -->
 <!-- gw-type: body -->
 
-Dieses merkwürdige Schriftstück drückt die sichere Überzeugung aus, daß der ihn beeinflussende Arzt auch selbst die gleichen Visionen gehabt und dieselben Aufschlüsse über übersinnliche Dinge erhalten habe wie der Kranke, und stellt die Verwahrung voran, daß dem Autor der Denkwürdigkeiten die Absicht eines Angriffes auf die Ehre des Arztes ferneliege. Dasselbe wird in den Eingaben des Kranken (S. 343, 445) mit Ernst und Nachdruck wiederholt; man sieht, er bemüht sich, die „Seele Flechsig“ von dem Lebenden dieses Namens, den wahnhaften von dem leibhaften Flechsig zu trennen.[¹](#freud-08-13-0206)
-
-<!-- id: freud-08-13-0077 -->
-
-<a id="freud-08-13-0077"></a>
-
-<!-- gw-pages: 275,276 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 114 -->
-<!-- gw-type: body -->
-
-Aus dem Studium einer Reihe von Fällen des Verfolgungswahnes habe ich und haben andere den Eindruck empfangen, die Relation des Kranken zu seinem Verfolger sei durch eine einfache Formel aufzulösen.[²](#freud-08-13-0207) Die Person, welcher der Wahn so große Macht und Einfluß zuschreibt, in deren Hand alle Fäden des Komplotts zusammenlaufen, sei, wenn sie bestimmt genannt wird, die nämliche, der vor der Erkrankung eine ähnlich große Bedeutung für das Gefühlsleben der Patienten zukam, oder eine leicht kenntliche Ersatzperson derselben. Die Gefühlsbedeutung wird als äußerliche Macht projiziert, der Gefühlston ins Gegenteil verkehrt; der jetzt wegen seiner Verfolgung Gehaßte und Gefürchtete sei ein einstiger Geliebter und Verehrter. Die vom Wahne statuierte Verfolgung diene vor allem dazu, die Gefühlsverwandlung im Kranken zu rechtfertigen.
+Dieses merkwürdige Schriftstück drückt die sichere Überzeugung aus, daß der ihn beeinflussende Arzt auch selbst die gleichen Visionen gehabt und dieselben Aufschlüsse über übersinnliche Dinge erhalten habe wie der Kranke, und stellt die Verwahrung voran, daß dem Autor der Denkwürdigkeiten die Absicht eines Angriffes auf die Ehre des Arztes ferneliege. Dasselbe wird in den Eingaben des Kranken (S. 343, 445) mit Ernst und Nachdruck wiederholt; man sieht, er bemüht sich, die „Seele Flechsig“ von dem Lebenden dieses Namens, den wahnhaften von dem leibhaften Flechsig zu trennen.[³³](#freud-08-13-0206)
 
 <!-- id: freud-08-13-0206 -->
 
@@ -1320,11 +1353,24 @@ Aus dem Studium einer Reihe von Fällen des Verfolgungswahnes habe ich und haben
 
 <!-- gw-pages: 275 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 115 -->
+<!-- gw-order: 114 -->
 <!-- gw-note-anchor: freud-08-13-0076 -->
+<!-- gw-note-number: 33 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0076) „Ich habe demnach auch als möglich anzuerkennen, daß alles, was in den ersten Abschnitten meiner Denkwürdigkeiten über Vorgänge berichtet worden ist, die mit dem Namen Flechsig in Verbindung stehen, nur auf die von dem lebenden Menschen zu unterscheidende Seele Flechsig sich bezieht, deren besondere Existenz zwar gewiß, auf natürlichem Wege aber nicht zu erklären ist“ (S. 342).
+> [33)](#freud-08-13-0076) „Ich habe demnach auch als möglich anzuerkennen, daß alles, was in den ersten Abschnitten meiner Denkwürdigkeiten über Vorgänge berichtet worden ist, die mit dem Namen Flechsig in Verbindung stehen, nur auf die von dem lebenden Menschen zu unterscheidende Seele Flechsig sich bezieht, deren besondere Existenz zwar gewiß, auf natürlichem Wege aber nicht zu erklären ist“ (S. 342).
+
+<!-- id: freud-08-13-0077 -->
+
+<a id="freud-08-13-0077"></a>
+
+<!-- gw-pages: 275,276 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 115 -->
+<!-- gw-type: body -->
+
+Aus dem Studium einer Reihe von Fällen des Verfolgungswahnes habe ich und haben andere den Eindruck empfangen, die Relation des Kranken zu seinem Verfolger sei durch eine einfache Formel aufzulösen.[³⁴](#freud-08-13-0207) Die Person, welcher der Wahn so große Macht und Einfluß zuschreibt, in deren Hand alle Fäden des Komplotts zusammenlaufen, sei, wenn sie bestimmt genannt wird, die nämliche, der vor der Erkrankung eine ähnlich große Bedeutung für das Gefühlsleben der Patienten zukam, oder eine leicht kenntliche Ersatzperson derselben. Die Gefühlsbedeutung wird als äußerliche Macht projiziert, der Gefühlston ins Gegenteil verkehrt; der jetzt wegen seiner Verfolgung Gehaßte und Gefürchtete sei ein einstiger Geliebter und Verehrter. Die vom Wahne statuierte Verfolgung diene vor allem dazu, die Gefühlsverwandlung im Kranken zu rechtfertigen.
 
 <!-- id: freud-08-13-0207 -->
 
@@ -1334,9 +1380,11 @@ Aus dem Studium einer Reihe von Fällen des Verfolgungswahnes habe ich und haben
 <!-- gw-status: collated -->
 <!-- gw-order: 116 -->
 <!-- gw-note-anchor: freud-08-13-0077 -->
+<!-- gw-note-number: 34 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0077) Vgl. K. Abraham. Die psychosexuellen Differenzen der Hysterie und der Dementia praecox. Zentralblatt f. Nervenh. u. Psychiatrie, Juliheft 1908. — In dieser Arbeit räumt mir der gewissenhafte Autor einen aus unserem Briefverkehr stammenden Einfluß auf die Entwicklung seiner Ansichten ein.
+> [34)](#freud-08-13-0077) Vgl. K. Abraham. Die psychosexuellen Differenzen der Hysterie und der Dementia praecox. Zentralblatt f. Nervenh. u. Psychiatrie, Juliheft 1908. — In dieser Arbeit räumt mir der gewissenhafte Autor einen aus unserem Briefverkehr stammenden Einfluß auf die Entwicklung seiner Ansichten ein.
 
 <!-- id: freud-08-13-0078 -->
 
@@ -1358,7 +1406,7 @@ Wenden wir uns mit diesem Gesichtspunkte zu den Beziehungen, die zwischen dem Pa
 <!-- gw-order: 118 -->
 <!-- gw-type: body -->
 
-Da uns der Einblick in die Verursachung der ersten Erkrankung verwehrt ist, deren Verständnis für die Aufklärung der schweren zweiten Krankheit gewiß unentbehrlich wäre, müssen wir jetzt aufs Geratewohl in einen uns unbekannten Zusammenhang hineingreifen. Wir wissen, in der Inkubationszeit der Krankheit (zwischen seiner Ernennung und seinem Amtsantritt, Juni bis Oktober 1893) fielen wiederholt Träume des Inhalts vor, daß die frühere Nervenkrankheit wiedergekehrt sei. Ferner trat einmal in einem Zustande von Halbschlaf die Empfindung auf, es müsse doch schön sein, ein Weib zu sein, das dem Beischlaf unterliege. Bringen wir diese Träume und diese Phantasievorstellung, die bei Schreber in nächster Kontiguität mitgeteilt werden, auch in inhaltlichen Zusammenhang, so dürfen wir schließen, mit der Erinnerung an die Krankheit wurde auch die an den Arzt geweckt und die feminine Einstellung der Phantasie galt von Anfang an dem Arzte. Oder vielleicht hatte der Traum, die Krankheit sei wiedergekehrt, überhaupt den Sinn einer Sehnsucht: Ich möchte Flechsig wieder einmal sehen. Unsere Unwissenheit über den psychischen Gehalt der ersten Krankheit läßt uns da nicht weiter kommen. Vielleicht war von diesem Zustande eine zärtliche Anhänglichkeit an den Arzt übrig geblieben, die jetzt — aus unbekannten Gründen — eine Verstärkung zur Höhe einer erotischen Zuneigung gewann. Es stellte sich sofort eine entrüstete Abweisung der noch unpersönlich gehaltenen femininen Phantasie — ein richtiger „männlicher Protest“ nach dem Ausdrucke, aber nicht im Sinne Alf. Adlers[¹](#freud-08-13-0208) — ein; aber in der nun bald ausbrechenden schweren Psychose setzte sich die feminine Phantasie unaufhaltsam durch, und man braucht die paranoische Unbestimmtheit der Schreberschen Ausdrucksweise nur um weniges zu korrigieren, um zu erraten, daß der Kranke einen sexuellen Mißbrauch von seiten des Arztes selbst befürchtete. Ein Vorstoß homosexueller Libido war also die Veranlassung dieser Erkrankung, das Objekt derselben war wahrscheinlich von Anfang an der Arzt Flechsig, und das Sträuben gegen diese libidinöse Regung erzeugte den Konflikt, aus dem die Krankheitserscheinungen entsprangen.
+Da uns der Einblick in die Verursachung der ersten Erkrankung verwehrt ist, deren Verständnis für die Aufklärung der schweren zweiten Krankheit gewiß unentbehrlich wäre, müssen wir jetzt aufs Geratewohl in einen uns unbekannten Zusammenhang hineingreifen. Wir wissen, in der Inkubationszeit der Krankheit (zwischen seiner Ernennung und seinem Amtsantritt, Juni bis Oktober 1893) fielen wiederholt Träume des Inhalts vor, daß die frühere Nervenkrankheit wiedergekehrt sei. Ferner trat einmal in einem Zustande von Halbschlaf die Empfindung auf, es müsse doch schön sein, ein Weib zu sein, das dem Beischlaf unterliege. Bringen wir diese Träume und diese Phantasievorstellung, die bei Schreber in nächster Kontiguität mitgeteilt werden, auch in inhaltlichen Zusammenhang, so dürfen wir schließen, mit der Erinnerung an die Krankheit wurde auch die an den Arzt geweckt und die feminine Einstellung der Phantasie galt von Anfang an dem Arzte. Oder vielleicht hatte der Traum, die Krankheit sei wiedergekehrt, überhaupt den Sinn einer Sehnsucht: Ich möchte Flechsig wieder einmal sehen. Unsere Unwissenheit über den psychischen Gehalt der ersten Krankheit läßt uns da nicht weiter kommen. Vielleicht war von diesem Zustande eine zärtliche Anhänglichkeit an den Arzt übrig geblieben, die jetzt — aus unbekannten Gründen — eine Verstärkung zur Höhe einer erotischen Zuneigung gewann. Es stellte sich sofort eine entrüstete Abweisung der noch unpersönlich gehaltenen femininen Phantasie — ein richtiger „männlicher Protest“ nach dem Ausdrucke, aber nicht im Sinne Alf. Adlers[³⁵](#freud-08-13-0208) — ein; aber in der nun bald ausbrechenden schweren Psychose setzte sich die feminine Phantasie unaufhaltsam durch, und man braucht die paranoische Unbestimmtheit der Schreberschen Ausdrucksweise nur um weniges zu korrigieren, um zu erraten, daß der Kranke einen sexuellen Mißbrauch von seiten des Arztes selbst befürchtete. Ein Vorstoß homosexueller Libido war also die Veranlassung dieser Erkrankung, das Objekt derselben war wahrscheinlich von Anfang an der Arzt Flechsig, und das Sträuben gegen diese libidinöse Regung erzeugte den Konflikt, aus dem die Krankheitserscheinungen entsprangen.
 
 <!-- id: freud-08-13-0208 -->
 
@@ -1368,9 +1416,11 @@ Da uns der Einblick in die Verursachung der ersten Erkrankung verwehrt ist, dere
 <!-- gw-status: collated -->
 <!-- gw-order: 119 -->
 <!-- gw-note-anchor: freud-08-13-0079 -->
+<!-- gw-note-number: 35 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0079) Adler, Der psychische Hermaphroditismus im Leben und in der Neurose. Fortschritte der Medizin 1910, Nr. 10. — Nach Adler ist der männliche Protest an der Entstehung des Symptoms beteiligt, im hier besprochenen Falle protestiert die Person gegen das fertige Symptom.
+> [35)](#freud-08-13-0079) Adler, Der psychische Hermaphroditismus im Leben und in der Neurose. Fortschritte der Medizin 1910, Nr. 10. — Nach Adler ist der männliche Protest an der Entstehung des Symptoms beteiligt, im hier besprochenen Falle protestiert die Person gegen das fertige Symptom.
 
 <!-- id: freud-08-13-0080 -->
 
@@ -1403,7 +1453,7 @@ Ist es nicht eine unverantwortliche Leichtfertigkeit, Indiskretion und Verleumdu
 <!-- gw-order: 122 -->
 <!-- gw-type: body -->
 
-Aber es wird an keiner Stelle ausdrücklich gesagt, daß die gefürchtete Verwandlung in ein Weib zum Vorteile Flechsigs erfolgen solle? — Das ist richtig und es ist nicht schwer zu verstehen, daß in den für die Öffentlichkeit bestimmten Denkwürdigkeiten, die den Menschen „Flechsig“ nicht beleidigen wollten, eine so grelle Beschuldigung vermieden wird. Die durch solche Rücksicht hervorgerufene Milderung des Ausdrucks reicht aber nicht so weit, daß sie den eigentlichen Sinn der Anklage verdecken könnte. Man darf behaupten, es ist doch auch ausdrücklich gesagt, z. B. in folgender Stelle (S. 56): „Auf diese Weise wurde ein gegen mich gerichtetes Komplott fertig (etwa im März oder April 1894), welches dahin ging, nach einmal erkannter oder angenommener Unheilbarkeit meiner Nervenkrankheit mich einem Menschen in der Weise auszuliefern, daß meine Seele demselben überlassen, mein Körper aber, ..... in einen weiblichen Körper verwandelt, als solcher dem betreffenden Menschen zum geschlechtlichen Mißbrauch überlassen ..... werden sollte.“[¹](#freud-08-13-0209) Es ist überflüssig zu bemerken, daß keine andere Einzelperson je genannt wird, die man an die Stelle Flechsigs treten lassen könnte. Zu Ende des Aufenthaltes in der Leipziger Klinik taucht die Befürchtung auf, daß er zum Zwecke geschlechtlichen Mißbrauches „den Wärtern vorgeworfen werden sollte“ (S. 98). Die in der weiteren Entwicklung des Wahnes ohne Scheu bekannte feminine Einstellung gegen Gott löscht dann wohl den letzten Zweifel an der ursprünglich dem Arzte zugedachten Rolle aus. Der andere der gegen Flechsig erhobenen Vorwürfe hallt überlaut durch das Buch. Er habe Seelenmord an ihm versucht. Wir wissen bereits, daß der Tatbestand dieses Verbrechens dem Kranken selbst unklar ist, daß er aber mit diskreten Dingen in Beziehung steht, die man von der Veröffentlichung ausschließen muß (Kapitel III). Ein einziger Faden führt hier weiter. Der Seelenmord wird durch die Anlehnung an den Sageninhalt von Goethes „Faust“, Lord Byrons „Manfred“, Webers „Freischütz“ usw. erläutert (S. 22) und unter diesen Beispielen wird eines auch an anderer Stelle hervorgehoben. Bei der Besprechung der Spaltung Gottes in zwei Personen werden der „niedere“ und der „obere“ Gott von Schreber mit Ariman und Ormuzd identifiziert (S. 19) und etwas später steht die beiläufige Bemerkung: „Der Name Ariman kommt übrigens auch z. B. in Lord Byrons „Manfred“ in Zusammenhang mit einem Seelenmord vor“ (S. 20). In der so ausgezeichneten Dichtung findet sich kaum etwas, was man dem Seelenpakt im „Faust“ an die Seite stellen könnte, auch den Ausdruck „Seelenmord“ suchte ich dort vergeblich, wohl aber ist der Kern und das Geheimnis des Gedichtes ein — Geschwisterinzest. Hier reißt der kurze Faden wieder ab.[¹](#freud-08-13-0210)
+Aber es wird an keiner Stelle ausdrücklich gesagt, daß die gefürchtete Verwandlung in ein Weib zum Vorteile Flechsigs erfolgen solle? — Das ist richtig und es ist nicht schwer zu verstehen, daß in den für die Öffentlichkeit bestimmten Denkwürdigkeiten, die den Menschen „Flechsig“ nicht beleidigen wollten, eine so grelle Beschuldigung vermieden wird. Die durch solche Rücksicht hervorgerufene Milderung des Ausdrucks reicht aber nicht so weit, daß sie den eigentlichen Sinn der Anklage verdecken könnte. Man darf behaupten, es ist doch auch ausdrücklich gesagt, z. B. in folgender Stelle (S. 56): „Auf diese Weise wurde ein gegen mich gerichtetes Komplott fertig (etwa im März oder April 1894), welches dahin ging, nach einmal erkannter oder angenommener Unheilbarkeit meiner Nervenkrankheit mich einem Menschen in der Weise auszuliefern, daß meine Seele demselben überlassen, mein Körper aber, ..... in einen weiblichen Körper verwandelt, als solcher dem betreffenden Menschen zum geschlechtlichen Mißbrauch überlassen ..... werden sollte.“[³⁶](#freud-08-13-0209) Es ist überflüssig zu bemerken, daß keine andere Einzelperson je genannt wird, die man an die Stelle Flechsigs treten lassen könnte. Zu Ende des Aufenthaltes in der Leipziger Klinik taucht die Befürchtung auf, daß er zum Zwecke geschlechtlichen Mißbrauches „den Wärtern vorgeworfen werden sollte“ (S. 98). Die in der weiteren Entwicklung des Wahnes ohne Scheu bekannte feminine Einstellung gegen Gott löscht dann wohl den letzten Zweifel an der ursprünglich dem Arzte zugedachten Rolle aus. Der andere der gegen Flechsig erhobenen Vorwürfe hallt überlaut durch das Buch. Er habe Seelenmord an ihm versucht. Wir wissen bereits, daß der Tatbestand dieses Verbrechens dem Kranken selbst unklar ist, daß er aber mit diskreten Dingen in Beziehung steht, die man von der Veröffentlichung ausschließen muß (Kapitel III). Ein einziger Faden führt hier weiter. Der Seelenmord wird durch die Anlehnung an den Sageninhalt von Goethes „Faust“, Lord Byrons „Manfred“, Webers „Freischütz“ usw. erläutert (S. 22) und unter diesen Beispielen wird eines auch an anderer Stelle hervorgehoben. Bei der Besprechung der Spaltung Gottes in zwei Personen werden der „niedere“ und der „obere“ Gott von Schreber mit Ariman und Ormuzd identifiziert (S. 19) und etwas später steht die beiläufige Bemerkung: „Der Name Ariman kommt übrigens auch z. B. in Lord Byrons „Manfred“ in Zusammenhang mit einem Seelenmord vor“ (S. 20). In der so ausgezeichneten Dichtung findet sich kaum etwas, was man dem Seelenpakt im „Faust“ an die Seite stellen könnte, auch den Ausdruck „Seelenmord“ suchte ich dort vergeblich, wohl aber ist der Kern und das Geheimnis des Gedichtes ein — Geschwisterinzest. Hier reißt der kurze Faden wieder ab.[³⁷](#freud-08-13-0210)
 
 <!-- id: freud-08-13-0209 -->
 
@@ -1413,20 +1463,11 @@ Aber es wird an keiner Stelle ausdrücklich gesagt, daß die gefürchtete Verwan
 <!-- gw-status: collated -->
 <!-- gw-order: 123 -->
 <!-- gw-note-anchor: freud-08-13-0082 -->
+<!-- gw-note-number: 36 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0082) Diese Hervorhebungen habe ich angebracht.
-
-<!-- id: freud-08-13-0083 -->
-
-<a id="freud-08-13-0083"></a>
-
-<!-- gw-pages: 280,281 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 124 -->
-<!-- gw-type: body -->
-
-Indem wir uns vorbehalten, auf weitere Einwendungen im Verlaufe dieser Arbeit zurückzukommen, wollen wir uns nun für berechtigt erklären, an einem Ausbruch einer homosexuellen Regung als Grundlage der Erkrankung Schrebers festzuhalten. Zu dieser Annahme stimmt ein beachtenswertes, sonst nicht zu erklärendes Detail der Krankengeschichte. Ein weiterer und für den Verlauf entscheidender „Nervensturz“ trat bei dem Kranken ein, während seine Frau einen kurzen Urlaub zu ihrer eigenen Erholung nahm. Sie hatte bis dahin täglich mehrere Stunden bei ihm verbracht und die Mittagsmahlzeiten mit ihm eingenommen. Als sie nach viertägiger Abwesenheit zurückkam, traf sie ihn aufs traurigste verändert, so daß er selbst sie nicht mehr zu sehen wünschte. „Entscheidend für meinen geistigen Zusammenbruch war namentlich eine Nacht, in welcher ich eine ganz ungewöhnliche Anzahl von Pollutionen (wohl ein halbes Dutzend) in dieser einen Nacht hatte“ (S. 44). Wir verstehen es wohl, daß bloß von der Anwesenheit der Frau schützende Einflüsse gegen die Anziehung der ihn umgebenden Männer ausgingen, und wenn wir zugeben, daß ein Pollutionsvorgang bei einem Erwachsenen nicht ohne seelische Mitbeteiligung erfolgen kann, werden wir zu den Pollutionen jener Nacht unbewußt gebliebene homosexuelle Phantasien ergänzen.
+> [36)](#freud-08-13-0082) Diese Hervorhebungen habe ich angebracht.
 
 <!-- id: freud-08-13-0210 -->
 
@@ -1434,30 +1475,33 @@ Indem wir uns vorbehalten, auf weitere Einwendungen im Verlaufe dieser Arbeit zu
 
 <!-- gw-pages: 280 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 125 -->
+<!-- gw-order: 124 -->
 <!-- gw-note-anchor: freud-08-13-0082 -->
+<!-- gw-note-number: 37 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0082) Zur Erhärtung der obenstehenden Behauptung: Manfred sagt dem Dämon, der ihn aus dem Leben holen will (Schlußszene):
+> [37)](#freud-08-13-0082) Zur Erhärtung der obenstehenden Behauptung: Manfred sagt dem Dämon, der ihn aus dem Leben holen will (Schlußszene):
+>
+> <!-- id: freud-08-13-0213 -->
+> <!-- gw-pages: 280 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 125 -->
+> <!-- gw-note-anchor: freud-08-13-0082 -->
+> <!-- gw-note-head: freud-08-13-0210 -->
+> <!-- gw-type: note -->
+> <a id="freud-08-13-0213"></a>. . . my past power<br>was purchased by no compact with thy crew.<br>Es wird also dem Seelenpakte direkt widersprochen. Dieser Irrtum Schrebers ist wahrscheinlich nicht tendenzlos. — Es lag übrigens nahe, diesen Inhalt des Manfred mit der wiederholt behaupteten inzestuösen Beziehung des Dichters zu seiner Halbschwester in Zusammenhang zu bringen, und es bleibt auffällig, daß das andere Drama Byrons, der großartige Cain, in der Urfamilie spielt, in welcher der Inzest unter Geschwistern vorwurfsfrei bleiben muß. — Auch wollen wir das Thema des Seelenmordes nicht verlassen, ohne noch folgender Stelle zu gedenken (S. 23): „wobei in früherer Zeit Flechsig als Urheber des Seelenmords genannt wurde, während man jetzt schon seit längerer Zeit in beabsichtigter Umkehr des Verhältnisses mich selbst als denjenigen, der Seelenmord getrieben habe, ‚darstellen‘ will, .... .“
 
-<!-- gw-navigation -->
-[↪](#freud-08-13-0213)
+<!-- id: freud-08-13-0083 -->
 
-<!-- id: freud-08-13-0213 -->
+<a id="freud-08-13-0083"></a>
 
-<a id="freud-08-13-0213"></a>
-
-<!-- gw-pages: 280 -->
+<!-- gw-pages: 280,281 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 126 -->
-<!-- gw-note-anchor: freud-08-13-0082 -->
-<!-- gw-note-head: freud-08-13-0210 -->
-<!-- gw-type: note -->
+<!-- gw-type: body -->
 
-> . . . my past power<br>was purchased by no compact with thy crew.<br>Es wird also dem Seelenpakte direkt widersprochen. Dieser Irrtum Schrebers ist wahrscheinlich nicht tendenzlos. — Es lag übrigens nahe, diesen Inhalt des Manfred mit der wiederholt behaupteten inzestuösen Beziehung des Dichters zu seiner Halbschwester in Zusammenhang zu bringen, und es bleibt auffällig, daß das andere Drama Byrons, der großartige Cain, in der Urfamilie spielt, in welcher der Inzest unter Geschwistern vorwurfsfrei bleiben muß. — Auch wollen wir das Thema des Seelenmordes nicht verlassen, ohne noch folgender Stelle zu gedenken (S. 23): „wobei in früherer Zeit Flechsig als Urheber des Seelenmords genannt wurde, während man jetzt schon seit längerer Zeit in beabsichtigter Umkehr des Verhältnisses mich selbst als denjenigen, der Seelenmord getrieben habe, ‚darstellen‘ will, .... .“
-
-<!-- gw-navigation -->
-[↩](#freud-08-13-0210)
+Indem wir uns vorbehalten, auf weitere Einwendungen im Verlaufe dieser Arbeit zurückzukommen, wollen wir uns nun für berechtigt erklären, an einem Ausbruch einer homosexuellen Regung als Grundlage der Erkrankung Schrebers festzuhalten. Zu dieser Annahme stimmt ein beachtenswertes, sonst nicht zu erklärendes Detail der Krankengeschichte. Ein weiterer und für den Verlauf entscheidender „Nervensturz“ trat bei dem Kranken ein, während seine Frau einen kurzen Urlaub zu ihrer eigenen Erholung nahm. Sie hatte bis dahin täglich mehrere Stunden bei ihm verbracht und die Mittagsmahlzeiten mit ihm eingenommen. Als sie nach viertägiger Abwesenheit zurückkam, traf sie ihn aufs traurigste verändert, so daß er selbst sie nicht mehr zu sehen wünschte. „Entscheidend für meinen geistigen Zusammenbruch war namentlich eine Nacht, in welcher ich eine ganz ungewöhnliche Anzahl von Pollutionen (wohl ein halbes Dutzend) in dieser einen Nacht hatte“ (S. 44). Wir verstehen es wohl, daß bloß von der Anwesenheit der Frau schützende Einflüsse gegen die Anziehung der ihn umgebenden Männer ausgingen, und wenn wir zugeben, daß ein Pollutionsvorgang bei einem Erwachsenen nicht ohne seelische Mitbeteiligung erfolgen kann, werden wir zu den Pollutionen jener Nacht unbewußt gebliebene homosexuelle Phantasien ergänzen.
 
 <!-- id: freud-08-13-0084 -->
 
@@ -1468,18 +1512,7 @@ Indem wir uns vorbehalten, auf weitere Einwendungen im Verlaufe dieser Arbeit zu
 <!-- gw-order: 127 -->
 <!-- gw-type: body -->
 
-Warum dieser Ausbruch homosexueller Libido den Patienten gerade zu jener Zeit, in der Situation zwischen der Ernennung und der Übersiedlung traf, das können wir ohne genauere Kenntnis seiner Lebensgeschichte nicht erraten. Im allgemeinen schwankt der Mensch sein Leben lang zwischen heterosexuellem und homosexuellem Fühlen, und Versagung oder Enttäuschung von der einen Seite pflegt ihn zur andern hinüberzudrängen. Von diesen Momenten ist uns bei Schreber nichts bekannt; wir wollen aber nicht versäumen, auf einen somatischen Faktor aufmerksam zu machen, der sehr wohl in Betracht kommen könnte. Dr. Schreber war zur Zeit dieser Erkrankung 51 Jahre alt, er befand sich in jener für das Sexualleben kritischen Lebenszeit, in welcher nach vorheriger Steigerung: die sexuelle Funktion des Weibes eine eingreifende Rückbildung erfährt, von deren Bedeutsamkeit aber auch der Mann nicht ausgenommen zu sein scheint; es gibt auch für den Mann ein „Klimakterium“ mit den abfolgenden Krankheitsdispositionen.[¹](#freud-08-13-0214)
-
-<!-- id: freud-08-13-0085 -->
-
-<a id="freud-08-13-0085"></a>
-
-<!-- gw-pages: 281,282 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 128 -->
-<!-- gw-type: body -->
-
-Ich kann es mir denken, wie mißlich die Annahme erscheinen muß, daß eine Empfindung von Sympathie für einen Arzt bei einem Manne acht Jahre später[²](#freud-08-13-0215) plötzlich verstärkt hervorbrechen und zum Anlaß einer so schweren Seelenstörung werden kann. Ich meine aber, wir haben nicht das Recht, eine solche Annahme, wenn sie uns sonst empfohlen wird, ihrer inneren Unwahrscheinlichkeit wegen fallen zu lassen, anstatt zu versuchen, wieweit man mit ihrer Durchführung kommt. Diese Unwahrscheinlichkeit mag eine vorläufige sein und daher rühren, daß die fragliche Annahme noch in keinen Zusammenhang eingereiht ist, daß sie die erste Annahme ist, mit welcher wir an das Problem herantreten. Wer sein Urteil nicht in der Schwebe zu halten versteht und unsere Annahme durchaus unerträglich findet, dem können wir leicht eine Möglichkeit zeigen, durch welche dieselbe ihren befremdenden Charakter verliert. Die Sympathieempfindung für den Arzt kann leicht einem „Übertragungsvorgang“ entstammen, durch welchen eine Gefühlsbesetzung beim Kranken von einer für ihn bedeutsamen Person auf die eigentlich indifferente des Arztes verlegt wird, so daß der Arzt zum Ersatzmann, zum Surrogat, für einen dem Kranken weit näher Stehenden erwählt erscheint. Konkreter gesprochen, der Kranke ist durch den Arzt an das Wesen seines Bruders oder seines Vaters erinnert worden, hat seinen Bruder oder Vater in ihm wiedergefunden, und dann hat es unter gewissen Bedingungen nichts Befremdendes mehr, wenn die Sehnsucht nach dieser Ersatzperson bei ihm wieder auftritt und mit einer Heftigkeit wirkt, die sich nur aus ihrer Herkunft und ursprünglichen Bedeutung verstehen läßt.
+Warum dieser Ausbruch homosexueller Libido den Patienten gerade zu jener Zeit, in der Situation zwischen der Ernennung und der Übersiedlung traf, das können wir ohne genauere Kenntnis seiner Lebensgeschichte nicht erraten. Im allgemeinen schwankt der Mensch sein Leben lang zwischen heterosexuellem und homosexuellem Fühlen, und Versagung oder Enttäuschung von der einen Seite pflegt ihn zur andern hinüberzudrängen. Von diesen Momenten ist uns bei Schreber nichts bekannt; wir wollen aber nicht versäumen, auf einen somatischen Faktor aufmerksam zu machen, der sehr wohl in Betracht kommen könnte. Dr. Schreber war zur Zeit dieser Erkrankung 51 Jahre alt, er befand sich in jener für das Sexualleben kritischen Lebenszeit, in welcher nach vorheriger Steigerung: die sexuelle Funktion des Weibes eine eingreifende Rückbildung erfährt, von deren Bedeutsamkeit aber auch der Mann nicht ausgenommen zu sein scheint; es gibt auch für den Mann ein „Klimakterium“ mit den abfolgenden Krankheitsdispositionen.[³⁸](#freud-08-13-0214)
 
 <!-- id: freud-08-13-0214 -->
 
@@ -1487,11 +1520,24 @@ Ich kann es mir denken, wie mißlich die Annahme erscheinen muß, daß eine Empf
 
 <!-- gw-pages: 281 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 129 -->
+<!-- gw-order: 128 -->
 <!-- gw-note-anchor: freud-08-13-0084 -->
+<!-- gw-note-number: 38 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0084) Ich verdanke die Kenntnis des Alters Schrebers bei seiner Erkrankung einer freundlichen Mitteilung von seiten seiner Verwandten, die Herr Dr. Stegmann in Dresden für mich eingeholt hat. In dieser Abhandlung ist aber sonst nichts anderes verwertet, als was aus dem Text der „Denkwürdigkeiten‘ selbst hervorgeht.
+> [38)](#freud-08-13-0084) Ich verdanke die Kenntnis des Alters Schrebers bei seiner Erkrankung einer freundlichen Mitteilung von seiten seiner Verwandten, die Herr Dr. Stegmann in Dresden für mich eingeholt hat. In dieser Abhandlung ist aber sonst nichts anderes verwertet, als was aus dem Text der „Denkwürdigkeiten‘ selbst hervorgeht.
+
+<!-- id: freud-08-13-0085 -->
+
+<a id="freud-08-13-0085"></a>
+
+<!-- gw-pages: 281,282 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 129 -->
+<!-- gw-type: body -->
+
+Ich kann es mir denken, wie mißlich die Annahme erscheinen muß, daß eine Empfindung von Sympathie für einen Arzt bei einem Manne acht Jahre später[³⁹](#freud-08-13-0215) plötzlich verstärkt hervorbrechen und zum Anlaß einer so schweren Seelenstörung werden kann. Ich meine aber, wir haben nicht das Recht, eine solche Annahme, wenn sie uns sonst empfohlen wird, ihrer inneren Unwahrscheinlichkeit wegen fallen zu lassen, anstatt zu versuchen, wieweit man mit ihrer Durchführung kommt. Diese Unwahrscheinlichkeit mag eine vorläufige sein und daher rühren, daß die fragliche Annahme noch in keinen Zusammenhang eingereiht ist, daß sie die erste Annahme ist, mit welcher wir an das Problem herantreten. Wer sein Urteil nicht in der Schwebe zu halten versteht und unsere Annahme durchaus unerträglich findet, dem können wir leicht eine Möglichkeit zeigen, durch welche dieselbe ihren befremdenden Charakter verliert. Die Sympathieempfindung für den Arzt kann leicht einem „Übertragungsvorgang“ entstammen, durch welchen eine Gefühlsbesetzung beim Kranken von einer für ihn bedeutsamen Person auf die eigentlich indifferente des Arztes verlegt wird, so daß der Arzt zum Ersatzmann, zum Surrogat, für einen dem Kranken weit näher Stehenden erwählt erscheint. Konkreter gesprochen, der Kranke ist durch den Arzt an das Wesen seines Bruders oder seines Vaters erinnert worden, hat seinen Bruder oder Vater in ihm wiedergefunden, und dann hat es unter gewissen Bedingungen nichts Befremdendes mehr, wenn die Sehnsucht nach dieser Ersatzperson bei ihm wieder auftritt und mit einer Heftigkeit wirkt, die sich nur aus ihrer Herkunft und ursprünglichen Bedeutung verstehen läßt.
 
 <!-- id: freud-08-13-0215 -->
 
@@ -1501,9 +1547,11 @@ Ich kann es mir denken, wie mißlich die Annahme erscheinen muß, daß eine Empf
 <!-- gw-status: collated -->
 <!-- gw-order: 130 -->
 <!-- gw-note-anchor: freud-08-13-0085 -->
+<!-- gw-note-number: 39 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0085) Das Intervall zwischen der ersten und der zweiten Erkrankung Schrebers.
+> [39)](#freud-08-13-0085) Das Intervall zwischen der ersten und der zweiten Erkrankung Schrebers.
 
 <!-- id: freud-08-13-0086 -->
 
@@ -1536,7 +1584,21 @@ Ich denke, wir sträuben uns nicht weiter gegen die Annahme, daß der Anlaß der
 <!-- gw-order: 133 -->
 <!-- gw-type: body -->
 
-Die eine dieser Wandlungen besteht in der Ersetzung Flechsigs durch die höhere Person Gottes; sie scheint zunächst eine Verschärfung des Konfliktes, eine Steigerung der unerträglichen Verfolgung zu bedeuten, aber es zeigt sich bald, daß sie die zweite Wandlung und mit ihr die Lösung des Konflikts vorbereitet. Wenn es unmöglich war, sich mit der Rolle der weiblichen Dirne gegen den Arzt zu befreunden, so stößt die Aufgabe, Gott selbst die Wollust zu bieten, die er sucht, nicht auf den gleichen Widerstand des Ichs. Die Entmannung ist kein Schimpf mehr, sie wird „weltordnungsgemäß“, tritt in einen großen kosmischen Zusammenhang ein, dient den Zwecken einer Neuschöpfung der untergegangenen Menschenwelt. „Neue Menschen aus Schreberschem Geist“ werden in dem sich verfolgt Wähnenden ihren Ahnen verehren. Somit ist ein Ausweg gefunden, der beide streitenden Teile befriedigt. Das Ich ist durch den Größenwahn entschädigt, die feminine Wunschphantasie aber ist durchgedrungen, akzeptabel geworden. Kampf und Krankheit können aufhören. Nur daß die unterdes erstarkte Rücksicht auf die Wirklichkeit dazu nötigt, die Lösung aus der Gegenwart in die ferne Zukunft zu verschieben, sich mit einer sozusagen asymptotischen Wunscherfüllung zu begnügen.[¹](#freud-08-13-0216) Die Verwandlung in ein Weib wird voraussichtlich irgend einmal eintreten; bis dahin wird die Person des Dr. Schreber unzerstörbar bleiben.
+Die eine dieser Wandlungen besteht in der Ersetzung Flechsigs durch die höhere Person Gottes; sie scheint zunächst eine Verschärfung des Konfliktes, eine Steigerung der unerträglichen Verfolgung zu bedeuten, aber es zeigt sich bald, daß sie die zweite Wandlung und mit ihr die Lösung des Konflikts vorbereitet. Wenn es unmöglich war, sich mit der Rolle der weiblichen Dirne gegen den Arzt zu befreunden, so stößt die Aufgabe, Gott selbst die Wollust zu bieten, die er sucht, nicht auf den gleichen Widerstand des Ichs. Die Entmannung ist kein Schimpf mehr, sie wird „weltordnungsgemäß“, tritt in einen großen kosmischen Zusammenhang ein, dient den Zwecken einer Neuschöpfung der untergegangenen Menschenwelt. „Neue Menschen aus Schreberschem Geist“ werden in dem sich verfolgt Wähnenden ihren Ahnen verehren. Somit ist ein Ausweg gefunden, der beide streitenden Teile befriedigt. Das Ich ist durch den Größenwahn entschädigt, die feminine Wunschphantasie aber ist durchgedrungen, akzeptabel geworden. Kampf und Krankheit können aufhören. Nur daß die unterdes erstarkte Rücksicht auf die Wirklichkeit dazu nötigt, die Lösung aus der Gegenwart in die ferne Zukunft zu verschieben, sich mit einer sozusagen asymptotischen Wunscherfüllung zu begnügen.[⁴⁰](#freud-08-13-0216) Die Verwandlung in ein Weib wird voraussichtlich irgend einmal eintreten; bis dahin wird die Person des Dr. Schreber unzerstörbar bleiben.
+
+<!-- id: freud-08-13-0216 -->
+
+<a id="freud-08-13-0216"></a>
+
+<!-- gw-pages: 284 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 134 -->
+<!-- gw-note-anchor: freud-08-13-0088 -->
+<!-- gw-note-number: 40 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [40)](#freud-08-13-0088) „Nur als Möglichkeiten, die hierbei in Betracht kämen, erwähne ich eine doch noch etwa zu vollziehende Entmannung mit der Wirkung, daß im Wege göttlicher Befruchtung eine Nachkommenschaft aus meinem Schoß hervorginge,“ heißt es gegen Ende des Buches, S. 290.
 
 <!-- id: freud-08-13-0089 -->
 
@@ -1544,7 +1606,7 @@ Die eine dieser Wandlungen besteht in der Ersetzung Flechsigs durch die höhere 
 
 <!-- gw-pages: 284 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 134 -->
+<!-- gw-order: 135 -->
 <!-- gw-type: body -->
 
 In den Lehrbüchern der Psychiatrie ist häufig die Rede von einer Entwicklung des Größenwahns aus dem Verfolgungswahn, die auf folgende Art vor sich gehen soll: Der Kranke, der primär vom Wahne befallen worden ist, Gegenstand der Verfolgung von seiten der stärksten Mächte zu sein, fühlt das Bedürfnis, sich diese Verfolgung zu erklären, und gerät so auf die Annahme, er sei selbst eine großartige Persönlichkeit, einer solchen Verfolgung würdig. Die Auslösung des Größenwahnes wird somit einem Vorgange zugeschrieben, den wir nach einem guten Wort von E. Jones „Rationalisierung“ heißen. Wir halten es aber für ein ganz und gar unpsychologisches Vorgehen, einer Rationalisierung so stark affektive Konsequenzen zuzutrauen, und wollen unsere Meinung daher scharf‘ sondern von der aus den Lehrbüchern zitierten. Wir behaupten zunächst nicht, die Quelle des Größenwahnes zu kennen.
@@ -1555,22 +1617,10 @@ In den Lehrbüchern der Psychiatrie ist häufig die Rede von einer Entwicklung d
 
 <!-- gw-pages: 284,285,286 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 135 -->
+<!-- gw-order: 136 -->
 <!-- gw-type: body -->
 
-Wenn wir nun zum Falle Schreber zurückkehren, müssen wir gestehen, daß die Durchleuchtung der Wandlung in seinem Wahn ganz außerordentliche Schwierigkeiten bietet. Auf welchen Wegen und mit welchen Mitteln vollzieht sich der Aufstieg von Flechsig zu Gott? Woher bezieht er den Größenwahn, der in so glücklicher Weise eine Versöhnung mit der Verfolgung ermöglicht, analytisch ausgedrückt, die Annahme der zu verdrängenden Wunschphantasie gestattet? Die Denkwürdigkeiten geben uns hier zunächst einen Anhaltspunkt, indem sie uns zeigen, daß für den Kranken „Flechsig“ und „Gott“ in einer Reihe liegen. Eine Phantasie läßt ihn ein Gespräch Flechsigs mit seiner Frau belauschen, in dem dieser sich als „Gott Flechsig“ vorstellt und darob von ihr für verrückt gehalten wird (S. 82), ferner aber werden wir auf folgenden Zug der Schreberschen Wahnbildung aufmerksam. Wie der Verfolger sich, wenn wir das Ganze des Wahnes überblicken, in Flechsig und Gott zerlegt, so spaltet sich Flechsig selbst später in zwei Persönlichkeiten, in den „oberen“ und den „mittleren“ Flechsig und Gott in den „niederen“ und den „oberen“ Gott. Bei Flechsig geht die Zerlegung in späten Stadien der Krankheit noch weiter (S. 195). Eine solche Zerlegung ist für die Paranoia recht charakteristisch. Die Paranoia zerlegt, so wie die Hysterie verdichtet. Oder vielmehr die Paranoia bringt die in der unbewußten Phantasie vorgenommenen Verdichtungen und Identifizierungen wieder zur Auflösung. Daß diese Zerlegung bei Schreber mehrmals wiederholt wird, ist nach C. G. Jung[¹](#freud-08-13-0217) Ausdruck der Bedeutsamkeit der betreffenden Person. Alle diese Spaltungen Flechsigs und Gottes in mehrere Personen bedeuten also das nämliche wie die Zerteilung des Verfolgers in Flechsig und Gott. Es sind Doublierungen desselben bedeutsamen Verhältnisses, wie sie O. Rank in den Mythenbildungen erkannt hat.[²](#freud-08-13-0218) Für die Deutung all dieser Einzelzüge erübrigt uns aber der Hinweis auf die Zerlegung des Verfolgers in Flechsig und Gott und die Auffassung dieser Zerlegung als paranoide Reaktion auf eine vorhanden gewesene Identifizierung der beiden oder ihre Zugehörigkeit zur nämlichen Reihe. Wenn der Verfolger Flechsig einstmals eine geliebte Person war, so ist Gott auch nur die Wiederkehr einer anderen ähnlich geliebten, aber wahrscheinlich bedeutsameren.
-
-<!-- id: freud-08-13-0216 -->
-
-<a id="freud-08-13-0216"></a>
-
-<!-- gw-pages: 284 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 136 -->
-<!-- gw-note-anchor: freud-08-13-0088 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-13-0088) „Nur als Möglichkeiten, die hierbei in Betracht kämen, erwähne ich eine doch noch etwa zu vollziehende Entmannung mit der Wirkung, daß im Wege göttlicher Befruchtung eine Nachkommenschaft aus meinem Schoß hervorginge,“ heißt es gegen Ende des Buches, S. 290.
+Wenn wir nun zum Falle Schreber zurückkehren, müssen wir gestehen, daß die Durchleuchtung der Wandlung in seinem Wahn ganz außerordentliche Schwierigkeiten bietet. Auf welchen Wegen und mit welchen Mitteln vollzieht sich der Aufstieg von Flechsig zu Gott? Woher bezieht er den Größenwahn, der in so glücklicher Weise eine Versöhnung mit der Verfolgung ermöglicht, analytisch ausgedrückt, die Annahme der zu verdrängenden Wunschphantasie gestattet? Die Denkwürdigkeiten geben uns hier zunächst einen Anhaltspunkt, indem sie uns zeigen, daß für den Kranken „Flechsig“ und „Gott“ in einer Reihe liegen. Eine Phantasie läßt ihn ein Gespräch Flechsigs mit seiner Frau belauschen, in dem dieser sich als „Gott Flechsig“ vorstellt und darob von ihr für verrückt gehalten wird (S. 82), ferner aber werden wir auf folgenden Zug der Schreberschen Wahnbildung aufmerksam. Wie der Verfolger sich, wenn wir das Ganze des Wahnes überblicken, in Flechsig und Gott zerlegt, so spaltet sich Flechsig selbst später in zwei Persönlichkeiten, in den „oberen“ und den „mittleren“ Flechsig und Gott in den „niederen“ und den „oberen“ Gott. Bei Flechsig geht die Zerlegung in späten Stadien der Krankheit noch weiter (S. 195). Eine solche Zerlegung ist für die Paranoia recht charakteristisch. Die Paranoia zerlegt, so wie die Hysterie verdichtet. Oder vielmehr die Paranoia bringt die in der unbewußten Phantasie vorgenommenen Verdichtungen und Identifizierungen wieder zur Auflösung. Daß diese Zerlegung bei Schreber mehrmals wiederholt wird, ist nach C. G. Jung[⁴¹](#freud-08-13-0217) Ausdruck der Bedeutsamkeit der betreffenden Person. Alle diese Spaltungen Flechsigs und Gottes in mehrere Personen bedeuten also das nämliche wie die Zerteilung des Verfolgers in Flechsig und Gott. Es sind Doublierungen desselben bedeutsamen Verhältnisses, wie sie O. Rank in den Mythenbildungen erkannt hat.[⁴²](#freud-08-13-0218) Für die Deutung all dieser Einzelzüge erübrigt uns aber der Hinweis auf die Zerlegung des Verfolgers in Flechsig und Gott und die Auffassung dieser Zerlegung als paranoide Reaktion auf eine vorhanden gewesene Identifizierung der beiden oder ihre Zugehörigkeit zur nämlichen Reihe. Wenn der Verfolger Flechsig einstmals eine geliebte Person war, so ist Gott auch nur die Wiederkehr einer anderen ähnlich geliebten, aber wahrscheinlich bedeutsameren.
 
 <!-- id: freud-08-13-0217 -->
 
@@ -1580,9 +1630,11 @@ Wenn wir nun zum Falle Schreber zurückkehren, müssen wir gestehen, daß die Du
 <!-- gw-status: collated -->
 <!-- gw-order: 137 -->
 <!-- gw-note-anchor: freud-08-13-0090 -->
+<!-- gw-note-number: 41 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0090) C. G. Jung, Ein Beitrag zur Psychologie des Gerüchtes. Zentralblatt für Psychoanalyse Nr. 3, 1910. Es ist wahrscheinlich richtig, wenn Jung fortfährt, daß diese Zerlegung, der allgemeinen Tendenz der Schizophrenie entsprechend, eine analytisch depotenzierende ist, welche das Zustandekommen zu starker Eindrücke verhindern soll. Die Rede einer seiner Patientinnen: „Ah, sind Sie auch ein Dr. J., heute morgen war schon einer bei mir, der sich für Dr. J. ausgab,“ ist aber zu übersetzen durch ein Geständnis: Jetzt erinnern Sie mich wieder an einen andern aus der Reihe meiner Übertragungen als bei Ihrem vorigen Besuch.
+> [41)](#freud-08-13-0090) C. G. Jung, Ein Beitrag zur Psychologie des Gerüchtes. Zentralblatt für Psychoanalyse Nr. 3, 1910. Es ist wahrscheinlich richtig, wenn Jung fortfährt, daß diese Zerlegung, der allgemeinen Tendenz der Schizophrenie entsprechend, eine analytisch depotenzierende ist, welche das Zustandekommen zu starker Eindrücke verhindern soll. Die Rede einer seiner Patientinnen: „Ah, sind Sie auch ein Dr. J., heute morgen war schon einer bei mir, der sich für Dr. J. ausgab,“ ist aber zu übersetzen durch ein Geständnis: Jetzt erinnern Sie mich wieder an einen andern aus der Reihe meiner Übertragungen als bei Ihrem vorigen Besuch.
 
 <!-- id: freud-08-13-0218 -->
 
@@ -1592,9 +1644,11 @@ Wenn wir nun zum Falle Schreber zurückkehren, müssen wir gestehen, daß die Du
 <!-- gw-status: collated -->
 <!-- gw-order: 138 -->
 <!-- gw-note-anchor: freud-08-13-0090 -->
+<!-- gw-note-number: 42 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0090) O. Rank, Der Mythus von der Geburt des Helden. Schriften zur angewandten Seelenkunde Nr. V, 1909.
+> [42)](#freud-08-13-0090) O. Rank, Der Mythus von der Geburt des Helden. Schriften zur angewandten Seelenkunde Nr. V, 1909.
 
 <!-- id: freud-08-13-0091 -->
 
@@ -1605,7 +1659,21 @@ Wenn wir nun zum Falle Schreber zurückkehren, müssen wir gestehen, daß die Du
 <!-- gw-order: 139 -->
 <!-- gw-type: body -->
 
-Setzen wir diesen berechtigt scheinenden Gedankengang fort, so müssen wir uns sagen, diese andere Person kann niemand anderer als der Vater sein, womit ja Flechsig um so deutlicher in die Rolle des (hoffentlich älteren[¹](#freud-08-13-0219)) Bruders gedrängt wird. Die Wurzel jener femininen Phantasie, die soviel Widerstreben beim Kranken entfesselte, wäre also die zu erotischer Verstärkung gelangte Sehnsucht nach Vater und Bruder gewesen, von denen die letztere durch Übertragung auf den Arzt Flechsig überging, während mit ihrer Zurückführung auf die erstere ein Ausgleich des Kampfes erzielt wurde.
+Setzen wir diesen berechtigt scheinenden Gedankengang fort, so müssen wir uns sagen, diese andere Person kann niemand anderer als der Vater sein, womit ja Flechsig um so deutlicher in die Rolle des (hoffentlich älteren[⁴³](#freud-08-13-0219)) Bruders gedrängt wird. Die Wurzel jener femininen Phantasie, die soviel Widerstreben beim Kranken entfesselte, wäre also die zu erotischer Verstärkung gelangte Sehnsucht nach Vater und Bruder gewesen, von denen die letztere durch Übertragung auf den Arzt Flechsig überging, während mit ihrer Zurückführung auf die erstere ein Ausgleich des Kampfes erzielt wurde.
+
+<!-- id: freud-08-13-0219 -->
+
+<a id="freud-08-13-0219"></a>
+
+<!-- gw-pages: 286 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 140 -->
+<!-- gw-note-anchor: freud-08-13-0091 -->
+<!-- gw-note-number: 43 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [43)](#freud-08-13-0091) Es ist hierüber aus den „Denkwürdigkeiten“ kein Aufschluß zu gewinnen.
 
 <!-- id: freud-08-13-0092 -->
 
@@ -1613,7 +1681,7 @@ Setzen wir diesen berechtigt scheinenden Gedankengang fort, so müssen wir uns s
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 140 -->
+<!-- gw-order: 141 -->
 <!-- gw-type: body -->
 
 Soll uns die Einführung des Vaters in den Schreberschen Wahn gerechtfertigt erscheinen, so muß sie unserem Verständnis Nutzen bringen und uns unbegreifliche Einzelheiten des Wahnes aufklären helfen. Wir erinnern uns ja, welche sonderbaren Züge wir an dem Schreberschen Gott und an Schrebers Verhältnis zu seinem Gott fanden. Es war die merkwürdigste Vermengung von blasphemischer Kritik und rebellischer Auflehnung mit verehrungsvoller Ergebenheit. Gott, der dem verführenden Einfluß Flechsigs unterlag, war nicht fähig, etwas aus der Erfahrung zu lernen, kannte den lebenden Menschen nicht, weil er nur mit Leichen umzugehen verstand, und äußerte seine Macht in einer Reihe von Wundern, die auffällig genug, dabei aber insipid und läppisch waren.
@@ -1624,44 +1692,10 @@ Soll uns die Einführung des Vaters in den Schreberschen Wahn gerechtfertigt ers
 
 <!-- gw-pages: 286,287 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 141 -->
-<!-- gw-type: body -->
-
-Nun war der Vater des Senatspräsidenten Dr. Schreber kein unbedeutender Mensch gewesen. Es war der Dr. Daniel Gottlieb Moritz Schreber, dessen Andenken heute noch von den besonders in Sachsen zahlreichen Schreber-Vereinen festgehalten wird, ein — Arzt, dessen Bemühungen um die harmonische Ausbildung der Jugend, um das Zusammenwirken von Familien- und Schülererziehung, um die Verwendung der Körperpflege und Körperarbeit zur Hebung der Gesundheit nachhaltige Wirkung auf die Zeitgenossen geübt haben.[¹](#freud-08-13-0220) Von seinem Ruf als Begründer der Heilgymnastik in Deutschland zeugen noch die zahlreichen Auflagen, in denen seine „Ärztliche Zimmergymnastik“ in unseren Kreisen verbreitet ist.
-
-<!-- id: freud-08-13-0219 -->
-
-<a id="freud-08-13-0219"></a>
-
-<!-- gw-pages: 286 -->
-<!-- gw-status: collated -->
 <!-- gw-order: 142 -->
-<!-- gw-note-anchor: freud-08-13-0091 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-13-0091) Es ist hierüber aus den „Denkwürdigkeiten“ kein Aufschluß zu gewinnen.
-
-<!-- id: freud-08-13-0094 -->
-
-<a id="freud-08-13-0094"></a>
-
-<!-- gw-pages: 287 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 143 -->
 <!-- gw-type: body -->
 
-Ein solcher Vater war gewiß nicht ungeeignet dazu, in der zärtlichen Erinnerung des Sohnes, dem er so früh durch den Tod entzogen wurde, zum Gotte verklärt zu werden. Für unser Gefühl besteht zwar eine unausfüllbare Kluft zwischen der Persönlichkeit Gottes und der irgend eines, auch des hervorragendsten Menschen. Aber wir müssen daran denken, daß dies nicht immer so war. Den alten Völkern standen ihre Götter menschlich näher. Bei den Römern wurde der verstorbene Imperator regelrecht deifiziert. Der nüchterne und tüchtige Vespasianus sagte bei seinem ersten Krankheitsanfall: Weh’ mir, ich glaube, ich werde ein Gott.[²](#freud-08-13-0221)
-
-<!-- id: freud-08-13-0095 -->
-
-<a id="freud-08-13-0095"></a>
-
-<!-- gw-pages: 287,288 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 144 -->
-<!-- gw-type: body -->
-
-Die infantile Einstellung des Knaben zu seinem Vater ist uns genau bekannt; sie enthält die nämliche Vereinigung von verehrungsvoller Unterwerfung und rebellischer Auflehnung, die wir im Verhältnisse Schrebers zu seinem Gott gefunden haben, sie ist das unverkennbare, getreulich kopierte Vorbild dieses letzteren. Daß aber der Vater Schrebers ein Arzt, und zwar ein hochangesehener und gewiß von seinen Patienten verehrter Arzt war, erklärt uns die auffälligsten Charakterzüge, die Schreber an seinem Gotte kritisch hervorhebt. Kann es einen stärkeren Ausdruck des Hohnes auf einen solchen Arzt geben, als wenn man von ihm behauptet, daß er vom lebenden Menschen nichts versteht und nur mit Leichen umzugehen weiß? Es gehört gewiß zum Wesen Gottes, daß er Wunder tut, aber auch ein Arzt tut Wunder, wie ihm seine enthusiastischen Klienten nachsagen, er vollbringt wunderbare Heilungen. Wenn dann gerade diese Wunder, zu denen die Hypochondrie des Kranken das Material geliefert hat, so unglaubwürdig, absurd und teilweise läppisch ausfallen, so werden wir an die Behauptung der „Traumdeutung“ gemahnt, daß die Absurdität im Traume Spott und Hohn ausdrücke.[¹](#freud-08-13-0222) Sie dient also denselben Darstellungszwecken bei der Paranoia. Für andere Vorwürfe, z. B. den, daß Gott aus Erfahrung nichts lerne, liegt die Auffassung nahe, daß wir es mit dem Mechanismus der infantilen „Retourkutsche" zu tun haben,[²](#freud-08-13-0223) der einen empfangenen Vorwurf unverändert auf den Absender zurückwendet, ähnlich wie die S. 23 erwähnten Stimmen vermuten lassen, daß die gegen Flechsig erhobene Anschuldigung des „Seelenmordes“ ursprünglich eine Selbstanklage war.[³](#freud-08-13-0224)
+Nun war der Vater des Senatspräsidenten Dr. Schreber kein unbedeutender Mensch gewesen. Es war der Dr. Daniel Gottlieb Moritz Schreber, dessen Andenken heute noch von den besonders in Sachsen zahlreichen Schreber-Vereinen festgehalten wird, ein — Arzt, dessen Bemühungen um die harmonische Ausbildung der Jugend, um das Zusammenwirken von Familien- und Schülererziehung, um die Verwendung der Körperpflege und Körperarbeit zur Hebung der Gesundheit nachhaltige Wirkung auf die Zeitgenossen geübt haben.[⁴⁴](#freud-08-13-0220) Von seinem Ruf als Begründer der Heilgymnastik in Deutschland zeugen noch die zahlreichen Auflagen, in denen seine „Ärztliche Zimmergymnastik“ in unseren Kreisen verbreitet ist.
 
 <!-- id: freud-08-13-0220 -->
 
@@ -1669,11 +1703,24 @@ Die infantile Einstellung des Knaben zu seinem Vater ist uns genau bekannt; sie 
 
 <!-- gw-pages: 287 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 145 -->
+<!-- gw-order: 143 -->
 <!-- gw-note-anchor: freud-08-13-0093 -->
+<!-- gw-note-number: 44 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0093) Ich verdanke der gütigen Zusendung meines Kollegen Dr. Stegmann in Dresden die Einsicht in eine Nummer einer Zeitschrift, die sich „Der Freund der Schreber-Vereine“ betitelt. Es sind in ihr (II. Jahrgang, Heft X) zur einhundertjährigen Wiederkehr des Geburtstages Dr. Schrebers biographische Daten über das Leben des gefeierten Mannes gegeben. Dr. Schreber sen. wurde 1808 geboren und starb 1861, nur 53 Jahre alt. Ich weiß aus der früher erwähnten Quelle, daß unser Patient damals 19 Jahre alt war.
+> [44)](#freud-08-13-0093) Ich verdanke der gütigen Zusendung meines Kollegen Dr. Stegmann in Dresden die Einsicht in eine Nummer einer Zeitschrift, die sich „Der Freund der Schreber-Vereine“ betitelt. Es sind in ihr (II. Jahrgang, Heft X) zur einhundertjährigen Wiederkehr des Geburtstages Dr. Schrebers biographische Daten über das Leben des gefeierten Mannes gegeben. Dr. Schreber sen. wurde 1808 geboren und starb 1861, nur 53 Jahre alt. Ich weiß aus der früher erwähnten Quelle, daß unser Patient damals 19 Jahre alt war.
+
+<!-- id: freud-08-13-0094 -->
+
+<a id="freud-08-13-0094"></a>
+
+<!-- gw-pages: 287 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 144 -->
+<!-- gw-type: body -->
+
+Ein solcher Vater war gewiß nicht ungeeignet dazu, in der zärtlichen Erinnerung des Sohnes, dem er so früh durch den Tod entzogen wurde, zum Gotte verklärt zu werden. Für unser Gefühl besteht zwar eine unausfüllbare Kluft zwischen der Persönlichkeit Gottes und der irgend eines, auch des hervorragendsten Menschen. Aber wir müssen daran denken, daß dies nicht immer so war. Den alten Völkern standen ihre Götter menschlich näher. Bei den Römern wurde der verstorbene Imperator regelrecht deifiziert. Der nüchterne und tüchtige Vespasianus sagte bei seinem ersten Krankheitsanfall: Weh’ mir, ich glaube, ich werde ein Gott.[⁴⁵](#freud-08-13-0221)
 
 <!-- id: freud-08-13-0221 -->
 
@@ -1681,22 +1728,24 @@ Die infantile Einstellung des Knaben zu seinem Vater ist uns genau bekannt; sie 
 
 <!-- gw-pages: 287 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 146 -->
+<!-- gw-order: 145 -->
 <!-- gw-note-anchor: freud-08-13-0094 -->
+<!-- gw-note-number: 45 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0094) Suetonius’ Kaiserbiographien, Kap. 23. Diese Vergottung nahm mit C. Julius Caesar ihren Anfang. Augustus nannte sich in seinen Inschriften Divi filius.
+> [45)](#freud-08-13-0094) Suetonius’ Kaiserbiographien, Kap. 23. Diese Vergottung nahm mit C. Julius Caesar ihren Anfang. Augustus nannte sich in seinen Inschriften Divi filius.
 
-<!-- id: freud-08-13-0096 -->
+<!-- id: freud-08-13-0095 -->
 
-<a id="freud-08-13-0096"></a>
+<a id="freud-08-13-0095"></a>
 
-<!-- gw-pages: 288,289 -->
+<!-- gw-pages: 287,288 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 147 -->
+<!-- gw-order: 146 -->
 <!-- gw-type: body -->
 
-Durch diese Brauchbarkeit des väterlichen Berufes zur Aufklärung der besonderen Eigenschaften des Schreberschen Gottes kühn gemacht, können wir es nun wagen, die merkwürdige Gliederung des göttlichen Wesens durch eine Deutung zu erläutern. Die Gotteswelt besteht bekanntlich aus den „vorderen Gottesreichen“, die auch „Vorhöfe des Himmels“ genannt werden und die abgeschiedenen Menschenseelen enthalten, und aus dem „niederen“ und „oberen“ Gott, die zusammen „hintere Gottesreiche“ heißen (S. 19). Wenn wir auch darauf gefaßt sind, eine hier vorliegende Verdichtung nicht auflösen zu können, so wollen wir doch den früher gewonnenen Fingerzeig, daß die „gewunderten“, als Mädchen entlarvten Vögel von den Vorhöfen des Himmels abgeleitet werden, dazu verwenden, um die vorderen Gottesreiche und Vorhöfe des Himmels als Symbolik für die Weiblichkeit, die hinteren Gottesreiche als eine solche für die Männlichkeit in Anspruch zu nehmen. Wüßte man sicher, daß der verstorbene Bruder Schrebers ein älterer war, so dürfte man die Zerlegung Gottes in den niederen und oberen Gott als den Ausdruck der Erinnerung ansehen, daß nach dem frühen Tode des Vaters der ältere Bruder die Stellung des Vaters übernahm.
+Die infantile Einstellung des Knaben zu seinem Vater ist uns genau bekannt; sie enthält die nämliche Vereinigung von verehrungsvoller Unterwerfung und rebellischer Auflehnung, die wir im Verhältnisse Schrebers zu seinem Gott gefunden haben, sie ist das unverkennbare, getreulich kopierte Vorbild dieses letzteren. Daß aber der Vater Schrebers ein Arzt, und zwar ein hochangesehener und gewiß von seinen Patienten verehrter Arzt war, erklärt uns die auffälligsten Charakterzüge, die Schreber an seinem Gotte kritisch hervorhebt. Kann es einen stärkeren Ausdruck des Hohnes auf einen solchen Arzt geben, als wenn man von ihm behauptet, daß er vom lebenden Menschen nichts versteht und nur mit Leichen umzugehen weiß? Es gehört gewiß zum Wesen Gottes, daß er Wunder tut, aber auch ein Arzt tut Wunder, wie ihm seine enthusiastischen Klienten nachsagen, er vollbringt wunderbare Heilungen. Wenn dann gerade diese Wunder, zu denen die Hypochondrie des Kranken das Material geliefert hat, so unglaubwürdig, absurd und teilweise läppisch ausfallen, so werden wir an die Behauptung der „Traumdeutung“ gemahnt, daß die Absurdität im Traume Spott und Hohn ausdrücke.[⁴⁶](#freud-08-13-0222) Sie dient also denselben Darstellungszwecken bei der Paranoia. Für andere Vorwürfe, z. B. den, daß Gott aus Erfahrung nichts lerne, liegt die Auffassung nahe, daß wir es mit dem Mechanismus der infantilen „Retourkutsche" zu tun haben,[⁴⁷](#freud-08-13-0223) der einen empfangenen Vorwurf unverändert auf den Absender zurückwendet, ähnlich wie die S. 23 erwähnten Stimmen vermuten lassen, daß die gegen Flechsig erhobene Anschuldigung des „Seelenmordes“ ursprünglich eine Selbstanklage war.[⁴⁸](#freud-08-13-0224)
 
 <!-- id: freud-08-13-0222 -->
 
@@ -1704,11 +1753,13 @@ Durch diese Brauchbarkeit des väterlichen Berufes zur Aufklärung der besondere
 
 <!-- gw-pages: 288 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 148 -->
+<!-- gw-order: 147 -->
 <!-- gw-note-anchor: freud-08-13-0095 -->
+<!-- gw-note-number: 46 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0095) Traumdeutung, Bd 2/3 d. Ges. Werke, S. 428 ff.
+> [46)](#freud-08-13-0095) Traumdeutung, Bd 2/3 d. Ges. Werke, S. 428 ff.
 
 <!-- id: freud-08-13-0223 -->
 
@@ -1716,11 +1767,13 @@ Durch diese Brauchbarkeit des väterlichen Berufes zur Aufklärung der besondere
 
 <!-- gw-pages: 288 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 149 -->
+<!-- gw-order: 148 -->
 <!-- gw-note-anchor: freud-08-13-0095 -->
+<!-- gw-note-number: 47 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0095) Einer solchen Revanche sieht es außerordentlich ähnlich, wenn der Kranke sich eines Tages den Satz aufzeichnet: „Jeder Versuch einer erzieherischen Wirkung nach außen muß als aussichtslos aufgegeben werden“ (S. 188). Der Unerziehbare ist Gott.
+> [47)](#freud-08-13-0095) Einer solchen Revanche sieht es außerordentlich ähnlich, wenn der Kranke sich eines Tages den Satz aufzeichnet: „Jeder Versuch einer erzieherischen Wirkung nach außen muß als aussichtslos aufgegeben werden“ (S. 188). Der Unerziehbare ist Gott.
 
 <!-- id: freud-08-13-0224 -->
 
@@ -1728,11 +1781,24 @@ Durch diese Brauchbarkeit des väterlichen Berufes zur Aufklärung der besondere
 
 <!-- gw-pages: 288 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 150 -->
+<!-- gw-order: 149 -->
 <!-- gw-note-anchor: freud-08-13-0095 -->
+<!-- gw-note-number: 48 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-08-13-0095) „Während man jetzt schon seit längerer Zeit in beabsichtigter Umkehr des Verhältnisses mich selbst als denjenigen, der Seelenmord getrieben habe, ‚darstellen‘ will,“ usw.
+> [48)](#freud-08-13-0095) „Während man jetzt schon seit längerer Zeit in beabsichtigter Umkehr des Verhältnisses mich selbst als denjenigen, der Seelenmord getrieben habe, ‚darstellen‘ will,“ usw.
+
+<!-- id: freud-08-13-0096 -->
+
+<a id="freud-08-13-0096"></a>
+
+<!-- gw-pages: 288,289 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 150 -->
+<!-- gw-type: body -->
+
+Durch diese Brauchbarkeit des väterlichen Berufes zur Aufklärung der besonderen Eigenschaften des Schreberschen Gottes kühn gemacht, können wir es nun wagen, die merkwürdige Gliederung des göttlichen Wesens durch eine Deutung zu erläutern. Die Gotteswelt besteht bekanntlich aus den „vorderen Gottesreichen“, die auch „Vorhöfe des Himmels“ genannt werden und die abgeschiedenen Menschenseelen enthalten, und aus dem „niederen“ und „oberen“ Gott, die zusammen „hintere Gottesreiche“ heißen (S. 19). Wenn wir auch darauf gefaßt sind, eine hier vorliegende Verdichtung nicht auflösen zu können, so wollen wir doch den früher gewonnenen Fingerzeig, daß die „gewunderten“, als Mädchen entlarvten Vögel von den Vorhöfen des Himmels abgeleitet werden, dazu verwenden, um die vorderen Gottesreiche und Vorhöfe des Himmels als Symbolik für die Weiblichkeit, die hinteren Gottesreiche als eine solche für die Männlichkeit in Anspruch zu nehmen. Wüßte man sicher, daß der verstorbene Bruder Schrebers ein älterer war, so dürfte man die Zerlegung Gottes in den niederen und oberen Gott als den Ausdruck der Erinnerung ansehen, daß nach dem frühen Tode des Vaters der ältere Bruder die Stellung des Vaters übernahm.
 
 <!-- id: freud-08-13-0097 -->
 
@@ -1743,7 +1809,7 @@ Durch diese Brauchbarkeit des väterlichen Berufes zur Aufklärung der besondere
 <!-- gw-order: 151 -->
 <!-- gw-type: body -->
 
-Endlich will ich in diesem Zusammenhange der Sonne gedenken, die ja durch ihre „Strahlen“ zu so großer Bedeutung für den Ausdruck des Wahnes geworden ist. Schreber hat zur Sonne ein ganz besonderes Verhältnis. Sie spricht mit ihm in menschlichen Worten und gibt sich ihm damit als belebtes Wesen oder als Organ eines noch hinter ihr stehenden höheren Wesens zu erkennen (S. 9). Aus einem ärztlichen Gutachten erfahren wir, daß er sie „geradezu brüllend mit Droh- und Schimpfworten anschreit“ (S. 382),[¹](#freud-08-13-0225) daß er ihr zuruft, sie müsse sich vor ihm verkriechen. Er teilt selbst mit, daß die Sonne vor ihm erbleicht.[²](#freud-08-13-0226) Der Anteil, den sie an seinem Schicksale hat, gibt sich dadurch kund, daß sie wichtige Veränderungen ihres Aussehens zeigt, sobald bei ihm Änderungen im Gange sind, z. B. in den ersten Wochen seines Aufenthaltes auf dem Sonnenstein (S. 135). Die Deutung dieses Sonnenmythus macht uns Schreber leicht. Er identifiziert die Sonne geradezu mit Gott, bald mit dem niederen Gott (Ariman),[¹](#freud-08-13-0227) bald mit dem oberen (S. 137): „An dem darauffolgenden Tage .... sah ich den oberen Gott (Ormuzd) diesmal nicht mit meinem geistigen Auge, sondern mit meinem leiblichen Auge. Es war die Sonne, aber nicht die Sonne in ihrer gewöhnlichen, allen Menschen bekannten Erscheinung, sondern usw.“ Es ist also nur folgerichtig, wenn er sie nicht anders als Gott selbst behandelt.
+Endlich will ich in diesem Zusammenhange der Sonne gedenken, die ja durch ihre „Strahlen“ zu so großer Bedeutung für den Ausdruck des Wahnes geworden ist. Schreber hat zur Sonne ein ganz besonderes Verhältnis. Sie spricht mit ihm in menschlichen Worten und gibt sich ihm damit als belebtes Wesen oder als Organ eines noch hinter ihr stehenden höheren Wesens zu erkennen (S. 9). Aus einem ärztlichen Gutachten erfahren wir, daß er sie „geradezu brüllend mit Droh- und Schimpfworten anschreit“ (S. 382),[⁴⁹](#freud-08-13-0225) daß er ihr zuruft, sie müsse sich vor ihm verkriechen. Er teilt selbst mit, daß die Sonne vor ihm erbleicht.[⁵⁰](#freud-08-13-0226) Der Anteil, den sie an seinem Schicksale hat, gibt sich dadurch kund, daß sie wichtige Veränderungen ihres Aussehens zeigt, sobald bei ihm Änderungen im Gange sind, z. B. in den ersten Wochen seines Aufenthaltes auf dem Sonnenstein (S. 135). Die Deutung dieses Sonnenmythus macht uns Schreber leicht. Er identifiziert die Sonne geradezu mit Gott, bald mit dem niederen Gott (Ariman),[⁵¹](#freud-08-13-0227) bald mit dem oberen (S. 137): „An dem darauffolgenden Tage .... sah ich den oberen Gott (Ormuzd) diesmal nicht mit meinem geistigen Auge, sondern mit meinem leiblichen Auge. Es war die Sonne, aber nicht die Sonne in ihrer gewöhnlichen, allen Menschen bekannten Erscheinung, sondern usw.“ Es ist also nur folgerichtig, wenn er sie nicht anders als Gott selbst behandelt.
 
 <!-- id: freud-08-13-0225 -->
 
@@ -1753,9 +1819,11 @@ Endlich will ich in diesem Zusammenhange der Sonne gedenken, die ja durch ihre �
 <!-- gw-status: collated -->
 <!-- gw-order: 152 -->
 <!-- gw-note-anchor: freud-08-13-0097 -->
+<!-- gw-note-number: 49 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0097) „Die Sonne ist eine Hure“ (S. 384.)
+> [49)](#freud-08-13-0097) „Die Sonne ist eine Hure“ (S. 384.)
 
 <!-- id: freud-08-13-0226 -->
 
@@ -1765,20 +1833,11 @@ Endlich will ich in diesem Zusammenhange der Sonne gedenken, die ja durch ihre �
 <!-- gw-status: collated -->
 <!-- gw-order: 153 -->
 <!-- gw-note-anchor: freud-08-13-0097 -->
+<!-- gw-note-number: 50 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0097) (S. 139, Anmerkung): „Übrigens gewährt mir auch jetzt noch die Sonne zum Teil ein anderes Bild, als ich in den Zeiten vor meiner Krankheit von ihr hatte. Ihre Strahlen erbleichen vor mir, wenn ich gegen dieselbe gewendet laut spreche. Ich kann ruhig in die Sonne sehen und werde davon nur in sehr bescheidenem Maße geblendet, während in gesunden Tagen bei mir, wie wohl bei anderen Menschen ein minutenlanges Hineinsehen in die Sonne gar nicht möglich gewesen wäre.“
-
-<!-- id: freud-08-13-0098 -->
-
-<a id="freud-08-13-0098"></a>
-
-<!-- gw-pages: 290,291 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 154 -->
-<!-- gw-type: body -->
-
-Ich bin für die Eintönigkeit der psychoanalytischen Lösungen nicht verantwortlich, wenn ich geltend mache, daß die Sonne nichts anderes ist als wiederum ein sublimiertes Symbol des Vaters. Die Symbolik setzt sich hier über das grammatikalische Geschlecht hinaus; wenigstens im Deutschen, denn in den meisten anderen Sprachen ist die Sonne ein Maskulinum. Ihr Widerpart in dieser Spiegelung des Elternpaares ist die allgemein so bezeichnete „Mutter Erde“. In der psychoanalytischen Auflösung pathogener Phantasien bei Neurotikern findet man oft genug die Bestätigung für diesen Satz. Auf die Beziehung zu kosmischen Mythen will ich nur mit diesem einen Wort verweisen. Einer meiner Patienten, der seinen Vater früh verloren hatte und in allem Großen und Erhabenen der Natur wiederzufinden suchte, machte es mir wahrscheinlich, daß der Hymnus Nietzsches „Vor Sonnenaufgang" der gleichen Sehnsucht Ausdruck gebe.[²](#freud-08-13-0228) Ein anderer, der in seiner Neurose nach dem Tode des Vaters den ersten Angst- und Schwindelanfall bekam, als ihn die Sonne während der Gartenarbeit mit dem Spaten beschien, vertrat selbständig die Deutung, er habe sich geängstigt, weil ihm der Vater zugeschaut, wie er mit einem scharfen Instrument die Mutter bearbeitete. Als ich nüchternen Einspruch wagte, machte er seine Auffassung durch die Mitteilung plausibler, er habe den Vater schon bei Lebzeiten mit der Sonne verglichen, allerdings damals in parodierender Absicht. So oft er gefragt worden sei, wohin sein Vater in diesem Sommer gehe, habe er die Antwort mit den tönenden Worten des „Prologs im Himmel“ gegeben:
+> [50)](#freud-08-13-0097) (S. 139, Anmerkung): „Übrigens gewährt mir auch jetzt noch die Sonne zum Teil ein anderes Bild, als ich in den Zeiten vor meiner Krankheit von ihr hatte. Ihre Strahlen erbleichen vor mir, wenn ich gegen dieselbe gewendet laut spreche. Ich kann ruhig in die Sonne sehen und werde davon nur in sehr bescheidenem Maße geblendet, während in gesunden Tagen bei mir, wie wohl bei anderen Menschen ein minutenlanges Hineinsehen in die Sonne gar nicht möglich gewesen wäre.“
 
 <!-- id: freud-08-13-0227 -->
 
@@ -1786,11 +1845,24 @@ Ich bin für die Eintönigkeit der psychoanalytischen Lösungen nicht verantwort
 
 <!-- gw-pages: 290 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 155 -->
+<!-- gw-order: 154 -->
 <!-- gw-note-anchor: freud-08-13-0097 -->
+<!-- gw-note-number: 51 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0097) S. 88: „Dieser wird jetzt (seit Juli 1894) von den zu mir redenden Stimmen mit der Sonne geradezu identifiziert.‘
+> [51)](#freud-08-13-0097) S. 88: „Dieser wird jetzt (seit Juli 1894) von den zu mir redenden Stimmen mit der Sonne geradezu identifiziert.‘
+
+<!-- id: freud-08-13-0098 -->
+
+<a id="freud-08-13-0098"></a>
+
+<!-- gw-pages: 290,291 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 155 -->
+<!-- gw-type: body -->
+
+Ich bin für die Eintönigkeit der psychoanalytischen Lösungen nicht verantwortlich, wenn ich geltend mache, daß die Sonne nichts anderes ist als wiederum ein sublimiertes Symbol des Vaters. Die Symbolik setzt sich hier über das grammatikalische Geschlecht hinaus; wenigstens im Deutschen, denn in den meisten anderen Sprachen ist die Sonne ein Maskulinum. Ihr Widerpart in dieser Spiegelung des Elternpaares ist die allgemein so bezeichnete „Mutter Erde“. In der psychoanalytischen Auflösung pathogener Phantasien bei Neurotikern findet man oft genug die Bestätigung für diesen Satz. Auf die Beziehung zu kosmischen Mythen will ich nur mit diesem einen Wort verweisen. Einer meiner Patienten, der seinen Vater früh verloren hatte und in allem Großen und Erhabenen der Natur wiederzufinden suchte, machte es mir wahrscheinlich, daß der Hymnus Nietzsches „Vor Sonnenaufgang" der gleichen Sehnsucht Ausdruck gebe.[⁵²](#freud-08-13-0228) Ein anderer, der in seiner Neurose nach dem Tode des Vaters den ersten Angst- und Schwindelanfall bekam, als ihn die Sonne während der Gartenarbeit mit dem Spaten beschien, vertrat selbständig die Deutung, er habe sich geängstigt, weil ihm der Vater zugeschaut, wie er mit einem scharfen Instrument die Mutter bearbeitete. Als ich nüchternen Einspruch wagte, machte er seine Auffassung durch die Mitteilung plausibler, er habe den Vater schon bei Lebzeiten mit der Sonne verglichen, allerdings damals in parodierender Absicht. So oft er gefragt worden sei, wohin sein Vater in diesem Sommer gehe, habe er die Antwort mit den tönenden Worten des „Prologs im Himmel“ gegeben:
 
 <!-- id: freud-08-13-0228 -->
 
@@ -1800,9 +1872,11 @@ Ich bin für die Eintönigkeit der psychoanalytischen Lösungen nicht verantwort
 <!-- gw-status: collated -->
 <!-- gw-order: 156 -->
 <!-- gw-note-anchor: freud-08-13-0098 -->
+<!-- gw-note-number: 52 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0098) „Also sprach Zarathustra.“ Dritter Teil. — Auch Nietzsche hatte seinen Vater nur als Kind gekannt.
+> [52)](#freud-08-13-0098) „Also sprach Zarathustra.“ Dritter Teil. — Auch Nietzsche hatte seinen Vater nur als Kind gekannt.
 
 <!-- id: freud-08-13-0229 -->
 
@@ -1846,7 +1920,7 @@ Der Vater pflegte jedes Jahr auf ärztlichen Rat den Kurort Marienbad zu besuche
 <!-- gw-order: 160 -->
 <!-- gw-type: body -->
 
-Wir befinden uns also auch im Falle Schreber auf dem wohlvertrauten Boden des Vaterkomplexes.[¹](#freud-08-13-0231) Wenn sich dem Kranken der Kampf mit Flechsig als ein Konflikt mit Gott enthüllt, so müssen wir diesen in einen infantilen Konflikt mit dem geliebten Vater übersetzen, dessen uns unbekannte Einzelheiten den Inhalt des Wahns bestimmt haben. Es fehlt nichts von dem Material, das sonst durch die Analyse in solchen Fällen aufgedeckt wird, alles ist durch irgend welche Andeutungen vertreten. Der Vater erscheint in diesen Kindererlebnissen als der Störer der vom Kinde gesuchten, meist autoerotischen Befriedigung, die in der Phantasie später oft durch eine minder ruhmlose ersetzt wird.[²](#freud-08-13-0232) Im Ausgang des Schreberschen Wahnes feiert die infantile Sexualstrebung einen großartigen Triumph; die Wollust wird gottesfürchtig, Gott selbst (der Vater) läßt nicht ab, sie von dem Kranken zu fordern. Die gefürchtetste Drohung des Vaters, die der Kastration, hat der zuerst bekämpften und dann akzeptierten Wunschphantasie der Verwandlung in ein Weib geradezu den Stoff geliehen. Der Hinweis auf eine Verschuldung, die durch die Ersatzbildung „Seelenmord“ gedeckt wird, ist überdeutlich. Der Oberwärter wird mit jenem Hausgenossen v. W. identisch gefunden, der ihn nach Angabe der Stimmen fälschlich der Onanie beschuldigt hat (S. 108). Die Stimmen sagen, gleichsam in der Begründung der Kastrationsdrohung (S. 127): „Sie sollen nämlich als wollüstigen Ausschweifungen ergeben dargestellt werden.“[¹](#freud-08-13-0233) Endlich ist der Denkzwang (S. 47), dem sich der Kranke unterwirft, weil er annimmt, Gott werde glauben, er sei blödsinnig geworden, und sich von ihm zurückziehen, wenn er einen Moment zu denken aussetze, die uns auch anderswoher bekannte Reaktion gegen die Drohung oder Befürchtung, man werde durch sexuelle Betätigung, speziell durch Onanie, den Verstand verlieren.[²](#freud-08-13-0234) Bei der Unsumme hypochondrischer Wahnideen,[³](#freud-08-13-0235) die der Kranke entwickelt, ist vielleicht kein großer Wert darauf zu legen, daß sich einige derselben mit den hypochondrischen Befürchtungen der Onanisten wörtlich decken.[⁴](#freud-08-13-0236)
+Wir befinden uns also auch im Falle Schreber auf dem wohlvertrauten Boden des Vaterkomplexes.[⁵³](#freud-08-13-0231) Wenn sich dem Kranken der Kampf mit Flechsig als ein Konflikt mit Gott enthüllt, so müssen wir diesen in einen infantilen Konflikt mit dem geliebten Vater übersetzen, dessen uns unbekannte Einzelheiten den Inhalt des Wahns bestimmt haben. Es fehlt nichts von dem Material, das sonst durch die Analyse in solchen Fällen aufgedeckt wird, alles ist durch irgend welche Andeutungen vertreten. Der Vater erscheint in diesen Kindererlebnissen als der Störer der vom Kinde gesuchten, meist autoerotischen Befriedigung, die in der Phantasie später oft durch eine minder ruhmlose ersetzt wird.[⁵⁴](#freud-08-13-0232) Im Ausgang des Schreberschen Wahnes feiert die infantile Sexualstrebung einen großartigen Triumph; die Wollust wird gottesfürchtig, Gott selbst (der Vater) läßt nicht ab, sie von dem Kranken zu fordern. Die gefürchtetste Drohung des Vaters, die der Kastration, hat der zuerst bekämpften und dann akzeptierten Wunschphantasie der Verwandlung in ein Weib geradezu den Stoff geliehen. Der Hinweis auf eine Verschuldung, die durch die Ersatzbildung „Seelenmord“ gedeckt wird, ist überdeutlich. Der Oberwärter wird mit jenem Hausgenossen v. W. identisch gefunden, der ihn nach Angabe der Stimmen fälschlich der Onanie beschuldigt hat (S. 108). Die Stimmen sagen, gleichsam in der Begründung der Kastrationsdrohung (S. 127): „Sie sollen nämlich als wollüstigen Ausschweifungen ergeben dargestellt werden.“[⁵⁵](#freud-08-13-0233) Endlich ist der Denkzwang (S. 47), dem sich der Kranke unterwirft, weil er annimmt, Gott werde glauben, er sei blödsinnig geworden, und sich von ihm zurückziehen, wenn er einen Moment zu denken aussetze, die uns auch anderswoher bekannte Reaktion gegen die Drohung oder Befürchtung, man werde durch sexuelle Betätigung, speziell durch Onanie, den Verstand verlieren.[⁵⁶](#freud-08-13-0234) Bei der Unsumme hypochondrischer Wahnideen,[⁵⁷](#freud-08-13-0235) die der Kranke entwickelt, ist vielleicht kein großer Wert darauf zu legen, daß sich einige derselben mit den hypochondrischen Befürchtungen der Onanisten wörtlich decken.[⁵⁸](#freud-08-13-0236)
 
 <!-- id: freud-08-13-0231 -->
 
@@ -1856,9 +1930,11 @@ Wir befinden uns also auch im Falle Schreber auf dem wohlvertrauten Boden des Va
 <!-- gw-status: collated -->
 <!-- gw-order: 161 -->
 <!-- gw-note-anchor: freud-08-13-0101 -->
+<!-- gw-note-number: 53 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0101) Wie auch die „feminine Wunschphantasie“ Schrebers nur eine der typischen Gestaltungen des infantilen Kernkomplexes ist.
+> [53)](#freud-08-13-0101) Wie auch die „feminine Wunschphantasie“ Schrebers nur eine der typischen Gestaltungen des infantilen Kernkomplexes ist.
 
 <!-- id: freud-08-13-0232 -->
 
@@ -1868,9 +1944,11 @@ Wir befinden uns also auch im Falle Schreber auf dem wohlvertrauten Boden des Va
 <!-- gw-status: collated -->
 <!-- gw-order: 162 -->
 <!-- gw-note-anchor: freud-08-13-0101 -->
+<!-- gw-note-number: 54 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0101) Vgl. die Bemerkungen zur Analyse des „Rattenmannes“. (Band VII,S. 427).
+> [54)](#freud-08-13-0101) Vgl. die Bemerkungen zur Analyse des „Rattenmannes“. (Band VII,S. 427).
 
 <!-- id: freud-08-13-0233 -->
 
@@ -1880,9 +1958,11 @@ Wir befinden uns also auch im Falle Schreber auf dem wohlvertrauten Boden des Va
 <!-- gw-status: collated -->
 <!-- gw-order: 163 -->
 <!-- gw-note-anchor: freud-08-13-0101 -->
+<!-- gw-note-number: 55 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0101) Die Systeme des „Darstellens und Aufschreibens“ (S. 126) deuten in Verbindung mit den „geprüften Seelen“ auf Schulerlebnisse hin.
+> [55)](#freud-08-13-0101) Die Systeme des „Darstellens und Aufschreibens“ (S. 126) deuten in Verbindung mit den „geprüften Seelen“ auf Schulerlebnisse hin.
 
 <!-- id: freud-08-13-0234 -->
 
@@ -1892,9 +1972,11 @@ Wir befinden uns also auch im Falle Schreber auf dem wohlvertrauten Boden des Va
 <!-- gw-status: collated -->
 <!-- gw-order: 164 -->
 <!-- gw-note-anchor: freud-08-13-0101 -->
+<!-- gw-note-number: 56 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0101) (S. 206): „Daß dies das erstrebte Ziel sei, wurde früher ganz offen in der vom oberen Gott ausgehenden, unzählige Male von mir gehörten Phrase ‚Wir wollen Ihnen den Verstand zerstören‘ eingestanden.“
+> [56)](#freud-08-13-0101) (S. 206): „Daß dies das erstrebte Ziel sei, wurde früher ganz offen in der vom oberen Gott ausgehenden, unzählige Male von mir gehörten Phrase ‚Wir wollen Ihnen den Verstand zerstören‘ eingestanden.“
 
 <!-- id: freud-08-13-0235 -->
 
@@ -1904,9 +1986,11 @@ Wir befinden uns also auch im Falle Schreber auf dem wohlvertrauten Boden des Va
 <!-- gw-status: collated -->
 <!-- gw-order: 165 -->
 <!-- gw-note-anchor: freud-08-13-0101 -->
+<!-- gw-note-number: 57 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-08-13-0101) Ich will es nicht unterlassen hier zu bemerken, daß ich eine Theorie der Paranoia erst dann für vertrauenswert halten werde, wenn es ihr gelungen ist, die fast regelmäßigen hypochondrischen Begleitsymptome in ihren Zusammenhang einzufügen. Es scheint mir, daß der Hypochondrie dieselbe Stellung zur Paranoia zukommt wie der Angstneurose zur Hysterie.
+> [57)](#freud-08-13-0101) Ich will es nicht unterlassen hier zu bemerken, daß ich eine Theorie der Paranoia erst dann für vertrauenswert halten werde, wenn es ihr gelungen ist, die fast regelmäßigen hypochondrischen Begleitsymptome in ihren Zusammenhang einzufügen. Es scheint mir, daß der Hypochondrie dieselbe Stellung zur Paranoia zukommt wie der Angstneurose zur Hysterie.
 
 <!-- id: freud-08-13-0236 -->
 
@@ -1916,9 +2000,11 @@ Wir befinden uns also auch im Falle Schreber auf dem wohlvertrauten Boden des Va
 <!-- gw-status: collated -->
 <!-- gw-order: 166 -->
 <!-- gw-note-anchor: freud-08-13-0101 -->
+<!-- gw-note-number: 58 -->
+<!-- gw-note-print: ⁴ / 4) -->
 <!-- gw-type: note -->
 
-> [4)](#freud-08-13-0101) (S. 154): „Man versuchte mir daher das Rückenmark auszupumpen, was durch sogenannte ‚kleine Männer‘, die man mir in die Füße setzte, geschah. Über diese ‚kleinen Männer‘, die mit der bereits in Kap. VI besprochenen Erscheinung einige Verwandtschaft zeigten, werde ich später noch Weiteres mitteilen; in der Regel waren es je zwei, ein ‚kleiner Flechsig‘ und ein ‚kleiner v. W.‘, deren Stimme ich auch in meinen Füßen vernahm.“ — v. W. ist der nämliche, von dem die Onanie-Beschuldigung ausging. Die „kleinen Männer“ bezeichnet Schreber selbst als eine der merkwürdigsten und in gewisser Beziehung rätselhaftesten Erscheinungen (S. 157). Es scheint, daß sie einer Verdichtung von Kindern und — Spermatozoen entsprungen sind.
+> [58)](#freud-08-13-0101) (S. 154): „Man versuchte mir daher das Rückenmark auszupumpen, was durch sogenannte ‚kleine Männer‘, die man mir in die Füße setzte, geschah. Über diese ‚kleinen Männer‘, die mit der bereits in Kap. VI besprochenen Erscheinung einige Verwandtschaft zeigten, werde ich später noch Weiteres mitteilen; in der Regel waren es je zwei, ein ‚kleiner Flechsig‘ und ein ‚kleiner v. W.‘, deren Stimme ich auch in meinen Füßen vernahm.“ — v. W. ist der nämliche, von dem die Onanie-Beschuldigung ausging. Die „kleinen Männer“ bezeichnet Schreber selbst als eine der merkwürdigsten und in gewisser Beziehung rätselhaftesten Erscheinungen (S. 157). Es scheint, daß sie einer Verdichtung von Kindern und — Spermatozoen entsprungen sind.
 
 <!-- id: freud-08-13-0102 -->
 
@@ -1940,7 +2026,7 @@ Wer in der Deutung dreister wäre als ich oder durch Beziehungen zur Familie Sch
 <!-- gw-order: 168 -->
 <!-- gw-type: body -->
 
-Zur Begründung jenes um die feminine Wunschphantasie ausgebrochenen Konflikts darf ich vielleicht noch ein Wort hinzufügen. Wir wissen, daß wir die Aufgabe haben, das Hervortreten einer Wunschphantasie mit einer Versagung, einer Entbehrung im realen Leben in Zusammenhang zu bringen. Nun gesteht uns Schreber eine solche Entbehrung ein. Seine sonst als glücklich geschilderte Ehe brachte ihm nicht den Kindersegen, vor allem nicht den Sohn, der ihn für den Verlust von Vater und Bruder getröstet hätte, auf den die unbefriedigte homosexuelle Zärtlichkeit hätte abströmen können.[¹](#freud-08-13-0237) Sein Geschlecht drohte auszusterben und es scheint, daß er stolz genug war auf seine Abstammung und Familie (S. 24). „Die Flechsigs und die Schrebers gehörten nämlich beide, wie der Ausdruck lautete, ‚dem höchsten himmlischen Adel‘ an. Die Schrebers führten insbesondere den Titel ‚Markgrafen von Tuscien und Tasmanien‘, entsprechend einer Gewohnheit der Seelen, sich, einer Art persönlicher Eitelkeit folgend, mit etwas hochtrabenden irdischen Titeln zu schmücken.“[¹](#freud-08-13-0238) Der große Napoleon ließ sich, wiewohl erst nach schweren inneren Kämpfen, von seiner Josefine scheiden, weil sie die Dynastie nicht fortsetzen konnte;[²](#freud-08-13-0239) Dr. Schreber mochte die Phantasie gebildet haben, wenn er ein Weib wäre, würde er das Kinderbekommen besser treffen, und fand so den Weg, sich in die feminine Einstellung zum Vater in den ersten Kinderjahren zurück zu versetzen. Der später immer weiter in die Zukunft geschobene Wahn, daß die Welt durch seine Entmannung mit „neuen Menschen aus Schreberschem Geist“ (S. 288) bevölkert würde, war also auch zur Abhilfe seiner Kinderlosigkeit bestimmt. Wenn die „kleinen Männer“, die Schreber selbst so rätselhaft findet, Kinder sind, so finden wir es durchaus verständlich, daß sie auf seinem Kopfe in großer Anzahl versammelt stehen (S. 158); es sind ja wirklich die „Kinder seines Geistes“. (Vgl. die Bemerkung über die Darstellung der Abstammung vom Vater und über die Geburt der Athene in der Krankengeschichte des „Rattenmannes“. Band VII, S. 449, 450).
+Zur Begründung jenes um die feminine Wunschphantasie ausgebrochenen Konflikts darf ich vielleicht noch ein Wort hinzufügen. Wir wissen, daß wir die Aufgabe haben, das Hervortreten einer Wunschphantasie mit einer Versagung, einer Entbehrung im realen Leben in Zusammenhang zu bringen. Nun gesteht uns Schreber eine solche Entbehrung ein. Seine sonst als glücklich geschilderte Ehe brachte ihm nicht den Kindersegen, vor allem nicht den Sohn, der ihn für den Verlust von Vater und Bruder getröstet hätte, auf den die unbefriedigte homosexuelle Zärtlichkeit hätte abströmen können.[⁵⁹](#freud-08-13-0237) Sein Geschlecht drohte auszusterben und es scheint, daß er stolz genug war auf seine Abstammung und Familie (S. 24). „Die Flechsigs und die Schrebers gehörten nämlich beide, wie der Ausdruck lautete, ‚dem höchsten himmlischen Adel‘ an. Die Schrebers führten insbesondere den Titel ‚Markgrafen von Tuscien und Tasmanien‘, entsprechend einer Gewohnheit der Seelen, sich, einer Art persönlicher Eitelkeit folgend, mit etwas hochtrabenden irdischen Titeln zu schmücken.“[⁶⁰](#freud-08-13-0238) Der große Napoleon ließ sich, wiewohl erst nach schweren inneren Kämpfen, von seiner Josefine scheiden, weil sie die Dynastie nicht fortsetzen konnte;[⁶¹](#freud-08-13-0239) Dr. Schreber mochte die Phantasie gebildet haben, wenn er ein Weib wäre, würde er das Kinderbekommen besser treffen, und fand so den Weg, sich in die feminine Einstellung zum Vater in den ersten Kinderjahren zurück zu versetzen. Der später immer weiter in die Zukunft geschobene Wahn, daß die Welt durch seine Entmannung mit „neuen Menschen aus Schreberschem Geist“ (S. 288) bevölkert würde, war also auch zur Abhilfe seiner Kinderlosigkeit bestimmt. Wenn die „kleinen Männer“, die Schreber selbst so rätselhaft findet, Kinder sind, so finden wir es durchaus verständlich, daß sie auf seinem Kopfe in großer Anzahl versammelt stehen (S. 158); es sind ja wirklich die „Kinder seines Geistes“. (Vgl. die Bemerkung über die Darstellung der Abstammung vom Vater und über die Geburt der Athene in der Krankengeschichte des „Rattenmannes“. Band VII, S. 449, 450).
 
 <!-- id: freud-08-13-0237 -->
 
@@ -1950,9 +2036,11 @@ Zur Begründung jenes um die feminine Wunschphantasie ausgebrochenen Konflikts d
 <!-- gw-status: collated -->
 <!-- gw-order: 169 -->
 <!-- gw-note-anchor: freud-08-13-0103 -->
+<!-- gw-note-number: 59 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0103) (S. 36): „Nach der Genesung von meiner ersten Krankheit habe ich acht, im ganzen recht glückliche, auch an äußeren Ehren reiche und nur durch die mehrmalige Vereitelung der Hoffnung auf Kindersegen zeitweilig getrübte Jahre mit meiner Frau verlebt.‘“
+> [59)](#freud-08-13-0103) (S. 36): „Nach der Genesung von meiner ersten Krankheit habe ich acht, im ganzen recht glückliche, auch an äußeren Ehren reiche und nur durch die mehrmalige Vereitelung der Hoffnung auf Kindersegen zeitweilig getrübte Jahre mit meiner Frau verlebt.‘“
 
 <!-- id: freud-08-13-0238 -->
 
@@ -1962,9 +2050,11 @@ Zur Begründung jenes um die feminine Wunschphantasie ausgebrochenen Konflikts d
 <!-- gw-status: collated -->
 <!-- gw-order: 170 -->
 <!-- gw-note-anchor: freud-08-13-0103 -->
+<!-- gw-note-number: 60 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0103) Im Anschluß an diese Äußerung, die den liebenswürdigen Spott gesunder Tage im Wahne bewahrt hat, verfolgt er die Beziehungen zwischen den Familien Flechsig und Schreber in frühere Jahrhunderte zurück, wie ein Bräutigam, der nicht begreifen kann, wie er so lange Jahre ohne Beziehung zur Geliebten leben konnte, ihre Bekanntschaft durchaus schon in früheren Zeiten gemacht haben will.
+> [60)](#freud-08-13-0103) Im Anschluß an diese Äußerung, die den liebenswürdigen Spott gesunder Tage im Wahne bewahrt hat, verfolgt er die Beziehungen zwischen den Familien Flechsig und Schreber in frühere Jahrhunderte zurück, wie ein Bräutigam, der nicht begreifen kann, wie er so lange Jahre ohne Beziehung zur Geliebten leben konnte, ihre Bekanntschaft durchaus schon in früheren Zeiten gemacht haben will.
 
 <!-- id: freud-08-13-0239 -->
 
@@ -1974,9 +2064,11 @@ Zur Begründung jenes um die feminine Wunschphantasie ausgebrochenen Konflikts d
 <!-- gw-status: collated -->
 <!-- gw-order: 171 -->
 <!-- gw-note-anchor: freud-08-13-0103 -->
+<!-- gw-note-number: 61 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0103) In dieser Hinsicht ist eine Verwahrung des Patienten gegen Angaben des ärztlichen Gutachtens erwähnenswert (S. 436): „Ich habe niemals mit dem Gedanken einer Scheidung gespielt oder Gleichgültigkeit gegen das Fortbestehen des ehelichen Bandes zu erkennen gegeben, wie man nach der Ausdrucksweise des Gutachtens, ‚ich sei alsbald mit der Andeutung bei der Hand, daß meine Frau sich scheiden lassen könne‘, annehmen möchte."
+> [61)](#freud-08-13-0103) In dieser Hinsicht ist eine Verwahrung des Patienten gegen Angaben des ärztlichen Gutachtens erwähnenswert (S. 436): „Ich habe niemals mit dem Gedanken einer Scheidung gespielt oder Gleichgültigkeit gegen das Fortbestehen des ehelichen Bandes zu erkennen gegeben, wie man nach der Ausdrucksweise des Gutachtens, ‚ich sei alsbald mit der Andeutung bei der Hand, daß meine Frau sich scheiden lassen könne‘, annehmen möchte."
 
 <!-- id: freud-08-13-0240 -->
 
@@ -2020,18 +2112,7 @@ Wir haben bisher den den Fall Schreber beherrschenden Vaterkomplex und die zentr
 <!-- gw-order: 175 -->
 <!-- gw-type: body -->
 
-Um so bedeutungsvoller ist es, wenn wir durch die Erfahrung gemahnt werden, gerade der homosexuellen Wunschphantasie eine innigere, vielleicht eine konstante Beziehung zur Krankheitsform zuzusprechen. Meiner eigenen Erfahrung hierüber mißtrauend, habe ich in den letzten Jahren mit meinen Freunden C. G. Jung in Zürich und S. Ferenczi in Budapest eine Anzahl von Fällen paranoider Erkrankung aus deren Beobachtung auf diesen einen Punkt hin untersucht. Es waren Männer wie Frauen, deren Krankengeschichten uns als Untersuchungsmaterial vorlagen, verschieden durch Rasse, Beruf und sozialen Rang, und wir sahen mit Überraschung, wie deutlich in all diesen Fällen die Abwehr des homosexuellen Wunsches im Mittelpunkte des Krankheitskonfliktes zu erkennen war, wie sie alle an der Bewältigung ihrer unbewußt verstärkten Homosexualität gescheitert waren.[¹](#freud-08-13-0242) Es entsprach gewiß nicht unserer Erwartung. Gerade bei der Paranoia ist die sexuelle Ätiologie keineswegs evident, dagegen drängen sich soziale Kränkungen und Zurücksetzungen, besonders für den Mann, in der Verursachung der Paranoia auffällig hervor. Es wird nun aber nur geringe Vertiefung erfordert, um an diesen sozialen Schädigungen die Beteiligung der homosexuellen Komponente des Gefühlslebens als das eigentlich Wirksame zu erkennen. Solange die normale Betätigung den Einblick in die Tiefen des Seelenlebens verwehrt, darf man es ja bezweifeln, daß die Gefühlsbeziehungen eines Individuums zu seinen Nebenmenschen im sozialen Leben faktisch oder genetisch mit der Erotik etwas zu schaffen haben. Der Wahn deckt diese Beziehungen regelmäßig auf und führt das soziale Gefühl bis auf seine Wurzel im grobsinnlichen erotischen Wunsch zurück. Auch Dr. Schreber, dessen Wahn in einer unmöglich zu verkennenden homosexuellen Wunschphantasie gipfelt, hatte in den Zeiten der Gesundheit — allen Berichten zufolge — kein Anzeichen von Homosexualität im vulgären Sinne geboten.
-
-<!-- id: freud-08-13-0107 -->
-
-<a id="freud-08-13-0107"></a>
-
-<!-- gw-pages: 296,297 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 176 -->
-<!-- gw-type: body -->
-
-Ich meine, es ist weder überflüssig noch unberechtigt, wenn ich zu zeigen versuche, daß unser heutiges, durch Psychoanalyse gewonnenes Verständnis der Seelenvorgänge uns bereits das Verständnis für die Rolle des homosexuellen Wunsches bei der Erkrankung an Paranoia vermitteln kann. Untersuchungen der letzten Zeit[²](#freud-08-13-0243) haben uns auf ein Stadium in der Entwicklungsgeschichte der Libido aufmerksam gemacht, welches auf dem Wege vom Autoerotismus zur Objektliebe durchschritten wird.[¹](#freud-08-13-0244) Man hat es als Narzissismus bezeichnet; ich ziehe den vielleicht minder korrekten, aber kürzeren und weniger übelklingenden Namen Narzißmus vor. Es besteht darin, daß das in der Entwicklung begriffene Individuum, welches seine autoerotisch arbeitenden Sexualtriebe zu einer Einheit zusammenfaßt, um ein Liebesobjekt zu gewinnen, zunächst sich selbst, seinen eigenen Körper zum Liebesobjekt nimmt, ehe es von diesem zur Objektwahl einer fremden Person übergeht. Eine solche zwischen Autoerotismus und Objektwahl vermittelnde Phase ist vielleicht normalerweise unerläßlich; es scheint, daß viele Personen ungewöhnlich lange in ihr aufgehalten werden, und daß von diesem Zustande viel für spätere Entwicklungsstufen erübrigt. An diesem zum Liebesobjekt genommenen Selbst können bereits die Genitalien die Hauptsache sein. Der weitere Weg führt zur Wahl eines Objekts mit ähnlichen Genitalien, also über die homosexuelle Objektwahl, zur Heterosexualität. Wir nehmen an, daß die später manifest Homosexuellen sich von der Anforderung der den eigenen gleichen Genitalien beim Objekt nie frei gemacht haben, wobei den kindlichen Sexualtheorien, die beiden Geschlechtern zunächst die gleichen Genitalien zuschreiben, ein erheblicher Einfluß zukommt.
+Um so bedeutungsvoller ist es, wenn wir durch die Erfahrung gemahnt werden, gerade der homosexuellen Wunschphantasie eine innigere, vielleicht eine konstante Beziehung zur Krankheitsform zuzusprechen. Meiner eigenen Erfahrung hierüber mißtrauend, habe ich in den letzten Jahren mit meinen Freunden C. G. Jung in Zürich und S. Ferenczi in Budapest eine Anzahl von Fällen paranoider Erkrankung aus deren Beobachtung auf diesen einen Punkt hin untersucht. Es waren Männer wie Frauen, deren Krankengeschichten uns als Untersuchungsmaterial vorlagen, verschieden durch Rasse, Beruf und sozialen Rang, und wir sahen mit Überraschung, wie deutlich in all diesen Fällen die Abwehr des homosexuellen Wunsches im Mittelpunkte des Krankheitskonfliktes zu erkennen war, wie sie alle an der Bewältigung ihrer unbewußt verstärkten Homosexualität gescheitert waren.[⁶²](#freud-08-13-0242) Es entsprach gewiß nicht unserer Erwartung. Gerade bei der Paranoia ist die sexuelle Ätiologie keineswegs evident, dagegen drängen sich soziale Kränkungen und Zurücksetzungen, besonders für den Mann, in der Verursachung der Paranoia auffällig hervor. Es wird nun aber nur geringe Vertiefung erfordert, um an diesen sozialen Schädigungen die Beteiligung der homosexuellen Komponente des Gefühlslebens als das eigentlich Wirksame zu erkennen. Solange die normale Betätigung den Einblick in die Tiefen des Seelenlebens verwehrt, darf man es ja bezweifeln, daß die Gefühlsbeziehungen eines Individuums zu seinen Nebenmenschen im sozialen Leben faktisch oder genetisch mit der Erotik etwas zu schaffen haben. Der Wahn deckt diese Beziehungen regelmäßig auf und führt das soziale Gefühl bis auf seine Wurzel im grobsinnlichen erotischen Wunsch zurück. Auch Dr. Schreber, dessen Wahn in einer unmöglich zu verkennenden homosexuellen Wunschphantasie gipfelt, hatte in den Zeiten der Gesundheit — allen Berichten zufolge — kein Anzeichen von Homosexualität im vulgären Sinne geboten.
 
 <!-- id: freud-08-13-0242 -->
 
@@ -2039,11 +2120,24 @@ Ich meine, es ist weder überflüssig noch unberechtigt, wenn ich zu zeigen vers
 
 <!-- gw-pages: 296 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 177 -->
+<!-- gw-order: 176 -->
 <!-- gw-note-anchor: freud-08-13-0106 -->
+<!-- gw-note-number: 62 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0106) Eine weitere Bestätigung findet sich in der Analyse des Paranoiden J. B. von A. Maeder (Psychologische Untersuchungen an Dementia praecox-Kranken. Jahrbuch für psychoanalyt. und psychopath. Forschungen, II., 1910). Ich bedauere, daß ich diese Arbeit zur Zeit der Abfassung der meinigen noch nicht lesen konnte.
+> [62)](#freud-08-13-0106) Eine weitere Bestätigung findet sich in der Analyse des Paranoiden J. B. von A. Maeder (Psychologische Untersuchungen an Dementia praecox-Kranken. Jahrbuch für psychoanalyt. und psychopath. Forschungen, II., 1910). Ich bedauere, daß ich diese Arbeit zur Zeit der Abfassung der meinigen noch nicht lesen konnte.
+
+<!-- id: freud-08-13-0107 -->
+
+<a id="freud-08-13-0107"></a>
+
+<!-- gw-pages: 296,297 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 177 -->
+<!-- gw-type: body -->
+
+Ich meine, es ist weder überflüssig noch unberechtigt, wenn ich zu zeigen versuche, daß unser heutiges, durch Psychoanalyse gewonnenes Verständnis der Seelenvorgänge uns bereits das Verständnis für die Rolle des homosexuellen Wunsches bei der Erkrankung an Paranoia vermitteln kann. Untersuchungen der letzten Zeit[⁶³](#freud-08-13-0243) haben uns auf ein Stadium in der Entwicklungsgeschichte der Libido aufmerksam gemacht, welches auf dem Wege vom Autoerotismus zur Objektliebe durchschritten wird.[⁶⁴](#freud-08-13-0244) Man hat es als Narzissismus bezeichnet; ich ziehe den vielleicht minder korrekten, aber kürzeren und weniger übelklingenden Namen Narzißmus vor. Es besteht darin, daß das in der Entwicklung begriffene Individuum, welches seine autoerotisch arbeitenden Sexualtriebe zu einer Einheit zusammenfaßt, um ein Liebesobjekt zu gewinnen, zunächst sich selbst, seinen eigenen Körper zum Liebesobjekt nimmt, ehe es von diesem zur Objektwahl einer fremden Person übergeht. Eine solche zwischen Autoerotismus und Objektwahl vermittelnde Phase ist vielleicht normalerweise unerläßlich; es scheint, daß viele Personen ungewöhnlich lange in ihr aufgehalten werden, und daß von diesem Zustande viel für spätere Entwicklungsstufen erübrigt. An diesem zum Liebesobjekt genommenen Selbst können bereits die Genitalien die Hauptsache sein. Der weitere Weg führt zur Wahl eines Objekts mit ähnlichen Genitalien, also über die homosexuelle Objektwahl, zur Heterosexualität. Wir nehmen an, daß die später manifest Homosexuellen sich von der Anforderung der den eigenen gleichen Genitalien beim Objekt nie frei gemacht haben, wobei den kindlichen Sexualtheorien, die beiden Geschlechtern zunächst die gleichen Genitalien zuschreiben, ein erheblicher Einfluß zukommt.
 
 <!-- id: freud-08-13-0243 -->
 
@@ -2053,20 +2147,11 @@ Ich meine, es ist weder überflüssig noch unberechtigt, wenn ich zu zeigen vers
 <!-- gw-status: collated -->
 <!-- gw-order: 178 -->
 <!-- gw-note-anchor: freud-08-13-0107 -->
+<!-- gw-note-number: 63 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0107) I. Sadger, Ein Fall von multipler Perversion mit hysterischen Absenzen. Jahrbuch f. psychoanalyt. Forschungen, II. B., 1910. — Freud, Eine Kindheitserinnerung des Leonardo da Vinci. Schriften zur angewandten Seelenkunde, Heft VII, 1910, 5. Aufl. 1923. &#91;Enthalten in diesem Bande.&#93;
-
-<!-- id: freud-08-13-0108 -->
-
-<a id="freud-08-13-0108"></a>
-
-<!-- gw-pages: 297,298 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 179 -->
-<!-- gw-type: body -->
-
-Nach der Erreichung der heterosexuellen Objektwahl werden die homosexuellen Strebungen nicht etwa aufgehoben oder eingestellt, sondern bloß vom Sexualziel abgedrängt und neuen Verwendungen zugeführt. Sie treten nun mit Anteilen der Ichtriebe zusammen, um mit ihnen als „angelehnte“ Komponenten die sozialen Triebe zu konstituieren, und stellen so den Beitrag der Erotik zur Freundschaft, Kameradschaft, zum Gemeinsinn und zur allgemeinen Menschenliebe dar. Wie groß diese Beiträge aus erotischer Quelle mit Hemmung des Sexualziels eigentlich sind, würde man aus den normalen sozialen Beziehungen der Menschen kaum erraten. Es gehört aber in den gleichen Zusammenhang, daß gerade manifest Homosexuelle und unter ihnen wieder solche, die der sinnlichen Betätigung widerstreben, sich durch besonders intensive Beteiligung an den allgemeinen, an den durch Sublimierung der Erotik hervorgegangenen Interessen der Menschheit auszeichnen.
+> [63)](#freud-08-13-0107) I. Sadger, Ein Fall von multipler Perversion mit hysterischen Absenzen. Jahrbuch f. psychoanalyt. Forschungen, II. B., 1910. — Freud, Eine Kindheitserinnerung des Leonardo da Vinci. Schriften zur angewandten Seelenkunde, Heft VII, 1910, 5. Aufl. 1923. &#91;Enthalten in diesem Bande.&#93;
 
 <!-- id: freud-08-13-0244 -->
 
@@ -2074,11 +2159,24 @@ Nach der Erreichung der heterosexuellen Objektwahl werden die homosexuellen Stre
 
 <!-- gw-pages: 297 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 180 -->
+<!-- gw-order: 179 -->
 <!-- gw-note-anchor: freud-08-13-0107 -->
+<!-- gw-note-number: 64 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0107) Drei Abhandlungen zur Sexualtheorie. 1905, 5. Aufl. ige2. &#91;Bd. V dieser Gesamtausgabe.)
+> [64)](#freud-08-13-0107) Drei Abhandlungen zur Sexualtheorie. 1905, 5. Aufl. 1922. &#91;Bd. V dieser Gesamtausgabe.&#93;
+
+<!-- id: freud-08-13-0108 -->
+
+<a id="freud-08-13-0108"></a>
+
+<!-- gw-pages: 297,298 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 180 -->
+<!-- gw-type: body -->
+
+Nach der Erreichung der heterosexuellen Objektwahl werden die homosexuellen Strebungen nicht etwa aufgehoben oder eingestellt, sondern bloß vom Sexualziel abgedrängt und neuen Verwendungen zugeführt. Sie treten nun mit Anteilen der Ichtriebe zusammen, um mit ihnen als „angelehnte“ Komponenten die sozialen Triebe zu konstituieren, und stellen so den Beitrag der Erotik zur Freundschaft, Kameradschaft, zum Gemeinsinn und zur allgemeinen Menschenliebe dar. Wie groß diese Beiträge aus erotischer Quelle mit Hemmung des Sexualziels eigentlich sind, würde man aus den normalen sozialen Beziehungen der Menschen kaum erraten. Es gehört aber in den gleichen Zusammenhang, daß gerade manifest Homosexuelle und unter ihnen wieder solche, die der sinnlichen Betätigung widerstreben, sich durch besonders intensive Beteiligung an den allgemeinen, an den durch Sublimierung der Erotik hervorgegangenen Interessen der Menschheit auszeichnen.
 
 <!-- id: freud-08-13-0109 -->
 
@@ -2133,18 +2231,7 @@ a) der Verfolgungswahn, indem er laut proklamiert:
 <!-- gw-order: 185 -->
 <!-- gw-type: body -->
 
-Ich liebe ihn nicht — ich hasse ihn ja. Dieser Widerspruch, der im Unbewußten[¹](#freud-08-13-0246) nicht anders lauten könnte, kann aber beim Paranoiker nicht in dieser Form bewußt werden. Der Mechanismus der Symptombildung bei der Paranoia fordert, daß die innere Wahrnehmung, das Gefühl, durch eine Wahrnehmung von außen ersetzt werde. Somit verwandelt sich der Satz „ich hasse ihn ja“ durch Projektion in den andern: Er haßt (verfolgt) mich, was mich dann berechtigen wird, ihn zu hassen. Das treibende unbewußte Gefühl erscheint so als Folgerung aus einer äußern Wahrnehmung:
-
-<!-- id: freud-08-13-0245 -->
-
-<a id="freud-08-13-0245"></a>
-
-<!-- gw-pages: 299 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 186 -->
-<!-- gw-type: body -->
-
-Ich liebe ihn ja nicht — ich hasse ihn ja — weil er mich verfolgt.
+Ich liebe ihn nicht — ich hasse ihn ja. Dieser Widerspruch, der im Unbewußten[⁶⁵](#freud-08-13-0246) nicht anders lauten könnte, kann aber beim Paranoiker nicht in dieser Form bewußt werden. Der Mechanismus der Symptombildung bei der Paranoia fordert, daß die innere Wahrnehmung, das Gefühl, durch eine Wahrnehmung von außen ersetzt werde. Somit verwandelt sich der Satz „ich hasse ihn ja“ durch Projektion in den andern: Er haßt (verfolgt) mich, was mich dann berechtigen wird, ihn zu hassen. Das treibende unbewußte Gefühl erscheint so als Folgerung aus einer äußern Wahrnehmung:
 
 <!-- id: freud-08-13-0246 -->
 
@@ -2152,11 +2239,24 @@ Ich liebe ihn ja nicht — ich hasse ihn ja — weil er mich verfolgt.
 
 <!-- gw-pages: 299 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 187 -->
+<!-- gw-order: 186 -->
 <!-- gw-note-anchor: freud-08-13-0113 -->
+<!-- gw-note-number: 65 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0113) In seiner „grundsprachlichen“ Fassung nach Schreber.
+> [65)](#freud-08-13-0113) In seiner „grundsprachlichen“ Fassung nach Schreber.
+
+<!-- id: freud-08-13-0245 -->
+
+<a id="freud-08-13-0245"></a>
+
+<!-- gw-pages: 299 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 187 -->
+<!-- gw-type: body -->
+
+Ich liebe ihn ja nicht — ich hasse ihn ja — weil er mich verfolgt.
 
 <!-- id: freud-08-13-0114 -->
 
@@ -2299,7 +2399,21 @@ Man sollte nun glauben, ein aus drei Gliedern bestehender Satz, wie „ich liebe
 <!-- gw-order: 200 -->
 <!-- gw-type: body -->
 
-Ich liebe überhaupt nicht und niemand, — und dieser Satz scheint psychologisch äquivalent, da man doch mit seiner Libido irgendwohin muß, mit dem Satze: Ich liebe nur mich. Diese Art des Widerspruches ergäbe uns also den Größenwahn, den wir als eine Sexualüberschätzung des eigenen Ichs auffassen und so der bekannten Überschätzung des Liebesobjekts an die Seite stellen können.[¹](#freud-08-13-0248)
+Ich liebe überhaupt nicht und niemand, — und dieser Satz scheint psychologisch äquivalent, da man doch mit seiner Libido irgendwohin muß, mit dem Satze: Ich liebe nur mich. Diese Art des Widerspruches ergäbe uns also den Größenwahn, den wir als eine Sexualüberschätzung des eigenen Ichs auffassen und so der bekannten Überschätzung des Liebesobjekts an die Seite stellen können.[⁶⁶](#freud-08-13-0248)
+
+<!-- id: freud-08-13-0248 -->
+
+<a id="freud-08-13-0248"></a>
+
+<!-- gw-pages: 302 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 201 -->
+<!-- gw-note-anchor: freud-08-13-0126 -->
+<!-- gw-note-number: 66 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [66)](#freud-08-13-0126) Drei Abhandlungen zur Sexualtheorie. 5. Auflage, 1922, S. 17. &#91;In Bd. V dieser Gesamtausgabe.&#93; — Dieselbe Auffassung und Formel bei Abraham (l. c.) und Maeder (l. c.).
 
 <!-- id: freud-08-13-0127 -->
 
@@ -2307,7 +2421,7 @@ Ich liebe überhaupt nicht und niemand, — und dieser Satz scheint psychologisc
 
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 201 -->
+<!-- gw-order: 202 -->
 <!-- gw-type: body -->
 
 Es wird nicht ohne Bedeutung für andere Stücke der Paranoialehre bleiben, daß ein Zusatz von Größenwahn bei den meisten anderen Formen paranoischer Erkrankung zu konstatieren ist. Wir haben ja das Recht anzunehmen, daß der Größenwahn überhaupt infantil ist, und daß er in der späteren Entwicklung der Gesellschaft zum Opfer gebracht wird, so wie er durch keinen andern Einfluß so intensiv unterdrückt wird wie durch eine das Individuum mächtig ergreifende Verliebtheit.
@@ -2318,7 +2432,7 @@ Es wird nicht ohne Bedeutung für andere Stücke der Paranoialehre bleiben, daß
 
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 202 -->
+<!-- gw-order: 203 -->
 <!-- gw-type: body -->
 
 Denn wo die Lieb erwachet, stirbt
@@ -2329,10 +2443,24 @@ Denn wo die Lieb erwachet, stirbt
 
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 203 -->
+<!-- gw-order: 204 -->
 <!-- gw-type: body -->
 
-das Ich, der finstere Despot.”[²](#freud-08-13-0249)
+das Ich, der finstere Despot.”[⁶⁷](#freud-08-13-0249)
+
+<!-- id: freud-08-13-0249 -->
+
+<a id="freud-08-13-0249"></a>
+
+<!-- gw-pages: 302 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 205 -->
+<!-- gw-note-anchor: freud-08-13-0247 -->
+<!-- gw-note-number: 67 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [67)](#freud-08-13-0247) Dschelaledin Rumi, übersetzt von Rückert; zitiert nach Kuhlenbecks Einleitung zum V. Band der Werke von Giordano Bruno.
 
 <!-- id: freud-08-13-0130 -->
 
@@ -2340,7 +2468,7 @@ das Ich, der finstere Despot.”[²](#freud-08-13-0249)
 
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 204 -->
+<!-- gw-order: 206 -->
 <!-- gw-type: body -->
 
 Nach diesen Erörterungen über die unerwartete Bedeutung der homosexuellen Wunschphantasie für die Paranoia kehren wir zu jenen beiden Momenten zurück, in welche wir das Charakteristische dieser Erkrankungsform von vornherein verlegen wollten: zum Mechanismus der Symptombildung und zu dem der Verdrängung.
@@ -2351,7 +2479,7 @@ Nach diesen Erörterungen über die unerwartete Bedeutung der homosexuellen Wuns
 
 <!-- gw-pages: 302 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 205 -->
+<!-- gw-order: 207 -->
 <!-- gw-type: body -->
 
 Wir haben zunächst gewiß kein Recht anzunehmen, daß diese beiden Mechanismen identisch seien, daß die Symptombildung auf demselben Wege vor sich gehe wie die Verdrängung, etwa indem der nämliche Weg dabei in entgegengesetzter Richtung beschritten werde. Eine solche Identität ist auch keineswegs sehr wahrscheinlich; doch wollen wir uns jeder Aussage hierüber vor der Untersuchung enthalten.
@@ -2362,34 +2490,10 @@ Wir haben zunächst gewiß kein Recht anzunehmen, daß diese beiden Mechanismen 
 
 <!-- gw-pages: 302,303 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 206 -->
+<!-- gw-order: 208 -->
 <!-- gw-type: body -->
 
 An der Symptombildung bei Paranoia ist vor allem jener Zug auffällig, der die Benennung Projektion verdient. Eine innere Wahrnehmung wird unterdrückt und zum Ersatz für sie kommt ihr Inhalt, nachdem er eine gewisse Entstellung erfahren hat, als Wahrnehmung von außen zum Bewußtsein. Die Entstellung besteht beim Verfolgungswahn in einer Affektverwandlung; was als Liebe innen hätte verspürt werden sollen, wird als Haß von außen wahrgenommen. Man wäre versucht, diesen merkwürdigen Vorgang als das Bedeutsamste der Paranoia und als absolut pathognomonisch für dieselbe hinzustellen, wenn man nicht rechtzeitig daran erinnert würde, daß 1. die Projektion nicht bei allen Formen von Paranoia die gleiche Rolle spielt, und 2. daß sie nicht nur bei Paranoia, sondern auch unter anderen Verhältnissen im Seelenleben vorkommt, ja, daß ihr ein regelmäßiger Anteil an unserer Einstellung zur Außenwelt zugewiesen ist. Wenn wir die Ursachen gewisser Sinnesempfindungen nicht wie die anderer in uns selbst suchen, sondern sie nach außen verlegen, so verdient auch dieser normale Vorgang den Namen einer Projektion. So aufmerksam geworden, daß es sich beim Verständnis der Projektion um allgemeinere psychologische Probleme handelt, entschließen wir uns, das Studium der Projektion, und damit des Mechanismus der paranoischen Symptombildung überhaupt, für einen andern Zusammenhang aufzusparen, und wenden uns der Frage zu, welche Vorstellungen wir uns über den Mechanismus der Verdrängung bei der Paranoia zu bilden vermögen. Ich schicke voraus, daß wir zur Rechtfertigung unseres vorläufigen Verzichtes finden werden, die Art des Verdrängungsvorganges hänge weit inniger mit der Entwicklungsgeschichte der Libido und der in ihr gegebenen Disposition zusammen als die Art der Symptombildung.
-
-<!-- id: freud-08-13-0248 -->
-
-<a id="freud-08-13-0248"></a>
-
-<!-- gw-pages: 302 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 207 -->
-<!-- gw-note-anchor: freud-08-13-0126 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-13-0126) Drei Abhandlungen zur Sexualtheorie. 5. Auflage, 1922, S. 17. &#91;In Bd. V dieser Gesamtausgabe&#93; — Dieselbe Auffassung und Formel bei Abraham (l. c.) und Maeder (. c.).
-
-<!-- id: freud-08-13-0249 -->
-
-<a id="freud-08-13-0249"></a>
-
-<!-- gw-pages: 302 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 208 -->
-<!-- gw-note-anchor: freud-08-13-0247 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-08-13-0247) Dschelaledin Rumi, übersetzt von Rückert; zitiert nach Kuhlenbecks Einleitung zum V. Band der Werke von Giordano Bruno.
 
 <!-- id: freud-08-13-0133 -->
 
@@ -2477,7 +2581,49 @@ Auf der Höhe der Krankheit bildete sich bei Schreber unter dem Einfluß von Vis
 <!-- gw-order: 216 -->
 <!-- gw-type: body -->
 
-Eine solche Weltkatastrophe während des stürmischen Stadiums der Paranoia ist auch in anderen Krankengeschichten nicht selten.[¹](#freud-08-13-0260) Auf dem Boden unserer Auffassung von Libidobesetzung wird uns, wenn wir uns von der Wertung der anderen Menschen als „flüchtig hingemachter Männer“ leiten lassen, die Erklärung dieser Katastrophen nicht schwer.[²](#freud-08-13-0261) Der Kranke hat den Personen seiner Umgebung und der Außenwelt überhaupt die Libidobesetzung entzogen, die ihnen bisher zugewendet war; damit ist alles für ihn gleichgültig und beziehungslos geworden und muß durch eine sekundäre Rationalisierung als „hingewundert, flüchtig hingemacht“ erklärt werden. Der Weltuntergang ist die Projektion dieser innerlichen Katastrophe; seine subjektive Welt ist untergegangen, seitdem er ihr seine Liebe entzogen hat.[³](#freud-08-13-0262)
+Eine solche Weltkatastrophe während des stürmischen Stadiums der Paranoia ist auch in anderen Krankengeschichten nicht selten.[⁶⁸](#freud-08-13-0260) Auf dem Boden unserer Auffassung von Libidobesetzung wird uns, wenn wir uns von der Wertung der anderen Menschen als „flüchtig hingemachter Männer“ leiten lassen, die Erklärung dieser Katastrophen nicht schwer.[⁶⁹](#freud-08-13-0261) Der Kranke hat den Personen seiner Umgebung und der Außenwelt überhaupt die Libidobesetzung entzogen, die ihnen bisher zugewendet war; damit ist alles für ihn gleichgültig und beziehungslos geworden und muß durch eine sekundäre Rationalisierung als „hingewundert, flüchtig hingemacht“ erklärt werden. Der Weltuntergang ist die Projektion dieser innerlichen Katastrophe; seine subjektive Welt ist untergegangen, seitdem er ihr seine Liebe entzogen hat.[⁷⁰](#freud-08-13-0262)
+
+<!-- id: freud-08-13-0260 -->
+
+<a id="freud-08-13-0260"></a>
+
+<!-- gw-pages: 307 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 217 -->
+<!-- gw-note-anchor: freud-08-13-0140 -->
+<!-- gw-note-number: 68 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [68)](#freud-08-13-0140) Eine anders motivierte Art des „Weltunterganges‘‘ kommt auf der Höhe der Liebesekstase zustande (Wagners Tristan und Isolde); hier saugt nicht das Ich, sondern das eine Objekt alle der Außenwelt geschenkten Besetzungen auf.
+
+<!-- id: freud-08-13-0261 -->
+
+<a id="freud-08-13-0261"></a>
+
+<!-- gw-pages: 307 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 218 -->
+<!-- gw-note-anchor: freud-08-13-0140 -->
+<!-- gw-note-number: 69 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [69)](#freud-08-13-0140) Vgl. Abraham, Die psychosexuellen Differenzen der Hysterie und der Dementia praecox. Zentralbl. f. Nervenh. und Psych., 1908. — Jung, Zur Psychologie der Dementia praecox.. 1907. — In der kurzen Arbeit von Abraham sind fast alle wesentlichen Gesichtspunkte dieser Studie über den Fall Schreber enthalten.
+
+<!-- id: freud-08-13-0262 -->
+
+<a id="freud-08-13-0262"></a>
+
+<!-- gw-pages: 307 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 219 -->
+<!-- gw-note-anchor: freud-08-13-0140 -->
+<!-- gw-note-number: 70 -->
+<!-- gw-note-print: ³ / 3) -->
+<!-- gw-type: note -->
+
+> [70)](#freud-08-13-0140) Vielleicht nicht nur die Libidobesetzung, sondern das Interesse überhaupt, also auch die vom Ich ausgehenden Besetzungen. Siehe weiter unten die Diskussion dieser Frage.
 
 <!-- id: freud-08-13-0141 -->
 
@@ -2485,7 +2631,7 @@ Eine solche Weltkatastrophe während des stürmischen Stadiums der Paranoia ist 
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 217 -->
+<!-- gw-order: 220 -->
 <!-- gw-type: body -->
 
 Nach dem Fluche, mit dem Faust sich von der Welt lossagt, singt der Geisterchor:
@@ -2496,7 +2642,7 @@ Nach dem Fluche, mit dem Faust sich von der Welt lossagt, singt der Geisterchor:
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 218 -->
+<!-- gw-order: 221 -->
 <!-- gw-type: body -->
 
 Weh! Weh!
@@ -2507,7 +2653,7 @@ Weh! Weh!
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 219 -->
+<!-- gw-order: 222 -->
 <!-- gw-type: body -->
 
 Du hast sie zerstört,
@@ -2518,7 +2664,7 @@ Du hast sie zerstört,
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 220 -->
+<!-- gw-order: 223 -->
 <!-- gw-type: body -->
 
 die schöne Welt,
@@ -2529,7 +2675,7 @@ die schöne Welt,
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 221 -->
+<!-- gw-order: 224 -->
 <!-- gw-type: body -->
 
 mit mächtiger Faust!
@@ -2540,7 +2686,7 @@ mit mächtiger Faust!
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 222 -->
+<!-- gw-order: 225 -->
 <!-- gw-type: body -->
 
 sie stürzt, sie zerfällt!
@@ -2551,7 +2697,7 @@ sie stürzt, sie zerfällt!
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 223 -->
+<!-- gw-order: 226 -->
 <!-- gw-type: body -->
 
 Ein Halbgott hat sie zerschlagen!
@@ -2562,7 +2708,7 @@ Ein Halbgott hat sie zerschlagen!
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 224 -->
+<!-- gw-order: 227 -->
 <!-- gw-type: body -->
 
 Mächtiger
@@ -2573,7 +2719,7 @@ Mächtiger
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 225 -->
+<!-- gw-order: 228 -->
 <!-- gw-type: body -->
 
 der Erdensöhne.
@@ -2584,7 +2730,7 @@ der Erdensöhne.
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 226 -->
+<!-- gw-order: 229 -->
 <!-- gw-type: body -->
 
 Prächtiger
@@ -2595,7 +2741,7 @@ Prächtiger
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 227 -->
+<!-- gw-order: 230 -->
 <!-- gw-type: body -->
 
 baue sie wieder,
@@ -2606,46 +2752,10 @@ baue sie wieder,
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 228 -->
+<!-- gw-order: 231 -->
 <!-- gw-type: body -->
 
 in deinem Busen baue sie auf!
-
-<!-- id: freud-08-13-0260 -->
-
-<a id="freud-08-13-0260"></a>
-
-<!-- gw-pages: 307 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 229 -->
-<!-- gw-note-anchor: freud-08-13-0140 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-13-0140) Eine anders motivierte Art des „Weltunterganges‘‘ kommt auf der Höhe der Liebesekstase zustande (Wagners Tristan und Isolde); hier saugt nicht das Ich, sondern das eine Objekt alle der Außenwelt geschenkten Besetzungen auf.
-
-<!-- id: freud-08-13-0261 -->
-
-<a id="freud-08-13-0261"></a>
-
-<!-- gw-pages: 307 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 230 -->
-<!-- gw-note-anchor: freud-08-13-0140 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-08-13-0140) Vgl. Abraham, Die psychosexuellen Differenzen der Hysterie und der Dementia praecox. Zentralbl. f. Nervenh. und Psych., 1908. — Jung, Zur Psychologie der Dementia praecox.. 1907. — In der kurzen Arbeit von Abraham sind fast alle wesentlichen Gesichtspunkte dieser Studie über den Fall Schreber enthalten.
-
-<!-- id: freud-08-13-0262 -->
-
-<a id="freud-08-13-0262"></a>
-
-<!-- gw-pages: 307 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 231 -->
-<!-- gw-note-anchor: freud-08-13-0140 -->
-<!-- gw-type: note -->
-
-> [3)](#freud-08-13-0140) Vielleicht nicht nur die Libidobesetzung, sondern das Interesse überhaupt, also auch die vom Ich ausgehenden Besetzungen. Siehe weiter unten die Diskussion dieser Frage.
 
 <!-- id: freud-08-13-0143 -->
 
@@ -2733,18 +2843,7 @@ Daß bei der Dementia praecox der Charakter der Abkehr der Libido von der Außen
 <!-- gw-order: 239 -->
 <!-- gw-type: body -->
 
-Unsere Annahmen über die disponierenden Fixierungen bei Paranoia und Paraphrenie machen es ohne weiteres verständlich, daß ein Fall mit paranoischen Symptomen beginnen und sich doch zur Demenz entwickeln kann, daß paranoide und schizophrene Erscheinungen sich in jedem Ausmaße kombinieren, daß ein Krankheitsbild wie das Schrebers zustande kommen kann, welches den Namen einer paranoischen Demenz verdient, durch das Hervortreten der Wunschphantasie und der Halluzinationen dem paraphrenen, durch den Anlaß, den Projektionsmechanismus und den Ausgang dem paranoiden Charakter Rechnung trägt. Es können ja in der Entwicklung mehrere Fixierungen zurückgelassen worden sein und der Reihe nach den Durchbruch der abgedrängten Libido gestatten, etwa die später erworbene zuerst und im weiteren Verlaufe der Krankheit dann die ursprüngliche, dem Ausgangspunkt näher liegende. Man möchte gerne wissen, welchen Bedingungen dieser Fall die relativ günstige Erledigung verdankt, denn man wird sich nicht gerne entschließen, etwas so Zufälliges wie die „Versetzungsbesserung“, die mit dem Verlassen der Flechsigschen Anstalt eintrat,[¹](#freud-08-13-0263) allein für den Ausgang verantwortlich zu machen. Aber unsere unzulängliche Kenntnis der intimen Zusammenhänge in dieser Krankengeschichte macht die Antwort auf diese interessante Frage unmöglich. Als Vermutung könnte man hinstellen, daß die wesentlich positive Tönung des Vaterkomplexes, das in der Realität späterer Jahre wahrscheinlich ungetrübte Verhältnis zu einem vortrefflichen Vater, die Versöhnung mit der homosexuellen Phantasie und damit den heilungsartigen Ablauf ermöglicht hat.
-
-<!-- id: freud-08-13-0151 -->
-
-<a id="freud-08-13-0151"></a>
-
-<!-- gw-pages: 315 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 240 -->
-<!-- gw-type: body -->
-
-Da ich weder die Kritik fürchte noch die Selbstkritik scheue, habe ich kein Motiv, die Erwähnung einer Ähnlichkeit zu vermeiden, die vielleicht unsere Libidotheorie im Urteile vieler Leser schädigen wird. Die durch Verdichtung von Sonnenstrahlen, Nervenfasern und Samenfäden komponierten „Gottesstrahlen“ Schrebers sind eigentlich nichts anderes als die dinglich dargestellten, nach außen projizierten Libidobesetzungen und verleihen seinem Wahn eine auffällige Übereinstimmung mit unserer Theorie. Daß die Welt untergehen muß, weil das Ich des Kranken alle Strahlen an sich zieht, daß er später während des Rekonstruktionsvorganges ängstlich besorgt sein muß, daß Gott nicht die Strahlenverbindung mit ihm löse, diese und manche andere Einzelheiten der Schreberschen Wahnbildung klingen fast wie endopsychische Wahrnehmungen der Vorgänge, deren Annahme ich hier einem Verständnis der Paranoia zugrunde gelegt habe. Ich kann aber das Zeugnis eines Freundes und Fachmannes dafür vorbringen, daß ich die Theorie der Paranoia entwickelt habe, ehe mir der Inhalt des Schreberschen Buches bekannt war. Es bleibt der Zukunft überlassen, zu entscheiden, ob in der Theorie mehr Wahn enthalten ist, als ich möchte, oder in dem Wahn mehr Wahrheit, als andere heute glaublich finden.
+Unsere Annahmen über die disponierenden Fixierungen bei Paranoia und Paraphrenie machen es ohne weiteres verständlich, daß ein Fall mit paranoischen Symptomen beginnen und sich doch zur Demenz entwickeln kann, daß paranoide und schizophrene Erscheinungen sich in jedem Ausmaße kombinieren, daß ein Krankheitsbild wie das Schrebers zustande kommen kann, welches den Namen einer paranoischen Demenz verdient, durch das Hervortreten der Wunschphantasie und der Halluzinationen dem paraphrenen, durch den Anlaß, den Projektionsmechanismus und den Ausgang dem paranoiden Charakter Rechnung trägt. Es können ja in der Entwicklung mehrere Fixierungen zurückgelassen worden sein und der Reihe nach den Durchbruch der abgedrängten Libido gestatten, etwa die später erworbene zuerst und im weiteren Verlaufe der Krankheit dann die ursprüngliche, dem Ausgangspunkt näher liegende. Man möchte gerne wissen, welchen Bedingungen dieser Fall die relativ günstige Erledigung verdankt, denn man wird sich nicht gerne entschließen, etwas so Zufälliges wie die „Versetzungsbesserung“, die mit dem Verlassen der Flechsigschen Anstalt eintrat,[⁷¹](#freud-08-13-0263) allein für den Ausgang verantwortlich zu machen. Aber unsere unzulängliche Kenntnis der intimen Zusammenhänge in dieser Krankengeschichte macht die Antwort auf diese interessante Frage unmöglich. Als Vermutung könnte man hinstellen, daß die wesentlich positive Tönung des Vaterkomplexes, das in der Realität späterer Jahre wahrscheinlich ungetrübte Verhältnis zu einem vortrefflichen Vater, die Versöhnung mit der homosexuellen Phantasie und damit den heilungsartigen Ablauf ermöglicht hat.
 
 <!-- id: freud-08-13-0263 -->
 
@@ -2752,11 +2851,24 @@ Da ich weder die Kritik fürchte noch die Selbstkritik scheue, habe ich kein Mot
 
 <!-- gw-pages: 315 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 241 -->
+<!-- gw-order: 240 -->
 <!-- gw-note-anchor: freud-08-13-0150 -->
+<!-- gw-note-number: 71 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0150) Vgl. Riklin, Über Versetzungsbesserungen. Psychiatrisch-neurologische Wochenschrift 1905, Nr. 16—18.
+> [71)](#freud-08-13-0150) Vgl. Riklin, Über Versetzungsbesserungen. Psychiatrisch-neurologische Wochenschrift 1905, Nr. 16—18.
+
+<!-- id: freud-08-13-0151 -->
+
+<a id="freud-08-13-0151"></a>
+
+<!-- gw-pages: 315 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 241 -->
+<!-- gw-type: body -->
+
+Da ich weder die Kritik fürchte noch die Selbstkritik scheue, habe ich kein Motiv, die Erwähnung einer Ähnlichkeit zu vermeiden, die vielleicht unsere Libidotheorie im Urteile vieler Leser schädigen wird. Die durch Verdichtung von Sonnenstrahlen, Nervenfasern und Samenfäden komponierten „Gottesstrahlen“ Schrebers sind eigentlich nichts anderes als die dinglich dargestellten, nach außen projizierten Libidobesetzungen und verleihen seinem Wahn eine auffällige Übereinstimmung mit unserer Theorie. Daß die Welt untergehen muß, weil das Ich des Kranken alle Strahlen an sich zieht, daß er später während des Rekonstruktionsvorganges ängstlich besorgt sein muß, daß Gott nicht die Strahlenverbindung mit ihm löse, diese und manche andere Einzelheiten der Schreberschen Wahnbildung klingen fast wie endopsychische Wahrnehmungen der Vorgänge, deren Annahme ich hier einem Verständnis der Paranoia zugrunde gelegt habe. Ich kann aber das Zeugnis eines Freundes und Fachmannes dafür vorbringen, daß ich die Theorie der Paranoia entwickelt habe, ehe mir der Inhalt des Schreberschen Buches bekannt war. Es bleibt der Zukunft überlassen, zu entscheiden, ob in der Theorie mehr Wahn enthalten ist, als ich möchte, oder in dem Wahn mehr Wahrheit, als andere heute glaublich finden.
 
 <!-- id: freud-08-13-0152 -->
 
@@ -2789,18 +2901,7 @@ Endlich möchte ich diese Arbeit, die doch wiederum nur ein Bruchstück eines gr
 <!-- gw-order: 244 -->
 <!-- gw-type: body -->
 
-In der Behandlung der Krankengeschichte des Senatspräsidenten Schreber habe ich mich mit Absicht auf ein Mindestmaß von Deutung eingeschränkt und darf darauf vertrauen, daß jeder psychoanalytisch geschulte Leser aus dem mitgeteilten Material mehr entnommen haben wird, als ich ausdrücklich ausspreche, daß es ihm nicht schwer gefallen ist, die Fäden des Zusammenhanges enger anzuziehen und Schlußfolgerungen zu erreichen, die ich bloß andeute. Ein freundlicher Zufall, der die Aufmerksamkeit anderer Autoren des gleichen Bandes auf die Schrebersche Selbstbiographie gelenkt hat, läßt auch erraten, wieviel noch aus dem symbolischen Gehalt der Phantasien und Wahnideen des geistreichen Paranoikers zu schöpfen ist.[¹](#freud-08-13-0264)
-
-<!-- id: freud-08-13-0156 -->
-
-<a id="freud-08-13-0156"></a>
-
-<!-- gw-pages: 317,318 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 245 -->
-<!-- gw-type: body -->
-
-Eine zufällige Bereicherung meiner Kenntnisse seit der Veröffentlichung meiner Arbeit über Schreber hat mich nun in den Stand gesetzt, eine seiner wahnhaften Behauptungen besser zu würdigen und als mythologisch beziehungsreich zu erkennen. Auf Seite 289 erwähne ich das besondere Verhältnis des Kranken zur Sonne, die ich für ein sublimiertes „Vatersymbol“ erklären mußte. Die Sonne spricht mit ihm in menschlichen Worten und gibt sich ihm so als ein belebtes Wesen zu erkennen. Er pflegt sie zu beschimpfen, mit Drohworten anzuschreien; er versichert auch, daß ihre Strahlen vor ihm erbleichen, wenn er gegen sie gewendet laut spricht. Nach seiner „Genesung“ rühmt er sich, daß er ruhig in die Sonne sehen kann und davon nur in sehr bescheidenem Maße geblendet wird, was natürlich früher nicht möglich gewesen wäre (Anmerkung auf S. 139 des Schreberschen Buches).
+In der Behandlung der Krankengeschichte des Senatspräsidenten Schreber habe ich mich mit Absicht auf ein Mindestmaß von Deutung eingeschränkt und darf darauf vertrauen, daß jeder psychoanalytisch geschulte Leser aus dem mitgeteilten Material mehr entnommen haben wird, als ich ausdrücklich ausspreche, daß es ihm nicht schwer gefallen ist, die Fäden des Zusammenhanges enger anzuziehen und Schlußfolgerungen zu erreichen, die ich bloß andeute. Ein freundlicher Zufall, der die Aufmerksamkeit anderer Autoren des gleichen Bandes auf die Schrebersche Selbstbiographie gelenkt hat, läßt auch erraten, wieviel noch aus dem symbolischen Gehalt der Phantasien und Wahnideen des geistreichen Paranoikers zu schöpfen ist.[⁷²](#freud-08-13-0264)
 
 <!-- id: freud-08-13-0264 -->
 
@@ -2808,11 +2909,24 @@ Eine zufällige Bereicherung meiner Kenntnisse seit der Veröffentlichung meiner
 
 <!-- gw-pages: 317 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 246 -->
+<!-- gw-order: 245 -->
 <!-- gw-note-anchor: freud-08-13-0155 -->
+<!-- gw-note-number: 72 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0155) Vgl. Jung, Wandlungen und Symbole der Libido, Jahrbuch f. psychoanalyt. u. psychopathol. Forschungen II. (1911), S. 164 und 207, Spielrein, Über den psychischen Inhalt eines Falles von Schizophrenie usw., ebenda S. 350.
+> [72)](#freud-08-13-0155) Vgl. Jung, Wandlungen und Symbole der Libido, Jahrbuch f. psychoanalyt. u. psychopathol. Forschungen III. (1911), S. 164 und 207, Spielrein, Über den psychischen Inhalt eines Falles von Schizophrenie usw., ebenda S. 350.
+
+<!-- id: freud-08-13-0156 -->
+
+<a id="freud-08-13-0156"></a>
+
+<!-- gw-pages: 317,318 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 246 -->
+<!-- gw-type: body -->
+
+Eine zufällige Bereicherung meiner Kenntnisse seit der Veröffentlichung meiner Arbeit über Schreber hat mich nun in den Stand gesetzt, eine seiner wahnhaften Behauptungen besser zu würdigen und als mythologisch beziehungsreich zu erkennen. Auf Seite 289 erwähne ich das besondere Verhältnis des Kranken zur Sonne, die ich für ein sublimiertes „Vatersymbol“ erklären mußte. Die Sonne spricht mit ihm in menschlichen Worten und gibt sich ihm so als ein belebtes Wesen zu erkennen. Er pflegt sie zu beschimpfen, mit Drohworten anzuschreien; er versichert auch, daß ihre Strahlen vor ihm erbleichen, wenn er gegen sie gewendet laut spricht. Nach seiner „Genesung“ rühmt er sich, daß er ruhig in die Sonne sehen kann und davon nur in sehr bescheidenem Maße geblendet wird, was natürlich früher nicht möglich gewesen wäre (Anmerkung auf S. 139 des Schreberschen Buches).
 
 <!-- id: freud-08-13-0157 -->
 
@@ -2823,18 +2937,7 @@ Eine zufällige Bereicherung meiner Kenntnisse seit der Veröffentlichung meiner
 <!-- gw-order: 247 -->
 <!-- gw-type: body -->
 
-An dieses wahnhafte Vorrecht, ungeblendet in die Sonne schauen zu können, knüpft nun das mythologische Interesse an. Man liest bei S. Reinach,[¹](#freud-08-13-0265) daß die alten Naturforscher dieses Vermögen allein den Adlern zugestanden, die als Bewohner der höchsten Luftschichten zum Himmel, zur Sonne und zum Blitze in besonders innige Beziehung gebracht wurden.[²](#freud-08-13-0266) Dieselben Quellen berichten aber auch, daß der Adler seine Jungen einer Probe unterzieht, ehe er sie als legitim anerkennt. Wenn sie es nicht zustande bringen, in die Sonne zu schauen, ohne zu blinzeln, werden sie aus dem Nest geworfen.
-
-<!-- id: freud-08-13-0158 -->
-
-<a id="freud-08-13-0158"></a>
-
-<!-- gw-pages: 318,319 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 248 -->
-<!-- gw-type: body -->
-
-Über die Bedeutung dieses Tiermythus kann kein Zweifel sein. Gewiß wird hier den Tieren nur zugeschrieben, was bei den Menschen geheiligter Gebrauch ist. Was der Adler mit seinen Jungen anstellt, ist ein Ordale, eine Abkunftsprobe, wie sie von den verschiedensten Völkern aus alten Zeiten berichtet wird. So vertrauten die am Rhein wohnenden Kelten ihre Neugeborenen den Fluten des Stromes an, um sich zu überzeugen, ob sie wirklich ihres Blutes wären. Der Stamm der Psyllen im heutigen Tripolis, der sich der Abkunft von Schlangen rühmte, setzte seine Kinder der Berührung solcher Schlangen aus; die rechtmäßig Geborenen wurden entweder nicht gebissen oder erholten sich rasch von den Folgen des Bisses.[³](#freud-08-13-0267) Die Voraussetzung dieser Erprobungen führt tief in die totemistische Denkweise primitiver Völker hinein. Der Totem — das Tier oder die animistisch gedachte Naturmacht, von der der Stamm seine Abkunft herleitet — verschont die Angehörigen dieses Stammes als seine Kinder, wie er selbst von ihnen als Stammvater verehrt und eventuell verschont wird. Wir sind hier bei Dingen angelangt, die mir berufen erscheinen, ein psychoanalytisches Verständnis für die Ursprünge der Religion zu ermöglichen.
+An dieses wahnhafte Vorrecht, ungeblendet in die Sonne schauen zu können, knüpft nun das mythologische Interesse an. Man liest bei S. Reinach,[⁷³](#freud-08-13-0265) daß die alten Naturforscher dieses Vermögen allein den Adlern zugestanden, die als Bewohner der höchsten Luftschichten zum Himmel, zur Sonne und zum Blitze in besonders innige Beziehung gebracht wurden.[⁷⁴](#freud-08-13-0266) Dieselben Quellen berichten aber auch, daß der Adler seine Jungen einer Probe unterzieht, ehe er sie als legitim anerkennt. Wenn sie es nicht zustande bringen, in die Sonne zu schauen, ohne zu blinzeln, werden sie aus dem Nest geworfen.
 
 <!-- id: freud-08-13-0265 -->
 
@@ -2842,11 +2945,13 @@ An dieses wahnhafte Vorrecht, ungeblendet in die Sonne schauen zu können, knüp
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 249 -->
+<!-- gw-order: 248 -->
 <!-- gw-note-anchor: freud-08-13-0157 -->
+<!-- gw-note-number: 73 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0157) Cultes, Mythes et Religions, T. III, 1908, p. 80. (Nach Keller, Tiere des Altertums.)
+> [73)](#freud-08-13-0157) Cultes, Mythes et Religions, T. III, 1908, p. 80. (Nach Keller, Tiere des Altertums.)
 
 <!-- id: freud-08-13-0266 -->
 
@@ -2854,11 +2959,24 @@ An dieses wahnhafte Vorrecht, ungeblendet in die Sonne schauen zu können, knüp
 
 <!-- gw-pages: 318 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 250 -->
+<!-- gw-order: 249 -->
 <!-- gw-note-anchor: freud-08-13-0157 -->
+<!-- gw-note-number: 74 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0157) An den höchsten Stellen der Tempel waren Bilder von Adlern angebracht, um als „magische“ Blitzableiter zu wirken. (S. Reinach, l. c.)
+> [74)](#freud-08-13-0157) An den höchsten Stellen der Tempel waren Bilder von Adlern angebracht, um als „magische“ Blitzableiter zu wirken. (S. Reinach, l. c.)
+
+<!-- id: freud-08-13-0158 -->
+
+<a id="freud-08-13-0158"></a>
+
+<!-- gw-pages: 318,319 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 250 -->
+<!-- gw-type: body -->
+
+Über die Bedeutung dieses Tiermythus kann kein Zweifel sein. Gewiß wird hier den Tieren nur zugeschrieben, was bei den Menschen geheiligter Gebrauch ist. Was der Adler mit seinen Jungen anstellt, ist ein Ordale, eine Abkunftsprobe, wie sie von den verschiedensten Völkern aus alten Zeiten berichtet wird. So vertrauten die am Rhein wohnenden Kelten ihre Neugeborenen den Fluten des Stromes an, um sich zu überzeugen, ob sie wirklich ihres Blutes wären. Der Stamm der Psyllen im heutigen Tripolis, der sich der Abkunft von Schlangen rühmte, setzte seine Kinder der Berührung solcher Schlangen aus; die rechtmäßig Geborenen wurden entweder nicht gebissen oder erholten sich rasch von den Folgen des Bisses.[⁷⁵](#freud-08-13-0267) Die Voraussetzung dieser Erprobungen führt tief in die totemistische Denkweise primitiver Völker hinein. Der Totem — das Tier oder die animistisch gedachte Naturmacht, von der der Stamm seine Abkunft herleitet — verschont die Angehörigen dieses Stammes als seine Kinder, wie er selbst von ihnen als Stammvater verehrt und eventuell verschont wird. Wir sind hier bei Dingen angelangt, die mir berufen erscheinen, ein psychoanalytisches Verständnis für die Ursprünge der Religion zu ermöglichen.
 
 <!-- id: freud-08-13-0267 -->
 
@@ -2868,9 +2986,11 @@ An dieses wahnhafte Vorrecht, ungeblendet in die Sonne schauen zu können, knüp
 <!-- gw-status: collated -->
 <!-- gw-order: 251 -->
 <!-- gw-note-anchor: freud-08-13-0158 -->
+<!-- gw-note-number: 75 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-08-13-0158) Siehe Literaturnachweise bei Reinach l. c. T. III und T. I, p. 74.
+> [75)](#freud-08-13-0158) Siehe Literaturnachweise bei Reinach l. c. T. III und T. I, p. 74.
 
 <!-- id: freud-08-13-0159 -->
 
@@ -2881,18 +3001,7 @@ An dieses wahnhafte Vorrecht, ungeblendet in die Sonne schauen zu können, knüp
 <!-- gw-order: 252 -->
 <!-- gw-type: body -->
 
-Der Adler, der seine Jungen in die Sonne schauen läßt und verlangt, daß sie von ihrem Lichte nicht geblendet werden, benimmt sich also wie ein Abkömmling der Sonne, der seine Kinder der Ahnenprobe unterwirft. Und wenn Schreber sich rühmt, daß er ungestraft und ungeblendet in die Sonne schauen kann, hat er den mythologischen Ausdruck für seine Kindesbeziehung zur Sonne wiedergefunden, hat uns von neuem bestätigt, wenn wir seine Sonne als ein Symbol des Vaters auffassen. Erinnern wir uns daran, daß Schreber in seiner Krankheit seinen Familienstolz frei äußert („Die Schrebers gehören dem höchsten himmlischen Adel an“),[¹](#freud-08-13-0268) daß wir ein menschliches Motiv für seine Erkrankung an einer femininen Wunschphantasie in seiner Kinderlosigkeit gefunden haben, so wird uns der Zusammenhang seines wahnhaften Vorrechtes mit den Grundlagen seines Krankseins deutlich genug.
-
-<!-- id: freud-08-13-0160 -->
-
-<a id="freud-08-13-0160"></a>
-
-<!-- gw-pages: 319,320 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 253 -->
-<!-- gw-type: body -->
-
-Dieser kleine Nachtrag zur Analyse eines Paranoiden mag dartun, wie wohlbegründet die Behauptung Jungs ist, daß die mythenbildenden Kräfte der Menschheit nicht erloschen sind, sondern heute noch in den Neurosen dieselben psychischen Produkte erzeugen wie in den ältesten Zeiten. Ich möchte eine früher gemachte Andeutung[²](#freud-08-13-0269) wieder aufnehmen, indem ich ausspreche, daß für die religionsbildenden Kräfte dasselbe gilt. Und ich meine, es wird bald an der Zeit sein, einen Satz, den wir Psychoanalytiker schon vor langem ausgesprochen haben, zu erweitern, zu seinem individuellen, ontogenetisch verstandenen Inhalt die anthropologische, phylogenetisch zu fassende Ergänzung hinzuzufügen. Wir haben gesagt: Im Traume und in der Neurose finden wir das Kind wieder mit den Eigentümlichkeiten seiner Denkweisen und seines Affektlebens. Wir werden ergänzen: auch den wilden, den primitiven Menschen, wie er sich uns im Lichte der Altertumswissenschaft und der Völkerforschung zeigt.
+Der Adler, der seine Jungen in die Sonne schauen läßt und verlangt, daß sie von ihrem Lichte nicht geblendet werden, benimmt sich also wie ein Abkömmling der Sonne, der seine Kinder der Ahnenprobe unterwirft. Und wenn Schreber sich rühmt, daß er ungestraft und ungeblendet in die Sonne schauen kann, hat er den mythologischen Ausdruck für seine Kindesbeziehung zur Sonne wiedergefunden, hat uns von neuem bestätigt, wenn wir seine Sonne als ein Symbol des Vaters auffassen. Erinnern wir uns daran, daß Schreber in seiner Krankheit seinen Familienstolz frei äußert („Die Schrebers gehören dem höchsten himmlischen Adel an“),[⁷⁶](#freud-08-13-0268) daß wir ein menschliches Motiv für seine Erkrankung an einer femininen Wunschphantasie in seiner Kinderlosigkeit gefunden haben, so wird uns der Zusammenhang seines wahnhaften Vorrechtes mit den Grundlagen seines Krankseins deutlich genug.
 
 <!-- id: freud-08-13-0268 -->
 
@@ -2900,11 +3009,24 @@ Dieser kleine Nachtrag zur Analyse eines Paranoiden mag dartun, wie wohlbegründ
 
 <!-- gw-pages: 319 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 254 -->
+<!-- gw-order: 253 -->
 <!-- gw-note-anchor: freud-08-13-0159 -->
+<!-- gw-note-number: 76 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-13-0159) Denkwürdigkeiten, S. 24. — „Adel“ gehört zu „Adler“.
+> [76)](#freud-08-13-0159) Denkwürdigkeiten, S. 24. — „Adel“ gehört zu „Adler“.
+
+<!-- id: freud-08-13-0160 -->
+
+<a id="freud-08-13-0160"></a>
+
+<!-- gw-pages: 319,320 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 254 -->
+<!-- gw-type: body -->
+
+Dieser kleine Nachtrag zur Analyse eines Paranoiden mag dartun, wie wohlbegründet die Behauptung Jungs ist, daß die mythenbildenden Kräfte der Menschheit nicht erloschen sind, sondern heute noch in den Neurosen dieselben psychischen Produkte erzeugen wie in den ältesten Zeiten. Ich möchte eine früher gemachte Andeutung[⁷⁷](#freud-08-13-0269) wieder aufnehmen, indem ich ausspreche, daß für die religionsbildenden Kräfte dasselbe gilt. Und ich meine, es wird bald an der Zeit sein, einen Satz, den wir Psychoanalytiker schon vor langem ausgesprochen haben, zu erweitern, zu seinem individuellen, ontogenetisch verstandenen Inhalt die anthropologische, phylogenetisch zu fassende Ergänzung hinzuzufügen. Wir haben gesagt: Im Traume und in der Neurose finden wir das Kind wieder mit den Eigentümlichkeiten seiner Denkweisen und seines Affektlebens. Wir werden ergänzen: auch den wilden, den primitiven Menschen, wie er sich uns im Lichte der Altertumswissenschaft und der Völkerforschung zeigt.
 
 <!-- id: freud-08-13-0269 -->
 
@@ -2914,6 +3036,8 @@ Dieser kleine Nachtrag zur Analyse eines Paranoiden mag dartun, wie wohlbegründ
 <!-- gw-status: collated -->
 <!-- gw-order: 255 -->
 <!-- gw-note-anchor: freud-08-13-0160 -->
+<!-- gw-note-number: 77 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-13-0160) Zwangshandlungen und Religionsübungen, 1907. &#91;Bd. VII dieser Gesamtausgabe.)
+> [77)](#freud-08-13-0160) Zwangshandlungen und Religionsübungen, 1907. &#91;Bd. VII dieser Gesamtausgabe.&#93;

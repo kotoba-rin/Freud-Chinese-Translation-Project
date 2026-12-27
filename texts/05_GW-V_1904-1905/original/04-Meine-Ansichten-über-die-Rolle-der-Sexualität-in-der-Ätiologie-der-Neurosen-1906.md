@@ -45,25 +45,16 @@ Die Theorie bezog sich ursprünglich bloß auf die als „Neurasthenie“ zusamm
 
 Zur gleichen Zeit, während ich der Sexualität diese Bedeutung für die Entstehung der einfachen Neurosen zuwies,[¹](#freud-05-04-0016) huldigte ich noch in betreff der Psychoneurosen (Hysterie und Zwangsvorstellungen) einer rein psychologischen Theorie, in welcher das sexuelle Moment nicht anders als andere emotionelle Quellen in Betracht kam. Ich hatte im Verein mit J. Breuer und im Anschluß an Beobachtungen, die er gut ein Dezennium vorher an einer hysterischen Kranken gemacht hatte, den Mechanismus der Entstehung hysterischer Symptome mittels des Erweckens von Erinnerungen im hypnotischen Zustande studiert, und wir waren zu Aufschlüssen gelangt, welche gestatteten, die Brücke von der traumatischen Hysterie Charcots zur gemeinen, nicht traumatischen, zu schlagen.[²](#freud-05-04-0017) Wir waren zur Auffassung gelangt, daß die hysterischen Symptome Dauerwirkungen von psychischen Traumen sind, deren zugehörige Affektgröße durch besondere Bedingungen von bewußter Bearbeitung abgedrängt worden ist und sich darum einen abnormen Weg in die Körperinnervation gebahnt hat. Die Termini „eingeklemmter Affekt“, „Konversion“ und „Abreagieren“ fassen das Kennzeichnende dieser Anschauung zusammen.
 
-<!-- id: freud-05-04-0004 -->
-
-<a id="freud-05-04-0004"></a>
-
-<!-- gw-pages: 151,152 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 4 -->
-<!-- gw-type: body -->
-
-Bei den nahen Beziehungen der Psychoneurosen zu den einfachen Neurosen, die ja so weit gehen, daß dem Ungeübten die diagnostische Unterscheidung nicht immer leicht fällt, konnte es aber nicht ausbleiben, daß die für das eine Gebiet gewonnene Erkenntnis auch für das andere Platz griff. Überdies führte, von solcher Beeinflussung abgesehen, auch die Vertiefung in den psychischen Mechanismus der hysterischen Symptome zu dem gleichen Ergebnis. Wenn man nämlich bei dem von Breuer und mir eingesetzten „kathartischen“ Verfahren den psychischen Traumen, von denen sich die hysterischen Symptome ableiteten, immer weiter nachspürte, gelangte man endlich zu Erlebnissen, welche der Kindheit des Kranken angehörten und sein Sexualleben betrafen, und zwar auch in solchen Fällen, in denen eine banale Emotion nicht sexueller Natur den Ausbruch der Krankheit veranlaßt hatte. Ohne diese sexuellen Traumen der Kinderzeit in Betracht zu ziehen, konnte man weder die Symptome aufklären, deren Determinierung verständlich finden, noch deren Wiederkehr verhüten. Somit schien die unvergleichliche Bedeutung sexueller Erlebnisse für die Ätiologie der Psychoneurosen als unzweifelhaft festgestellt, und diese Tatsache ist auch bis heute einer der Grundpfeiler der Theorie geblieben.
-
 <!-- id: freud-05-04-0016 -->
 
 <a id="freud-05-04-0016"></a>
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-05-04-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-05-04-0003) Über die Berechtigung, von der Neurasthenie einen bestimmten Symptomenkomplex als „Angstneurose“ abzutrennen. Neurol. Zentralblatt, 1895. &#91;Band I dieser Gesamtausgabe.&#93;
@@ -74,11 +65,24 @@ Bei den nahen Beziehungen der Psychoneurosen zu den einfachen Neurosen, die ja s
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-05-04-0003 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-05-04-0003) Studien über Hysterie, 1905. &#91;Band I dieser Gesamtausgabe.&#93;
+
+<!-- id: freud-05-04-0004 -->
+
+<a id="freud-05-04-0004"></a>
+
+<!-- gw-pages: 151,152 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 6 -->
+<!-- gw-type: body -->
+
+Bei den nahen Beziehungen der Psychoneurosen zu den einfachen Neurosen, die ja so weit gehen, daß dem Ungeübten die diagnostische Unterscheidung nicht immer leicht fällt, konnte es aber nicht ausbleiben, daß die für das eine Gebiet gewonnene Erkenntnis auch für das andere Platz griff. Überdies führte, von solcher Beeinflussung abgesehen, auch die Vertiefung in den psychischen Mechanismus der hysterischen Symptome zu dem gleichen Ergebnis. Wenn man nämlich bei dem von Breuer und mir eingesetzten „kathartischen“ Verfahren den psychischen Traumen, von denen sich die hysterischen Symptome ableiteten, immer weiter nachspürte, gelangte man endlich zu Erlebnissen, welche der Kindheit des Kranken angehörten und sein Sexualleben betrafen, und zwar auch in solchen Fällen, in denen eine banale Emotion nicht sexueller Natur den Ausbruch der Krankheit veranlaßt hatte. Ohne diese sexuellen Traumen der Kinderzeit in Betracht zu ziehen, konnte man weder die Symptome aufklären, deren Determinierung verständlich finden, noch deren Wiederkehr verhüten. Somit schien die unvergleichliche Bedeutung sexueller Erlebnisse für die Ätiologie der Psychoneurosen als unzweifelhaft festgestellt, und diese Tatsache ist auch bis heute einer der Grundpfeiler der Theorie geblieben.
 
 <!-- id: freud-05-04-0005 -->
 
@@ -100,7 +104,7 @@ Wenn man diese Theorie so darstellt, die Ursache der lebenslangen hysterischen N
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
 
-Indem ich mir vorbehalte, die Frage, ob man in den sexuellen Kindererlebnissen die Ätiologie der Hysterie (und Zwangsneurose) sehen dürfe, weiter unten gründlicher zu behandeln, kehre ich zu der Gestaltung der Theorie zurück, welche diese in einigen kleinen, vorläufigen Publikationen der Jahre 1895 und 1896 angenommen hat.[¹](#freud-05-04-0018) Die Hervorhebung der angenommenen ätiologischen Momente gestattete damals, die gemeinen Neurosen als Erkrankungen mit aktueller Ätiologie den Psychoneurosen gegenüberzustellen, deren Ätiologie vor allem in den sexuellen Erlebnissen der Vorzeit zu suchen war. Die Lehre gipfelte in dem Satze: Bei normaler Vita sexualis ist eine Neurose unmöglich.
+Indem ich mir vorbehalte, die Frage, ob man in den sexuellen Kindererlebnissen die Ätiologie der Hysterie (und Zwangsneurose) sehen dürfe, weiter unten gründlicher zu behandeln, kehre ich zu der Gestaltung der Theorie zurück, welche diese in einigen kleinen, vorläufigen Publikationen der Jahre 1895 und 1896 angenommen hat.[³](#freud-05-04-0018) Die Hervorhebung der angenommenen ätiologischen Momente gestattete damals, die gemeinen Neurosen als Erkrankungen mit aktueller Ätiologie den Psychoneurosen gegenüberzustellen, deren Ätiologie vor allem in den sexuellen Erlebnissen der Vorzeit zu suchen war. Die Lehre gipfelte in dem Satze: Bei normaler Vita sexualis ist eine Neurose unmöglich.
 
 <!-- id: freud-05-04-0018 -->
 
@@ -110,9 +114,11 @@ Indem ich mir vorbehalte, die Frage, ob man in den sexuellen Kindererlebnissen d
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
 <!-- gw-note-anchor: freud-05-04-0006 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-05-04-0006) Weitere Bemerkungen über die Abwehr-Neuropsychosen, Neurol. Zentralblatt, 1896. — Zur Ätiologie der Hysterie, Wiener klinische Rundschau, 1896 &#91;Beide Arbeiten in Bd. I dieser Gesamtausgabe.&#93;
+> [3)](#freud-05-04-0006) Weitere Bemerkungen über die Abwehr-Neuropsychosen, Neurol. Zentralblatt, 1896. — Zur Ätiologie der Hysterie, Wiener klinische Rundschau, 1896 &#91;Beide Arbeiten in Bd. I dieser Gesamtausgabe.&#93;
 
 <!-- id: freud-05-04-0007 -->
 
@@ -145,18 +151,7 @@ Nach dieser Korrektur waren die „infantilen Sexualtraumen“ in gewissem Sinne
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
-Immer noch im Zusammenhange mit der veränderten Auffassung der „sexuellen Kindertraumen“ entwickelte sich nun die Theorie nach einer Richtung weiter, die schon in den Veröffentlichungen der Jahre 1894 bis 1896 angezeigt worden war. Ich hatte bereits damals, und noch ehe die Sexualität in die ihr gebührende Stellung in der Ätiologie eingesetzt war, als Bedingung für die pathogene Wirksamkeit eines Erlebnisses angegeben, daß dieses dem Ich unerträglich erscheinen und ein Bestreben zur Abwehr hervorrufen müsse.[¹](#freud-05-04-0019) Auf diese Abwehr hatte ich die psychische Spaltung — oder wie man damals sagte: die Bewußtseinsspaltung — der Hysterie zurückgeführt. Gelang die Abwehr, so war das unerträgliche Erlebnis mit seinen Affektfolgen aus dem Bewußtsein und der Erinnerung des Ichs vertrieben; unter gewissen Verhältnissen entfaltete aber das Vertriebene als ein nun Unbewußtes seine Wirksamkeit und kehrte mittels der Symptome und der an ihnen haftenden Affekte ins Bewußtsein zurück, so daß die Erkrankung einem Mißglücken der Abwehr entsprach. Diese Auffassung hatte das Verdienst, auf das Spiel der psychischen Kräfte einzugehen und somit die seelischen Vorgänge der Hysterie den normalen anzunähern, anstatt die Charakteristik der Neurose in eine rätselhafte und weiter nicht analysierbare Störung zu verlegen.
-
-<!-- id: freud-05-04-0010 -->
-
-<a id="freud-05-04-0010"></a>
-
-<!-- gw-pages: 155,156 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 13 -->
-<!-- gw-type: body -->
-
-Als nun weitere Erkundigungen bei normal gebliebenen Personen das unerwartete Ergebnis lieferten, daß deren sexuelle Kindergeschichte sich nicht wesentlich von dem Kinderleben der Neurotiker zu unterscheiden brauche, daß speziell die Rolle der Verführung bei ersteren die gleiche sei, traten die akzidentellen Einflüsse noch mehr gegen den der „Verdrängung“ (wie ich anstatt „Abwehr“ zu sagen begann) zurück. Es kam also nicht darauf an, was ein Individuum in seiner Kindheit an sexuellen Erregungen erfahren hatte, sondern vor allem auf seine Reaktion gegen diese Erlebnisse, ob es diese Eindrücke mit der „Verdrängung“ beantwortet habe oder nicht. Bei spontaner infantiler Sexualbetätigung ließ sich zeigen, daß dieselbe häufig im Laufe der Entwicklung durch einen Akt der Verdrängung abgebrochen wurde. Das geschlechtsreife neurotische Individuum brachte so ein Stück „Sexualverdrängung“ regelmäßig aus seiner Kindheit mit, das bei den Anforderungen des realen Lebens zur Äußerung kam, und die Psychoanalysen Hysterischer zeigten, daß ihre Erkrankung ein Erfolg des Konflikts zwischen der Libido und der Sexualverdrängung sei und daß ihre Symptome den Wert von Kompromissen zwischen beiden seelischen Strömungen haben.
+Immer noch im Zusammenhange mit der veränderten Auffassung der „sexuellen Kindertraumen“ entwickelte sich nun die Theorie nach einer Richtung weiter, die schon in den Veröffentlichungen der Jahre 1894 bis 1896 angezeigt worden war. Ich hatte bereits damals, und noch ehe die Sexualität in die ihr gebührende Stellung in der Ätiologie eingesetzt war, als Bedingung für die pathogene Wirksamkeit eines Erlebnisses angegeben, daß dieses dem Ich unerträglich erscheinen und ein Bestreben zur Abwehr hervorrufen müsse.[⁴](#freud-05-04-0019) Auf diese Abwehr hatte ich die psychische Spaltung — oder wie man damals sagte: die Bewußtseinsspaltung — der Hysterie zurückgeführt. Gelang die Abwehr, so war das unerträgliche Erlebnis mit seinen Affektfolgen aus dem Bewußtsein und der Erinnerung des Ichs vertrieben; unter gewissen Verhältnissen entfaltete aber das Vertriebene als ein nun Unbewußtes seine Wirksamkeit und kehrte mittels der Symptome und der an ihnen haftenden Affekte ins Bewußtsein zurück, so daß die Erkrankung einem Mißglücken der Abwehr entsprach. Diese Auffassung hatte das Verdienst, auf das Spiel der psychischen Kräfte einzugehen und somit die seelischen Vorgänge der Hysterie den normalen anzunähern, anstatt die Charakteristik der Neurose in eine rätselhafte und weiter nicht analysierbare Störung zu verlegen.
 
 <!-- id: freud-05-04-0019 -->
 
@@ -164,11 +159,24 @@ Als nun weitere Erkundigungen bei normal gebliebenen Personen das unerwartete Er
 
 <!-- gw-pages: 155 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 14 -->
+<!-- gw-order: 13 -->
 <!-- gw-note-anchor: freud-05-04-0009 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-05-04-0009) Die Abwehr-Neuropsychosen. Versuch einer psychologischen Theorie der akquirierten Hysterie, vieler Phobien und Zwangsvorstellungen und gewisser halluzinatorischer Psychosen. Neurol. Zentralblatt, 1894. &#91;Bd. I dieser Gesamtausgabe.&#93;
+> [4)](#freud-05-04-0009) Die Abwehr-Neuropsychosen. Versuch einer psychologischen Theorie der akquirierten Hysterie, vieler Phobien und Zwangsvorstellungen und gewisser halluzinatorischer Psychosen. Neurol. Zentralblatt, 1894. &#91;Bd. I dieser Gesamtausgabe.&#93;
+
+<!-- id: freud-05-04-0010 -->
+
+<a id="freud-05-04-0010"></a>
+
+<!-- gw-pages: 155,156 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 14 -->
+<!-- gw-type: body -->
+
+Als nun weitere Erkundigungen bei normal gebliebenen Personen das unerwartete Ergebnis lieferten, daß deren sexuelle Kindergeschichte sich nicht wesentlich von dem Kinderleben der Neurotiker zu unterscheiden brauche, daß speziell die Rolle der Verführung bei ersteren die gleiche sei, traten die akzidentellen Einflüsse noch mehr gegen den der „Verdrängung“ (wie ich anstatt „Abwehr“ zu sagen begann) zurück. Es kam also nicht darauf an, was ein Individuum in seiner Kindheit an sexuellen Erregungen erfahren hatte, sondern vor allem auf seine Reaktion gegen diese Erlebnisse, ob es diese Eindrücke mit der „Verdrängung“ beantwortet habe oder nicht. Bei spontaner infantiler Sexualbetätigung ließ sich zeigen, daß dieselbe häufig im Laufe der Entwicklung durch einen Akt der Verdrängung abgebrochen wurde. Das geschlechtsreife neurotische Individuum brachte so ein Stück „Sexualverdrängung“ regelmäßig aus seiner Kindheit mit, das bei den Anforderungen des realen Lebens zur Äußerung kam, und die Psychoanalysen Hysterischer zeigten, daß ihre Erkrankung ein Erfolg des Konflikts zwischen der Libido und der Sexualverdrängung sei und daß ihre Symptome den Wert von Kompromissen zwischen beiden seelischen Strömungen haben.
 
 <!-- id: freud-05-04-0011 -->
 

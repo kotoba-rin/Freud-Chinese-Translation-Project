@@ -221,13 +221,27 @@ Bei der Geburt des ersten Brüderchens Hermann Jakob war Joh. Wolfgang dreieinvi
 
 Der Bruder Hermann Jakob, auf den unser Deutungsversuch in solcher Art hingelenkt wird, war übrigens kein so flüchtiger Gast in der Goetheschen Kinderstube wie die späteren Geschwister. Man könnte sich verwundern, daß die Lebensgeschichte seines großen Bruders nicht ein Wörtchen des Gedenkens an ihn bringt.[¹](#freud-12-02-0040) Er wurde über sechs Jahre alt und Joh. Wolfgang war nahe an zehn Jahre, als er starb. Dr. Ed. Hitschmann, der so freundlich war, mir seine Notizen über diesen Stoff zur Verfügung zu stellen, meint:
 
+<!-- id: freud-12-02-0040 -->
+
+<a id="freud-12-02-0040"></a>
+
+<!-- gw-pages: 21 -->
+<!-- gw-status: read -->
+<!-- gw-order: 20 -->
+<!-- gw-note-anchor: freud-12-02-0019 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-12-02-0019) &#91;Zusatz 1924:&#93; Ich bediene mich dieser Gelegenheit, um eine unrichtige Behauptung, die nicht hätte vorfallen sollen, zurückzunehmen. An einer späteren Stelle dieses ersten Buches wird der jüngere Bruder doch erwähnt und geschildert. Es geschieht bei der Erinnerung an die lästigen Kinderkrankheiten, unter denen auch dieser Bruder „nicht wenig litt“. „Er war von zarter Natur, still und eigensinnig und wir hatten niemals ein eigentliches Verhältnis zusammen. Auch überlebte er kaum die Kinderjahre.“
+
 <!-- id: freud-12-02-0020 -->
 
 <a id="freud-12-02-0020"></a>
 
 <!-- gw-pages: 21 -->
 <!-- gw-status: read -->
-<!-- gw-order: 20 -->
+<!-- gw-order: 21 -->
 <!-- gw-type: body -->
 
 „Auch der kleine Goethe hat ein Brüderchen nicht ungern sterben gesehen. Wenigstens berichtete seine Mutter nach Bettina Brentanos Wiedererzählung folgendes: ‚Sonderbar fiel es der Mutter auf, daß er bei dem Tode seines jüngeren Bruders Jakob, der sein Spielkamerad war, keine Träne vergoß, er schien vielmehr eine Art Ärger über die Klagen der Eltern und Geschwister zu haben; da die Mutter nun später den Trotzigen fragte, ob er den Bruder nicht lieb gehabt habe, lief er in seine Kammer, brachte unter dem Bett hervor eine Menge Papiere, die mit Lektionen und Geschichtchen beschrieben waren, er sagte ihr, daß er dies alles gemacht habe, um es dem Bruder zu lehren.‘ Der ältere Bruder hätte also immerhin gern Vater mit dem Jüngeren gespielt und ihm seine Überlegenheit gezeigt.“
@@ -238,22 +252,10 @@ Der Bruder Hermann Jakob, auf den unser Deutungsversuch in solcher Art hingelenk
 
 <!-- gw-pages: 21,22 -->
 <!-- gw-status: read -->
-<!-- gw-order: 21 -->
+<!-- gw-order: 22 -->
 <!-- gw-type: body -->
 
 Wir könnten uns also die Meinung bilden, das Geschirrhinauswerfen sei eine symbolische, oder sagen wir es richtiger: eine magische Handlung, durch welche das Kind (Goethe sowie mein Patient) seinen Wunsch nach Beseitigung des störenden Eindringlings zu kräftigem Ausdruck bringt. Wir brauchen das Vergnügen des Kindes beim Zerschellen der Gegenstände nicht zu bestreiten; wenn eine Handlung bereits an sich lustbringend ist, so ist dies keine Abhaltung, sondern eher eine Verlockung, sie auch im Dienste anderer Absichten zu wiederholen. Aber wir glauben nicht, daß es die Lust am Klirren und Brechen war, welche solchen Kinderstreichen einen dauernden Platz in der Erinnerung des Erwachsenen sichern konnte. Wir sträuben uns auch nicht, die Motivierung der Handlung um einen weiteren Beitrag zu komplizieren. Das Kind, welches das Geschirr zerschlägt, weiß wohl, daß es etwas Schlechtes tut, worüber die Erwachsenen schelten werden, und wenn es sich durch dieses Wissen nicht zurückhalten läßt, so hat es wahrscheinlich einen Groll gegen die Eltern zu befriedigen; es will sich schlimm zeigen.
-
-<!-- id: freud-12-02-0040 -->
-
-<a id="freud-12-02-0040"></a>
-
-<!-- gw-pages: 21 -->
-<!-- gw-status: read -->
-<!-- gw-order: 22 -->
-<!-- gw-note-anchor: freud-12-02-0019 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-02-0019) &#91;Zusatz 1924:&#93; Ich bediene mich dieser Gelegenheit, um eine unrichtige Behauptung, die nicht hätte vorfallen sollen, zurückzunehmen. An einer späteren Stelle dieses ersten Buches wird der jüngere Bruder doch erwähnt und geschildert. Es geschieht bei der Erinnerung an die lästigen Kinderkrankheiten, unter denen auch dieser Bruder „nicht wenig litt“. „Er war von zarter Natur, still und eigensinnig und wir hatten niemals ein eigentliches Verhältnis zusammen. Auch überlebte er kaum die Kinderjahre.“
 
 <!-- id: freud-12-02-0022 -->
 
@@ -286,7 +288,7 @@ Indes, wir verhehlen uns nicht, wie mißlich es — von allen inneren Unsicherhe
 <!-- gw-order: 25 -->
 <!-- gw-type: body -->
 
-„Ich bin das älteste von acht oder neun Geschwistern.[¹](#freud-12-02-0041) Eine meiner ersten Erinnerungen ist, daß der Vater, in Nachtkleidung auf seinem Bette sitzend, mir lachend erzählt, daß ich einen Bruder bekommen habe. Ich war damals dreidreiviertel Jahre alt; so groß ist der Altersunterschied zwischen mir und meinem nächsten Bruder. Dann weiß ich, daß ich kurze Zeit nachher (oder war es ein Jahr vorher?)[¹](#freud-12-02-0042) einmal verschiedene Gegenstände, Bürsten — oder war es nur eine Bürste? — Schuhe und anderes aus dem Fenster auf die Straße geworfen habe. Ich habe auch noch eine frühere Erinnerung. Als ich zwei Jahre alt war, übernachtete ich mit den Eltern in einem Hotelzimmer in Linz auf der Reise ins Salzkammergut. Ich war damals so unruhig in der Nacht und machte ein solches Geschrei, daß mich der Vater schlagen mußte.“
+„Ich bin das älteste von acht oder neun Geschwistern.[²](#freud-12-02-0041) Eine meiner ersten Erinnerungen ist, daß der Vater, in Nachtkleidung auf seinem Bette sitzend, mir lachend erzählt, daß ich einen Bruder bekommen habe. Ich war damals dreidreiviertel Jahre alt; so groß ist der Altersunterschied zwischen mir und meinem nächsten Bruder. Dann weiß ich, daß ich kurze Zeit nachher (oder war es ein Jahr vorher?)[³](#freud-12-02-0042) einmal verschiedene Gegenstände, Bürsten — oder war es nur eine Bürste? — Schuhe und anderes aus dem Fenster auf die Straße geworfen habe. Ich habe auch noch eine frühere Erinnerung. Als ich zwei Jahre alt war, übernachtete ich mit den Eltern in einem Hotelzimmer in Linz auf der Reise ins Salzkammergut. Ich war damals so unruhig in der Nacht und machte ein solches Geschrei, daß mich der Vater schlagen mußte.“
 
 <!-- id: freud-12-02-0041 -->
 
@@ -296,9 +298,25 @@ Indes, wir verhehlen uns nicht, wie mißlich es — von allen inneren Unsicherhe
 <!-- gw-status: read -->
 <!-- gw-order: 26 -->
 <!-- gw-note-anchor: freud-12-02-0024 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-02-0024) Ein flüchtiger Irrtum auffälliger Natur. Es ist nicht abzuweisen, daß er bereits durch die Beseitigungstendenz gegen den Bruder induziert ist. (Vgl. Ferenczi: Über passagere Symptombildungen während der Analyse. Zentralbl. f. Psychoanalyse II, 1912.)
+> [2)](#freud-12-02-0024) Ein flüchtiger Irrtum auffälliger Natur. Es ist nicht abzuweisen, daß er bereits durch die Beseitigungstendenz gegen den Bruder induziert ist. (Vgl. Ferenczi: Über passagere Symptombildungen während der Analyse. Zentralbl. f. Psychoanalyse II, 1912.)
+
+<!-- id: freud-12-02-0042 -->
+
+<a id="freud-12-02-0042"></a>
+
+<!-- gw-pages: 23 -->
+<!-- gw-status: read -->
+<!-- gw-order: 27 -->
+<!-- gw-note-anchor: freud-12-02-0024 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-12-02-0024) Dieser den wesentlichen Punkt der Mitteilung als Widerstand annagende Zweifel wurde vom Patienten bald nachher selbständig zurückgezogen.
 
 <!-- id: freud-12-02-0025 -->
 
@@ -306,7 +324,7 @@ Indes, wir verhehlen uns nicht, wie mißlich es — von allen inneren Unsicherhe
 
 <!-- gw-pages: 23 -->
 <!-- gw-status: read -->
-<!-- gw-order: 27 -->
+<!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
 Vor dieser Aussage ließ ich jeden Zweifel fallen. Wenn bei analytischer Einstellung zwei Dinge unmittelbar nacheinander, wie in einem Atem vorgebracht werden, so sollen wir diese Annäherung auf Zusammenhang umdeuten. Es war also so, als ob der Patient gesagt hätte: Weil ich erfahren, daß ich einen Bruder bekommen habe, habe ich einige Zeit nachher jene Gegenstände auf die Straße geworfen. Das Hinauswerfen der Bürsten, Schuhe usw. gibt sich als Reaktion auf die Geburt des Bruders zu erkennen. Es ist auch nicht unerwünscht, daß die fortgeschafften Gegenstände in diesem Falle nicht Geschirr, sondern andere Dinge waren, wahrscheinlich solche, wie sie das Kind eben erreichen konnte . . . Das Hinausbefördern (durchs Fenster auf die Straße) erweist sich so als das Wesentliche der Handlung, die Lust am Zerbrechen, am Klirren und die Art der Dinge, an denen „die Exekution vollzogen wird“, als inkonstant und unwesentlich.
@@ -317,22 +335,10 @@ Vor dieser Aussage ließ ich jeden Zweifel fallen. Wenn bei analytischer Einstel
 
 <!-- gw-pages: 23,24 -->
 <!-- gw-status: read -->
-<!-- gw-order: 28 -->
+<!-- gw-order: 29 -->
 <!-- gw-type: body -->
 
 Natürlich gilt die Forderung des Zusammenhanges auch für die dritte Kindheitserinnerung des Patienten, die, obwohl die früheste, an das Ende der kleinen Reihe gerückt ist. Es ist leicht, sie zu erfüllen. Wir verstehen, daß das zweijährige Kind darum so unruhig war, weil es das Beisammensein von Vater und Mutter im Bette nicht leiden wollte. Auf der Reise war es wohl nicht anders möglich, als das Kind zum Zeugen dieser Gemeinschaft werden zu lassen. Von den Gefühlen, die sich damals in dem kleinen Eifersüchtigen regten, ist ihm die Erbitterung gegen das Weib verblieben, und diese hat eine dauernde Störung seiner Liebesentwicklung zur Folge gehabt.
-
-<!-- id: freud-12-02-0042 -->
-
-<a id="freud-12-02-0042"></a>
-
-<!-- gw-pages: 23 -->
-<!-- gw-status: read -->
-<!-- gw-order: 29 -->
-<!-- gw-note-anchor: freud-12-02-0024 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-02-0024) Dieser den wesentlichen Punkt der Mitteilung als Widerstand annagende Zweifel wurde vom Patienten bald nachher selbständig zurückgezogen.
 
 <!-- id: freud-12-02-0027 -->
 
@@ -365,7 +371,21 @@ Als ich nach diesen beiden Erfahrungen im Kreise der psychoanalytischen Gesellsc
 <!-- gw-order: 32 -->
 <!-- gw-type: body -->
 
-Mit zirka dreieinhalb Jahren hatte der kleine Erich „urplötzlich“ die Gewohnheit angenommen, alles, was ihm nicht paßte, zum Fenster hinauszuwerfen. Aber er tat es auch mit Gegenständen, die ihm nicht im Wege waren und ihn nichts angingen. Gerade am Geburtstag des Vaters — da zählte er drei Jahre viereinhalb Monate — warf er eine schwere Teigwalze, die er flugs aus der Küche ins Zimmer geschleppt hatte, aus einem Fenster der im dritten Stockwerk gelegenen Wohnung auf die Straße. Einige Tage später ließ er den Mörserstößel, dann ein Paar schwerer Bergschuhe des Vaters, die er erst aus dem Kasten nehmen mußte, folgen.[¹](#freud-12-02-0043)
+Mit zirka dreieinhalb Jahren hatte der kleine Erich „urplötzlich“ die Gewohnheit angenommen, alles, was ihm nicht paßte, zum Fenster hinauszuwerfen. Aber er tat es auch mit Gegenständen, die ihm nicht im Wege waren und ihn nichts angingen. Gerade am Geburtstag des Vaters — da zählte er drei Jahre viereinhalb Monate — warf er eine schwere Teigwalze, die er flugs aus der Küche ins Zimmer geschleppt hatte, aus einem Fenster der im dritten Stockwerk gelegenen Wohnung auf die Straße. Einige Tage später ließ er den Mörserstößel, dann ein Paar schwerer Bergschuhe des Vaters, die er erst aus dem Kasten nehmen mußte, folgen.[⁴](#freud-12-02-0043)
+
+<!-- id: freud-12-02-0043 -->
+
+<a id="freud-12-02-0043"></a>
+
+<!-- gw-pages: 24 -->
+<!-- gw-status: read -->
+<!-- gw-order: 33 -->
+<!-- gw-note-anchor: freud-12-02-0029 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [4)](#freud-12-02-0029) Immer wählte er schwere Gegenstände.
 
 <!-- id: freud-12-02-0030 -->
 
@@ -373,7 +393,7 @@ Mit zirka dreieinhalb Jahren hatte der kleine Erich „urplötzlich“ die Gewoh
 
 <!-- gw-pages: 24 -->
 <!-- gw-status: read -->
-<!-- gw-order: 33 -->
+<!-- gw-order: 34 -->
 <!-- gw-type: body -->
 
 Damals machte die Mutter im siebenten oder achten Monate ihrer Schwangerschaft eine fausse couche, nach der das Kind „wie ausgewechselt brav und zärtlich still“ war. Im fünften oder sechsten Monate sagte er wiederholt zur Mutter: „Mutti, ich spring’ dir auf den Bauch“ oder „Mutti, ich drück’ dir den Bauch ein“. Und kurz vor der fausse couche, im Oktober: „Wenn ich schon einen Bruder bekommen soll, so wenigstens erst nach dem Christkindl.“
@@ -384,7 +404,7 @@ Damals machte die Mutter im siebenten oder achten Monate ihrer Schwangerschaft e
 
 <!-- gw-pages: 24 -->
 <!-- gw-status: read -->
-<!-- gw-order: 34 -->
+<!-- gw-order: 35 -->
 <!-- gw-type: heading -->
 
 ## II
@@ -395,7 +415,7 @@ Damals machte die Mutter im siebenten oder achten Monate ihrer Schwangerschaft e
 
 <!-- gw-pages: 24 -->
 <!-- gw-status: read -->
-<!-- gw-order: 35 -->
+<!-- gw-order: 36 -->
 <!-- gw-type: body -->
 
 Eine junge Dame von neunzehn Jahren gibt spontan als früheste Kindheitserinnerung folgende:
@@ -406,22 +426,10 @@ Eine junge Dame von neunzehn Jahren gibt spontan als früheste Kindheitserinneru
 
 <!-- gw-pages: 24,25 -->
 <!-- gw-status: read -->
-<!-- gw-order: 36 -->
+<!-- gw-order: 37 -->
 <!-- gw-type: body -->
 
 „Ich sehe mich furchtbar ungezogen, zum Hervorkriechen bereit, unter dem Tische im Speisezimmer sitzen. Auf dem Tische steht meine Kaffeeschale — ich sehe noch jetzt deutlich das Muster des Porzellans vor mir, — die ich in dem Augenblick, als Großmama ins Zimmer trat, zum Fenster hinauswerfen wollte.
-
-<!-- id: freud-12-02-0043 -->
-
-<a id="freud-12-02-0043"></a>
-
-<!-- gw-pages: 24 -->
-<!-- gw-status: read -->
-<!-- gw-order: 37 -->
-<!-- gw-note-anchor: freud-12-02-0029 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-02-0029) Immer wählte er schwere Gegenstände.
 
 <!-- id: freud-12-02-0034 -->
 
@@ -465,7 +473,7 @@ Man erzählt mir noch immer, daß ich an diesem Tage unausstehlich war; zu Mitta
 <!-- gw-order: 41 -->
 <!-- gw-type: body -->
 
-Diese beiden Fälle bedürfen kaum eines Kommentars. Sie bestätigen ohne weitere analytische Bemühung, daß die Erbitterung des Kindes über das erwartete oder erfolgte Auftreten eines Konkurrenten sich in dem Hinausbefördern von Gegenständen durch das Fenster wie auch durch andere Akte von Schlimmheit und Zerstörungssucht zum Ausdruck bringt. In der ersten Beobachtung symbolisieren wohl die „schweren Gegenstände“ die Mutter selbst, gegen welche sich der Zorn des Kindes richtet, solange das neue Kind noch nicht da ist. Der dreieinhalbjährige Knabe weiß um die Schwangerschaft der Mutter und ist nicht im Zweifel darüber, daß sie das Kind in ihrem Leibe beherbergt. Man muß sich hiebei an den „kleinen Hans“[¹](#freud-12-02-0044) erinnern und an seine besondere Angst vor schwer beladenen Wagen.[²](#freud-12-02-0045) An der zweiten Beobachtung ist das frühe Alter des Kindes, zweieinhalb Jahre, bemerkenswert.
+Diese beiden Fälle bedürfen kaum eines Kommentars. Sie bestätigen ohne weitere analytische Bemühung, daß die Erbitterung des Kindes über das erwartete oder erfolgte Auftreten eines Konkurrenten sich in dem Hinausbefördern von Gegenständen durch das Fenster wie auch durch andere Akte von Schlimmheit und Zerstörungssucht zum Ausdruck bringt. In der ersten Beobachtung symbolisieren wohl die „schweren Gegenstände“ die Mutter selbst, gegen welche sich der Zorn des Kindes richtet, solange das neue Kind noch nicht da ist. Der dreieinhalbjährige Knabe weiß um die Schwangerschaft der Mutter und ist nicht im Zweifel darüber, daß sie das Kind in ihrem Leibe beherbergt. Man muß sich hiebei an den „kleinen Hans“[⁵](#freud-12-02-0044) erinnern und an seine besondere Angst vor schwer beladenen Wagen.[⁶](#freud-12-02-0045) An der zweiten Beobachtung ist das frühe Alter des Kindes, zweieinhalb Jahre, bemerkenswert.
 
 <!-- id: freud-12-02-0044 -->
 
@@ -475,9 +483,11 @@ Diese beiden Fälle bedürfen kaum eines Kommentars. Sie bestätigen ohne weiter
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
 <!-- gw-note-anchor: freud-12-02-0037 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-02-0037) Analyse der Phobie eines fünfjährigen Knaben &#91;Ges. Werke, Bd. VII&#93;.
+> [5)](#freud-12-02-0037) Analyse der Phobie eines fünfjährigen Knaben &#91;Ges. Werke, Bd. VII&#93;.
 
 <!-- id: freud-12-02-0045 -->
 
@@ -487,9 +497,11 @@ Diese beiden Fälle bedürfen kaum eines Kommentars. Sie bestätigen ohne weiter
 <!-- gw-status: read -->
 <!-- gw-order: 43 -->
 <!-- gw-note-anchor: freud-12-02-0037 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-02-0037) Für diese Symbolik der Schwangerschaft hat mir vor einiger Zeit eine mehr als fünfzigjährige Dame eine weitere Bestätigung erbracht. Es war ihr wiederholt erzählt worden, daß sie als kleines Kind, das kaum sprechen konnte, den Vater aufgeregt zum Fenster zu ziehen pflegte, wenn ein schwerer Möbelwagen auf der Straße vorbeifuhr. Mit Rücksicht auf ihre Wohnungserinnerungen läßt sich feststellen, daß sie damals jünger war als zweidreiviertel Jahre. Um diese Zeit wurde ihr nächster Bruder geboren und infolge dieses Zuwachses die Wohnung gewechselt. Ungefähr gleichzeitig hatte sie oft vor dem Einschlafen die ängstliche Empfindung von etwas unheimlich Großem, das auf sie zukam, und dabei „wurden ihr die Hände so dick“.
+> [6)](#freud-12-02-0037) Für diese Symbolik der Schwangerschaft hat mir vor einiger Zeit eine mehr als fünfzigjährige Dame eine weitere Bestätigung erbracht. Es war ihr wiederholt erzählt worden, daß sie als kleines Kind, das kaum sprechen konnte, den Vater aufgeregt zum Fenster zu ziehen pflegte, wenn ein schwerer Möbelwagen auf der Straße vorbeifuhr. Mit Rücksicht auf ihre Wohnungserinnerungen läßt sich feststellen, daß sie damals jünger war als zweidreiviertel Jahre. Um diese Zeit wurde ihr nächster Bruder geboren und infolge dieses Zuwachses die Wohnung gewechselt. Ungefähr gleichzeitig hatte sie oft vor dem Einschlafen die ängstliche Empfindung von etwas unheimlich Großem, das auf sie zukam, und dabei „wurden ihr die Hände so dick“.
 
 <!-- id: freud-12-02-0038 -->
 

@@ -34,28 +34,30 @@ Jeder Anfänger in der Psychoanalyse bangt wohl zuerst vor den Schwierigkeiten, 
 
 Von den Situationen, die sich hier ergeben, will ich eine einzige, scharf umschriebene, herausgreifen, sowohl wegen ihrer Häufigkeit und realen Bedeutsamkeit als auch wegen ihres theoretischen Interesses. Ich meine den Fall, daß eine weibliche Patientin durch unzweideutige Andeutungen erraten läßt oder es direkt ausspricht, daß sie sich wie ein anderes sterbliches Weib in den sie analysierenden Arzt verliebt hat. Diese Situation hat ihre peinlichen und komischen Seiten wie ihre ernsthaften; sie ist auch so verwickelt und vielseitig bedingt, so unvermeidlich und so schwer lösbar, daß ihre Diskussion längst ein vitales Bedürfnis der analytischen Technik erfüllt hätte. Aber da wir selbst nicht immer frei sind, die wir über die Fehler der anderen spotten, haben wir uns zur Erfüllung dieser Aufgabe bisher nicht eben gedrängt. Immer wieder stoßen wir hier mit der Pflicht der ärztlichen Diskretion zusammen, die im Leben nicht zu entbehren, in unserer Wissenschaft aber nicht zu brauchen ist. Insoferne die Literatur der Psychoanalytik auch dem realen Leben angehört, ergibt sich hier ein unlösbarer Widerspruch. Ich habe mich kürzlich an einer Stelle über die Diskretion hinausgesetzt und angedeutet, daß die nämliche Übertragungssituation die Entwicklung der psychoanalytischen Therapie um ihr erstes Jahrzehnt verzögert hat.[¹](#freud-10-15-0035)
 
-<!-- id: freud-10-15-0004 -->
-
-<a id="freud-10-15-0004"></a>
-
-<!-- gw-pages: 307 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 3 -->
-<!-- gw-type: body -->
-
-Für den wohlerzogenen Laien — ein solcher ist wohl der ideale Kulturmensch der Psychoanalyse gegenüber — sind Liebesbegebenheiten mit allem anderen inkommensurabel; sie stehen gleichsam auf einem besonderen Blatte, das keine andere Beschreibung verträgt. Wenn sich also die Patientin in den Arzt verliebt hat, wird er meinen, dann kann es nur zwei Ausgänge haben, den selteneren, daß alle Umstände die dauernde legitime Vereinigung der Beiden gestatten, und den häufigeren, daß Arzt und Patientin auseinandergehen und die begonnene Arbeit, welche der Herstellung dienen sollte, als durch ein Elementarereignis gestört aufgeben. Gewiß ist auch ein dritter Ausgang denkbar, der sich sogar mit der Fortsetzung der Kur zu vertragen scheint, die Anknüpfung illegitimer und nicht für die Ewigkeit bestimmter Liebesbeziehungen; aber dieser ist wohl durch die bürgerliche Moral wie durch die ärztliche Würde unmöglich gemacht. Immerhin würde der Laie bitten, durch eine möglichst deutliche Versicherung des Analytikers über den Ausschluß dieses dritten Falles beruhigt zu werden.
-
 <!-- id: freud-10-15-0035 -->
 
 <a id="freud-10-15-0035"></a>
 
 <!-- gw-pages: 307 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 4 -->
+<!-- gw-order: 3 -->
 <!-- gw-note-anchor: freud-10-15-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-15-0003) Zur Geschichte der psychoanalytischen Bewegung (1914). &#91;Enthalten in diesem Band&#93;.
+
+<!-- id: freud-10-15-0004 -->
+
+<a id="freud-10-15-0004"></a>
+
+<!-- gw-pages: 307 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 4 -->
+<!-- gw-type: body -->
+
+Für den wohlerzogenen Laien — ein solcher ist wohl der ideale Kulturmensch der Psychoanalyse gegenüber — sind Liebesbegebenheiten mit allem anderen inkommensurabel; sie stehen gleichsam auf einem besonderen Blatte, das keine andere Beschreibung verträgt. Wenn sich also die Patientin in den Arzt verliebt hat, wird er meinen, dann kann es nur zwei Ausgänge haben, den selteneren, daß alle Umstände die dauernde legitime Vereinigung der Beiden gestatten, und den häufigeren, daß Arzt und Patientin auseinandergehen und die begonnene Arbeit, welche der Herstellung dienen sollte, als durch ein Elementarereignis gestört aufgeben. Gewiß ist auch ein dritter Ausgang denkbar, der sich sogar mit der Fortsetzung der Kur zu vertragen scheint, die Anknüpfung illegitimer und nicht für die Ewigkeit bestimmter Liebesbeziehungen; aber dieser ist wohl durch die bürgerliche Moral wie durch die ärztliche Würde unmöglich gemacht. Immerhin würde der Laie bitten, durch eine möglichst deutliche Versicherung des Analytikers über den Ausschluß dieses dritten Falles beruhigt zu werden.
 
 <!-- id: freud-10-15-0005 -->
 
@@ -88,18 +90,7 @@ Setzen wir den Fall des zweiten Ausganges der Situation, die wir besprechen, Arz
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
-Für den Arzt bedeutet sie eine kostbare Aufklärung und eine gute Warnung vor einer etwa bei ihm bereitliegenden Gegenübertragung. Er muß erkennen, daß das Verlieben der Patientin durch die analytische Situation erzwungen wird und nicht etwa den Vorzügen seiner Person zugeschrieben werden kann, daß er also gar keinen Grund hat, auf eine solche „Eroberung“, wie man sie außerhalb der Analyse heißen würde, stolz zu sein. Und es ist immer gut, daran gemahnt zu werden. Für die Patientin ergibt sich aber eine Alternative: entweder sie muß auf eine psychoanalytische Behandlung verzichten oder sie muß sich die Verliebtheit in den Arzt als unausweichliches Schicksal gefallen lassen.[¹](#freud-10-15-0036)
-
-<!-- id: freud-10-15-0008 -->
-
-<a id="freud-10-15-0008"></a>
-
-<!-- gw-pages: 308,309 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 8 -->
-<!-- gw-type: body -->
-
-Ich zweifle nicht daran, daß sich die Angehörigen der Patientin mit ebensolcher Entschiedenheit für die erste der beiden Möglichkeiten erklären werden wie der analysierende Arzt für die zweite. Aber ich meine, es ist dies ein Fall, in welchem: der zärtlichen — oder vielmehr egoistisch eifersüchtigen — Sorge der Angehörigen die Entscheidung nicht überlassen werden kann. Nur das Interesse der Kranken sollte den Ausschlag geben. Die Liebe der Angehörigen kann aber keine Neurose heilen. Der Psychoanalytiker braucht sich nicht aufzudrängen, er darf sich aber als unentbehrlich für gewisse Leistungen hinstellen. Wer als Angehöriger die Stellung Tolstois zu diesem Probleme zu der seinigen macht, mag im ungestörten Besitze seiner Frau oder Tochter bleiben und muß es zu ertragen suchen, daß diese auch ihre Neurose und die mit ihr verknüpfte Störung ihrer Liebesfähigkeit beibehält. Es ist schließlich ein ähnlicher Fall wie der der gynäkologischen Behandlung. Der eifersüchtige Vater oder Gatte irrt übrigens groß, wenn er meint, die Patientin werde der Verliebtheit in den Arzt entgehen, wenn er sie zur Bekämpfung ihrer Neurose eine andere als die analytische Behandlung einschlagen läßt. Der Unterschied wird vielmehr nur sein, daß eine solche Verliebtheit, die dazu bestimmt ist, unausgesprochen und unanalysiert zu bleiben, niemals jenen Beitrag zur Herstellung der Kranken leisten wird, den ihr die Analyse abzwingen würde.
+Für den Arzt bedeutet sie eine kostbare Aufklärung und eine gute Warnung vor einer etwa bei ihm bereitliegenden Gegenübertragung. Er muß erkennen, daß das Verlieben der Patientin durch die analytische Situation erzwungen wird und nicht etwa den Vorzügen seiner Person zugeschrieben werden kann, daß er also gar keinen Grund hat, auf eine solche „Eroberung“, wie man sie außerhalb der Analyse heißen würde, stolz zu sein. Und es ist immer gut, daran gemahnt zu werden. Für die Patientin ergibt sich aber eine Alternative: entweder sie muß auf eine psychoanalytische Behandlung verzichten oder sie muß sich die Verliebtheit in den Arzt als unausweichliches Schicksal gefallen lassen.[²](#freud-10-15-0036)
 
 <!-- id: freud-10-15-0036 -->
 
@@ -107,11 +98,24 @@ Ich zweifle nicht daran, daß sich die Angehörigen der Patientin mit ebensolche
 
 <!-- gw-pages: 308 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 9 -->
+<!-- gw-order: 8 -->
 <!-- gw-note-anchor: freud-10-15-0007 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-15-0007) Daß die Übertragung sich in anderen und minder zärtlichen Gefühlen äußern kann, ist bekannt und soll in diesem Aufsatze nicht behandelt werden.
+> [2)](#freud-10-15-0007) Daß die Übertragung sich in anderen und minder zärtlichen Gefühlen äußern kann, ist bekannt und soll in diesem Aufsatze nicht behandelt werden.
+
+<!-- id: freud-10-15-0008 -->
+
+<a id="freud-10-15-0008"></a>
+
+<!-- gw-pages: 308,309 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 9 -->
+<!-- gw-type: body -->
+
+Ich zweifle nicht daran, daß sich die Angehörigen der Patientin mit ebensolcher Entschiedenheit für die erste der beiden Möglichkeiten erklären werden wie der analysierende Arzt für die zweite. Aber ich meine, es ist dies ein Fall, in welchem: der zärtlichen — oder vielmehr egoistisch eifersüchtigen — Sorge der Angehörigen die Entscheidung nicht überlassen werden kann. Nur das Interesse der Kranken sollte den Ausschlag geben. Die Liebe der Angehörigen kann aber keine Neurose heilen. Der Psychoanalytiker braucht sich nicht aufzudrängen, er darf sich aber als unentbehrlich für gewisse Leistungen hinstellen. Wer als Angehöriger die Stellung Tolstois zu diesem Probleme zu der seinigen macht, mag im ungestörten Besitze seiner Frau oder Tochter bleiben und muß es zu ertragen suchen, daß diese auch ihre Neurose und die mit ihr verknüpfte Störung ihrer Liebesfähigkeit beibehält. Es ist schließlich ein ähnlicher Fall wie der der gynäkologischen Behandlung. Der eifersüchtige Vater oder Gatte irrt übrigens groß, wenn er meint, die Patientin werde der Verliebtheit in den Arzt entgehen, wenn er sie zur Bekämpfung ihrer Neurose eine andere als die analytische Behandlung einschlagen läßt. Der Unterschied wird vielmehr nur sein, daß eine solche Verliebtheit, die dazu bestimmt ist, unausgesprochen und unanalysiert zu bleiben, niemals jenen Beitrag zur Herstellung der Kranken leisten wird, den ihr die Analyse abzwingen würde.
 
 <!-- id: freud-10-15-0009 -->
 
@@ -254,18 +258,7 @@ Wenn ihn dabei die Berechnung leiten sollte, durch solches Entgegenkommen würde
 <!-- gw-order: 22 -->
 <!-- gw-type: body -->
 
-Es wäre ein großer Triumph für die Patientin, wenn ihre Liebeswerbung Erwiderung fände, und eine volle Niederlage für die Kur. Die Kranke hätte erreicht, wonach alle Kranken in der Analyse streben, etwas zu agieren, im Leben zu wiederholen, was sie nur erinnern, als psychisches Material reproduzieren und auf psychischem Gebiete erhalten soll.[¹](#freud-10-15-0039) Sie würde im weiteren Verlaufe des Liebesverhältnisses alle Hemmungen und pathologischen Reaktionen ihres Liebeslebens zum Vorscheine bringen, ohne daß eine Korrektur derselben möglich wäre, und das peinliche Erlebnis mit Reue und großer Verstärkung ihrer Verdrängungsneigung abschließen. Das Liebesverhältnis macht eben der Beeinflußbarkeit durch die analytische Behandlung ein Ende; eine Vereinigung von beiden ist ein Unding.
-
-<!-- id: freud-10-15-0022 -->
-
-<a id="freud-10-15-0022"></a>
-
-<!-- gw-pages: 314,315 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 23 -->
-<!-- gw-type: body -->
-
-Die Gewährung des Liebesverlangens der Patientin ist also ebenso verhängnisvoll für die Analyse wie die Unterdrückung desselben. Der Weg des Analytikers ist ein anderer, ein solcher, für den das reale Leben kein Vorbild liefert. Man hütet sich, von der Liebesübertragung abzulenken, sie zu verscheuchen oder der Patientin zu verleiden; man enthält sich ebenso standhaft jeder Erwiderung derselben. Man hält die Liebesübertragung fest, behandelt sie aber als etwas Unreales, als eine Situation, die in der Kur durchgemacht, auf ihre unbewußten Ursprünge zurückgeleitet werden soll und dazu verhelfen muß, das Verborgenste des Liebeslebens der Kranken dem Bewußtsein und damit der Beherrschung zuzuführen. Je mehr man den Eindruck macht, selbst gegen jede Versuchung gefeit zu sein, desto eher wird man der Situation ihren analytischen Gehalt entziehen können. Die Patientin, deren Sexualverdrängung doch nicht aufgehoben, bloß in den Hintergrund geschoben ist, wird sich dann sicher genug fühlen, um alle Liebesbedingungen, alle Phantasien ihrer Sexualsehnsucht, alle Einzelcharaktere ihrer Verliebtheit zum Vorscheine zu bringen, und von diesen aus dann selbst den Weg zu den infantilen Begründungen ihrer Liebe eröffnen.
+Es wäre ein großer Triumph für die Patientin, wenn ihre Liebeswerbung Erwiderung fände, und eine volle Niederlage für die Kur. Die Kranke hätte erreicht, wonach alle Kranken in der Analyse streben, etwas zu agieren, im Leben zu wiederholen, was sie nur erinnern, als psychisches Material reproduzieren und auf psychischem Gebiete erhalten soll.[³](#freud-10-15-0039) Sie würde im weiteren Verlaufe des Liebesverhältnisses alle Hemmungen und pathologischen Reaktionen ihres Liebeslebens zum Vorscheine bringen, ohne daß eine Korrektur derselben möglich wäre, und das peinliche Erlebnis mit Reue und großer Verstärkung ihrer Verdrängungsneigung abschließen. Das Liebesverhältnis macht eben der Beeinflußbarkeit durch die analytische Behandlung ein Ende; eine Vereinigung von beiden ist ein Unding.
 
 <!-- id: freud-10-15-0039 -->
 
@@ -273,11 +266,24 @@ Die Gewährung des Liebesverlangens der Patientin ist also ebenso verhängnisvol
 
 <!-- gw-pages: 314 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 24 -->
+<!-- gw-order: 23 -->
 <!-- gw-note-anchor: freud-10-15-0021 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-15-0021) Siehe die vorhergehende Abhandlung über „Erinnern...“ usw. Seite 123 ff.
+> [3)](#freud-10-15-0021) Siehe die vorhergehende Abhandlung über „Erinnern...“ usw. Seite 123 ff.
+
+<!-- id: freud-10-15-0022 -->
+
+<a id="freud-10-15-0022"></a>
+
+<!-- gw-pages: 314,315 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 24 -->
+<!-- gw-type: body -->
+
+Die Gewährung des Liebesverlangens der Patientin ist also ebenso verhängnisvoll für die Analyse wie die Unterdrückung desselben. Der Weg des Analytikers ist ein anderer, ein solcher, für den das reale Leben kein Vorbild liefert. Man hütet sich, von der Liebesübertragung abzulenken, sie zu verscheuchen oder der Patientin zu verleiden; man enthält sich ebenso standhaft jeder Erwiderung derselben. Man hält die Liebesübertragung fest, behandelt sie aber als etwas Unreales, als eine Situation, die in der Kur durchgemacht, auf ihre unbewußten Ursprünge zurückgeleitet werden soll und dazu verhelfen muß, das Verborgenste des Liebeslebens der Kranken dem Bewußtsein und damit der Beherrschung zuzuführen. Je mehr man den Eindruck macht, selbst gegen jede Versuchung gefeit zu sein, desto eher wird man der Situation ihren analytischen Gehalt entziehen können. Die Patientin, deren Sexualverdrängung doch nicht aufgehoben, bloß in den Hintergrund geschoben ist, wird sich dann sicher genug fühlen, um alle Liebesbedingungen, alle Phantasien ihrer Sexualsehnsucht, alle Einzelcharaktere ihrer Verliebtheit zum Vorscheine zu bringen, und von diesen aus dann selbst den Weg zu den infantilen Begründungen ihrer Liebe eröffnen.
 
 <!-- id: freud-10-15-0023 -->
 

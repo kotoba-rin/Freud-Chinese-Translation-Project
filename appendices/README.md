@@ -36,9 +36,11 @@ INDEX<sup><a id="gw-reg-01-ref-1" href="#gw-reg-01-note-1">1</a></sup>
 <!-- id: gw-reg-01-note-1 -->
 <!-- gw-pages: 583 -->
 <!-- gw-scan: GW-01-Index-Imago.pdf -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: 1 / 1 -->
 <!-- gw-note-for: gw-reg-01-idx-01 -->
 
-<sup><a id="gw-reg-01-note-1" href="#gw-reg-01-ref-1">1</a></sup> Der Index zum Zusatz zum XIV. Bande (Einige Nachträge zum Ganzen der Traumdeutung) findet sich am Ende dieses Index zu den Arbeiten aus den Jahren 1893-1899.
+> <sup><a id="gw-reg-01-note-1" href="#gw-reg-01-ref-1">1</a></sup> Der Index zum Zusatz zum XIV. Bande (Einige Nachträge zum Ganzen der Traumdeutung) findet sich am Ende dieses Index zu den Arbeiten aus den Jahren 1893-1899.
 
 <a id="gw-editions"></a>
 

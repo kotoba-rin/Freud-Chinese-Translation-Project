@@ -39,28 +39,30 @@ Moses-Statuette des Nicholas von Verdun · GW XIV, Tafel gegenüber 321
 
 Mehrere Jahre nach dem Erscheinen meiner Arbeit über den Moses des Michelangelo, die 1914 in der Zeitschrift „Imago“ — ohne Nennung meines Namens — abgedruckt wurde,[¹](#freud-14-10-0007) geriet durch die Güte von E. Jones eine Nummer des „Burlington Magazine for Connoisseurs“ in meine Hand (Nr. CCXVII, Vol. XXXVIII., April 1921), durch welche mein Interesse von neuem auf die vorgeschlagene Deutung der Statue gelenkt werden mußte. In dieser Nummer findet sich ein kurzer Artikel von H. P. Mitchell über zwei Bronzen des zwölften Jahrhunderts, gegenwärtig im Ashmolean Museum, Oxford, die einem hervorragenden Künstler jener Zeit, Nicholas von Verdun, zugeschrieben werden. Von diesem Manne sind noch andere Werke in Tournay, Arras und Klosterneuburg bei Wien erhalten; als sein Meisterwerk gilt der Schrein der heiligen drei Könige in Köln.
 
-<!-- id: freud-14-10-0002 -->
-
-<a id="freud-14-10-0002"></a>
-
-<!-- gw-pages: 321,322 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 3 -->
-<!-- gw-type: body -->
-
-Eine der beiden von Mitchell gewürdigten Statuetten ist nun ein Moses (über 23 Zentimenter hoch), über jeden Zweifel gekennzeichnet durch die ihm beigegebenen Gesetzestafeln. Auch dieser Moses ist sitzend dargestellt, von einem faltigen Mantel umhüllt, sein Gesicht zeigt einen leidenschaftlich bewegten, vielleicht bekümmerten Ausdruck und seine rechte Hand umgreift den langen Kinnbart und preßt dessen Strähne zwischen Hohlhand und Daumen wie in einer Zange zusammen, führt also dieselbe Bewegung aus, die in Figur 2 meiner Abhandlung als Vorstufe jener Stellung supponiert wird, in welcher wir jetzt den Moses des Michelangelo erstarrt sehen.
-
 <!-- id: freud-14-10-0007 -->
 
 <a id="freud-14-10-0007"></a>
 
 <!-- gw-pages: 321 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 4 -->
+<!-- gw-order: 3 -->
 <!-- gw-note-anchor: freud-14-10-0001 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-10-0001) Abgedruckt in Band X dieser Gesamtausgabe.
+
+<!-- id: freud-14-10-0002 -->
+
+<a id="freud-14-10-0002"></a>
+
+<!-- gw-pages: 321,322 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 4 -->
+<!-- gw-type: body -->
+
+Eine der beiden von Mitchell gewürdigten Statuetten ist nun ein Moses (über 23 Zentimenter hoch), über jeden Zweifel gekennzeichnet durch die ihm beigegebenen Gesetzestafeln. Auch dieser Moses ist sitzend dargestellt, von einem faltigen Mantel umhüllt, sein Gesicht zeigt einen leidenschaftlich bewegten, vielleicht bekümmerten Ausdruck und seine rechte Hand umgreift den langen Kinnbart und preßt dessen Strähne zwischen Hohlhand und Daumen wie in einer Zange zusammen, führt also dieselbe Bewegung aus, die in Figur 2 meiner Abhandlung als Vorstufe jener Stellung supponiert wird, in welcher wir jetzt den Moses des Michelangelo erstarrt sehen.
 
 <!-- id: freud-14-10-0004 -->
 

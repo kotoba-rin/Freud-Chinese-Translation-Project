@@ -109,7 +109,7 @@ Ehe ich aber in die Zusammensetzung der kleinen handschriftlichen Broschüre, di
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
-Am 5. September 1677 wurde der Maler Christoph Haitzmann, ein Bayer, mit einem Geleitbrief des Pfarrers von Pottenbrunn (in Niederösterreich) nach dem nahen Mariazell gebracht.[¹](#freud-13-09-0109) Er habe sich in Ausübung seiner Kunst mehrere Monate in Pottenbrunn aufgehalten, sei dort am 29. August in der Kirche von schrecklichen Krämpfen befallen worden, und als sich diese in den nächsten Tagen wiederholten, habe ihn der Praefectus Dominii Pottenbrunnensis examiniert, was ihn wohl bedrücke, ob er sich wohl in unerlaubten Verkehr mit dem bösen Geist eingelassen habe.[²](#freud-13-09-0110) Worauf er gestanden, daß er wirklich vor neun Jahren zu einer Zeit der Verzagtheit an seiner Kunst und des Zweifels an seiner Selbsterhaltung dem Teufel, der ihn neunmal versucht, nachgegeben und sich schriftlich verpflichtet, ihm nach Ablauf dieser Zeit mit Leib und Seele anzugehören. Das Ende des Termins nahe mit dem 24. des laufenden Monats.[¹](#freud-13-09-0111) Der Unglückliche bereue und sei überzeugt, daß nur die Gnade der Mutter Gottes von Mariazell ihn retten könne, indem sie den Bösen zwinge, ihm die mit Blut geschriebene Verschreibung herauszugeben. Aus diesem Grund erlaube man sich miserum hunc hominem omni auxilio destitutum dem Wohlwollen der Herren von Mariazell zu empfehlen.
+Am 5. September 1677 wurde der Maler Christoph Haitzmann, ein Bayer, mit einem Geleitbrief des Pfarrers von Pottenbrunn (in Niederösterreich) nach dem nahen Mariazell gebracht.[¹](#freud-13-09-0109) Er habe sich in Ausübung seiner Kunst mehrere Monate in Pottenbrunn aufgehalten, sei dort am 29. August in der Kirche von schrecklichen Krämpfen befallen worden, und als sich diese in den nächsten Tagen wiederholten, habe ihn der Praefectus Dominii Pottenbrunnensis examiniert, was ihn wohl bedrücke, ob er sich wohl in unerlaubten Verkehr mit dem bösen Geist eingelassen habe.[²](#freud-13-09-0110) Worauf er gestanden, daß er wirklich vor neun Jahren zu einer Zeit der Verzagtheit an seiner Kunst und des Zweifels an seiner Selbsterhaltung dem Teufel, der ihn neunmal versucht, nachgegeben und sich schriftlich verpflichtet, ihm nach Ablauf dieser Zeit mit Leib und Seele anzugehören. Das Ende des Termins nahe mit dem 24. des laufenden Monats.[³](#freud-13-09-0111) Der Unglückliche bereue und sei überzeugt, daß nur die Gnade der Mutter Gottes von Mariazell ihn retten könne, indem sie den Bösen zwinge, ihm die mit Blut geschriebene Verschreibung herauszugeben. Aus diesem Grund erlaube man sich miserum hunc hominem omni auxilio destitutum dem Wohlwollen der Herren von Mariazell zu empfehlen.
 
 <!-- id: freud-13-09-0109 -->
 
@@ -119,6 +119,8 @@ Am 5. September 1677 wurde der Maler Christoph Haitzmann, ein Bayer, mit einem G
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
 <!-- gw-note-anchor: freud-13-09-0010 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-13-09-0010) Das Alter des Malers ist nirgends angegeben. Der Zusammenhang läßt einen Mann zwischen 30 und 40, wahrscheinlich der unteren Grenze näher, erraten. Er verstarb, wie wir hören werden, im Jahre 1700:
@@ -131,9 +133,25 @@ Am 5. September 1677 wurde der Maler Christoph Haitzmann, ein Bayer, mit einem G
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
 <!-- gw-note-anchor: freud-13-09-0010 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-13-09-0010) Die Möglichkeit, daß diese Fragestellung dem Leidenden die Phantasie seines Teufelspaktes eingegeben, „suggeriert“ hat, sei hier nur gestreift.
+
+<!-- id: freud-13-09-0111 -->
+
+<a id="freud-13-09-0111"></a>
+
+<!-- gw-pages: 320 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 12 -->
+<!-- gw-note-anchor: freud-13-09-0010 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-13-09-0010) quorum et finis 24 mensis hujus futurus appropinquat.
 
 <!-- id: freud-13-09-0011 -->
 
@@ -141,7 +159,7 @@ Am 5. September 1677 wurde der Maler Christoph Haitzmann, ein Bayer, mit einem G
 
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 12 -->
+<!-- gw-order: 13 -->
 <!-- gw-type: body -->
 
 Soweit der Pfarrer von Pottenbrunn, Leopoldus Braun, am 1. September 1677.
@@ -152,7 +170,7 @@ Soweit der Pfarrer von Pottenbrunn, Leopoldus Braun, am 1. September 1677.
 
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 14 -->
 <!-- gw-type: body -->
 
 Ich kann nun in der Analyse des Manuskripts fortfahren. Es besteht also aus drei Teilen:
@@ -163,7 +181,7 @@ Ich kann nun in der Analyse des Manuskripts fortfahren. Es besteht also aus drei
 
 <!-- gw-pages: 320 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 14 -->
+<!-- gw-order: 15 -->
 <!-- gw-type: body -->
 
 1&#46; einem farbigen Titelblatt, welches die Szene der Verschreibung und die der Erlösung in der Kapelle von Mariazell darstellt; auf dem nächsten Blatt sind acht ebenfalls farbige Zeichnungen der späteren Erscheinungen des Teufels mit kurzen Beischriften in deutscher Sprache. Diese Bilder sind nicht Originale, sondern Kopien — wie uns feierlich versichert wird: getreue Kopien — nach den ursprünglichen Malereien des Chr. Haitzmann;
@@ -174,22 +192,10 @@ Ich kann nun in der Analyse des Manuskripts fortfahren. Es besteht also aus drei
 
 <!-- gw-pages: 320,321 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 15 -->
+<!-- gw-order: 16 -->
 <!-- gw-type: body -->
 
 2&#46; aus dem eigentlichen Trophaeum Mariano-Cellense (lateinisch), dem Werk eines geistlichen Kompilators, der sich am Ende P. A. E. unterzeichnet und diesen Buchstaben vier Verszeilen, welche seine Biographie enthalten, beifügt. Den Abschluß bildet ein Zeugnis des Abtes Kilian von St. Lambert vom 12. September 1729, welches in anderer Schrift als der des Kompilators die genaue Übereinstimmung des Manuskripts und der Bilder mit den im Archiv aufbewahrten Originalen bestätigt. Es ist nicht angegeben, in welchem Jahr das Trophaeum angefertigt wurde. Es steht uns frei anzunehmen, daß es im gleichen Jahr geschah, in dem der Abt Kilian das Zeugnis ausstellte, also 1729 oder, da 1714 die letzte im Text genannte Jahreszahl ist, das Werk des Kompilators in irgend eine Zeit zwischen 1714 und 1729 zu verlegen. Das Wunder, welches durch diese Schrift vor Vergessenheit bewahrt werden sollte, hat sich im Jahr 1677 zugetragen, also 37 bis 52 Jahre vorher;
-
-<!-- id: freud-13-09-0111 -->
-
-<a id="freud-13-09-0111"></a>
-
-<!-- gw-pages: 320 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 16 -->
-<!-- gw-note-anchor: freud-13-09-0010 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-09-0010) quorum et finis 24 mensis hujus futurus appropinquat.
 
 <!-- id: freud-13-09-0015 -->
 
@@ -211,7 +217,21 @@ Ich kann nun in der Analyse des Manuskripts fortfahren. Es besteht also aus drei
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
-Den Kern des eigentlichen Trophaeum bilden zwei Schriftstücke, der bereits erwähnte Geleitbrief des Pfarrers Leopold Braun von Pottenbrunn vom 1. September 1677, und der Bericht des Abtes Franciscus von Mariazell und St. Lambert, der die Wunderheilung schildert, vom 12. September 1677, also nur wenige Tage später datiert. Die Tätigkeit des Redakteurs oder Kompilators P. A. E. hat eine Einleitung geliefert, welche die beiden Aktenstücke gleichsam verschmilzt, ferner einige wenig bedeutsame Verbindungsstücke und am Schluß einen Bericht über die weiteren Schicksale des Malers nach einer im Jahre 1714 eingeholten Erkundigung beigefügt.[¹](#freud-13-09-0114)
+Den Kern des eigentlichen Trophaeum bilden zwei Schriftstücke, der bereits erwähnte Geleitbrief des Pfarrers Leopold Braun von Pottenbrunn vom 1. September 1677, und der Bericht des Abtes Franciscus von Mariazell und St. Lambert, der die Wunderheilung schildert, vom 12. September 1677, also nur wenige Tage später datiert. Die Tätigkeit des Redakteurs oder Kompilators P. A. E. hat eine Einleitung geliefert, welche die beiden Aktenstücke gleichsam verschmilzt, ferner einige wenig bedeutsame Verbindungsstücke und am Schluß einen Bericht über die weiteren Schicksale des Malers nach einer im Jahre 1714 eingeholten Erkundigung beigefügt.[⁴](#freud-13-09-0114)
+
+<!-- id: freud-13-09-0114 -->
+
+<a id="freud-13-09-0114"></a>
+
+<!-- gw-pages: 321 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 19 -->
+<!-- gw-note-anchor: freud-13-09-0016 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [4)](#freud-13-09-0016) Dies würde dafür sprechen, daß 1714 auch das Datum der Abfassung des Trophaeum ist.
 
 <!-- id: freud-13-09-0017 -->
 
@@ -219,7 +239,7 @@ Den Kern des eigentlichen Trophaeum bilden zwei Schriftstücke, der bereits erw�
 
 <!-- gw-pages: 321 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 19 -->
+<!-- gw-order: 20 -->
 <!-- gw-type: body -->
 
 Die Vorgeschichte des Malers wird also im Trophaeum dreimal erzählt,
@@ -230,7 +250,7 @@ Die Vorgeschichte des Malers wird also im Trophaeum dreimal erzählt,
 
 <!-- gw-pages: 321 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 20 -->
+<!-- gw-order: 21 -->
 <!-- gw-type: body -->
 
 1&#46; im Geleitbrief des Pfarrers Leopold Braun von Pottenbrunn,
@@ -241,7 +261,7 @@ Die Vorgeschichte des Malers wird also im Trophaeum dreimal erzählt,
 
 <!-- gw-pages: 321 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 21 -->
+<!-- gw-order: 22 -->
 <!-- gw-type: body -->
 
 2&#46; im feierlichen Bericht des Abtes Franciscus und
@@ -252,7 +272,7 @@ Die Vorgeschichte des Malers wird also im Trophaeum dreimal erzählt,
 
 <!-- gw-pages: 321 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 22 -->
+<!-- gw-order: 23 -->
 <!-- gw-type: body -->
 
 3&#46; in der Einleitung des Redakteurs. Beim Vergleich dieser drei Quellen stellen sich gewisse Unstimmigkeiten heraus, die zu verfolgen nicht unwichtig sein wird.
@@ -263,22 +283,10 @@ Die Vorgeschichte des Malers wird also im Trophaeum dreimal erzählt,
 
 <!-- gw-pages: 321,322 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 23 -->
+<!-- gw-order: 24 -->
 <!-- gw-type: body -->
 
 Ich kann jetzt die Geschichte des Malers fortsetzen. Nachdem er in Mariazell lange gebüßt und gebetet, erhält er am 8. September, dem Tag Mariä Geburt, um die zwölfte Nachtstunde vom Teufel, der in der heiligen Kapelle als geflügelter Drache erscheint, den mit Blut geschriebenen Pakt zurück. Wir werden später zu unserem Befremden erfahren, daß in der Geschichte des Malers Chr. Haitzmann zwei Verschreibungen an den Teufel vorkommen, eine frühere, mit schwarzer Tinte und eine spätere, mit Blut geschriebene. In der mitgeteilten Beschwörungsszene handelt es sich, wie auch noch das Bild auf dem Titelblatt erkennen läßt, um die blutige, also um die spätere.
-
-<!-- id: freud-13-09-0114 -->
-
-<a id="freud-13-09-0114"></a>
-
-<!-- gw-pages: 321 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 24 -->
-<!-- gw-note-anchor: freud-13-09-0016 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-09-0016) Dies würde dafür sprechen, daß 1714 auch das Datum der Abfassung des Trophaeum ist.
 
 <!-- id: freud-13-09-0022 -->
 
@@ -289,18 +297,7 @@ Ich kann jetzt die Geschichte des Malers fortsetzen. Nachdem er in Mariazell lan
 <!-- gw-order: 25 -->
 <!-- gw-type: body -->
 
-An dieser Stelle könnte sich bei uns ein Bedenken gegen die Glaubwürdigkeit der geistlichen Berichterstatter erheben, das uns mahnen würde, doch nicht unsere Arbeit an ein Produkt mönchischen Aberglaubens zu verschwenden. Es wird erzählt, daß mehrere, mit Namen benannte Geistliche dem Exorzierten während der ganzen Zeit Beistand leisteten und auch während der Teufelserscheinung in der Kapelle anwesend waren. Wenn behauptet würde, daß auch sie den teuflischen Drachen gesehen haben, wie er dem Maler den rot beschriebenen Zettel hinhält (Schedam sibi porrigentem conspexisset), so stünden wir vor mehreren unangenehmen Möglichkeiten, unter denen die einer kollektiven Halluzination noch die mildeste wäre. Allein der Wortlaut des vom Abt Franciscus ausgestellten Zeugnisses schlägt dieses Bedenken nieder. Es wird darin keineswegs behauptet, daß auch die geistlichen Beistände den Teufel erschaut haben, sondern es heißt ehrlich und nüchtern, daß der Maler sich plötzlich von den Geistlichen, die ihn hielten, losgerissen, in die Ecke der Kapelle, wo er die Erscheinung sah, gestürmt und dann mit dem Zettel in der Hand zurückgekommen sei.[¹](#freud-13-09-0115)
-
-<!-- id: freud-13-09-0023 -->
-
-<a id="freud-13-09-0023"></a>
-
-<!-- gw-pages: 322,323 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 26 -->
-<!-- gw-type: body -->
-
-Das Wunder war groß, der Sieg der heiligen Mutter über Satan unzweifelhaft, die Heilung aber leider nicht beständig. Es sei nochmals zur Ehre der geistlichen Herren hervorgehoben, daß sie diese Tatsache nicht verschweigen. Der Maler verließ Mariazell nach kurzer Zeit im besten Wohlbefinden und begab sich dann nach Wien, wo er bei einer verheirateten Schwester wohnte. Dort fingen am 11. Oktober neuerliche, zum Teil sehr schwere Anfälle an, über die das Tagebuch bis zum 13. Januar berichtet. Es waren Visionen, Abwesenheiten, in denen er die mannigfaltigsten Dinge sah und erlebte, Krampfzustände, begleitet von den schmerzhaftesten Sensationen, einmal ein Zustand von Lähmung der Beine u. dgl. Diesmal plagte ihn aber nicht der Teufel, sondern es waren heilige Gestalten, die ihn heimsuchten, Christus, die heilige Jungfrau selbst. Merkwürdig, daß er unter diesen himmlischen Erscheinungen und den Strafen, die sie über ihn verhängten, nicht minder litt, als früher unter dem Verkehr mit dem Teufel. Er faßte auch diese neuen Erlebnisse im Tagebuch als Erscheinungen des Teufels zusammen und beklagte sich über maligni Spiritus manifestationes, als er im Mai 1678 nach Mariazell zurückkehrte.
+An dieser Stelle könnte sich bei uns ein Bedenken gegen die Glaubwürdigkeit der geistlichen Berichterstatter erheben, das uns mahnen würde, doch nicht unsere Arbeit an ein Produkt mönchischen Aberglaubens zu verschwenden. Es wird erzählt, daß mehrere, mit Namen benannte Geistliche dem Exorzierten während der ganzen Zeit Beistand leisteten und auch während der Teufelserscheinung in der Kapelle anwesend waren. Wenn behauptet würde, daß auch sie den teuflischen Drachen gesehen haben, wie er dem Maler den rot beschriebenen Zettel hinhält (Schedam sibi porrigentem conspexisset), so stünden wir vor mehreren unangenehmen Möglichkeiten, unter denen die einer kollektiven Halluzination noch die mildeste wäre. Allein der Wortlaut des vom Abt Franciscus ausgestellten Zeugnisses schlägt dieses Bedenken nieder. Es wird darin keineswegs behauptet, daß auch die geistlichen Beistände den Teufel erschaut haben, sondern es heißt ehrlich und nüchtern, daß der Maler sich plötzlich von den Geistlichen, die ihn hielten, losgerissen, in die Ecke der Kapelle, wo er die Erscheinung sah, gestürmt und dann mit dem Zettel in der Hand zurückgekommen sei.[⁵](#freud-13-09-0115)
 
 <!-- id: freud-13-09-0115 -->
 
@@ -308,11 +305,24 @@ Das Wunder war groß, der Sieg der heiligen Mutter über Satan unzweifelhaft, di
 
 <!-- gw-pages: 322 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 27 -->
+<!-- gw-order: 26 -->
 <!-- gw-note-anchor: freud-13-09-0022 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-09-0022) . . . ipsumque Daemonem ad Aram Sac. Cellae per fenestrellam in cornu Epistolae Schedam sibi porrigentem conspexisset eo advolans e Religiosorum manibus, qui eum tenebant, ipsam Schedam ad manum obtinuit, . . .
+> [5)](#freud-13-09-0022) . . . ipsumque Daemonem ad Aram Sac. Cellae per fenestrellam in cornu Epistolae Schedam sibi porrigentem conspexisset eo advolans e Religiosorum manibus, qui eum tenebant, ipsam Schedam ad manum obtinuit, . . .
+
+<!-- id: freud-13-09-0023 -->
+
+<a id="freud-13-09-0023"></a>
+
+<!-- gw-pages: 322,323 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 27 -->
+<!-- gw-type: body -->
+
+Das Wunder war groß, der Sieg der heiligen Mutter über Satan unzweifelhaft, die Heilung aber leider nicht beständig. Es sei nochmals zur Ehre der geistlichen Herren hervorgehoben, daß sie diese Tatsache nicht verschweigen. Der Maler verließ Mariazell nach kurzer Zeit im besten Wohlbefinden und begab sich dann nach Wien, wo er bei einer verheirateten Schwester wohnte. Dort fingen am 11. Oktober neuerliche, zum Teil sehr schwere Anfälle an, über die das Tagebuch bis zum 13. Januar berichtet. Es waren Visionen, Abwesenheiten, in denen er die mannigfaltigsten Dinge sah und erlebte, Krampfzustände, begleitet von den schmerzhaftesten Sensationen, einmal ein Zustand von Lähmung der Beine u. dgl. Diesmal plagte ihn aber nicht der Teufel, sondern es waren heilige Gestalten, die ihn heimsuchten, Christus, die heilige Jungfrau selbst. Merkwürdig, daß er unter diesen himmlischen Erscheinungen und den Strafen, die sie über ihn verhängten, nicht minder litt, als früher unter dem Verkehr mit dem Teufel. Er faßte auch diese neuen Erlebnisse im Tagebuch als Erscheinungen des Teufels zusammen und beklagte sich über maligni Spiritus manifestationes, als er im Mai 1678 nach Mariazell zurückkehrte.
 
 <!-- id: freud-13-09-0024 -->
 
@@ -323,18 +333,7 @@ Das Wunder war groß, der Sieg der heiligen Mutter über Satan unzweifelhaft, di
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
-Den geistlichen Herren gab er als Motiv seiner Rückkehr an, daß er auch eine andere, frühere, mit Tinte geschriebene Verschreibung vom Teufel zu fordern habe.[¹](#freud-13-09-0116) Auch diesmal verhalfen ihm die heilige Maria und die frommen Patres zur Erfüllung seiner Bitte. Aber der Bericht, wie das geschah, ist schweigsam. Es heißt nur mit kurzen Worten: qua iuxta votum reddita. Er betete wieder und er erhielt den Vertrag zurück. Dann fühlte er sich ganz frei und trat in den Orden der Barmherzigen Brüder ein.
-
-<!-- id: freud-13-09-0025 -->
-
-<a id="freud-13-09-0025"></a>
-
-<!-- gw-pages: 323,324 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 29 -->
-<!-- gw-type: body -->
-
-Man hat wiederum Anlaß anzuerkennen, daß die offenkundige Tendenz seiner Bemühung den Kompilator nicht dazu verführt hat, die von einer Krankengeschichte zu fordernde Wahrhaftigkeit zu verleugnen. Denn er verschweigt nicht, was die Erkundigung nach dem Ausgang des Malers beim Vorstand des Klosters der Barmherzigen Brüder im Jahre 1714 ergeben. Der R. $\mathrm{P}^{\mathrm{r.}}$ Provincialis berichtet, daß Bruder Chrysostomus noch wiederholt Anfechtungen des bösen Geistes erfahren hat, der ihn zu einem neuen Pakt verleiten wollte, und zwar nur dann, „wenn er etwas mehrers von Wein getrunken“, durch die Gnade Gottes sei es aber immer möglich gewesen ihn abzuweisen. Bruder Chrysostomus sei dann im Kloster des Ordens Neustatt an der Moldau im Jahre 1700 „sanft und trostreich“ an der Hektica verstorben.
+Den geistlichen Herren gab er als Motiv seiner Rückkehr an, daß er auch eine andere, frühere, mit Tinte geschriebene Verschreibung vom Teufel zu fordern habe.[⁶](#freud-13-09-0116) Auch diesmal verhalfen ihm die heilige Maria und die frommen Patres zur Erfüllung seiner Bitte. Aber der Bericht, wie das geschah, ist schweigsam. Es heißt nur mit kurzen Worten: qua iuxta votum reddita. Er betete wieder und er erhielt den Vertrag zurück. Dann fühlte er sich ganz frei und trat in den Orden der Barmherzigen Brüder ein.
 
 <!-- id: freud-13-09-0116 -->
 
@@ -342,11 +341,24 @@ Man hat wiederum Anlaß anzuerkennen, daß die offenkundige Tendenz seiner Bemü
 
 <!-- gw-pages: 323 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 30 -->
+<!-- gw-order: 29 -->
 <!-- gw-note-anchor: freud-13-09-0024 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-09-0024) Diese wäre, im September 1668 ausgestellt, $9\frac{1}{2}$ Jahre später, im Mai 1678 längst verfallen gewesen.
+> [6)](#freud-13-09-0024) Diese wäre, im September 1668 ausgestellt, $9\frac{1}{2}$ Jahre später, im Mai 1678 längst verfallen gewesen.
+
+<!-- id: freud-13-09-0025 -->
+
+<a id="freud-13-09-0025"></a>
+
+<!-- gw-pages: 323,324 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 30 -->
+<!-- gw-type: body -->
+
+Man hat wiederum Anlaß anzuerkennen, daß die offenkundige Tendenz seiner Bemühung den Kompilator nicht dazu verführt hat, die von einer Krankengeschichte zu fordernde Wahrhaftigkeit zu verleugnen. Denn er verschweigt nicht, was die Erkundigung nach dem Ausgang des Malers beim Vorstand des Klosters der Barmherzigen Brüder im Jahre 1714 ergeben. Der R. $\mathrm{P}^{\mathrm{r.}}$ Provincialis berichtet, daß Bruder Chrysostomus noch wiederholt Anfechtungen des bösen Geistes erfahren hat, der ihn zu einem neuen Pakt verleiten wollte, und zwar nur dann, „wenn er etwas mehrers von Wein getrunken“, durch die Gnade Gottes sei es aber immer möglich gewesen ihn abzuweisen. Bruder Chrysostomus sei dann im Kloster des Ordens Neustatt an der Moldau im Jahre 1700 „sanft und trostreich“ an der Hektica verstorben.
 
 <!-- id: freud-13-09-0117 -->
 
@@ -379,18 +391,7 @@ Man hat wiederum Anlaß anzuerkennen, daß die offenkundige Tendenz seiner Bemü
 <!-- gw-order: 33 -->
 <!-- gw-type: body -->
 
-Wenn wir diese Teufelsverschreibung wie eine neurotische Krankengeschichte betrachten, wendet sich unser Interesse zunächst der Frage nach ihrer Motivierung zu, die ja mit der Veranlassung innig zusammenhängt. Warum verschreibt man sich dem Teufel? Dr. Faust fragt zwar verächtlich: Was willst du armer Teufel geben? Aber er hat nicht recht, der Teufel hat als Entgelt für die unsterbliche Seele allerlei zu bieten, was die Menschen hoch einschätzen: Reichtum, Sicherheit vor Gefahren, Macht über die Menschen und über die Kräfte der Natur, selbst Zauberkünste und vor allem anderen: Genuß, Genuß bei schönen Frauen. Diese Leistungen oder Verpflichtungen des Teufels pflegen auch im Vertrag mit ihm ausdrücklich erwähnt zu werden.[¹](#freud-13-09-0119) Was ist nun für Christoph Haitzmann das Motiv seines Pakts gewesen’?
-
-<!-- id: freud-13-09-0028 -->
-
-<a id="freud-13-09-0028"></a>
-
-<!-- gw-pages: 324 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 34 -->
-<!-- gw-type: body -->
-
-Merkwürdigerweise keiner von all diesen so natürlichen Wünschen. Um jeden Zweifel daran zu bannen, braucht man nur die kurzen Bemerkungen einzusehen, die der Maler zu den von ihm abgebildeten Teufelserscheinungen hinzusetzt. Zum Beispiel lautet die Note zur dritten Vision:
+Wenn wir diese Teufelsverschreibung wie eine neurotische Krankengeschichte betrachten, wendet sich unser Interesse zunächst der Frage nach ihrer Motivierung zu, die ja mit der Veranlassung innig zusammenhängt. Warum verschreibt man sich dem Teufel? Dr. Faust fragt zwar verächtlich: Was willst du armer Teufel geben? Aber er hat nicht recht, der Teufel hat als Entgelt für die unsterbliche Seele allerlei zu bieten, was die Menschen hoch einschätzen: Reichtum, Sicherheit vor Gefahren, Macht über die Menschen und über die Kräfte der Natur, selbst Zauberkünste und vor allem anderen: Genuß, Genuß bei schönen Frauen. Diese Leistungen oder Verpflichtungen des Teufels pflegen auch im Vertrag mit ihm ausdrücklich erwähnt zu werden.[⁷](#freud-13-09-0119) Was ist nun für Christoph Haitzmann das Motiv seines Pakts gewesen’?
 
 <!-- id: freud-13-09-0119 -->
 
@@ -398,30 +399,33 @@ Merkwürdigerweise keiner von all diesen so natürlichen Wünschen. Um jeden Zwe
 
 <!-- gw-pages: 324 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 35 -->
+<!-- gw-order: 34 -->
 <!-- gw-note-anchor: freud-13-09-0027 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-09-0027) Siehe in Faust I, Studierzimmer:
+> [7)](#freud-13-09-0027) Siehe in Faust I, Studierzimmer:
+>
+> <!-- id: freud-13-09-0120 -->
+> <!-- gw-pages: 324 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 35 -->
+> <!-- gw-note-anchor: freud-13-09-0027 -->
+> <!-- gw-note-head: freud-13-09-0119 -->
+> <!-- gw-type: note -->
+> <a id="freud-13-09-0120"></a>Ich will mich hier zu deinem Dienst verbinden,<br>Auf deinen Wink nicht rasten und nicht ruhn;<br>Wenn wir uns drüben wieder finden,<br>So sollst du mir das Gleiche thun.
 
-<!-- gw-navigation -->
-[↪](#freud-13-09-0120)
+<!-- id: freud-13-09-0028 -->
 
-<!-- id: freud-13-09-0120 -->
-
-<a id="freud-13-09-0120"></a>
+<a id="freud-13-09-0028"></a>
 
 <!-- gw-pages: 324 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
-<!-- gw-note-anchor: freud-13-09-0027 -->
-<!-- gw-note-head: freud-13-09-0119 -->
-<!-- gw-type: note -->
+<!-- gw-type: body -->
 
-> Ich will mich hier zu deinem Dienst verbinden,<br>Auf deinen Wink nicht rasten und nicht ruhn;<br>Wenn wir uns drüben wieder finden,<br>So sollst du mir das Gleiche thun.
-
-<!-- gw-navigation -->
-[↩](#freud-13-09-0119)
+Merkwürdigerweise keiner von all diesen so natürlichen Wünschen. Um jeden Zweifel daran zu bannen, braucht man nur die kurzen Bemerkungen einzusehen, die der Maler zu den von ihm abgebildeten Teufelserscheinungen hinzusetzt. Zum Beispiel lautet die Note zur dritten Vision:
 
 <!-- id: freud-13-09-0029 -->
 
@@ -487,7 +491,21 @@ Da er nun Zauberkünste, Geld und Genuß zurückweist, wenn der Teufel sie ihm b
 <!-- gw-order: 42 -->
 <!-- gw-type: body -->
 
-Das Trophaeum gibt auch sichere Auskunft über diesen Punkt. Er war schwermütig geworden, konnte nicht, oder wollte nicht recht arbeiten und hatte Sorge um die Erhaltung seiner Existenz, also melancholische Depression mit Arbeitshemmung und (berechtigter) Lebenssorge. Wir sehen, daß wir es wirklich mit einer Krankengeschichte zu tun haben, erfahren auch, welches die Veranlassung dieser Erkrankung war, die der Maler selbst in den Bemerkungen zu den Teufelsbildern geradezu eine Melancholie nennt („solte mich darmit belustigen und melancoley vertreiben“). Von unseren drei Quellen erwähnt zwar die erste, der Geleitbrief des Pfarrers, nur den Depressionszustand („dum artis suae progressum emolumentumque secuturum pusillanimis perpenderet“), aber die zweite, der Bericht des Abtes Franciscus weiß auch die Quelle dieser Verzagtheit oder Verstimmung zu nennen, denn hier heißt es „accepta aliquâ pusillanimitate ex morte parentis“ und dementsprechend auch in der Einleitung des Kompilators mit den nämlichen, nur umgestellten Worten: ex morte parentis accepta aliquâ pusillanimitate. Es war also sein Vater gestorben, er darüber in eine Melancholie verfallen, da näherte sich ihm der Teufel, fragte ihn, warum er so bestürzt und traurig sei, und versprach ihm „auf alle Weiß zu helfen und an die Handt zu gehen“.[¹](#freud-13-09-0125)
+Das Trophaeum gibt auch sichere Auskunft über diesen Punkt. Er war schwermütig geworden, konnte nicht, oder wollte nicht recht arbeiten und hatte Sorge um die Erhaltung seiner Existenz, also melancholische Depression mit Arbeitshemmung und (berechtigter) Lebenssorge. Wir sehen, daß wir es wirklich mit einer Krankengeschichte zu tun haben, erfahren auch, welches die Veranlassung dieser Erkrankung war, die der Maler selbst in den Bemerkungen zu den Teufelsbildern geradezu eine Melancholie nennt („solte mich darmit belustigen und melancoley vertreiben“). Von unseren drei Quellen erwähnt zwar die erste, der Geleitbrief des Pfarrers, nur den Depressionszustand („dum artis suae progressum emolumentumque secuturum pusillanimis perpenderet“), aber die zweite, der Bericht des Abtes Franciscus weiß auch die Quelle dieser Verzagtheit oder Verstimmung zu nennen, denn hier heißt es „accepta aliquâ pusillanimitate ex morte parentis“ und dementsprechend auch in der Einleitung des Kompilators mit den nämlichen, nur umgestellten Worten: ex morte parentis accepta aliquâ pusillanimitate. Es war also sein Vater gestorben, er darüber in eine Melancholie verfallen, da näherte sich ihm der Teufel, fragte ihn, warum er so bestürzt und traurig sei, und versprach ihm „auf alle Weiß zu helfen und an die Handt zu gehen“.[⁸](#freud-13-09-0125)
+
+<!-- id: freud-13-09-0125 -->
+
+<a id="freud-13-09-0125"></a>
+
+<!-- gw-pages: 326 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 43 -->
+<!-- gw-note-anchor: freud-13-09-0034 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [8)](#freud-13-09-0034) Bild 1 und Legende dazu auf dem Titelblatt, der Teufel in Gestalt eines „Ersamen Bürgers“.
 
 <!-- id: freud-13-09-0035 -->
 
@@ -495,7 +513,7 @@ Das Trophaeum gibt auch sichere Auskunft über diesen Punkt. Er war schwermütig
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 43 -->
+<!-- gw-order: 44 -->
 <!-- gw-type: body -->
 
 Da verschreibt sich also einer dem Teufel, um von einer Gemütsdepression befreit zu werden. Gewiß ein ausgezeichnetes Motiv nach dem Urteil eines jeden, der sich in die Qualen eines solchen Zustandes einfühlen kann und der überdies weiß, wie wenig ärztliche Kunst von diesem Leiden zu lindern versteht. Doch würde keiner, der dieser Erzählung soweit gefolgt ist, erraten können, wie der Wortlaut der Verschreibung an den Teufel (oder vielmehr der beiden Verschreibungen, einer ersten, mit Tinte und einer zweiten, etwa ein Jahr später, mit Blut geschriebenen, beide angeblich noch in der Schatzkammer von Mariazell vorhanden und im Trophaeum mitgeteilt), wie also der Wortlaut dieser Verschreibungen gelautet hat.
@@ -506,7 +524,7 @@ Da verschreibt sich also einer dem Teufel, um von einer Gemütsdepression befrei
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 44 -->
+<!-- gw-order: 45 -->
 <!-- gw-type: body -->
 
 Diese Verschreibungen bringen uns zwei starke Überraschungen. Erstens nennen sie nicht eine Verpflichtung des Teufels, für deren Einhaltung die ewige Seligkeit verpfändet wird, sondern nur eine Forderung des Teufels, die der Maler einhalten soll. Es berührt uns als ganz unlogisch, absurd, daß dieser Mensch seine Seele einsetzt nicht für etwas, was er vom Teufel bekommen, sondern was er dem Teufel leisten soll. Noch sonderbarer klingt die Verpflichtung des Malers.
@@ -517,22 +535,10 @@ Diese Verschreibungen bringen uns zwei starke Überraschungen. Erstens nennen si
 
 <!-- gw-pages: 326 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 45 -->
+<!-- gw-order: 46 -->
 <!-- gw-type: body -->
 
 Erste, mit schwarzer Tinte geschriebene „Syngrapha“:
-
-<!-- id: freud-13-09-0125 -->
-
-<a id="freud-13-09-0125"></a>
-
-<!-- gw-pages: 326 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 46 -->
-<!-- gw-note-anchor: freud-13-09-0034 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-09-0034) Bild 1 und Legende dazu auf dem Titelblatt, der Teufel in Gestalt eines „Ersamen Bürgers“.
 
 <!-- id: freud-13-09-0126 -->
 
@@ -642,7 +648,7 @@ Ich besorge, eine nüchterne Kritik wird uns nicht zugeben, daß wir mit jener U
 <!-- gw-order: 56 -->
 <!-- gw-type: body -->
 
-Die zweite Einwendung wird sagen, es sei nicht berechtigt auf den Ausdruck, des Teufels leibeigener Sohn zu sein, besonderes Gewicht zu legen. Das sei eine geläufige Redensart, die jeder so auffassen könne, wie die geistlichen Herren sie verstanden haben mögen. Diese übersetzen die in den Verschreibungen versprochene Sohnschaft nicht in ihr Latein, sondern sagen nur, daß der Maler sich dem Bösen „mancipavit“, zu eigen gegeben, es auf sich genommen habe, ein sündhaftes Leben zu führen und Gott und die heilige Dreieinigkeit zu verleugnen. Warum sollten wir uns von dieser naheliegenden und ungezwungenen Auffassung entfernen?[¹](#freud-13-09-0131) Der Sachverhalt wäre dann einfach der, daß sich jemand in der Qual und Ratlosigkeit einer melancholischen Depression dem Teufel verschreibt, dem er auch das stärkste therapeutische Können zutraut. Daß diese Verstimmung aus dem Tod des Vaters hervorging, komme nicht weiter in Betracht, es hätte auch ein anderer Anlaß sein können. Das klingt stark und vernünftig. Gegen die Psychoanalyse erhebt sich wieder der Vorwurf, daß sie einfache Verhältnisse in spitzfindiger Weise kompliziert, Geheimnisse und Probleme dort sieht, wo sie nicht existieren, und daß sie dies bewerkstelligt, indem sie kleine und nebensächliche Züge, wie man sie überall finden kann, übermäßig betont und zu Trägern der weitgehendsten und fremdartigsten Schlüsse erhebt. Vergeblich würden wir dagegen geltend machen, daß durch diese Abweisung so viele schlagende Analogien aufgehoben und feine Zusammenhänge zerrissen werden, die wir in diesem Falle aufzeigen können. Die Gegner werden sagen, diese Analogien und Zusammenhänge bestehen eben nicht. sondern werden von uns mit überflüssigem Scharfsinn in den Fall hineingetragen.
+Die zweite Einwendung wird sagen, es sei nicht berechtigt auf den Ausdruck, des Teufels leibeigener Sohn zu sein, besonderes Gewicht zu legen. Das sei eine geläufige Redensart, die jeder so auffassen könne, wie die geistlichen Herren sie verstanden haben mögen. Diese übersetzen die in den Verschreibungen versprochene Sohnschaft nicht in ihr Latein, sondern sagen nur, daß der Maler sich dem Bösen „mancipavit“, zu eigen gegeben, es auf sich genommen habe, ein sündhaftes Leben zu führen und Gott und die heilige Dreieinigkeit zu verleugnen. Warum sollten wir uns von dieser naheliegenden und ungezwungenen Auffassung entfernen?[⁹](#freud-13-09-0131) Der Sachverhalt wäre dann einfach der, daß sich jemand in der Qual und Ratlosigkeit einer melancholischen Depression dem Teufel verschreibt, dem er auch das stärkste therapeutische Können zutraut. Daß diese Verstimmung aus dem Tod des Vaters hervorging, komme nicht weiter in Betracht, es hätte auch ein anderer Anlaß sein können. Das klingt stark und vernünftig. Gegen die Psychoanalyse erhebt sich wieder der Vorwurf, daß sie einfache Verhältnisse in spitzfindiger Weise kompliziert, Geheimnisse und Probleme dort sieht, wo sie nicht existieren, und daß sie dies bewerkstelligt, indem sie kleine und nebensächliche Züge, wie man sie überall finden kann, übermäßig betont und zu Trägern der weitgehendsten und fremdartigsten Schlüsse erhebt. Vergeblich würden wir dagegen geltend machen, daß durch diese Abweisung so viele schlagende Analogien aufgehoben und feine Zusammenhänge zerrissen werden, die wir in diesem Falle aufzeigen können. Die Gegner werden sagen, diese Analogien und Zusammenhänge bestehen eben nicht. sondern werden von uns mit überflüssigem Scharfsinn in den Fall hineingetragen.
 
 <!-- id: freud-13-09-0131 -->
 
@@ -652,9 +658,11 @@ Die zweite Einwendung wird sagen, es sei nicht berechtigt auf den Ausdruck, des 
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
 <!-- gw-note-anchor: freud-13-09-0045 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-09-0045) In der Tat werden wir später, wenn wir erwägen, wann und für wen diese Verschreibungen abgefaßt wurden, selbst einsehen, daß ihr Text unauffällig und allgemein verständlich lauten mußte. Es reicht uns aber hin, wenn er eine Zweideutigkeit bewahrt, an welche auch unsere Auslegung anknüpfen kann.
+> [9)](#freud-13-09-0045) In der Tat werden wir später, wenn wir erwägen, wann und für wen diese Verschreibungen abgefaßt wurden, selbst einsehen, daß ihr Text unauffällig und allgemein verständlich lauten mußte. Es reicht uns aber hin, wenn er eine Zweideutigkeit bewahrt, an welche auch unsere Auslegung anknüpfen kann.
 
 <!-- id: freud-13-09-0046 -->
 
@@ -709,18 +717,7 @@ Wenn es richtig ist, die Teufelsverschreibung unseres Malers als neurotische Pha
 <!-- gw-order: 62 -->
 <!-- gw-type: body -->
 
-Wir kehren also zu unserer Annahme zurück, daß der Teufel, dem unser Maler sich verschreibt, ihm ein direkter Vaterersatz ist. Dazu stimmt auch die Gestalt, in der er ihm zuerst erscheint, als ehrsamer älterer Bürgersmann mit braunem Vollbart, in rotem Mantel, schwarzem Hut, die Rechte auf den Stock gestützt, einen schwarzen Hund neben sich (Bild 1).[¹](#freud-13-09-0132) Später wird seine Erscheinung immer schreckhafter, man möchte sagen mythologischer: Hörner, Adlerklauen, Fledermausflügel werden zu ihrer Ausstattung verwendet. Zum Schluß erscheint er in der Kapelle als fliegender Drache. Auf ein bestimmtes Detail seiner körperlichen Gestaltung werden wir später zurückkommen müssen.
-
-<!-- id: freud-13-09-0052 -->
-
-<a id="freud-13-09-0052"></a>
-
-<!-- gw-pages: 330,331 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 63 -->
-<!-- gw-type: body -->
-
-Daß der Teufel zum Ersatz eines geliebten Vaters gewählt wird, klingt wirklich befremdend, aber doch nur, wenn wir zum erstenmal davon hören, denn wir wissen mancherlei, was die Überraschung mindern kann. Zunächst, daß Gott ein Vaterersatz ist oder richtiger: ein erhöhter Vater oder noch anders: ein Nachbild des Vaters, wie man ihn in der Kindheit sah und erlebte, der Einzelne in seiner eigenen Kindheit und das Menschengeschlecht in seiner Vorzeit als Vater der primitiven Urhorde. Später sah der Einzelne seinen Vater anders und geringer, aber das kindliche Vorstellungsbild blieb erhalten und verschmolz mit der überlieferten Erinnerungsspur des Urvaters zur Gottesvorstellung des Einzelnen. Wir wissen auch aus der Geheimgeschichte des Individuums, welche die Analyse aufdeckt, daß das Verhältnis zu diesem Vater vielleicht vom Anfang an ein ambivalentes war, jedenfalls bald so wurde, d. h. es umfaßte zwei einander entgegengesetzte Gefühlsregungen, nicht nur eine zärtlich unterwürfige, sondern auch eine feindselig trotzige. Dieselbe Ambivalenz beherrscht nach unserer Auffassung das Verhältnis der Menschenart zu ihrer Gottheit. Aus dem nicht zu Ende gekommenen Widerstreit von Vatersehnsucht einerseits, Angst und Sohnestrotz anderseits haben wir uns wichtige Charaktere und entscheidende Schicksale der Religionen erklärt.[¹](#freud-13-09-0133)
+Wir kehren also zu unserer Annahme zurück, daß der Teufel, dem unser Maler sich verschreibt, ihm ein direkter Vaterersatz ist. Dazu stimmt auch die Gestalt, in der er ihm zuerst erscheint, als ehrsamer älterer Bürgersmann mit braunem Vollbart, in rotem Mantel, schwarzem Hut, die Rechte auf den Stock gestützt, einen schwarzen Hund neben sich (Bild 1).[¹⁰](#freud-13-09-0132) Später wird seine Erscheinung immer schreckhafter, man möchte sagen mythologischer: Hörner, Adlerklauen, Fledermausflügel werden zu ihrer Ausstattung verwendet. Zum Schluß erscheint er in der Kapelle als fliegender Drache. Auf ein bestimmtes Detail seiner körperlichen Gestaltung werden wir später zurückkommen müssen.
 
 <!-- id: freud-13-09-0132 -->
 
@@ -728,33 +725,24 @@ Daß der Teufel zum Ersatz eines geliebten Vaters gewählt wird, klingt wirklich
 
 <!-- gw-pages: 330 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 64 -->
+<!-- gw-order: 63 -->
 <!-- gw-note-anchor: freud-13-09-0050 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-09-0050) Aus einem solchen schwarzen Hund entwickelt sich bei Goethe der Teufel selbst.
+> [10)](#freud-13-09-0050) Aus einem solchen schwarzen Hund entwickelt sich bei Goethe der Teufel selbst.
 
-<!-- id: freud-13-09-0053 -->
+<!-- id: freud-13-09-0052 -->
 
-<a id="freud-13-09-0053"></a>
+<a id="freud-13-09-0052"></a>
 
-<!-- gw-pages: 331 -->
+<!-- gw-pages: 330,331 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 65 -->
+<!-- gw-order: 64 -->
 <!-- gw-type: body -->
 
-Vom bösen Dämon wissen wir, daß er als Widerpart Gottes gedacht ist und doch seiner Natur sehr nahe steht. Seine Geschichte ist allerdings nicht so gut erforscht wie die Gottes, nicht alle Religionen haben den bösen Geist, den Gegner Gottes, aufgenommen, sein Vorbild im individuellen Leben bleibt zunächst im Dunkeln. Aber eines steht fest, Götter können zu bösen Dämonen werden, wenn neue Götter sie verdrängen. Wenn ein Volk von einem anderen besiegt wird, so wandeln sich die gestürzten Götter der Besiegten nicht selten für das Siegervolk in Dämonen um. Der böse Dämon des christlichen Glaubens, der Teufel des Mittelalters, war nach der christlichen Mythologie selbst ein gefallener Engel und gottgleicher Natur. Es braucht nicht viel analytischen Scharfsinns, um zu erraten, daß Gott und Teufel ursprünglich identisch waren, eine einzige Gestalt, die später in zwei mit entgegengesetzten Eigenschaften zerlegt wurde.[²](#freud-13-09-0134) In den Urzeiten der Religionen trug Gott selbst noch alle die schreckenden Züge, die in der Folge zu einem Gegenstück von ihm vereinigt wurden.
-
-<!-- id: freud-13-09-0054 -->
-
-<a id="freud-13-09-0054"></a>
-
-<!-- gw-pages: 331,332 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 66 -->
-<!-- gw-type: body -->
-
-Es ist der uns wohlbekannte Vorgang der Zerlegung einer Vorstellung mit gegensinnigem — ambivalentem — inhalt in zwei scharf kontrastierende Gegensätze. Die Widersprüche in der ursprünglichen Natur Gottes sind aber eine Spiegelung der Ambivalenz, welche das Verhältnis des Einzelnen zu seinem persönlichen Vater beherrscht. Wenn der gütige und gerechte Gott ein Vaterersatz ist, so darf man sich nicht darüber wundern, daß auch die feindliche Einstellung, die ihn haßt und fürchtet und sich über ihn beklagt, in der Schöpfung des Satans zum Ausdruck gekommen ist. Der Vater wäre also das individuelle Urbild sowohl Gottes wie des Teufels. Die Religionen würden aber unter der untilgbaren Nachwirkung der Tatsache stehen, daß der primitive Urvater ein uneingeschränkt böses Wesen war, Gott weniger ähnlich als dem Teufel.
+Daß der Teufel zum Ersatz eines geliebten Vaters gewählt wird, klingt wirklich befremdend, aber doch nur, wenn wir zum erstenmal davon hören, denn wir wissen mancherlei, was die Überraschung mindern kann. Zunächst, daß Gott ein Vaterersatz ist oder richtiger: ein erhöhter Vater oder noch anders: ein Nachbild des Vaters, wie man ihn in der Kindheit sah und erlebte, der Einzelne in seiner eigenen Kindheit und das Menschengeschlecht in seiner Vorzeit als Vater der primitiven Urhorde. Später sah der Einzelne seinen Vater anders und geringer, aber das kindliche Vorstellungsbild blieb erhalten und verschmolz mit der überlieferten Erinnerungsspur des Urvaters zur Gottesvorstellung des Einzelnen. Wir wissen auch aus der Geheimgeschichte des Individuums, welche die Analyse aufdeckt, daß das Verhältnis zu diesem Vater vielleicht vom Anfang an ein ambivalentes war, jedenfalls bald so wurde, d. h. es umfaßte zwei einander entgegengesetzte Gefühlsregungen, nicht nur eine zärtlich unterwürfige, sondern auch eine feindselig trotzige. Dieselbe Ambivalenz beherrscht nach unserer Auffassung das Verhältnis der Menschenart zu ihrer Gottheit. Aus dem nicht zu Ende gekommenen Widerstreit von Vatersehnsucht einerseits, Angst und Sohnestrotz anderseits haben wir uns wichtige Charaktere und entscheidende Schicksale der Religionen erklärt.[¹¹](#freud-13-09-0133)
 
 <!-- id: freud-13-09-0133 -->
 
@@ -762,11 +750,24 @@ Es ist der uns wohlbekannte Vorgang der Zerlegung einer Vorstellung mit gegensin
 
 <!-- gw-pages: 331 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 67 -->
+<!-- gw-order: 65 -->
 <!-- gw-note-anchor: freud-13-09-0052 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-09-0052) Siehe Totem und Tabu und im Einzelnen Th. Reik, Probleme der Religionspsychologie I, 1919.
+> [11)](#freud-13-09-0052) Siehe Totem und Tabu und im Einzelnen Th. Reik, Probleme der Religionspsychologie I, 1919.
+
+<!-- id: freud-13-09-0053 -->
+
+<a id="freud-13-09-0053"></a>
+
+<!-- gw-pages: 331 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 66 -->
+<!-- gw-type: body -->
+
+Vom bösen Dämon wissen wir, daß er als Widerpart Gottes gedacht ist und doch seiner Natur sehr nahe steht. Seine Geschichte ist allerdings nicht so gut erforscht wie die Gottes, nicht alle Religionen haben den bösen Geist, den Gegner Gottes, aufgenommen, sein Vorbild im individuellen Leben bleibt zunächst im Dunkeln. Aber eines steht fest, Götter können zu bösen Dämonen werden, wenn neue Götter sie verdrängen. Wenn ein Volk von einem anderen besiegt wird, so wandeln sich die gestürzten Götter der Besiegten nicht selten für das Siegervolk in Dämonen um. Der böse Dämon des christlichen Glaubens, der Teufel des Mittelalters, war nach der christlichen Mythologie selbst ein gefallener Engel und gottgleicher Natur. Es braucht nicht viel analytischen Scharfsinns, um zu erraten, daß Gott und Teufel ursprünglich identisch waren, eine einzige Gestalt, die später in zwei mit entgegengesetzten Eigenschaften zerlegt wurde.[¹²](#freud-13-09-0134) In den Urzeiten der Religionen trug Gott selbst noch alle die schreckenden Züge, die in der Folge zu einem Gegenstück von ihm vereinigt wurden.
 
 <!-- id: freud-13-09-0134 -->
 
@@ -774,11 +775,24 @@ Es ist der uns wohlbekannte Vorgang der Zerlegung einer Vorstellung mit gegensin
 
 <!-- gw-pages: 331 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 68 -->
+<!-- gw-order: 67 -->
 <!-- gw-note-anchor: freud-13-09-0053 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-13-09-0053) Siehe Th. Reik, Der eigene und der fremde Gott (Imago-Bücher III, 1923) im Kapitel: Gott und Teufel.
+> [12)](#freud-13-09-0053) Siehe Th. Reik, Der eigene und der fremde Gott (Imago-Bücher III, 1923) im Kapitel: Gott und Teufel.
+
+<!-- id: freud-13-09-0054 -->
+
+<a id="freud-13-09-0054"></a>
+
+<!-- gw-pages: 331,332 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 68 -->
+<!-- gw-type: body -->
+
+Es ist der uns wohlbekannte Vorgang der Zerlegung einer Vorstellung mit gegensinnigem — ambivalentem — inhalt in zwei scharf kontrastierende Gegensätze. Die Widersprüche in der ursprünglichen Natur Gottes sind aber eine Spiegelung der Ambivalenz, welche das Verhältnis des Einzelnen zu seinem persönlichen Vater beherrscht. Wenn der gütige und gerechte Gott ein Vaterersatz ist, so darf man sich nicht darüber wundern, daß auch die feindliche Einstellung, die ihn haßt und fürchtet und sich über ihn beklagt, in der Schöpfung des Satans zum Ausdruck gekommen ist. Der Vater wäre also das individuelle Urbild sowohl Gottes wie des Teufels. Die Religionen würden aber unter der untilgbaren Nachwirkung der Tatsache stehen, daß der primitive Urvater ein uneingeschränkt böses Wesen war, Gott weniger ähnlich als dem Teufel.
 
 <!-- id: freud-13-09-0055 -->
 
@@ -789,7 +803,7 @@ Es ist der uns wohlbekannte Vorgang der Zerlegung einer Vorstellung mit gegensin
 <!-- gw-order: 69 -->
 <!-- gw-type: body -->
 
-Freilich, so leicht ist es nicht, die Spur der satanischen Auffassung des Vaters im Seelenleben des Einzelnen aufzuzeigen. Wenn der Knabe Fratzen und Karikaturen zeichnet, so gelingt es etwa nachzuweisen, daß er in ihnen den Vater verhöhnt, und wenn beide Geschlechter sich nächtlicherweise vor Räubern und Einbrechern schrecken, so hat die Erkennung derselben als Abspaltungen des Vaters keine Schwierigkeit.[¹](#freud-13-09-0135) Auch die in den Tierphobien der Kinder auftretenden Tiere sind am häufigsten Vaterersatz wie in der Urzeit das Totemtier. So deutlich aber wie bei unserem neurotischen Maler des siebzehnten Jahrhunderts hört man sonst nicht, daß der Teufel ein Nachbild des Vaters ist und als Ersatz für ihn eintreten kann. Darum sprach ich eingangs dieser Arbeit die Erwartung aus, eine solche dämonologische Krankengeschichte werde uns als gediegenes Metall zeigen, was in den Neurosen einer späteren, nicht mehr abergläubischen aber dafür hypochondrischen Zeit mühselig durch analytische Arbeit aus dem Erz der Einfälle und Symptome dargestellt werden muß.[²](#freud-13-09-0136)
+Freilich, so leicht ist es nicht, die Spur der satanischen Auffassung des Vaters im Seelenleben des Einzelnen aufzuzeigen. Wenn der Knabe Fratzen und Karikaturen zeichnet, so gelingt es etwa nachzuweisen, daß er in ihnen den Vater verhöhnt, und wenn beide Geschlechter sich nächtlicherweise vor Räubern und Einbrechern schrecken, so hat die Erkennung derselben als Abspaltungen des Vaters keine Schwierigkeit.[¹³](#freud-13-09-0135) Auch die in den Tierphobien der Kinder auftretenden Tiere sind am häufigsten Vaterersatz wie in der Urzeit das Totemtier. So deutlich aber wie bei unserem neurotischen Maler des siebzehnten Jahrhunderts hört man sonst nicht, daß der Teufel ein Nachbild des Vaters ist und als Ersatz für ihn eintreten kann. Darum sprach ich eingangs dieser Arbeit die Erwartung aus, eine solche dämonologische Krankengeschichte werde uns als gediegenes Metall zeigen, was in den Neurosen einer späteren, nicht mehr abergläubischen aber dafür hypochondrischen Zeit mühselig durch analytische Arbeit aus dem Erz der Einfälle und Symptome dargestellt werden muß.[¹⁴](#freud-13-09-0136)
 
 <!-- id: freud-13-09-0135 -->
 
@@ -799,9 +813,11 @@ Freilich, so leicht ist es nicht, die Spur der satanischen Auffassung des Vaters
 <!-- gw-status: collated -->
 <!-- gw-order: 70 -->
 <!-- gw-note-anchor: freud-13-09-0055 -->
+<!-- gw-note-number: 13 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-09-0055) Als Einbrecher erscheint der Vater Wolf auch in dem bekannten Märchen von den sieben Geißlein.
+> [13)](#freud-13-09-0055) Als Einbrecher erscheint der Vater Wolf auch in dem bekannten Märchen von den sieben Geißlein.
 
 <!-- id: freud-13-09-0136 -->
 
@@ -811,12 +827,20 @@ Freilich, so leicht ist es nicht, die Spur der satanischen Auffassung des Vaters
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
 <!-- gw-note-anchor: freud-13-09-0055 -->
+<!-- gw-note-number: 14 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-13-09-0055) Wenn es uns so selten gelingt, in unseren Analysen den Teufel als Vaterersatz aufzufinden, so mag dies darauf hinweisen, daß diese Figur der mittelalterlichen Mythologie bei den Personen, die sich unserer Analyse unterziehen, ihre Rolle längst ausgespielt hat. Dem frommen Christen früherer Jahrhunderte war der Glaube an den Teufel nicht weniger Pflicht als der Glaube an Gott. In der Tat brauchte er den Teufel, um an Gott festhalten zu können. Der Rückgang der Gläubigkeit hat dann aus verschiedenen Gründen zuerst und zunächst die Person des Teufels betroffen.
-
-<!-- gw-navigation -->
-[↪](#freud-13-09-0137)
+> [14)](#freud-13-09-0055) Wenn es uns so selten gelingt, in unseren Analysen den Teufel als Vaterersatz aufzufinden, so mag dies darauf hinweisen, daß diese Figur der mittelalterlichen Mythologie bei den Personen, die sich unserer Analyse unterziehen, ihre Rolle längst ausgespielt hat. Dem frommen Christen früherer Jahrhunderte war der Glaube an den Teufel nicht weniger Pflicht als der Glaube an Gott. In der Tat brauchte er den Teufel, um an Gott festhalten zu können. Der Rückgang der Gläubigkeit hat dann aus verschiedenen Gründen zuerst und zunächst die Person des Teufels betroffen.
+>
+> <!-- id: freud-13-09-0137 -->
+> <!-- gw-pages: 333 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 72 -->
+> <!-- gw-note-anchor: freud-13-09-0055 -->
+> <!-- gw-note-head: freud-13-09-0136 -->
+> <!-- gw-type: note -->
+> <a id="freud-13-09-0137"></a>Wenn man sich getraut, die Idee des Teufels als Vaterersatz kulturgeschichtlich zu verwerten, so kann man auch die Hexenprozesse des Mittelalters in einem neuen Lichte sehen.
 
 <!-- id: freud-13-09-0056 -->
 
@@ -824,7 +848,7 @@ Freilich, so leicht ist es nicht, die Spur der satanischen Auffassung des Vaters
 
 <!-- gw-pages: 333 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 72 -->
+<!-- gw-order: 73 -->
 <!-- gw-type: body -->
 
 Stärkere Überzeugung werden wir wahrscheinlich gewinnen, wenn wir tiefer in die Analyse der Erkrankung bei unserem Maler eindringen. Daß ein Mann durch den Tod seines Vaters eine melancholische Depression und Arbeitshemmung erwirbt, ist nichts Ungewöhnliches. Wir schließen daraus, daß er an diesem Vater mit besonders starker Liebe gehangen hat, und erinnern uns daran, wie oft auch die schwere Melancholie als neurotische Form der Trauer auftritt.
@@ -835,26 +859,10 @@ Stärkere Überzeugung werden wir wahrscheinlich gewinnen, wenn wir tiefer in di
 
 <!-- gw-pages: 333,334 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 73 -->
+<!-- gw-order: 74 -->
 <!-- gw-type: body -->
 
 Darin haben wir gewiß recht, nicht aber, wenn wir weiter schließen, daß dies Verhältnis eitel Liebe gewesen sei. im Gegenteil, eine Trauer nach dem Verlust des Vaters wird sich um so eher in Melancholie umwandeln, je mehr das Verhältnis zu ihm im Zeichen der Ambivalenz stand. Die Hervorhebung dieser Ambivalenz bereitet uns aber auf die Möglichkeit der Erniedrigung des Vaters vor, wie sie in der Teufelsneurose des Malers zum Ausdruck kommt. Könnten wir nun von Chr. Haitzmann so viel erfahren wie von einem Patienten, der sich unserer Analyse unterzieht, so wäre es ein leichtes, diese Ambivalenz zu entwickeln, ihm zur Erinnerung zu bringen, wann und bei welchen Anlässen er Grund bekam, seinen Vater zu fürchten und zu hassen, vor allem aber die akzidentellen Momente aufzudecken, die zu den typischen Motiven des Vaterhasses hinzugekommen sind, welche in der natürlichen Sohn-Vaterbeziehung unvermeidlich wurzeln. Vielleicht fände dann die Arbeitshemmung eine spezielle Aufklärung. Es ist möglich, daß der Vater sich dem Wunsch des Sohnes, Maler zu werden, widersetzt hatte; dessen Unfähigkeit, seine Kunst nach dem Tode des Vaters auszuüben, wäre dann einerseits ein Ausdruck des bekannten „nachträglichen Gehorsams“, anderseits würde sie, die den Sohn zur Selbsterhaltung unfähig macht, die Sehnsucht nach dem Vater als Beschützer vor der Lebenssorge steigern müssen. Als nachträglicher Gehorsam wäre sie auch eine Äußerung der Reue und eine erfolgreiche Selbstbestrafung.
-
-<!-- id: freud-13-09-0137 -->
-
-<a id="freud-13-09-0137"></a>
-
-<!-- gw-pages: 333 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 74 -->
-<!-- gw-note-anchor: freud-13-09-0055 -->
-<!-- gw-note-head: freud-13-09-0136 -->
-<!-- gw-type: note -->
-
-> Wenn man sich getraut, die Idee des Teufels als Vaterersatz kulturgeschichtlich zu verwerten, so kann man auch die Hexenprozesse des Mittelalters in einem neuen Lichte sehen.
-
-<!-- gw-navigation -->
-[↩](#freud-13-09-0136)
 
 <!-- id: freud-13-09-0058 -->
 
@@ -876,18 +884,7 @@ Da wir eine solche Analyse mit Chr. Haitzmann, † 1700, nicht anstellen können
 <!-- gw-order: 76 -->
 <!-- gw-type: body -->
 
-Vorerst die Rolle der Zahl Neun. Der Pakt mit dem Bösen wird auf neun Jahre geschlossen. Der gewiß unverdächtige Bericht des Pfarrers von Pottenbrunn äußert sich klar darüber: pro novem annis Syngraphen scriptam tradidit. Dieser vom 1. September 1677 datierte Geleitbrief weiß auch anzugeben, daß die Frist in wenigen Tagen abgelaufen wäre: quorum et finis 24 mensis hujus futurus appropinquat. Die Verschreibung wäre also am 24. September 1668 erfolgt.[¹](#freud-13-09-0138) Ja in diesem Bericht hat die Zahl Neun noch eine andere Verwendung. Nonies — neunmal — will der Maler den Versuchungen des Bösen widerstanden haben, ehe er sich ihm ergab. Dies Detail wird in den späteren Berichten nicht mehr erwähnt; „Post annos novem“ heißt es dann auch im Attest des Abtes und „ad novem annos“, wiederholt der Kompilator in seinem Auszug, ein Beweis, daß diese Zahl nicht als gleichgültig angesehen wurde.
-
-<!-- id: freud-13-09-0060 -->
-
-<a id="freud-13-09-0060"></a>
-
-<!-- gw-pages: 334,335 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 77 -->
-<!-- gw-type: body -->
-
-Die Neunzahl ist uns aus neurotischen Phantasien wohl bekannt. Sie ist die Zahl der Schwangerschaftsmonate und lenkt, wo immer sie vorkommt, unsere Aufmerksamkeit auf eine Schwangerschaftsphantasie hin. Bei unserem Maler handelt es sich freilich um neun Jahre, nicht um neun Monate, und die Neun, wird man sagen, ist auch sonst eine bedeutungsvolle Zahl. Aber wer weiß, ob die Neun nicht überhaupt ein gutes Teil ihrer Heiligkeit ihrer Rolle in der Schwangerschaft verdankt; und die Wandlung von neun Monaten zu neun Jahren braucht uns nicht zu beirren. Wir wissen vom Traum her, wie die „unbewußte Geistestätigkeit“ mit den Zahlen umspringt. Treffen wir z. B. im Traum auf eine Fünf, so ist diese jedesmal auf eine bedeutsame Fünf des Wachlebens zurückzuführen, aber in der Realität waren es fünf Jahre Altersunterschied oder eine Gesellschaft von fünf Personen, im Traum erscheinen sie als fünf Geldscheine oder fünf Stücke Obst. Das heißt die Zahl wird beibehalten, aber ihr Nenner beliebig, je nach den Anforderungen der Verdichtung und Verschiebung vertauscht. Neun Jahre im Traum können also ganz leicht neun Monaten der Wirklichkeit entsprechen. Auch spielt die Traumarbeit noch in anderer Weise mit den Zahlen des Wachlebens, indem sie mit souveräner Gleichgültigkeit sich um die Nullen nicht bekümmert, sie gar nicht wie Zahlen behandelt. Fünf Dollars im Traum können fünfzig, fünfhundert, fünftausend Dollars der Realität vertreten.
+Vorerst die Rolle der Zahl Neun. Der Pakt mit dem Bösen wird auf neun Jahre geschlossen. Der gewiß unverdächtige Bericht des Pfarrers von Pottenbrunn äußert sich klar darüber: pro novem annis Syngraphen scriptam tradidit. Dieser vom 1. September 1677 datierte Geleitbrief weiß auch anzugeben, daß die Frist in wenigen Tagen abgelaufen wäre: quorum et finis 24 mensis hujus futurus appropinquat. Die Verschreibung wäre also am 24. September 1668 erfolgt.[¹⁵](#freud-13-09-0138) Ja in diesem Bericht hat die Zahl Neun noch eine andere Verwendung. Nonies — neunmal — will der Maler den Versuchungen des Bösen widerstanden haben, ehe er sich ihm ergab. Dies Detail wird in den späteren Berichten nicht mehr erwähnt; „Post annos novem“ heißt es dann auch im Attest des Abtes und „ad novem annos“, wiederholt der Kompilator in seinem Auszug, ein Beweis, daß diese Zahl nicht als gleichgültig angesehen wurde.
 
 <!-- id: freud-13-09-0138 -->
 
@@ -895,11 +892,24 @@ Die Neunzahl ist uns aus neurotischen Phantasien wohl bekannt. Sie ist die Zahl 
 
 <!-- gw-pages: 334 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 78 -->
+<!-- gw-order: 77 -->
 <!-- gw-note-anchor: freud-13-09-0059 -->
+<!-- gw-note-number: 15 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-09-0059) Der Widerspruch, daß die wiedergegebenen Verschreibungen beide die Jahreszahl 1669 zeigen, wird uns später beschäftigen.
+> [15)](#freud-13-09-0059) Der Widerspruch, daß die wiedergegebenen Verschreibungen beide die Jahreszahl 1669 zeigen, wird uns später beschäftigen.
+
+<!-- id: freud-13-09-0060 -->
+
+<a id="freud-13-09-0060"></a>
+
+<!-- gw-pages: 334,335 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 78 -->
+<!-- gw-type: body -->
+
+Die Neunzahl ist uns aus neurotischen Phantasien wohl bekannt. Sie ist die Zahl der Schwangerschaftsmonate und lenkt, wo immer sie vorkommt, unsere Aufmerksamkeit auf eine Schwangerschaftsphantasie hin. Bei unserem Maler handelt es sich freilich um neun Jahre, nicht um neun Monate, und die Neun, wird man sagen, ist auch sonst eine bedeutungsvolle Zahl. Aber wer weiß, ob die Neun nicht überhaupt ein gutes Teil ihrer Heiligkeit ihrer Rolle in der Schwangerschaft verdankt; und die Wandlung von neun Monaten zu neun Jahren braucht uns nicht zu beirren. Wir wissen vom Traum her, wie die „unbewußte Geistestätigkeit“ mit den Zahlen umspringt. Treffen wir z. B. im Traum auf eine Fünf, so ist diese jedesmal auf eine bedeutsame Fünf des Wachlebens zurückzuführen, aber in der Realität waren es fünf Jahre Altersunterschied oder eine Gesellschaft von fünf Personen, im Traum erscheinen sie als fünf Geldscheine oder fünf Stücke Obst. Das heißt die Zahl wird beibehalten, aber ihr Nenner beliebig, je nach den Anforderungen der Verdichtung und Verschiebung vertauscht. Neun Jahre im Traum können also ganz leicht neun Monaten der Wirklichkeit entsprechen. Auch spielt die Traumarbeit noch in anderer Weise mit den Zahlen des Wachlebens, indem sie mit souveräner Gleichgültigkeit sich um die Nullen nicht bekümmert, sie gar nicht wie Zahlen behandelt. Fünf Dollars im Traum können fünfzig, fünfhundert, fünftausend Dollars der Realität vertreten.
 
 <!-- id: freud-13-09-0062 -->
 
@@ -932,7 +942,21 @@ Aus diesen beiden kleinen Anzeichen läßt sich doch erraten, welches typische M
 <!-- gw-order: 81 -->
 <!-- gw-type: body -->
 
-Warum trägt aber der zum Teufel herabgesetzte Vater das körperliche Merkmal des Weibes an sich? Dieser Zug erscheint anfangs schwer deutbar, bald aber ergeben sich zwei Erklärungen für ihn, die miteinander konkurrieren ohne einander auszuschließen. Die feminine Einstellung zum Vater unterlag der Verdrängung, sobald der Knabe verstand, daß der Wettbewerb mit dem Weib um die Liebe des Vaters das Aufgeben des eigenen männlichen Genitales, also die Kastration, zur Bedingung hat. Die Ablehnung der femininen Einstellung ist also die Folge des Sträubens gegen die Kastration, sie findet regelmäßig ihren stärksten Ausdruck in der gegensätzlichen Phantasie, den Vater selbst zu kastrieren, ihn zum Weib zu machen. Die Brüste des Teufels entsprächen also einer Projektion der eigenen Weiblichkeit auf den Vaterersatz. Die andere Erklärung dieser Ausstattung des Teufelskörpers hat nicht mehr feindseligen, sondern zärtlichen Sinn; sie erblickt in dieser Gestaltung ein Anzeichen dafür, daß die infantile Zärtlichkeit von der Mutter her auf den Vater verschoben worden ist, und deutet so eine starke, vorgängige Mutterfixierung an, die ihrerseits wieder für ein Stück der Feindseligkeit gegen den Vater verantwortlich ist. Die großen Brüste sind das positive Geschlechtskennzeichen der Mutter, auch zu einer Zeit, wo der negative Charakter des Weibes, der Penismangel, dem Kinde noch nicht bekannt ist.[¹](#freud-13-09-0139)
+Warum trägt aber der zum Teufel herabgesetzte Vater das körperliche Merkmal des Weibes an sich? Dieser Zug erscheint anfangs schwer deutbar, bald aber ergeben sich zwei Erklärungen für ihn, die miteinander konkurrieren ohne einander auszuschließen. Die feminine Einstellung zum Vater unterlag der Verdrängung, sobald der Knabe verstand, daß der Wettbewerb mit dem Weib um die Liebe des Vaters das Aufgeben des eigenen männlichen Genitales, also die Kastration, zur Bedingung hat. Die Ablehnung der femininen Einstellung ist also die Folge des Sträubens gegen die Kastration, sie findet regelmäßig ihren stärksten Ausdruck in der gegensätzlichen Phantasie, den Vater selbst zu kastrieren, ihn zum Weib zu machen. Die Brüste des Teufels entsprächen also einer Projektion der eigenen Weiblichkeit auf den Vaterersatz. Die andere Erklärung dieser Ausstattung des Teufelskörpers hat nicht mehr feindseligen, sondern zärtlichen Sinn; sie erblickt in dieser Gestaltung ein Anzeichen dafür, daß die infantile Zärtlichkeit von der Mutter her auf den Vater verschoben worden ist, und deutet so eine starke, vorgängige Mutterfixierung an, die ihrerseits wieder für ein Stück der Feindseligkeit gegen den Vater verantwortlich ist. Die großen Brüste sind das positive Geschlechtskennzeichen der Mutter, auch zu einer Zeit, wo der negative Charakter des Weibes, der Penismangel, dem Kinde noch nicht bekannt ist.[¹⁶](#freud-13-09-0139)
+
+<!-- id: freud-13-09-0139 -->
+
+<a id="freud-13-09-0139"></a>
+
+<!-- gw-pages: 337 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 82 -->
+<!-- gw-note-anchor: freud-13-09-0064 -->
+<!-- gw-note-number: 16 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [16)](#freud-13-09-0064) Vgl. Eine Kindheitserinnerung des Leonardo da Vinci &#91;Ges. Werke, Bd. VIII&#93;.
 
 <!-- id: freud-13-09-0065 -->
 
@@ -940,7 +964,7 @@ Warum trägt aber der zum Teufel herabgesetzte Vater das körperliche Merkmal de
 
 <!-- gw-pages: 337 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 82 -->
+<!-- gw-order: 83 -->
 <!-- gw-type: body -->
 
 Wenn das Widerstreben gegen die Annahme der Kastration unserem Maler die Erledigung seiner Vatersehnsucht unmöglich macht, so ist es überaus verständlich, daß er sich um Hilfe und Rettung an das Bild der Mutter wendet. Darum erklärt er, daß nur die heilige Mutter Gottes von Mariazell ihn vom Pakt mit dem Teufel lösen kann, und erhält am Geburtstag der Mutter (8. September) seine Freiheit wieder. Ob der Tag, an dem der Pakt geschlossen wurde, der 24. September, nicht auch ein in ähnlicher Weise ausgezeichneter Tag war, werden wir natürlich nie erfahren.
@@ -951,22 +975,10 @@ Wenn das Widerstreben gegen die Annahme der Kastration unserem Maler die Erledig
 
 <!-- gw-pages: 337,338 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 83 -->
+<!-- gw-order: 84 -->
 <!-- gw-type: body -->
 
-Kaum ein anderes Stück der psychoanalytischen Ermittlungen aus dem Seelenleben des Kindes klingt dem normalen Erwachsenen so abstoßend und unglaubwürdig wie die feminine Einstellung zum Vater und die aus ihr folgende Schwangerschaftsphantasie des Knaben. Wir können erst ohne Besorgnis und ohne Bedürfnis nach Entschuldigung von ihr reden, seitdem der sächsische Senatspräsident Daniel Paul Schreber die Geschichte seiner psychotischen Erkrankung und weitgehenden Herstellung bekannt gemacht hat.[²](#freud-13-09-0140) Aus dieser unschätzbaren Veröffentlichung erfahren wir, daß der Herr Senatspräsident etwa um das fünfzigste Jahr seines Lebens die sichere Überzeugung bekam, daß Gott — der übrigens deutliche Züge seines Vaters, des verdienten Arztes Dr. Schreber an sich trägt — den Entschluß gefaßt, ihn zu entmannen, als Weib zu gebrauchen und aus ihm neue Menschen von Schreberschem Geist entstehen zu lassen. (Er war selbst in seiner Ehe kinderlos geblieben.) An dem Sträuben gegen diese Absicht Gottes, welche ihm höchst ungerecht und „weltordnungswidrig“ vorkam, erkrankte er unter den Erscheinungen einer Paranoia, die sich aber im Laufe der Jahre bis auf einen geringen Rest rückbildete. Der geistvolle Verfasser seiner eigenen Krankengeschichte konnte wohl nicht ahnen, daß er in ihr ein typisches pathogenes Moment aufgedeckt hatte.
-
-<!-- id: freud-13-09-0139 -->
-
-<a id="freud-13-09-0139"></a>
-
-<!-- gw-pages: 337 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 84 -->
-<!-- gw-note-anchor: freud-13-09-0064 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-09-0064) Vgl. Eine Kindheitserinnerung des Leonardo da Vinci &#91;Ges. Werke, Bd. VIII&#93;.
+Kaum ein anderes Stück der psychoanalytischen Ermittlungen aus dem Seelenleben des Kindes klingt dem normalen Erwachsenen so abstoßend und unglaubwürdig wie die feminine Einstellung zum Vater und die aus ihr folgende Schwangerschaftsphantasie des Knaben. Wir können erst ohne Besorgnis und ohne Bedürfnis nach Entschuldigung von ihr reden, seitdem der sächsische Senatspräsident Daniel Paul Schreber die Geschichte seiner psychotischen Erkrankung und weitgehenden Herstellung bekannt gemacht hat.[¹⁷](#freud-13-09-0140) Aus dieser unschätzbaren Veröffentlichung erfahren wir, daß der Herr Senatspräsident etwa um das fünfzigste Jahr seines Lebens die sichere Überzeugung bekam, daß Gott — der übrigens deutliche Züge seines Vaters, des verdienten Arztes Dr. Schreber an sich trägt — den Entschluß gefaßt, ihn zu entmannen, als Weib zu gebrauchen und aus ihm neue Menschen von Schreberschem Geist entstehen zu lassen. (Er war selbst in seiner Ehe kinderlos geblieben.) An dem Sträuben gegen diese Absicht Gottes, welche ihm höchst ungerecht und „weltordnungswidrig“ vorkam, erkrankte er unter den Erscheinungen einer Paranoia, die sich aber im Laufe der Jahre bis auf einen geringen Rest rückbildete. Der geistvolle Verfasser seiner eigenen Krankengeschichte konnte wohl nicht ahnen, daß er in ihr ein typisches pathogenes Moment aufgedeckt hatte.
 
 <!-- id: freud-13-09-0140 -->
 
@@ -976,9 +988,11 @@ Kaum ein anderes Stück der psychoanalytischen Ermittlungen aus dem Seelenleben 
 <!-- gw-status: collated -->
 <!-- gw-order: 85 -->
 <!-- gw-note-anchor: freud-13-09-0066 -->
+<!-- gw-note-number: 17 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-13-09-0066) D. P. Schreber, Denkwürdigkeiten eines Nervenkranken, Leipzig 1903. Vgl. meine Analyse des Falles Schreber &#91;Psychoanalytische Bemerkungen über einen autobiographisch beschriebenen Fall von Paranoia. Ges. Werke, Bd. VIII&#93;.
+> [17)](#freud-13-09-0066) D. P. Schreber, Denkwürdigkeiten eines Nervenkranken, Leipzig 1903. Vgl. meine Analyse des Falles Schreber &#91;Psychoanalytische Bemerkungen über einen autobiographisch beschriebenen Fall von Paranoia. Ges. Werke, Bd. VIII&#93;.
 
 <!-- id: freud-13-09-0067 -->
 
@@ -1231,7 +1245,7 @@ Die Zeichnungen fertigte er gewiß erst bei seinem zweiten Aufenthalt in Mariaze
 <!-- gw-order: 108 -->
 <!-- gw-type: body -->
 
-Man erkennt leicht, worin die Schwäche dieser sonst ansprechenden Konstruktion gelegen ist. Die Angabe zweier Verschreibungen, einer schwarzen und einer blutigen, findet sich bereits im Zeugnis des Abtes Franciscus. Ich habe also die Wahl, entweder dem Kompilator unterzuschieben, daß er an diesem Zeugnis im engen Anschluß an seine Einschaltung auch etwas geändert hat, oder ich muß bekennen, daß ich die Verwirrung nicht zu lösen vermag.[¹](#freud-13-09-0143)
+Man erkennt leicht, worin die Schwäche dieser sonst ansprechenden Konstruktion gelegen ist. Die Angabe zweier Verschreibungen, einer schwarzen und einer blutigen, findet sich bereits im Zeugnis des Abtes Franciscus. Ich habe also die Wahl, entweder dem Kompilator unterzuschieben, daß er an diesem Zeugnis im engen Anschluß an seine Einschaltung auch etwas geändert hat, oder ich muß bekennen, daß ich die Verwirrung nicht zu lösen vermag.[¹⁸](#freud-13-09-0143)
 
 <!-- id: freud-13-09-0143 -->
 
@@ -1241,44 +1255,29 @@ Man erkennt leicht, worin die Schwäche dieser sonst ansprechenden Konstruktion 
 <!-- gw-status: collated -->
 <!-- gw-order: 109 -->
 <!-- gw-note-anchor: freud-13-09-0087 -->
+<!-- gw-note-number: 18 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-09-0087) Der Kompilator, meine ich, fand sich zwischen zwei fixen Punkten eingeengt. Einerseits fand er sowohl im Geleitbrief des Pfarrers wie im Attest des Abtes die Angabe, daß die Verschreibung (zumindest die erste) im Jahre 1668 ausgestellt worden sei, anderseits zeigten beide im Archiv aufbewahrten Verschreibungen die Jahreszahl 1669; da er zwei Verschreibungen vor sich liegen hatte, stand es für ihn fest, daß zwei Verschreibungen erfolgt waren. Wenn im Zeugnis des Abtes nur von einer die Rede war, wie ich glaube, so mußte er in dieses Zeugnis die Erwähnung der anderen einsetzen und dann den Widerspruch durch die Annahme einer Vordatierung aufheben. Die Abänderung des Textes, die er vornahm, stößt an die Einschaltung, die nur von ihm herrühren kann, unmittelbar an. Er war gezwungen, Einschaltung und Abänderung durch die Worte sequenti vero anno 1669 zu verbinden, weil der Maler in der (sehr beschädigten) Legende zum Titelbilde ausdrücklich geschrieben hatte:
-
-<!-- gw-navigation -->
-[↪](#freud-13-09-0147) [↪](#freud-13-09-0148)
-
-<!-- id: freud-13-09-0147 -->
-
-<a id="freud-13-09-0147"></a>
-
-<!-- gw-pages: 344 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 110 -->
-<!-- gw-note-anchor: freud-13-09-0087 -->
-<!-- gw-note-head: freud-13-09-0143 -->
-<!-- gw-type: note -->
-
-> Nach einem Jahr würdt Er<br>. . . schrökhliche betrohungen in ab-<br>. . . . . gestalt Nr. 2 bezwungen sich,<br>. . . . . . . . n Bluut zu verschreiben.
-
-<!-- gw-navigation -->
-[↩](#freud-13-09-0143)
-
-<!-- id: freud-13-09-0148 -->
-
-<a id="freud-13-09-0148"></a>
-
-<!-- gw-pages: 344 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 111 -->
-<!-- gw-note-anchor: freud-13-09-0087 -->
-<!-- gw-note-head: freud-13-09-0143 -->
-<!-- gw-type: note -->
-
-> Das „Verschreiben“ des Malers, als er die Syngraphae anfertigte, durch das ich zu meinem Erklärungsversuch genötigt worden bin, erscheint mir nicht weniger interessant als seine Verschreibungen selbst.
-
-<!-- gw-navigation -->
-[↩](#freud-13-09-0143)
+> [18)](#freud-13-09-0087) Der Kompilator, meine ich, fand sich zwischen zwei fixen Punkten eingeengt. Einerseits fand er sowohl im Geleitbrief des Pfarrers wie im Attest des Abtes die Angabe, daß die Verschreibung (zumindest die erste) im Jahre 1668 ausgestellt worden sei, anderseits zeigten beide im Archiv aufbewahrten Verschreibungen die Jahreszahl 1669; da er zwei Verschreibungen vor sich liegen hatte, stand es für ihn fest, daß zwei Verschreibungen erfolgt waren. Wenn im Zeugnis des Abtes nur von einer die Rede war, wie ich glaube, so mußte er in dieses Zeugnis die Erwähnung der anderen einsetzen und dann den Widerspruch durch die Annahme einer Vordatierung aufheben. Die Abänderung des Textes, die er vornahm, stößt an die Einschaltung, die nur von ihm herrühren kann, unmittelbar an. Er war gezwungen, Einschaltung und Abänderung durch die Worte sequenti vero anno 1669 zu verbinden, weil der Maler in der (sehr beschädigten) Legende zum Titelbilde ausdrücklich geschrieben hatte:
+>
+> <!-- id: freud-13-09-0147 -->
+> <!-- gw-pages: 344 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 110 -->
+> <!-- gw-note-anchor: freud-13-09-0087 -->
+> <!-- gw-note-head: freud-13-09-0143 -->
+> <!-- gw-type: note -->
+> <a id="freud-13-09-0147"></a>Nach einem Jahr würdt Er<br>. . . schrökhliche betrohungen in ab-<br>. . . . . gestalt Nr. 2 bezwungen sich,<br>. . . . . . . . n Bluut zu verschreiben.
+>
+> <!-- id: freud-13-09-0148 -->
+> <!-- gw-pages: 344 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 111 -->
+> <!-- gw-note-anchor: freud-13-09-0087 -->
+> <!-- gw-note-head: freud-13-09-0143 -->
+> <!-- gw-type: note -->
+> <a id="freud-13-09-0148"></a>Das „Verschreiben“ des Malers, als er die Syngraphae anfertigte, durch das ich zu meinem Erklärungsversuch genötigt worden bin, erscheint mir nicht weniger interessant als seine Verschreibungen selbst.
 
 <!-- id: freud-13-09-0088 -->
 
@@ -1377,7 +1376,7 @@ Die Aufzeichnungen reichen von seiner erfolgreichen Beschwörung bis zum 15. Jan
 <!-- gw-order: 120 -->
 <!-- gw-type: body -->
 
-Die neue Leidensgeschichte gliedert sich in drei Phasen. Zuerst meldet sich die Versuchung in Gestalt eines schön gekleideten Kavaliers, der ihm zureden will, den Zettel wegzuwerfen, der seine Aufnahme in die Bruderschaft vom heiligen Rosenkranz bescheinigt. Da er widerstand, wiederholte sich dieselbe Erscheinung am nächsten Tag, aber diesmal in einem prächtig geschmückten Saal, in dem vornehme Herren mit schönen Damen tanzten. Derselbe Kavalier, der ihn schon einmal versucht, machte ihm einen auf Malerei bezüglichen Antrag[¹](#freud-13-09-0151) und versprach ihm dafür ein schönes Stück Geld. Nachdem er diese Vision durch Gebete zum Verschwinden gebracht, wiederholte sie sich einige Tage später in noch eindringlicherer Form. Diesmal schickte der Kavalier eine der schönsten Frauen, die an der Festtafel saßen, zu ihm hin, um ihn zur Gesellschaft zu bringen, und er hatte Mühe, sich der Verführerin zu erwehren. Am erschreckendsten war aber die bald darauf folgende Vision eines noch prunkvolleren Saales, in dem ein von „Goldstuckh aufgerichteter Thron“ war. Kavaliere standen herum und erwarteten die Ankunft ihres Königs. Dieselbe Person, die sich schon so oft um ihn bekümmert hatte, ging auf ihn zu und forderte ihn auf, den Thron zu besteigen, sie „wollten ihn für ihren König halten und in Ewigkeit verehren“. Mit dieser Ausschweifung seiner Phantasie schließt die erste, recht durchsichtige Phase der Versuchungsgeschichte ab.
+Die neue Leidensgeschichte gliedert sich in drei Phasen. Zuerst meldet sich die Versuchung in Gestalt eines schön gekleideten Kavaliers, der ihm zureden will, den Zettel wegzuwerfen, der seine Aufnahme in die Bruderschaft vom heiligen Rosenkranz bescheinigt. Da er widerstand, wiederholte sich dieselbe Erscheinung am nächsten Tag, aber diesmal in einem prächtig geschmückten Saal, in dem vornehme Herren mit schönen Damen tanzten. Derselbe Kavalier, der ihn schon einmal versucht, machte ihm einen auf Malerei bezüglichen Antrag[¹⁹](#freud-13-09-0151) und versprach ihm dafür ein schönes Stück Geld. Nachdem er diese Vision durch Gebete zum Verschwinden gebracht, wiederholte sie sich einige Tage später in noch eindringlicherer Form. Diesmal schickte der Kavalier eine der schönsten Frauen, die an der Festtafel saßen, zu ihm hin, um ihn zur Gesellschaft zu bringen, und er hatte Mühe, sich der Verführerin zu erwehren. Am erschreckendsten war aber die bald darauf folgende Vision eines noch prunkvolleren Saales, in dem ein von „Goldstuckh aufgerichteter Thron“ war. Kavaliere standen herum und erwarteten die Ankunft ihres Königs. Dieselbe Person, die sich schon so oft um ihn bekümmert hatte, ging auf ihn zu und forderte ihn auf, den Thron zu besteigen, sie „wollten ihn für ihren König halten und in Ewigkeit verehren“. Mit dieser Ausschweifung seiner Phantasie schließt die erste, recht durchsichtige Phase der Versuchungsgeschichte ab.
 
 <!-- id: freud-13-09-0151 -->
 
@@ -1387,9 +1386,11 @@ Die neue Leidensgeschichte gliedert sich in drei Phasen. Zuerst meldet sich die 
 <!-- gw-status: collated -->
 <!-- gw-order: 121 -->
 <!-- gw-note-anchor: freud-13-09-0095 -->
+<!-- gw-note-number: 19 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-09-0095) Eine mir unverständliche Stelle.
+> [19)](#freud-13-09-0095) Eine mir unverständliche Stelle.
 
 <!-- id: freud-13-09-0096 -->
 

@@ -67,13 +67,27 @@ Traum einer jungen Frau, die vor wenigen Tagen den Besuch ihres Mannes empfangen
 
 Analyse: Die Personsbeschreibung des Männleins paßt ohne weitere Veränderung[¹](#freud-10-01-0010) auf ihren Schwiegervater. Dann fällt ihr aber sofort das Märchen von Rumpelstilzchen ein, der so komisch wie der Mann im Traume herumtanzt und dabei der Königin seinen Namen verrät. Dadurch hat er aber seinen Anspruch auf das erste Kind der Königin verloren und reißt sich in der Wut selbst mitten entzwei.
 
+<!-- id: freud-10-01-0010 -->
+
+<a id="freud-10-01-0010"></a>
+
+<!-- gw-pages: 3 -->
+<!-- gw-status: read -->
+<!-- gw-order: 6 -->
+<!-- gw-note-anchor: freud-10-01-0005 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-10-01-0005) Bis auf das Detail kurzgeschnittener Haare, während der Schwiegervater das Haar lang trägt.
+
 <!-- id: freud-10-01-0006 -->
 
 <a id="freud-10-01-0006"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
 Am Traumtag war sie selbst so wütend auf ihren Mann und äußerte: Ich könnte ihn mitten entzweireißen.
@@ -84,7 +98,7 @@ Am Traumtag war sie selbst so wütend auf ihren Mann und äußerte: Ich könnte 
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 8 -->
 <!-- gw-type: body -->
 
 Das braune Zimmer macht zunächst Schwierigkeiten. Es fällt ihr nur das Speisezimmer ihrer Eltern ein, das so — holzbraun — getäfelt ist, und dann erzählt sie Geschichten von Betten, in denen man zu zweien so unbequem schläft. Vor einigen Tagen hat sie, als von Betten in anderen Ländern die Rede war, etwas sehr Ungeschicktes gesagt, — in harmloser Absicht, meint sie, — worüber ihre Gesellschaft fürchterlich lachen mußte.
@@ -95,33 +109,10 @@ Das braune Zimmer macht zunächst Schwierigkeiten. Es fällt ihr nur das Speisez
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
-<!-- gw-order: 8 -->
-<!-- gw-type: body -->
-
-Der Traum ist nun bereits verständlich. Das holzbraune Zimmer[²](#freud-10-01-0011) ist zunächst das Bett, durch die Beziehung auf das Speisezimmer ein Ehebett.[³](#freud-10-01-0012) Sie befindet sich also im Ehebett. Der Besucher sollte ihr junger Mann sein, der nach mehrmonatiger Abwesenheit zu ihr gekommen war, um seine Rolle im Ehebett zu spielen. Es ist aber zunächst der Vater des Mannes, der Schwiegervater.
-
-<!-- id: freud-10-01-0009 -->
-
-<a id="freud-10-01-0009"></a>
-
-<!-- gw-pages: 3,4 -->
-<!-- gw-status: read -->
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
-Hinter dieser ersten Deutung blickt man auf eine tiefer liegende rein sexuellen Inhalts. Das Zimmer ist jetzt die Vagina. (Das Zimmer ist in ihr, im Traume umgekehrt.) Der kleine Mann, der seine Grimassen macht und sich so komisch benimmt, ist der Penis; die enge Tür und die steile Treppe bestätigen die Auffassung der Situation als einer Koitusdarstellung. Wir sind sonst gewöhnt, daß das Kind den Penis symbolisiert, werden aber verstehen, daß es einen guten Sinn hat, wenn hier der Vater zur Vertretung des Penis herangezogen wird.
-
-<!-- id: freud-10-01-0010 -->
-
-<a id="freud-10-01-0010"></a>
-
-<!-- gw-pages: 3 -->
-<!-- gw-status: read -->
-<!-- gw-order: 10 -->
-<!-- gw-note-anchor: freud-10-01-0005 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-01-0005) Bis auf das Detail kurzgeschnittener Haare, während der Schwiegervater das Haar lang trägt.
+Der Traum ist nun bereits verständlich. Das holzbraune Zimmer[²](#freud-10-01-0011) ist zunächst das Bett, durch die Beziehung auf das Speisezimmer ein Ehebett.[³](#freud-10-01-0012) Sie befindet sich also im Ehebett. Der Besucher sollte ihr junger Mann sein, der nach mehrmonatiger Abwesenheit zu ihr gekommen war, um seine Rolle im Ehebett zu spielen. Es ist aber zunächst der Vater des Mannes, der Schwiegervater.
 
 <!-- id: freud-10-01-0011 -->
 
@@ -129,8 +120,10 @@ Hinter dieser ersten Deutung blickt man auf eine tiefer liegende rein sexuellen 
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
-<!-- gw-order: 11 -->
+<!-- gw-order: 10 -->
 <!-- gw-note-anchor: freud-10-01-0008 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-10-01-0008) Holz wie bekannt häufig weibliches, mütterliches Symbol (materia, Madeira usw.).
@@ -141,11 +134,24 @@ Hinter dieser ersten Deutung blickt man auf eine tiefer liegende rein sexuellen 
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: read -->
-<!-- gw-order: 12 -->
+<!-- gw-order: 11 -->
 <!-- gw-note-anchor: freud-10-01-0008 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
 > [3)](#freud-10-01-0008) Tisch und Bett repräsentieren ja die Ehe.
+
+<!-- id: freud-10-01-0009 -->
+
+<a id="freud-10-01-0009"></a>
+
+<!-- gw-pages: 3,4 -->
+<!-- gw-status: read -->
+<!-- gw-order: 12 -->
+<!-- gw-type: body -->
+
+Hinter dieser ersten Deutung blickt man auf eine tiefer liegende rein sexuellen Inhalts. Das Zimmer ist jetzt die Vagina. (Das Zimmer ist in ihr, im Traume umgekehrt.) Der kleine Mann, der seine Grimassen macht und sich so komisch benimmt, ist der Penis; die enge Tür und die steile Treppe bestätigen die Auffassung der Situation als einer Koitusdarstellung. Wir sind sonst gewöhnt, daß das Kind den Penis symbolisiert, werden aber verstehen, daß es einen guten Sinn hat, wenn hier der Vater zur Vertretung des Penis herangezogen wird.
 
 <!-- id: freud-10-01-0013 -->
 
@@ -310,18 +316,7 @@ Warum sind es sechs oder sieben Wölfe? Diese Frage schien nicht zu beantworten,
 <!-- gw-order: 27 -->
 <!-- gw-type: body -->
 
-Ich werde mich mit diesem Traum wegen eines besonderen Umstandes noch an anderer Stelle beschäftigen müssen und ihn dann eingehender deuten und würdigen.[¹](#freud-10-01-0029) Es ist ja ein erster aus der Kindheit erinnerter Angsttraum, dessen Inhalt im Zusammenhang mit anderen Träumen, die bald nachher erfolgten, und mit gewissen Begebenheiten in der Kinderzeit des Träumers ein Interesse von ganz besonderer Art wachruft. Hier beschränken wir uns auf die Beziehung des Traumes zu zwei Märchen, die viel Gemeinsames haben, zum „Rotkäppchen“ und zum „Wolf und die sieben Geißlein“. Der Eindruck dieser Märchen äußerte sich bei dem kindlichen Träumer in einer richtigen Tierphobie, die sich von anderen ähnlichen Fällen nur dadurch auszeichnete, daß das Angsttier nicht ein der Wahrnehmung leicht zugängliches Objekt war (wie etwa Pferd und Hund), sondern nur aus Erzählung und Bilderbuch gekannt war.
-
-<!-- id: freud-10-01-0028 -->
-
-<a id="freud-10-01-0028"></a>
-
-<!-- gw-pages: 8 -->
-<!-- gw-status: read -->
-<!-- gw-order: 28 -->
-<!-- gw-type: body -->
-
-Ich werde ein andermal auseinandersetzen, welche Erklärung diese Tierphobien haben und welche Bedeutung ihnen zukommt. Vorgreifend bemerke ich nur, daß diese Erklärung sehr zu dem Hauptcharakter stimmt, welchen die Neurose des Träumers in späteren Lebenszeiten erkennen ließ. Die Angst vor dem Vater war das stärkste Motiv seiner Erkrankung gewesen, und die ambivalente Einstellung zu jedem Vaterersatz beherrschte sein Leben wie sein Verhalten in der Behandlung.
+Ich werde mich mit diesem Traum wegen eines besonderen Umstandes noch an anderer Stelle beschäftigen müssen und ihn dann eingehender deuten und würdigen.[⁴](#freud-10-01-0029) Es ist ja ein erster aus der Kindheit erinnerter Angsttraum, dessen Inhalt im Zusammenhang mit anderen Träumen, die bald nachher erfolgten, und mit gewissen Begebenheiten in der Kinderzeit des Träumers ein Interesse von ganz besonderer Art wachruft. Hier beschränken wir uns auf die Beziehung des Traumes zu zwei Märchen, die viel Gemeinsames haben, zum „Rotkäppchen“ und zum „Wolf und die sieben Geißlein“. Der Eindruck dieser Märchen äußerte sich bei dem kindlichen Träumer in einer richtigen Tierphobie, die sich von anderen ähnlichen Fällen nur dadurch auszeichnete, daß das Angsttier nicht ein der Wahrnehmung leicht zugängliches Objekt war (wie etwa Pferd und Hund), sondern nur aus Erzählung und Bilderbuch gekannt war.
 
 <!-- id: freud-10-01-0029 -->
 
@@ -329,11 +324,24 @@ Ich werde ein andermal auseinandersetzen, welche Erklärung diese Tierphobien ha
 
 <!-- gw-pages: 8 -->
 <!-- gw-status: read -->
-<!-- gw-order: 29 -->
+<!-- gw-order: 28 -->
 <!-- gw-note-anchor: freud-10-01-0027 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-01-0027) S. „Aus der Geschichte einer infantilen Neurose“ in Band XII d. Ges. Werke.
+> [4)](#freud-10-01-0027) S. „Aus der Geschichte einer infantilen Neurose“ in Band XII d. Ges. Werke.
+
+<!-- id: freud-10-01-0028 -->
+
+<a id="freud-10-01-0028"></a>
+
+<!-- gw-pages: 8 -->
+<!-- gw-status: read -->
+<!-- gw-order: 29 -->
+<!-- gw-type: body -->
+
+Ich werde ein andermal auseinandersetzen, welche Erklärung diese Tierphobien haben und welche Bedeutung ihnen zukommt. Vorgreifend bemerke ich nur, daß diese Erklärung sehr zu dem Hauptcharakter stimmt, welchen die Neurose des Träumers in späteren Lebenszeiten erkennen ließ. Die Angst vor dem Vater war das stärkste Motiv seiner Erkrankung gewesen, und die ambivalente Einstellung zu jedem Vaterersatz beherrschte sein Leben wie sein Verhalten in der Behandlung.
 
 <!-- id: freud-10-01-0030 -->
 
@@ -344,7 +352,7 @@ Ich werde ein andermal auseinandersetzen, welche Erklärung diese Tierphobien ha
 <!-- gw-order: 30 -->
 <!-- gw-type: body -->
 
-Wenn der Wolf bei meinem Patienten nur der erste Vaterersatz war, so fragt es sich, ob die Märchen vom Wolf, der die Geißlein auffrißt, und vom Rotkäppchen etwas anderes als die infantile Angst vor dem Vater zum geheimen Inhalt haben.[¹](#freud-10-01-0031) Der Vater meines Patienten hatte übrigens die Eigentümlichkeit des „zärtlichen Schimpfens“, die so viele Personen im Umgang mit ihren Kindern zeigen, und die scherzhafte Drohung: „Ich fress’ dich auf“ mag in den ersten Jahren, als der später strenge Vater mit dem Söhnlein zu spielen und zu kosen pflegte, mehr als einmal geäußert worden sein. Eine meiner Patientinnen erzählte mir, daß ihre beiden Kinder den Großvater nie lieb gewinnen konnten, weil er sie in seinem zärtlichen Spiel zu schrecken pflegte, er werde ihnen den Bauch aufschneiden.
+Wenn der Wolf bei meinem Patienten nur der erste Vaterersatz war, so fragt es sich, ob die Märchen vom Wolf, der die Geißlein auffrißt, und vom Rotkäppchen etwas anderes als die infantile Angst vor dem Vater zum geheimen Inhalt haben.[⁵](#freud-10-01-0031) Der Vater meines Patienten hatte übrigens die Eigentümlichkeit des „zärtlichen Schimpfens“, die so viele Personen im Umgang mit ihren Kindern zeigen, und die scherzhafte Drohung: „Ich fress’ dich auf“ mag in den ersten Jahren, als der später strenge Vater mit dem Söhnlein zu spielen und zu kosen pflegte, mehr als einmal geäußert worden sein. Eine meiner Patientinnen erzählte mir, daß ihre beiden Kinder den Großvater nie lieb gewinnen konnten, weil er sie in seinem zärtlichen Spiel zu schrecken pflegte, er werde ihnen den Bauch aufschneiden.
 
 <!-- id: freud-10-01-0031 -->
 
@@ -354,6 +362,8 @@ Wenn der Wolf bei meinem Patienten nur der erste Vaterersatz war, so fragt es si
 <!-- gw-status: read -->
 <!-- gw-order: 31 -->
 <!-- gw-note-anchor: freud-10-01-0030 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-01-0030) Vgl. die von O. Rank hervorgehobene Ähnlichkeit dieser beiden Märchen mit dem Mythus von Kronos. (Völkerpsychologische Parallelen zu den infantilen Sexualtheorien; Zentralblatt für Psychoanalyse, II, 1912.)
+> [5)](#freud-10-01-0030) Vgl. die von O. Rank hervorgehobene Ähnlichkeit dieser beiden Märchen mit dem Mythus von Kronos. (Völkerpsychologische Parallelen zu den infantilen Sexualtheorien; Zentralblatt für Psychoanalyse, II, 1912.)

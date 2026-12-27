@@ -53,6 +53,8 @@ Der Titel dieser kleinen Schrift ist nicht ohne weiteres verständlich. Ich werd
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-14-07-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-07-0003) Das Gleiche in Frankreich.
@@ -2465,7 +2467,7 @@ Warum nicht, unsere Phantasie arbeitet ja immer nach Mustern. Der Strom von Lern
 <!-- gw-review10: Causa 首个 a 上只有一块居中的墨迹。上一行 Integrität 和 Gespräch 的 ä 均有两个分离的点。1927 年原刊与合订本均作 Causa Reik。 -->
 <!-- gw-type: body -->
 
-Der unmittelbare Anlaß zur Abfassung meiner kleinen Schrift, an welche die hier vorstehenden Diskussionen[¹](#freud-14-07-0242) anknüpfen, war die Anklage unseres nichtärztlichen Kollegen Dr. Th. Reik wegen Kurpfuscherei bei der Wiener Behörde. Es dürfte allgemein bekannt geworden sein, daß diese Klage fallen gelassen wurde, nachdem alle Vorerhebungen durchgeführt und verschiedene Gutachten eingeholt worden waren. Ich glaube nicht, daß dies ein Erfolg meines Buches war; der Fall lag wohl zu ungünstig für die Klageführung und die Person, die sich als geschädigt beschwert hatte, erwies sich als wenig vertrauenswürdig. Die Einstellung des Verfahrens gegen Dr. Reik hat wahrscheinlich nicht die Bedeutung einer prinzipiellen Entscheidung des Wiener Gerichts in der Frage der Laienanalyse. Als ich die Figur des „unparteiischen“ Partners in meiner Tendenzschrift schuf, schwebte mir die Person eines unserer hohen Funktionäre vor, eines Mannes von wohlwollender Gesinnung und nicht gewöhnlicher Integrität, mit dem ich selbst ein Gespräch über die Causa Reik geführt und dem ich dann, wie er gewünscht, ein privates Gutachten darüber überreicht hatte. Ich wußte, daß es mir nicht gelungen war, ihn zu meiner Ansicht zu bekehren, und darum ließ ich auch meinen Dialog mit dem Unparteiischen nicht in eine Einigung ausgehen.
+Der unmittelbare Anlaß zur Abfassung meiner kleinen Schrift, an welche die hier vorstehenden Diskussionen[²](#freud-14-07-0242) anknüpfen, war die Anklage unseres nichtärztlichen Kollegen Dr. Th. Reik wegen Kurpfuscherei bei der Wiener Behörde. Es dürfte allgemein bekannt geworden sein, daß diese Klage fallen gelassen wurde, nachdem alle Vorerhebungen durchgeführt und verschiedene Gutachten eingeholt worden waren. Ich glaube nicht, daß dies ein Erfolg meines Buches war; der Fall lag wohl zu ungünstig für die Klageführung und die Person, die sich als geschädigt beschwert hatte, erwies sich als wenig vertrauenswürdig. Die Einstellung des Verfahrens gegen Dr. Reik hat wahrscheinlich nicht die Bedeutung einer prinzipiellen Entscheidung des Wiener Gerichts in der Frage der Laienanalyse. Als ich die Figur des „unparteiischen“ Partners in meiner Tendenzschrift schuf, schwebte mir die Person eines unserer hohen Funktionäre vor, eines Mannes von wohlwollender Gesinnung und nicht gewöhnlicher Integrität, mit dem ich selbst ein Gespräch über die Causa Reik geführt und dem ich dann, wie er gewünscht, ein privates Gutachten darüber überreicht hatte. Ich wußte, daß es mir nicht gelungen war, ihn zu meiner Ansicht zu bekehren, und darum ließ ich auch meinen Dialog mit dem Unparteiischen nicht in eine Einigung ausgehen.
 
 <!-- id: freud-14-07-0242 -->
 
@@ -2475,9 +2477,11 @@ Der unmittelbare Anlaß zur Abfassung meiner kleinen Schrift, an welche die hier
 <!-- gw-status: collated -->
 <!-- gw-order: 224 -->
 <!-- gw-note-anchor: freud-14-07-0222 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-07-0222) &#91;Dieses Nachwort ist am Schluß einer Diskussion veröffentlicht worden, die von der „Internationalen Zeitschrift für Psychoanalyse“ im Sommer 1927 (in Heft 2 und 3 des XIII. Jahrganges) über die Frage der Laienanalyse veranstaltet wurde.&#93;
+> [2)](#freud-14-07-0222) &#91;Dieses Nachwort ist am Schluß einer Diskussion veröffentlicht worden, die von der „Internationalen Zeitschrift für Psychoanalyse“ im Sommer 1927 (in Heft 2 und 3 des XIII. Jahrganges) über die Frage der Laienanalyse veranstaltet wurde.&#93;
 
 <!-- id: freud-14-07-0223 -->
 

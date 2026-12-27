@@ -23,39 +23,30 @@ GW VII, 141–167 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n1
 
 In seiner kürzlich veröffentlichten Sexualethik[¹](#freud-07-05-0037) verweilt v. Ehrenfels bei der Unterscheidung der „natürlichen“ und der „kulturellen“ Sexualmoral. Als natürliche Sexualmoral sei diejenige zu verstehen, unter deren Herrschaft ein Menschenstamm sich andauernd bei Gesundheit und Lebenstüchtigkeit zu erhalten vermag, als kulturelle diejenige, deren Befolgung die Menschen vielmehr zu intensiver und produktiver Kulturarbeit anspornt. Dieser Gegensatz werde am besten durch die Gegenüberstellung von konstitutivem und kulturellem Besitz eines Volkes erläutert. Indem ich für die weitere Würdigung dieses bedeutsamen Gedankenganges auf die Schrift von v. Ehrenfels selbst verweise, will ich aus ihr nur soviel herausheben, als es für die Anknüpfung meines eigenen Beitrages bedarf.
 
-<!-- id: freud-07-05-0002 -->
-
-<a id="freud-07-05-0002"></a>
-
-<!-- gw-pages: 143,144 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 2 -->
-<!-- gw-type: body -->
-
-Die Vermutung liegt nahe, daß unter der Herrschaft einer kulturellen Sexualmoral Gesundheit und Lebenstüchtigkeit der einzelnen Menschen Beeinträchtigungen ausgesetzt sein können, und daß endlich diese Schädigung der Individuen durch die ihnen auferlegten Opfer einen so hohen Grad erreiche, daß auf diesem Umwege auch das kulturelle Endziel in Gefahr geriete. v. Ehrenfels weist auch wirklich der unsere gegenwärtige abendländische Gesellschaft beherrschenden Sexualmoral eine Reihe von Schäden nach, für die er sie verantwortlich machen muß, und obwohl er ihre hohe Eignung zur Förderung der Kultur voll anerkennt, gelangt er dazu, sie als reformbedürftig zu verurteilen. Für die uns beherrschende kulturelle Sexualmoral sei charakteristisch die Übertragung femininer Anforderungen auf das Geschlechtsleben des Mannes und die Verpönung eines jeden Sexualverkehres mit Ausnahme des ehelich-monogamen. Die Rücksicht auf die natürliche Verschiedenheit der Geschlechter nötige dann allerdings dazu, Vergehungen des Mannes minder rigoros zu ahnden und somit tatsächlich eine doppelte Moral für den Mann zuzulassen. Eine Gesellschaft aber, die sich auf diese doppelte Moral einläßt, kann es in „Wahrheitsliebe, Ehrlichkeit und Humanität“[¹](#freud-07-05-0038) nicht über ein bestimmtes, eng begrenztes Maß hinausbringen, muß ihre Mitglieder zur Verhüllung der Wahrheit, zur Schönfärberei, zum Selbstbetruge wie zum Betrügen anderer anleiten. Noch schädlicher wirkt die kulturelle Sexualmoral, indem sie durch die Verherrlichung der Monogamie den Faktor der virilen Auslese lahmlegt, durch dessen Einfluß allein eine Verbesserung der Konstitution zu gewinnen sei, da die vitale Auslese bei den Kulturvölkern durch Humanität und Hygiene auf ein Minimum herabgedrückt werde.[²](#freud-07-05-0039)
-
 <!-- id: freud-07-05-0037 -->
 
 <a id="freud-07-05-0037"></a>
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 3 -->
+<!-- gw-order: 2 -->
 <!-- gw-note-anchor: freud-07-05-0001 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-07-05-0001) Grenzfragen des Nerven- und Seelenlebens, herausgegeben v. L. Löwenfeld, LVI, Wiesbaden 1907.
 
-<!-- id: freud-07-05-0003 -->
+<!-- id: freud-07-05-0002 -->
 
-<a id="freud-07-05-0003"></a>
+<a id="freud-07-05-0002"></a>
 
-<!-- gw-pages: 144,145 -->
+<!-- gw-pages: 143,144 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 4 -->
+<!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-Unter den der kulturellen Sexualmoral zur Last gelegten Schädigungen vermißt nun der Arzt die eine, deren Bedeutung hier ausführlich erörtert werden soll. Ich meine die auf sie zurückzuführende Förderung der modernen, das heißt in unserer gegenwärtigen Gesellschaft sich rasch ausbreitenden Nervosität. Gelegentlich macht ein nervös Kranker selbst den Arzt auf den in der Verursachung des Leidens zu beachtenden Gegensatz von Konstitution und Kulturanforderung aufmerksam, indem er äußert: „Wir in unserer Familie sind alle nervös geworden, weil wir etwas Besseres sein wollten, als wir nach unserer Herkunft sein können.“ Auch wird der Arzt häufig genug durch die Beobachtung nachdenklich gemacht, daß gerade die Nachkommen solcher Väter der Nervosität verfallen, die, aus einfachen und gesunden ländlichen Verhältnissen stammend, Abkömmlinge roher aber kräftiger Familien, als Eroberer in die Großstadt kommen und ihre Kinder in einem kurzen Zeitraum auf ein kulturell hohes Niveau sich erheben lassen. Vor allem aber haben die Nervenärzte selbst laut den Zusammenhang der „wachsenden Nervosität“ mit dem modernen Kulturleben proklamiert. Worin sie die Begründung dieser Abhängigkeit suchen, soll durch einige Auszüge aus Äußerungen hervorragender Beobachter dargetan werden.
+Die Vermutung liegt nahe, daß unter der Herrschaft einer kulturellen Sexualmoral Gesundheit und Lebenstüchtigkeit der einzelnen Menschen Beeinträchtigungen ausgesetzt sein können, und daß endlich diese Schädigung der Individuen durch die ihnen auferlegten Opfer einen so hohen Grad erreiche, daß auf diesem Umwege auch das kulturelle Endziel in Gefahr geriete. v. Ehrenfels weist auch wirklich der unsere gegenwärtige abendländische Gesellschaft beherrschenden Sexualmoral eine Reihe von Schäden nach, für die er sie verantwortlich machen muß, und obwohl er ihre hohe Eignung zur Förderung der Kultur voll anerkennt, gelangt er dazu, sie als reformbedürftig zu verurteilen. Für die uns beherrschende kulturelle Sexualmoral sei charakteristisch die Übertragung femininer Anforderungen auf das Geschlechtsleben des Mannes und die Verpönung eines jeden Sexualverkehres mit Ausnahme des ehelich-monogamen. Die Rücksicht auf die natürliche Verschiedenheit der Geschlechter nötige dann allerdings dazu, Vergehungen des Mannes minder rigoros zu ahnden und somit tatsächlich eine doppelte Moral für den Mann zuzulassen. Eine Gesellschaft aber, die sich auf diese doppelte Moral einläßt, kann es in „Wahrheitsliebe, Ehrlichkeit und Humanität“[²](#freud-07-05-0038) nicht über ein bestimmtes, eng begrenztes Maß hinausbringen, muß ihre Mitglieder zur Verhüllung der Wahrheit, zur Schönfärberei, zum Selbstbetruge wie zum Betrügen anderer anleiten. Noch schädlicher wirkt die kulturelle Sexualmoral, indem sie durch die Verherrlichung der Monogamie den Faktor der virilen Auslese lahmlegt, durch dessen Einfluß allein eine Verbesserung der Konstitution zu gewinnen sei, da die vitale Auslese bei den Kulturvölkern durch Humanität und Hygiene auf ein Minimum herabgedrückt werde.[³](#freud-07-05-0039)
 
 <!-- id: freud-07-05-0038 -->
 
@@ -63,11 +54,13 @@ Unter den der kulturellen Sexualmoral zur Last gelegten Schädigungen vermißt n
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-07-05-0002 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-05-0002) Sexualethik, S. 32 ff.
+> [2)](#freud-07-05-0002) Sexualethik, S. 32 ff.
 
 <!-- id: freud-07-05-0039 -->
 
@@ -75,11 +68,24 @@ Unter den der kulturellen Sexualmoral zur Last gelegten Schädigungen vermißt n
 
 <!-- gw-pages: 144 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-07-05-0002 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-05-0002) a. a. O. S.35.
+> [3)](#freud-07-05-0002) a. a. O. S.35.
+
+<!-- id: freud-07-05-0003 -->
+
+<a id="freud-07-05-0003"></a>
+
+<!-- gw-pages: 144,145 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 6 -->
+<!-- gw-type: body -->
+
+Unter den der kulturellen Sexualmoral zur Last gelegten Schädigungen vermißt nun der Arzt die eine, deren Bedeutung hier ausführlich erörtert werden soll. Ich meine die auf sie zurückzuführende Förderung der modernen, das heißt in unserer gegenwärtigen Gesellschaft sich rasch ausbreitenden Nervosität. Gelegentlich macht ein nervös Kranker selbst den Arzt auf den in der Verursachung des Leidens zu beachtenden Gegensatz von Konstitution und Kulturanforderung aufmerksam, indem er äußert: „Wir in unserer Familie sind alle nervös geworden, weil wir etwas Besseres sein wollten, als wir nach unserer Herkunft sein können.“ Auch wird der Arzt häufig genug durch die Beobachtung nachdenklich gemacht, daß gerade die Nachkommen solcher Väter der Nervosität verfallen, die, aus einfachen und gesunden ländlichen Verhältnissen stammend, Abkömmlinge roher aber kräftiger Familien, als Eroberer in die Großstadt kommen und ihre Kinder in einem kurzen Zeitraum auf ein kulturell hohes Niveau sich erheben lassen. Vor allem aber haben die Nervenärzte selbst laut den Zusammenhang der „wachsenden Nervosität“ mit dem modernen Kulturleben proklamiert. Worin sie die Begründung dieser Abhängigkeit suchen, soll durch einige Auszüge aus Äußerungen hervorragender Beobachter dargetan werden.
 
 <!-- id: freud-07-05-0004 -->
 
@@ -90,18 +96,7 @@ Unter den der kulturellen Sexualmoral zur Last gelegten Schädigungen vermißt n
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
-W. Erb:[¹](#freud-07-05-0040) „Die ursprünglich gestellte Frage lautet nun dahin, ob die Ihnen vorgeführten Ursachen der Nervosität in unserem modernen Dasein in so gesteigertem Maße gegeben sind, daß sie eine erhebliche Zunahme derselben erklärlich machen — und diese Frage darf wohl unbedenklich bejaht werden, wie ein flüchtiger Blick auf unser modernes Leben und seine Gestaltung zeigen wird.“
-
-<!-- id: freud-07-05-0005 -->
-
-<a id="freud-07-05-0005"></a>
-
-<!-- gw-pages: 145,146,147 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 8 -->
-<!-- gw-type: body -->
-
-„Schon aus einer Reihe allgemeiner Tatsachen geht dies deutlich hervor: die außerordentlichen Errungenschaften der Neuzeit, die Entdeckungen und Erfindungen auf allen Gebieten, die Erhaltung des Fortschrittes gegenüber der wachsenden Konkurrenz sind nur erworben worden durch große geistige Arbeit und können nur mit solcher erhalten werden. Die Ansprüche an die Leistungsfähigkeit des einzelnen im Kampfe ums Dasein sind erheblich gestiegen, und nur mit Aufbietung all seiner geistigen Kräfte kann er sie befriedigen; zugleich sind die Bedürfnisse des einzelnen, die Ansprüche an Lebensgenuß in allen Kreisen gewachsen, ein unerhörter Luxus hat sich auf Bevölkerungsschichten ausgebreitet, die früher davon ganz unberührt waren; die Religionslosigkeit, die Unzufriedenheit und Begehrlichkeit haben in weiten Volkskreisen zugenommen; durch den ins Ungemessene gesteigerten Verkehr, durch die weltumspannenden Drahtnetze des Telegraphen und Telephons haben sich die Verhältnisse in Handel und Wandel total verändert: alles geht in Hast und Aufregung vor sich, die Nacht wird zum Reisen, der Tag für die Geschäfte benützt, selbst die „Erholungsreisen“ werden zu Strapazen für das Nervensystem; große politische, industrielle, finanzielle Krisen tragen ihre Aufregung in viel weitere Bevölkerungskreise als früher; ganz allgemein ist die Anteilnahme am politischen Leben geworden: politische, religiöse, soziale Kämpfe, das Parteitreiben, die Wahlagitationen, das ins Maßlose gesteigerte Vereinswesen erhitzen die Köpfe und zwingen die Geister zu immer neuen Anstrengungen und rauben die Zeit zur Erholung, Schlaf und Ruhe; das Leben in den großen Städten ist immer raffinierter und unruhiger geworden. Die erschlafften Nerven suchen ihre Erholung in gesteigerten Reizen, in stark gewürzten Genüssen, um dadurch noch mehr zu ermüden; die moderne Literatur beschäftigt sich vorwiegend mit den bedenklichsten Problemen, die alle Leidenschaften aufwühlen, die Sinnlichkeit und Genußsucht, die Verachtung aller ethischen Grundsätze und aller Ideale fördern; sie bringt pathologische Gestalten, psychopathisch-sexuelle, revolutionäre und andere Probleme vor den Geist des Lesers; unser Ohr wird von einer in großen Dosen verabreichten, aufdringlichen und lärmenden Musik erregt und überreizt, die Theater nehmen alle Sinne mit ihren aufregenden Darstellungen gefangen; auch die bildenden Künste wenden sich mit Vorliebe dem Abstoßenden, Häßlichen und Aufregenden zu und scheuen sich nicht, auch das Gräßlichste, was die Wirklichkeit bietet, in abstoßender Realität vor unser Auge zu stellen.“
+W. Erb:[⁴](#freud-07-05-0040) „Die ursprünglich gestellte Frage lautet nun dahin, ob die Ihnen vorgeführten Ursachen der Nervosität in unserem modernen Dasein in so gesteigertem Maße gegeben sind, daß sie eine erhebliche Zunahme derselben erklärlich machen — und diese Frage darf wohl unbedenklich bejaht werden, wie ein flüchtiger Blick auf unser modernes Leben und seine Gestaltung zeigen wird.“
 
 <!-- id: freud-07-05-0040 -->
 
@@ -109,11 +104,24 @@ W. Erb:[¹](#freud-07-05-0040) „Die ursprünglich gestellte Frage lautet nun d
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 9 -->
+<!-- gw-order: 8 -->
 <!-- gw-note-anchor: freud-07-05-0004 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-05-0004) Über die wachsende Nervosität unserer Zeit. 1893.
+> [4)](#freud-07-05-0004) Über die wachsende Nervosität unserer Zeit. 1893.
+
+<!-- id: freud-07-05-0005 -->
+
+<a id="freud-07-05-0005"></a>
+
+<!-- gw-pages: 145,146,147 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 9 -->
+<!-- gw-type: body -->
+
+„Schon aus einer Reihe allgemeiner Tatsachen geht dies deutlich hervor: die außerordentlichen Errungenschaften der Neuzeit, die Entdeckungen und Erfindungen auf allen Gebieten, die Erhaltung des Fortschrittes gegenüber der wachsenden Konkurrenz sind nur erworben worden durch große geistige Arbeit und können nur mit solcher erhalten werden. Die Ansprüche an die Leistungsfähigkeit des einzelnen im Kampfe ums Dasein sind erheblich gestiegen, und nur mit Aufbietung all seiner geistigen Kräfte kann er sie befriedigen; zugleich sind die Bedürfnisse des einzelnen, die Ansprüche an Lebensgenuß in allen Kreisen gewachsen, ein unerhörter Luxus hat sich auf Bevölkerungsschichten ausgebreitet, die früher davon ganz unberührt waren; die Religionslosigkeit, die Unzufriedenheit und Begehrlichkeit haben in weiten Volkskreisen zugenommen; durch den ins Ungemessene gesteigerten Verkehr, durch die weltumspannenden Drahtnetze des Telegraphen und Telephons haben sich die Verhältnisse in Handel und Wandel total verändert: alles geht in Hast und Aufregung vor sich, die Nacht wird zum Reisen, der Tag für die Geschäfte benützt, selbst die „Erholungsreisen“ werden zu Strapazen für das Nervensystem; große politische, industrielle, finanzielle Krisen tragen ihre Aufregung in viel weitere Bevölkerungskreise als früher; ganz allgemein ist die Anteilnahme am politischen Leben geworden: politische, religiöse, soziale Kämpfe, das Parteitreiben, die Wahlagitationen, das ins Maßlose gesteigerte Vereinswesen erhitzen die Köpfe und zwingen die Geister zu immer neuen Anstrengungen und rauben die Zeit zur Erholung, Schlaf und Ruhe; das Leben in den großen Städten ist immer raffinierter und unruhiger geworden. Die erschlafften Nerven suchen ihre Erholung in gesteigerten Reizen, in stark gewürzten Genüssen, um dadurch noch mehr zu ermüden; die moderne Literatur beschäftigt sich vorwiegend mit den bedenklichsten Problemen, die alle Leidenschaften aufwühlen, die Sinnlichkeit und Genußsucht, die Verachtung aller ethischen Grundsätze und aller Ideale fördern; sie bringt pathologische Gestalten, psychopathisch-sexuelle, revolutionäre und andere Probleme vor den Geist des Lesers; unser Ohr wird von einer in großen Dosen verabreichten, aufdringlichen und lärmenden Musik erregt und überreizt, die Theater nehmen alle Sinne mit ihren aufregenden Darstellungen gefangen; auch die bildenden Künste wenden sich mit Vorliebe dem Abstoßenden, Häßlichen und Aufregenden zu und scheuen sich nicht, auch das Gräßlichste, was die Wirklichkeit bietet, in abstoßender Realität vor unser Auge zu stellen.“
 
 <!-- id: freud-07-05-0006 -->
 
@@ -135,18 +143,7 @@ W. Erb:[¹](#freud-07-05-0040) „Die ursprünglich gestellte Frage lautet nun d
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
 
-Binswanger:[¹](#freud-07-05-0041) „Man hat speziell die Neurasthenie als eine durchaus moderne Krankheit bezeichnet, und Beard, dem wir zuerst eine übersichtliche Darstellung derselben verdanken, glaubte daß er eine neue, speziell auf amerikanischem Boden erwachsene Nervenkrankheit entdeckt habe. Diese Annahme war natürlich eine irrige; wohl aber kennzeichnet die Tatsache, daß zuerst ein amerikanischer Arzt die eigenartigen Züge dieser Krankheit auf Grund einer reichen Erfahrung erfassen und festhalten konnte, die nahen Beziehungen, welche das moderne Leben, das ungezügelte Hasten und Jagen nach Geld und Besitz, die ungeheuren Fortschritte auf technischem Gebiete, welche alle zeitlichen und räumlichen Hindernisse des Verkehrslebens illusorisch gemacht haben, zu dieser Krankheit aufweisen.“
-
-<!-- id: freud-07-05-0008 -->
-
-<a id="freud-07-05-0008"></a>
-
-<!-- gw-pages: 147 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 12 -->
-<!-- gw-type: body -->
-
-v. Krafft-Ebing:[²](#freud-07-05-0042) „Die Lebensweise unzähliger Kulturmenschen weist heutzutage eine Fülle von antihygienischen Momenten auf, die es ohne weiteres begreifen lassen, daß die Nervosität in fataler Weise um sich greift, denn diese schädlichen Momente wirken zunächst und zumeist aufs Gehirn. In den politischen und sozialen, speziell den merkantilen, industriellen, agrarischen Verhältnissen der Kulturnationen haben sich eben im Laufe der letzten Jahrzehnte Änderungen vollzogen, die Beruf, bürgerliche Stellung, Besitz gewaltig umgeändert haben, und zwar auf Kosten des Nervensystems, das gesteigerten sozialen und wirtschaftlichen Anforderungen durch vermehrte Verausgabung an Spannkraft bei vielfach ungenügender Erholung gerecht werden muß.“
+Binswanger:[⁵](#freud-07-05-0041) „Man hat speziell die Neurasthenie als eine durchaus moderne Krankheit bezeichnet, und Beard, dem wir zuerst eine übersichtliche Darstellung derselben verdanken, glaubte daß er eine neue, speziell auf amerikanischem Boden erwachsene Nervenkrankheit entdeckt habe. Diese Annahme war natürlich eine irrige; wohl aber kennzeichnet die Tatsache, daß zuerst ein amerikanischer Arzt die eigenartigen Züge dieser Krankheit auf Grund einer reichen Erfahrung erfassen und festhalten konnte, die nahen Beziehungen, welche das moderne Leben, das ungezügelte Hasten und Jagen nach Geld und Besitz, die ungeheuren Fortschritte auf technischem Gebiete, welche alle zeitlichen und räumlichen Hindernisse des Verkehrslebens illusorisch gemacht haben, zu dieser Krankheit aufweisen.“
 
 <!-- id: freud-07-05-0041 -->
 
@@ -154,11 +151,24 @@ v. Krafft-Ebing:[²](#freud-07-05-0042) „Die Lebensweise unzähliger Kulturmen
 
 <!-- gw-pages: 147 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 12 -->
 <!-- gw-note-anchor: freud-07-05-0007 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-05-0007) Die Pathologie und Therapie der Neurasthenie. 1896.
+> [5)](#freud-07-05-0007) Die Pathologie und Therapie der Neurasthenie. 1896.
+
+<!-- id: freud-07-05-0008 -->
+
+<a id="freud-07-05-0008"></a>
+
+<!-- gw-pages: 147 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 13 -->
+<!-- gw-type: body -->
+
+v. Krafft-Ebing:[⁶](#freud-07-05-0042) „Die Lebensweise unzähliger Kulturmenschen weist heutzutage eine Fülle von antihygienischen Momenten auf, die es ohne weiteres begreifen lassen, daß die Nervosität in fataler Weise um sich greift, denn diese schädlichen Momente wirken zunächst und zumeist aufs Gehirn. In den politischen und sozialen, speziell den merkantilen, industriellen, agrarischen Verhältnissen der Kulturnationen haben sich eben im Laufe der letzten Jahrzehnte Änderungen vollzogen, die Beruf, bürgerliche Stellung, Besitz gewaltig umgeändert haben, und zwar auf Kosten des Nervensystems, das gesteigerten sozialen und wirtschaftlichen Anforderungen durch vermehrte Verausgabung an Spannkraft bei vielfach ungenügender Erholung gerecht werden muß.“
 
 <!-- id: freud-07-05-0042 -->
 
@@ -168,9 +178,11 @@ v. Krafft-Ebing:[²](#freud-07-05-0042) „Die Lebensweise unzähliger Kulturmen
 <!-- gw-status: collated -->
 <!-- gw-order: 14 -->
 <!-- gw-note-anchor: freud-07-05-0008 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-05-0008) Nervosität und neurasthenische Zustände, 1895, p. 11. (In Nothnagels Handbuch der spez. Pathologie und Therapie.)
+> [6)](#freud-07-05-0008) Nervosität und neurasthenische Zustände, 1895, p. 11. (In Nothnagels Handbuch der spez. Pathologie und Therapie.)
 
 <!-- id: freud-07-05-0009 -->
 
@@ -192,18 +204,7 @@ Ich habe an diesen — und vielen anderen ähnlich klingenden — Lehren auszuse
 <!-- gw-order: 16 -->
 <!-- gw-type: body -->
 
-Den Beweis für diese Behauptung habe ich in einer Reihe fachmännischer Arbeiten zu erbringen gesucht[¹](#freud-07-05-0043); er kann hier nicht wiederholt werden, doch will ich die wichtigsten Argumente aus meinen Untersuchungen auch an dieser Stelle anführen.
-
-<!-- id: freud-07-05-0011 -->
-
-<a id="freud-07-05-0011"></a>
-
-<!-- gw-pages: 148,149 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 17 -->
-<!-- gw-type: body -->
-
-Geschärfte klinische Beobachtung gibt uns das Recht, von den nervösen Krankheitszuständen zwei Gruppen zu unterscheiden, die eigentlichen Neurosen und die Psychoneurosen. Bei den ersteren scheinen die Störungen (Symptome), mögen sie sich in den körperlichen oder in den seelischen Leistungen äußern, toxischer Natur zu sein: sie verhalten sich ganz ähnlich wie die Erscheinungen bei übergroßer Zufuhr oder bei Entbehrung gewisser. Nervengifte. Diese Neurosen — meist als Neurasthenie zusammengefaßt — können nun, ohne daß die Mithilfe einer erblichen Belastung erforderlich wäre, durch gewisse schädliche Einflüsse des Sexuallebens erzeugt werden, und zwar korrespondiert die Form der Erkrankung mit der Art dieser Schädlichkeiten, so daß man oft genug das klinische Bild ohne weiteres zum Rückschluß auf die besondere sexuelle Ätiologie verwenden kann. Eine solche regelmäßige Entsprechung wird aber zwischen der Form der nervösen Erkrankung und den anderen schädigenden Kultureinflüssen, welche die Autoren als krankmachend anklagen, durchaus vermißt. Man darf also den sexuellen Faktor für den wesentlichen in der Verursachung der eigentlichen Neurosen erklären.
+Den Beweis für diese Behauptung habe ich in einer Reihe fachmännischer Arbeiten zu erbringen gesucht[⁷](#freud-07-05-0043); er kann hier nicht wiederholt werden, doch will ich die wichtigsten Argumente aus meinen Untersuchungen auch an dieser Stelle anführen.
 
 <!-- id: freud-07-05-0043 -->
 
@@ -211,11 +212,24 @@ Geschärfte klinische Beobachtung gibt uns das Recht, von den nervösen Krankhei
 
 <!-- gw-pages: 148 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 18 -->
+<!-- gw-order: 17 -->
 <!-- gw-note-anchor: freud-07-05-0010 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-05-0010) Sammlung kleiner Schriften zur Neurosenlehre. Wien 1906. (4. Aufl., 1922.) (Ges Werke, Bd. &#93;&#93;.
+> [7)](#freud-07-05-0010) Sammlung kleiner Schriften zur Neurosenlehre. Wien 1906. (4. Aufl., 1922.) &#91;Ges Werke, Bd. I&#93;.
+
+<!-- id: freud-07-05-0011 -->
+
+<a id="freud-07-05-0011"></a>
+
+<!-- gw-pages: 148,149 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 18 -->
+<!-- gw-type: body -->
+
+Geschärfte klinische Beobachtung gibt uns das Recht, von den nervösen Krankheitszuständen zwei Gruppen zu unterscheiden, die eigentlichen Neurosen und die Psychoneurosen. Bei den ersteren scheinen die Störungen (Symptome), mögen sie sich in den körperlichen oder in den seelischen Leistungen äußern, toxischer Natur zu sein: sie verhalten sich ganz ähnlich wie die Erscheinungen bei übergroßer Zufuhr oder bei Entbehrung gewisser. Nervengifte. Diese Neurosen — meist als Neurasthenie zusammengefaßt — können nun, ohne daß die Mithilfe einer erblichen Belastung erforderlich wäre, durch gewisse schädliche Einflüsse des Sexuallebens erzeugt werden, und zwar korrespondiert die Form der Erkrankung mit der Art dieser Schädlichkeiten, so daß man oft genug das klinische Bild ohne weiteres zum Rückschluß auf die besondere sexuelle Ätiologie verwenden kann. Eine solche regelmäßige Entsprechung wird aber zwischen der Form der nervösen Erkrankung und den anderen schädigenden Kultureinflüssen, welche die Autoren als krankmachend anklagen, durchaus vermißt. Man darf also den sexuellen Faktor für den wesentlichen in der Verursachung der eigentlichen Neurosen erklären.
 
 <!-- id: freud-07-05-0012 -->
 
@@ -281,7 +295,7 @@ Der Sexualtrieb — oder richtiger gesagt: die Sexualtriebe, denn eine analytisc
 <!-- gw-order: 24 -->
 <!-- gw-type: body -->
 
-Weitere Ausblicke eröffnen sich, wenn wir die Tatsache in Betracht ziehen, daß der Sexualtrieb des Menschen ursprünglich gar nicht den Zwecken der Fortpflanzung dient, sondern bestimmte Arten der Lustgewinnung zum Ziele hat.[¹](#freud-07-05-0045) Er äußert sich so in der Kindheit des Menschen, wo er sein Ziel der Lustgewinnung nicht nur an den Genitalien, sondern auch an anderen Körperstellen (erogenen Zonen) erreicht und darum von anderen als diesen bequemen Objekten absehen darf. Wir heißen dieses Stadium das des Autoerotismus und weisen der Erziehung die Aufgabe, es einzuschränken, zu, weil das Verweilen bei demselben den Sexualtrieb für später unbeherrschbar und unverwertbar machen würde. Die Entwicklung des Sexualtriebes geht dann vom Autoerotismus zur Objektliebe und von der Autonomie der erogenen Zonen zur Unterordnung derselben unter das Primat der in den Dienst der Fortpflanzung gestellten Genitalien. Während dieser Entwicklung wird ein Anteil der vom eigenen Körper gelieferten Sexualerregung als unbrauchbar für die Fortpflanzungsfunktion gehemmt und im günstigen Falle der Sublimierung zugeführt. Die für die Kulturarbeit verwertbaren Kräfte werden so zum großen Teile durch die Unterdrückung der sogenannt perversen Anteile der Sexualerregung gewonnen.
+Weitere Ausblicke eröffnen sich, wenn wir die Tatsache in Betracht ziehen, daß der Sexualtrieb des Menschen ursprünglich gar nicht den Zwecken der Fortpflanzung dient, sondern bestimmte Arten der Lustgewinnung zum Ziele hat.[⁸](#freud-07-05-0045) Er äußert sich so in der Kindheit des Menschen, wo er sein Ziel der Lustgewinnung nicht nur an den Genitalien, sondern auch an anderen Körperstellen (erogenen Zonen) erreicht und darum von anderen als diesen bequemen Objekten absehen darf. Wir heißen dieses Stadium das des Autoerotismus und weisen der Erziehung die Aufgabe, es einzuschränken, zu, weil das Verweilen bei demselben den Sexualtrieb für später unbeherrschbar und unverwertbar machen würde. Die Entwicklung des Sexualtriebes geht dann vom Autoerotismus zur Objektliebe und von der Autonomie der erogenen Zonen zur Unterordnung derselben unter das Primat der in den Dienst der Fortpflanzung gestellten Genitalien. Während dieser Entwicklung wird ein Anteil der vom eigenen Körper gelieferten Sexualerregung als unbrauchbar für die Fortpflanzungsfunktion gehemmt und im günstigen Falle der Sublimierung zugeführt. Die für die Kulturarbeit verwertbaren Kräfte werden so zum großen Teile durch die Unterdrückung der sogenannt perversen Anteile der Sexualerregung gewonnen.
 
 <!-- id: freud-07-05-0045 -->
 
@@ -291,9 +305,11 @@ Weitere Ausblicke eröffnen sich, wenn wir die Tatsache in Betracht ziehen, daß
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
 <!-- gw-note-anchor: freud-07-05-0017 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-05-0017) Drei Abhandlungen zur Sexualtheorie. Wien 1905. &#91;Ges. Werke, Bd. V.&#93;
+> [8)](#freud-07-05-0017) Drei Abhandlungen zur Sexualtheorie. Wien 1905. &#91;Ges. Werke, Bd. V.&#93;
 
 <!-- id: freud-07-05-0018 -->
 

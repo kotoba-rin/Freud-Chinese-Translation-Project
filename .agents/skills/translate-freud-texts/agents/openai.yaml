@@ -1,0 +1,4 @@
+interface:
+  display_name: "弗洛伊德文本翻译与校订"
+  short_description: "按 GW 卷篇和段号汉译、审校弗洛伊德文本，对照扫描件查补原注并统一原译文注释排版"
+  default_prompt: "用 $translate-freud-texts 按我指定的原文或段号汉译弗洛伊德文本，保留论证和原注，只在我要求写入时修改译稿。"

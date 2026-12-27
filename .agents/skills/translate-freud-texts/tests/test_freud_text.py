@@ -1,0 +1,226 @@
+"""Behavioral tests with live originals and isolated draft copies."""
+import contextlib
+import io
+import json
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+SKILL = Path(__file__).resolve().parents[1]
+ROOT = SKILL.parents[2]
+sys.path.insert(0, str(SKILL / "scripts"))
+from freud_corpus import Block, PENDING, Work, files, resolve
+from freud_text import check, compare_block, initialize, show, template
+from freud_notes import join_notes, logical_notes
+
+
+def inspect(key, context=0):
+    work, target = resolve(ROOT, key)
+    with contextlib.redirect_stdout(io.StringIO()) as stream:
+        show(ROOT, work, target, context, key)
+    return json.loads(stream.getvalue())
+
+
+class OriginalTests(unittest.TestCase):
+    def test_all_templates_preserve_actual_mapping(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            candidate = Path(tmp) / "draft.md"
+            for src in files(ROOT):
+                work = Work(ROOT, src)
+                if not work.dst:
+                    continue
+                with self.subTest(prefix=work.prefix):
+                    candidate.write_text(template(work), encoding="utf-8")
+                    self.assertEqual(check(work, candidate, True), (len(work.blocks), []))
+
+    def test_paragraph_notes_and_continuations(self):
+        data = inspect("freud-12-07-0091", 1)["segments"]
+        self.assertEqual([(s["id"][-4:], s["role"]) for s in data], [
+            ("0003", "context"), ("0091", "target"), ("0092", "linked")])
+        self.assertEqual(data[0]["pages"], "229,230")
+        continuation = inspect("freud-12-07-0098", 1)["segments"]
+        self.assertEqual([s["id"][-4:] for s in continuation], ["0048", "0097", "0098", "0049"])
+        first = continuation[0]["order"]
+        self.assertEqual([s["order"] for s in continuation], list(range(first, first + 4)))
+
+    def test_title_nested_and_multiple_notes(self):
+        for prefix, sequence in [
+            ("freud-01-03", ["0004", "0001"]),
+            ("freud-05-05", ["0014", "0232", "0233"]),
+            ("freud-14-04", ["0057", "0058", "0062", "0063", "0064", "0059"]),
+            ("freud-14-24", ["0001", "0003", "0004", "0005", "0006", "0007", "0008", "0002"]),
+        ]:
+            with self.subTest(prefix=prefix):
+                work, _ = resolve(ROOT, prefix)
+                ids = [b.id[-4:] for b in work.blocks]
+                start = ids.index(sequence[0])
+                self.assertEqual(ids[start:start + len(sequence)], sequence)
+                if prefix == "freud-01-03":
+                    self.assertEqual(start, 0)
+
+    def test_note_numbers_follow_first_reference_across_pages(self):
+        work, para = resolve(ROOT, "freud-14-04-0003")
+        draft = work.draft()[1]
+        for i, key in enumerate(("0004", "0005", "0008"), 1):
+            target = f"freud-14-04-{key}"
+            self.assertIn(f'<a href="#{target}">[注{i}]</a>', draft[para.id].body)
+            self.assertTrue(draft[target].body.startswith(f"> [注{i}](#{para.id}) "))
+            self.assertNotIn("↩", draft[target].body)
+        self.assertEqual(draft[target].meta["gw-note-print"], "¹ / 1)")
+        for key in (para.id, target):
+            bad = Block(key, draft[key].raw.replace("[注3]", "[注1]"))
+            self.assertTrue(list(compare_block(work.block(key), bad, work.note_numbers)))
+
+    def test_continuation_points_to_its_own_head(self):
+        work, cont = resolve(ROOT, "freud-12-07-0098")
+        head = cont.meta["gw-note-head"]
+        n = work.note_numbers[head]
+        draft = work.draft()[1][cont.id]
+        self.assertTrue(draft.body.startswith("> "))
+        self.assertNotIn("（续）", draft.body)
+        bad = Block(cont.id, draft.raw.replace("> ", f"> 注{n}（续） ", 1))
+        self.assertTrue(list(compare_block(cont, bad, work.note_numbers)))
+
+    def test_one_quote_across_pages_preserves_ids_and_figures(self):
+        for group, parts in [
+            ("freud-09-01-0468", ("0470", "0471")),
+            ("freud-08-08-0187", ("0189", "0190")),
+            ("freud-nb-01-0012", ("0013",)),
+        ]:
+            work, _ = resolve(ROOT, group)
+            for file in (work.path, work.dst):
+                raw = file.read_text(encoding="utf-8")
+                self.assertNotRegex(raw, r"[↪↩]|注\d*（续）")
+                note = raw.split(f"<!-- id: {group} -->", 1)[1].split("<!-- gw-type: note -->\n\n", 1)[1]
+                quote = note.split("\n\n", 1)[0]
+                self.assertTrue(all(line.startswith(">") for line in quote.splitlines()))
+                for suffix in parts:
+                    self.assertIn(f'<a id="{work.prefix}-{suffix}"></a>', quote)
+                if group.endswith("0187"):
+                    self.assertIn("../../../assets/gw/08-141.png", quote)
+                self.assertEqual(join_notes(logical_notes(raw)), raw)
+                with self.assertRaises(ValueError):
+                    logical_notes(logical_notes(raw))
+                with self.assertRaises(ValueError):
+                    logical_notes(raw.replace("\n>\n> <!-- id:", "\n\n> <!-- id:", 1))
+
+    def test_personal_notes_stay_outside_a_long_note(self):
+        work, _ = resolve(ROOT, "freud-09-01-0468")
+        raw = work.dst.read_text(encoding="utf-8")
+        following = "<!-- id: freud-09-01-0014 -->"
+        extra = "> [注] 译者补充。\n\n> <!-- 笔记 -->\n> 个人笔记。\n\n"
+        self.assertIn(following, raw)
+        edited = raw.replace(following, extra + following, 1)
+        self.assertEqual(join_notes(logical_notes(edited)), edited)
+        with self.assertRaises(ValueError):
+            logical_notes(raw.replace(following, "[↪](#freud-09-01-0470)\n\n" + following))
+
+    def test_language_and_editorial_sources(self):
+        data = inspect("freud-13-19-0004")
+        self.assertEqual(data["header"]["source-language"], "de")
+        self.assertEqual(data["segments"][-1]["language"], "en")
+        for key, lang in [("freud-01-03", "fr"), ("freud-13-21", "es"), ("freud-13-18", "en")]:
+            self.assertEqual(inspect(key)["header"]["source-language"], lang)
+        self.assertIsNone(inspect("gw-bib-12-0001")["translation"])
+        self.assertIsNone(inspect("gw-ed-01-0001")["translation"])
+
+    def test_inline_old_anchor_and_invalid_target(self):
+        seg = inspect("freud-01-05-0958")["segments"][0]
+        self.assertEqual(seg["id"], "freud-01-05-0409")
+        self.assertIn("freud-01-05-0958", seg["inline_anchors"])
+        with self.assertRaises(ValueError):
+            resolve(ROOT, "freud-12-07-9999")
+
+    def test_structural_checks_detect_lost_material(self):
+        samples = {
+            "freud-12-07-0091": '<a href="#freud-12-07-0092">[注1]</a>',
+            "freud-12-07-0098": "gw-note-head: freud-12-07-0097",
+            "freud-01-05-0409": '<a id="freud-01-05-0958"></a>',
+            "freud-07-13-0174": "../../../assets/gw/07-440.png",
+            "freud-12-07-0092": "gw-note-anchor: freud-12-07-0091",
+            "freud-13-19-0004": "source-language: en",
+        }
+        for key, token in samples.items():
+            work, src = resolve(ROOT, key)
+            clean = work.draft()[1][key]
+            self.assertEqual(list(compare_block(src, clean, work.note_numbers)), [])
+            self.assertIn(token, clean.raw)
+            damaged = Block(key, clean.raw.replace(token, ""))
+            self.assertTrue(list(compare_block(src, damaged, work.note_numbers)), key)
+        work, _ = resolve(ROOT, "freud-06-01")
+        src = next(s for s in work.blocks if "<!-- gw-formula -->" in s.body)
+        dst = Block(src.id, src.raw.replace("$$", "$"))
+        self.assertTrue(any("公式" in m for m in compare_block(src, dst, work.note_numbers)))
+
+
+class DraftTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        src, _ = resolve(ROOT, "freud-12-07")
+        saved = self.root / src.source
+        saved.parent.mkdir(parents=True)
+        shutil.copyfile(src.path, saved)
+        self.work = Work(self.root, saved)
+        with contextlib.redirect_stdout(io.StringIO()):
+            initialize(self.work)
+        self.draft = self.work.dst
+        self.old = self.draft.read_text(encoding="utf-8")
+        self.baseline = Path(tmp.name) / "before.md"
+        shutil.copyfile(self.draft, self.baseline)
+
+    def edit(self, text):
+        self.draft.write_text(text, encoding="utf-8")
+
+    def test_no_overwrite_or_false_completion(self):
+        with self.assertRaises(FileExistsError):
+            initialize(self.work)
+        self.assertEqual(self.old, self.draft.read_text(encoding="utf-8"))
+        self.assertTrue(check(self.work)[1])
+        self.assertEqual(check(self.work, partial=True)[1], [])
+        self.assertEqual(resolve(self.root, str(self.draft))[0].source, self.work.source)
+
+    def test_complete_single_paragraph_and_invalid_header(self):
+        small, _ = resolve(ROOT, "freud-08-16")
+        candidate = self.root / "single.md"
+        complete = template(small).replace(PENDING, "单段译稿的结构测试。")
+        candidate.write_text(complete, encoding="utf-8")
+        self.assertEqual(check(small, candidate), (0, []))
+        candidate.write_text(complete.replace("target-language: zh", "target-language: de"),
+                             encoding="utf-8")
+        with self.assertRaises(ValueError):
+            check(small, candidate)
+
+    def test_scope_and_anchors(self):
+        selected = ["freud-12-07-0001"]
+        text = self.old.replace(PENDING, "## 一", 1)
+        self.edit(text)
+        self.assertEqual(check(self.work, None, True, self.baseline, selected)[1], [])
+        self.edit(text.replace(PENDING, "范围之外", 1))
+        self.assertTrue(check(self.work, None, True, self.baseline, selected)[1])
+        self.edit(text.replace("gw-pages: 229", "gw-pages: 227", 1))
+        self.assertTrue(check(self.work, partial=True)[1])
+        self.edit(text.replace("<!-- id: freud-12-07-0002 -->", "<!-- id: freud-12-07-0001 -->"))
+        with self.assertRaises(ValueError):
+            check(self.work, partial=True)
+
+    def test_commentary_cannot_swallow_an_annotation(self):
+        draft = self.old.replace(PENDING, "## 一", 1)
+        mixed = "正文[注]。\n\n> [注] 说明\n> <!-- 笔记 -->\n> 读书笔记"
+        self.edit(draft.replace(PENDING, mixed, 1))
+        self.assertTrue(check(self.work, partial=True)[1])
+
+    def test_translator_note_or_marker_alone_is_not_a_translation(self):
+        text = self.old.replace(PENDING, "## 一", 1)
+        for invalid in ("> [注] 解释", "<!-- 笔记 -->", "译文[注]", "译文[注1]", "译文\n" + PENDING, ""):
+            self.edit(text.replace(PENDING, invalid, 1))
+            self.assertTrue(check(self.work, partial=True)[1], invalid)
+        self.edit(text.replace(PENDING, "译文[注]。\n\n> [注] 说明\n\n> <!-- 笔记 -->\n> 读书笔记", 1))
+        self.assertEqual(check(self.work, partial=True)[1], [])
+
+
+if __name__ == "__main__":
+    unittest.main()

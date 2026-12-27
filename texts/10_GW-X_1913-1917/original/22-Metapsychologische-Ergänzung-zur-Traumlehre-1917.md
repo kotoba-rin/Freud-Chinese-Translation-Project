@@ -15,13 +15,27 @@ Sigmund Freud
 
 GW X, 411–426 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n422/mode/1up)
 
+<!-- id: freud-10-22-0028 -->
+
+<a id="freud-10-22-0028"></a>
+
+<!-- gw-pages: 412 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 1 -->
+<!-- gw-note-anchor: freud-10-22-title -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-10-22-title) Die beiden nachstehenden Abhandlungen stammen aus einer Sammlung, die ich ursprünglich unter dem Titel „Zur Vorbereitung einer Metapsychologie“ in Buchform voröffentlichen wollte. Sie schliessen an Arbeiten an, welche im III. Jahrgang der Intern. Zeitschrift für ärztl. Psychoanalyse abgedruckt worden sind. („Triebe und Triebschicksale“ — Die Verdrängung“ — „Das Unbewusste“ enthalten in diesem Bande). Absicht dieser Reihe ist die Klärung und Vertiefung der theoretischen Annahmen, die man einem psychoanalytischen System zu Grunde legen könnte.
+
 <!-- id: freud-10-22-0002 -->
 
 <a id="freud-10-22-0002"></a>
 
 <!-- gw-pages: 412 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 1 -->
+<!-- gw-order: 2 -->
 <!-- gw-type: body -->
 
 Wir werden bei verschiedenen Anlässen die Erfahrung machen können, wie vorteilhaft es für unsere Forschung ist, wenn wir gewisse Zustände und Phänomene zur Vergleichung heranziehen, die man als Normalvorbilder krankhafter Affektionen auffassen kann. Dahin gehören Affektzustände wie Trauer und Verliebtheit, aber auch der Zustand des Schlafes und das Phänomen des Träumens.
@@ -32,22 +46,10 @@ Wir werden bei verschiedenen Anlässen die Erfahrung machen können, wie vorteil
 
 <!-- gw-pages: 412,413 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 2 -->
+<!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
 Wir sind nicht gewöhnt, viele Gedanken daran zu knüpfen, daß der Mensch allnächtlich die Hüllen ablegt, die er über seine Haut gezogen hat, und etwa noch die Ergänzungsstücke seiner Körperorgane, soweit es ihm gelungen ist, deren Mängel durch Ersatz zu decken, also die Brille, falschen Haare, Zähne usw. Man darf hinzufügen, daß er beim Schlafengehen eine ganz analoge Entkleidung seines Psychischen vornimmt, auf die meisten seiner psychischen Erwerbungen verzichtet und so von beiden Seiten her eine außerordentliche Annäherung an die Situation herstellt, welche der Ausgang seiner Lebensentwicklung war. Das Schlafen ist somatisch eine Reaktivierung des Aufenthalts im Mutterleibe mit der Erfüllung der Bedingungen von Ruhelage, Wärme und Reizabhaltung; ja viele Menschen nehmen im Schlafe die fötale Körperhaltung wieder ein. Der psychische Zustand der Schlafenden charakterisiert sich durch nahezu völlige Zurückziehung aus der Welt der Umgebung und Einstellung alles Interesses für sie.
-
-<!-- id: freud-10-22-0028 -->
-
-<a id="freud-10-22-0028"></a>
-
-<!-- gw-pages: 412 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 3 -->
-<!-- gw-note-anchor: freud-10-22-title -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-22-title) Die beiden nachstehenden Abhandlungen stammen aus einer Sammlung, die ich ursprünglich unter dem Titel „Zur Vorbereitung einer Metapsychologie“ in Buchform voröffentlichen wollte. Sie schliessen an Arbeiten an, welche im III. Jahrgang der Intern. Zeitschrift für ärztl. Psychoanalyse abgedruckt worden sind. („Triebe und Triebschicksale“ — Die Verdrängung“ — „Das Unbewusste“ enthalten in diesem Bande). Absicht dieser Reihe ist die Klärung und Vertiefung der theoretischen Annahmen, die man einem psychoanalytischen System zu Grunde legen könnte.
 
 <!-- id: freud-10-22-0004 -->
 
@@ -179,18 +181,7 @@ Wir heißen eine solche Regression eine topische zum Unterschied von der vorhin 
 <!-- gw-order: 15 -->
 <!-- gw-type: body -->
 
-Es ist aus der „Traumdeutung“ bekannt, in welcher Weise die Regression der vorbewußten Tagesreste bei der Traumbildung vor sich geht. Gedanken werden dabei in — vorwiegend visuelle — Bilder umgesetzt, also Wortvorstellungen auf die ihnen entsprechenden Sachvorstellungen zurückgeführt, im ganzen so, als ob eine Rücksicht auf Darstellbarkeit den Prozeß beherrschen würde. Nach vollzogener Regression erübrigt eine Reihe von Besetzungen im System Ubw, Besetzungen von Sacherinnerungen, auf welche der psychische Primärvorgang einwirkt, bis er durch deren Verdichtung und Verschiebung der Besetzungen zwischen ihnen den manifesten Trauminhalt gestaltet hat. Nur wo. die Wortvorstellungen in den Tagesresten frische, aktuelle Reste von Wahrnehmungen sind, nicht Gedankenausdruck, werden sie wie Sachvorstellungen behandelt und unterliegen an sich den Einflüssen der Verdichtung und Verschiebung. Daher die in der Traumdeutung gegebene, seither zur Evidenz bestätigte Regel, daß Worte und Reden im Trauminhalt nicht neugebildet, sondern Reden des Traumtages (oder sonstigen frischen Eindrücken, auch aus Gelesenem) nachgebildet werden. Es ist sehr ‚bemerkenswert, wie wenig die Traumarbeit an den Wortvorstellungen festhält; sie ist jederzeit bereit, die Worte miteinander zu vertauschen, bis sie jenen Ausdruck findet, welcher der plastischen Darstellung die günstigste Handhabe bietet.[¹](#freud-10-22-0029)
-
-<!-- id: freud-10-22-0016 -->
-
-<a id="freud-10-22-0016"></a>
-
-<!-- gw-pages: 419,420 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 16 -->
-<!-- gw-type: body -->
-
-In diesem Punkte zeigt sich nun der entscheidende Unterschied zwischen der Traumarbeit und der Schizophrenie. Bei letzterer werden die Worte selbst, in denen der vorbewußte Gedanke ausgedrückt war, Gegenstand der Bearbeitung durch den Primärvorgang; im Traume sind es nicht die Worte, sondern die Sachvorstellungen, auf welche die Worte zurückgeführt wurden. Der Traum kennt eine topische Regression, die Schizophrenie nicht; beim Traume ist der Verkehr zwischen (vbw) Wortbesetzungen und (ubw) Sachbesetzungen frei; für die Schizophrenie bleibt charakteristisch, daß er abgesperrt ist. Der Eindruck dieser Verschiedenheit wird gerade durch die Traumdeutungen, die wir in der psychoanalytischen Praxis vornehmen, abgeschwächt. Indem die Traumdeutung den Verlauf der Traumarbeit aufspürt, die Wege verfolgt, die von den latenten Gedanken zu den Traumelementen führen, die Ausbeutung der Wortzweideutigkeiten aufdeckt und die Wortbrücken zwischen verschiedenen Materialkreisen nachweist, macht sie einen bald witzigen, bald schizophrenen Eindruck und läßt uns daran vergessen, daß alle Operationen an Worten für den Traum nur Vorbereitung zur Sachregression sind.
+Es ist aus der „Traumdeutung“ bekannt, in welcher Weise die Regression der vorbewußten Tagesreste bei der Traumbildung vor sich geht. Gedanken werden dabei in — vorwiegend visuelle — Bilder umgesetzt, also Wortvorstellungen auf die ihnen entsprechenden Sachvorstellungen zurückgeführt, im ganzen so, als ob eine Rücksicht auf Darstellbarkeit den Prozeß beherrschen würde. Nach vollzogener Regression erübrigt eine Reihe von Besetzungen im System Ubw, Besetzungen von Sacherinnerungen, auf welche der psychische Primärvorgang einwirkt, bis er durch deren Verdichtung und Verschiebung der Besetzungen zwischen ihnen den manifesten Trauminhalt gestaltet hat. Nur wo. die Wortvorstellungen in den Tagesresten frische, aktuelle Reste von Wahrnehmungen sind, nicht Gedankenausdruck, werden sie wie Sachvorstellungen behandelt und unterliegen an sich den Einflüssen der Verdichtung und Verschiebung. Daher die in der Traumdeutung gegebene, seither zur Evidenz bestätigte Regel, daß Worte und Reden im Trauminhalt nicht neugebildet, sondern Reden des Traumtages (oder sonstigen frischen Eindrücken, auch aus Gelesenem) nachgebildet werden. Es ist sehr ‚bemerkenswert, wie wenig die Traumarbeit an den Wortvorstellungen festhält; sie ist jederzeit bereit, die Worte miteinander zu vertauschen, bis sie jenen Ausdruck findet, welcher der plastischen Darstellung die günstigste Handhabe bietet.[²](#freud-10-22-0029)
 
 <!-- id: freud-10-22-0029 -->
 
@@ -198,11 +189,24 @@ In diesem Punkte zeigt sich nun der entscheidende Unterschied zwischen der Traum
 
 <!-- gw-pages: 419 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 17 -->
+<!-- gw-order: 16 -->
 <!-- gw-note-anchor: freud-10-22-0015 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-22-0015) Der Rücksicht auf Darstellbarkeit schreibe ich auch die von Silberer betonte und vielleicht von ihm überschätzte Tatsache zu, daß manche Träume zwei gleichzeitig zutreffende und doch wesensverschiedene Deutungen gestatten, von denen Silberer die eine die analytische, die andere die anagogische heißt. Es handelt sich dann immer um Gedanken von sehr abstrakter Natur, die der Darstellung im Traume große Schwierigkeiten bereiten mußten. Man halte sich zum Vergleiche etwa die Aufgabe vor, den Leitartikel einer politischen Zeitung durch Illustrationen zu ersetzen! In solchen Fällen muß die Traumarbeit den abstrakten Gedankentext erst durch einen konkreteren ersetzen, welcher mit ihm irgendwie durch Vergleich, Symbolik, allegorische Anspielung, am besten aber genetisch verknüpft ist, und der nun an seiner Stelle Material der Traumarbeit wird. Die abstrakten Gedanken ergeben die sogenannte anagogische Deutung, die wir bei der Deutungsarbeit leichter erraten als die eigentlich analytische. Nach einer richtigen Bemerkung von O. Rank sind gewisse Kurträume von analytisch behandelten Patienten die besten Vorbilder für die Auffassung solcher Träume mit mehrfacher Deutung.
+> [2)](#freud-10-22-0015) Der Rücksicht auf Darstellbarkeit schreibe ich auch die von Silberer betonte und vielleicht von ihm überschätzte Tatsache zu, daß manche Träume zwei gleichzeitig zutreffende und doch wesensverschiedene Deutungen gestatten, von denen Silberer die eine die analytische, die andere die anagogische heißt. Es handelt sich dann immer um Gedanken von sehr abstrakter Natur, die der Darstellung im Traume große Schwierigkeiten bereiten mußten. Man halte sich zum Vergleiche etwa die Aufgabe vor, den Leitartikel einer politischen Zeitung durch Illustrationen zu ersetzen! In solchen Fällen muß die Traumarbeit den abstrakten Gedankentext erst durch einen konkreteren ersetzen, welcher mit ihm irgendwie durch Vergleich, Symbolik, allegorische Anspielung, am besten aber genetisch verknüpft ist, und der nun an seiner Stelle Material der Traumarbeit wird. Die abstrakten Gedanken ergeben die sogenannte anagogische Deutung, die wir bei der Deutungsarbeit leichter erraten als die eigentlich analytische. Nach einer richtigen Bemerkung von O. Rank sind gewisse Kurträume von analytisch behandelten Patienten die besten Vorbilder für die Auffassung solcher Träume mit mehrfacher Deutung.
+
+<!-- id: freud-10-22-0016 -->
+
+<a id="freud-10-22-0016"></a>
+
+<!-- gw-pages: 419,420 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 17 -->
+<!-- gw-type: body -->
+
+In diesem Punkte zeigt sich nun der entscheidende Unterschied zwischen der Traumarbeit und der Schizophrenie. Bei letzterer werden die Worte selbst, in denen der vorbewußte Gedanke ausgedrückt war, Gegenstand der Bearbeitung durch den Primärvorgang; im Traume sind es nicht die Worte, sondern die Sachvorstellungen, auf welche die Worte zurückgeführt wurden. Der Traum kennt eine topische Regression, die Schizophrenie nicht; beim Traume ist der Verkehr zwischen (vbw) Wortbesetzungen und (ubw) Sachbesetzungen frei; für die Schizophrenie bleibt charakteristisch, daß er abgesperrt ist. Der Eindruck dieser Verschiedenheit wird gerade durch die Traumdeutungen, die wir in der psychoanalytischen Praxis vornehmen, abgeschwächt. Indem die Traumdeutung den Verlauf der Traumarbeit aufspürt, die Wege verfolgt, die von den latenten Gedanken zu den Traumelementen führen, die Ausbeutung der Wortzweideutigkeiten aufdeckt und die Wortbrücken zwischen verschiedenen Materialkreisen nachweist, macht sie einen bald witzigen, bald schizophrenen Eindruck und läßt uns daran vergessen, daß alle Operationen an Worten für den Traum nur Vorbereitung zur Sachregression sind.
 
 <!-- id: freud-10-22-0017 -->
 
@@ -224,18 +228,7 @@ Die Vollendung des Traumvorganges liegt darin, daß der regressiv verwandelte, z
 <!-- gw-order: 19 -->
 <!-- gw-type: body -->
 
-Die Bildung der Wunschphantasie und deren Regression zur Halluzination sind die wesentlichsten Stücke der Traumarbeit, doch kommen sie ihm nicht ausschließend zu. Vielmehr finden sie sich ebenso bei zwei krankhaften Zuständen, bei der akuten halluzinatorischen Verworrenheit, der Amentia (Meynerts), und in der halluzinatorischen Phase der Schizophrenie. Das halluzinatorische Delir der Amentia ist eine deutlich kennbare Wunschphantasie, oft völlig geordnet wie ein schöner Tagtraum. Man könnte ganz allgemein von einer halluzinatorischen Wunschpsychose sprechen und sie dem Traume wie der Amentia in gleicher Weise zuerkennen. Es kommen auch Träume vor, welche aus nichts anderem als aus sehr reichhaltigen, unentstellten Wunschphantasien bestehen. Die halluzinatorische Phase der Schizophrenie ist minder gut studiert; sie scheint in der Regel zusammengesetzter Natur zu sein, dürfte aber im wesentlichen einem neuen Restitutionsversuch entsprechen, der die libidinöse Besetzung zu den Objektvorstellungen zurückbringen will.[¹](#freud-10-22-0030) Die anderen halluzinatorischen Zustände bei mannigfaltigen pathologischen Affektionen kann ich nicht zum Vergleich heranziehen, weil ich hier weder über eigene Erfahrung verfüge, noch die Anderer verwerten kann.
-
-<!-- id: freud-10-22-0019 -->
-
-<a id="freud-10-22-0019"></a>
-
-<!-- gw-pages: 421,422 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 20 -->
-<!-- gw-type: body -->
-
-Machen wir uns klar, daß die halluzinatorische Wunschpsychose — im Traume oder anderwärts — zwei keineswegs ineinander fallende Leistungen vollzieht. Sie bringt nicht nur verborgene oder verdrängte Wünsche zum Bewußtsein, sondern stellt sie auch unter vollem Glauben als erfüllt dar. Es gilt dieses Zusammentreffen zu verstehen. Man kann keineswegs behaupten, die unbewußten Wünsche müßten für Realitäten gehalten werden, nachdem sie einmal bewußt geworden sind, denn unser Urteil ist bekanntermaßen sehr wohl imstande, Wirklichkeiten von noch so intensiven Vorstellungen und Wünschen zu unterscheiden. Dagegen scheint es gerechtfertigt anzunehmen, daß der Realitätsglaube an die Wahrnehmung durch die Sinne geknüpft ist. Wenn einmal ein Gedanke den Weg zur Regression bis zu den unbewußten Objekterinnerungsspuren und von da bis zur Wahrnehmung gefunden hat, so anerkennen wir seine Wahrnehmung als real. Die Halluzination bringt also den Realitätsglauben mit sich. Es fragt sich nun, welches die Bedingung für das Zustandekommen einer Halluzination ist. Die erste Antwort würde lauten: Die Regression, und somit die Frage nach der Entstehung der Halluzination durch die nach dem Mechanismus der Regression ersetzen. Die Antwort darauf brauchten wir für den Traum nicht lange schuldig zu bleiben. Die Regression der vbw Traumgedanken zu den Sacherinnerungsbildern ist offenbar die Folge der Anziehung, welche diese ubw Triebrepräsentanzen — z. B. verdrängte Erlebniserinnerungen — auf die in Worte gefaßten Gedanken ausüben. Allein wir merken bald, daß wir auf falsche Fährte geraten sind. Wäre das Geheimnis der Halluzination kein anderes als das der Regression, so müßte jede genug intensive Regression eine Halluzination mit Realitätsglauben ergeben. Wir kennen aber sehr wohl die Fälle, in denen ein regressives Nachdenken sehr deutliche visuelle Erinnerungsbilder zum Bewußtsein bringt, die wir darum keinen Augenblick für reale Wahrnehmung halten. Wir könnten uns auch sehr wohl vorstellen, daß die Traumarbeit bis zu solchen Erinnerungsbildern vordringt, uns die bisher unbewußten bewußt macht und uns eine Wunschphantasie vorspiegelt, die wir sehnsüchtig empfinden, aber nicht als die reale Erfüllung des Wunsches anerkennen würden. Die Halluzination muß also mehr sein als die regressive Belebung der an sich ubw Erinnerungsbilder.
+Die Bildung der Wunschphantasie und deren Regression zur Halluzination sind die wesentlichsten Stücke der Traumarbeit, doch kommen sie ihm nicht ausschließend zu. Vielmehr finden sie sich ebenso bei zwei krankhaften Zuständen, bei der akuten halluzinatorischen Verworrenheit, der Amentia (Meynerts), und in der halluzinatorischen Phase der Schizophrenie. Das halluzinatorische Delir der Amentia ist eine deutlich kennbare Wunschphantasie, oft völlig geordnet wie ein schöner Tagtraum. Man könnte ganz allgemein von einer halluzinatorischen Wunschpsychose sprechen und sie dem Traume wie der Amentia in gleicher Weise zuerkennen. Es kommen auch Träume vor, welche aus nichts anderem als aus sehr reichhaltigen, unentstellten Wunschphantasien bestehen. Die halluzinatorische Phase der Schizophrenie ist minder gut studiert; sie scheint in der Regel zusammengesetzter Natur zu sein, dürfte aber im wesentlichen einem neuen Restitutionsversuch entsprechen, der die libidinöse Besetzung zu den Objektvorstellungen zurückbringen will.[³](#freud-10-22-0030) Die anderen halluzinatorischen Zustände bei mannigfaltigen pathologischen Affektionen kann ich nicht zum Vergleich heranziehen, weil ich hier weder über eigene Erfahrung verfüge, noch die Anderer verwerten kann.
 
 <!-- id: freud-10-22-0030 -->
 
@@ -243,11 +236,24 @@ Machen wir uns klar, daß die halluzinatorische Wunschpsychose — im Traume ode
 
 <!-- gw-pages: 421 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 21 -->
+<!-- gw-order: 20 -->
 <!-- gw-note-anchor: freud-10-22-0018 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-22-0018) Als ersten solchen Versuch haben wir in der Abhandlung über das »Unbewußte“ die Überbesetzung der Wortvorstellungen kennen gelernt.
+> [3)](#freud-10-22-0018) Als ersten solchen Versuch haben wir in der Abhandlung über das »Unbewußte“ die Überbesetzung der Wortvorstellungen kennen gelernt.
+
+<!-- id: freud-10-22-0019 -->
+
+<a id="freud-10-22-0019"></a>
+
+<!-- gw-pages: 421,422 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 21 -->
+<!-- gw-type: body -->
+
+Machen wir uns klar, daß die halluzinatorische Wunschpsychose — im Traume oder anderwärts — zwei keineswegs ineinander fallende Leistungen vollzieht. Sie bringt nicht nur verborgene oder verdrängte Wünsche zum Bewußtsein, sondern stellt sie auch unter vollem Glauben als erfüllt dar. Es gilt dieses Zusammentreffen zu verstehen. Man kann keineswegs behaupten, die unbewußten Wünsche müßten für Realitäten gehalten werden, nachdem sie einmal bewußt geworden sind, denn unser Urteil ist bekanntermaßen sehr wohl imstande, Wirklichkeiten von noch so intensiven Vorstellungen und Wünschen zu unterscheiden. Dagegen scheint es gerechtfertigt anzunehmen, daß der Realitätsglaube an die Wahrnehmung durch die Sinne geknüpft ist. Wenn einmal ein Gedanke den Weg zur Regression bis zu den unbewußten Objekterinnerungsspuren und von da bis zur Wahrnehmung gefunden hat, so anerkennen wir seine Wahrnehmung als real. Die Halluzination bringt also den Realitätsglauben mit sich. Es fragt sich nun, welches die Bedingung für das Zustandekommen einer Halluzination ist. Die erste Antwort würde lauten: Die Regression, und somit die Frage nach der Entstehung der Halluzination durch die nach dem Mechanismus der Regression ersetzen. Die Antwort darauf brauchten wir für den Traum nicht lange schuldig zu bleiben. Die Regression der vbw Traumgedanken zu den Sacherinnerungsbildern ist offenbar die Folge der Anziehung, welche diese ubw Triebrepräsentanzen — z. B. verdrängte Erlebniserinnerungen — auf die in Worte gefaßten Gedanken ausüben. Allein wir merken bald, daß wir auf falsche Fährte geraten sind. Wäre das Geheimnis der Halluzination kein anderes als das der Regression, so müßte jede genug intensive Regression eine Halluzination mit Realitätsglauben ergeben. Wir kennen aber sehr wohl die Fälle, in denen ein regressives Nachdenken sehr deutliche visuelle Erinnerungsbilder zum Bewußtsein bringt, die wir darum keinen Augenblick für reale Wahrnehmung halten. Wir könnten uns auch sehr wohl vorstellen, daß die Traumarbeit bis zu solchen Erinnerungsbildern vordringt, uns die bisher unbewußten bewußt macht und uns eine Wunschphantasie vorspiegelt, die wir sehnsüchtig empfinden, aber nicht als die reale Erfüllung des Wunsches anerkennen würden. Die Halluzination muß also mehr sein als die regressive Belebung der an sich ubw Erinnerungsbilder.
 
 <!-- id: freud-10-22-0020 -->
 
@@ -280,18 +286,7 @@ Die Antwort läßt sich geben, wenn wir nun daran gehen, das dritte unserer psyc
 <!-- gw-order: 24 -->
 <!-- gw-type: body -->
 
-Allein die Behandlung dieser Schwierigkeit darf wiederum aufgeschoben werden, bis wir das System Bw selbst als Mittelpunkt unseres Interesses einstellen können. Für unseren gegenwärtigen Zusammenhang darf uns die Annahme gestattet werden, daß die Halluzination in einer Besetzung des Systems Bw (W) besteht, die aber nicht wie normal von außen, sondern von innen her erfolgt, und daß sie zur Bedingung hat, die Regression müsse so weit gehen, daß sie dies System selbst erreicht und sich dabei über die Realitätsprüfung hinaussetzen kann.[¹](#freud-10-22-0033)
-
-<!-- id: freud-10-22-0022 -->
-
-<a id="freud-10-22-0022"></a>
-
-<!-- gw-pages: 423,424 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 25 -->
-<!-- gw-type: body -->
-
-Wir haben in einem früheren Zusammenhang („Triebe und Triebschicksale“) für den noch hilflosen Organismus die Fähigkeit in Anspruch genommen, mittels seiner Wahrnehmungen eine erste Orientierung in der Welt zu schaffen, indem er „außen“ und „innen“ nach der Beziehung zu einer Muskelaktion unterscheidet. Eine Wahrnehmung, die durch eine Aktion zum Verschwinden gebracht wird, ist als eine äußere, als Realität erkannt; wo solche Aktion nichts ändert, kommt die Wahrnehmung aus dem eigenen Körperinnern, sie ist nicht real. Es ist dem Individuum wertvoll, daß es ein solches Kennzeichen der Realität besitzt, welches gleichzeitig eine Abhilfe gegen sie bedeutet, und es wollte gern mit ähnlicher Macht gegen seine oft unerbittlichen Triebansprüche ausgestattet sein. Darum wendet es solche Mühe daran, was ihm von innen her beschwerlich wird, nach außen zu versetzen, zu projizieren.
+Allein die Behandlung dieser Schwierigkeit darf wiederum aufgeschoben werden, bis wir das System Bw selbst als Mittelpunkt unseres Interesses einstellen können. Für unseren gegenwärtigen Zusammenhang darf uns die Annahme gestattet werden, daß die Halluzination in einer Besetzung des Systems Bw (W) besteht, die aber nicht wie normal von außen, sondern von innen her erfolgt, und daß sie zur Bedingung hat, die Regression müsse so weit gehen, daß sie dies System selbst erreicht und sich dabei über die Realitätsprüfung hinaussetzen kann.[⁴](#freud-10-22-0033)
 
 <!-- id: freud-10-22-0033 -->
 
@@ -299,11 +294,24 @@ Wir haben in einem früheren Zusammenhang („Triebe und Triebschicksale“) fü
 
 <!-- gw-pages: 423 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 26 -->
+<!-- gw-order: 25 -->
 <!-- gw-note-anchor: freud-10-22-0032 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-22-0032) Ich füge ergänzend hinzu. daß ein. Erklärungsversuch der Halluzination nicht an der positiven, sondern vielmehr an der negativen Halluzination angreifen müßte.
+> [4)](#freud-10-22-0032) Ich füge ergänzend hinzu. daß ein. Erklärungsversuch der Halluzination nicht an der positiven, sondern vielmehr an der negativen Halluzination angreifen müßte.
+
+<!-- id: freud-10-22-0022 -->
+
+<a id="freud-10-22-0022"></a>
+
+<!-- gw-pages: 423,424 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 26 -->
+<!-- gw-type: body -->
+
+Wir haben in einem früheren Zusammenhang („Triebe und Triebschicksale“) für den noch hilflosen Organismus die Fähigkeit in Anspruch genommen, mittels seiner Wahrnehmungen eine erste Orientierung in der Welt zu schaffen, indem er „außen“ und „innen“ nach der Beziehung zu einer Muskelaktion unterscheidet. Eine Wahrnehmung, die durch eine Aktion zum Verschwinden gebracht wird, ist als eine äußere, als Realität erkannt; wo solche Aktion nichts ändert, kommt die Wahrnehmung aus dem eigenen Körperinnern, sie ist nicht real. Es ist dem Individuum wertvoll, daß es ein solches Kennzeichen der Realität besitzt, welches gleichzeitig eine Abhilfe gegen sie bedeutet, und es wollte gern mit ähnlicher Macht gegen seine oft unerbittlichen Triebansprüche ausgestattet sein. Darum wendet es solche Mühe daran, was ihm von innen her beschwerlich wird, nach außen zu versetzen, zu projizieren.
 
 <!-- id: freud-10-22-0023 -->
 
@@ -314,18 +322,7 @@ Wir haben in einem früheren Zusammenhang („Triebe und Triebschicksale“) fü
 <!-- gw-order: 27 -->
 <!-- gw-type: body -->
 
-Diese Leistung der Orientierung in der Welt durch Unterscheidung von innen und außen müssen wir nun nach einer eingehenden Zergliederung des seelischen Apparates dem System Bw (W) allein zuschreiben. Bw muß über eine motorische Innervation verfügen, durch welche festgestellt wird, ob die Wahrnehmung zum Verschwinden zu bringen ist oder sich resistent verhält. Nichts anderes als diese Einrichtung braucht die Realitätsprüfung zu sein.[¹](#freud-10-22-0034) Näheres darüber können wir nicht aussagen, da Natur und Arbeitsweise des Systems Bw noch zu wenig bekannt sind. Die Realitätsprüfung werden wir als eine der großen Institutionen des Ichs neben die uns bekannt gewordenen Zensuren zwischen den psychischen Systemen hinstellen und erwarten, daß uns die Analyse der narzißtischen Affektionen andere solcher Institutionen aufzudecken verhilft.
-
-<!-- id: freud-10-22-0024 -->
-
-<a id="freud-10-22-0024"></a>
-
-<!-- gw-pages: 424,425 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 28 -->
-<!-- gw-type: body -->
-
-Hingegen können wir schon jetzt aus der Pathologie erfahren, auf welche Weise die Realitätsprüfung aufgehoben oder außer Tätigkeit gesetzt werden kann, und zwar werden wir es in der Wunschpsychose, der Amentia, unzweideutiger erkennen als am Traum: Die Amentia ist die Reaktion auf einen Verlust, den die Realität behauptet, der aber vom Ich als unerträglich verleugnet werden soll. Darauf bricht das Ich die Beziehung zur Realität ab, es entzieht dem System der Wahrnehmungen Bw die Besetzung oder vielleicht besser eine Besetzung, deren besondere Natur noch Gegenstand einer Untersuchung werden kann. Mit dieser Abwendung von der Realität ist die Realitätsprüfung beseitigt, die — unverdrängten, durchaus bewußten — Wunschphantasien können ins System vordringen und werden von dort aus als bessere Realität anerkannt. Eine solche Entziehung darf den Verdrängungsvorgängen beigeordnet werden; die Amentia bietet uns das interessante Schauspiel einer Entzweiung des Ichs mit einem seiner Organe, welches ihm vielleicht am getreuesten diente und am innigsten verbunden war.[¹](#freud-10-22-0035)
+Diese Leistung der Orientierung in der Welt durch Unterscheidung von innen und außen müssen wir nun nach einer eingehenden Zergliederung des seelischen Apparates dem System Bw (W) allein zuschreiben. Bw muß über eine motorische Innervation verfügen, durch welche festgestellt wird, ob die Wahrnehmung zum Verschwinden zu bringen ist oder sich resistent verhält. Nichts anderes als diese Einrichtung braucht die Realitätsprüfung zu sein.[⁵](#freud-10-22-0034) Näheres darüber können wir nicht aussagen, da Natur und Arbeitsweise des Systems Bw noch zu wenig bekannt sind. Die Realitätsprüfung werden wir als eine der großen Institutionen des Ichs neben die uns bekannt gewordenen Zensuren zwischen den psychischen Systemen hinstellen und erwarten, daß uns die Analyse der narzißtischen Affektionen andere solcher Institutionen aufzudecken verhilft.
 
 <!-- id: freud-10-22-0034 -->
 
@@ -333,22 +330,24 @@ Hingegen können wir schon jetzt aus der Pathologie erfahren, auf welche Weise d
 
 <!-- gw-pages: 424 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 29 -->
+<!-- gw-order: 28 -->
 <!-- gw-note-anchor: freud-10-22-0023 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-22-0023) Über die Unterscheidung einer Aktualitäts- von einer Realitätsprüfung siehe an späterer Stelle.
+> [5)](#freud-10-22-0023) Über die Unterscheidung einer Aktualitäts- von einer Realitätsprüfung siehe an späterer Stelle.
 
-<!-- id: freud-10-22-0025 -->
+<!-- id: freud-10-22-0024 -->
 
-<a id="freud-10-22-0025"></a>
+<a id="freud-10-22-0024"></a>
 
-<!-- gw-pages: 425 -->
+<!-- gw-pages: 424,425 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 30 -->
+<!-- gw-order: 29 -->
 <!-- gw-type: body -->
 
-Was bei der Amentia die „Verdrängung“ leistet, das macht beim Traum der freiwillige Verzicht. Der Schlafzustand will nichts von der Außenwelt wissen, interessiert sich nicht für die Realität oder nur insoweit, als das Verlassen des Schlafzustandes, das Erwachen, in Betracht kommt. Er zieht also auch die Besetzung vom System Bw ab, wie von den anderen Systemen, dem Vbw und dem Ubw, soweit die in ihnen vorhandenen Positionen dem Schlafwunsch gehorchen. Mit dieser Unbesetztheit des Systems Bw ist die Möglichkeit einer Realitätsprüfung aufgegeben, und die Erregungen, welche vom Schlafzustand unabhängig den Weg der Regression eingeschlagen haben, werden ihn frei finden bis zum System Bw, in welchem sie als unbestrittene Realität gelten werden.[²](#freud-10-22-0036) Für die halluzinatorische Psychose der Dementia praecox werden wir aus unseren Erwägungen ableiten, daß sie nicht zu den Eingangssymptomen der Affektion gehören kann. Sie wird erst ermöglicht, wenn das Ich des Kranken soweit zerfallen ist, daß die Realitätsprüfung nicht mehr die Halluzination verhindert.
+Hingegen können wir schon jetzt aus der Pathologie erfahren, auf welche Weise die Realitätsprüfung aufgehoben oder außer Tätigkeit gesetzt werden kann, und zwar werden wir es in der Wunschpsychose, der Amentia, unzweideutiger erkennen als am Traum: Die Amentia ist die Reaktion auf einen Verlust, den die Realität behauptet, der aber vom Ich als unerträglich verleugnet werden soll. Darauf bricht das Ich die Beziehung zur Realität ab, es entzieht dem System der Wahrnehmungen Bw die Besetzung oder vielleicht besser eine Besetzung, deren besondere Natur noch Gegenstand einer Untersuchung werden kann. Mit dieser Abwendung von der Realität ist die Realitätsprüfung beseitigt, die — unverdrängten, durchaus bewußten — Wunschphantasien können ins System vordringen und werden von dort aus als bessere Realität anerkannt. Eine solche Entziehung darf den Verdrängungsvorgängen beigeordnet werden; die Amentia bietet uns das interessante Schauspiel einer Entzweiung des Ichs mit einem seiner Organe, welches ihm vielleicht am getreuesten diente und am innigsten verbunden war.[⁶](#freud-10-22-0035)
 
 <!-- id: freud-10-22-0035 -->
 
@@ -356,11 +355,24 @@ Was bei der Amentia die „Verdrängung“ leistet, das macht beim Traum der fre
 
 <!-- gw-pages: 425 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 31 -->
+<!-- gw-order: 30 -->
 <!-- gw-note-anchor: freud-10-22-0024 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-22-0024) Man kann von hier aus die Vermutung wagen, daß auch die toxischen Halluzinosen, z. B. das Alkoholdelirium, in analoger Weise zu verstehen sind. Der unerträgliche Verlust, der von der Realität auferlegt wird, wäre eben der des Alkohols, Zuführung desselben hebt die Halluzinationen auf.
+> [6)](#freud-10-22-0024) Man kann von hier aus die Vermutung wagen, daß auch die toxischen Halluzinosen, z. B. das Alkoholdelirium, in analoger Weise zu verstehen sind. Der unerträgliche Verlust, der von der Realität auferlegt wird, wäre eben der des Alkohols, Zuführung desselben hebt die Halluzinationen auf.
+
+<!-- id: freud-10-22-0025 -->
+
+<a id="freud-10-22-0025"></a>
+
+<!-- gw-pages: 425 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 31 -->
+<!-- gw-type: body -->
+
+Was bei der Amentia die „Verdrängung“ leistet, das macht beim Traum der freiwillige Verzicht. Der Schlafzustand will nichts von der Außenwelt wissen, interessiert sich nicht für die Realität oder nur insoweit, als das Verlassen des Schlafzustandes, das Erwachen, in Betracht kommt. Er zieht also auch die Besetzung vom System Bw ab, wie von den anderen Systemen, dem Vbw und dem Ubw, soweit die in ihnen vorhandenen Positionen dem Schlafwunsch gehorchen. Mit dieser Unbesetztheit des Systems Bw ist die Möglichkeit einer Realitätsprüfung aufgegeben, und die Erregungen, welche vom Schlafzustand unabhängig den Weg der Regression eingeschlagen haben, werden ihn frei finden bis zum System Bw, in welchem sie als unbestrittene Realität gelten werden.[⁷](#freud-10-22-0036) Für die halluzinatorische Psychose der Dementia praecox werden wir aus unseren Erwägungen ableiten, daß sie nicht zu den Eingangssymptomen der Affektion gehören kann. Sie wird erst ermöglicht, wenn das Ich des Kranken soweit zerfallen ist, daß die Realitätsprüfung nicht mehr die Halluzination verhindert.
 
 <!-- id: freud-10-22-0036 -->
 
@@ -370,9 +382,11 @@ Was bei der Amentia die „Verdrängung“ leistet, das macht beim Traum der fre
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
 <!-- gw-note-anchor: freud-10-22-0025 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-10-22-0025) Das Prinzip der Unerregbarkeit unbesetzter Systeme erscheint hier für das Bw (W) außer Kraft gesetzt. Aber es kann sich um nur teilweise Aufhebung der Besetzung handeln, und gerade für das Wahrnehmungssystem werden wir eine Anzahl von Erregungsbedingungen annehmen müssen, die von denen anderer Systeme weit abweichen. — Der unsicher tastende Charakter dieser metapsychologischen Erörterungen soll natürlich in keiner Weise verschleiert oder beschönigt werden. Erst weitere Vertiefung kann zu einem gewissen Grade von Wahrscheinlichkeit führen.
+> [7)](#freud-10-22-0025) Das Prinzip der Unerregbarkeit unbesetzter Systeme erscheint hier für das Bw (W) außer Kraft gesetzt. Aber es kann sich um nur teilweise Aufhebung der Besetzung handeln, und gerade für das Wahrnehmungssystem werden wir eine Anzahl von Erregungsbedingungen annehmen müssen, die von denen anderer Systeme weit abweichen. — Der unsicher tastende Charakter dieser metapsychologischen Erörterungen soll natürlich in keiner Weise verschleiert oder beschönigt werden. Erst weitere Vertiefung kann zu einem gewissen Grade von Wahrscheinlichkeit führen.
 
 <!-- id: freud-10-22-0026 -->
 

@@ -23,28 +23,30 @@ GW VII, 379–463 · [Imago](https://archive.org/details/freud-1941-gw-7/page/n3
 
 Die nachstehenden Blätter werden zweierlei enthalten: erstens fragmentarische Mitteilungen aus der Krankengeschichte eines Falles von Zwangsneurose, welcher nach seiner Dauer, seinen Schädigungsfolgen und nach subjektiver Wertung zu den ziemlich schweren gezählt werden konnte, und dessen Behandlung durch etwa ein Jahr zunächst die völlige Herstellung der Persönlichkeit und die Aufhebung ihrer Hemmungen erzielte. Zweitens aber in Anknüpfung an diesen und in Anlehnung an andere früher analysierte Fälle einzelne aphoristische Angaben über die Genese und den feineren Mechanismus der seelischen Zwangsvorgänge, durch welche meine im Jahre 1896 veröffentlichten ersten Darstellungen weitergeführt werden sollen.[¹](#freud-07-13-0132)
 
-<!-- id: freud-07-13-0002 -->
-
-<a id="freud-07-13-0002"></a>
-
-<!-- gw-pages: 381,382 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 2 -->
-<!-- gw-type: body -->
-
-Eine derartige Inhaltsangabe scheint mir selbst einer Rechtfertigung bedürftig, damit man nicht etwa glaube, ich hielte diese Art und Weise der Mitteilung für untadelhaft und nachahmenswert, während ich in Wirklichkeit nur Hemmungen äußerlicher und inhaltlicher Natur Rechnung trage und gerne mehr gegeben hätte, wenn ich nur dürfte und könnte. Die vollständige Behandlungsgeschichte kann ich nämlich nicht mitteilen, weil sie ein Eingehen auf die Lebensverhältnisse meines Patienten im einzelnen erfordern würde. Die belästigende Aufmerksamkeit einer Großstadt, die sich auf meine ärztliche Tätigkeit ganz besonders richtet, verbietet mir eine wahrheitsgetreue Darstellung; Entstellungen aber, mit denen man sich sonst zu behelfen pflegt, finde ich immer mehr unzweckmäßig und verwerflich. Sind sie geringfügig, so erfüllen sie den Zweck nicht, den Patienten vor indiskreter Neugierde zu schützen, und gehen sie weiter, so kosten sie zu große Opfer, indem sie das Verständnis der gerade an die kleinen Realien des Lebens geknüpften Zusammenhänge zerstören. Aus diesem letzteren Umstand ergibt sich dann der paradoxe Sachverhalt, daß man weit eher die intimsten Geheimnisse eines Patienten der Öffentlichkeit preisgeben darf, bei denen er doch unerkannt bleibt, als die harmlosesten und banalsten Bestimmungen seiner Person, mit denen er allen bekannt ist, und die ihn für alle kenntlich machen würden.
-
 <!-- id: freud-07-13-0132 -->
 
 <a id="freud-07-13-0132"></a>
 
 <!-- gw-pages: 381 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 3 -->
+<!-- gw-order: 2 -->
 <!-- gw-note-anchor: freud-07-13-0001 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-07-13-0001) Weitere Bemerkungen über die Abwehr-Neuropsychosen. (II. Wesen und Mechanismus der Zwangsneurose.) Enthalten in Bd. I dieser Gesamtausgabe.
+
+<!-- id: freud-07-13-0002 -->
+
+<a id="freud-07-13-0002"></a>
+
+<!-- gw-pages: 381,382 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 3 -->
+<!-- gw-type: body -->
+
+Eine derartige Inhaltsangabe scheint mir selbst einer Rechtfertigung bedürftig, damit man nicht etwa glaube, ich hielte diese Art und Weise der Mitteilung für untadelhaft und nachahmenswert, während ich in Wirklichkeit nur Hemmungen äußerlicher und inhaltlicher Natur Rechnung trage und gerne mehr gegeben hätte, wenn ich nur dürfte und könnte. Die vollständige Behandlungsgeschichte kann ich nämlich nicht mitteilen, weil sie ein Eingehen auf die Lebensverhältnisse meines Patienten im einzelnen erfordern würde. Die belästigende Aufmerksamkeit einer Großstadt, die sich auf meine ärztliche Tätigkeit ganz besonders richtet, verbietet mir eine wahrheitsgetreue Darstellung; Entstellungen aber, mit denen man sich sonst zu behelfen pflegt, finde ich immer mehr unzweckmäßig und verwerflich. Sind sie geringfügig, so erfüllen sie den Zweck nicht, den Patienten vor indiskreter Neugierde zu schützen, und gehen sie weiter, so kosten sie zu große Opfer, indem sie das Verständnis der gerade an die kleinen Realien des Lebens geknüpften Zusammenhänge zerstören. Aus diesem letzteren Umstand ergibt sich dann der paradoxe Sachverhalt, daß man weit eher die intimsten Geheimnisse eines Patienten der Öffentlichkeit preisgeben darf, bei denen er doch unerkannt bleibt, als die harmlosesten und banalsten Bestimmungen seiner Person, mit denen er allen bekannt ist, und die ihn für alle kenntlich machen würden.
 
 <!-- id: freud-07-13-0003 -->
 
@@ -121,7 +123,21 @@ Ein jüngerer Mann von akademischer Bildung führt sich mit der Angabe ein, er l
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
-Er macht den Eindruck eines klaren, scharfsinnigen Kopfes. Von mir befragt, was: ihn veranlasse, die Auskünfte über sein Sexualleben in den Vordergrund zu rücken, antwortet er, das sei dasjenige, was er von meinen Lehren wisse. Er habe sonst nichts von meinen Schriften gelesen, aber vor kurzem beim Blättern in einem Buche von mir die Aufklärung sonderbarer Wortverknüpfungen gefunden,[¹](#freud-07-13-0135) die ihn so sehr an seine eigenen „Denkarbeiten“ mit seinen Ideen gemahnt hätten, daß er beschlossen habe, sich mir anzuvertrauen.
+Er macht den Eindruck eines klaren, scharfsinnigen Kopfes. Von mir befragt, was: ihn veranlasse, die Auskünfte über sein Sexualleben in den Vordergrund zu rücken, antwortet er, das sei dasjenige, was er von meinen Lehren wisse. Er habe sonst nichts von meinen Schriften gelesen, aber vor kurzem beim Blättern in einem Buche von mir die Aufklärung sonderbarer Wortverknüpfungen gefunden,[²](#freud-07-13-0135) die ihn so sehr an seine eigenen „Denkarbeiten“ mit seinen Ideen gemahnt hätten, daß er beschlossen habe, sich mir anzuvertrauen.
+
+<!-- id: freud-07-13-0135 -->
+
+<a id="freud-07-13-0135"></a>
+
+<!-- gw-pages: 385 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 11 -->
+<!-- gw-note-anchor: freud-07-13-0008 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-07-13-0008) Zur Psychopathologie des Alltagslebens (1905, 10. Aufl. 1924; enthalten in Bd. IV dieser Gesamtausgabe).
 
 <!-- id: freud-07-13-0009 -->
 
@@ -129,7 +145,7 @@ Er macht den Eindruck eines klaren, scharfsinnigen Kopfes. Von mir befragt, was:
 
 <!-- gw-pages: 385 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 11 -->
+<!-- gw-order: 12 -->
 <!-- gw-type: heading -->
 
 ## a) Die Einleitung der Behandlung
@@ -140,33 +156,10 @@ Er macht den Eindruck eines klaren, scharfsinnigen Kopfes. Von mir befragt, was:
 
 <!-- gw-pages: 385 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 12 -->
-<!-- gw-type: body -->
-
-Nachdem ich ihn am nächsten Tage auf die einzige Bedingung der Kur verpflichtet, alles zu sagen, was ihm durch den Kopf gehe, auch wenn es ihm unangenehm sei, auch wenn es ihm unwichtig, nicht dazu gehörig oder unsinnig erscheine, und ihm freigestellt, mit welchem Thema er seine Mitteilungen eröffnen wolle, beginnt er wie folgt:[²](#freud-07-13-0136)
-
-<!-- id: freud-07-13-0011 -->
-
-<a id="freud-07-13-0011"></a>
-
-<!-- gw-pages: 385 -->
-<!-- gw-status: collated -->
 <!-- gw-order: 13 -->
 <!-- gw-type: body -->
 
-Er habe einen Freund, den er außerordentlich hochstelle. Zu dem gehe er immer, wenn ihn ein verbrecherischer Impuls plage, und frage ihn, ob er ihn als Verbrecher verachte. Der Freund halte ihn aufrecht, indem er ihm versichere, daß er ein tadelloser Mensch sei, der sich wahrscheinlich von Jugend auf gewöhnt habe, sein Leben unter solchen Gesichtspunkten zu betrachten. Einen ähnlichen Einfluß habe früher einmal ein anderer auf ihn geübt, ein Student, der 19 Jahre alt war, während er 14 oder 15 Jahre war, der Gefallen an ihm fand und sein Selbstgefühl außerordentlich hob, so daß er sich als Genie vorkommen durfte. Dieser Student wurde später sein Hauslehrer und änderte dann plötzlich sein Benehmen, indem er ihn zum Trottel herabsetzte. Er merkte endlich, daß jener sich für eine seiner Schwestern interessierte und sich mit ihm nur eingelassen habe, um Zutritt ins Haus zu gewinnen. Es war dies die erste große Erschütterung seines Lebens.
-
-<!-- id: freud-07-13-0135 -->
-
-<a id="freud-07-13-0135"></a>
-
-<!-- gw-pages: 385 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 14 -->
-<!-- gw-note-anchor: freud-07-13-0008 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-13-0008) Zur Psychopathologie des Alltagslebens (1905, 10. Aufl. 1924; enthalten in Bd. IV dieser Gesamtausgabe).
+Nachdem ich ihn am nächsten Tage auf die einzige Bedingung der Kur verpflichtet, alles zu sagen, was ihm durch den Kopf gehe, auch wenn es ihm unangenehm sei, auch wenn es ihm unwichtig, nicht dazu gehörig oder unsinnig erscheine, und ihm freigestellt, mit welchem Thema er seine Mitteilungen eröffnen wolle, beginnt er wie folgt:[³](#freud-07-13-0136)
 
 <!-- id: freud-07-13-0136 -->
 
@@ -174,11 +167,24 @@ Er habe einen Freund, den er außerordentlich hochstelle. Zu dem gehe er immer, 
 
 <!-- gw-pages: 385 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 15 -->
+<!-- gw-order: 14 -->
 <!-- gw-note-anchor: freud-07-13-0010 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0010) Redigiert nach der Niederschrift am Abend des Behandlungstages in möglichster Anlehnung an die erinnerten Reden des Patienten. — Ich kann nur davor warnen, die Zeit der Behandlung selbst zur Fixierung des Gehörten zu verwenden. Die Ablenkung der Aufmerksamkeit des Arztes bringt dem Kranken mehr Schaden, als durch den Gewinn an Reproduktionstreue in der Krankengeschichte entschuldigt werden kann.
+> [3)](#freud-07-13-0010) Redigiert nach der Niederschrift am Abend des Behandlungstages in möglichster Anlehnung an die erinnerten Reden des Patienten. — Ich kann nur davor warnen, die Zeit der Behandlung selbst zur Fixierung des Gehörten zu verwenden. Die Ablenkung der Aufmerksamkeit des Arztes bringt dem Kranken mehr Schaden, als durch den Gewinn an Reproduktionstreue in der Krankengeschichte entschuldigt werden kann.
+
+<!-- id: freud-07-13-0011 -->
+
+<a id="freud-07-13-0011"></a>
+
+<!-- gw-pages: 385 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 15 -->
+<!-- gw-type: body -->
+
+Er habe einen Freund, den er außerordentlich hochstelle. Zu dem gehe er immer, wenn ihn ein verbrecherischer Impuls plage, und frage ihn, ob er ihn als Verbrecher verachte. Der Freund halte ihn aufrecht, indem er ihm versichere, daß er ein tadelloser Mensch sei, der sich wahrscheinlich von Jugend auf gewöhnt habe, sein Leben unter solchen Gesichtspunkten zu betrachten. Einen ähnlichen Einfluß habe früher einmal ein anderer auf ihn geübt, ein Student, der 19 Jahre alt war, während er 14 oder 15 Jahre war, der Gefallen an ihm fand und sein Selbstgefühl außerordentlich hob, so daß er sich als Genie vorkommen durfte. Dieser Student wurde später sein Hauslehrer und änderte dann plötzlich sein Benehmen, indem er ihn zum Trottel herabsetzte. Er merkte endlich, daß jener sich für eine seiner Schwestern interessierte und sich mit ihm nur eingelassen habe, um Zutritt ins Haus zu gewinnen. Es war dies die erste große Erschütterung seines Lebens.
 
 <!-- id: freud-07-13-0137 -->
 
@@ -211,7 +217,7 @@ Er fährt dann wie unvermittelt fort:
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
-„Mein Sexualleben hat sehr früh begonnen. Ich erinnere mich einer Szene aus meinem 4. bis 5. Jahre (vom 6. Jahre an ist meine Erinnerung überhaupt vollständig), die mir Jahre später klar aufgetaucht ist. Wir hatten eine sehr schöne, junge Gouvernante, Fräulein Peter.[¹](#freud-07-13-0138) Die lag eines Abends leicht bekleidet auf dem Sofa und las; ich lag neben ihr und bat sie um die Erlaubnis, unter ihre Röcke zu kriechen. Sie erlaubte es, wenn ich niemand etwas davon sagen würde. Sie hatte wenig an und ich betastete sie an den Genitalien und am Leibe, der mir kurios vorkam. Seitdem blieb mir eine brennende, peinigende Neugierde, den weiblichen Körper zu sehen. Ich weiß noch, mit welcher Spannung ich im Bade, wohin ich noch mit dem Fräulein und den Schwestern gehen durfte, darauf wartete, bis das Fräulein ausgekleidet ins Wasser stieg. An mehr erinnere ich mich vom 6. Jahre an. Wir hatten dann ein anderes Fräulein, auch jung und schön, die Abszesse am Gesäß hatte, welche sie abends auzudrücken pflegte. Ich lauerte auf diesen Moment, um meine Neugierde zu stillen. Ebenso im Bade, obwohl Fräulein Lina zurückhaltender war als die erste. (Auf eine Zwischenfrage: Ich schlief nicht regelmäßig in ihrem Zimmer, meist bei den Eltern.) Ich erinnere eine Szene, bei der ich 7 Jahre gewesen sein muß.[²](#freud-07-13-0139) Wir saßen am Abend, das Fräulein, die Köchin, ein anderes Mädchen, ich und mein um $1\frac{1}{2}$ Jahre jüngerer Bruder beisammen. Ich vernahm plötzlich aus dem Gespräch der Mädchen, wie Fräulein Lina sagte: Mit dem Kleinen könne man das schon machen, aber der Paul (ich) sei zu ungeschickt, er werde gewiß daneben fahren. Ich verstand nicht klar, was gemeint war, verstand aber die Zurücksetzung und begann zu weinen. Lina tröstete mich und erzählte mir, daß ein Mädchen, welches etwas derartiges mit einem ihr anvertrauten Buben gemacht hatte, für mehrere Monat eingesperrt worden sei. Ich glaube nicht, daß sie etwas Unrechtes mit mir angestellt hat, aber ich nahm mir viel Freiheiten gegen sie heraus. Wenn ich zu ihr ins Bett kam, deckte ich sie auf und rührte sie an, was sie sich ruhig gefallen ließ. Sie war nicht sehr intelligent und offenbar geschlechtlich sehr bedürftig. 23 Jahre alt, hatte sie schon ein Kind gehabt, dessen Vater sie später heiratete, so daß sie heute Frau Hofrat heißt. Ich sehe sie noch oft auf der Straße.“
+„Mein Sexualleben hat sehr früh begonnen. Ich erinnere mich einer Szene aus meinem 4. bis 5. Jahre (vom 6. Jahre an ist meine Erinnerung überhaupt vollständig), die mir Jahre später klar aufgetaucht ist. Wir hatten eine sehr schöne, junge Gouvernante, Fräulein Peter.[⁴](#freud-07-13-0138) Die lag eines Abends leicht bekleidet auf dem Sofa und las; ich lag neben ihr und bat sie um die Erlaubnis, unter ihre Röcke zu kriechen. Sie erlaubte es, wenn ich niemand etwas davon sagen würde. Sie hatte wenig an und ich betastete sie an den Genitalien und am Leibe, der mir kurios vorkam. Seitdem blieb mir eine brennende, peinigende Neugierde, den weiblichen Körper zu sehen. Ich weiß noch, mit welcher Spannung ich im Bade, wohin ich noch mit dem Fräulein und den Schwestern gehen durfte, darauf wartete, bis das Fräulein ausgekleidet ins Wasser stieg. An mehr erinnere ich mich vom 6. Jahre an. Wir hatten dann ein anderes Fräulein, auch jung und schön, die Abszesse am Gesäß hatte, welche sie abends auzudrücken pflegte. Ich lauerte auf diesen Moment, um meine Neugierde zu stillen. Ebenso im Bade, obwohl Fräulein Lina zurückhaltender war als die erste. (Auf eine Zwischenfrage: Ich schlief nicht regelmäßig in ihrem Zimmer, meist bei den Eltern.) Ich erinnere eine Szene, bei der ich 7 Jahre gewesen sein muß.[⁵](#freud-07-13-0139) Wir saßen am Abend, das Fräulein, die Köchin, ein anderes Mädchen, ich und mein um $1\frac{1}{2}$ Jahre jüngerer Bruder beisammen. Ich vernahm plötzlich aus dem Gespräch der Mädchen, wie Fräulein Lina sagte: Mit dem Kleinen könne man das schon machen, aber der Paul (ich) sei zu ungeschickt, er werde gewiß daneben fahren. Ich verstand nicht klar, was gemeint war, verstand aber die Zurücksetzung und begann zu weinen. Lina tröstete mich und erzählte mir, daß ein Mädchen, welches etwas derartiges mit einem ihr anvertrauten Buben gemacht hatte, für mehrere Monat eingesperrt worden sei. Ich glaube nicht, daß sie etwas Unrechtes mit mir angestellt hat, aber ich nahm mir viel Freiheiten gegen sie heraus. Wenn ich zu ihr ins Bett kam, deckte ich sie auf und rührte sie an, was sie sich ruhig gefallen ließ. Sie war nicht sehr intelligent und offenbar geschlechtlich sehr bedürftig. 23 Jahre alt, hatte sie schon ein Kind gehabt, dessen Vater sie später heiratete, so daß sie heute Frau Hofrat heißt. Ich sehe sie noch oft auf der Straße.“
 
 <!-- id: freud-07-13-0138 -->
 
@@ -221,9 +227,11 @@ Er fährt dann wie unvermittelt fort:
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
 <!-- gw-note-anchor: freud-07-13-0013 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0013) Der frühere Analytiker Dr. Alfred Adler gedachte einmal in einem privaten Vortrag der besonderen Bedeutung, welche den allerersten Mitteilungen der Patienten zukommt. Hier ein Beleg dafür. Die einleitenden Worte des Patienten betonen den Einfluß, den Männer auf ihn ausüben, die Rolle der homosexuellen Objektwahl in seinem Leben, und lassen gleich darauf ein zweites Motiv anklingen, welches später bedeutsam hervortreten wird, den Konflikt und Interessengegensatz zwischen Mann und Weib. Auch daß er die erste schöne Gouvernante mit ihrem Familiennamen erinnert, welcher zufällig einem männlichen Vornamen gleicht, ist in diesen Zusammenhang aufzunehmen. In Wiener Bürgerkreisen pflegt man eine Gouvernante häufiger bei ihrem Vornamen zu nennen und behält eher diesen im Gedächtnis.
+> [4)](#freud-07-13-0013) Der frühere Analytiker Dr. Alfred Adler gedachte einmal in einem privaten Vortrag der besonderen Bedeutung, welche den allerersten Mitteilungen der Patienten zukommt. Hier ein Beleg dafür. Die einleitenden Worte des Patienten betonen den Einfluß, den Männer auf ihn ausüben, die Rolle der homosexuellen Objektwahl in seinem Leben, und lassen gleich darauf ein zweites Motiv anklingen, welches später bedeutsam hervortreten wird, den Konflikt und Interessengegensatz zwischen Mann und Weib. Auch daß er die erste schöne Gouvernante mit ihrem Familiennamen erinnert, welcher zufällig einem männlichen Vornamen gleicht, ist in diesen Zusammenhang aufzunehmen. In Wiener Bürgerkreisen pflegt man eine Gouvernante häufiger bei ihrem Vornamen zu nennen und behält eher diesen im Gedächtnis.
 
 <!-- id: freud-07-13-0139 -->
 
@@ -233,9 +241,11 @@ Er fährt dann wie unvermittelt fort:
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
 <!-- gw-note-anchor: freud-07-13-0013 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0013) Er gibt später die Wahrscheinlichkeit zu, daß diese Szene 1 bis 2 Jahre später vorfiel.
+> [5)](#freud-07-13-0013) Er gibt später die Wahrscheinlichkeit zu, daß diese Szene 1 bis 2 Jahre später vorfiel.
 
 <!-- id: freud-07-13-0014 -->
 
@@ -279,7 +289,7 @@ Ich vernehme bei dieser Gelegenheit mit Erstaunen, daß sein Vater, um den sich 
 <!-- gw-order: 24 -->
 <!-- gw-type: body -->
 
-Was unser Patient in der ersten Stunde der Behandlung aus seinem 6. oder 7. Jahre schildert, ist nicht nur, wie er meint, der Beginn der Krankheit, sondern bereits die Krankheit selbst. Eine vollständige Zwangsneurose, der kein wesentliches Element mehr abgeht, zugleich der Kern und das Vorbild des späteren Leidens, der Elementarorganismus gleichsam, dessen Studium allein uns das Verhältnis der komplizierten Organisation der heutigen Erkrankung vermitteln kann. Wir sehen das Kind unter der Herrschaft einer sexuellen Triebkomponente, der Schaulust, deren Ergebnis der mit großer Intensität immer wieder von neuem auftretende Wunsch ist, weibliche Personen, die ihm gefallen, nackt zu sehen. Dieser Wunsch entspricht der späteren Zwangsidee; wenn er den Zwangscharakter noch nicht hat, so kommt dies daher, daß das Ich sich noch nicht in vollen Widerspruch zu ihm gesetzt hat, ihn nicht als fremd verspürt, doch regt sich bereits von irgendwoher ein Widerspruch gegen diesen Wunsch, denn ein peinlicher Affekt begleitet regelmäßig das Auftauchen desselben.[¹](#freud-07-13-0140) Ein Konflikt ist offenbar in dem Seelenleben des kleinen Lüsternen vorhanden; neben dem Zwangswunsch steht eine Zwangsbefürchtung innig an den Wunsch geknüpft: so oft er so etwas denkt, muß er fürchten, es werde etwas Schreckliches geschehen. Dies Schreckliche kleidet sich bereits in eine charakteristische Unbestimmtheit, die fortan in den Äußerungen der Neurose niemals fehlen wird. Doch ist es beim Kinde nicht schwer, das durch solche Unbestimmtheit Verhüllte aufzufinden. Kann man für irgend eine der verschwommenen Allgemeinheiten der Zwangsneurose ein Beispiel erfahren, so sei man sicher, dies Beispiel ist das Ursprüngliche und Eigentliche selbst, das durch die Verallgemeinerung versteckt werden sollte. Die Zwangsbefürchtung lautete also, ihrem Sinne nach wiederhergestellt: Wenn ich den Wunsch habe, eine Frau nackt zu sehen, muß mein Vater sterben. Der peinliche Affekt nimmt deutlich die Färbung des Unheimlichen, Abergläubischen an und gibt bereits Impulsen den Ursprung, etwas zur Abwendung des Unheiles zu tun, wie sie sich in den späteren Schutzmaßregeln durchsetzen werden.
+Was unser Patient in der ersten Stunde der Behandlung aus seinem 6. oder 7. Jahre schildert, ist nicht nur, wie er meint, der Beginn der Krankheit, sondern bereits die Krankheit selbst. Eine vollständige Zwangsneurose, der kein wesentliches Element mehr abgeht, zugleich der Kern und das Vorbild des späteren Leidens, der Elementarorganismus gleichsam, dessen Studium allein uns das Verhältnis der komplizierten Organisation der heutigen Erkrankung vermitteln kann. Wir sehen das Kind unter der Herrschaft einer sexuellen Triebkomponente, der Schaulust, deren Ergebnis der mit großer Intensität immer wieder von neuem auftretende Wunsch ist, weibliche Personen, die ihm gefallen, nackt zu sehen. Dieser Wunsch entspricht der späteren Zwangsidee; wenn er den Zwangscharakter noch nicht hat, so kommt dies daher, daß das Ich sich noch nicht in vollen Widerspruch zu ihm gesetzt hat, ihn nicht als fremd verspürt, doch regt sich bereits von irgendwoher ein Widerspruch gegen diesen Wunsch, denn ein peinlicher Affekt begleitet regelmäßig das Auftauchen desselben.[⁶](#freud-07-13-0140) Ein Konflikt ist offenbar in dem Seelenleben des kleinen Lüsternen vorhanden; neben dem Zwangswunsch steht eine Zwangsbefürchtung innig an den Wunsch geknüpft: so oft er so etwas denkt, muß er fürchten, es werde etwas Schreckliches geschehen. Dies Schreckliche kleidet sich bereits in eine charakteristische Unbestimmtheit, die fortan in den Äußerungen der Neurose niemals fehlen wird. Doch ist es beim Kinde nicht schwer, das durch solche Unbestimmtheit Verhüllte aufzufinden. Kann man für irgend eine der verschwommenen Allgemeinheiten der Zwangsneurose ein Beispiel erfahren, so sei man sicher, dies Beispiel ist das Ursprüngliche und Eigentliche selbst, das durch die Verallgemeinerung versteckt werden sollte. Die Zwangsbefürchtung lautete also, ihrem Sinne nach wiederhergestellt: Wenn ich den Wunsch habe, eine Frau nackt zu sehen, muß mein Vater sterben. Der peinliche Affekt nimmt deutlich die Färbung des Unheimlichen, Abergläubischen an und gibt bereits Impulsen den Ursprung, etwas zur Abwendung des Unheiles zu tun, wie sie sich in den späteren Schutzmaßregeln durchsetzen werden.
 
 <!-- id: freud-07-13-0140 -->
 
@@ -289,9 +299,11 @@ Was unser Patient in der ersten Stunde der Behandlung aus seinem 6. oder 7. Jahr
 <!-- gw-status: collated -->
 <!-- gw-order: 25 -->
 <!-- gw-note-anchor: freud-07-13-0017 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0017) Es sei daran erinnert, daß man den Versuch gemacht hat, Zwangsvorstellungen ohne Rücksicht auf die Affektivität zu erklären!
+> [6)](#freud-07-13-0017) Es sei daran erinnert, daß man den Versuch gemacht hat, Zwangsvorstellungen ohne Rücksicht auf die Affektivität zu erklären!
 
 <!-- id: freud-07-13-0018 -->
 
@@ -379,7 +391,21 @@ Hier unterbricht er sich, steht auf und bittet mich, ihm die Schilderung der Det
 <!-- gw-order: 33 -->
 <!-- gw-type: body -->
 
-Bei allen wichtigeren Momenten der Erzählung merkt man an ihm einen sehr sonderbar zusammengesetzten Gesichtsausdruck, den ich nur als Grausen vor seiner ihm selbst unbekannten Lust auflösen kann. Er fährt mit allen Schwierigkeiten fort: „In dem Momente durchzuckte mich die Vorstellung, daß dies mit einer mir teuren Person geschehe.“[¹](#freud-07-13-0141) Auf direktes Befragen gibt er an, daß nicht etwa er selbst diese Strafe vollziehe, sondern daß sie unpersönlich an ihr vollzogen werde. Nach kurzem Raten weiß ich, daß es die von ihm verehrte Dame war, auf die sich jene „Vorstellung“ bezog.
+Bei allen wichtigeren Momenten der Erzählung merkt man an ihm einen sehr sonderbar zusammengesetzten Gesichtsausdruck, den ich nur als Grausen vor seiner ihm selbst unbekannten Lust auflösen kann. Er fährt mit allen Schwierigkeiten fort: „In dem Momente durchzuckte mich die Vorstellung, daß dies mit einer mir teuren Person geschehe.“[⁷](#freud-07-13-0141) Auf direktes Befragen gibt er an, daß nicht etwa er selbst diese Strafe vollziehe, sondern daß sie unpersönlich an ihr vollzogen werde. Nach kurzem Raten weiß ich, daß es die von ihm verehrte Dame war, auf die sich jene „Vorstellung“ bezog.
+
+<!-- id: freud-07-13-0141 -->
+
+<a id="freud-07-13-0141"></a>
+
+<!-- gw-pages: 392 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 34 -->
+<!-- gw-note-anchor: freud-07-13-0025 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [7)](#freud-07-13-0025) Er sagt: Vorstellung; die stärkere und wichtigere Bezeichnung Wunsch respektive Befürchtung ist offenbar durch Zensur gedeckt. Die eigentümliche Unbestimmtheit aller seiner Reden kann ich leider nicht wiedergeben.
 
 <!-- id: freud-07-13-0026 -->
 
@@ -387,7 +413,7 @@ Bei allen wichtigeren Momenten der Erzählung merkt man an ihm einen sehr sonder
 
 <!-- gw-pages: 392 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 34 -->
+<!-- gw-order: 35 -->
 <!-- gw-type: body -->
 
 Er unterbricht die Erzählung, um mir zu versichern, wie fremd und feindselig sich diese Gedanken ihm gegenüberstellen, und mit welch außerordentlicher Raschheit alles in ihm abläuft, was sich weiter an sie knüpft. Mit der Idee gleichzeitig ist auch stets die „Sanktion“ da, d. h. die Abwehrmaßregel, der er folgen muß, damit sich eine solche Phantasie nicht erfülle. Als der Hauptmann von jener gräßlichen Strafe sprach und jene Ideen in ihm aufstiegen, gelang es ihm, sich beider noch mit seinen gewöhnlichen Formeln zu erwehren, mit einem „aber“, das von einer wegwerfenden Handbewegung begleitet ist, und mit der Rede „Was fällt dir denn ein“.
@@ -398,22 +424,10 @@ Er unterbricht die Erzählung, um mir zu versichern, wie fremd und feindselig si
 
 <!-- gw-pages: 392,393 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 35 -->
+<!-- gw-order: 36 -->
 <!-- gw-type: body -->
 
 Der Plural machte mich stutzig, sowie er auch dem Leser unverständlich geblieben sein wird. Wir haben ja bisher nur von der einen Idee gehört, daß an der Dame die Rattenstrafe vollzogen werde. Nun muß er zugestehen, daß gleichzeitig die andere Idee in ihm auftauchte, die Strafe treffe auch seinen Vater. Da sein Vater vor vielen Jahren gestorben ist, diese Zwangsbefürchtung also noch viel unsinniger ist als die erste, versuchte sie sich noch eine Weile vor dem Eingeständnis zu bergen.
-
-<!-- id: freud-07-13-0141 -->
-
-<a id="freud-07-13-0141"></a>
-
-<!-- gw-pages: 392 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 36 -->
-<!-- gw-note-anchor: freud-07-13-0025 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-13-0025) Er sagt: Vorstellung; die stärkere und wichtigere Bezeichnung Wunsch respektive Befürchtung ist offenbar durch Zensur gedeckt. Die eigentümliche Unbestimmtheit aller seiner Reden kann ich leider nicht wiedergeben.
 
 <!-- id: freud-07-13-0028 -->
 
@@ -424,18 +438,7 @@ Der Plural machte mich stutzig, sowie er auch dem Leser unverständlich gebliebe
 <!-- gw-order: 37 -->
 <!-- gw-type: body -->
 
-Am nächsten Abend überreichte ihm derselbe Hauptmann ein mit der Post angelangtes Paket und sagte: Der Oberleutnant A.[¹](#freud-07-13-0142) hat die Nachnahme für dich ausgelegt. Du mußt sie ihm zurückgeben. In dem Paket befand sich der telegraphisch bestellte Zwicker. In dem Moment aber gestaltete sich ihm eine „Sanktion“: Nicht das Geld zurückgeben, sonst geschieht das (d. h. die Phantasie von den Ratten verwirkliche sich an Vater und Dame). Und nach einem ihm bekannten Typus erhob sich sofort zur Bekämpfung dieser Sanktion ein Gebot wie ein Eidschwur: Du mußt dem Oberleutnant A. die Kronen 3'80 zurückgeben, was er beinahe halblaut vor sich hinsagte.
-
-<!-- id: freud-07-13-0029 -->
-
-<a id="freud-07-13-0029"></a>
-
-<!-- gw-pages: 393,394 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 38 -->
-<!-- gw-type: body -->
-
-Zwei Tage später hatte die Waffenübung ihr Ende gefunden. Die Zeit bis dahin füllte er mit Bemühungen aus, dem Oberleutnant A. die kleine Summe zurückzustellen, wogegen sich immer mehr Schwierigkeiten anscheinend objektiver Natur erhoben. Zunächst versuchte er die Zahlung durch einen andern Offizier zu leisten, der zur Post ging, war aber sehr froh, als dieser ihm das Geld mit der Erklärung zurückbrachte, er habe den Oberleutnant A. nicht auf der Post angetroffen, denn dieser Modus der Eiderfüllung befriedigte ihn nicht, weil er dem Wortlaute: Du mußt dem Oberleutnant A. das Geld zurückgeben, nicht entsprach. Endlich traf er die gesuchte Person A., die aber das Geld mit dem Bemerken zurückwies, sie habe nichts für ihn ausgelegt, sie habe überhaupt nicht die Post, sondern Oberleutnant B. Er war nun sehr betroffen, daß er seinen Eid nicht halten könne, weil dessen Voraussetzung falsch sei, und klügelte sich sehr sonderbare Auskünfte aus: Er werde mit beiden Herren A. und B. zur Post gehen, dort werde A. dem Postfräulein Kronen 3'80 geben, das Postfräulein diese dem B., und er werde nach dem Wortlaute des Eides dann dem A. die Kronen 3'80 zurückgeben.
+Am nächsten Abend überreichte ihm derselbe Hauptmann ein mit der Post angelangtes Paket und sagte: Der Oberleutnant A.[⁸](#freud-07-13-0142) hat die Nachnahme für dich ausgelegt. Du mußt sie ihm zurückgeben. In dem Paket befand sich der telegraphisch bestellte Zwicker. In dem Moment aber gestaltete sich ihm eine „Sanktion“: Nicht das Geld zurückgeben, sonst geschieht das (d. h. die Phantasie von den Ratten verwirkliche sich an Vater und Dame). Und nach einem ihm bekannten Typus erhob sich sofort zur Bekämpfung dieser Sanktion ein Gebot wie ein Eidschwur: Du mußt dem Oberleutnant A. die Kronen 3'80 zurückgeben, was er beinahe halblaut vor sich hinsagte.
 
 <!-- id: freud-07-13-0142 -->
 
@@ -443,11 +446,24 @@ Zwei Tage später hatte die Waffenübung ihr Ende gefunden. Die Zeit bis dahin f
 
 <!-- gw-pages: 393 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 39 -->
+<!-- gw-order: 38 -->
 <!-- gw-note-anchor: freud-07-13-0028 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0028) Die Namen sind hier fast indifferent.
+> [8)](#freud-07-13-0028) Die Namen sind hier fast indifferent.
+
+<!-- id: freud-07-13-0029 -->
+
+<a id="freud-07-13-0029"></a>
+
+<!-- gw-pages: 393,394 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 39 -->
+<!-- gw-type: body -->
+
+Zwei Tage später hatte die Waffenübung ihr Ende gefunden. Die Zeit bis dahin füllte er mit Bemühungen aus, dem Oberleutnant A. die kleine Summe zurückzustellen, wogegen sich immer mehr Schwierigkeiten anscheinend objektiver Natur erhoben. Zunächst versuchte er die Zahlung durch einen andern Offizier zu leisten, der zur Post ging, war aber sehr froh, als dieser ihm das Geld mit der Erklärung zurückbrachte, er habe den Oberleutnant A. nicht auf der Post angetroffen, denn dieser Modus der Eiderfüllung befriedigte ihn nicht, weil er dem Wortlaute: Du mußt dem Oberleutnant A. das Geld zurückgeben, nicht entsprach. Endlich traf er die gesuchte Person A., die aber das Geld mit dem Bemerken zurückwies, sie habe nichts für ihn ausgelegt, sie habe überhaupt nicht die Post, sondern Oberleutnant B. Er war nun sehr betroffen, daß er seinen Eid nicht halten könne, weil dessen Voraussetzung falsch sei, und klügelte sich sehr sonderbare Auskünfte aus: Er werde mit beiden Herren A. und B. zur Post gehen, dort werde A. dem Postfräulein Kronen 3'80 geben, das Postfräulein diese dem B., und er werde nach dem Wortlaute des Eides dann dem A. die Kronen 3'80 zurückgeben.
 
 <!-- id: freud-07-13-0030 -->
 
@@ -535,7 +551,7 @@ Man erwarte nicht, so bald zu hören, was ich zur Aufhellung dieser sonderbar un
 <!-- gw-order: 47 -->
 <!-- gw-type: body -->
 
-„Ich habe mich entschlossen, Ihnen mitzuteilen, was ich für sehr bedeutsam halte und was mich von Anbeginn an quält.“ Er erzählt nun sehr breit die Krankengeschichte seines Vaters, der vor 9 Jahren an Emphysem verstarb. Eines Abends fragte er in der Meinung, es sei ein krisenhafter Zustand, den Arzt, wann die Gefahr als beseitigt gelten könnte. Die Antwort lautete: Übermorgen abends. Es kam ihm nicht in den Sinn, daß der Vater diesen Termin nicht erleben könnte. Er legte sich um $\frac{1}{2}12$ Uhr nachts für eine Stunde zu Bette, und als er um 1 Uhr erwachte, hörte er von einem ärztlichen Freunde, der Vater sei gestorben. Er machte sich den Vorwurf, daß er beim Tode nicht zugegen gewesen sei, der sich verstärkte, als ihm die Pflegerin mitteilte, der Vater habe in den letzten Tagen einmal seinen Namen genannt und an sie, als sie zu ihm trat, die Frage gerichtet: Sind Sie der Paul? Er glaubte bemerkt zu haben, daß die Mutter und die Schwestern sich ähnliche Vorwürfe machen wollten; sie sprachen aber nicht darüber. Der Vorwurf war aber zunächst kein quälender; er realisierte lange Zeit die Tatsache seines Todes nicht; es passierte ihm immer wieder, daß er sich, wenn er einen guten Witz gehört hatte, sagte: Das muß ich dem Vater erzählen. Auch spielte seine Phantasie mit dem Vater, so daß er häufig, wenn es an die Türe klopfte, meinte: Jetzt kommt der Vater, wenn er ein Zimmer betrat, erwartete, den Vater darin zu finden, und wiewohl er die Tatsache seines Todes nie vergaß, hatte die Erwartung solcher Geistererscheinung nichts Schreckhaftes, sondern etwas höchst Erwünschtes für ihn. Erst $1\frac{1}{2}$ Jahre später erwachte die Erinnerung an sein Versäumnis und begann ihn entsetzlich zu quälen, so daß er sich als Verbrecher behandelte. Veranlassung war der Tod einer angeheirateten Tante und sein Besuch im Trauerhause. Von da an fügte er seinem Gedankengebäude die Fortsetzung ins Jenseits an. Schwere Arbeitsunfähigkeit war die nächste Folge dieses Anfalles.[¹](#freud-07-13-0143) Da er erzählt, nur die Tröstungen seines Freundes hätten ihn damals aufrecht gehalten, der diese Vorwürfe immer als arg übertrieben zurückgewiesen, bediene ich mich dieses Anlasses, um ihm den ersten Einblick in die Voraussetzungen der psychoanalytischen Therapie zu geben. Wenn eine Mesalliance zwischen Vorstellungsinhalt und Affekt, also zwischen Größe des Vorwurfs und Anlaß des Vorwurfs vorliegt, so würde der Laie sagen, der Affekt sei zu groß für den Anlaß, also übertrieben, die aus dem Vorwurfe gezogene Folgerung, ein Verbrecher zu sein, sei also falsch. Der Arzt sagt im Gegenteile: Nein, der Affekt ist berechtigt, das Schuldbewußtsein ist nicht weiter zu kritisieren, aber es gehört zu einem andern Inhalte, der nicht bekannt (unbewußt) ist und der erst gesucht werden muß. Der bekannte Vorstellungsinhalt ist nur durch falsche Verknüpfung an diese Stelle geraten. Wir sind aber nicht gewohnt, starke Affekte ohne Vorstellungsinhalt in uns zu verspüren, und nehmen daher bei fehlendem Inhalt einen irgendwie passenden anderen als Surrogat auf, etwa wie unsere Polizei, wenn sie den richtigen Mörder nicht erwischen kann, einen unrechten an seiner Stelle verhaftet. Die Tatsache der falschen Verknüpfung erklärt auch allein die Ohnmacht der logischen Arbeit gegen die peinigende Vorstellung. Ich schließe dann mit dem Zugeständnisse, daß sich aus dieser neuen Auffassung zunächst große Rätsel ableiten, denn wie solle er seinem Vorwurf, ein Verbrecher gegen den Vater zu sein, recht geben, wenn er doch wissen müsse, daß er eigentlich nie etwas Verbrecherisches gegen ihn begangen habe.
+„Ich habe mich entschlossen, Ihnen mitzuteilen, was ich für sehr bedeutsam halte und was mich von Anbeginn an quält.“ Er erzählt nun sehr breit die Krankengeschichte seines Vaters, der vor 9 Jahren an Emphysem verstarb. Eines Abends fragte er in der Meinung, es sei ein krisenhafter Zustand, den Arzt, wann die Gefahr als beseitigt gelten könnte. Die Antwort lautete: Übermorgen abends. Es kam ihm nicht in den Sinn, daß der Vater diesen Termin nicht erleben könnte. Er legte sich um $\frac{1}{2}12$ Uhr nachts für eine Stunde zu Bette, und als er um 1 Uhr erwachte, hörte er von einem ärztlichen Freunde, der Vater sei gestorben. Er machte sich den Vorwurf, daß er beim Tode nicht zugegen gewesen sei, der sich verstärkte, als ihm die Pflegerin mitteilte, der Vater habe in den letzten Tagen einmal seinen Namen genannt und an sie, als sie zu ihm trat, die Frage gerichtet: Sind Sie der Paul? Er glaubte bemerkt zu haben, daß die Mutter und die Schwestern sich ähnliche Vorwürfe machen wollten; sie sprachen aber nicht darüber. Der Vorwurf war aber zunächst kein quälender; er realisierte lange Zeit die Tatsache seines Todes nicht; es passierte ihm immer wieder, daß er sich, wenn er einen guten Witz gehört hatte, sagte: Das muß ich dem Vater erzählen. Auch spielte seine Phantasie mit dem Vater, so daß er häufig, wenn es an die Türe klopfte, meinte: Jetzt kommt der Vater, wenn er ein Zimmer betrat, erwartete, den Vater darin zu finden, und wiewohl er die Tatsache seines Todes nie vergaß, hatte die Erwartung solcher Geistererscheinung nichts Schreckhaftes, sondern etwas höchst Erwünschtes für ihn. Erst $1\frac{1}{2}$ Jahre später erwachte die Erinnerung an sein Versäumnis und begann ihn entsetzlich zu quälen, so daß er sich als Verbrecher behandelte. Veranlassung war der Tod einer angeheirateten Tante und sein Besuch im Trauerhause. Von da an fügte er seinem Gedankengebäude die Fortsetzung ins Jenseits an. Schwere Arbeitsunfähigkeit war die nächste Folge dieses Anfalles.[⁹](#freud-07-13-0143) Da er erzählt, nur die Tröstungen seines Freundes hätten ihn damals aufrecht gehalten, der diese Vorwürfe immer als arg übertrieben zurückgewiesen, bediene ich mich dieses Anlasses, um ihm den ersten Einblick in die Voraussetzungen der psychoanalytischen Therapie zu geben. Wenn eine Mesalliance zwischen Vorstellungsinhalt und Affekt, also zwischen Größe des Vorwurfs und Anlaß des Vorwurfs vorliegt, so würde der Laie sagen, der Affekt sei zu groß für den Anlaß, also übertrieben, die aus dem Vorwurfe gezogene Folgerung, ein Verbrecher zu sein, sei also falsch. Der Arzt sagt im Gegenteile: Nein, der Affekt ist berechtigt, das Schuldbewußtsein ist nicht weiter zu kritisieren, aber es gehört zu einem andern Inhalte, der nicht bekannt (unbewußt) ist und der erst gesucht werden muß. Der bekannte Vorstellungsinhalt ist nur durch falsche Verknüpfung an diese Stelle geraten. Wir sind aber nicht gewohnt, starke Affekte ohne Vorstellungsinhalt in uns zu verspüren, und nehmen daher bei fehlendem Inhalt einen irgendwie passenden anderen als Surrogat auf, etwa wie unsere Polizei, wenn sie den richtigen Mörder nicht erwischen kann, einen unrechten an seiner Stelle verhaftet. Die Tatsache der falschen Verknüpfung erklärt auch allein die Ohnmacht der logischen Arbeit gegen die peinigende Vorstellung. Ich schließe dann mit dem Zugeständnisse, daß sich aus dieser neuen Auffassung zunächst große Rätsel ableiten, denn wie solle er seinem Vorwurf, ein Verbrecher gegen den Vater zu sein, recht geben, wenn er doch wissen müsse, daß er eigentlich nie etwas Verbrecherisches gegen ihn begangen habe.
 
 <!-- id: freud-07-13-0143 -->
 
@@ -545,9 +561,11 @@ Man erwarte nicht, so bald zu hören, was ich zur Aufhellung dieser sonderbar un
 <!-- gw-status: collated -->
 <!-- gw-order: 48 -->
 <!-- gw-note-anchor: freud-07-13-0037 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0037) Ein Verständnis dieser Einwirkung ergibt sich später aus der genaueren Beschreibung des Anlasses. Der verwitwete Onkel hatte jammernd ausgerufen: „Andere Männer vergönnen sich alles mögliche, und ich habe nur für diese Frau gelebt!“ Unser Patient nahm an, der Onkel spiele auf den Vater an und verdächtige dessen eheliche Treue, und obwohl der Onkel diese Deutung seiner Worte aufs entschiedenste bestritt, war deren Wirkung nicht mehr aufzuheben.
+> [9)](#freud-07-13-0037) Ein Verständnis dieser Einwirkung ergibt sich später aus der genaueren Beschreibung des Anlasses. Der verwitwete Onkel hatte jammernd ausgerufen: „Andere Männer vergönnen sich alles mögliche, und ich habe nur für diese Frau gelebt!“ Unser Patient nahm an, der Onkel spiele auf den Vater an und verdächtige dessen eheliche Treue, und obwohl der Onkel diese Deutung seiner Worte aufs entschiedenste bestritt, war deren Wirkung nicht mehr aufzuheben.
 
 <!-- id: freud-07-13-0038 -->
 
@@ -558,7 +576,7 @@ Man erwarte nicht, so bald zu hören, was ich zur Aufhellung dieser sonderbar un
 <!-- gw-order: 49 -->
 <!-- gw-type: body -->
 
-Er zeigt dann in der nächsten Sitzung großes Interesse für meine Darlegungen, gestattet sich aber einige Zweifel vorzubringen: Wie eigentlich die Mitteilung, daß der Vorwurf, das Schuldbewußtsein, recht habe, heilend wirken könne? — Nicht diese Mitteilung hat die Wirkung, sondern die Auffindung des unbekannten Inhaltes, zu dem der Vorwurf gehört. — Ja, gerade darauf beziehe sich seine Frage. — Ich erläutere meine kurzen Angaben über die psychologischen Unterschiede des Bewußten vom Unbewußten, über die Usur, der alles Bewußte unterliegt, während das Unbewußte relativ unveränderlich ist, durch einen Hinweis auf die in meinem Zimmer aufgestellten Antiquitäten. Es seien eigentlich nur Grabfunde, die Verschüttung habe für sie die Erhaltung bedeutet. Pompeji gehe erst jetzt zugrunde, seitdem es aufgedeckt sei. — Ob es eine Garantie gebe, fragt er weiter, wie man sich gegen das Gefundene verhalten werde. Der eine, meint er, wohl so, daß er dann den Vorwurf überwinde, der andere aber nicht. — Nein, es liege in der Natur der Verhältnisse, daß der Affekt dann jedesmal meist schon während der Arbeit überwunden werde. Pompeji bestrebe man sich eben zu erhalten, solche peinigende Ideen wolle man durchaus los werden. — Er habe sich gesagt, ein Vorwurf kann ja nur durch Verletzung der eigensten persönlichen Sittengesetze, nicht der äußerlichen, entstehen. (Ich bestätige, wer bloß die verletzt, fühle sich ja oft als Held.) Ein solcher Vorgang sei also nur möglich bei einem Zerfalle der Persönlichkeit, der von Anfang an gegeben sei. Ob er die Einheit der Persönlichkeit wiedergewinnen werde? In diesem Falle getraue er sich vieles zu leisten, vielleicht mehr als andere. — Ich darauf: Ich sei mit dieser Spaltung der Persönlichkeit durchaus einverstanden, er möge diesen neuen Gegensatz zwischen der sittlichen Person und dem Bösen nur mit dem vorigen, dem Gegensatze zwischen Bewußtem und Unbewußtem, zusammenlöten. Die sittliche Person sei das Bewußte, das Böse unbewußt.[¹](#freud-07-13-0145) — Er könne sich erinnern, daß er, obwohl er sich für eine sittliche Person halte, doch ganz bestimmt in seiner Kindheit Dinge getan habe, die von der andern Person ausgegangen seien. — Ich meine, er habe da so nebenbei einen Hauptcharakter des Unbewußten entdeckt, die Beziehung zum Infantilen. Das Unbewußte sei das Infantile, und zwar jenes Stück der Person, das sich damals von ihr abgesondert, die weitere Entwicklung nicht mitgemacht habe und darum verdrängt worden sei. Die Abkömmlinge dieses verdrängten Unbewußten seien die Elemente, welche das unwillkürliche Denken unterhalten, in dem sein Leiden bestehe. Er könne jetzt noch einen Charakter des Unbewußten entdecken; das wolle ich ihm gerne überlassen. — Er findet direkt nichts Weiteres, dafür äußert er den Zweifel, ob so lange bestehende Veränderungen rückgängig zu machen seien. Was wolle man speziell gegen die Idee vom Jenseits tun, die doch logisch nicht widerlegt werden könne? — Ich bestreite die Schwere seines Falles und die Bedeutung seiner Konstruktionen nicht, aber sein Alter sei ein sehr günstiges, und günstig sei auch die Intaktheit seiner Persönlichkeit, wobei ich ein anerkennendes Urteil über ihn ausspreche, das ihn sichtlich erfreut.
+Er zeigt dann in der nächsten Sitzung großes Interesse für meine Darlegungen, gestattet sich aber einige Zweifel vorzubringen: Wie eigentlich die Mitteilung, daß der Vorwurf, das Schuldbewußtsein, recht habe, heilend wirken könne? — Nicht diese Mitteilung hat die Wirkung, sondern die Auffindung des unbekannten Inhaltes, zu dem der Vorwurf gehört. — Ja, gerade darauf beziehe sich seine Frage. — Ich erläutere meine kurzen Angaben über die psychologischen Unterschiede des Bewußten vom Unbewußten, über die Usur, der alles Bewußte unterliegt, während das Unbewußte relativ unveränderlich ist, durch einen Hinweis auf die in meinem Zimmer aufgestellten Antiquitäten. Es seien eigentlich nur Grabfunde, die Verschüttung habe für sie die Erhaltung bedeutet. Pompeji gehe erst jetzt zugrunde, seitdem es aufgedeckt sei. — Ob es eine Garantie gebe, fragt er weiter, wie man sich gegen das Gefundene verhalten werde. Der eine, meint er, wohl so, daß er dann den Vorwurf überwinde, der andere aber nicht. — Nein, es liege in der Natur der Verhältnisse, daß der Affekt dann jedesmal meist schon während der Arbeit überwunden werde. Pompeji bestrebe man sich eben zu erhalten, solche peinigende Ideen wolle man durchaus los werden. — Er habe sich gesagt, ein Vorwurf kann ja nur durch Verletzung der eigensten persönlichen Sittengesetze, nicht der äußerlichen, entstehen. (Ich bestätige, wer bloß die verletzt, fühle sich ja oft als Held.) Ein solcher Vorgang sei also nur möglich bei einem Zerfalle der Persönlichkeit, der von Anfang an gegeben sei. Ob er die Einheit der Persönlichkeit wiedergewinnen werde? In diesem Falle getraue er sich vieles zu leisten, vielleicht mehr als andere. — Ich darauf: Ich sei mit dieser Spaltung der Persönlichkeit durchaus einverstanden, er möge diesen neuen Gegensatz zwischen der sittlichen Person und dem Bösen nur mit dem vorigen, dem Gegensatze zwischen Bewußtem und Unbewußtem, zusammenlöten. Die sittliche Person sei das Bewußte, das Böse unbewußt.[¹⁰](#freud-07-13-0145) — Er könne sich erinnern, daß er, obwohl er sich für eine sittliche Person halte, doch ganz bestimmt in seiner Kindheit Dinge getan habe, die von der andern Person ausgegangen seien. — Ich meine, er habe da so nebenbei einen Hauptcharakter des Unbewußten entdeckt, die Beziehung zum Infantilen. Das Unbewußte sei das Infantile, und zwar jenes Stück der Person, das sich damals von ihr abgesondert, die weitere Entwicklung nicht mitgemacht habe und darum verdrängt worden sei. Die Abkömmlinge dieses verdrängten Unbewußten seien die Elemente, welche das unwillkürliche Denken unterhalten, in dem sein Leiden bestehe. Er könne jetzt noch einen Charakter des Unbewußten entdecken; das wolle ich ihm gerne überlassen. — Er findet direkt nichts Weiteres, dafür äußert er den Zweifel, ob so lange bestehende Veränderungen rückgängig zu machen seien. Was wolle man speziell gegen die Idee vom Jenseits tun, die doch logisch nicht widerlegt werden könne? — Ich bestreite die Schwere seines Falles und die Bedeutung seiner Konstruktionen nicht, aber sein Alter sei ein sehr günstiges, und günstig sei auch die Intaktheit seiner Persönlichkeit, wobei ich ein anerkennendes Urteil über ihn ausspreche, das ihn sichtlich erfreut.
 
 <!-- id: freud-07-13-0145 -->
 
@@ -568,9 +586,11 @@ Er zeigt dann in der nächsten Sitzung großes Interesse für meine Darlegungen,
 <!-- gw-status: collated -->
 <!-- gw-order: 50 -->
 <!-- gw-note-anchor: freud-07-13-0038 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0038) Das ist alles zwar nur im gröbsten richtig, reicht aber zur Einführung zunächst hin.
+> [10)](#freud-07-13-0038) Das ist alles zwar nur im gröbsten richtig, reicht aber zur Einführung zunächst hin.
 
 <!-- id: freud-07-13-0039 -->
 
@@ -581,7 +601,7 @@ Er zeigt dann in der nächsten Sitzung großes Interesse für meine Darlegungen,
 <!-- gw-order: 51 -->
 <!-- gw-type: body -->
 
-In der nächsten Sitzung beginnt er, er müsse etwas Tatsächliches aus seiner Kindheit erzählen. Nach 7 Jahren hatte er, wie schon erzählt, die Angst, daß die Eltern seine Gedanken erraten, die ihm eigentlich durch das weitere Leben verblieben sei. Mit 12 Jahren liebte er ein kleines Mädchen, Schwester eines Freundes (auf Befragen: nicht sinnlich, er wollte sie nicht nackt sehen, sie war zu klein), die aber mit ihm nicht so zärtlich war, wie er es wünschte. Und da kam ihm die Idee, daß sie liebevoll mit ihm sein würde, wenn ihn ein Unglück träfe; als solches drängte sich ihm der Tod des Vaters auf. Er wies diese Idee sofort energisch zurück, wehrt sich auch jetzt gegen die Möglichkeit, es könne sich ein „Wunsch“ so geäußert haben. Es war eben nur eine „Denkverbindung“.[¹](#freud-07-13-0146) — Ich wende ein: wenn es kein Wunsch war, wozu das Sträuben? — Ja, nur wegen des Inhaltes der Vorstellung, daß der Vater sterben könne. — Ich: Er behandle diesen Wortlaut wie den einer Majestätsbeleidigung, wobei es bekanntlich ebenso bestraft wird, wenn jemand sagt: Der Kaiser ist ein Esel, wie wenn er diese verpönten Worte einkleidet: Wenn jemand sagt ...... „ so hat er es mit mir zu tun. Ich könnte ihm ohne weiteres den Vorstellungsinhalt, gegen den er sich so sträubte, in einen Zusammenhang bringen, der dies Sträuben ausschließen würde; z. B.: Wenn mein Vater stirbt, töte ich mich auf seinem Grabe. — Er ist erschüttert, ohne seinen Widerspruch aufzugeben, so daß ich den Streit mit der Bemerkung abbreche, die Idee vom Tode des Vaters sei ja in diesem Falle nicht zum ersten Male aufgetreten, sie stamme offenbar von früher her, und wir würden ihrer Herkunft einmal nachspüren müssen. — Er erzählt weiter, ein zweites Mal sei ihm ein ganz ähnlicher Gedanke blitzähnlich ein halbes Jahr vor dem Tode des Vaters gekommen. Er war bereits in jene Dame verliebt,[¹](#freud-07-13-0147) konnte aber wegen materieller Hindernisse nicht an eine Verbindung denken. Da habe die Idee gelautet: Durch den Tod des Vaters werde er vielleicht so reich werden, daß er sie heiraten könne. In seiner Abwehr ging er dann so weit, daß er wünschte, der Vater solle gar nichts hinterlassen, damit kein Gewinn diesen für ihn entsetzlichen Verlust kompensiere. Ein drittes Mal kam dieselbe Idee, aber sehr gemildert, am Tage vor dem Tode des Vaters. Er dachte: Ich kann jetzt mein Liebstes verlieren und dagegen kam der Widerspruch: Nein, es gibt noch eine andere- Person, deren Verlust dir noch schmerzlicher wäre.[²](#freud-07-13-0148) Er verwundere sich sehr über diese Gedanken, da er ja ganz sicher sei, der Tod des Vaters könne nie Gegenstand seines Wunsches gewesen sein, immer nur einer Befürchtung. — Nach dieser mit voller Stärke ausgesprochenen Rede halte ich es für zweckmäßig, ihm ein neues Stückchen der Theorie vorzuführen. Die Theorie behaupte, daß solche Angst einem ehemaligen, nun verdrängten Wunsch entspreche, so daß man das gerade Gegenteil von seiner Beteuerung annehmen müsse. Es stimmt dies auch zur Forderung, daß das unbewußte der kontradiktorische Gegensatz des Bewußten sein solle. Er ist sehr bewegt, sehr ungläubig und wundert sich, wie dieser Wunsch bei ihm möglich gewesen sein solle, wenn ihm der Vater doch der liebste aller Menschen war. Es leide keinen Zweifel, daß er auf jedes persönliche Glück verzichtet hätte, wenn er dadurch des Vaters Leben hätte retten können. Ich antworte, gerade diese intensive Liebe sei die Bedingung des verdrängten Hasses. Bei indifferenten Personen werde es ihm gewiß leicht gelingen, die Motive zu einer mäßigen Neigung und ebensolchen Abneigung nebeneinander zu halten, etwa wenn er Beamter sei und von seinem Bureauchef denke, er sei ein angenehmer Vorgesetzter, aber ein kleinlicher Jurist und inhumaner Richter. Ähnlich sage doch Brutus über Cäsar bei Shakespeare (III, 2): „Weil Cäsar mich liebte, wein’ ich um ihn; weil er glücklich war, freue ich mich; weil er tapfer war, ehr’ ich ihn; aber weil er herrschsüchtig war, erschlug ich ihn.“ Und diese Rede wirke bereits befremdend, weil wir uns des Brutus Affektion für Cäsar intensiver vorgestellt haben. Bei einer Person, die ihm näher stehe, seiner Frau etwa, werde er das Bestreben nach einer einheitlichen Empfindung haben und darum, wie allgemein menschlich, ihre Fehler, die seine Abneigung hervorrufen könnten, vernachlässigen, wie verblendet übersehen. Also gerade die große Liebe lasse es nicht zu, daß der Haß (karikiert so bezeichnet), der wohl irgend eine Quelle haben müsse, bewußt bleibe. Ein Problem sei es allerdings, woher dieser Haß stamme; seine Aussagen deuteten selbst auf die Zeit hin, in welcher er gefürchtet, daß die Eltern seine Gedanken erraten. Anderseits könne man auch fragen, warum die große Liebe nicht den Haß habe auslöschen können, wie man es so von gegensätzlichen Regungen gewohnt sei. Man könne nur annehmen, daß der Haß doch mit einer Quelle, einem Anlaß in einer Verbindung stehe, die ihn unzerstörbar mache. Also einerseits schütze ein solcher Zusammenhang den Haß gegen den Vater vor dem Untergange, anderseits hindere die große Liebe ihn am Bewußtwerden, so daß ihm eben nur die Existenz im Unbewußten übrig bleibe, aus der er sich doch in einzelnen Momenten blitzähnlich vordrängen könne.
+In der nächsten Sitzung beginnt er, er müsse etwas Tatsächliches aus seiner Kindheit erzählen. Nach 7 Jahren hatte er, wie schon erzählt, die Angst, daß die Eltern seine Gedanken erraten, die ihm eigentlich durch das weitere Leben verblieben sei. Mit 12 Jahren liebte er ein kleines Mädchen, Schwester eines Freundes (auf Befragen: nicht sinnlich, er wollte sie nicht nackt sehen, sie war zu klein), die aber mit ihm nicht so zärtlich war, wie er es wünschte. Und da kam ihm die Idee, daß sie liebevoll mit ihm sein würde, wenn ihn ein Unglück träfe; als solches drängte sich ihm der Tod des Vaters auf. Er wies diese Idee sofort energisch zurück, wehrt sich auch jetzt gegen die Möglichkeit, es könne sich ein „Wunsch“ so geäußert haben. Es war eben nur eine „Denkverbindung“.[¹¹](#freud-07-13-0146) — Ich wende ein: wenn es kein Wunsch war, wozu das Sträuben? — Ja, nur wegen des Inhaltes der Vorstellung, daß der Vater sterben könne. — Ich: Er behandle diesen Wortlaut wie den einer Majestätsbeleidigung, wobei es bekanntlich ebenso bestraft wird, wenn jemand sagt: Der Kaiser ist ein Esel, wie wenn er diese verpönten Worte einkleidet: Wenn jemand sagt ...... „ so hat er es mit mir zu tun. Ich könnte ihm ohne weiteres den Vorstellungsinhalt, gegen den er sich so sträubte, in einen Zusammenhang bringen, der dies Sträuben ausschließen würde; z. B.: Wenn mein Vater stirbt, töte ich mich auf seinem Grabe. — Er ist erschüttert, ohne seinen Widerspruch aufzugeben, so daß ich den Streit mit der Bemerkung abbreche, die Idee vom Tode des Vaters sei ja in diesem Falle nicht zum ersten Male aufgetreten, sie stamme offenbar von früher her, und wir würden ihrer Herkunft einmal nachspüren müssen. — Er erzählt weiter, ein zweites Mal sei ihm ein ganz ähnlicher Gedanke blitzähnlich ein halbes Jahr vor dem Tode des Vaters gekommen. Er war bereits in jene Dame verliebt,[¹²](#freud-07-13-0147) konnte aber wegen materieller Hindernisse nicht an eine Verbindung denken. Da habe die Idee gelautet: Durch den Tod des Vaters werde er vielleicht so reich werden, daß er sie heiraten könne. In seiner Abwehr ging er dann so weit, daß er wünschte, der Vater solle gar nichts hinterlassen, damit kein Gewinn diesen für ihn entsetzlichen Verlust kompensiere. Ein drittes Mal kam dieselbe Idee, aber sehr gemildert, am Tage vor dem Tode des Vaters. Er dachte: Ich kann jetzt mein Liebstes verlieren und dagegen kam der Widerspruch: Nein, es gibt noch eine andere- Person, deren Verlust dir noch schmerzlicher wäre.[¹³](#freud-07-13-0148) Er verwundere sich sehr über diese Gedanken, da er ja ganz sicher sei, der Tod des Vaters könne nie Gegenstand seines Wunsches gewesen sein, immer nur einer Befürchtung. — Nach dieser mit voller Stärke ausgesprochenen Rede halte ich es für zweckmäßig, ihm ein neues Stückchen der Theorie vorzuführen. Die Theorie behaupte, daß solche Angst einem ehemaligen, nun verdrängten Wunsch entspreche, so daß man das gerade Gegenteil von seiner Beteuerung annehmen müsse. Es stimmt dies auch zur Forderung, daß das unbewußte der kontradiktorische Gegensatz des Bewußten sein solle. Er ist sehr bewegt, sehr ungläubig und wundert sich, wie dieser Wunsch bei ihm möglich gewesen sein solle, wenn ihm der Vater doch der liebste aller Menschen war. Es leide keinen Zweifel, daß er auf jedes persönliche Glück verzichtet hätte, wenn er dadurch des Vaters Leben hätte retten können. Ich antworte, gerade diese intensive Liebe sei die Bedingung des verdrängten Hasses. Bei indifferenten Personen werde es ihm gewiß leicht gelingen, die Motive zu einer mäßigen Neigung und ebensolchen Abneigung nebeneinander zu halten, etwa wenn er Beamter sei und von seinem Bureauchef denke, er sei ein angenehmer Vorgesetzter, aber ein kleinlicher Jurist und inhumaner Richter. Ähnlich sage doch Brutus über Cäsar bei Shakespeare (III, 2): „Weil Cäsar mich liebte, wein’ ich um ihn; weil er glücklich war, freue ich mich; weil er tapfer war, ehr’ ich ihn; aber weil er herrschsüchtig war, erschlug ich ihn.“ Und diese Rede wirke bereits befremdend, weil wir uns des Brutus Affektion für Cäsar intensiver vorgestellt haben. Bei einer Person, die ihm näher stehe, seiner Frau etwa, werde er das Bestreben nach einer einheitlichen Empfindung haben und darum, wie allgemein menschlich, ihre Fehler, die seine Abneigung hervorrufen könnten, vernachlässigen, wie verblendet übersehen. Also gerade die große Liebe lasse es nicht zu, daß der Haß (karikiert so bezeichnet), der wohl irgend eine Quelle haben müsse, bewußt bleibe. Ein Problem sei es allerdings, woher dieser Haß stamme; seine Aussagen deuteten selbst auf die Zeit hin, in welcher er gefürchtet, daß die Eltern seine Gedanken erraten. Anderseits könne man auch fragen, warum die große Liebe nicht den Haß habe auslöschen können, wie man es so von gegensätzlichen Regungen gewohnt sei. Man könne nur annehmen, daß der Haß doch mit einer Quelle, einem Anlaß in einer Verbindung stehe, die ihn unzerstörbar mache. Also einerseits schütze ein solcher Zusammenhang den Haß gegen den Vater vor dem Untergange, anderseits hindere die große Liebe ihn am Bewußtwerden, so daß ihm eben nur die Existenz im Unbewußten übrig bleibe, aus der er sich doch in einzelnen Momenten blitzähnlich vordrängen könne.
 
 <!-- id: freud-07-13-0146 -->
 
@@ -591,9 +611,11 @@ In der nächsten Sitzung beginnt er, er müsse etwas Tatsächliches aus seiner K
 <!-- gw-status: collated -->
 <!-- gw-order: 52 -->
 <!-- gw-note-anchor: freud-07-13-0039 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0039) Mit solchen Wortabschwächungen gibt sich nicht allein der Zwangsneurotiker zufrieden.
+> [11)](#freud-07-13-0039) Mit solchen Wortabschwächungen gibt sich nicht allein der Zwangsneurotiker zufrieden.
 
 <!-- id: freud-07-13-0147 -->
 
@@ -603,9 +625,11 @@ In der nächsten Sitzung beginnt er, er müsse etwas Tatsächliches aus seiner K
 <!-- gw-status: collated -->
 <!-- gw-order: 53 -->
 <!-- gw-note-anchor: freud-07-13-0039 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0039) Vor zehn Jahren.
+> [12)](#freud-07-13-0039) Vor zehn Jahren.
 
 <!-- id: freud-07-13-0148 -->
 
@@ -615,9 +639,11 @@ In der nächsten Sitzung beginnt er, er müsse etwas Tatsächliches aus seiner K
 <!-- gw-status: collated -->
 <!-- gw-order: 54 -->
 <!-- gw-note-anchor: freud-07-13-0039 -->
+<!-- gw-note-number: 13 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0039) Ein Gegensatz zwischen den beiden geliebten Personen, Vater und „Dame“, ist hier unverkennbar angezeigt.
+> [13)](#freud-07-13-0039) Ein Gegensatz zwischen den beiden geliebten Personen, Vater und „Dame“, ist hier unverkennbar angezeigt.
 
 <!-- id: freud-07-13-0040 -->
 
@@ -628,7 +654,7 @@ In der nächsten Sitzung beginnt er, er müsse etwas Tatsächliches aus seiner K
 <!-- gw-order: 55 -->
 <!-- gw-type: body -->
 
-Er gibt zu, daß dies alles ganz plausibel anzuhören ist, hat aber natürlich keine Spur von Überzeugung.[¹](#freud-07-13-0149) Er möchte sich die Frage erlauben, wie es zugehe, daß eine solche Idee Pausen machen könne, niit 12 Jahren für einen Moment komme, dann mit 20 Jahren wieder und zwei Jahre später von neuem, um von da an anzuhalten. Er könne doch nicht glauben, daß inzwischen die Feindseligkeit erloschen gewesen sei, und doch habe sich in den Pausen nichts von Vorwürfen gezeigt. Ich darauf: Wenn jemand so eine Frage stellt, so hat er auch schon die Antwort bereit. Man braucht ihn nur weitersprechen zu lassen. Er setzt nun in anscheinend lockerem Zusammenhange fort: Er sei der beste Freund des Vaters gewesen, wie dieser seiner; bis auf wenige Gebiete, auf denen Vater und Sohn einander auszuweichen pflegen (was meint er wohl?), sei die Intimität zwischen ihnen größer gewesen als jetzt mit seinem besten Freunde. Jene Dame, um deren wegen er den Vater in der Idee zurückgesetzt, habe er zwar sehr geliebt, aber eigentlich sinnliche Wünsche, wie sie seine Kindheit erfüllten, hätten sich in Bezug auf sie nie geregt; seine sinnlichen Regungen seien in der Kindheit überhaupt viel stärker gewesen als zur Zeit der Pubertät. — Ich meine nun, er habe jetzt die Antwort gegeben, auf die wir warteten, und gleichzeitig den dritten großen Charakter des Unbewußten aufgefunden. Die Quelle, aus welcher die Feindseligkeit gegen den Vater ihre Unzerstörbarkeit beziehe, sei offenbar von der Natur sinnlicher Begierden, dabei habe er den Vater irgendwie als störend empfunden. Ein solcher Konflikt zwischen Sinnlicheit und Kindesliebe sei ein durchaus typischer. Die Pausen habe es bei ihm gegeben, weil infolge der vorzeitigen Explosion seiner Sinnlichkeit zunächst eine so erhebliche Dämpfung derselben eingetreten sei. Erst als sich wieder intensive verliebte Wünsche bei ihm eingestellt hätten, sei diese Feindseligkeit aus der analogen Situation heraus wieder aufgetreten. Ich lasse mir übrigens von ihm bestätigen, daß ich ihn weder auf das infantile noch auf das sexuelle Thema gelenkt habe, sondern daß er selbständig auf beide gekommen sei. — Er fragt nun weiter, warum er nicht zur Zeit der Verliebtheit in die Dame einfach bei sich die Entscheidung gefällt, die Störung dieser Liebe durch den Vater könne gegen seine Liebe zum Vater nicht in Betracht kommen. — Ich antwortete: Es ist schwer möglich, jemand in absentia zu erschlagen. Um jene Entscheidung zu ermöglichen, hätte ihm der beanständete Wunsch damals zum ersten Male kommen müssen; es war aber ein altverdrängter, gegen den er sich nicht anders benehmen konnte als vorher, und der darum der Vernichtung entzogen blieb. Der Wunsch (den Vater als Störer zu beseitigen) müßte in Zeiten entstanden sein, in denen die Verhältnisse ganz anders lagen, etwa daß er den Vater damals nicht stärker liebte als die sinnlich begehrte Person, oder daß er einer klaren Entscheidung nicht fähig war, also in sehr früher Kindheit, vor 6 Jahren, ehe seine kontinuierliche Erinnerung einsetzte, und das sei eben für alle Zeiten so geblieben. — Mit dieser Konstruktion schließt die Erörterung vorläufig ab.
+Er gibt zu, daß dies alles ganz plausibel anzuhören ist, hat aber natürlich keine Spur von Überzeugung.[¹⁴](#freud-07-13-0149) Er möchte sich die Frage erlauben, wie es zugehe, daß eine solche Idee Pausen machen könne, niit 12 Jahren für einen Moment komme, dann mit 20 Jahren wieder und zwei Jahre später von neuem, um von da an anzuhalten. Er könne doch nicht glauben, daß inzwischen die Feindseligkeit erloschen gewesen sei, und doch habe sich in den Pausen nichts von Vorwürfen gezeigt. Ich darauf: Wenn jemand so eine Frage stellt, so hat er auch schon die Antwort bereit. Man braucht ihn nur weitersprechen zu lassen. Er setzt nun in anscheinend lockerem Zusammenhange fort: Er sei der beste Freund des Vaters gewesen, wie dieser seiner; bis auf wenige Gebiete, auf denen Vater und Sohn einander auszuweichen pflegen (was meint er wohl?), sei die Intimität zwischen ihnen größer gewesen als jetzt mit seinem besten Freunde. Jene Dame, um deren wegen er den Vater in der Idee zurückgesetzt, habe er zwar sehr geliebt, aber eigentlich sinnliche Wünsche, wie sie seine Kindheit erfüllten, hätten sich in Bezug auf sie nie geregt; seine sinnlichen Regungen seien in der Kindheit überhaupt viel stärker gewesen als zur Zeit der Pubertät. — Ich meine nun, er habe jetzt die Antwort gegeben, auf die wir warteten, und gleichzeitig den dritten großen Charakter des Unbewußten aufgefunden. Die Quelle, aus welcher die Feindseligkeit gegen den Vater ihre Unzerstörbarkeit beziehe, sei offenbar von der Natur sinnlicher Begierden, dabei habe er den Vater irgendwie als störend empfunden. Ein solcher Konflikt zwischen Sinnlicheit und Kindesliebe sei ein durchaus typischer. Die Pausen habe es bei ihm gegeben, weil infolge der vorzeitigen Explosion seiner Sinnlichkeit zunächst eine so erhebliche Dämpfung derselben eingetreten sei. Erst als sich wieder intensive verliebte Wünsche bei ihm eingestellt hätten, sei diese Feindseligkeit aus der analogen Situation heraus wieder aufgetreten. Ich lasse mir übrigens von ihm bestätigen, daß ich ihn weder auf das infantile noch auf das sexuelle Thema gelenkt habe, sondern daß er selbständig auf beide gekommen sei. — Er fragt nun weiter, warum er nicht zur Zeit der Verliebtheit in die Dame einfach bei sich die Entscheidung gefällt, die Störung dieser Liebe durch den Vater könne gegen seine Liebe zum Vater nicht in Betracht kommen. — Ich antwortete: Es ist schwer möglich, jemand in absentia zu erschlagen. Um jene Entscheidung zu ermöglichen, hätte ihm der beanständete Wunsch damals zum ersten Male kommen müssen; es war aber ein altverdrängter, gegen den er sich nicht anders benehmen konnte als vorher, und der darum der Vernichtung entzogen blieb. Der Wunsch (den Vater als Störer zu beseitigen) müßte in Zeiten entstanden sein, in denen die Verhältnisse ganz anders lagen, etwa daß er den Vater damals nicht stärker liebte als die sinnlich begehrte Person, oder daß er einer klaren Entscheidung nicht fähig war, also in sehr früher Kindheit, vor 6 Jahren, ehe seine kontinuierliche Erinnerung einsetzte, und das sei eben für alle Zeiten so geblieben. — Mit dieser Konstruktion schließt die Erörterung vorläufig ab.
 
 <!-- id: freud-07-13-0149 -->
 
@@ -638,9 +664,11 @@ Er gibt zu, daß dies alles ganz plausibel anzuhören ist, hat aber natürlich k
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
 <!-- gw-note-anchor: freud-07-13-0040 -->
+<!-- gw-note-number: 14 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0040) Es ist niemals die Absicht solcher Diskussionen, Überzeugung hervorzurufen. Sie sollen nur die verdrängten Komplexe ins Bewußtsein einführen, den Streit um, sie auf dem Boden bewußter Seelentätigkeit anfachen und das Auftauchen neuen Materials aus dem Unbewußten erleichtern. Die Überzeugung stellt sich erst nach der Bearbeitung des wiedergewonnenen Materials durch den Kranken her, und solange sie schwankend ist, darf man das Material als nicht erschöpft beurteilen.
+> [14)](#freud-07-13-0040) Es ist niemals die Absicht solcher Diskussionen, Überzeugung hervorzurufen. Sie sollen nur die verdrängten Komplexe ins Bewußtsein einführen, den Streit um, sie auf dem Boden bewußter Seelentätigkeit anfachen und das Auftauchen neuen Materials aus dem Unbewußten erleichtern. Die Überzeugung stellt sich erst nach der Bearbeitung des wiedergewonnenen Materials durch den Kranken her, und solange sie schwankend ist, darf man das Material als nicht erschöpft beurteilen.
 
 <!-- id: freud-07-13-0041 -->
 
@@ -651,7 +679,7 @@ Er gibt zu, daß dies alles ganz plausibel anzuhören ist, hat aber natürlich k
 <!-- gw-order: 57 -->
 <!-- gw-type: body -->
 
-In der nächsten, der siebenten Sitzung, greift er dasselbe Thema wieder auf. Er könne nicht glauben, daß er je den Wunsch gegen den Vater gehabt habe. Er erinnere sich einer Novelle von Sudermann, die ihm einen tiefen Eindruck gemacht, in welcher eine Schwester am Krankenbette der andern diesen Todeswunsch gegen sie verspüre, um deren Mann heiraten zu können. Sie töte sich dann, weil sie nach solcher Gemeinheit nicht verdiene zu leben. Er verstehe das, und es sei ihm ganz recht, wenn er an seinen Gedanken zugrunde gehe, denn er verdiene es nicht anders.[¹](#freud-07-13-0150) Ich bemerke, es sei uns wohl bekannt, daß den Kranken ihr Leiden eine gewisse Befriedigung gewähre, so daß sie sich eigentlich alle partiell sträuben, gesund zu werden. Er möge nicht aus den Augen verlieren, daß eine Behandlung wie die unserige unter beständigem Widerstande vor sich gehe; ich werde ihn immer wieder daran erinnern.
+In der nächsten, der siebenten Sitzung, greift er dasselbe Thema wieder auf. Er könne nicht glauben, daß er je den Wunsch gegen den Vater gehabt habe. Er erinnere sich einer Novelle von Sudermann, die ihm einen tiefen Eindruck gemacht, in welcher eine Schwester am Krankenbette der andern diesen Todeswunsch gegen sie verspüre, um deren Mann heiraten zu können. Sie töte sich dann, weil sie nach solcher Gemeinheit nicht verdiene zu leben. Er verstehe das, und es sei ihm ganz recht, wenn er an seinen Gedanken zugrunde gehe, denn er verdiene es nicht anders.[¹⁵](#freud-07-13-0150) Ich bemerke, es sei uns wohl bekannt, daß den Kranken ihr Leiden eine gewisse Befriedigung gewähre, so daß sie sich eigentlich alle partiell sträuben, gesund zu werden. Er möge nicht aus den Augen verlieren, daß eine Behandlung wie die unserige unter beständigem Widerstande vor sich gehe; ich werde ihn immer wieder daran erinnern.
 
 <!-- id: freud-07-13-0150 -->
 
@@ -661,9 +689,11 @@ In der nächsten, der siebenten Sitzung, greift er dasselbe Thema wieder auf. Er
 <!-- gw-status: collated -->
 <!-- gw-order: 58 -->
 <!-- gw-note-anchor: freud-07-13-0041 -->
+<!-- gw-note-number: 15 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0041) Dies Schuldbewußtsein enthält den offenbarsten Widerspruch gegen sein anfängliches Nein, er habe den bösen Wunsch gegen den Vater nie gehabt. Es ist ein häufiger Typus in der Reaktion gegen das bekannt gewordene Verdrängte, daß sich an das erste Nein der Ablehnung alsbald die zunächst indirekte Bestätigung anschließt.
+> [15)](#freud-07-13-0041) Dies Schuldbewußtsein enthält den offenbarsten Widerspruch gegen sein anfängliches Nein, er habe den bösen Wunsch gegen den Vater nie gehabt. Es ist ein häufiger Typus in der Reaktion gegen das bekannt gewordene Verdrängte, daß sich an das erste Nein der Ablehnung alsbald die zunächst indirekte Bestätigung anschließt.
 
 <!-- id: freud-07-13-0151 -->
 
@@ -674,7 +704,7 @@ In der nächsten, der siebenten Sitzung, greift er dasselbe Thema wieder auf. Er
 <!-- gw-order: 59 -->
 <!-- gw-type: body -->
 
-Er will jetzt von einer verbrecherischen Handlung sprechen, in der er sich nicht erkenne, an die er sich aber ganz bestimmt erinnere. Er zitiert ein Wort von Nietzsche: „Das habe ich getan,“ sagt mein Gedächtnis, „das kann ich nicht getan haben“ — sagt mein Stolz und bleibt unerbittlich. Endlich — gibt das Gedächtnis nach.[²](#freud-07-13-0152) „Darin hat also mein Gedächtnis nicht nachgegeben.“ — Eben weil Sie zur Selbstbestrafung aus Ihren Vorwürfen Lust ziehen. — „Mit meinem jüngeren Bruder — ich bin ihm jetzt wirklich. gut, er bereitet mir gerade große Sorge, indem er eine Heirat machen will, die ich für einen Unsinn halte; ich hab’ schon die Idee gehabt, hinzureisen und die Person umzubringen, damit er sie nicht heiraten kann — habe ich als Kind viel gerauft. Daneben hatten wir einander sehr lieb und waren unzertrennlich, aber mich beherrschte offenbar Eifersucht, denn er war der stärkere, schönere und darum beliebtere.“ — Sie haben ja schon eine solche Eifersuchtsszene mit Fräulein Lina mitgeteilt. — „Also nach einer solchen Gelegenheit, gewiß vor 8 Jahren, denn ich ging noch nicht in die Schule, in die ich mit 8 Jahren gekommen bin, tat ich folgendes: Wir hatten Kindergewehre von der bekannten Konstruktion; ich lud meines mit dem Ladstock, sagte ihm, er solle in den Lauf hineinschauen, er werde etwas sehen, und als er hineinschaute, drückte ich los. Es traf ihn auf die Stirne und machte ihm nichts, aber es war meine Absicht gewesen, ihm sehr wehe zu tun. Ich war dann ganz außer mir, warf mich auf den Boden und fragte mich: Wie habe ich das nur tun können? — Aber ich habe es getan.“ — Ich benutze die Gelegenheit, um für meine Sache zu plaidieren. Wenn er eine solche, ihm so fremde Tat im Gedächtnis bewahrt habe, so könne er doch nicht die Möglichkeit in Abrede stellen, daß in noch früheren Jahren etwas Ähnliches, was er heute nicht mehr erinnere, gegen den Vater vorgekommen sei. — Er wisse noch von anderen Regungen der Rachsucht gegen jene Dame, die er so sehr verehre, und von deren Charakter er eine begeisterte Schilderung gibt. Sie könne vielleicht nicht leicht lieben, sie spare sich ganz für den einen auf, dem sie einmal angehören werde; ihn liebe sie nicht. Als er dessen sicher wurde, gestaltete sich ihm eine bewußte Phantasie, er werde sehr reich werden, eine andere heiraten und dann mit ihr einen Besuch bei der Dame machen, um sie zu kränken. Aber da versagte ihm die Phantasie, denn er mußte sich eingestehen, daß ihm die andere, die Frau, ganz gleichgültig sei, seine Gedanken verwirrten sich und am Ende wurde ihm klar, daß diese andere sterben solle. Auch in dieser Phantasie findet er, wie in dem Anschlag gegen den Bruder, den Charakter der Feigheit, der ihm so entsetzlich ist.[¹](#freud-07-13-0153) — Im weiteren Gespräche mit ihm mache ich geltend, daß er sich ja logischerweise für ganz unverantwortlich für alle diese Charakterzüge erklären müsse, denn all diese verwerflichen Regungen stammten aus dem Kinderleben, entsprächen den im Unbewußten fortlebenden Abkömmlingen des Kindercharakters, und er wisse doch, daß für das Kind die ethische Verantwortlichkeit nicht gelten könne. Aus der Summe der Anlagen des Kindes entstehe der ethisch verantwortliche Mensch erst im Laufe der Entwicklung.[²](#freud-07-13-0154) Er bezweifelt aber, daß alle seine bösen Regungen von dieser Herkunft sind. Ich verspreche, es ihm im Laufe der Kur zu beweisen.
+Er will jetzt von einer verbrecherischen Handlung sprechen, in der er sich nicht erkenne, an die er sich aber ganz bestimmt erinnere. Er zitiert ein Wort von Nietzsche: „Das habe ich getan,“ sagt mein Gedächtnis, „das kann ich nicht getan haben“ — sagt mein Stolz und bleibt unerbittlich. Endlich — gibt das Gedächtnis nach.[¹⁶](#freud-07-13-0152) „Darin hat also mein Gedächtnis nicht nachgegeben.“ — Eben weil Sie zur Selbstbestrafung aus Ihren Vorwürfen Lust ziehen. — „Mit meinem jüngeren Bruder — ich bin ihm jetzt wirklich. gut, er bereitet mir gerade große Sorge, indem er eine Heirat machen will, die ich für einen Unsinn halte; ich hab’ schon die Idee gehabt, hinzureisen und die Person umzubringen, damit er sie nicht heiraten kann — habe ich als Kind viel gerauft. Daneben hatten wir einander sehr lieb und waren unzertrennlich, aber mich beherrschte offenbar Eifersucht, denn er war der stärkere, schönere und darum beliebtere.“ — Sie haben ja schon eine solche Eifersuchtsszene mit Fräulein Lina mitgeteilt. — „Also nach einer solchen Gelegenheit, gewiß vor 8 Jahren, denn ich ging noch nicht in die Schule, in die ich mit 8 Jahren gekommen bin, tat ich folgendes: Wir hatten Kindergewehre von der bekannten Konstruktion; ich lud meines mit dem Ladstock, sagte ihm, er solle in den Lauf hineinschauen, er werde etwas sehen, und als er hineinschaute, drückte ich los. Es traf ihn auf die Stirne und machte ihm nichts, aber es war meine Absicht gewesen, ihm sehr wehe zu tun. Ich war dann ganz außer mir, warf mich auf den Boden und fragte mich: Wie habe ich das nur tun können? — Aber ich habe es getan.“ — Ich benutze die Gelegenheit, um für meine Sache zu plaidieren. Wenn er eine solche, ihm so fremde Tat im Gedächtnis bewahrt habe, so könne er doch nicht die Möglichkeit in Abrede stellen, daß in noch früheren Jahren etwas Ähnliches, was er heute nicht mehr erinnere, gegen den Vater vorgekommen sei. — Er wisse noch von anderen Regungen der Rachsucht gegen jene Dame, die er so sehr verehre, und von deren Charakter er eine begeisterte Schilderung gibt. Sie könne vielleicht nicht leicht lieben, sie spare sich ganz für den einen auf, dem sie einmal angehören werde; ihn liebe sie nicht. Als er dessen sicher wurde, gestaltete sich ihm eine bewußte Phantasie, er werde sehr reich werden, eine andere heiraten und dann mit ihr einen Besuch bei der Dame machen, um sie zu kränken. Aber da versagte ihm die Phantasie, denn er mußte sich eingestehen, daß ihm die andere, die Frau, ganz gleichgültig sei, seine Gedanken verwirrten sich und am Ende wurde ihm klar, daß diese andere sterben solle. Auch in dieser Phantasie findet er, wie in dem Anschlag gegen den Bruder, den Charakter der Feigheit, der ihm so entsetzlich ist.[¹⁷](#freud-07-13-0153) — Im weiteren Gespräche mit ihm mache ich geltend, daß er sich ja logischerweise für ganz unverantwortlich für alle diese Charakterzüge erklären müsse, denn all diese verwerflichen Regungen stammten aus dem Kinderleben, entsprächen den im Unbewußten fortlebenden Abkömmlingen des Kindercharakters, und er wisse doch, daß für das Kind die ethische Verantwortlichkeit nicht gelten könne. Aus der Summe der Anlagen des Kindes entstehe der ethisch verantwortliche Mensch erst im Laufe der Entwicklung.[¹⁸](#freud-07-13-0154) Er bezweifelt aber, daß alle seine bösen Regungen von dieser Herkunft sind. Ich verspreche, es ihm im Laufe der Kur zu beweisen.
 
 <!-- id: freud-07-13-0152 -->
 
@@ -684,20 +714,11 @@ Er will jetzt von einer verbrecherischen Handlung sprechen, in der er sich nicht
 <!-- gw-status: collated -->
 <!-- gw-order: 60 -->
 <!-- gw-note-anchor: freud-07-13-0151 -->
+<!-- gw-note-number: 16 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0151) Jenseits von Gut und Böse, IV, 68.
-
-<!-- id: freud-07-13-0043 -->
-
-<a id="freud-07-13-0043"></a>
-
-<!-- gw-pages: 408,409 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 61 -->
-<!-- gw-type: body -->
-
-Er führt noch an, daß sich die Krankheit seit dem Tode des Vaters so enorm gesteigert hat, und ich gebe ihm insofern recht, als ich die Trauer um den Vater als Hauptquelle der Krankheitsintensität anerkenne. Die Trauer hat in der Krankheit gleichsam einen pathologischen Ausdruck gefunden. Während eine normale Trauer in 1 bis 2 Jahren ihren Ablauf erreicht, ist eine pathologische wie seine in ihrer Dauer unbegrenzt.
+> [16)](#freud-07-13-0151) Jenseits von Gut und Böse, IV, 68.
 
 <!-- id: freud-07-13-0153 -->
 
@@ -705,11 +726,13 @@ Er führt noch an, daß sich die Krankheit seit dem Tode des Vaters so enorm ges
 
 <!-- gw-pages: 408 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 62 -->
+<!-- gw-order: 61 -->
 <!-- gw-note-anchor: freud-07-13-0151 -->
+<!-- gw-note-number: 17 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0151) Was späterhin seine Erklärung finden soll.
+> [17)](#freud-07-13-0151) Was späterhin seine Erklärung finden soll.
 
 <!-- id: freud-07-13-0154 -->
 
@@ -717,11 +740,24 @@ Er führt noch an, daß sich die Krankheit seit dem Tode des Vaters so enorm ges
 
 <!-- gw-pages: 408 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 63 -->
+<!-- gw-order: 62 -->
 <!-- gw-note-anchor: freud-07-13-0151 -->
+<!-- gw-note-number: 18 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0151) Ich bringe diese Argumente nur vor, um mir wieder von neuem bestätigen zu lassen, wie ohnmächtig sie sind. Ich kann es nicht begreifen, wenn andere Psychotherapeuten berichten, daß sie mit solchen Waffen die Neurosen erfolgreich bekämpfen.
+> [18)](#freud-07-13-0151) Ich bringe diese Argumente nur vor, um mir wieder von neuem bestätigen zu lassen, wie ohnmächtig sie sind. Ich kann es nicht begreifen, wenn andere Psychotherapeuten berichten, daß sie mit solchen Waffen die Neurosen erfolgreich bekämpfen.
+
+<!-- id: freud-07-13-0043 -->
+
+<a id="freud-07-13-0043"></a>
+
+<!-- gw-pages: 408,409 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 63 -->
+<!-- gw-type: body -->
+
+Er führt noch an, daß sich die Krankheit seit dem Tode des Vaters so enorm gesteigert hat, und ich gebe ihm insofern recht, als ich die Trauer um den Vater als Hauptquelle der Krankheitsintensität anerkenne. Die Trauer hat in der Krankheit gleichsam einen pathologischen Ausdruck gefunden. Während eine normale Trauer in 1 bis 2 Jahren ihren Ablauf erreicht, ist eine pathologische wie seine in ihrer Dauer unbegrenzt.
 
 <!-- id: freud-07-13-0044 -->
 
@@ -765,18 +801,7 @@ Zwangsvorstellungen erscheinen bekanntlich entweder unmotiviert oder unsinnig, g
 <!-- gw-order: 67 -->
 <!-- gw-type: body -->
 
-Ich beginne mit einem besonders durchsichtigen Beispiel des bei unserem Patienten so häufigen Selbstmordimpulses, welches sich in der Darstellung beinahe von selbst analysiert: Er verlor einige Wochen im Studium infolge der Abwesenheit seiner Dame, welche abgereist war, um ihre schwer erkrankte Großmutter zu pflegen. „Mitten im eifrigsten Studium fiel ihm da ein: Das Gebot, sich den ersten möglichen Prüfungstermin im Semester zu nehmen, könne man sich ja gefallen lassen. Wie aber, wenn dir das Gebot käme, dir den Hals mit dem Rasiermesser abzuschneiden? Er merkte sofort, daß dieses Gebot bereits erflossen war, eilte zum Schrank, um das Rasiermesser zu holen, da fiel ihm ein: Nein, so einfach ist das nicht. Du mußt[¹](#freud-07-13-0155) hinreisen und die alte Frau umbringen. Da fiel er vor Entsetzen auf den Boden.“
-
-<!-- id: freud-07-13-0048 -->
-
-<a id="freud-07-13-0048"></a>
-
-<!-- gw-pages: 410 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 68 -->
-<!-- gw-type: body -->
-
-Der Zusammenhang dieser Zwangsidee mit dem Leben ist hier im Eingange des Berichtes enthalten. Seine Dame war abwesend, während er angestrengt für eine Prüfung studierte, um die Verbindung mit ihr eher zu ermöglichen. Da überfiel ihn während des Studiums die Sehnsucht nach der Abwesenden und der Gedanke an den Grund ihrer Abwesenheit. Und nun kam etwas, was bei einem normalen Menschen etwa eine unmutige Regung gegen die Großmutter gewesen wäre: Muß die alte Frau gerade jetzt krank werden, wo ich mich nach ihr so schrecklich sehne! Etwas Ähnliches, aber weit Intensiveres muß man nun bei unserem Patienten supponieren, einen unbewußten Wutanfall, der sich gleichzeitig mit der Sehnsucht in den Ausruf kleiden könnte: Oh, ich möchte hinreisen und die alte Frau umbringen, die mich meiner Geliebten beraubt! Darauf folgt das Gebot: Bring dich selbst um, als Selbstbestrafung für solche Wut- und Mordgelüste, und ‘der ganze Vorgang tritt unter heftigstem Affekt in umgekehrter Reihenfolge — das Strafgebot voran, am Ende die Erwähnung des strafbaren Gelüstes — in das Bewußtsein des Zwangskranken. Ich glaube nicht, daß dieser Erklärungsversuch gezwungen erscheinen kann oder viel hypothetische Elemente aufgenommen hat.
+Ich beginne mit einem besonders durchsichtigen Beispiel des bei unserem Patienten so häufigen Selbstmordimpulses, welches sich in der Darstellung beinahe von selbst analysiert: Er verlor einige Wochen im Studium infolge der Abwesenheit seiner Dame, welche abgereist war, um ihre schwer erkrankte Großmutter zu pflegen. „Mitten im eifrigsten Studium fiel ihm da ein: Das Gebot, sich den ersten möglichen Prüfungstermin im Semester zu nehmen, könne man sich ja gefallen lassen. Wie aber, wenn dir das Gebot käme, dir den Hals mit dem Rasiermesser abzuschneiden? Er merkte sofort, daß dieses Gebot bereits erflossen war, eilte zum Schrank, um das Rasiermesser zu holen, da fiel ihm ein: Nein, so einfach ist das nicht. Du mußt[¹⁹](#freud-07-13-0155) hinreisen und die alte Frau umbringen. Da fiel er vor Entsetzen auf den Boden.“
 
 <!-- id: freud-07-13-0155 -->
 
@@ -784,11 +809,24 @@ Der Zusammenhang dieser Zwangsidee mit dem Leben ist hier im Eingange des Berich
 
 <!-- gw-pages: 410 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 69 -->
+<!-- gw-order: 68 -->
 <!-- gw-note-anchor: freud-07-13-0047 -->
+<!-- gw-note-number: 19 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0047) Ich ergänze hier: „vorher“
+> [19)](#freud-07-13-0047) Ich ergänze hier: „vorher“
+
+<!-- id: freud-07-13-0048 -->
+
+<a id="freud-07-13-0048"></a>
+
+<!-- gw-pages: 410 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 69 -->
+<!-- gw-type: body -->
+
+Der Zusammenhang dieser Zwangsidee mit dem Leben ist hier im Eingange des Berichtes enthalten. Seine Dame war abwesend, während er angestrengt für eine Prüfung studierte, um die Verbindung mit ihr eher zu ermöglichen. Da überfiel ihn während des Studiums die Sehnsucht nach der Abwesenden und der Gedanke an den Grund ihrer Abwesenheit. Und nun kam etwas, was bei einem normalen Menschen etwa eine unmutige Regung gegen die Großmutter gewesen wäre: Muß die alte Frau gerade jetzt krank werden, wo ich mich nach ihr so schrecklich sehne! Etwas Ähnliches, aber weit Intensiveres muß man nun bei unserem Patienten supponieren, einen unbewußten Wutanfall, der sich gleichzeitig mit der Sehnsucht in den Ausruf kleiden könnte: Oh, ich möchte hinreisen und die alte Frau umbringen, die mich meiner Geliebten beraubt! Darauf folgt das Gebot: Bring dich selbst um, als Selbstbestrafung für solche Wut- und Mordgelüste, und ‘der ganze Vorgang tritt unter heftigstem Affekt in umgekehrter Reihenfolge — das Strafgebot voran, am Ende die Erwähnung des strafbaren Gelüstes — in das Bewußtsein des Zwangskranken. Ich glaube nicht, daß dieser Erklärungsversuch gezwungen erscheinen kann oder viel hypothetische Elemente aufgenommen hat.
 
 <!-- id: freud-07-13-0049 -->
 
@@ -799,7 +837,7 @@ Der Zusammenhang dieser Zwangsidee mit dem Leben ist hier im Eingange des Berich
 <!-- gw-order: 70 -->
 <!-- gw-type: body -->
 
-Ein anderer, länger anhaltender Impuls zum gleichsam indirekten Selbstmord war nicht so leicht aufzuklären, weil er seine Beziehung zum Erleben hinter einer der äußerlichen Assoziationen, wie sie unserem Bewußtsein so sehr anstößig erscheinen, verbergen konnte. Eines Tages kam ihm im Sommeraufenthalte plötzlich die Idee, er sei zu dick, er müsse abmagern. Er begann nun, noch vor der Mehlspeise vom Tische aufzustehen, ohne Hut in der Sonnenglut des Augusts auf die Straße zu rennen und dann im Laufschritt auf die Berge zu steigen, bis er schweißüberströmt Halt machen mußte. Hinter dieser Abmagerungssucht kam auch die Selbstmordabsicht einmal unverhüllt zum Vorschein, als ihm auf einem scharfen Abhang plötzlich das Gebot laut wurde, da herunterzuspringen, was sicherer Tod gewesen wäre. Die Lösung dieses unsinnigen Zwangshandelns ergab sich unserem Patienten erst, als ihm plötzlich einfiel, zu jener Zeit sei auch die geliebte Dame in dem Sommeraufenthalte gewesen, aber in Begleitung eines englischen Vetters, der sich sehr um sie bemühte, und auf den er sehr eifersüchtig war. Der Vetter hieß Richard und wurde, wie in England allgemein üblich, Dick genannt. Diesen Dick wollte er nun umbringen, er war auf ihn viel eifersüchtiger und wütender, als er sich eingestehen konnte, und darum legte er sich zur Selbstbestrafung die Pein jener Abmagerungskur auf. So verschieden dieser Zwangsimpuls auch vom vorigen direkten Selbstmordgebot zu sein scheint, ein bedeutsamer Zug ist den beiden gemeinsam, die Entstehung als Reaktion auf eine ungeheure, vom Bewußtsein nicht zu erfassende Wut gegen eine Person, die als Störerin der Liebe auftritt.[¹](#freud-07-13-0156)
+Ein anderer, länger anhaltender Impuls zum gleichsam indirekten Selbstmord war nicht so leicht aufzuklären, weil er seine Beziehung zum Erleben hinter einer der äußerlichen Assoziationen, wie sie unserem Bewußtsein so sehr anstößig erscheinen, verbergen konnte. Eines Tages kam ihm im Sommeraufenthalte plötzlich die Idee, er sei zu dick, er müsse abmagern. Er begann nun, noch vor der Mehlspeise vom Tische aufzustehen, ohne Hut in der Sonnenglut des Augusts auf die Straße zu rennen und dann im Laufschritt auf die Berge zu steigen, bis er schweißüberströmt Halt machen mußte. Hinter dieser Abmagerungssucht kam auch die Selbstmordabsicht einmal unverhüllt zum Vorschein, als ihm auf einem scharfen Abhang plötzlich das Gebot laut wurde, da herunterzuspringen, was sicherer Tod gewesen wäre. Die Lösung dieses unsinnigen Zwangshandelns ergab sich unserem Patienten erst, als ihm plötzlich einfiel, zu jener Zeit sei auch die geliebte Dame in dem Sommeraufenthalte gewesen, aber in Begleitung eines englischen Vetters, der sich sehr um sie bemühte, und auf den er sehr eifersüchtig war. Der Vetter hieß Richard und wurde, wie in England allgemein üblich, Dick genannt. Diesen Dick wollte er nun umbringen, er war auf ihn viel eifersüchtiger und wütender, als er sich eingestehen konnte, und darum legte er sich zur Selbstbestrafung die Pein jener Abmagerungskur auf. So verschieden dieser Zwangsimpuls auch vom vorigen direkten Selbstmordgebot zu sein scheint, ein bedeutsamer Zug ist den beiden gemeinsam, die Entstehung als Reaktion auf eine ungeheure, vom Bewußtsein nicht zu erfassende Wut gegen eine Person, die als Störerin der Liebe auftritt.[²⁰](#freud-07-13-0156)
 
 <!-- id: freud-07-13-0156 -->
 
@@ -809,9 +847,11 @@ Ein anderer, länger anhaltender Impuls zum gleichsam indirekten Selbstmord war 
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
 <!-- gw-note-anchor: freud-07-13-0049 -->
+<!-- gw-note-number: 20 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0049) Die Verwendung von Namen und Worten zur Herstellung der Verknüpfung zwischen den unbewußten Gedanken (Regungen, Phantasien) und den Symptomen geschieht bei der Zwangsneurose lange nicht so häufig und so rücksichtslos wie bei Hysterie. Doch habe ich gerade für den Namen Richard ein anderes Beispiel bei einem vor langer Zeit analysierten Kranken in Erinnerung. Nach einem Zwiste mit seinem Bruder begann er zu grübeln, wie er sich seines Reichtums entledigen könne, er wolle nichts mehr mit Geld zu tun haben usf. Sein Bruder hieß Richard (richard im französischen: ein Reicher).
+> [20)](#freud-07-13-0049) Die Verwendung von Namen und Worten zur Herstellung der Verknüpfung zwischen den unbewußten Gedanken (Regungen, Phantasien) und den Symptomen geschieht bei der Zwangsneurose lange nicht so häufig und so rücksichtslos wie bei Hysterie. Doch habe ich gerade für den Namen Richard ein anderes Beispiel bei einem vor langer Zeit analysierten Kranken in Erinnerung. Nach einem Zwiste mit seinem Bruder begann er zu grübeln, wie er sich seines Reichtums entledigen könne, er wolle nichts mehr mit Geld zu tun haben usf. Sein Bruder hieß Richard (richard im französischen: ein Reicher).
 
 <!-- id: freud-07-13-0050 -->
 
@@ -822,18 +862,7 @@ Ein anderer, länger anhaltender Impuls zum gleichsam indirekten Selbstmord war 
 <!-- gw-order: 72 -->
 <!-- gw-type: body -->
 
-Andere Zwangsvorstellungen, wiederum nach der Geliebten orientiert, lassen doch anderen Mechanismus und andere Triebabkunft erkennen. Zur Zeit der Anwesenheit seiner Dame in seinem Sommeraufenthalte produzierte er außer jener Abmagerungssucht eine ganze Reihe von Zwangstätigkeiten, die sich wenigstens teilweise direkt auf ihre Person bezogen. Als er einmal mit ihr auf einem Schiffe fuhr, während ein scharfer Wind ging, mußte er sie nötigen, seine Kappe aufzusetzen, weil sich bei ihm das Gebot gebildet hatte, es dürfe ihr nichts geschehen.[¹](#freud-07-13-0157) Es war eine Art von Schutzzwang, der auch andere Blüten trieb. Ein andermal stellte sich bei ihm während eines Zusammenseins im Gewitter der Zwang ein, zwischen Blitz und Donner bis 40 oder 50 gezählt zu haben, wofür ihm jedes Verständnis abging. Am Tage, als sie abreiste, stieß er mit dem Fuße gegen einen auf der Straße liegenden Stein und mußte ihn nun auf die Seite räumen, weil ihm die Idee kam, in einigen Stunden werde ihr Wagen auf derselben Straße fahren und vielleicht an diesem Stein zu Schaden kommen, aber einige Minuten später fiel ihm ein, das sei doch ein Unsinn, und er mußte nun zurückgehen und den Stein wieder an seine frühere Stelle mitten auf der Straße legen. Nach ihrer Abreise bemächtigte sich seiner ein Verstehzwang, der ihn allen den Seinigen unausstehlich machte. Er nötigte sich, jede Silbe, die irgend jemand zu ihm sprach, genau zu verstehen, als ob ihm sonst ein großer Schatz entginge. So fragte er immer: Was hast du jetzt gesagt? Und wenn man es ihm wiederholte, meinte er, es habe doch das erste Mal anders gelautet, und blieb unbefriedigt.
-
-<!-- id: freud-07-13-0051 -->
-
-<a id="freud-07-13-0051"></a>
-
-<!-- gw-pages: 412,413 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 73 -->
-<!-- gw-type: body -->
-
-Alle diese Erzeugnisse der Krankheit hängen von einer Begebenheit ab, welche damals sein Verhältnis zur Geliebten dominierte. Als er sich vor dem Sommer von ihr in Wien verabschiedete, legte er eine ihrer Reden so aus, als ob sie ihn vor der anwesenden Gesellschaft verleugnen wollte, und war darüber sehr unglücklich. Im Sommeraufenthalte gab es Gelegenheit zur Aussprache, und da konnte die Dame ihm nachweisen, daß sie mit jenen von ihm mißverstandenen Worten ihn vielmehr vor Lächerlichkeit bewahren wollte. Er war nun wiederum sehr glücklich. Den deutlichsten Hinweis auf diesen Vorfall enthält der Verstehzwang, der so gebildet ist, als ob er sich gesagt hätte: Nach dieser Erfahrung darfst du jetzt nie wieder jemanden mißverstehen, wenn du dir überflüssige Pein ersparen willst. Aber dieser Vorsatz ist nicht nur von dem einen Anlaß her verallgemeinert, er ist auch — vielleicht wegen der Abwesenheit der Geliebten — von ihrer hochgeschätzten Person auf alle anderen minderwertigen Personen verschoben. Der Zwang kann auch nicht allein aus der Befriedigung über die von ihr empfangene Aufklärung hervorgegangen sein, er muß noch etwas anderes ausdrücken, denn er läuft ja in den unbefriedigenden Zweifel an der Wiedergabe des Gehörten aus.
+Andere Zwangsvorstellungen, wiederum nach der Geliebten orientiert, lassen doch anderen Mechanismus und andere Triebabkunft erkennen. Zur Zeit der Anwesenheit seiner Dame in seinem Sommeraufenthalte produzierte er außer jener Abmagerungssucht eine ganze Reihe von Zwangstätigkeiten, die sich wenigstens teilweise direkt auf ihre Person bezogen. Als er einmal mit ihr auf einem Schiffe fuhr, während ein scharfer Wind ging, mußte er sie nötigen, seine Kappe aufzusetzen, weil sich bei ihm das Gebot gebildet hatte, es dürfe ihr nichts geschehen.[²¹](#freud-07-13-0157) Es war eine Art von Schutzzwang, der auch andere Blüten trieb. Ein andermal stellte sich bei ihm während eines Zusammenseins im Gewitter der Zwang ein, zwischen Blitz und Donner bis 40 oder 50 gezählt zu haben, wofür ihm jedes Verständnis abging. Am Tage, als sie abreiste, stieß er mit dem Fuße gegen einen auf der Straße liegenden Stein und mußte ihn nun auf die Seite räumen, weil ihm die Idee kam, in einigen Stunden werde ihr Wagen auf derselben Straße fahren und vielleicht an diesem Stein zu Schaden kommen, aber einige Minuten später fiel ihm ein, das sei doch ein Unsinn, und er mußte nun zurückgehen und den Stein wieder an seine frühere Stelle mitten auf der Straße legen. Nach ihrer Abreise bemächtigte sich seiner ein Verstehzwang, der ihn allen den Seinigen unausstehlich machte. Er nötigte sich, jede Silbe, die irgend jemand zu ihm sprach, genau zu verstehen, als ob ihm sonst ein großer Schatz entginge. So fragte er immer: Was hast du jetzt gesagt? Und wenn man es ihm wiederholte, meinte er, es habe doch das erste Mal anders gelautet, und blieb unbefriedigt.
 
 <!-- id: freud-07-13-0157 -->
 
@@ -841,11 +870,24 @@ Alle diese Erzeugnisse der Krankheit hängen von einer Begebenheit ab, welche da
 
 <!-- gw-pages: 412 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 74 -->
+<!-- gw-order: 73 -->
 <!-- gw-note-anchor: freud-07-13-0050 -->
+<!-- gw-note-number: 21 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0050) Zu ergänzen: woran er Schuld haben könnte.
+> [21)](#freud-07-13-0050) Zu ergänzen: woran er Schuld haben könnte.
+
+<!-- id: freud-07-13-0051 -->
+
+<a id="freud-07-13-0051"></a>
+
+<!-- gw-pages: 412,413 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 74 -->
+<!-- gw-type: body -->
+
+Alle diese Erzeugnisse der Krankheit hängen von einer Begebenheit ab, welche damals sein Verhältnis zur Geliebten dominierte. Als er sich vor dem Sommer von ihr in Wien verabschiedete, legte er eine ihrer Reden so aus, als ob sie ihn vor der anwesenden Gesellschaft verleugnen wollte, und war darüber sehr unglücklich. Im Sommeraufenthalte gab es Gelegenheit zur Aussprache, und da konnte die Dame ihm nachweisen, daß sie mit jenen von ihm mißverstandenen Worten ihn vielmehr vor Lächerlichkeit bewahren wollte. Er war nun wiederum sehr glücklich. Den deutlichsten Hinweis auf diesen Vorfall enthält der Verstehzwang, der so gebildet ist, als ob er sich gesagt hätte: Nach dieser Erfahrung darfst du jetzt nie wieder jemanden mißverstehen, wenn du dir überflüssige Pein ersparen willst. Aber dieser Vorsatz ist nicht nur von dem einen Anlaß her verallgemeinert, er ist auch — vielleicht wegen der Abwesenheit der Geliebten — von ihrer hochgeschätzten Person auf alle anderen minderwertigen Personen verschoben. Der Zwang kann auch nicht allein aus der Befriedigung über die von ihr empfangene Aufklärung hervorgegangen sein, er muß noch etwas anderes ausdrücken, denn er läuft ja in den unbefriedigenden Zweifel an der Wiedergabe des Gehörten aus.
 
 <!-- id: freud-07-13-0052 -->
 
@@ -867,7 +909,7 @@ Die anderen Zwangsgebote leiten auf die Spur dieses andern Elementes. Der Schutz
 <!-- gw-order: 76 -->
 <!-- gw-type: body -->
 
-Solche zweizeitige Zwangshandlungen, deren erstes Tempo vom zweiten aufgehoben wird, sind ein typisches Vorkommnis bei der Zwangsneurose. Sie werden vom bewußten Denken des Kranken natürlich mißverstanden und mit einer sekundären Motivierung versehen — rationalisiert.[¹](#freud-07-13-0158) Ihre wirkliche Bedeutung liegt aber in der Darstellung des Konfliktes zweier annähernd gleich großer gegensätzlicher Regungen, soviel ich bisher erfahren konnte, stets des Gegensatzes von Liebe und Haß. Sie beanspruchen ein besonderes theoretisches Interesse, weil sie einen neuen Typus der Symptombildung erkennen lassen. Anstatt, wie es bei Hysterie regelmäßig geschieht, ein Kompromiß zu finden, welches beiden Gegensätzen in einer Darstellung genügt, zwei Fliegen mit einem Schlag trifft,[²](#freud-07-13-0159) werden hier die beiden Gegensätze, jeder einzeln, befriedigt, zuerst der eine und dann der andere, natürlich nicht ohne daß der Versuch gemacht würde, zwischen den beiden einander feindseligen eine Art von logischer Verknüpfung — oft mit Beugung aller Logik — herzustellen.[³](#freud-07-13-0160)
+Solche zweizeitige Zwangshandlungen, deren erstes Tempo vom zweiten aufgehoben wird, sind ein typisches Vorkommnis bei der Zwangsneurose. Sie werden vom bewußten Denken des Kranken natürlich mißverstanden und mit einer sekundären Motivierung versehen — rationalisiert.[²²](#freud-07-13-0158) Ihre wirkliche Bedeutung liegt aber in der Darstellung des Konfliktes zweier annähernd gleich großer gegensätzlicher Regungen, soviel ich bisher erfahren konnte, stets des Gegensatzes von Liebe und Haß. Sie beanspruchen ein besonderes theoretisches Interesse, weil sie einen neuen Typus der Symptombildung erkennen lassen. Anstatt, wie es bei Hysterie regelmäßig geschieht, ein Kompromiß zu finden, welches beiden Gegensätzen in einer Darstellung genügt, zwei Fliegen mit einem Schlag trifft,[²³](#freud-07-13-0159) werden hier die beiden Gegensätze, jeder einzeln, befriedigt, zuerst der eine und dann der andere, natürlich nicht ohne daß der Versuch gemacht würde, zwischen den beiden einander feindseligen eine Art von logischer Verknüpfung — oft mit Beugung aller Logik — herzustellen.[²⁴](#freud-07-13-0160)
 
 <!-- id: freud-07-13-0158 -->
 
@@ -877,9 +919,11 @@ Solche zweizeitige Zwangshandlungen, deren erstes Tempo vom zweiten aufgehoben w
 <!-- gw-status: collated -->
 <!-- gw-order: 77 -->
 <!-- gw-note-anchor: freud-07-13-0053 -->
+<!-- gw-note-number: 22 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0053) Vgl. Ernest Jones, Rationalisation in every-day life. Journal of abnormal Psychology, 1908.
+> [22)](#freud-07-13-0053) Vgl. Ernest Jones, Rationalisation in every-day life. Journal of abnormal Psychology, 1908.
 
 <!-- id: freud-07-13-0159 -->
 
@@ -889,9 +933,11 @@ Solche zweizeitige Zwangshandlungen, deren erstes Tempo vom zweiten aufgehoben w
 <!-- gw-status: collated -->
 <!-- gw-order: 78 -->
 <!-- gw-note-anchor: freud-07-13-0053 -->
+<!-- gw-note-number: 23 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0053) Vgl. Hysterische Phantasien und ihre Beziehung zur Bisexualität. (Enthalten in Bd. VII dieser Gesamtausgabe.)
+> [23)](#freud-07-13-0053) Vgl. Hysterische Phantasien und ihre Beziehung zur Bisexualität. (Enthalten in Bd. VII dieser Gesamtausgabe.)
 
 <!-- id: freud-07-13-0160 -->
 
@@ -901,9 +947,11 @@ Solche zweizeitige Zwangshandlungen, deren erstes Tempo vom zweiten aufgehoben w
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
 <!-- gw-note-anchor: freud-07-13-0053 -->
+<!-- gw-note-number: 24 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-07-13-0053) Ein anderer Zwangskranker berichtete mir einmal, er sei im Parke von Schönbrunn mit dem Fuße auf einen im Wege liegenden Ast gestoßen, den er nun in die den Weg begrenzende Hecke schleuderte. Auf dem Heimwege überkam ihn plötzlich die Sorge, in der neuen Lage könnte der jetzt vielleicht etwas vorragende Ast zum Anlasse eines Unfalles für jemand werden, der nach ihm an derselben Stelle vorbeigehe. Er mußte von der Trambahn abspringen, in den Park zurückeilen, die Stelle aufsuchen und den Ast in die frühere Lage zurückbringen, obwohl es jedem anderen als dem Kranken einleuchten würde, daß die frühere Lage doch für einen Passanten gefährlicher sein müßte als die neue im Gebüsche. Die zweite feindselige Handlung, die sich als Zwang durchsetzte, hatte sich vor dem bewußten Denken mit der Motivierung der ersten, menschenfreundlichen, geschmückt.
+> [24)](#freud-07-13-0053) Ein anderer Zwangskranker berichtete mir einmal, er sei im Parke von Schönbrunn mit dem Fuße auf einen im Wege liegenden Ast gestoßen, den er nun in die den Weg begrenzende Hecke schleuderte. Auf dem Heimwege überkam ihn plötzlich die Sorge, in der neuen Lage könnte der jetzt vielleicht etwas vorragende Ast zum Anlasse eines Unfalles für jemand werden, der nach ihm an derselben Stelle vorbeigehe. Er mußte von der Trambahn abspringen, in den Park zurückeilen, die Stelle aufsuchen und den Ast in die frühere Lage zurückbringen, obwohl es jedem anderen als dem Kranken einleuchten würde, daß die frühere Lage doch für einen Passanten gefährlicher sein müßte als die neue im Gebüsche. Die zweite feindselige Handlung, die sich als Zwang durchsetzte, hatte sich vor dem bewußten Denken mit der Motivierung der ersten, menschenfreundlichen, geschmückt.
 
 <!-- id: freud-07-13-0054 -->
 
@@ -914,29 +962,7 @@ Solche zweizeitige Zwangshandlungen, deren erstes Tempo vom zweiten aufgehoben w
 <!-- gw-order: 80 -->
 <!-- gw-type: body -->
 
-Der Konflikt zwischen Liebe und Haß tat sich bei unserem Patienten auch durch andere Anzeichen kund. Zur Zeit seiner wiedererwachenden Frömmigkeit richtete er sich Gebete ein, die allmählich bis zu $1\frac{1}{2}$ Stunden in Anspruch nahmen, weil sich ihm — ein umgekehrter Bileam —- in die frommen Formeln immer etwas einmengte, was sie ins Gegenteil verkehrte. Sagte er z. B. Gott schütze ihn — so gab der böse Geist schnell ein „nicht“ dazu.[¹](#freud-07-13-0161) Einmal kam ihm dabei die Idee zu fluchen; da werde sich doch gewiß ein Widerspruch einschleichen; in diesem Einfalle brach sich die ursprüngliche, durch das Gebet verdrängte Intention Bahn. In solcher Bedrängnis fand er den Ausweg, die Gebete abzustellen und sie durch eine kurze Formel zu ersetzen, die aus den Anfangsbuchstaben oder Anfangssilben verschiedener Gebete zusammengebraut war. Diese sprach er dann so rasch aus, daß ihm nichts dazwischen fahren konnte.
-
-<!-- id: freud-07-13-0055 -->
-
-<a id="freud-07-13-0055"></a>
-
-<!-- gw-pages: 415 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 81 -->
-<!-- gw-type: body -->
-
-Er brachte mir einmal einen Traum, der die Darstellung desselben Konfliktes in der Übertragung auf den Arzt enthielt: Meine Mutter ist gestorben. Er will kondolieren, fürchtet aber, daß er dabei das impertinente Lachen produzieren wird, das er schon wiederholt bei Todesfällen gezeigt hat. Er schreibt darum lieber eine Karte mit p. c., aber diese Buchstaben verwandeln sich ihm beim Schreiben in p. f.[²](#freud-07-13-0162)
-
-<!-- id: freud-07-13-0056 -->
-
-<a id="freud-07-13-0056"></a>
-
-<!-- gw-pages: 415,416 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 82 -->
-<!-- gw-type: body -->
-
-Der Widerstreit seiner Gefühle gegen seine Dame war zu deutlich, als daß er sich seiner bewußten Wahrnehmung gänzlich hätte entziehen können, wenngleich wir aus den Zwangsäußerungen desselben schließen dürfen, daß er für die Tiefe seiner negativen Regungen die richtige Schätzung nicht besaß. Die Dame hatte seine erste Werbung vor zehn Jahren mit einem Nein beantwortet. Seither wechselten Zeiten, in denen er sie intensiv zu lieben glaubte, mit anderen, in welchen er gleichgültig gegen sie fühlte, auch in seinem Wissen miteinander ab. Wenn er im Laufe der Behandlung einen Schritt tun sollte, welcher ihn dem Ziele der Bewerbung näher brachte, so äußerte sich sein Widerstand gewöhnlich zuerst in der Überzeugung, er habe sie eigentlich gar nicht so lieb, die freilich bald überwunden wurde. Als sie einmal in schwerer Krankheit zu Bette lag, was seine äußerste Teilnahme hervorrief, brach bei ihrem Anblicke der Wunsch bei ihm durch: so soll sie immer liegen bleiben. Er deutete sich diesen Einfall durch das spitzfindige Mißverständnis, er wünsche nur darum ihr beständiges Kranksein, damit er die Angst vor wiederholten Krankheitsanfällen los werde, die er nicht ertragen könne&#33;[¹](#freud-07-13-0163) Gelegentlich beschäftigte er seine Phantasie mit Tagträumen, die er selbt als „Rachephantasien“ erkannte und deren er sich schämte. Weil er meinte, daß sie einen großen Wert auf die soziale Stellung eines Bewerbers legen würde, phantasierte er, daß sie einen solchen Mann in amtlicher Position geheiratet habe. Er tritt nun in dasselbe Amt ein, bringt es dort viel weiter als jener, der zu seinem Untergebenen wird. Eines Tages hat dieser Mann eine unlautere Handlung begangen. Die Dame fällt ihm zu Füßen, beschwört ihn, ihren Mann zu retten. Er verspricht es, eröffnet ihr, daß er nur aus Liebe zu ihr in das Amt eingetreten sei, weil er einen solchen Moment vorausgesehen habe. Jetzt sei mit der Rettung ihres Mannes seine Mission erfüllt; er lege sein Amt nieder.
+Der Konflikt zwischen Liebe und Haß tat sich bei unserem Patienten auch durch andere Anzeichen kund. Zur Zeit seiner wiedererwachenden Frömmigkeit richtete er sich Gebete ein, die allmählich bis zu $1\frac{1}{2}$ Stunden in Anspruch nahmen, weil sich ihm — ein umgekehrter Bileam —- in die frommen Formeln immer etwas einmengte, was sie ins Gegenteil verkehrte. Sagte er z. B. Gott schütze ihn — so gab der böse Geist schnell ein „nicht“ dazu.[²⁵](#freud-07-13-0161) Einmal kam ihm dabei die Idee zu fluchen; da werde sich doch gewiß ein Widerspruch einschleichen; in diesem Einfalle brach sich die ursprüngliche, durch das Gebet verdrängte Intention Bahn. In solcher Bedrängnis fand er den Ausweg, die Gebete abzustellen und sie durch eine kurze Formel zu ersetzen, die aus den Anfangsbuchstaben oder Anfangssilben verschiedener Gebete zusammengebraut war. Diese sprach er dann so rasch aus, daß ihm nichts dazwischen fahren konnte.
 
 <!-- id: freud-07-13-0161 -->
 
@@ -944,11 +970,24 @@ Der Widerstreit seiner Gefühle gegen seine Dame war zu deutlich, als daß er si
 
 <!-- gw-pages: 415 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 83 -->
+<!-- gw-order: 81 -->
 <!-- gw-note-anchor: freud-07-13-0054 -->
+<!-- gw-note-number: 25 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0054) Vergleiche den ähnlichen Mechanismus der bekannten sakrilegischen Einfälle der Frommen.
+> [25)](#freud-07-13-0054) Vergleiche den ähnlichen Mechanismus der bekannten sakrilegischen Einfälle der Frommen.
+
+<!-- id: freud-07-13-0055 -->
+
+<a id="freud-07-13-0055"></a>
+
+<!-- gw-pages: 415 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 82 -->
+<!-- gw-type: body -->
+
+Er brachte mir einmal einen Traum, der die Darstellung desselben Konfliktes in der Übertragung auf den Arzt enthielt: Meine Mutter ist gestorben. Er will kondolieren, fürchtet aber, daß er dabei das impertinente Lachen produzieren wird, das er schon wiederholt bei Todesfällen gezeigt hat. Er schreibt darum lieber eine Karte mit p. c., aber diese Buchstaben verwandeln sich ihm beim Schreiben in p. f.[²⁶](#freud-07-13-0162)
 
 <!-- id: freud-07-13-0162 -->
 
@@ -956,22 +995,24 @@ Der Widerstreit seiner Gefühle gegen seine Dame war zu deutlich, als daß er si
 
 <!-- gw-pages: 415 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 84 -->
+<!-- gw-order: 83 -->
 <!-- gw-note-anchor: freud-07-13-0055 -->
+<!-- gw-note-number: 26 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0055) Dieser Traum gibt die Aufklärung des so häufigen und als rätselhaft betrachteten Zwangslachens bei Traueranlässen.
+> [26)](#freud-07-13-0055) Dieser Traum gibt die Aufklärung des so häufigen und als rätselhaft betrachteten Zwangslachens bei Traueranlässen.
 
-<!-- id: freud-07-13-0057 -->
+<!-- id: freud-07-13-0056 -->
 
-<a id="freud-07-13-0057"></a>
+<a id="freud-07-13-0056"></a>
 
-<!-- gw-pages: 416,417 -->
+<!-- gw-pages: 415,416 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 85 -->
+<!-- gw-order: 84 -->
 <!-- gw-type: body -->
 
-In anderen Phantasien, des Inhaltes, daß er ihr einen großen Dienst leiste u. dgl., ohne daß sie erfahre, daß er es sei, anerkannte er bloß die Zärtlichkeit, ohne den zur Verdrängung der Rachsucht bestimmten Edelmut nach Muster des Dumasschen Grafen von Monte Christo nach dieser seiner Herkunft und Tendenz zu würdigen. Übrigens gestand er zu, daß er gelegentlich unter sehr deutlichen Impulsen stehe, der von ihm verehrten Dame etwas anzutun. Diese Impulse schwiegen meist in ihrer Gegenwart und träten in ihrer Abwesenheit hervor.
+Der Widerstreit seiner Gefühle gegen seine Dame war zu deutlich, als daß er sich seiner bewußten Wahrnehmung gänzlich hätte entziehen können, wenngleich wir aus den Zwangsäußerungen desselben schließen dürfen, daß er für die Tiefe seiner negativen Regungen die richtige Schätzung nicht besaß. Die Dame hatte seine erste Werbung vor zehn Jahren mit einem Nein beantwortet. Seither wechselten Zeiten, in denen er sie intensiv zu lieben glaubte, mit anderen, in welchen er gleichgültig gegen sie fühlte, auch in seinem Wissen miteinander ab. Wenn er im Laufe der Behandlung einen Schritt tun sollte, welcher ihn dem Ziele der Bewerbung näher brachte, so äußerte sich sein Widerstand gewöhnlich zuerst in der Überzeugung, er habe sie eigentlich gar nicht so lieb, die freilich bald überwunden wurde. Als sie einmal in schwerer Krankheit zu Bette lag, was seine äußerste Teilnahme hervorrief, brach bei ihrem Anblicke der Wunsch bei ihm durch: so soll sie immer liegen bleiben. Er deutete sich diesen Einfall durch das spitzfindige Mißverständnis, er wünsche nur darum ihr beständiges Kranksein, damit er die Angst vor wiederholten Krankheitsanfällen los werde, die er nicht ertragen könne&#33;[²⁷](#freud-07-13-0163) Gelegentlich beschäftigte er seine Phantasie mit Tagträumen, die er selbt als „Rachephantasien“ erkannte und deren er sich schämte. Weil er meinte, daß sie einen großen Wert auf die soziale Stellung eines Bewerbers legen würde, phantasierte er, daß sie einen solchen Mann in amtlicher Position geheiratet habe. Er tritt nun in dasselbe Amt ein, bringt es dort viel weiter als jener, der zu seinem Untergebenen wird. Eines Tages hat dieser Mann eine unlautere Handlung begangen. Die Dame fällt ihm zu Füßen, beschwört ihn, ihren Mann zu retten. Er verspricht es, eröffnet ihr, daß er nur aus Liebe zu ihr in das Amt eingetreten sei, weil er einen solchen Moment vorausgesehen habe. Jetzt sei mit der Rettung ihres Mannes seine Mission erfüllt; er lege sein Amt nieder.
 
 <!-- id: freud-07-13-0163 -->
 
@@ -979,11 +1020,24 @@ In anderen Phantasien, des Inhaltes, daß er ihr einen großen Dienst leiste u. 
 
 <!-- gw-pages: 416 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 86 -->
+<!-- gw-order: 85 -->
 <!-- gw-note-anchor: freud-07-13-0056 -->
+<!-- gw-note-number: 27 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0056) Ein Beitrag eines andern Motivs zu diesem Zwangseinfalle ist nicht abzuweisen: des Wunsches, sie wehrlos gegen seine Absichten zu wissen.
+> [27)](#freud-07-13-0056) Ein Beitrag eines andern Motivs zu diesem Zwangseinfalle ist nicht abzuweisen: des Wunsches, sie wehrlos gegen seine Absichten zu wissen.
+
+<!-- id: freud-07-13-0057 -->
+
+<a id="freud-07-13-0057"></a>
+
+<!-- gw-pages: 416,417 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 86 -->
+<!-- gw-type: body -->
+
+In anderen Phantasien, des Inhaltes, daß er ihr einen großen Dienst leiste u. dgl., ohne daß sie erfahre, daß er es sei, anerkannte er bloß die Zärtlichkeit, ohne den zur Verdrängung der Rachsucht bestimmten Edelmut nach Muster des Dumasschen Grafen von Monte Christo nach dieser seiner Herkunft und Tendenz zu würdigen. Übrigens gestand er zu, daß er gelegentlich unter sehr deutlichen Impulsen stehe, der von ihm verehrten Dame etwas anzutun. Diese Impulse schwiegen meist in ihrer Gegenwart und träten in ihrer Abwesenheit hervor.
 
 <!-- id: freud-07-13-0164 -->
 
@@ -1016,18 +1070,7 @@ Eines Tages erwähnte unser Patient flüchtig eine Begebenheit, in welcher ich s
 <!-- gw-order: 89 -->
 <!-- gw-type: body -->
 
-Bei Hysterie ist es Regel, daß die rezenten Anlässe der Erkrankung der Amnesie ebenso verfallen wie die infantilen Erlebnisse, mit deren Hilfe jene ihre Affektenergie in Symptome umsetzen. Wo ein völliges Vergessen unmöglich ist, da wird die rezente traumatische Veranlassung doch von der Amnesie angenagt und zum mindesten ihrer bedeutsamsten Bestandteile beraubt. Wir sehen in solcher Amnesie den Erweis der stattgehabten Verdrängung. Anders ist es in der Regel bei der Zwangsneurose. Die infantilen Voraussetzungen der Neurose mögen einer — oft nur unvollständigen — Amnesie verfallen sein; die rezenten Anlässe der Erkrankung finden sich dagegen im Gedächtnis erhalten. Die Verdrängung hat sich hier eines andern, eigentlich einfacheren Mechanismus bedient; anstatt das Trauma zu vergessen, hat sie ihm die Affektbesetzung entzogen, so daß im Bewußtsein ein indifferenter, für unwesentlich erachteter Vorstellungsinhalt erübrigt. Der Unterschied liegt im psychischen Geschehen, das wir hinter den Phänomenen konstruieren dürfen; der Erfolg des Vorganges ist fast der nämliche, denn der indifferente Erinnerungsinhalt wird nur selten reproduziert und spielt in der bewußten Gedankentätigkeit der Person keine Rolle. Zur Unterscheidung der beiden Arten der Verdrängung können wir zunächst nur die Versicherung des Patienten verwenden, er habe die Empfindung, daß er das eine immer gewußt, das andere seit langer Zeit vergessen habe.[¹](#freud-07-13-0165)
-
-<!-- id: freud-07-13-0061 -->
-
-<a id="freud-07-13-0061"></a>
-
-<!-- gw-pages: 418,419 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 90 -->
-<!-- gw-type: body -->
-
-Es ist darum kein seltenes Vorkommnis, daß Zwangskranke, die an Selbstvorwürfen leiden und ihre Affekte an falsche Veranlassungen geknüpft haben, dem Arzt auch von den richtigen Mitteilung machen, ohne zu ahnen, daß ihre Vorwürfe nur von diesen letzteren abgetrennt sind. Sie äußern dabei gelegentlich verwundert oder selbst wie prahlerisch: Daraus mache ich mir aber gar nichts. So war es auch in dem ersten Falle von Zwangsneurose, der mir vor vielen Jahren das Verständnis des Leidens eröffnete. Der Patient, ein Staatsbeamter, der an ungezählten Bedenklichkeiten litt, derselbe, von dem ich die Zwangshandlung an dem Ast im Schönbrunner Park berichtet habe, fiel mir dadurch auf, daß er mir für den Besuch in der Sprechstunde stets reine und glatte Papiergulden überreichte. (Wir hatten damals in Österreich noch kein Silbergeld.) Als ich einmal bemerkte, man erkenne doch gleich den Staatsbeamten an den nagelneuen Gulden, die er von der Staatskasse beziehe, belehrte er mich, die Gulden seien keineswegs neu, sondern in seinem Hause gebügelt (geplättet) worden. Er mache sich ein Gewissen daraus, jemand schmutzige Papiergulden in die Hand zu geben; da klebten die gefährlichsten Bakterien daran, die dem Empfänger Schaden bringen könnten. Mir dämmerte damals bereits in unsicherer Ahnung der Zusammenhang der Neurosen mit dem Sexualleben, und so wagte ich es, den Patienten ein andermal zu befragen, wie er es in diesem Punkte hielte. Oh, alles in Ordnung, meinte er leichthin, ich leide keinen Mangel. Ich spiele in vielen guten Bürgerhäusern die Rolle eines lieben alten Onkels und die benütze ich, um mir von Zeit zu Zeit ein junges Mädchen für eine Landpartie auszubitten. Ich richte es dann so ein, daß wir den Zug versäumen und auf dem Lande übernachten müssen. Ich nehme dann immer zwei Zimmer, ich bin sehr nobel; aber wenn das Mädchen zu Bett ist, komme ich zu ihr und masturbiere sie mit meinen Fingern. — Ja, fürchten Sie denn nicht, daß Sie ihr schaden, wenn Sie mit Ihrer schmutzigen Hand in ihren Genitalien herumarbeiten? — Da brauste er aber auf: Schaden? Was soll es ihr denn schaden? Keiner hat es noch geschadet und jeder war es recht. Einige von ihnen sind jetzt schon verheiratet und es hat ihnen nicht geschadet. — Er nahm meine Beanständung sehr übel auf und kam nie wieder. Ich konnte mir aber den Kontrast zwischen seiner Bedenklichkeit bei den Papiergulden und seine Rücksichtslosigkeit beim Mißbrauch der ihm anvertrauten Mädchen nur durch eine Verschiebung des Vorwurfsaffekts erklären. Die Tendenz dieser Verschiebung war deutlich genug; wenn er den Vorwurf dort beließ, wohin er gehörte, so mußte er auf eine sexuelle Befriedigung verzichten, zu der er wahrscheinlich durch starke infantile Determinanten gedrängt war. Er erzielte also durch die Verschiebung einen namhaften Krankheitsgewinn.
+Bei Hysterie ist es Regel, daß die rezenten Anlässe der Erkrankung der Amnesie ebenso verfallen wie die infantilen Erlebnisse, mit deren Hilfe jene ihre Affektenergie in Symptome umsetzen. Wo ein völliges Vergessen unmöglich ist, da wird die rezente traumatische Veranlassung doch von der Amnesie angenagt und zum mindesten ihrer bedeutsamsten Bestandteile beraubt. Wir sehen in solcher Amnesie den Erweis der stattgehabten Verdrängung. Anders ist es in der Regel bei der Zwangsneurose. Die infantilen Voraussetzungen der Neurose mögen einer — oft nur unvollständigen — Amnesie verfallen sein; die rezenten Anlässe der Erkrankung finden sich dagegen im Gedächtnis erhalten. Die Verdrängung hat sich hier eines andern, eigentlich einfacheren Mechanismus bedient; anstatt das Trauma zu vergessen, hat sie ihm die Affektbesetzung entzogen, so daß im Bewußtsein ein indifferenter, für unwesentlich erachteter Vorstellungsinhalt erübrigt. Der Unterschied liegt im psychischen Geschehen, das wir hinter den Phänomenen konstruieren dürfen; der Erfolg des Vorganges ist fast der nämliche, denn der indifferente Erinnerungsinhalt wird nur selten reproduziert und spielt in der bewußten Gedankentätigkeit der Person keine Rolle. Zur Unterscheidung der beiden Arten der Verdrängung können wir zunächst nur die Versicherung des Patienten verwenden, er habe die Empfindung, daß er das eine immer gewußt, das andere seit langer Zeit vergessen habe.[²⁸](#freud-07-13-0165)
 
 <!-- id: freud-07-13-0165 -->
 
@@ -1035,11 +1078,24 @@ Es ist darum kein seltenes Vorkommnis, daß Zwangskranke, die an Selbstvorwürfe
 
 <!-- gw-pages: 418 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 91 -->
+<!-- gw-order: 90 -->
 <!-- gw-note-anchor: freud-07-13-0060 -->
+<!-- gw-note-number: 28 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0060) Man muß also zugeben, daß es für die Zwangsneurose zweierlei Wissen und Kennen gibt, und darf mit dem gleichen Rechte behaupten, der Zwangskranke „kenne“ seine Traumen, wie, daß er sie nicht „kenne“, Er kennt sie nämlich, insofern er sie nicht vergessen hat, er kennt sie nicht, da er nicht ihre Bedeutung erkennt. Es ist im normalen Leben oft auch nicht anders. Die Kellner, die den Philosophen Schopenhauer in seinem Stammgasthaus zu bedienen pflegten, „kannten“ ihn in gewissem Sinne zu einer Zeit, da er sonst in und außerhalb Frankfurt unbekannt war, aber nicht in dem Sinne, den wir heute mit der „Kenntnis“ von Schopenhauer verbinden.
+> [28)](#freud-07-13-0060) Man muß also zugeben, daß es für die Zwangsneurose zweierlei Wissen und Kennen gibt, und darf mit dem gleichen Rechte behaupten, der Zwangskranke „kenne“ seine Traumen, wie, daß er sie nicht „kenne“, Er kennt sie nämlich, insofern er sie nicht vergessen hat, er kennt sie nicht, da er nicht ihre Bedeutung erkennt. Es ist im normalen Leben oft auch nicht anders. Die Kellner, die den Philosophen Schopenhauer in seinem Stammgasthaus zu bedienen pflegten, „kannten“ ihn in gewissem Sinne zu einer Zeit, da er sonst in und außerhalb Frankfurt unbekannt war, aber nicht in dem Sinne, den wir heute mit der „Kenntnis“ von Schopenhauer verbinden.
+
+<!-- id: freud-07-13-0061 -->
+
+<a id="freud-07-13-0061"></a>
+
+<!-- gw-pages: 418,419 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 91 -->
+<!-- gw-type: body -->
+
+Es ist darum kein seltenes Vorkommnis, daß Zwangskranke, die an Selbstvorwürfen leiden und ihre Affekte an falsche Veranlassungen geknüpft haben, dem Arzt auch von den richtigen Mitteilung machen, ohne zu ahnen, daß ihre Vorwürfe nur von diesen letzteren abgetrennt sind. Sie äußern dabei gelegentlich verwundert oder selbst wie prahlerisch: Daraus mache ich mir aber gar nichts. So war es auch in dem ersten Falle von Zwangsneurose, der mir vor vielen Jahren das Verständnis des Leidens eröffnete. Der Patient, ein Staatsbeamter, der an ungezählten Bedenklichkeiten litt, derselbe, von dem ich die Zwangshandlung an dem Ast im Schönbrunner Park berichtet habe, fiel mir dadurch auf, daß er mir für den Besuch in der Sprechstunde stets reine und glatte Papiergulden überreichte. (Wir hatten damals in Österreich noch kein Silbergeld.) Als ich einmal bemerkte, man erkenne doch gleich den Staatsbeamten an den nagelneuen Gulden, die er von der Staatskasse beziehe, belehrte er mich, die Gulden seien keineswegs neu, sondern in seinem Hause gebügelt (geplättet) worden. Er mache sich ein Gewissen daraus, jemand schmutzige Papiergulden in die Hand zu geben; da klebten die gefährlichsten Bakterien daran, die dem Empfänger Schaden bringen könnten. Mir dämmerte damals bereits in unsicherer Ahnung der Zusammenhang der Neurosen mit dem Sexualleben, und so wagte ich es, den Patienten ein andermal zu befragen, wie er es in diesem Punkte hielte. Oh, alles in Ordnung, meinte er leichthin, ich leide keinen Mangel. Ich spiele in vielen guten Bürgerhäusern die Rolle eines lieben alten Onkels und die benütze ich, um mir von Zeit zu Zeit ein junges Mädchen für eine Landpartie auszubitten. Ich richte es dann so ein, daß wir den Zug versäumen und auf dem Lande übernachten müssen. Ich nehme dann immer zwei Zimmer, ich bin sehr nobel; aber wenn das Mädchen zu Bett ist, komme ich zu ihr und masturbiere sie mit meinen Fingern. — Ja, fürchten Sie denn nicht, daß Sie ihr schaden, wenn Sie mit Ihrer schmutzigen Hand in ihren Genitalien herumarbeiten? — Da brauste er aber auf: Schaden? Was soll es ihr denn schaden? Keiner hat es noch geschadet und jeder war es recht. Einige von ihnen sind jetzt schon verheiratet und es hat ihnen nicht geschadet. — Er nahm meine Beanständung sehr übel auf und kam nie wieder. Ich konnte mir aber den Kontrast zwischen seiner Bedenklichkeit bei den Papiergulden und seine Rücksichtslosigkeit beim Mißbrauch der ihm anvertrauten Mädchen nur durch eine Verschiebung des Vorwurfsaffekts erklären. Die Tendenz dieser Verschiebung war deutlich genug; wenn er den Vorwurf dort beließ, wohin er gehörte, so mußte er auf eine sexuelle Befriedigung verzichten, zu der er wahrscheinlich durch starke infantile Determinanten gedrängt war. Er erzielte also durch die Verschiebung einen namhaften Krankheitsgewinn.
 
 <!-- id: freud-07-13-0062 -->
 
@@ -1050,7 +1106,21 @@ Es ist darum kein seltenes Vorkommnis, daß Zwangskranke, die an Selbstvorwürfe
 <!-- gw-order: 92 -->
 <!-- gw-type: body -->
 
-Auf die Krankheitsveranlassung bei unserem Patienten muß ich aber nun ausführlicher eingehen. Seine Mutter war als entfernte Verwandte in einer reichen Familie aufgezogen worden, die ein großes industrielles Unternehmen betrieb. Sein Vater trat gleichzeitig mit der Heirat in den Dienst dieses Unternehmens und gelangte so eigentlich infolge seiner Ehewahl zu ziemlichem Wohlstand. Durch Neckereien zwischen den in vortrefflicher Ehe lebenden Eltern hatte der Sohn erfahren, daß der Vater einem hübschen armen Mädchen aus bescheidener Familie den Hof gemacht hatte, eine Zeitlang bevor er die Mutter kennen lernte. Dies die Vorgeschichte. Nach dem Tode des Vaters teilte die Mutter eines Tages dem Sohne mit, es sei zwischen ihr und ihren reichen Verwandten die Rede von seiner Zukunft gewesen, und einer der Vettern habe seine Bereitwilligkeit ausgedrückt, ihm eine seiner Töchter zu geben, wenn er seine Studien beendigt habe; die geschäftliche Verbindung mit der Firma werde ihm dann auch in seinem Berufe glänzende Aussichten eröffnen. Dieser Plan der Familie entzündete in ihm den Konflikt, ob er seiner armen Geliebten treu bleiben oder in die Fußstapfen des Vaters treten und das schöne, reiche, vornehme Mädchen, das ihm bestimmt worden, zur Frau nehmen solle. Und diesen Konflikt, der eigentlich ein solcher zwischen seiner Liebe und dem fortwirkenden Willen des Vaters war, löste er durch Erkrankung, richtiger gesagt: er entzog sich durch die Erkrankung der Aufgabe, ihn in der Realität zu lösen.[¹](#freud-07-13-0166)
+Auf die Krankheitsveranlassung bei unserem Patienten muß ich aber nun ausführlicher eingehen. Seine Mutter war als entfernte Verwandte in einer reichen Familie aufgezogen worden, die ein großes industrielles Unternehmen betrieb. Sein Vater trat gleichzeitig mit der Heirat in den Dienst dieses Unternehmens und gelangte so eigentlich infolge seiner Ehewahl zu ziemlichem Wohlstand. Durch Neckereien zwischen den in vortrefflicher Ehe lebenden Eltern hatte der Sohn erfahren, daß der Vater einem hübschen armen Mädchen aus bescheidener Familie den Hof gemacht hatte, eine Zeitlang bevor er die Mutter kennen lernte. Dies die Vorgeschichte. Nach dem Tode des Vaters teilte die Mutter eines Tages dem Sohne mit, es sei zwischen ihr und ihren reichen Verwandten die Rede von seiner Zukunft gewesen, und einer der Vettern habe seine Bereitwilligkeit ausgedrückt, ihm eine seiner Töchter zu geben, wenn er seine Studien beendigt habe; die geschäftliche Verbindung mit der Firma werde ihm dann auch in seinem Berufe glänzende Aussichten eröffnen. Dieser Plan der Familie entzündete in ihm den Konflikt, ob er seiner armen Geliebten treu bleiben oder in die Fußstapfen des Vaters treten und das schöne, reiche, vornehme Mädchen, das ihm bestimmt worden, zur Frau nehmen solle. Und diesen Konflikt, der eigentlich ein solcher zwischen seiner Liebe und dem fortwirkenden Willen des Vaters war, löste er durch Erkrankung, richtiger gesagt: er entzog sich durch die Erkrankung der Aufgabe, ihn in der Realität zu lösen.[²⁹](#freud-07-13-0166)
+
+<!-- id: freud-07-13-0166 -->
+
+<a id="freud-07-13-0166"></a>
+
+<!-- gw-pages: 420 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 93 -->
+<!-- gw-note-anchor: freud-07-13-0062 -->
+<!-- gw-note-number: 29 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [29)](#freud-07-13-0062) Es ist hervorzuheben, daß die Flucht in die Krankheit ihm durch die Identifizierung mit dem Vater ermöglicht wurde. Diese gestattete ihm die Regression der Affekte auf die Kindheitsreste.
 
 <!-- id: freud-07-13-0063 -->
 
@@ -1058,7 +1128,7 @@ Auf die Krankheitsveranlassung bei unserem Patienten muß ich aber nun ausführl
 
 <!-- gw-pages: 420 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 93 -->
+<!-- gw-order: 94 -->
 <!-- gw-type: body -->
 
 Der Beweis für diese Auffassung liegt in der Tatsache, daß hartnäckige Arbeitsunfähigkeit, die ihn die Beendigung seiner Studien um Jahre aufschieben ließ, der Haupterfolg der Erkrankung war. Was aber der Erfolg einer Krankheit ist, das lag in der Absicht derselben; die anscheinende Krankheitsfolge ist in Wirklichkeit die Ursache, das Motiv des Krankwerdens.
@@ -1069,22 +1139,10 @@ Der Beweis für diese Auffassung liegt in der Tatsache, daß hartnäckige Arbeit
 
 <!-- gw-pages: 420,421 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 94 -->
+<!-- gw-order: 95 -->
 <!-- gw-type: body -->
 
 Meine Aufklärung fand begreiflicherweise bei dem Kranken zunächst keine Anerkennung. Er könne sich eine solche Wirkung des Heiratsplanes nicht vorstellen, derselbe habe ihm seinerzeit nicht den mindesten Eindruck gemacht. Im weiteren Verlaufe der Kur mußte er sich aber auf einem eigentümlichen Wege von der Richtigkeit meiner Vermutung überzeugen. Er erlebte mit Hilfe einer Übertragungsphantasie als neu und gegenwärtig, was er aus der Vergangenheit vergessen hatte, oder was nur unbewußt bei ihm abgelaufen war. Aus einer dunkeln und schwierigen Periode der Behandlungsarbeit ergab sich endlich, daß er ein junges Mädchen, welches er einmal auf der Stiege meines Hauses angetroffen, zu meiner Tochter erhoben hatte. Sie erregte sein Wohlgefallen und er imaginierte, daß ich nur darum so liebenswürdig und unerhört geduldig mit ihm sei, weil ich ihn zum Schwiegersohne wünsche, wobei er den Reichtum und die Vornehmheit meines Hauses bis zu dem ihm zum Vorbild passenden Niveau erhöhte. Gegen diese Versuchung stritt aber in ihm die unauslöschliche Liebe zu seiner Dame. Nachdem wir eine Reihe der schwersten Widerstände und ärgsten Beschimpfungen überwunden hatten, konnte er sich der überzeugenden Wirkung der vollen Analogie zwischen der phantasierten Übertragung und der damaligen Realität nicht entziehen. Ich gebe einen seiner Träume aus dieser Zeit wieder, um den Stil seiner Darstellung an einer Probe zu zeigen. Er sieht meine Tochter vor sich, aber sie hat zwei Dreckpatzen anstatt der Augen. Für jeden, der die Sprache der Träume versteht, wird die Übersetzung leicht sein: Er heiratet meine Tochter nicht ihrer schönen Augen, sondern ihres Geldes wegen.
-
-<!-- id: freud-07-13-0166 -->
-
-<a id="freud-07-13-0166"></a>
-
-<!-- gw-pages: 420 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 95 -->
-<!-- gw-note-anchor: freud-07-13-0062 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-13-0062) Es ist hervorzuheben, daß die Flucht in die Krankheit ihm durch die Identifizierung mit dem Vater ermöglicht wurde. Diese gestattete ihm die Regression der Affekte auf die Kindheitsreste.
 
 <!-- id: freud-07-13-0065 -->
 
@@ -1139,18 +1197,7 @@ Es ist nicht zu bezweifeln, daß auf dem Gebiete der Sexualität etwas zwischen 
 <!-- gw-order: 100 -->
 <!-- gw-type: body -->
 
-Zu diesen vollkommen gesicherten Anhaltspunkten kommt anderes hinzu, wenn wir uns zur Geschichte der onanistischen Sexualbetätigung unseres Patienten wenden. Es besteht auf diesem Gebiete ein noch nicht verwerteter Gegensatz zwischen den Ansichten der Ärzte und der Kranken. Letztere sind alle darin einig, die Onanie, unter der sie die Pubertätsmasturbation verstehen, als Wurzel und Urquell all ihrer Leiden hinzustellen; die Ärzte wissen im allgemeinen nicht, wie sie darüber denken sollen, aber unter dem Eindrucke der Erfahrung, daß auch die meisten später Normalen in den Pubertätsjahren eine Weile onaniert haben, neigen sie in ihrer Mehrzahl dazu, die Angaben der Kranken als grobe Überschätzungen zu verurteilen. Ich meine, daß die Kranken auch hierin eher recht haben als die Ärzte. Den Kranken dämmert hier eine richtige Einsicht, während die Ärzte in Gefahr sind, etwas Wesentliches zu übersehen. Es verhält sich gewiß nicht so, wie die Kranken ihren Satz selbst verstehen wollen, daß die fast typisch zu nennende Pubertätsonanie für alle neurotischen Störungen verantwortlich zu machen sei. Der Satz bedarf der Deutung. Aber die Onanie der Pubertätsjahre ist in Wirklichkeit nichts anderes als die Auffrischung der bisher stets vernachlässigten Onanie der Kinderjahre, welche zumeist in den Jahren von 3 bis 4 oder 5 eine Art von Höhepunkt erreicht, und diese ist allerdings der deutlichste Ausdruck der sexuellen Konstitution des Kindes, in welcher auch wir die Ätiologie der späteren Neurosen suchen. Die Kranken beschuldigen unter solcher Verhüllung also eigentlich ihre infantile Sexualität, und darin haben sie vollauf recht. Das Problem der Onanie wird hingegen unlösbar, wenn man die Onanie als eine klinische Einheit auffassen will und daran vergißt, daß sie die Abfuhr der verschiedenartigsten Sexualkomponenten und der von ihnen gespeisten Phantasien darstellt. Die Schädlichkeit der Onanie ist nur zum geringen Anteil eine autonome, durch ihre eigene Natur bedingte. Der Hauptsache nach fällt sie mit der pathogenen Bedeutung des Sexuallebens überhaupt zusammen. Wenn soviele Individuen die Onanie, d. h. ein gewisses Ausmaß dieser Betätigung, ohne Schaden vertragen, so lehrt diese Tatsache nichts anderes, als daß bei ihnen die sexuelle Konstitution und der Ablauf der Entwicklungsvorgänge im Sexualleben die Ausübung der Funktion unter den kulturellen Bedingungen gestattet hat,[¹](#freud-07-13-0167) während andere infolge ungünstiger Sexualkonstitution oder gestörter Entwicklung an ihrer Sexualität erkranken, d. h. die Anforderungen zur Unterdrückung und Sublimierung der sexuellen Komponenten nicht ohne Hemmungen und Ersatzbildungen erfüllen können.
-
-<!-- id: freud-07-13-0070 -->
-
-<a id="freud-07-13-0070"></a>
-
-<!-- gw-pages: 424,425 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 101 -->
-<!-- gw-type: body -->
-
-Unser Patient war in seinem Onanieverhalten recht auffällig; er entwickelte keine Pubertätsonanie und hätte also nach gewissen Erwartungen ein Anrecht darauf gehabt, frei von Neurose zu bleiben. Dagegen trat der Drang zur onanistischen Betätigung im 21. Jahre bei ihm auf, kurze Zeit nach dem Tode des Vaters. Er war sehr beschämt nach jeder Befriedigung und schwor ihr bald wieder ab. Von da an trat die Onanie nur bei seltenen und sehr merkwürdigen Anlässen wieder auf. „Besonders schöne Momente, die er erlebte, oder besonders schöne Stellen, die er las, riefen sie hervor. So z. B. als er an einem schönen Sommernachmittag einen Postillon in der Innern Stadt so herrlich blasen hörte, bis ein Wachmann es ihm untersagte, weil in der Stadt das Blasen verboten sei! Oder ein andermal, als er in ‚Dichtung und Wahrheit‘ las, wie sich der junge Goethe in zärtlicher Aufwallung von der Wirkung eines Fluches befreite, den eine Eifersüchtige über die ausgesprochen, welche nach ihr seine Lippen küssen würde. Lange hatte er sich wie abergläubisch durch diesen Fluch abhalten lassen, jetzt aber zerriß er die Fessel und küßte sein Lieb herzlich ab.“
+Zu diesen vollkommen gesicherten Anhaltspunkten kommt anderes hinzu, wenn wir uns zur Geschichte der onanistischen Sexualbetätigung unseres Patienten wenden. Es besteht auf diesem Gebiete ein noch nicht verwerteter Gegensatz zwischen den Ansichten der Ärzte und der Kranken. Letztere sind alle darin einig, die Onanie, unter der sie die Pubertätsmasturbation verstehen, als Wurzel und Urquell all ihrer Leiden hinzustellen; die Ärzte wissen im allgemeinen nicht, wie sie darüber denken sollen, aber unter dem Eindrucke der Erfahrung, daß auch die meisten später Normalen in den Pubertätsjahren eine Weile onaniert haben, neigen sie in ihrer Mehrzahl dazu, die Angaben der Kranken als grobe Überschätzungen zu verurteilen. Ich meine, daß die Kranken auch hierin eher recht haben als die Ärzte. Den Kranken dämmert hier eine richtige Einsicht, während die Ärzte in Gefahr sind, etwas Wesentliches zu übersehen. Es verhält sich gewiß nicht so, wie die Kranken ihren Satz selbst verstehen wollen, daß die fast typisch zu nennende Pubertätsonanie für alle neurotischen Störungen verantwortlich zu machen sei. Der Satz bedarf der Deutung. Aber die Onanie der Pubertätsjahre ist in Wirklichkeit nichts anderes als die Auffrischung der bisher stets vernachlässigten Onanie der Kinderjahre, welche zumeist in den Jahren von 3 bis 4 oder 5 eine Art von Höhepunkt erreicht, und diese ist allerdings der deutlichste Ausdruck der sexuellen Konstitution des Kindes, in welcher auch wir die Ätiologie der späteren Neurosen suchen. Die Kranken beschuldigen unter solcher Verhüllung also eigentlich ihre infantile Sexualität, und darin haben sie vollauf recht. Das Problem der Onanie wird hingegen unlösbar, wenn man die Onanie als eine klinische Einheit auffassen will und daran vergißt, daß sie die Abfuhr der verschiedenartigsten Sexualkomponenten und der von ihnen gespeisten Phantasien darstellt. Die Schädlichkeit der Onanie ist nur zum geringen Anteil eine autonome, durch ihre eigene Natur bedingte. Der Hauptsache nach fällt sie mit der pathogenen Bedeutung des Sexuallebens überhaupt zusammen. Wenn soviele Individuen die Onanie, d. h. ein gewisses Ausmaß dieser Betätigung, ohne Schaden vertragen, so lehrt diese Tatsache nichts anderes, als daß bei ihnen die sexuelle Konstitution und der Ablauf der Entwicklungsvorgänge im Sexualleben die Ausübung der Funktion unter den kulturellen Bedingungen gestattet hat,[³⁰](#freud-07-13-0167) während andere infolge ungünstiger Sexualkonstitution oder gestörter Entwicklung an ihrer Sexualität erkranken, d. h. die Anforderungen zur Unterdrückung und Sublimierung der sexuellen Komponenten nicht ohne Hemmungen und Ersatzbildungen erfüllen können.
 
 <!-- id: freud-07-13-0167 -->
 
@@ -1158,11 +1205,24 @@ Unser Patient war in seinem Onanieverhalten recht auffällig; er entwickelte kei
 
 <!-- gw-pages: 424 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 102 -->
+<!-- gw-order: 101 -->
 <!-- gw-note-anchor: freud-07-13-0069 -->
+<!-- gw-note-number: 30 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0069) Vgl. Drei Abhandlungen zur Sexualtheorie. 1905. (Bd. V. dieser Gesamtausgabe.)
+> [30)](#freud-07-13-0069) Vgl. Drei Abhandlungen zur Sexualtheorie. 1905. (Bd. V. dieser Gesamtausgabe.)
+
+<!-- id: freud-07-13-0070 -->
+
+<a id="freud-07-13-0070"></a>
+
+<!-- gw-pages: 424,425 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 102 -->
+<!-- gw-type: body -->
+
+Unser Patient war in seinem Onanieverhalten recht auffällig; er entwickelte keine Pubertätsonanie und hätte also nach gewissen Erwartungen ein Anrecht darauf gehabt, frei von Neurose zu bleiben. Dagegen trat der Drang zur onanistischen Betätigung im 21. Jahre bei ihm auf, kurze Zeit nach dem Tode des Vaters. Er war sehr beschämt nach jeder Befriedigung und schwor ihr bald wieder ab. Von da an trat die Onanie nur bei seltenen und sehr merkwürdigen Anlässen wieder auf. „Besonders schöne Momente, die er erlebte, oder besonders schöne Stellen, die er las, riefen sie hervor. So z. B. als er an einem schönen Sommernachmittag einen Postillon in der Innern Stadt so herrlich blasen hörte, bis ein Wachmann es ihm untersagte, weil in der Stadt das Blasen verboten sei! Oder ein andermal, als er in ‚Dichtung und Wahrheit‘ las, wie sich der junge Goethe in zärtlicher Aufwallung von der Wirkung eines Fluches befreite, den eine Eifersüchtige über die ausgesprochen, welche nach ihr seine Lippen küssen würde. Lange hatte er sich wie abergläubisch durch diesen Fluch abhalten lassen, jetzt aber zerriß er die Fessel und küßte sein Lieb herzlich ab.“
 
 <!-- id: freud-07-13-0071 -->
 
@@ -1195,7 +1255,7 @@ In denselben Zusammenhang gehörte auch sein sonderbares Benehmen zu einer Zeit,
 <!-- gw-order: 105 -->
 <!-- gw-type: body -->
 
-Auf diese und ähnliche Anzeichen gestützt, wagte ich die Konstruktion, er habe als Kind im Alter von 6 Jahren irgend eine sexuelle Missetat im Zusammenhange mit der Onanie begangen und sei dafür vom Vater empfindlich gezüchtigt worden. Diese Bestrafung hätte der Onanie allerdings ein Ende gemacht, aber anderseits einen unauslöschlichen Groll gegen den Vater hinterlassen und dessen Rolle als Störer des sexuellen Genusses für alle Zeiten fixiert. (Vgl. die ähnlichen Vermutungen in einer der ersten Sitzungen S. 589). Zu meinem großen Erstaunen berichtete nun der Patient, ein solcher Vorfall aus seinen ersten Kinderjahren sei ihm von der Mutter wiederholt erzählt worden und offenbar darum nicht in Vergessenheit geraten, weil sich so merkwürdige Dinge an ihn knüpften. Seine eigene Erinnerung wisse allerdings nichts davon. Die Erzählung aber lautete: Als er noch sehr klein war — die genauere Zeitbestimmung ließe sich noch durch das Zusammentreffen mit der Todeskrankheit einer älteren Schwester gewinnen — soll er etwas Arges angestellt haben, wofür ihn der Vater prügelte. Da sei der kleine Knirps in eine schreckliche Wut geraten und habe noch unter den Schlägen den Vater beschimpft. Da er aber noch keine Schimpfwörter kannte, habe er ihm alle Namen von Gegenständen gegeben, die ihm einfielen, und gesagt: du Lampe, du Handtuch, du Teller usw. Der Vater hielt erschüttert über diesen elementaren Ausbruch im Schlagen inne und äußerte: Der Kleine da wird entweder ein großer Mann oder ein großer Verbrecher&#33;[¹](#freud-07-13-0168) Er meint, der Eindruck dieser Szene sei sowohl für ihn wie für den Vater ein dauernd wirksamer gewesen. Der Vater habe ihn nie wieder geprügelt; er selbst leitet aber ein Stück seiner Charakterveränderung von dem Erlebnisse ab. Aus Angst vor der Größe seiner Wut sei er von da an feige geworden. Er hatte übrigens sein ganzes Leben über schreckliche Angst vor Schlägen und verkroch sich vor Entsetzen und Empörung, wenn eines seiner Geschwister geprügelt wurde.
+Auf diese und ähnliche Anzeichen gestützt, wagte ich die Konstruktion, er habe als Kind im Alter von 6 Jahren irgend eine sexuelle Missetat im Zusammenhange mit der Onanie begangen und sei dafür vom Vater empfindlich gezüchtigt worden. Diese Bestrafung hätte der Onanie allerdings ein Ende gemacht, aber anderseits einen unauslöschlichen Groll gegen den Vater hinterlassen und dessen Rolle als Störer des sexuellen Genusses für alle Zeiten fixiert. (Vgl. die ähnlichen Vermutungen in einer der ersten Sitzungen S. 589). Zu meinem großen Erstaunen berichtete nun der Patient, ein solcher Vorfall aus seinen ersten Kinderjahren sei ihm von der Mutter wiederholt erzählt worden und offenbar darum nicht in Vergessenheit geraten, weil sich so merkwürdige Dinge an ihn knüpften. Seine eigene Erinnerung wisse allerdings nichts davon. Die Erzählung aber lautete: Als er noch sehr klein war — die genauere Zeitbestimmung ließe sich noch durch das Zusammentreffen mit der Todeskrankheit einer älteren Schwester gewinnen — soll er etwas Arges angestellt haben, wofür ihn der Vater prügelte. Da sei der kleine Knirps in eine schreckliche Wut geraten und habe noch unter den Schlägen den Vater beschimpft. Da er aber noch keine Schimpfwörter kannte, habe er ihm alle Namen von Gegenständen gegeben, die ihm einfielen, und gesagt: du Lampe, du Handtuch, du Teller usw. Der Vater hielt erschüttert über diesen elementaren Ausbruch im Schlagen inne und äußerte: Der Kleine da wird entweder ein großer Mann oder ein großer Verbrecher&#33;[³¹](#freud-07-13-0168) Er meint, der Eindruck dieser Szene sei sowohl für ihn wie für den Vater ein dauernd wirksamer gewesen. Der Vater habe ihn nie wieder geprügelt; er selbst leitet aber ein Stück seiner Charakterveränderung von dem Erlebnisse ab. Aus Angst vor der Größe seiner Wut sei er von da an feige geworden. Er hatte übrigens sein ganzes Leben über schreckliche Angst vor Schlägen und verkroch sich vor Entsetzen und Empörung, wenn eines seiner Geschwister geprügelt wurde.
 
 <!-- id: freud-07-13-0168 -->
 
@@ -1205,9 +1265,11 @@ Auf diese und ähnliche Anzeichen gestützt, wagte ich die Konstruktion, er habe
 <!-- gw-status: collated -->
 <!-- gw-order: 106 -->
 <!-- gw-note-anchor: freud-07-13-0073 -->
+<!-- gw-note-number: 31 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0073) Die Alternative war unvollständig. An den häufigsten Ausgang so vorzeitiger Leidenschaftlichkeit, an den in Neurose, hatte der Vater nicht gedacht.
+> [31)](#freud-07-13-0073) Die Alternative war unvollständig. An den häufigsten Ausgang so vorzeitiger Leidenschaftlichkeit, an den in Neurose, hatte der Vater nicht gedacht.
 
 <!-- id: freud-07-13-0074 -->
 
@@ -1218,7 +1280,7 @@ Auf diese und ähnliche Anzeichen gestützt, wagte ich die Konstruktion, er habe
 <!-- gw-order: 107 -->
 <!-- gw-type: body -->
 
-Eine erneuerte Nachfrage bei der Mutter brachte außer der Bestätigung dieser Erzählung die Auskunft, daß er damals zwischen 3 und 4 Jahre alt war, und daß er die Strafe verdient, weil er jemanden gebissen hatte. Näheres erinnerte auch die Mutter nicht mehr; sie meinte recht unsicher, die von dem Kleinen beschädigte Person möge die Kinderfrau gewesen sein; von einem sexuellen Charakter des Delikts war in ihrer Mitteilung nicht die Rede.[¹](#freud-07-13-0169)
+Eine erneuerte Nachfrage bei der Mutter brachte außer der Bestätigung dieser Erzählung die Auskunft, daß er damals zwischen 3 und 4 Jahre alt war, und daß er die Strafe verdient, weil er jemanden gebissen hatte. Näheres erinnerte auch die Mutter nicht mehr; sie meinte recht unsicher, die von dem Kleinen beschädigte Person möge die Kinderfrau gewesen sein; von einem sexuellen Charakter des Delikts war in ihrer Mitteilung nicht die Rede.[³²](#freud-07-13-0169)
 
 <!-- id: freud-07-13-0169 -->
 
@@ -1228,12 +1290,29 @@ Eine erneuerte Nachfrage bei der Mutter brachte außer der Bestätigung dieser E
 <!-- gw-status: collated -->
 <!-- gw-order: 108 -->
 <!-- gw-note-anchor: freud-07-13-0074 -->
+<!-- gw-note-number: 32 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0074) Man hat es in den Psychoanalysen häufig mit solchen Begebenheiten aus den ersten Kinderjahren zu tun, in denen die infantile Sexualtätigkeit zu gipfeln scheint und häufig durch einen Unfall oder eine Bestrafung ein katastrophales Ende findet. Sie zeigen sich schattenhaft in Träumen an, werden oft so deutlich, daß man sie greifbar zu besitzen vermeint, aber sie entziehen sich doch der endgültigen Klarstellung, und wenn man nicht mit besonderer Vorsicht und mit Geschick verfährt, muß man es unentschieden lassen, ob eine solche Szene wirklich vorgefallen ist. Auf die richtige Spur der Deutung wird man durch die Erkenntnis geführt, daß von solchen Szenen mehr als eine Version, oft sehr verschiedenartige, in der unbewußten Phantasie des Patienten aufzuspüren sind. Wenn man in der Beurteilung der Realität nicht irregehen will, muß man sich vor allem daran erinnern, daß die „Kindheitserinnerungen“ der Menschen erst in einem späteren Alter (meist zur Zeit der Pubertät) festgestellt und dabei einem komplizierten Umarbeitungsprozeß unterzogen werden, welcher der Sagenbildung eines Volkes über seine Urgeschichte durchaus analog ist. Es läßt sich deutlich erkennen, daß der heranwachsende Mensch in diesen Phantasiebildungen über seine erste Kindheit das Andenken an seine autoerotische Betätigung zu verwischen sucht, indem er seine Erinnerungsspuren auf die Stufe der Objektliebe hebt, also wie ein richtiger Geschichtschreiber die Vergangenheit im Lichte der Gegenwart erblicken will. Daher die Überfülle von Verführungen und Attentaten in diesen Phantasien, wo die Wirklichkeit sich auf autoerotische Betätigung und auf Anregung dazu durch Zärtlichkeiten und Strafen beschränkt. Ferner wird man gewahr, daß der über seine Kindheit Phantasierende seine Erinnerungen sexualisiert, d. h., daß er banale Erlebnisse mit seiner Sexualbetätigung in Beziehung bringt, sein Sexualinteresse über sie ausdehnt, wobei er wahrscheinlich den Spuren des wirklich vorhandenen Zusammenhanges nachfährt. Daß es nicht die Absicht dieser Bemerkungen ist, die von mir behauptete Bedeutung der infantilen Sexualität nachträglich durch die Reduktion auf das Sexualinteresse der Pubertät herabzusetzen, wird mir jeder glauben, der die von mir mitgeteilte „Analyse der Phobie eines fünfjährigen Knaben“ im Gedächtnis hat. ich beabsichtige nur, technische Anweisungen zur Auflösung jener Phantasiebildungen zu geben, welche dazu bestimmt sind, das Bild jener infantilen Sexualbetätigung zu verfälschen.
-
-<!-- gw-navigation -->
-[↪](#freud-07-13-0171) [↪](#freud-07-13-0172)
+> [32)](#freud-07-13-0074) Man hat es in den Psychoanalysen häufig mit solchen Begebenheiten aus den ersten Kinderjahren zu tun, in denen die infantile Sexualtätigkeit zu gipfeln scheint und häufig durch einen Unfall oder eine Bestrafung ein katastrophales Ende findet. Sie zeigen sich schattenhaft in Träumen an, werden oft so deutlich, daß man sie greifbar zu besitzen vermeint, aber sie entziehen sich doch der endgültigen Klarstellung, und wenn man nicht mit besonderer Vorsicht und mit Geschick verfährt, muß man es unentschieden lassen, ob eine solche Szene wirklich vorgefallen ist. Auf die richtige Spur der Deutung wird man durch die Erkenntnis geführt, daß von solchen Szenen mehr als eine Version, oft sehr verschiedenartige, in der unbewußten Phantasie des Patienten aufzuspüren sind. Wenn man in der Beurteilung der Realität nicht irregehen will, muß man sich vor allem daran erinnern, daß die „Kindheitserinnerungen“ der Menschen erst in einem späteren Alter (meist zur Zeit der Pubertät) festgestellt und dabei einem komplizierten Umarbeitungsprozeß unterzogen werden, welcher der Sagenbildung eines Volkes über seine Urgeschichte durchaus analog ist. Es läßt sich deutlich erkennen, daß der heranwachsende Mensch in diesen Phantasiebildungen über seine erste Kindheit das Andenken an seine autoerotische Betätigung zu verwischen sucht, indem er seine Erinnerungsspuren auf die Stufe der Objektliebe hebt, also wie ein richtiger Geschichtschreiber die Vergangenheit im Lichte der Gegenwart erblicken will. Daher die Überfülle von Verführungen und Attentaten in diesen Phantasien, wo die Wirklichkeit sich auf autoerotische Betätigung und auf Anregung dazu durch Zärtlichkeiten und Strafen beschränkt. Ferner wird man gewahr, daß der über seine Kindheit Phantasierende seine Erinnerungen sexualisiert, d. h., daß er banale Erlebnisse mit seiner Sexualbetätigung in Beziehung bringt, sein Sexualinteresse über sie ausdehnt, wobei er wahrscheinlich den Spuren des wirklich vorhandenen Zusammenhanges nachfährt. Daß es nicht die Absicht dieser Bemerkungen ist, die von mir behauptete Bedeutung der infantilen Sexualität nachträglich durch die Reduktion auf das Sexualinteresse der Pubertät herabzusetzen, wird mir jeder glauben, der die von mir mitgeteilte „Analyse der Phobie eines fünfjährigen Knaben“ im Gedächtnis hat. ich beabsichtige nur, technische Anweisungen zur Auflösung jener Phantasiebildungen zu geben, welche dazu bestimmt sind, das Bild jener infantilen Sexualbetätigung zu verfälschen.
+>
+> <!-- id: freud-07-13-0171 -->
+> <!-- gw-pages: 428 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 109 -->
+> <!-- gw-note-anchor: freud-07-13-0074 -->
+> <!-- gw-note-head: freud-07-13-0169 -->
+> <!-- gw-type: note -->
+> <a id="freud-07-13-0171"></a>Nur selten ist man wie bei unserem Patienten in der glücklichen Lage, die tatsächliche Grundlage dieser Dichtungen über die Urzeit durch das unerschütterliche Zeugnis eines Erwachsenen festzustellen. Immerhin läßt die Aussage der Mutter den Weg für mehrfache Möglichkeiten offen. Daß sie die sexuelle Natur des Vergehens, für welches das Kind gestraft wurde, nicht proklamierte, mag seinen Grund in ihrer eigenen Zensur haben, welche bei allen Eltern gerade dieses Element aus der Vergangenheit ihrer Kinder auszuschalten bemüht ist. Es ist aber ebenso möglich, daß das Kind damals wegen einer banalen Unart nicht sexueller Natur von der Kinderfrau oder der Mutter selbst zurechtgewiesen und dann wegen seiner gewalttätigen Reaktion vom Vater gezüchtigt wurde. Die Kinderfrau oder eine andere dienende Person wird in solchen Phantasien regelmäßig durch die vornehmere der Mutter ersetzt. Wenn man sich in die Deutung der diesbezüglichen Träume des Patienten tiefer einließ, fand man die deutlichsten Hinweise auf eine episch zu nennende Dichtung, in welcher sexuelle Gelüste gegen Mutter und Schwester und der frühzeitige Tod dieser Schwester mit jener Züchtigung des kleinen Helden durch den Vater zusammengebracht wurden. Es gelang nicht, dieses Gewebe von Phantasieumhüllungen Faden für Faden abzuspinnen; gerade der therapeutische Erfolg war hier das Hindernis. Der Patient war hergestellt und das Leben forderte von ihm, mehrfache, ohnedies zu lange aufgeschobene, Aufgaben in Angriff zu nehmen, die mit der Fortsetzung der Kur nicht verträglich waren. Man mache mir also aus dieser Lücke in der Analyse keinen Vorwurf. Die wissenschaftliche Erforschung durch die Psychoanalyse ist ja heute nur ein Nebenerfolg der therapeutischen Bemühung, und darum ist die Ausbeute oft gerade bei unglücklich behandelten Fällen am größten.
+>
+> <!-- id: freud-07-13-0172 -->
+> <!-- gw-pages: 428 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 110 -->
+> <!-- gw-note-anchor: freud-07-13-0074 -->
+> <!-- gw-note-head: freud-07-13-0169 -->
+> <!-- gw-type: note -->
+> <a id="freud-07-13-0172"></a>Der Inhalt des kindlichen Sexuallebens besteht in der autoerotischen Betätigung der vorherrschenden Sexualkomponenten, in Spuren von Objektliebe und in der Bildung jenes Komplexes, den man den Kernkomplex der Neurosen nennen könnte, der die ersten zärtlichen wie feindseligen Regungen gegen Eltern und Geschwister umfaßt, nachdem die Wißbegierde des Kleinen, meist durch die Ankunft eines neuen Geschwisterchens, geweckt worden ist. Aus der Uniformität dieses Inhaltes und aus der Konstanz der späteren modifizierenden Einwirkungen erklärt es sich leicht, daß im allgemeinen stets die nämlichen Phantasien über die Kindheit gebildet werden, gleichgültig wieviel oder wie wenig Beiträge das wirkliche Erleben dazu gestellt hat. Es entspricht durchaus dem infantilen Kernkomplex, daß der Vater zur Rolle des sexuellen Gegners und des Störers der autoerotischen Sexualbetätigung gelangt, und die Wirklichkeit hat daran zumeist einen guten Anteil.
 
 <!-- id: freud-07-13-0075 -->
 
@@ -1241,42 +1320,10 @@ Eine erneuerte Nachfrage bei der Mutter brachte außer der Bestätigung dieser E
 
 <!-- gw-pages: 428,429,430 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 109 -->
+<!-- gw-order: 111 -->
 <!-- gw-type: body -->
 
 Indem ich die Diskussion dieser Kindheitsszene in die Fußnote verweise, führe ich an, daß durch deren Auftauchen seine Weigerung, an eine prähistorisch erworbene und später latent gewordene Wut gegen den geliebten Vater zu glauben, zuerst ins Wanken geriet. Ich hatte nur eine stärkere Wirkung erwartet, denn diese Begebenheit war ihm so oft auch vom Vater selbst erzählt worden, daß ihre Realität keinem Zweifel unterlag. Mit einer Fähigkeit, die Logik zu beugen, welche bei den sehr intelligenten Zwangskranken jedesmal höchst befremdend wirkt, machte er aber immer wieder gegen die Beweiskraft der Erzählung geltend, er erinnere sich doch nicht selbst daran. Er mußte sich also die Überzeugung, daß sein Verhältnis zum Vater wirklich jene unbewußte Ergänzung erforderte, erst auf dem schmerzhaften Wege der Übertragung erwerben. Es kam bald dazu, daß er mich und die Meinigen in Träumen, Tagesphantasien und Einfällen aufs gröblichste und unflätigste beschimpfte, während er mir doch mit Absicht niemals etwas anderes als die größte Ehrerbietung entgegenbrachte. Sein Benehmen während der Mitteilung dieser Beschimpfungen war das eines Verzweifelten. „Wie kommen Herr Professor dazu, sich von einem schmierigen, hergelaufenen Kerl wie ich so beschimpfen zu lassen? Sie müssen mich hinauswerfen; ich verdiene es nicht besser.“ Bei diesen Reden pflegte er vom Diwan aufzustehen und im Zimmer herumzulaufen, was er zuerst mit Feinfühligkeit motivierte; er bringe es nicht über sich, so gräßliche Dinge zu sagen, während er behaglich daliege. Er fand aber bald selbst die triftigere Erklärung, daß er sich meiner Nähe entziehe, aus Angst von mir geprügelt zu werden. Wenn er sitzen blieb, so benahm er sich wie einer, der sich in verzweifelter Angst vor maßlosen Züchtigungen schützen will; er stützte den Kopf in die Hände, deckte sein Gesicht mit dem Arme, lief plötzlich mit schmerzlich verzerrten Zügen davon usw. Er erinnerte, daß der Vater jähzornig gewesen war und in seiner Heftigkeit manchmal nicht mehr wußte, wieweit er gehen durfte. In solcher Schule des Leidens gewann er allmählich die ihm mangelnde Überzeugung, die sich jedem andern nicht persönlich Beteiligten wie selbstverständlich ergeben hätte; dann war aber auch der Weg zur Auflösung der Rattenvorstellung frei. Eine Fülle von bisher zurückgehaltenen tatsächlichen Mitteilungen wurde nun auf der Höhe der Kur zur Herstellung des Zusammenhanges verfügbar.
-
-<!-- id: freud-07-13-0171 -->
-
-<a id="freud-07-13-0171"></a>
-
-<!-- gw-pages: 428 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 110 -->
-<!-- gw-note-anchor: freud-07-13-0074 -->
-<!-- gw-note-head: freud-07-13-0169 -->
-<!-- gw-type: note -->
-
-> Nur selten ist man wie bei unserem Patienten in der glücklichen Lage, die tatsächliche Grundlage dieser Dichtungen über die Urzeit durch das unerschütterliche Zeugnis eines Erwachsenen festzustellen. Immerhin läßt die Aussage der Mutter den Weg für mehrfache Möglichkeiten offen. Daß sie die sexuelle Natur des Vergehens, für welches das Kind gestraft wurde, nicht proklamierte, mag seinen Grund in ihrer eigenen Zensur haben, welche bei allen Eltern gerade dieses Element aus der Vergangenheit ihrer Kinder auszuschalten bemüht ist. Es ist aber ebenso möglich, daß das Kind damals wegen einer banalen Unart nicht sexueller Natur von der Kinderfrau oder der Mutter selbst zurechtgewiesen und dann wegen seiner gewalttätigen Reaktion vom Vater gezüchtigt wurde. Die Kinderfrau oder eine andere dienende Person wird in solchen Phantasien regelmäßig durch die vornehmere der Mutter ersetzt. Wenn man sich in die Deutung der diesbezüglichen Träume des Patienten tiefer einließ, fand man die deutlichsten Hinweise auf eine episch zu nennende Dichtung, in welcher sexuelle Gelüste gegen Mutter und Schwester und der frühzeitige Tod dieser Schwester mit jener Züchtigung des kleinen Helden durch den Vater zusammengebracht wurden. Es gelang nicht, dieses Gewebe von Phantasieumhüllungen Faden für Faden abzuspinnen; gerade der therapeutische Erfolg war hier das Hindernis. Der Patient war hergestellt und das Leben forderte von ihm, mehrfache, ohnedies zu lange aufgeschobene, Aufgaben in Angriff zu nehmen, die mit der Fortsetzung der Kur nicht verträglich waren. Man mache mir also aus dieser Lücke in der Analyse keinen Vorwurf. Die wissenschaftliche Erforschung durch die Psychoanalyse ist ja heute nur ein Nebenerfolg der therapeutischen Bemühung, und darum ist die Ausbeute oft gerade bei unglücklich behandelten Fällen am größten.
-
-<!-- gw-navigation -->
-[↩](#freud-07-13-0169)
-
-<!-- id: freud-07-13-0172 -->
-
-<a id="freud-07-13-0172"></a>
-
-<!-- gw-pages: 428 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 111 -->
-<!-- gw-note-anchor: freud-07-13-0074 -->
-<!-- gw-note-head: freud-07-13-0169 -->
-<!-- gw-type: note -->
-
-> Der Inhalt des kindlichen Sexuallebens besteht in der autoerotischen Betätigung der vorherrschenden Sexualkomponenten, in Spuren von Objektliebe und in der Bildung jenes Komplexes, den man den Kernkomplex der Neurosen nennen könnte, der die ersten zärtlichen wie feindseligen Regungen gegen Eltern und Geschwister umfaßt, nachdem die Wißbegierde des Kleinen, meist durch die Ankunft eines neuen Geschwisterchens, geweckt worden ist. Aus der Uniformität dieses Inhaltes und aus der Konstanz der späteren modifizierenden Einwirkungen erklärt es sich leicht, daß im allgemeinen stets die nämlichen Phantasien über die Kindheit gebildet werden, gleichgültig wieviel oder wie wenig Beiträge das wirkliche Erleben dazu gestellt hat. Es entspricht durchaus dem infantilen Kernkomplex, daß der Vater zur Rolle des sexuellen Gegners und des Störers der autoerotischen Sexualbetätigung gelangt, und die Wirklichkeit hat daran zumeist einen guten Anteil.
-
-<!-- gw-navigation -->
-[↩](#freud-07-13-0169)
 
 <!-- id: freud-07-13-0076 -->
 
@@ -1298,7 +1345,7 @@ In der Darstellung desselben werde ich, wie angekündigt, aufs äußerste verkü
 <!-- gw-order: 113 -->
 <!-- gw-type: body -->
 
-Die Mitteilung aber, daß das Postfräulein in Z. die Nachnahme mit einigen für ihn schmeichelhaften Worten selbst erlegt hatte,[¹](#freud-07-13-0173) verstärkte die Identifizierung mit dem Vater auf einem andern Gebiete. Er trug jetzt nach, daß in dem kleinen Orte, wo sich auch das Postamt befand, die hübsche Wirtstochter dem schmucken jungen Offizier viel Entgegenkommen gezeigt hatte, so daß er sich vornehmen konnte, nach Schluß der Manöver dorthin zurückzukommen, um seine Chancen bei dem Mädchen zu verfolgen. Nun war ihr in dem Postfräulein eine Konkurrentin erstanden; er konnte, wie der Vater in seinem Eheroman, schwanken, welcher von beiden er nach dem Verlassen des Militärdienstes seine Gunst zuwenden sollte. Wir merken mit einem Male, daß seine sonderbare Unschlüssigkeit, ob er nach Wien reisen oder an den. Ort des Postamtes zurückkehren solle, seine beständigen Versuchungen, auf der Reise umzukehren (vgl. S. 396), nicht so sinnlos waren, wie sie uns zuerst erscheinen mußten. Für sein bewußtes Denken war die Anziehung des Ortes Z., an dem sich das Postamt befand, durch das Bedürfnis motiviert, dort mit Hilfe des Oberleutnants A. seinen Eid zu erfüllen. In Wirklichkeit war das im nämlichen Ort befindliche Postfräulein der Gegenstand seiner Sehnsucht und der Oberleutnant nur ein guter Ersatz für sie, da er am selben Ort gewohnt und selbst den militärischen Postdienst versehen hatte. Als er dann hörte, nicht der Oberleutnant A., sondern ein anderer Offizier B. habe an dem Tage bei der Post amtiert, zog er auch diesen in seine Kombination und konnte sein Schwanken zwischen den beiden ihm gnädig gesinnten Mädchen nun in den Delirien mit den beiden Offizieren wiederholen.[²](#freud-07-13-0174)
+Die Mitteilung aber, daß das Postfräulein in Z. die Nachnahme mit einigen für ihn schmeichelhaften Worten selbst erlegt hatte,[³³](#freud-07-13-0173) verstärkte die Identifizierung mit dem Vater auf einem andern Gebiete. Er trug jetzt nach, daß in dem kleinen Orte, wo sich auch das Postamt befand, die hübsche Wirtstochter dem schmucken jungen Offizier viel Entgegenkommen gezeigt hatte, so daß er sich vornehmen konnte, nach Schluß der Manöver dorthin zurückzukommen, um seine Chancen bei dem Mädchen zu verfolgen. Nun war ihr in dem Postfräulein eine Konkurrentin erstanden; er konnte, wie der Vater in seinem Eheroman, schwanken, welcher von beiden er nach dem Verlassen des Militärdienstes seine Gunst zuwenden sollte. Wir merken mit einem Male, daß seine sonderbare Unschlüssigkeit, ob er nach Wien reisen oder an den. Ort des Postamtes zurückkehren solle, seine beständigen Versuchungen, auf der Reise umzukehren (vgl. S. 396), nicht so sinnlos waren, wie sie uns zuerst erscheinen mußten. Für sein bewußtes Denken war die Anziehung des Ortes Z., an dem sich das Postamt befand, durch das Bedürfnis motiviert, dort mit Hilfe des Oberleutnants A. seinen Eid zu erfüllen. In Wirklichkeit war das im nämlichen Ort befindliche Postfräulein der Gegenstand seiner Sehnsucht und der Oberleutnant nur ein guter Ersatz für sie, da er am selben Ort gewohnt und selbst den militärischen Postdienst versehen hatte. Als er dann hörte, nicht der Oberleutnant A., sondern ein anderer Offizier B. habe an dem Tage bei der Post amtiert, zog er auch diesen in seine Kombination und konnte sein Schwanken zwischen den beiden ihm gnädig gesinnten Mädchen nun in den Delirien mit den beiden Offizieren wiederholen.[³⁴](#freud-07-13-0174)
 
 <!-- id: freud-07-13-0173 -->
 
@@ -1308,9 +1355,11 @@ Die Mitteilung aber, daß das Postfräulein in Z. die Nachnahme mit einigen für
 <!-- gw-status: collated -->
 <!-- gw-order: 114 -->
 <!-- gw-note-anchor: freud-07-13-0077 -->
+<!-- gw-note-number: 33 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0077) Vergessen wir nicht, daß er dies erfahren hatte, ehe der Hauptmann die (unberechtigte) Aufforderung der Rückzahlung an Oberleutnant A, an ihn richtete. Es ist dies der für das Verständnis unentbehrliche Punkt, durch dessen Unterdrückung er sich die heilloseste Verwirrung bereitete und mir eine Zeitlang den Einblick in den Sinn des Ganzen verwehrte.
+> [33)](#freud-07-13-0077) Vergessen wir nicht, daß er dies erfahren hatte, ehe der Hauptmann die (unberechtigte) Aufforderung der Rückzahlung an Oberleutnant A, an ihn richtete. Es ist dies der für das Verständnis unentbehrliche Punkt, durch dessen Unterdrückung er sich die heilloseste Verwirrung bereitete und mir eine Zeitlang den Einblick in den Sinn des Ganzen verwehrte.
 
 <!-- id: freud-07-13-0174 -->
 
@@ -1320,14 +1369,16 @@ Die Mitteilung aber, daß das Postfräulein in Z. die Nachnahme mit einigen für
 <!-- gw-status: collated -->
 <!-- gw-order: 115 -->
 <!-- gw-note-anchor: freud-07-13-0077 -->
+<!-- gw-note-number: 34 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0077) &#91;Zusatz 1923:&#93; Nachdem der Patient alles dazu getan hatte, die kleine Begebenheit von der Rückzahlung der Nachnahme für den Zwicker zu verwirren, ist es vielleicht auch meiner Darstellung nicht gelungen, sie ohne Rückstand durchsichtig zu machen. Ich reproduziere darum hier eine kleine Karte, durch die Mr. und Mrs. Strachey die Situation zu Ende der Waffenübung verdeutlichen wollten. Meine Übersetzer haben mit Recht bemerkt, daß das Benehmen des Patienten noch immer unverständlich ist, so lange man nicht ausdrücklich anführt, daß Oblt. A. früher am Ort des Postamtes Z. gewohnt und dort die militärische Post versehen hatte, daß er aber in den letzten Tagen der Übung dieses Amt an Obtl. B. abgegeben und nach A. versetzt worden war. Der „grausame“ Hauptmann wußte noch nichts von dieser Änderung daher sein Irrtum, die Nachnahme sei an Oblt. A. zurückzuzahlen.
-
-<!-- gw-figure -->
-![Karte zur Waffenübung](../../../assets/gw/07-440.png)
-
-Karte zur Waffenübung · GW VII, 432
+> [34)](#freud-07-13-0077) &#91;Zusatz 1923:&#93; Nachdem der Patient alles dazu getan hatte, die kleine Begebenheit von der Rückzahlung der Nachnahme für den Zwicker zu verwirren, ist es vielleicht auch meiner Darstellung nicht gelungen, sie ohne Rückstand durchsichtig zu machen. Ich reproduziere darum hier eine kleine Karte, durch die Mr. und Mrs. Strachey die Situation zu Ende der Waffenübung verdeutlichen wollten. Meine Übersetzer haben mit Recht bemerkt, daß das Benehmen des Patienten noch immer unverständlich ist, so lange man nicht ausdrücklich anführt, daß Oblt. A. früher am Ort des Postamtes Z. gewohnt und dort die militärische Post versehen hatte, daß er aber in den letzten Tagen der Übung dieses Amt an Obtl. B. abgegeben und nach A. versetzt worden war. Der „grausame“ Hauptmann wußte noch nichts von dieser Änderung daher sein Irrtum, die Nachnahme sei an Oblt. A. zurückzuzahlen.
+>
+> <!-- gw-figure -->
+> ![Karte zur Waffenübung](../../../assets/gw/07-440.png)
+>
+> Karte zur Waffenübung · GW VII, 432
 
 <!-- id: freud-07-13-0079 -->
 
@@ -1338,7 +1389,7 @@ Karte zur Waffenübung · GW VII, 432
 <!-- gw-order: 116 -->
 <!-- gw-type: body -->
 
-Bei der Aufklärung der Wirkungen, welche von der Rattenerzählung des Hauptmannes ausgingen, müssen wir uns enger an den Ablauf der Analyse halten. Es ergab sich zunächst eine außerordentliche Fülle von assoziativem Material, ohne daß vorläufig die Situation der Zwangsbildung durchsichtiger wurde. Die Vorstellung der mit den Ratten vollzogenen Strafe hatte eine Anzahl von Trieben gereizt, eine Menge von Erinnerungen geweckt, und die Ratten hatten darum in dem kurzen Intervalle zwischen der Erzählung des Hauptmannes und seiner Mahnung, das Geld zurückzugeben, eine Reihe von symbolischen Bedeutungen erworben, zu welchen in der Folgezeit immer neue hinzutraten. Mein Bericht über all dies kann freilich nur sehr unvollständig ausfallen. Die Rattenstrafe rüttelte vor allem die Analerotik auf, die in seiner Kindheit eine große Rolle gespielt hatte und durch jahrelang fortgesetzten Wurmreiz unterhalten worden war. Die Ratten kamen so zur Bedeutung: Geld,[¹](#freud-07-13-0184) welcher Zusammenhang sich durch den Einfall Raten zu Ratten anzeigte. Er hatte sich in seinen Zwangsdelirien eine förmliche Rattenwährung eingesetzt; z. B. als ich ihm auf Befragen den Preis einer Behandlungsstunde mitteilte, hieß es bei ihm, was ich ein halbes Jahr später erfuhr: soviel Gulden soviel Ratten. In diese Sprache wurde allmählich der ganze Komplex der Geldinteressen, die sich an die Erbschaft nach dem Vater knüpften, umgesetzt, d. h. alle dahin gehörigen Vorstellungen wurden über diese Wortbrücke Raten—Ratten ins Zwanghafte eingetragen und dem Unbewußten unterworfen. Diese Geldbedeutung der Ratten stützte sich überdies auf die Mahnung des Hauptmannes, den Betrag der Nachnahme zurückzugeben, mit Hilfe der Wortbrücke Spielratte, von der aus der Zugang zur Spielverfehlung des Vaters aufzufinden war.
+Bei der Aufklärung der Wirkungen, welche von der Rattenerzählung des Hauptmannes ausgingen, müssen wir uns enger an den Ablauf der Analyse halten. Es ergab sich zunächst eine außerordentliche Fülle von assoziativem Material, ohne daß vorläufig die Situation der Zwangsbildung durchsichtiger wurde. Die Vorstellung der mit den Ratten vollzogenen Strafe hatte eine Anzahl von Trieben gereizt, eine Menge von Erinnerungen geweckt, und die Ratten hatten darum in dem kurzen Intervalle zwischen der Erzählung des Hauptmannes und seiner Mahnung, das Geld zurückzugeben, eine Reihe von symbolischen Bedeutungen erworben, zu welchen in der Folgezeit immer neue hinzutraten. Mein Bericht über all dies kann freilich nur sehr unvollständig ausfallen. Die Rattenstrafe rüttelte vor allem die Analerotik auf, die in seiner Kindheit eine große Rolle gespielt hatte und durch jahrelang fortgesetzten Wurmreiz unterhalten worden war. Die Ratten kamen so zur Bedeutung: Geld,[³⁵](#freud-07-13-0184) welcher Zusammenhang sich durch den Einfall Raten zu Ratten anzeigte. Er hatte sich in seinen Zwangsdelirien eine förmliche Rattenwährung eingesetzt; z. B. als ich ihm auf Befragen den Preis einer Behandlungsstunde mitteilte, hieß es bei ihm, was ich ein halbes Jahr später erfuhr: soviel Gulden soviel Ratten. In diese Sprache wurde allmählich der ganze Komplex der Geldinteressen, die sich an die Erbschaft nach dem Vater knüpften, umgesetzt, d. h. alle dahin gehörigen Vorstellungen wurden über diese Wortbrücke Raten—Ratten ins Zwanghafte eingetragen und dem Unbewußten unterworfen. Diese Geldbedeutung der Ratten stützte sich überdies auf die Mahnung des Hauptmannes, den Betrag der Nachnahme zurückzugeben, mit Hilfe der Wortbrücke Spielratte, von der aus der Zugang zur Spielverfehlung des Vaters aufzufinden war.
 
 <!-- id: freud-07-13-0184 -->
 
@@ -1348,9 +1399,11 @@ Bei der Aufklärung der Wirkungen, welche von der Rattenerzählung des Hauptmann
 <!-- gw-status: collated -->
 <!-- gw-order: 117 -->
 <!-- gw-note-anchor: freud-07-13-0079 -->
+<!-- gw-note-number: 35 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0079) Vgl. „Charakter und Analerotik“ (Enthalten in Bd. VII dieser Gesamtausgabe).
+> [35)](#freud-07-13-0079) Vgl. „Charakter und Analerotik“ (Enthalten in Bd. VII dieser Gesamtausgabe).
 
 <!-- id: freud-07-13-0080 -->
 
@@ -1361,7 +1414,7 @@ Bei der Aufklärung der Wirkungen, welche von der Rattenerzählung des Hauptmann
 <!-- gw-order: 118 -->
 <!-- gw-type: body -->
 
-Die Ratte war ihm aber auch als Träger gefährlicher Infektionen bekannt und konnte darum als Symbol für die beim Militär so berechtigte Angst vor syphilitischer Infektion verwendet werden, wohinter allerlei Zweifel an der Lebensführung des Vaters während seiner militärischen Dienstzeit versteckt waren. In anderem Sinne: Träger der syphilitischen Infektion war der Penis selbst, und so wurde die Ratte zum Geschlechtsglied, für welche Verwendung sie noch ein anderes Anrecht geltend machen konnte. Der Penis, besonders der des kleinen Kindes, kann ohne weiteres als Wurm beschrieben werden, und in der Erzählung des Hauptmannes wühlten die Ratten im After, wie in seinen Kinderjahren die großen Spulwürmer. So ruhte die Penisbedeutung der Ratten wiederum auf der Analerotik. Die Ratte ist ohnedies ein schmutziges Tier, das sich von Exkrementen nährt und in Kanälen lebt, die den Abfall führen.[¹](#freud-07-13-0186) Es ist ziemlich überflüssig anzuführen, welcher Ausbreitung das Rattendelirium durch diese neue Bedeutung fähig wurde. „Soviel Ratten — soviel Gulden“, konnte z. B. als eine treffliche Charakteristik eines ihm sehr verhaßten weiblichen Gewerbes gelten. Hingegen ist es wohl nicht gleichgültig, daß die Einsetzung des Penis für die Ratte in der Erzählung des Hauptmannes eine Situation von Verkehr per anum ergab, die ihm in ihrer Beziehung auf Vater und Geliebte besonders widerlich erscheinen mußte. Trat diese Situation in der Zwangsandrohung wieder auf, welche sich nach der Mahnung des Hauptmannes bei ihm gestaltete, so erinnerte dies unverkennbar an gewisse bei den Südslawen gebräuchliche Flüche, deren Wortlaut man in der von F. S. Krauß herausgegebenen „Anthropophyteia“ nachlesen kann. All dieses Material und noch anderes reihte sich übrigens mit dem Deckeinfall „heiraten“ in das Gefüge der Rattendiskussion ein.
+Die Ratte war ihm aber auch als Träger gefährlicher Infektionen bekannt und konnte darum als Symbol für die beim Militär so berechtigte Angst vor syphilitischer Infektion verwendet werden, wohinter allerlei Zweifel an der Lebensführung des Vaters während seiner militärischen Dienstzeit versteckt waren. In anderem Sinne: Träger der syphilitischen Infektion war der Penis selbst, und so wurde die Ratte zum Geschlechtsglied, für welche Verwendung sie noch ein anderes Anrecht geltend machen konnte. Der Penis, besonders der des kleinen Kindes, kann ohne weiteres als Wurm beschrieben werden, und in der Erzählung des Hauptmannes wühlten die Ratten im After, wie in seinen Kinderjahren die großen Spulwürmer. So ruhte die Penisbedeutung der Ratten wiederum auf der Analerotik. Die Ratte ist ohnedies ein schmutziges Tier, das sich von Exkrementen nährt und in Kanälen lebt, die den Abfall führen.[³⁶](#freud-07-13-0186) Es ist ziemlich überflüssig anzuführen, welcher Ausbreitung das Rattendelirium durch diese neue Bedeutung fähig wurde. „Soviel Ratten — soviel Gulden“, konnte z. B. als eine treffliche Charakteristik eines ihm sehr verhaßten weiblichen Gewerbes gelten. Hingegen ist es wohl nicht gleichgültig, daß die Einsetzung des Penis für die Ratte in der Erzählung des Hauptmannes eine Situation von Verkehr per anum ergab, die ihm in ihrer Beziehung auf Vater und Geliebte besonders widerlich erscheinen mußte. Trat diese Situation in der Zwangsandrohung wieder auf, welche sich nach der Mahnung des Hauptmannes bei ihm gestaltete, so erinnerte dies unverkennbar an gewisse bei den Südslawen gebräuchliche Flüche, deren Wortlaut man in der von F. S. Krauß herausgegebenen „Anthropophyteia“ nachlesen kann. All dieses Material und noch anderes reihte sich übrigens mit dem Deckeinfall „heiraten“ in das Gefüge der Rattendiskussion ein.
 
 <!-- id: freud-07-13-0186 -->
 
@@ -1371,9 +1424,11 @@ Die Ratte war ihm aber auch als Träger gefährlicher Infektionen bekannt und ko
 <!-- gw-status: collated -->
 <!-- gw-order: 119 -->
 <!-- gw-note-anchor: freud-07-13-0080 -->
+<!-- gw-note-number: 36 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0080) Wer diese Sprünge der neurotischen Phantasie kopfschüttelnd ablehnen will, der sei an ähnliche Capriccios erinnert, in denen sich die Phantasie der Künstler gelegentlich ergeht, z. B. an die Diableries érotiques von Le Poitevin.
+> [36)](#freud-07-13-0080) Wer diese Sprünge der neurotischen Phantasie kopfschüttelnd ablehnen will, der sei an ähnliche Capriccios erinnert, in denen sich die Phantasie der Künstler gelegentlich ergeht, z. B. an die Diableries érotiques von Le Poitevin.
 
 <!-- id: freud-07-13-0081 -->
 
@@ -1384,7 +1439,7 @@ Die Ratte war ihm aber auch als Träger gefährlicher Infektionen bekannt und ko
 <!-- gw-order: 120 -->
 <!-- gw-type: body -->
 
-Daß die Erzählung von der Rattenstrafe bei unserem Patienten alle vorzeitlich unterdrückten Regungen eigensüchtiger und sexueller Grausamkeit in Aufruhr brachte, wird ja durch seine eigene Schilderung und durch seine Mimik bei der Wiedererzählung bezeugt. Doch fiel trotz all dieses reichen Materials so lange kein Licht auf die Bedeutung seiner Zwangsidee, bis eines Tages die Rattenmamsell aus Ibsens „Klein Eyolf“ auftauchte und die Folgerung unabweisbar machte, in vielen Ausgestaltungen seiner Zwangsdelirien bedeuteten die Ratten auch Kinder.[¹](#freud-07-13-0187) Forschte man nach der Entstehung dieser neuen Bedeutung, so stieß man sofort auf die ältesten und bedeutsamsten Wurzeln. Bei einem Besuche am Grabe des Vaters hatte er einmal ein großes Tier, das er für eine Ratte hielt, am Grabhügel vorbeihuschen gesehen.[²](#freud-07-13-0188) Er nahm an, sie käme aus dem Grabe des Vaters selbst und hätte soeben ihre Mahlzeit von seinem Leichnam eingenommen. Von der Vorstellung der Ratte bleibt als unzertrennlich, daß sie mit scharfen Zähnen nagt und beißt;[¹](#freud-07-13-0191) die Ratte ist aber nicht etwa ohne Strafe bissig, gefräßig und schmutzig, sondern sie wird von den Menschen, wie er oft mit Grausen gesehen hatte, grausam verfolgt und schonungslos erschlagen. Oft hatte er Mitleid mit solchen armen Ratten verspürt. Nun war er selbst ein so ekelhafter, schmutziger, kleiner Kerl gewesen, der in der Wut um sich beißen konnte und dafür fürchterlich gezüchtigt worden war (vgl. Seite 426). Er konnte wirklich sein ganz „natürlich Ebenbild“[²](#freud-07-13-0192) in der Ratte finden. Das Schicksal hatte ihm in der Erzählung des Hauptmannes sozusagen ein Komplexreizwort zugerufen, und er versäumte nicht, mit seiner Zwangsidee darauf zu reagieren.
+Daß die Erzählung von der Rattenstrafe bei unserem Patienten alle vorzeitlich unterdrückten Regungen eigensüchtiger und sexueller Grausamkeit in Aufruhr brachte, wird ja durch seine eigene Schilderung und durch seine Mimik bei der Wiedererzählung bezeugt. Doch fiel trotz all dieses reichen Materials so lange kein Licht auf die Bedeutung seiner Zwangsidee, bis eines Tages die Rattenmamsell aus Ibsens „Klein Eyolf“ auftauchte und die Folgerung unabweisbar machte, in vielen Ausgestaltungen seiner Zwangsdelirien bedeuteten die Ratten auch Kinder.[³⁷](#freud-07-13-0187) Forschte man nach der Entstehung dieser neuen Bedeutung, so stieß man sofort auf die ältesten und bedeutsamsten Wurzeln. Bei einem Besuche am Grabe des Vaters hatte er einmal ein großes Tier, das er für eine Ratte hielt, am Grabhügel vorbeihuschen gesehen.[³⁸](#freud-07-13-0188) Er nahm an, sie käme aus dem Grabe des Vaters selbst und hätte soeben ihre Mahlzeit von seinem Leichnam eingenommen. Von der Vorstellung der Ratte bleibt als unzertrennlich, daß sie mit scharfen Zähnen nagt und beißt;[³⁹](#freud-07-13-0191) die Ratte ist aber nicht etwa ohne Strafe bissig, gefräßig und schmutzig, sondern sie wird von den Menschen, wie er oft mit Grausen gesehen hatte, grausam verfolgt und schonungslos erschlagen. Oft hatte er Mitleid mit solchen armen Ratten verspürt. Nun war er selbst ein so ekelhafter, schmutziger, kleiner Kerl gewesen, der in der Wut um sich beißen konnte und dafür fürchterlich gezüchtigt worden war (vgl. Seite 426). Er konnte wirklich sein ganz „natürlich Ebenbild“[⁴⁰](#freud-07-13-0192) in der Ratte finden. Das Schicksal hatte ihm in der Erzählung des Hauptmannes sozusagen ein Komplexreizwort zugerufen, und er versäumte nicht, mit seiner Zwangsidee darauf zu reagieren.
 
 <!-- id: freud-07-13-0187 -->
 
@@ -1394,9 +1449,11 @@ Daß die Erzählung von der Rattenstrafe bei unserem Patienten alle vorzeitlich 
 <!-- gw-status: collated -->
 <!-- gw-order: 121 -->
 <!-- gw-note-anchor: freud-07-13-0081 -->
+<!-- gw-note-number: 37 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0081) Ibsens Rattenmamsell ist ja sicherlich von dem sagenhaften Rattenfänger von Hameln abgeleitet, der zuerst die Ratten ins Wasser lockt und dann mit denselben Mitteln die Kinder der Stadt auf Nimmerwiederkehr verführt. Auch Klein Eyolf stürzt sich unter dem Banne der Rattenmamsell ins Wasser. Die Ratte erscheint in der Sage überhaupt nicht so sehr als ekelhaftes, sondern als unheimliches, man möchte sagen chthonisches Tier, und wird zur Darstellung der Seelen Verstorbener verwendet.
+> [37)](#freud-07-13-0081) Ibsens Rattenmamsell ist ja sicherlich von dem sagenhaften Rattenfänger von Hameln abgeleitet, der zuerst die Ratten ins Wasser lockt und dann mit denselben Mitteln die Kinder der Stadt auf Nimmerwiederkehr verführt. Auch Klein Eyolf stürzt sich unter dem Banne der Rattenmamsell ins Wasser. Die Ratte erscheint in der Sage überhaupt nicht so sehr als ekelhaftes, sondern als unheimliches, man möchte sagen chthonisches Tier, und wird zur Darstellung der Seelen Verstorbener verwendet.
 
 <!-- id: freud-07-13-0188 -->
 
@@ -1406,9 +1463,39 @@ Daß die Erzählung von der Rattenstrafe bei unserem Patienten alle vorzeitlich 
 <!-- gw-status: collated -->
 <!-- gw-order: 122 -->
 <!-- gw-note-anchor: freud-07-13-0081 -->
+<!-- gw-note-number: 38 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0081) Eines der auf dem Wiener Zentralfriedhofe so häufigen Erdwiesel.
+> [38)](#freud-07-13-0081) Eines der auf dem Wiener Zentralfriedhofe so häufigen Erdwiesel.
+
+<!-- id: freud-07-13-0191 -->
+
+<a id="freud-07-13-0191"></a>
+
+<!-- gw-pages: 435 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 123 -->
+<!-- gw-note-anchor: freud-07-13-0081 -->
+<!-- gw-note-number: 39 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [39)](#freud-07-13-0081) „Doch dieser Schwelle Zauber zu zerspalten.<br>Bedarf ich eines Rattenzahns.<br>— — — — —<br>Noch einen Biß, so ist’s geschehn“ — sagt Mephisto.
+
+<!-- id: freud-07-13-0192 -->
+
+<a id="freud-07-13-0192"></a>
+
+<!-- gw-pages: 435 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 124 -->
+<!-- gw-note-anchor: freud-07-13-0081 -->
+<!-- gw-note-number: 40 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [40)](#freud-07-13-0081) Auerbachs Keller.
 
 <!-- id: freud-07-13-0082 -->
 
@@ -1416,7 +1503,7 @@ Daß die Erzählung von der Rattenstrafe bei unserem Patienten alle vorzeitlich 
 
 <!-- gw-pages: 435 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 123 -->
+<!-- gw-order: 125 -->
 <!-- gw-type: body -->
 
 Ratten waren also Kinder nach seinen frühesten und folgenschwersten Erfahrungen. Und nun brachte er eine Mitteilung, die er lange genug aus dem Zusammenhange ferngehalten hatte, die aber jetzt das Interesse, das er für Kinder haben mußte, voll aufklärte. Die Dame, die er durch so lange Jahre verehrte und zu heiraten sich doch nicht entschließen konnte, war infolge einer gynäkologischen Operation, der Entfernung beider Ovarien, zur Kinderlosigkeit verurteilt; es war dies sogar für ihn, der Kinder außerordentlich liebte, der Hauptgrund seines Schwankens.
@@ -1427,45 +1514,10 @@ Ratten waren also Kinder nach seinen frühesten und folgenschwersten Erfahrungen
 
 <!-- gw-pages: 435,436 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 124 -->
-<!-- gw-type: body -->
-
-Erst jetzt wurde es möglich, den unbegreiflichen Vorgang bei der Bildung seiner Zwangsidee zu verstehen; mit Zuhilfenahme der infantilen Sexualtheorien und der Symbolik, die man aus der Deutung von Träumen kennt, ließ sich alles sinnreich übersetzen. Als der Hauptmann auf der Nachmittagsrast, bei der er seinen Zwicker einbüßte, von der Rattenstrafe erzählte, packte ihn zuerst nur der grausam lüsterne Charakter der vorgestellten Situation. Aber sofort stellte sich die Verbindung mit jener Kinderszene her, in der er selbst gebissen hatte; der Hauptmann, der für solche Strafen eintreten konnte, rückte ihm an die Stelle des Vaters und zog einen Teil der wiederkehrenden Erbitterung auf sich, die sich damals gegen den grausamen Vater empört hatte. Die flüchtig auftauchende Idee, es könnte einer ihm lieben Person etwas dergleichen geschehen, wäre zu übersetzen durch die Wunschregung: Dir sollte man so etwas tun, die sich gegen den Erzähler, dahinter aber schon gegen den Vater richtete. Als ihm dann $1\frac{1}{2}$ Tage später[¹](#freud-07-13-0193) der Hauptmann das mit Nachnahme angelangte Paket überreicht und ihn mahnt, die 3 Kronen 80 Heller dem Oberleutnant A. zurückzugeben, weiß er bereits, daß der „grausame Vorgesetzte“ sich irrt, und daß er niemand anderem als dem Postfräulein verpflichtet ist. Es liegt ihm also nahe, eine höhnische Antwort zu bilden wie: Ja freilich, was fällt dir denn ein? oder: Ja, Schnecken, oder: Ja, einen Schmarren[²](#freud-07-13-0194) werd’ ich ihm das Geld zurückgeben, Antworten, die er nicht hätte aussprechen müssen. Aber aus dem unterdes aufgerührten Vaterkomplex und der Erinnerung an jene Infantilszene gestaltet sich ihm die Antwort: Ja, ich werde dem A. das Geld zurückgeben, wenn mein Vater und meine Geliebte Kinder bekommen, oder: So wahr mein Vater und die Dame Kinder bekommen können, so gewiß werde ich ihm das Geld zurückgeben. Also eine höhnende Beteuerung an eine unerfüllbare absurde Bedingung geknüpft.[³](#freud-07-13-0195)
-
-<!-- id: freud-07-13-0191 -->
-
-<a id="freud-07-13-0191"></a>
-
-<!-- gw-pages: 435 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 125 -->
-<!-- gw-note-anchor: freud-07-13-0081 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-13-0081) „Doch dieser Schwelle Zauber zu zerspalten.<br>Bedarf ich eines Rattenzahns.<br>— — — — —<br>Noch einen Biß, so ist’s geschehn“ — sagt Mephisto.
-
-<!-- id: freud-07-13-0192 -->
-
-<a id="freud-07-13-0192"></a>
-
-<!-- gw-pages: 435 -->
-<!-- gw-status: collated -->
 <!-- gw-order: 126 -->
-<!-- gw-note-anchor: freud-07-13-0081 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-07-13-0081) Auerbachs Keller.
-
-<!-- id: freud-07-13-0084 -->
-
-<a id="freud-07-13-0084"></a>
-
-<!-- gw-pages: 436,437 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 127 -->
 <!-- gw-type: body -->
 
-Aber nun war das Verbrechen begangen, die beiden ihm teuersten Personen, Vater und Geliebte, von ihm geschmäht; das forderte Strafe, und die Bestrafung bestand in dem Auferlegen eines unmöglich zu erfüllenden Eides, der den Wortlaut des Gehorsams gegen die unberechtigte Mahnung des Vorgesetzten einhielt: Jetzt mußt du wirklich dem A. das Geld zurückgeben. Im krampfhaften Gehorsam verdrängte er sein besseres Wissen, daß der Hauptmann seine Mahnung auf eine irrige Voraussetzung gründe: „Ja, du mußt dem A. das Geld zurückgeben, wie der Stellvertreter des Vaters verlangt hat. Der Vater kann nicht irren. “ Auch die Majestät kann nicht irren, und wenn sie einen Untertan mit einem ihm nicht gebührenden Titel angesprochen hat, so trägt er fortan diesen Titel.
+Erst jetzt wurde es möglich, den unbegreiflichen Vorgang bei der Bildung seiner Zwangsidee zu verstehen; mit Zuhilfenahme der infantilen Sexualtheorien und der Symbolik, die man aus der Deutung von Träumen kennt, ließ sich alles sinnreich übersetzen. Als der Hauptmann auf der Nachmittagsrast, bei der er seinen Zwicker einbüßte, von der Rattenstrafe erzählte, packte ihn zuerst nur der grausam lüsterne Charakter der vorgestellten Situation. Aber sofort stellte sich die Verbindung mit jener Kinderszene her, in der er selbst gebissen hatte; der Hauptmann, der für solche Strafen eintreten konnte, rückte ihm an die Stelle des Vaters und zog einen Teil der wiederkehrenden Erbitterung auf sich, die sich damals gegen den grausamen Vater empört hatte. Die flüchtig auftauchende Idee, es könnte einer ihm lieben Person etwas dergleichen geschehen, wäre zu übersetzen durch die Wunschregung: Dir sollte man so etwas tun, die sich gegen den Erzähler, dahinter aber schon gegen den Vater richtete. Als ihm dann $1\frac{1}{2}$ Tage später[⁴¹](#freud-07-13-0193) der Hauptmann das mit Nachnahme angelangte Paket überreicht und ihn mahnt, die 3 Kronen 80 Heller dem Oberleutnant A. zurückzugeben, weiß er bereits, daß der „grausame Vorgesetzte“ sich irrt, und daß er niemand anderem als dem Postfräulein verpflichtet ist. Es liegt ihm also nahe, eine höhnische Antwort zu bilden wie: Ja freilich, was fällt dir denn ein? oder: Ja, Schnecken, oder: Ja, einen Schmarren[⁴²](#freud-07-13-0194) werd’ ich ihm das Geld zurückgeben, Antworten, die er nicht hätte aussprechen müssen. Aber aus dem unterdes aufgerührten Vaterkomplex und der Erinnerung an jene Infantilszene gestaltet sich ihm die Antwort: Ja, ich werde dem A. das Geld zurückgeben, wenn mein Vater und meine Geliebte Kinder bekommen, oder: So wahr mein Vater und die Dame Kinder bekommen können, so gewiß werde ich ihm das Geld zurückgeben. Also eine höhnende Beteuerung an eine unerfüllbare absurde Bedingung geknüpft.[⁴³](#freud-07-13-0195)
 
 <!-- id: freud-07-13-0193 -->
 
@@ -1473,11 +1525,13 @@ Aber nun war das Verbrechen begangen, die beiden ihm teuersten Personen, Vater u
 
 <!-- gw-pages: 436 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 128 -->
+<!-- gw-order: 127 -->
 <!-- gw-note-anchor: freud-07-13-0083 -->
+<!-- gw-note-number: 41 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0083) Nicht am nächsten Abend, wie er zuerst erzählte. Es ist ganz unmöglich, daß der bestellte Zwicker noch am selben Tage angelangt wäre. Er verkürzt diese Zwischenzeit in der Erinnerung, weil in ihr die entscheidenden Gedankenverbindungen sich herstellten, und weil er die in sie fallende Begegnung mit dem Offizier verdrängt, der ihm vom freundlichen Benehmen des Postfräuleins erzählte.
+> [41)](#freud-07-13-0083) Nicht am nächsten Abend, wie er zuerst erzählte. Es ist ganz unmöglich, daß der bestellte Zwicker noch am selben Tage angelangt wäre. Er verkürzt diese Zwischenzeit in der Erinnerung, weil in ihr die entscheidenden Gedankenverbindungen sich herstellten, und weil er die in sie fallende Begegnung mit dem Offizier verdrängt, der ihm vom freundlichen Benehmen des Postfräuleins erzählte.
 
 <!-- id: freud-07-13-0194 -->
 
@@ -1485,11 +1539,13 @@ Aber nun war das Verbrechen begangen, die beiden ihm teuersten Personen, Vater u
 
 <!-- gw-pages: 436 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 129 -->
+<!-- gw-order: 128 -->
 <!-- gw-note-anchor: freud-07-13-0083 -->
+<!-- gw-note-number: 42 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0083) Wienerisch.
+> [42)](#freud-07-13-0083) Wienerisch.
 
 <!-- id: freud-07-13-0195 -->
 
@@ -1497,11 +1553,24 @@ Aber nun war das Verbrechen begangen, die beiden ihm teuersten Personen, Vater u
 
 <!-- gw-pages: 436 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 130 -->
+<!-- gw-order: 129 -->
 <!-- gw-note-anchor: freud-07-13-0083 -->
+<!-- gw-note-number: 43 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-07-13-0083) Die Absurdität bedeutet also auch in der Sprache des Zwangsdenkens Hohn sowie im Traume. Siehe Traumdeutung, 8. Aufl. S. 297.
+> [43)](#freud-07-13-0083) Die Absurdität bedeutet also auch in der Sprache des Zwangsdenkens Hohn sowie im Traume. Siehe Traumdeutung, 8. Aufl. S. 297.
+
+<!-- id: freud-07-13-0084 -->
+
+<a id="freud-07-13-0084"></a>
+
+<!-- gw-pages: 436,437 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 130 -->
+<!-- gw-type: body -->
+
+Aber nun war das Verbrechen begangen, die beiden ihm teuersten Personen, Vater und Geliebte, von ihm geschmäht; das forderte Strafe, und die Bestrafung bestand in dem Auferlegen eines unmöglich zu erfüllenden Eides, der den Wortlaut des Gehorsams gegen die unberechtigte Mahnung des Vorgesetzten einhielt: Jetzt mußt du wirklich dem A. das Geld zurückgeben. Im krampfhaften Gehorsam verdrängte er sein besseres Wissen, daß der Hauptmann seine Mahnung auf eine irrige Voraussetzung gründe: „Ja, du mußt dem A. das Geld zurückgeben, wie der Stellvertreter des Vaters verlangt hat. Der Vater kann nicht irren. “ Auch die Majestät kann nicht irren, und wenn sie einen Untertan mit einem ihm nicht gebührenden Titel angesprochen hat, so trägt er fortan diesen Titel.
 
 <!-- id: freud-07-13-0085 -->
 
@@ -1523,29 +1592,7 @@ Von diesem Vorgange gelangt in sein Bewußtsein nur undeutliche Kunde, aber die 
 <!-- gw-order: 132 -->
 <!-- gw-type: body -->
 
-Man vergegenwärtige sich noch die Konstellation, in welche die Bildung der großen Zwangsidee fiel. Er war durch lange Abstinenz sowie durch das freundliche Entgegenkommen, auf das der junge Offizier bei den Frauen rechnen darf, libidinös geworden, war überdies in einer gewissen Entfremdung von seiner Dame zur Waffenübung eingerückt. Diese Libidosteigerung machte ihn geneigt, den uralten Kampf gegen die Autorität des Vaters wieder aufzunehmen, und er getraute sich an sexuelle Befriedigung bei anderen Frauen zu denken. Die Zweifel am Andenken des Vaters und die Bedenken gegen den Wert der Geliebten hatten sich gesteigert; in solcher Verfassung ließ er sich zur Schmähung gegen beide hinreißen, und dann bestrafte er sich dafür. Er wiederholte damit ein altes Vorbild. Wenn er dann nach Schluß der Waffenübung so lange schwankt, ob er nach Wien reisen oder bleiben und den Eid erfüllen solle, so stellt er damit in einem die beiden Konflikte dar, die ihn von jeher bewegt hatten, ob er dem Vater gehorsam und ob er der Geliebten treu bleiben solle.[¹](#freud-07-13-0196)
-
-<!-- id: freud-07-13-0087 -->
-
-<a id="freud-07-13-0087"></a>
-
-<!-- gw-pages: 438 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 133 -->
-<!-- gw-type: body -->
-
-Noch ein Wort über die Deutung des Inhaltes der Sanktion: sonst wird an den beiden Personen die Rattenstrafe vollzogen. Sie ruht auf der Geltung zweier infantiler Sexualtheorien, über die ich an anderer Stelle Auskunft gegeben habe.[²](#freud-07-13-0197) Die erste dieser Theorien geht dahin, daß die Kinder aus dem After herauskommen; die zweite schließt konsequent mit der Möglichkeit an, daß Männer ebensowohl Kinder kriegen können wie Frauen. Nach den technischen Regeln der Traumdeutung kann das Aus-dem-Darm-Herauskommen durch seinen Gegensatz: ein In-den-Darm-Hineinkriechen (wie bei der Rattenstrafe) dargestellt werden und umgekehrt.
-
-<!-- id: freud-07-13-0088 -->
-
-<a id="freud-07-13-0088"></a>
-
-<!-- gw-pages: 438 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 134 -->
-<!-- gw-type: body -->
-
-Einfachere Lösungen für so schwere Zwangsideen oder Lösungen mit anderen Mitteln zu erwarten, ist man wohl nicht berechtigt. Mit der Lösung, die sich uns ergab, war das Rattendelirium beseitigt.
+Man vergegenwärtige sich noch die Konstellation, in welche die Bildung der großen Zwangsidee fiel. Er war durch lange Abstinenz sowie durch das freundliche Entgegenkommen, auf das der junge Offizier bei den Frauen rechnen darf, libidinös geworden, war überdies in einer gewissen Entfremdung von seiner Dame zur Waffenübung eingerückt. Diese Libidosteigerung machte ihn geneigt, den uralten Kampf gegen die Autorität des Vaters wieder aufzunehmen, und er getraute sich an sexuelle Befriedigung bei anderen Frauen zu denken. Die Zweifel am Andenken des Vaters und die Bedenken gegen den Wert der Geliebten hatten sich gesteigert; in solcher Verfassung ließ er sich zur Schmähung gegen beide hinreißen, und dann bestrafte er sich dafür. Er wiederholte damit ein altes Vorbild. Wenn er dann nach Schluß der Waffenübung so lange schwankt, ob er nach Wien reisen oder bleiben und den Eid erfüllen solle, so stellt er damit in einem die beiden Konflikte dar, die ihn von jeher bewegt hatten, ob er dem Vater gehorsam und ob er der Geliebten treu bleiben solle.[⁴⁴](#freud-07-13-0196)
 
 <!-- id: freud-07-13-0196 -->
 
@@ -1553,11 +1600,24 @@ Einfachere Lösungen für so schwere Zwangsideen oder Lösungen mit anderen Mitt
 
 <!-- gw-pages: 438 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 135 -->
+<!-- gw-order: 133 -->
 <!-- gw-note-anchor: freud-07-13-0086 -->
+<!-- gw-note-number: 44 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0086) Es ist vielleicht interessant hervorzuheben, daß der Gehorsam gegen den Vater wiederum mit der Abwendung von der Dame zusammenfällt. Wenn er bleibt und dem A. das Geld zurückgibt, so hat er die Buße gegen den Vater erfüllt und gleichzeitig seine Dame gegen die Anziehung eines anderen Magneten verlassen. Der Sieg in diesem Konflikte verbleibt der Dame, allerdings mit Unterstützung der normalen Besinnung.
+> [44)](#freud-07-13-0086) Es ist vielleicht interessant hervorzuheben, daß der Gehorsam gegen den Vater wiederum mit der Abwendung von der Dame zusammenfällt. Wenn er bleibt und dem A. das Geld zurückgibt, so hat er die Buße gegen den Vater erfüllt und gleichzeitig seine Dame gegen die Anziehung eines anderen Magneten verlassen. Der Sieg in diesem Konflikte verbleibt der Dame, allerdings mit Unterstützung der normalen Besinnung.
+
+<!-- id: freud-07-13-0087 -->
+
+<a id="freud-07-13-0087"></a>
+
+<!-- gw-pages: 438 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 134 -->
+<!-- gw-type: body -->
+
+Noch ein Wort über die Deutung des Inhaltes der Sanktion: sonst wird an den beiden Personen die Rattenstrafe vollzogen. Sie ruht auf der Geltung zweier infantiler Sexualtheorien, über die ich an anderer Stelle Auskunft gegeben habe.[⁴⁵](#freud-07-13-0197) Die erste dieser Theorien geht dahin, daß die Kinder aus dem After herauskommen; die zweite schließt konsequent mit der Möglichkeit an, daß Männer ebensowohl Kinder kriegen können wie Frauen. Nach den technischen Regeln der Traumdeutung kann das Aus-dem-Darm-Herauskommen durch seinen Gegensatz: ein In-den-Darm-Hineinkriechen (wie bei der Rattenstrafe) dargestellt werden und umgekehrt.
 
 <!-- id: freud-07-13-0197 -->
 
@@ -1565,11 +1625,24 @@ Einfachere Lösungen für so schwere Zwangsideen oder Lösungen mit anderen Mitt
 
 <!-- gw-pages: 438 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 136 -->
+<!-- gw-order: 135 -->
 <!-- gw-note-anchor: freud-07-13-0087 -->
+<!-- gw-note-number: 45 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0087) Vgl. „Über infantile Sexualtheorien“ (Bd. VII. dieser Gesamtausgabe).
+> [45)](#freud-07-13-0087) Vgl. „Über infantile Sexualtheorien“ (Bd. VII. dieser Gesamtausgabe).
+
+<!-- id: freud-07-13-0088 -->
+
+<a id="freud-07-13-0088"></a>
+
+<!-- gw-pages: 438 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 136 -->
+<!-- gw-type: body -->
+
+Einfachere Lösungen für so schwere Zwangsideen oder Lösungen mit anderen Mitteln zu erwarten, ist man wohl nicht berechtigt. Mit der Lösung, die sich uns ergab, war das Rattendelirium beseitigt.
 
 <!-- id: freud-07-13-0198 -->
 
@@ -1602,18 +1675,7 @@ Einfachere Lösungen für so schwere Zwangsideen oder Lösungen mit anderen Mitt
 <!-- gw-order: 139 -->
 <!-- gw-type: heading -->
 
-## a) Einige allgemeine Charaktere der Zwangsbildungen[¹](#freud-07-13-0200)
-
-<!-- id: freud-07-13-0092 -->
-
-<a id="freud-07-13-0092"></a>
-
-<!-- gw-pages: 439,440 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 140 -->
-<!-- gw-type: body -->
-
-Meine im Jahre 1896 gegebene Definition der Zwangsvorstellungen, sie seien „verwandelte, aus der Verdrängung wiederkehrende Vorwürfe, die sich immer auf eine sexuelle, mit Lust ausgeführte Aktion der Kinderjahre beziehen“,[²](#freud-07-13-0201) erscheint mir heute formell angreifbar, obwohl sie aus den besten Elementen zusammengesetzt ist. Sie strebte zu sehr nach Vereinheitlichung und nahm sich den Vorgang der Zwangskranken selbst zum Muster, welche mit der ihnen eigentümlichen Neigung zur Unbestimmtheit die verschiedenartigsten psychischen Bildungen als „Zwangsvorstellungen“ zusammenwerfen.[³](#freud-07-13-0202) Es ist in der Tat korrekter, von „Zwangsdenken“ zu sprechen und hervorzuheben, daß die Zwangsgebilde den Wert der verschiedenartigsten psychischen Akte haben können. Sie lassen sich als Wünsche, Versuchungen, Impulse, Reflexionen, Zweifel, Gebote und Verbote bestimmen. Die Kranken haben im allgemeinen das Bestreben, diese Bestimmtheit abzuschwächen und den seines Affektindex beraubten Inhalt als Zwangsvorstellung zu führen. Ein Beispiel für solche Behandlung eines Wunsches, der zur bloßen „Denkverbindung“ herabgesetzt werden sollte, bot uns unser Patient in einer der ersten Sitzungen (S. 402).
+## a) Einige allgemeine Charaktere der Zwangsbildungen[⁴⁶](#freud-07-13-0200)
 
 <!-- id: freud-07-13-0200 -->
 
@@ -1621,11 +1683,24 @@ Meine im Jahre 1896 gegebene Definition der Zwangsvorstellungen, sie seien „ve
 
 <!-- gw-pages: 439 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 141 -->
+<!-- gw-order: 140 -->
 <!-- gw-note-anchor: freud-07-13-0090 -->
+<!-- gw-note-number: 46 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0090) Verschiedene der hier und im nächsten Abschnitte behandelten Punkte sind in der Literatur der Zwangsneurose bereits erwähnt worden, wie man aus dem gründlichen Hauptwerke über diese Krankheitsform, dem 1904 veröffentlichten Buch von L. Löwenfeld, „Die psychischen Zwangserscheinungen“, ersehen kann.
+> [46)](#freud-07-13-0090) Verschiedene der hier und im nächsten Abschnitte behandelten Punkte sind in der Literatur der Zwangsneurose bereits erwähnt worden, wie man aus dem gründlichen Hauptwerke über diese Krankheitsform, dem 1904 veröffentlichten Buch von L. Löwenfeld, „Die psychischen Zwangserscheinungen“, ersehen kann.
+
+<!-- id: freud-07-13-0092 -->
+
+<a id="freud-07-13-0092"></a>
+
+<!-- gw-pages: 439,440 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 141 -->
+<!-- gw-type: body -->
+
+Meine im Jahre 1896 gegebene Definition der Zwangsvorstellungen, sie seien „verwandelte, aus der Verdrängung wiederkehrende Vorwürfe, die sich immer auf eine sexuelle, mit Lust ausgeführte Aktion der Kinderjahre beziehen“,[⁴⁷](#freud-07-13-0201) erscheint mir heute formell angreifbar, obwohl sie aus den besten Elementen zusammengesetzt ist. Sie strebte zu sehr nach Vereinheitlichung und nahm sich den Vorgang der Zwangskranken selbst zum Muster, welche mit der ihnen eigentümlichen Neigung zur Unbestimmtheit die verschiedenartigsten psychischen Bildungen als „Zwangsvorstellungen“ zusammenwerfen.[⁴⁸](#freud-07-13-0202) Es ist in der Tat korrekter, von „Zwangsdenken“ zu sprechen und hervorzuheben, daß die Zwangsgebilde den Wert der verschiedenartigsten psychischen Akte haben können. Sie lassen sich als Wünsche, Versuchungen, Impulse, Reflexionen, Zweifel, Gebote und Verbote bestimmen. Die Kranken haben im allgemeinen das Bestreben, diese Bestimmtheit abzuschwächen und den seines Affektindex beraubten Inhalt als Zwangsvorstellung zu führen. Ein Beispiel für solche Behandlung eines Wunsches, der zur bloßen „Denkverbindung“ herabgesetzt werden sollte, bot uns unser Patient in einer der ersten Sitzungen (S. 402).
 
 <!-- id: freud-07-13-0201 -->
 
@@ -1635,9 +1710,11 @@ Meine im Jahre 1896 gegebene Definition der Zwangsvorstellungen, sie seien „ve
 <!-- gw-status: collated -->
 <!-- gw-order: 142 -->
 <!-- gw-note-anchor: freud-07-13-0092 -->
+<!-- gw-note-number: 47 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0092) „Weitere Bemerkungen über die Abwehrneuropsychosen“ ‘Bd. I dieser Gesamtausgabe).
+> [47)](#freud-07-13-0092) „Weitere Bemerkungen über die Abwehrneuropsychosen“ (Bd. I dieser Gesamtausgabe).
 
 <!-- id: freud-07-13-0202 -->
 
@@ -1647,9 +1724,11 @@ Meine im Jahre 1896 gegebene Definition der Zwangsvorstellungen, sie seien „ve
 <!-- gw-status: collated -->
 <!-- gw-order: 143 -->
 <!-- gw-note-anchor: freud-07-13-0092 -->
+<!-- gw-note-number: 48 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-07-13-0092) Dieser Mangel der Definition wird im Aufsatze selbst verbessert. Es heißt darin: „Die wiederbelebten Erinnerungen und die aus ihnen gebildeten Vorwürfe treten aber niemals unverändert ins Bewußtsein ein, sondern was als Zwangsvorstellung und Zwangsaffekt bewußt wird, die pathogene Erinnerung für das bewußte Leben substituiert, sind Kompromißbildungen zwischen den verdrängten und den verdrängenden Vorstellungen“. In der Definition ist also ein besonderer Akzent auf das Wort „verwandelt“ zu legen.
+> [48)](#freud-07-13-0092) Dieser Mangel der Definition wird im Aufsatze selbst verbessert. Es heißt darin: „Die wiederbelebten Erinnerungen und die aus ihnen gebildeten Vorwürfe treten aber niemals unverändert ins Bewußtsein ein, sondern was als Zwangsvorstellung und Zwangsaffekt bewußt wird, die pathogene Erinnerung für das bewußte Leben substituiert, sind Kompromißbildungen zwischen den verdrängten und den verdrängenden Vorstellungen“. In der Definition ist also ein besonderer Akzent auf das Wort „verwandelt“ zu legen.
 
 <!-- id: freud-07-13-0093 -->
 
@@ -1671,18 +1750,7 @@ Man muß auch bald zugestehen, daß bisher nicht einmal die Phänomenologie des 
 <!-- gw-order: 145 -->
 <!-- gw-type: body -->
 
-Der Wert der sicherlich berechtigten Unterscheidung zwischen primärem und sekundärem Abwehrkampf wird in unerwarteter Weise durch die Erkenntnis eingeschränkt, daß die Kranken den Wortlaut ihrer eigenen Zwangsvorstellungen nicht kennen. Es klingt paradox, hat aber seinen guten Sinn. Im Verlaufe einer Psychoanalyse wächst nämlich nicht nur der Mut des Kranken, sondern gleichsam auch der seiner Krankheit; sie getraut sich deutlicherer Äußerungen. Um die bildliche Darstellung zu verlassen, es geht wohl so zu, daß der Kranke, der sich bisher erschreckt von der Wahrnehmung seiner krankhaften Produktionen abgewendet hatte, ihnen nun seine Aufmerksamkeit schenkt und sie deutlicher und ausführlicher erfährt.[¹](#freud-07-13-0203)
-
-<!-- id: freud-07-13-0095 -->
-
-<a id="freud-07-13-0095"></a>
-
-<!-- gw-pages: 441,442 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 146 -->
-<!-- gw-type: body -->
-
-Eine schärfere Kenntnis der Zwangsbildungen gewinnt man überdies auf zwei besonderen Wegen. Erstens macht man die Erfahrung, daß die Träume den eigentlichen Text des Zwangsgebotes u. dgl. bringen können, der im Wachen nur verstümmelt und entstellt, wie in einer verunstalteten Depesche, bekannt worden ist. Diese Texte treten im Traume als Reden auf, entgegen der Regel, daß Reden im Traume von Reden am Tage herrühren.[²](#freud-07-13-0204) Zweitens gewinnt man in der analytischen Verfolgung einer Krankengeschichte die Überzeugung, daß oft mehrere aufeinander folgende, aber im Wortlaute nicht identische Zwangsvorstellungen im Grunde doch eine und dieselbe sind. Die Zwangsvorstellung ist das erstemal glücklich abgewiesen worden, sie kehrt nun ein andermal in entstellter Form wieder, wird nicht erkannt und kann sich vielleicht gerade infolge ihrer Entstellung im Abwehrkampfe besser behaupten. Die ursprüngliche Form aber ist die richtige, die oft ihren Sinn ganz unverhüllt erkennen läßt. Hat man eine unverständliche Zwangsidee mühselig aufgeklärt, so kann man nicht selten vom Kranken hören, daß ein Einfall, Wunsch, Versuchung wie der konstruierte, wirklich vor der Zwangsidee einmal aufgetreten ist, aber sich nicht gehalten hat. Die Beispiele hiefür aus der Geschichte unseres Patienten würden leider zu umständlich ausfallen.
+Der Wert der sicherlich berechtigten Unterscheidung zwischen primärem und sekundärem Abwehrkampf wird in unerwarteter Weise durch die Erkenntnis eingeschränkt, daß die Kranken den Wortlaut ihrer eigenen Zwangsvorstellungen nicht kennen. Es klingt paradox, hat aber seinen guten Sinn. Im Verlaufe einer Psychoanalyse wächst nämlich nicht nur der Mut des Kranken, sondern gleichsam auch der seiner Krankheit; sie getraut sich deutlicherer Äußerungen. Um die bildliche Darstellung zu verlassen, es geht wohl so zu, daß der Kranke, der sich bisher erschreckt von der Wahrnehmung seiner krankhaften Produktionen abgewendet hatte, ihnen nun seine Aufmerksamkeit schenkt und sie deutlicher und ausführlicher erfährt.[⁴⁹](#freud-07-13-0203)
 
 <!-- id: freud-07-13-0203 -->
 
@@ -1690,11 +1758,24 @@ Eine schärfere Kenntnis der Zwangsbildungen gewinnt man überdies auf zwei beso
 
 <!-- gw-pages: 441 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 147 -->
+<!-- gw-order: 146 -->
 <!-- gw-note-anchor: freud-07-13-0094 -->
+<!-- gw-note-number: 49 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0094) Bei manchen Kranken geht die Abwendung ihrer Aufmerksamkeit so weit, daß sie den Inhalt einer Zwangsvorstellung überhaupt nicht angeben, eine Zwangshandlung, die sie unzählige Male ausgeführt, nicht beschreiben können.
+> [49)](#freud-07-13-0094) Bei manchen Kranken geht die Abwendung ihrer Aufmerksamkeit so weit, daß sie den Inhalt einer Zwangsvorstellung überhaupt nicht angeben, eine Zwangshandlung, die sie unzählige Male ausgeführt, nicht beschreiben können.
+
+<!-- id: freud-07-13-0095 -->
+
+<a id="freud-07-13-0095"></a>
+
+<!-- gw-pages: 441,442 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 147 -->
+<!-- gw-type: body -->
+
+Eine schärfere Kenntnis der Zwangsbildungen gewinnt man überdies auf zwei besonderen Wegen. Erstens macht man die Erfahrung, daß die Träume den eigentlichen Text des Zwangsgebotes u. dgl. bringen können, der im Wachen nur verstümmelt und entstellt, wie in einer verunstalteten Depesche, bekannt worden ist. Diese Texte treten im Traume als Reden auf, entgegen der Regel, daß Reden im Traume von Reden am Tage herrühren.[⁵⁰](#freud-07-13-0204) Zweitens gewinnt man in der analytischen Verfolgung einer Krankengeschichte die Überzeugung, daß oft mehrere aufeinander folgende, aber im Wortlaute nicht identische Zwangsvorstellungen im Grunde doch eine und dieselbe sind. Die Zwangsvorstellung ist das erstemal glücklich abgewiesen worden, sie kehrt nun ein andermal in entstellter Form wieder, wird nicht erkannt und kann sich vielleicht gerade infolge ihrer Entstellung im Abwehrkampfe besser behaupten. Die ursprüngliche Form aber ist die richtige, die oft ihren Sinn ganz unverhüllt erkennen läßt. Hat man eine unverständliche Zwangsidee mühselig aufgeklärt, so kann man nicht selten vom Kranken hören, daß ein Einfall, Wunsch, Versuchung wie der konstruierte, wirklich vor der Zwangsidee einmal aufgetreten ist, aber sich nicht gehalten hat. Die Beispiele hiefür aus der Geschichte unseres Patienten würden leider zu umständlich ausfallen.
 
 <!-- id: freud-07-13-0204 -->
 
@@ -1704,9 +1785,11 @@ Eine schärfere Kenntnis der Zwangsbildungen gewinnt man überdies auf zwei beso
 <!-- gw-status: collated -->
 <!-- gw-order: 148 -->
 <!-- gw-note-anchor: freud-07-13-0095 -->
+<!-- gw-note-number: 50 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0095) Vgl. „Traumdeutung“, 8. Aufl. S. 285.
+> [50)](#freud-07-13-0095) Vgl. „Traumdeutung“, 8. Aufl. S. 285.
 
 <!-- id: freud-07-13-0096 -->
 
@@ -1750,29 +1833,7 @@ Wenn behauptet wird, daß die Zwangsgedanken eine Entstellung erfahren haben äh
 <!-- gw-order: 152 -->
 <!-- gw-type: body -->
 
-Eine seiner ältesten und beliebtesten Zwangsideen (vom Wert einer Mahnung oder Warnung) lautete z. B.: Wenn ich die Dame heirate, geschieht dem Vater ein Unglück (im Jenseits). Setzen wir die übersprungenen und aus der Analyse bekannten Zwischenglieder ein, so lautet der Gedankengang: Wenn der Vater lebte, so würde er über meinen Vorsatz, die Dame zu heiraten, ebenso wütend werden wie damals in der Kinderszene, so daß ich wiederum eine Wut gegen ihn bekäme und ihm alles Böse wünschte, was sich kraft der Allmacht[¹](#freud-07-13-0206) meiner Wünsche an ihm erfüllen müßte.
-
-<!-- id: freud-07-13-0099 -->
-
-<a id="freud-07-13-0099"></a>
-
-<!-- gw-pages: 444 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 153 -->
-<!-- gw-type: body -->
-
-Oder ein anderer Fall von elliptischer Auflösung, gleichfalls einer Warnung oder eines asketischen Verbotes. Er hatte eine herzige kleine Nichte, die er sehr liebte. Eines Tages bekam er die Idee: Wenn du dir einen Koitus gestattest, wird der Ella ein Unglück geschehen (sterben). Mit Einsetzung des Ausgelassenen: Bei jedem Koitus, auch mit einer Fremden, mußt du doch daran denken, daß der Sexualverkehr in deiner Ehe nie ein Kind zur Folge haben wird (die Sterilität seiner Geliebten). Das wird dir so leid tun, daß du auf die kleine Ella neidisch werden und der Schwester das Kind nicht gönnen wirst. Diese neidischen Regungen müssen den Tod des Kindes zur Folge haben.[²](#freud-07-13-0207)
-
-<!-- id: freud-07-13-0100 -->
-
-<a id="freud-07-13-0100"></a>
-
-<!-- gw-pages: 444,445 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 154 -->
-<!-- gw-type: body -->
-
-Die elliptische Entstellungstechnik scheint für die Zwangsneurose typisch zu sein; ich bin ihr auch bei den Zwangsgedanken anderer Patienten begegnet. Besonders durchsichtig und durch eine gewisse Ähnlichkeit mit der Struktur der Rattenvorstellung interessant war ein Fall von Zweifel bei einer wesentlich an Zwangshandlungen leidenden Dame. Sie ging mit ihrem Manne in Nürnberg spazieren und ließ sich von ihm in einen Laden begleiten, in dem sie verschiedene Gegenstände für ihr Kind, darunter auch einen Kamm, einkaufte. Der Mann, dem das Wählen zu lange dauerte, gab an, er habe auf dem Wege einige Münzen bei einem Antiquar gesehen, die er erwerben wolle; er werde sie nach dem Kaufe aus diesem Laden abholen. Er blieb aber nach ihrer Schätzung viel zu lange aus. Als er wiederkam und auf die Frage, wo er sich aufgehalten, antwortete: Eben bei jenem Antiquar, bekam sie in demselben Momente den quälenden Zweifel, ob sie den fürs Kind gekauften Kamm nicht vielmehr seit jeher besessen habe. Natürlich verstand sie den simplen Zusammenhang nicht aufzudecken. Wir können gar nicht anders als diesen Zweifel für einen verschobenen erklären und den vollständigen unbewußten Gedanken in folgender. Art konstruieren: Wenn es wahr ist, daß du nur beim Antiquar warst, wenn ich das glauben soll, dann kann ich ebenso glauben, daß ich diesen eben gekauften Kamm schon seit Jahren besitze. Also eine höhnische persiflierende Gleichstellung, ähnlich wie der Gedanke unseres Patienten: Ja, so gewiß die Beiden (Vater und Dame) Kinder bekommen werden, so gewiß werde ich dem A. das Geld zurückgeben. Bei der Dame hing der Zweifel an der ihr unbewußten Eifersucht, die sie annehmen ließ, ihr Mann habe das Intervall zu einem galanten Besuch benutzt.
+Eine seiner ältesten und beliebtesten Zwangsideen (vom Wert einer Mahnung oder Warnung) lautete z. B.: Wenn ich die Dame heirate, geschieht dem Vater ein Unglück (im Jenseits). Setzen wir die übersprungenen und aus der Analyse bekannten Zwischenglieder ein, so lautet der Gedankengang: Wenn der Vater lebte, so würde er über meinen Vorsatz, die Dame zu heiraten, ebenso wütend werden wie damals in der Kinderszene, so daß ich wiederum eine Wut gegen ihn bekäme und ihm alles Böse wünschte, was sich kraft der Allmacht[⁵¹](#freud-07-13-0206) meiner Wünsche an ihm erfüllen müßte.
 
 <!-- id: freud-07-13-0206 -->
 
@@ -1780,11 +1841,24 @@ Die elliptische Entstellungstechnik scheint für die Zwangsneurose typisch zu se
 
 <!-- gw-pages: 444 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 155 -->
+<!-- gw-order: 153 -->
 <!-- gw-note-anchor: freud-07-13-0205 -->
+<!-- gw-note-number: 51 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0205) Über diese „Allmacht‘ siehe später.
+> [51)](#freud-07-13-0205) Über diese „Allmacht‘ siehe später.
+
+<!-- id: freud-07-13-0099 -->
+
+<a id="freud-07-13-0099"></a>
+
+<!-- gw-pages: 444 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 154 -->
+<!-- gw-type: body -->
+
+Oder ein anderer Fall von elliptischer Auflösung, gleichfalls einer Warnung oder eines asketischen Verbotes. Er hatte eine herzige kleine Nichte, die er sehr liebte. Eines Tages bekam er die Idee: Wenn du dir einen Koitus gestattest, wird der Ella ein Unglück geschehen (sterben). Mit Einsetzung des Ausgelassenen: Bei jedem Koitus, auch mit einer Fremden, mußt du doch daran denken, daß der Sexualverkehr in deiner Ehe nie ein Kind zur Folge haben wird (die Sterilität seiner Geliebten). Das wird dir so leid tun, daß du auf die kleine Ella neidisch werden und der Schwester das Kind nicht gönnen wirst. Diese neidischen Regungen müssen den Tod des Kindes zur Folge haben.[⁵²](#freud-07-13-0207)
 
 <!-- id: freud-07-13-0207 -->
 
@@ -1792,11 +1866,24 @@ Die elliptische Entstellungstechnik scheint für die Zwangsneurose typisch zu se
 
 <!-- gw-pages: 444 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 156 -->
+<!-- gw-order: 155 -->
 <!-- gw-note-anchor: freud-07-13-0099 -->
+<!-- gw-note-number: 52 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0099) An die Verwendung der Auslassungstechnik beim Witze will ich durch einige Beispiele erinnern, die ich einer Schrift von mir entnehme. &#91;Der Witz und seine Beziehung zum Unbewußten, 1905; 4. Aufl. 1925, S. 63. Enthalten in Bd. VI dieser Gesamtausgabe.) „In Wien lebt ein geistreicher und kampflustiger Schriftsteller, der sich durch die Schärfe seiner Invektive wiederholt körperliche Mißhandlungen von seiten der Angegriffenen zugezogen hat. Als einmal eine neue Missetat eines seiner habituellen Gegner beredet wurde, äußerte ein Dritter: Wenn der X. das hört, bekommt er eine Ohrfeige..... Der Widersinn vergeht, wenn man in die Lücke einsetzt: Dann schreibt er einen so bissigen Artikel gegen den Betreffenden, daß“ usw. — Dieser elliptische Witz zeigt auch inhaltliche Übereinstimmung mit dem obigen ersten Beispiel.
+> [52)](#freud-07-13-0099) An die Verwendung der Auslassungstechnik beim Witze will ich durch einige Beispiele erinnern, die ich einer Schrift von mir entnehme. &#91;Der Witz und seine Beziehung zum Unbewußten, 1905; 4. Aufl. 1925, S. 63. Enthalten in Bd. VI dieser Gesamtausgabe.&#93; „In Wien lebt ein geistreicher und kampflustiger Schriftsteller, der sich durch die Schärfe seiner Invektive wiederholt körperliche Mißhandlungen von seiten der Angegriffenen zugezogen hat. Als einmal eine neue Missetat eines seiner habituellen Gegner beredet wurde, äußerte ein Dritter: Wenn der X. das hört, bekommt er eine Ohrfeige..... Der Widersinn vergeht, wenn man in die Lücke einsetzt: Dann schreibt er einen so bissigen Artikel gegen den Betreffenden, daß“ usw. — Dieser elliptische Witz zeigt auch inhaltliche Übereinstimmung mit dem obigen ersten Beispiel.
+
+<!-- id: freud-07-13-0100 -->
+
+<a id="freud-07-13-0100"></a>
+
+<!-- gw-pages: 444,445 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 156 -->
+<!-- gw-type: body -->
+
+Die elliptische Entstellungstechnik scheint für die Zwangsneurose typisch zu sein; ich bin ihr auch bei den Zwangsgedanken anderer Patienten begegnet. Besonders durchsichtig und durch eine gewisse Ähnlichkeit mit der Struktur der Rattenvorstellung interessant war ein Fall von Zweifel bei einer wesentlich an Zwangshandlungen leidenden Dame. Sie ging mit ihrem Manne in Nürnberg spazieren und ließ sich von ihm in einen Laden begleiten, in dem sie verschiedene Gegenstände für ihr Kind, darunter auch einen Kamm, einkaufte. Der Mann, dem das Wählen zu lange dauerte, gab an, er habe auf dem Wege einige Münzen bei einem Antiquar gesehen, die er erwerben wolle; er werde sie nach dem Kaufe aus diesem Laden abholen. Er blieb aber nach ihrer Schätzung viel zu lange aus. Als er wiederkam und auf die Frage, wo er sich aufgehalten, antwortete: Eben bei jenem Antiquar, bekam sie in demselben Momente den quälenden Zweifel, ob sie den fürs Kind gekauften Kamm nicht vielmehr seit jeher besessen habe. Natürlich verstand sie den simplen Zusammenhang nicht aufzudecken. Wir können gar nicht anders als diesen Zweifel für einen verschobenen erklären und den vollständigen unbewußten Gedanken in folgender. Art konstruieren: Wenn es wahr ist, daß du nur beim Antiquar warst, wenn ich das glauben soll, dann kann ich ebenso glauben, daß ich diesen eben gekauften Kamm schon seit Jahren besitze. Also eine höhnische persiflierende Gleichstellung, ähnlich wie der Gedanke unseres Patienten: Ja, so gewiß die Beiden (Vater und Dame) Kinder bekommen werden, so gewiß werde ich dem A. das Geld zurückgeben. Bei der Dame hing der Zweifel an der ihr unbewußten Eifersucht, die sie annehmen ließ, ihr Mann habe das Intervall zu einem galanten Besuch benutzt.
 
 <!-- id: freud-07-13-0101 -->
 
@@ -1873,7 +1960,7 @@ Ich war natürlich nicht in der Lage, alle seine älteren Wundergeschichten rati
 <!-- gw-order: 163 -->
 <!-- gw-type: body -->
 
-Unverkennbar, daß es ihm ein Bedürfnis war, im Erleben solche Stützpunkte für seinen Aberglauben zu finden, daß er darum die bekannten unerklärlichen Zufälligkeiten des Alltags so sehr beachtete und mit dem unbewußten Tun nachhalf, wo diese nicht ausreichten. Dies Bedürfnis habe ich bei vielen anderen Zwangskranken gefunden und vermute es bei noch mehreren. Es scheint mir aus dem psychologischen Charakter der Zwangsneurose gut erklärlich. Wie ich vorhin (S. 417) auseinandergesetzt, erfolgt bei dieser Störung die Verdrängung nicht durch Amnesie, sondern durch Zerreißung von kausalen Zusammenhängen infolge von Affektentziehung. Eine gewisse mahnende Kraft — die ich an anderer Stelle mit einer endopsychischen Wahrnehmung verglichen habe[¹](#freud-07-13-0208) — scheint nun diesen verdrängten Beziehungen zu verbleiben, so daß sie auf dem Wege der Projektion in die Außenwelt eingetragen werden und dort Zeugnis ablegen für das im Psychischen Unterbliebene.
+Unverkennbar, daß es ihm ein Bedürfnis war, im Erleben solche Stützpunkte für seinen Aberglauben zu finden, daß er darum die bekannten unerklärlichen Zufälligkeiten des Alltags so sehr beachtete und mit dem unbewußten Tun nachhalf, wo diese nicht ausreichten. Dies Bedürfnis habe ich bei vielen anderen Zwangskranken gefunden und vermute es bei noch mehreren. Es scheint mir aus dem psychologischen Charakter der Zwangsneurose gut erklärlich. Wie ich vorhin (S. 417) auseinandergesetzt, erfolgt bei dieser Störung die Verdrängung nicht durch Amnesie, sondern durch Zerreißung von kausalen Zusammenhängen infolge von Affektentziehung. Eine gewisse mahnende Kraft — die ich an anderer Stelle mit einer endopsychischen Wahrnehmung verglichen habe[⁵³](#freud-07-13-0208) — scheint nun diesen verdrängten Beziehungen zu verbleiben, so daß sie auf dem Wege der Projektion in die Außenwelt eingetragen werden und dort Zeugnis ablegen für das im Psychischen Unterbliebene.
 
 <!-- id: freud-07-13-0208 -->
 
@@ -1883,9 +1970,11 @@ Unverkennbar, daß es ihm ein Bedürfnis war, im Erleben solche Stützpunkte fü
 <!-- gw-status: collated -->
 <!-- gw-order: 164 -->
 <!-- gw-note-anchor: freud-07-13-0107 -->
+<!-- gw-note-number: 53 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0107) Zur Psychopathologie des Alltagslebens. (Diese Gesamtausgabe Bd. IV, S. 287.)
+> [53)](#freud-07-13-0107) Zur Psychopathologie des Alltagslebens. (Diese Gesamtausgabe Bd. IV, S. 287.)
 
 <!-- id: freud-07-13-0108 -->
 
@@ -1907,7 +1996,21 @@ Ein anderes den Zwangskranken gemeinsames seelisches Bedürfnis, das mit dem ebe
 <!-- gw-order: 166 -->
 <!-- gw-type: body -->
 
-Die Vorliebe der Zwangskranken für die Unsicherheit und den Zweifel wird für sie zum Motiv, um ihre Gedanken vorzugsweise an jene Themen zu heften, wo die Unsicherheit eine allgemein menschliche ist, unser Wissen oder unser Urteil durch Notwendigkeit dem Zweifel ausgesetzt bleiben mußte. Solche Themen sind vor allem: Die Abstammung vom Vater, die Lebensdauer, das Leben nach dem Tode und das Gedächtnis, dem wir ja Glauben zu schenken pflegen, ohne für seine Verläßlichkeit die mindeste Gewähr zu besitzen.[¹](#freud-07-13-0209)
+Die Vorliebe der Zwangskranken für die Unsicherheit und den Zweifel wird für sie zum Motiv, um ihre Gedanken vorzugsweise an jene Themen zu heften, wo die Unsicherheit eine allgemein menschliche ist, unser Wissen oder unser Urteil durch Notwendigkeit dem Zweifel ausgesetzt bleiben mußte. Solche Themen sind vor allem: Die Abstammung vom Vater, die Lebensdauer, das Leben nach dem Tode und das Gedächtnis, dem wir ja Glauben zu schenken pflegen, ohne für seine Verläßlichkeit die mindeste Gewähr zu besitzen.[⁵⁴](#freud-07-13-0209)
+
+<!-- id: freud-07-13-0209 -->
+
+<a id="freud-07-13-0209"></a>
+
+<!-- gw-pages: 450 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 167 -->
+<!-- gw-note-anchor: freud-07-13-0109 -->
+<!-- gw-note-number: 54 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [54)](#freud-07-13-0109) Lichtenberg: „Ob der Mond bewohnt ist, weiß der Astronom ungefähr mit der Zuverlässigkeit, mit der er weiß, wer sein Vater war, aber nicht mit der, woher er weiß, wer seine Mutter gewesen ist.“ — Es war ein großer Kulturfortschritt, als die Menschen sich entschlossen, den Schluß neben das Zeugnis der Sinne zu stellen und vom Mutterrecht zum Vaterrecht überzugehen. — Prähistorische Figuren, in denen eine kleinere Gestalt auf dem Kopfe einer größeren sitzt, stellen die Abstammung vom Vater dar: die mutterlose Athene entspringt aus dem Haupte des Zeus. Noch in unserer Sprache heißt der Zeuge vor Gericht, der etwas beglaubigt, nach dem männlichen Anteil am Geschäfte der Fortpflanzung, und schon in den Hieroglyphen wird der Zeuge mit dem Bilde der männlichen Genitalien geschrieben.
 
 <!-- id: freud-07-13-0110 -->
 
@@ -1915,7 +2018,7 @@ Die Vorliebe der Zwangskranken für die Unsicherheit und den Zweifel wird für s
 
 <!-- gw-pages: 450 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 167 -->
+<!-- gw-order: 168 -->
 <!-- gw-type: body -->
 
 Der Unsicherheit des Gedächtnisses bedient sich die Zwangsneurose in ausgiebigster Weise zur Symptombildung; welche Rolle Lebensdauer und Jenseits inhaltlich im Denken der Kranken spielen, werden wir bald erfahren. Ich will als passendsten Übergang vorher noch jenen Zug des Aberglaubens bei unserem Patienten besprechen, dessen Erwähnung an einer früheren Stelle (S. 444) gewiß bei mehr als einem Leser Befremden erregt haben wird.
@@ -1926,33 +2029,10 @@ Der Unsicherheit des Gedächtnisses bedient sich die Zwangsneurose in ausgiebigs
 
 <!-- gw-pages: 450,451 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 168 -->
-<!-- gw-type: body -->
-
-Ich meine die von ihm behauptete Allmacht seiner Gedanken und Gefühle, guten und bösen Wünsche. Die Versuchung, diese Idee für einen Wahn zu erklären, welcher das Maß der Zwangsneurose überschreitet, ist gewiß nicht gering; allein ich habe dieselbe Überzeugung bei einem andern Zwangskranken gefunden, der seit langem hergestellt ist und sich normal betätigt, und eigentlich benehmen sich alle Zwangsneurotiker so, als ob sie diese Überzeugung teilten. Es wird unsere Aufgabe sein, diese Überschätzung aufzuklären. Nehmen wir ohneweiters an, daß in diesem Glauben ein Stück des alten Kindergrößenwahnes ehrlich eingestanden wird, und befragen wir unseren Patienten, worauf er seine Überzeugung stützt. Er antwortet mit der Berufung auf zwei Erlebnisse. Als er zum zweitenmal in jene Wasserheilanstalt kam, in welcher er die erste und einzige Beeinflussung seines Leidens erfahren hatte, verlangte er das nämliche Zimmer wieder, welches seine Beziehungen zu einer der Pflegerinnen durch seine Lage begünstigt hatte. Er erhielt die Antwort: das Zimmer sei schon vergeben, ein alter Professor habe es bereits bezogen, und er reagiert auf diese, seine Kuraussichten sehr herabsetzende Nachricht mit den unfreundlichen Worten: Dafür soll ihn aber der Schlag treffen. Vierzehn Tage später erwachte er aus dem Schlaf, durch die Vorstellung einer Leiche gestört, und am Morgen hörte er, daß den Professor wirklich der Schlag getroffen, und daß man ihn etwa um die Zeit seines Erwachens aufs Zimmer gebracht habe. Das andere Erlebnis betraf ein älteres, sehr liebebedürftiges Mädchen, welches sich sehr entgegenkommend gegen ihn benahm und ihn einmal direkt befragte, ob er sie nicht lieb haben könne. Er gab eine ausweichende Antwort; wenige Tage nachher hörte er, daß sich das Mädchen aus dem Fenster gestürzt habe. Er machte sich nun Vorwürfe und sagte sich, es wäre in seiner Macht gelegen, sie am Leben zu erhalten, wenn er ihr seine Liebe geschenkt hätte. Auf solche Weise gewann er die Überzeugung von der Allmacht seiner Liebe und seines Hasses. Ohne die Allmacht der Liebe zu leugnen, wollen wir hervorheben, daß es sich in beiden Fällen um den Tod handelt, und werden uns der naheliegenden Erklärung anschließen, daß unser Patient wie andere Zwangskranke gezwungen ist, die Wirkung seiner feindseligen Gefühle in der Außenwelt zu überschätzen, weil seiner bewußten Kenntnis ein großes Stück der innern psychischen Wirkung derselben Gefühle entgeht. Seine Liebe — oder vielmehr sein Haß — sind wirklich übermächtig; sie schaffen gerade jene Zwangsgedanken, deren Herkunft er nicht versteht, und gegen die er sich erfolglos wehrt.[¹](#freud-07-13-0210)
-
-<!-- id: freud-07-13-0209 -->
-
-<a id="freud-07-13-0209"></a>
-
-<!-- gw-pages: 450 -->
-<!-- gw-status: collated -->
 <!-- gw-order: 169 -->
-<!-- gw-note-anchor: freud-07-13-0109 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-13-0109) Lichtenberg: „Ob der Mond bewohnt ist, weiß der Astronom ungefähr mit der Zuverlässigkeit, mit der er weiß, wer sein Vater war, aber nicht mit der, woher er weiß, wer seine Mutter gewesen ist.“ — Es war ein großer Kulturfortschritt, als die Menschen sich entschlossen, den Schluß neben das Zeugnis der Sinne zu stellen und vom Mutterrecht zum Vaterrecht überzugehen. — Prähistorische Figuren, in denen eine kleinere Gestalt auf dem Kopfe einer größeren sitzt, stellen die Abstammung vom Vater dar: die mutterlose Athene entspringt aus dem Haupte des Zeus. Noch in unserer Sprache heißt der Zeuge vor Gericht, der etwas beglaubigt, nach dem männlichen Anteil am Geschäfte der Fortpflanzung, und schon in den Hieroglyphen wird der Zeuge mit dem Bilde der männlichen Genitalien geschrieben.
-
-<!-- id: freud-07-13-0112 -->
-
-<a id="freud-07-13-0112"></a>
-
-<!-- gw-pages: 451,452 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 170 -->
 <!-- gw-type: body -->
 
-Zum Thema des Todes hatte unser Patient ein ganz besonderes Verhältnis. Er nahm an allen Todesfällen warmen Anteil, beteiligte sich pietätvoll an den Leichenbegängnissen, so daß er von den Geschwistern spöttisch der Leichenvogel genannt werden konnte; er brachte aber auch in der Phantasie beständig Leute um, um herzliche Teilnahme mit den Hinterbliebenen zu äußern. Der Tod einer älteren Schwester, als er zwischen 3 und 4 Jahren alt war, spielte in seinen Phantasien eine große Rolle und war in die innigste Beziehung zu den kindlichen Missetaten jener Jahre gebracht worden. Wir wissen ferner, wie frühzeitig der Gedanke an den Tod des Vaters ihn beschäftigt hatte, und dürfen seine Erkrankung selbst als Reaktion auf dieses 15 Jahre vorher im Zwange gewünschte Ereignis auffassen. Nichts anderes als eine Kompensation für diese Todeswünsche gegen den Vater ist die befremdliche Erstreckung seiner Zwangsbefürchtungen auf das „Jenseits“. Sie wurde eingeführt, als die Trauer um den verstorbenen Vater $1\frac{1}{2}$ Jahre später eine Auffrischung erfuhr, und sollte, der Realität zum Trotze und dem Wunsche, der sich vorher in allerlei Phantasien versucht hatte, zuliebe, den Tod des Vaters wieder aufheben. Wir haben den Zusatz „im Jenseits“ an mehreren Stellen (S. 440, 443) übersetzen gelernt mit den Worten: „wenn der Vater noch lebte“.
+Ich meine die von ihm behauptete Allmacht seiner Gedanken und Gefühle, guten und bösen Wünsche. Die Versuchung, diese Idee für einen Wahn zu erklären, welcher das Maß der Zwangsneurose überschreitet, ist gewiß nicht gering; allein ich habe dieselbe Überzeugung bei einem andern Zwangskranken gefunden, der seit langem hergestellt ist und sich normal betätigt, und eigentlich benehmen sich alle Zwangsneurotiker so, als ob sie diese Überzeugung teilten. Es wird unsere Aufgabe sein, diese Überschätzung aufzuklären. Nehmen wir ohneweiters an, daß in diesem Glauben ein Stück des alten Kindergrößenwahnes ehrlich eingestanden wird, und befragen wir unseren Patienten, worauf er seine Überzeugung stützt. Er antwortet mit der Berufung auf zwei Erlebnisse. Als er zum zweitenmal in jene Wasserheilanstalt kam, in welcher er die erste und einzige Beeinflussung seines Leidens erfahren hatte, verlangte er das nämliche Zimmer wieder, welches seine Beziehungen zu einer der Pflegerinnen durch seine Lage begünstigt hatte. Er erhielt die Antwort: das Zimmer sei schon vergeben, ein alter Professor habe es bereits bezogen, und er reagiert auf diese, seine Kuraussichten sehr herabsetzende Nachricht mit den unfreundlichen Worten: Dafür soll ihn aber der Schlag treffen. Vierzehn Tage später erwachte er aus dem Schlaf, durch die Vorstellung einer Leiche gestört, und am Morgen hörte er, daß den Professor wirklich der Schlag getroffen, und daß man ihn etwa um die Zeit seines Erwachens aufs Zimmer gebracht habe. Das andere Erlebnis betraf ein älteres, sehr liebebedürftiges Mädchen, welches sich sehr entgegenkommend gegen ihn benahm und ihn einmal direkt befragte, ob er sie nicht lieb haben könne. Er gab eine ausweichende Antwort; wenige Tage nachher hörte er, daß sich das Mädchen aus dem Fenster gestürzt habe. Er machte sich nun Vorwürfe und sagte sich, es wäre in seiner Macht gelegen, sie am Leben zu erhalten, wenn er ihr seine Liebe geschenkt hätte. Auf solche Weise gewann er die Überzeugung von der Allmacht seiner Liebe und seines Hasses. Ohne die Allmacht der Liebe zu leugnen, wollen wir hervorheben, daß es sich in beiden Fällen um den Tod handelt, und werden uns der naheliegenden Erklärung anschließen, daß unser Patient wie andere Zwangskranke gezwungen ist, die Wirkung seiner feindseligen Gefühle in der Außenwelt zu überschätzen, weil seiner bewußten Kenntnis ein großes Stück der innern psychischen Wirkung derselben Gefühle entgeht. Seine Liebe — oder vielmehr sein Haß — sind wirklich übermächtig; sie schaffen gerade jene Zwangsgedanken, deren Herkunft er nicht versteht, und gegen die er sich erfolglos wehrt.[⁵⁵](#freud-07-13-0210)
 
 <!-- id: freud-07-13-0210 -->
 
@@ -1960,11 +2040,24 @@ Zum Thema des Todes hatte unser Patient ein ganz besonderes Verhältnis. Er nahm
 
 <!-- gw-pages: 451 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 171 -->
+<!-- gw-order: 170 -->
 <!-- gw-note-anchor: freud-07-13-0111 -->
+<!-- gw-note-number: 55 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0111) &#91;Zusatz 1923:&#93; Die Allmacht der Gedanken, richtiger der Wünsche, ist seither als ein wesentliches Stück des primitiven Seelenlebens erkannt worden, (Siehe „Totem und Tabu“, Bd.IX dieser Gesamtausgabe).
+> [55)](#freud-07-13-0111) &#91;Zusatz 1923:&#93; Die Allmacht der Gedanken, richtiger der Wünsche, ist seither als ein wesentliches Stück des primitiven Seelenlebens erkannt worden, (Siehe „Totem und Tabu“, Bd.IX dieser Gesamtausgabe).
+
+<!-- id: freud-07-13-0112 -->
+
+<a id="freud-07-13-0112"></a>
+
+<!-- gw-pages: 451,452 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 171 -->
+<!-- gw-type: body -->
+
+Zum Thema des Todes hatte unser Patient ein ganz besonderes Verhältnis. Er nahm an allen Todesfällen warmen Anteil, beteiligte sich pietätvoll an den Leichenbegängnissen, so daß er von den Geschwistern spöttisch der Leichenvogel genannt werden konnte; er brachte aber auch in der Phantasie beständig Leute um, um herzliche Teilnahme mit den Hinterbliebenen zu äußern. Der Tod einer älteren Schwester, als er zwischen 3 und 4 Jahren alt war, spielte in seinen Phantasien eine große Rolle und war in die innigste Beziehung zu den kindlichen Missetaten jener Jahre gebracht worden. Wir wissen ferner, wie frühzeitig der Gedanke an den Tod des Vaters ihn beschäftigt hatte, und dürfen seine Erkrankung selbst als Reaktion auf dieses 15 Jahre vorher im Zwange gewünschte Ereignis auffassen. Nichts anderes als eine Kompensation für diese Todeswünsche gegen den Vater ist die befremdliche Erstreckung seiner Zwangsbefürchtungen auf das „Jenseits“. Sie wurde eingeführt, als die Trauer um den verstorbenen Vater $1\frac{1}{2}$ Jahre später eine Auffrischung erfuhr, und sollte, der Realität zum Trotze und dem Wunsche, der sich vorher in allerlei Phantasien versucht hatte, zuliebe, den Tod des Vaters wieder aufheben. Wir haben den Zusatz „im Jenseits“ an mehreren Stellen (S. 440, 443) übersetzen gelernt mit den Worten: „wenn der Vater noch lebte“.
 
 <!-- id: freud-07-13-0113 -->
 
@@ -2019,18 +2112,7 @@ Die einzeln bei unserem Patienten aufgezählten Gefühlskonflikte sind nicht una
 <!-- gw-order: 176 -->
 <!-- gw-type: body -->
 
-Fremdartiger berührt uns der andere der Konflikte, der zwischen Liebe und Haß. Wir wissen, daß beginnende Verliebtheit häufig als Haß wahrgenommen wird, daß Liebe, der die Befriedigung versagt ist, sich leicht zum Teil in Haß umsetzt, und hören von den Dichtern, daß in stürmischen Stadien der Verliebtheit beide gegensätzliche Gefühle eine Zeitlang nebeneinander wie im Wettstreite bestehen können. Aber ein chronisches Nebeneinander von Liebe und Haß gegen dieselbe Person, beide Gefühle von höchster Intensität, setzt uns in Erstaunen. Wir hätten erwartet, daß die große Liebe längst den Haß überwunden hätte oder von ihm aufgezehrt worden wäre. Wirklich ist ein solcher Fortbestand der Gegensätze nur unter besonderen psychologischen Bedingungen und durch Mitwirkung des unbewußten Zustandes möglich. Die Liebe hat den Haß nicht auslöschen, sondern nur ins Unbewußte drängen können, und im Unbewußten kann er, gegen die Aufhebung durch die Bewußtseinswirkung geschützt, sich erhalten und selbst wachsen. Die bewußte Liebe pflegt unter diesen Umständen reaktionsweise zu einer besonders hohen Intensität anzuschwellen, damit sie der ihr konstant auferlegten Arbeit gewachsen sei, ihr Gegenspiel in der Verdrängung zurückzuhalten. Eine sehr frühzeitig, in den prähistorischen Kindheitsjahren erfolgte Scheidung der beiden Gegensätze mit Verdrängung des einen Anteiles, gewöhnlich des Hasses, scheint die Bedingung dieser befremdenden Konstellation des Liebeslebens zu sein.[¹](#freud-07-13-0211)
-
-<!-- id: freud-07-13-0118 -->
-
-<a id="freud-07-13-0118"></a>
-
-<!-- gw-pages: 455,456 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 177 -->
-<!-- gw-type: body -->
-
-Wenn man eine Anzahl von Analysen Zwangskranker überschaut, so muß man den Eindruck gewinnen, daß ein solches Verhalten von Liebe und Haß wie bei unserem Patienten zu den häufigsten, ausgesprochensten und darum wahrscheinlich bedeutsamsten Charakteren der Zwangsneurose gehört. Aber so verlockend es wäre, das Problem der „Neurosenwahl“ auf das Triebleben zu beziehen, man hat doch Gründe genug, dieser Versuchung aus dem Wege zu gehen, und muß sich sagen, daß man bei allen Neurosen die nämlichen unterdrückten Triebe als Symptomträger aufdeckt. Der von der Liebe in der Unterdrückung des Unbewußten zurückgehaltene Haß spielt doch auch eine große Rolle in der Pathogenese der Hysterie und der Paranoia. Wir kennen das Wesen der Liebe zu wenig, um hier eine bestimmte Entscheidung zu treffen; insbesondere das Verhältnis ihres negativen Faktors[¹](#freud-07-13-0212) zur sadistischen Komponente der Libido ist völlig ungeklärt. Es hat daher etwa den Wert einer vorläufigen Auskunft, wenn wir sagen: in den besprochenen Fällen von unbewußtem Hasse sei die sadistische Komponente der Liebe konstitutionell besonders stark entwickelt gewesen, habe darum eine vorzeitige und allzu gründliche Unterdrückung erfahren, und nun leiten sich die beobachteten Phänomene der Neurose einerseits von der durch Reaktion in die Höhe getriebenen bewußten Zärtlichkeit, anderseits von dem im Unbewußten als Haß fortwirkenden Sadismus ab.
+Fremdartiger berührt uns der andere der Konflikte, der zwischen Liebe und Haß. Wir wissen, daß beginnende Verliebtheit häufig als Haß wahrgenommen wird, daß Liebe, der die Befriedigung versagt ist, sich leicht zum Teil in Haß umsetzt, und hören von den Dichtern, daß in stürmischen Stadien der Verliebtheit beide gegensätzliche Gefühle eine Zeitlang nebeneinander wie im Wettstreite bestehen können. Aber ein chronisches Nebeneinander von Liebe und Haß gegen dieselbe Person, beide Gefühle von höchster Intensität, setzt uns in Erstaunen. Wir hätten erwartet, daß die große Liebe längst den Haß überwunden hätte oder von ihm aufgezehrt worden wäre. Wirklich ist ein solcher Fortbestand der Gegensätze nur unter besonderen psychologischen Bedingungen und durch Mitwirkung des unbewußten Zustandes möglich. Die Liebe hat den Haß nicht auslöschen, sondern nur ins Unbewußte drängen können, und im Unbewußten kann er, gegen die Aufhebung durch die Bewußtseinswirkung geschützt, sich erhalten und selbst wachsen. Die bewußte Liebe pflegt unter diesen Umständen reaktionsweise zu einer besonders hohen Intensität anzuschwellen, damit sie der ihr konstant auferlegten Arbeit gewachsen sei, ihr Gegenspiel in der Verdrängung zurückzuhalten. Eine sehr frühzeitig, in den prähistorischen Kindheitsjahren erfolgte Scheidung der beiden Gegensätze mit Verdrängung des einen Anteiles, gewöhnlich des Hasses, scheint die Bedingung dieser befremdenden Konstellation des Liebeslebens zu sein.[⁵⁶](#freud-07-13-0211)
 
 <!-- id: freud-07-13-0211 -->
 
@@ -2038,22 +2120,24 @@ Wenn man eine Anzahl von Analysen Zwangskranker überschaut, so muß man den Ein
 
 <!-- gw-pages: 455 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 178 -->
+<!-- gw-order: 177 -->
 <!-- gw-note-anchor: freud-07-13-0117 -->
+<!-- gw-note-number: 56 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0117) Vgl. Die Erörterungen hierüber in einer der ersten Sitzungen. — &#91;Zusatz 1923:&#93; Für diese Gefühlskonstellation ist später von Bleuler der passende Name „Ambivalenz“ geschaffen worden. Vgl. übrigens die spätere Fortführung dieser Erörterungen im Aufsatze „Die Disposition zur Zwangsneurose“ &#91;Bd. VIII dieser Gesamtausgabe&#93;.
+> [56)](#freud-07-13-0117) Vgl. Die Erörterungen hierüber in einer der ersten Sitzungen. — &#91;Zusatz 1923:&#93; Für diese Gefühlskonstellation ist später von Bleuler der passende Name „Ambivalenz“ geschaffen worden. Vgl. übrigens die spätere Fortführung dieser Erörterungen im Aufsatze „Die Disposition zur Zwangsneurose“ &#91;Bd. VIII dieser Gesamtausgabe&#93;.
 
-<!-- id: freud-07-13-0119 -->
+<!-- id: freud-07-13-0118 -->
 
-<a id="freud-07-13-0119"></a>
+<a id="freud-07-13-0118"></a>
 
-<!-- gw-pages: 456,457 -->
+<!-- gw-pages: 455,456 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 179 -->
+<!-- gw-order: 178 -->
 <!-- gw-type: body -->
 
-Wie immer aber dies merkwürdige Verhalten von Liebe und Haß zu verstehen sein mag, sein Vorkommen ist durch die Beobachtung an unserem Patienten über jeden Zweifel erhaben, und es ist erfreulich zu sehen, wie leicht begreiflich nun die rätselhaften Vorgänge der Zwangsneurose durch die Beziehung auf dieses eine Moment werden. Steht einer intensiven Liebe ein fast ebenso starker Haß bindend entgegen, so muß die nächste Folge eine partielle Willenslähmung sein, eine Unfähigkeit zur Entschließung in all den Aktionen, für welche die Liebe das treibende Motiv sein soll. Aber die Unentschlossenheit bleibt nicht lange auf eine Gruppe von Handlungen beschränkt. Denn erstens, welche Handlungen eines Liebenden träten nicht mit seinem Hauptmotiv in Beziehung? Zweitens kommt dem sexuellen Verhalten eine vorbildliche Macht zu, mit der es umformend auf die übrigen Reaktionen eines Menschen wirkt, und drittens liegt es im psychologischen Charakter der Zwangsneurose, von dem Mechanismus der Verschiebung den ausgiebigsten Gebrauch zu machen. So breitet sich die Entschlußlähmung allmählich über das gesamte Tun des Menschen aus.[¹](#freud-07-13-0213)
+Wenn man eine Anzahl von Analysen Zwangskranker überschaut, so muß man den Eindruck gewinnen, daß ein solches Verhalten von Liebe und Haß wie bei unserem Patienten zu den häufigsten, ausgesprochensten und darum wahrscheinlich bedeutsamsten Charakteren der Zwangsneurose gehört. Aber so verlockend es wäre, das Problem der „Neurosenwahl“ auf das Triebleben zu beziehen, man hat doch Gründe genug, dieser Versuchung aus dem Wege zu gehen, und muß sich sagen, daß man bei allen Neurosen die nämlichen unterdrückten Triebe als Symptomträger aufdeckt. Der von der Liebe in der Unterdrückung des Unbewußten zurückgehaltene Haß spielt doch auch eine große Rolle in der Pathogenese der Hysterie und der Paranoia. Wir kennen das Wesen der Liebe zu wenig, um hier eine bestimmte Entscheidung zu treffen; insbesondere das Verhältnis ihres negativen Faktors[⁵⁷](#freud-07-13-0212) zur sadistischen Komponente der Libido ist völlig ungeklärt. Es hat daher etwa den Wert einer vorläufigen Auskunft, wenn wir sagen: in den besprochenen Fällen von unbewußtem Hasse sei die sadistische Komponente der Liebe konstitutionell besonders stark entwickelt gewesen, habe darum eine vorzeitige und allzu gründliche Unterdrückung erfahren, und nun leiten sich die beobachteten Phänomene der Neurose einerseits von der durch Reaktion in die Höhe getriebenen bewußten Zärtlichkeit, anderseits von dem im Unbewußten als Haß fortwirkenden Sadismus ab.
 
 <!-- id: freud-07-13-0212 -->
 
@@ -2061,33 +2145,24 @@ Wie immer aber dies merkwürdige Verhalten von Liebe und Haß zu verstehen sein 
 
 <!-- gw-pages: 456 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 180 -->
+<!-- gw-order: 179 -->
 <!-- gw-note-anchor: freud-07-13-0118 -->
+<!-- gw-note-number: 57 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0118) „ja oft habe ich den Wunsch, ihn nicht mehr unter den Lebenden zu sehen. Und doch wenn das je einträfe, ich weiß, ich würde noch viel unglücklicher sein, so wehrlos, so ganz wehrlos bin ich gegen ihn,“ sagt Alkibiades über den Sokrates im Symposion (übersetzt von R. Kassner).
+> [57)](#freud-07-13-0118) „ja oft habe ich den Wunsch, ihn nicht mehr unter den Lebenden zu sehen. Und doch wenn das je einträfe, ich weiß, ich würde noch viel unglücklicher sein, so wehrlos, so ganz wehrlos bin ich gegen ihn,“ sagt Alkibiades über den Sokrates im Symposion (übersetzt von R. Kassner).
 
-<!-- id: freud-07-13-0120 -->
+<!-- id: freud-07-13-0119 -->
 
-<a id="freud-07-13-0120"></a>
+<a id="freud-07-13-0119"></a>
 
-<!-- gw-pages: 457 -->
+<!-- gw-pages: 456,457 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 181 -->
+<!-- gw-order: 180 -->
 <!-- gw-type: body -->
 
-Damit ist die Herrschaft von Zwang und Zweifel, wie sie uns im Seelenleben der Zwangskranken entgegentreten, gegeben. Der Zweifel entspricht der innern Wahrnehmung der Unentschlossenheit, welche, infolge der Hemmung der Liebe durch den Haß, bei jeder beabsichtigten Handlung sich des Kranken bemächtigt. Er ist eigentlich ein Zweifel an der Liebe, die ja das subjektiv Sicherste sein sollte, der auf alles übrige diffundiert und sich vorzugsweise auf das indifferenteste Kleinste verschoben hat. Wer an seiner Liebe zweifelt, darf, muß doch auch an allem andern, geringeren, zweifeln?[²](#freud-07-13-0214)
-
-<!-- id: freud-07-13-0121 -->
-
-<a id="freud-07-13-0121"></a>
-
-<!-- gw-pages: 457,458 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 182 -->
-<!-- gw-type: body -->
-
-Es ist derselbe Zweifel, der bei den Schutzmaßregeln zur Unsicherheit und zur fortgesetzten Wiederholung führt, um diese Unsicherheit zu bannen, der es endlich zustande bringt, daß diese Schutzhandlungen ebenso unvollziehbar werden wie die ursprünglich gehemmte Liebesentschließung. Ich mußte anfangs meiner Erfahrungen eine andere und allgemeinere Ableitung der Unsicherheit bei den Zwangskranken annehmen, die sich näher an die Norm anzuschließen schien. Wenn ich z. B. während der Abfassung eines Briefes durch Zwischenfragen einer andern Person gestört worden bin, so empfinde ich hernach eine berechtigte Unsicherheit, was ich wohl unter dem Einflusse der Störung geschrieben haben mag, und ich bin genötigt, zur Sicherheit den Brief, nachdem er fertig geworden ist, nochmals durchzulesen. So konnte ich auch meinen, daß die Unsicherheit der Zwangskranken, z. B. bei ihren Gebeten, daher rühre, daß sich ihnen unaufhörlich unbewußte Phantasien als Störer in die Tätigkeit des Betens mengten. Diese Annahme war richtig und ist doch leicht mit unserer früheren Behauptung zu versöhnen. Es trifft zu, daß die Unsicherheit, eine Schutzmaßregel vollzogen zu haben, von den störenden unbewußten Phantasien herrührt, aber diese Phantasien enthalten eben den gegenteiligen Impuls, der gerade durch das Gebet abgewehrt werden sollte. Es wird dies einmal überdeutlich bei unserem Patienten, indem die Störung nicht unbewußt bleibt, sondern sich laut vernehmen läßt. Wenn er beten will „Gott schütze sie“, so stürzt plötzlich aus dem Unbewußten ein feindseliges „nicht“ dazu heraus, und er hat erraten, daß es der Ansatz zu einem Fluche ist (S. 415). Bliebe dieses „nicht“ stumm, so befände auch er sich im Zustande der Unsicherheit und würde sein Beten immer mehr verlängern; auf das Lautwerden hin hat er endlich das Beten aufgegeben. Ehe er das tat, versuchte er wie andere Zwangskranke allerlei Methoden, um die Einmengung des Gegensatzes hintanzuhalten, die Verkürzung der Gebete, das beschleunigte Aussprechen derselben; andere bemühen sich jede solche Schutzaktion sorgfältig von anderem zu „isolieren“. Aber alle diese Techniken fruchten auf die Dauer nichts; hat der liebevolle Impuls in seiner Verschiebung auf eine geringfügige Handlung etwas durchführen können, so wird ihm der feindselige bald auch dahinfolgen und sein Werk wieder aufheben.
+Wie immer aber dies merkwürdige Verhalten von Liebe und Haß zu verstehen sein mag, sein Vorkommen ist durch die Beobachtung an unserem Patienten über jeden Zweifel erhaben, und es ist erfreulich zu sehen, wie leicht begreiflich nun die rätselhaften Vorgänge der Zwangsneurose durch die Beziehung auf dieses eine Moment werden. Steht einer intensiven Liebe ein fast ebenso starker Haß bindend entgegen, so muß die nächste Folge eine partielle Willenslähmung sein, eine Unfähigkeit zur Entschließung in all den Aktionen, für welche die Liebe das treibende Motiv sein soll. Aber die Unentschlossenheit bleibt nicht lange auf eine Gruppe von Handlungen beschränkt. Denn erstens, welche Handlungen eines Liebenden träten nicht mit seinem Hauptmotiv in Beziehung? Zweitens kommt dem sexuellen Verhalten eine vorbildliche Macht zu, mit der es umformend auf die übrigen Reaktionen eines Menschen wirkt, und drittens liegt es im psychologischen Charakter der Zwangsneurose, von dem Mechanismus der Verschiebung den ausgiebigsten Gebrauch zu machen. So breitet sich die Entschlußlähmung allmählich über das gesamte Tun des Menschen aus.[⁵⁸](#freud-07-13-0213)
 
 <!-- id: freud-07-13-0213 -->
 
@@ -2095,11 +2170,24 @@ Es ist derselbe Zweifel, der bei den Schutzmaßregeln zur Unsicherheit und zur f
 
 <!-- gw-pages: 457 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 183 -->
+<!-- gw-order: 181 -->
 <!-- gw-note-anchor: freud-07-13-0119 -->
+<!-- gw-note-number: 58 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0119) Vgl. Die Darstellung durch ein Kleinstes als Witztechnik.
+> [58)](#freud-07-13-0119) Vgl. Die Darstellung durch ein Kleinstes als Witztechnik.
+
+<!-- id: freud-07-13-0120 -->
+
+<a id="freud-07-13-0120"></a>
+
+<!-- gw-pages: 457 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 182 -->
+<!-- gw-type: body -->
+
+Damit ist die Herrschaft von Zwang und Zweifel, wie sie uns im Seelenleben der Zwangskranken entgegentreten, gegeben. Der Zweifel entspricht der innern Wahrnehmung der Unentschlossenheit, welche, infolge der Hemmung der Liebe durch den Haß, bei jeder beabsichtigten Handlung sich des Kranken bemächtigt. Er ist eigentlich ein Zweifel an der Liebe, die ja das subjektiv Sicherste sein sollte, der auf alles übrige diffundiert und sich vorzugsweise auf das indifferenteste Kleinste verschoben hat. Wer an seiner Liebe zweifelt, darf, muß doch auch an allem andern, geringeren, zweifeln?[⁵⁹](#freud-07-13-0214)
 
 <!-- id: freud-07-13-0214 -->
 
@@ -2107,30 +2195,33 @@ Es ist derselbe Zweifel, der bei den Schutzmaßregeln zur Unsicherheit und zur f
 
 <!-- gw-pages: 457 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 184 -->
+<!-- gw-order: 183 -->
 <!-- gw-note-anchor: freud-07-13-0120 -->
+<!-- gw-note-number: 59 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0120) Hamlets Liebesverse an Ophelia:
+> [59)](#freud-07-13-0120) Hamlets Liebesverse an Ophelia:
+>
+> <!-- id: freud-07-13-0218 -->
+> <!-- gw-pages: 457 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 184 -->
+> <!-- gw-note-anchor: freud-07-13-0120 -->
+> <!-- gw-note-head: freud-07-13-0214 -->
+> <!-- gw-type: note -->
+> <a id="freud-07-13-0218"></a>Doubt thou the stars are fire;<br>Doubt that the sun doth move;<br>Doubt truth to be a liar;<br>But never doubt I love. (II, 2.)
 
-<!-- gw-navigation -->
-[↪](#freud-07-13-0218)
+<!-- id: freud-07-13-0121 -->
 
-<!-- id: freud-07-13-0218 -->
+<a id="freud-07-13-0121"></a>
 
-<a id="freud-07-13-0218"></a>
-
-<!-- gw-pages: 457 -->
+<!-- gw-pages: 457,458 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 185 -->
-<!-- gw-note-anchor: freud-07-13-0120 -->
-<!-- gw-note-head: freud-07-13-0214 -->
-<!-- gw-type: note -->
+<!-- gw-type: body -->
 
-> Doubt thou the stars are fire;<br>Doubt that the sun doth move;<br>Doubt truth to be a liar;<br>But never doubt I love. (II, 2.)
-
-<!-- gw-navigation -->
-[↩](#freud-07-13-0214)
+Es ist derselbe Zweifel, der bei den Schutzmaßregeln zur Unsicherheit und zur fortgesetzten Wiederholung führt, um diese Unsicherheit zu bannen, der es endlich zustande bringt, daß diese Schutzhandlungen ebenso unvollziehbar werden wie die ursprünglich gehemmte Liebesentschließung. Ich mußte anfangs meiner Erfahrungen eine andere und allgemeinere Ableitung der Unsicherheit bei den Zwangskranken annehmen, die sich näher an die Norm anzuschließen schien. Wenn ich z. B. während der Abfassung eines Briefes durch Zwischenfragen einer andern Person gestört worden bin, so empfinde ich hernach eine berechtigte Unsicherheit, was ich wohl unter dem Einflusse der Störung geschrieben haben mag, und ich bin genötigt, zur Sicherheit den Brief, nachdem er fertig geworden ist, nochmals durchzulesen. So konnte ich auch meinen, daß die Unsicherheit der Zwangskranken, z. B. bei ihren Gebeten, daher rühre, daß sich ihnen unaufhörlich unbewußte Phantasien als Störer in die Tätigkeit des Betens mengten. Diese Annahme war richtig und ist doch leicht mit unserer früheren Behauptung zu versöhnen. Es trifft zu, daß die Unsicherheit, eine Schutzmaßregel vollzogen zu haben, von den störenden unbewußten Phantasien herrührt, aber diese Phantasien enthalten eben den gegenteiligen Impuls, der gerade durch das Gebet abgewehrt werden sollte. Es wird dies einmal überdeutlich bei unserem Patienten, indem die Störung nicht unbewußt bleibt, sondern sich laut vernehmen läßt. Wenn er beten will „Gott schütze sie“, so stürzt plötzlich aus dem Unbewußten ein feindseliges „nicht“ dazu heraus, und er hat erraten, daß es der Ansatz zu einem Fluche ist (S. 415). Bliebe dieses „nicht“ stumm, so befände auch er sich im Zustande der Unsicherheit und würde sein Beten immer mehr verlängern; auf das Lautwerden hin hat er endlich das Beten aufgegeben. Ehe er das tat, versuchte er wie andere Zwangskranke allerlei Methoden, um die Einmengung des Gegensatzes hintanzuhalten, die Verkürzung der Gebete, das beschleunigte Aussprechen derselben; andere bemühen sich jede solche Schutzaktion sorgfältig von anderem zu „isolieren“. Aber alle diese Techniken fruchten auf die Dauer nichts; hat der liebevolle Impuls in seiner Verschiebung auf eine geringfügige Handlung etwas durchführen können, so wird ihm der feindselige bald auch dahinfolgen und sein Werk wieder aufheben.
 
 <!-- id: freud-07-13-0122 -->
 
@@ -2174,18 +2265,7 @@ Durch eine Art von Regression treten ferner vorbereitende Akte an die Stelle der
 <!-- gw-order: 189 -->
 <!-- gw-type: body -->
 
-Die erstere Regression, die vom Handeln aufs Denken, wird durch einen andern an der Entstehung der Neurose beteiligten Faktor begünstigt. Ein fast regelmäßiges Vorkommnis in den Geschichten der Zwangskranken ist das frühzeitige Auftreten und die vorzeitige Verdrängung des sexuellen Schau- und Wißtriebes, der ja auch bei unserem Patienten ein Stück seiner infantilen Sexualbetätigung dirigiert.[¹](#freud-07-13-0219)
-
-<!-- id: freud-07-13-0126 -->
-
-<a id="freud-07-13-0126"></a>
-
-<!-- gw-pages: 460,461 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 190 -->
-<!-- gw-type: body -->
-
-Wir haben der Bedeutung der sadistischen Komponente für die Genese der Zwangsneurose bereits gedacht; wo der Wißtrieb in der Konstitution des Zwangskranken überwiegt, da wird das Grübeln zum Hauptsymptom der Neurose. Der Denkvorgang selbst wird sexualisiert, indem die sexuelle Lust, die sich sonst auf den Inhalt des Denkens bezieht, auf den Denkakt selbst gewendet wird, und die Befriedigung beim Erreichen eines Denkergebnisses wird als sexuelle Befriedigung empfunden. Diese Beziehung des Wißtriebes zu den Denkvorgängen macht ihn besonders geeignet, in den verschiedenen Formen der Zwangsneurose, an denen er Anteil hat, die Energie, die sich vergeblich zur Handlung durchzudringen bemüht, aufs Denken zu locken, wo sich die Möglichkeit einer andern Art von Lustbefriedigung bietet. So kann sich mit Hilfe des Wißtriebes die Ersatzhandlung durch vorbereitende Denkakte weiter ersetzen. Der Aufschub im Handeln findet aber bald seinen Ersatz durch das Verweilen im Denken, und der ganze Prozeß ist schließlich mit Erhaltung all seiner Eigentümlichkeiten auf ein neues Gebiet übersetzt, wie die Amerikaner ein Haus zu „moven“ vermögen.
+Die erstere Regression, die vom Handeln aufs Denken, wird durch einen andern an der Entstehung der Neurose beteiligten Faktor begünstigt. Ein fast regelmäßiges Vorkommnis in den Geschichten der Zwangskranken ist das frühzeitige Auftreten und die vorzeitige Verdrängung des sexuellen Schau- und Wißtriebes, der ja auch bei unserem Patienten ein Stück seiner infantilen Sexualbetätigung dirigiert.[⁶⁰](#freud-07-13-0219)
 
 <!-- id: freud-07-13-0219 -->
 
@@ -2193,11 +2273,24 @@ Wir haben der Bedeutung der sadistischen Komponente für die Genese der Zwangsne
 
 <!-- gw-pages: 460 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 191 -->
+<!-- gw-order: 190 -->
 <!-- gw-note-anchor: freud-07-13-0125 -->
+<!-- gw-note-number: 60 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0125) Hiermit hängt wahrscheinlich auch die im Durchschnitt recht große intellektuelle Begabung der Zwangskranken zusammen.
+> [60)](#freud-07-13-0125) Hiermit hängt wahrscheinlich auch die im Durchschnitt recht große intellektuelle Begabung der Zwangskranken zusammen.
+
+<!-- id: freud-07-13-0126 -->
+
+<a id="freud-07-13-0126"></a>
+
+<!-- gw-pages: 460,461 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 191 -->
+<!-- gw-type: body -->
+
+Wir haben der Bedeutung der sadistischen Komponente für die Genese der Zwangsneurose bereits gedacht; wo der Wißtrieb in der Konstitution des Zwangskranken überwiegt, da wird das Grübeln zum Hauptsymptom der Neurose. Der Denkvorgang selbst wird sexualisiert, indem die sexuelle Lust, die sich sonst auf den Inhalt des Denkens bezieht, auf den Denkakt selbst gewendet wird, und die Befriedigung beim Erreichen eines Denkergebnisses wird als sexuelle Befriedigung empfunden. Diese Beziehung des Wißtriebes zu den Denkvorgängen macht ihn besonders geeignet, in den verschiedenen Formen der Zwangsneurose, an denen er Anteil hat, die Energie, die sich vergeblich zur Handlung durchzudringen bemüht, aufs Denken zu locken, wo sich die Möglichkeit einer andern Art von Lustbefriedigung bietet. So kann sich mit Hilfe des Wißtriebes die Ersatzhandlung durch vorbereitende Denkakte weiter ersetzen. Der Aufschub im Handeln findet aber bald seinen Ersatz durch das Verweilen im Denken, und der ganze Prozeß ist schließlich mit Erhaltung all seiner Eigentümlichkeiten auf ein neues Gebiet übersetzt, wie die Amerikaner ein Haus zu „moven“ vermögen.
 
 <!-- id: freud-07-13-0127 -->
 
@@ -2241,7 +2334,7 @@ Ein Beispiel hiefür gibt unser Patient im „Verstehzwang“ (S. 412); ein bess
 <!-- gw-order: 195 -->
 <!-- gw-type: body -->
 
-Einer einzigen Bemerkung wegen möchte ich noch zum Triebleben der Zwangsneurose zurückkehren. Unser Patient erwies sich auch als ein Riecher, der nach seiner Behauptung in der Kindheit wie ein Hund jeden Menschen nach dem Geruch erkannt hatte, und dem auch heute noch Riechwahrnehmungen mehr sagten als anderen.[¹](#freud-07-13-0220) Ich habe ähnliches auch bei anderen Neurotikern, Zwangskranken und Hysterikern gefunden und gelernt, der Rolle einer seit der Kindheit untergegangenen Riechlust in der Genese der Neurosen Rechnung zu tragen.[²](#freud-07-13-0221) Ganz allgemein möchte ich die Frage aufwerfen, ob nicht die mit der Abkehrung des Menschen vom Erdboden unvermeidlich gewordene Verkümmerung des Geruchsinnes und die so hergestellte organische Verdrängung der Riechlust einen guten Anteil an seiner Befähigung zu neurotischen Erkrankungen haben kann. Es ergäbe sich ein Verständnis dafür, daß bei steigender Kultur gerade das Sexualleben die Opfer der Verdrängung bringen muß. Wir wissen ja längst, welch inniger Zusammenhang in der tierischen Organisation zwischen dem Sexualtrieb und der Funktion des Riechorgans hergestellt ist.
+Einer einzigen Bemerkung wegen möchte ich noch zum Triebleben der Zwangsneurose zurückkehren. Unser Patient erwies sich auch als ein Riecher, der nach seiner Behauptung in der Kindheit wie ein Hund jeden Menschen nach dem Geruch erkannt hatte, und dem auch heute noch Riechwahrnehmungen mehr sagten als anderen.[⁶¹](#freud-07-13-0220) Ich habe ähnliches auch bei anderen Neurotikern, Zwangskranken und Hysterikern gefunden und gelernt, der Rolle einer seit der Kindheit untergegangenen Riechlust in der Genese der Neurosen Rechnung zu tragen.[⁶²](#freud-07-13-0221) Ganz allgemein möchte ich die Frage aufwerfen, ob nicht die mit der Abkehrung des Menschen vom Erdboden unvermeidlich gewordene Verkümmerung des Geruchsinnes und die so hergestellte organische Verdrängung der Riechlust einen guten Anteil an seiner Befähigung zu neurotischen Erkrankungen haben kann. Es ergäbe sich ein Verständnis dafür, daß bei steigender Kultur gerade das Sexualleben die Opfer der Verdrängung bringen muß. Wir wissen ja längst, welch inniger Zusammenhang in der tierischen Organisation zwischen dem Sexualtrieb und der Funktion des Riechorgans hergestellt ist.
 
 <!-- id: freud-07-13-0220 -->
 
@@ -2251,9 +2344,11 @@ Einer einzigen Bemerkung wegen möchte ich noch zum Triebleben der Zwangsneurose
 <!-- gw-status: collated -->
 <!-- gw-order: 196 -->
 <!-- gw-note-anchor: freud-07-13-0130 -->
+<!-- gw-note-number: 61 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0130) Ich füge hinzu, daß in seinen Kinderjahren starke koprophile Neigungen gewaltet hatten. Dazu die bereits betonte Analerotik (S. 432).
+> [61)](#freud-07-13-0130) Ich füge hinzu, daß in seinen Kinderjahren starke koprophile Neigungen gewaltet hatten. Dazu die bereits betonte Analerotik (S. 432).
 
 <!-- id: freud-07-13-0221 -->
 
@@ -2263,9 +2358,11 @@ Einer einzigen Bemerkung wegen möchte ich noch zum Triebleben der Zwangsneurose
 <!-- gw-status: collated -->
 <!-- gw-order: 197 -->
 <!-- gw-note-anchor: freud-07-13-0130 -->
+<!-- gw-note-number: 62 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-13-0130) Z. B. bei gewissen Formen des Fetischismus.
+> [62)](#freud-07-13-0130) Z. B. bei gewissen Formen des Fetischismus.
 
 <!-- id: freud-07-13-0131 -->
 
@@ -2276,7 +2373,7 @@ Einer einzigen Bemerkung wegen möchte ich noch zum Triebleben der Zwangsneurose
 <!-- gw-order: 198 -->
 <!-- gw-type: body -->
 
-Zum Schlusse dieser Arbeit will ich die Hoffnung aussprechen, daß meine in jedem Sinne unvollständigen Mitteilungen wenigstens anderen die Anregung bringen mögen, durch weitere Vertiefung in das Studium der Zwangsneurose mehr zutage zu fördern. Das Charakteristische dieser Neurose, das, was sie von der Hysterie unterscheidet, ist meines Erachtens nicht im Triebleben, sondern in den psychologischen Verhältnissen zu suchen. Ich kann meinen Patienten nicht verlassen, ohne dem Eindrucke Worte zu leihen, daß er gleichsam in drei Persönlichkeiten zerfallen war; ich würde sagen: in eine unbewußte und zwei vorbewußte, zwischen denen sein Bewußtsein oszillieren konnte. Sein Unbewußtes umschloß die frühzeitig unterdrückten, als leidenschaftlich und böse zu bezeichnenden Regungen; in seinem Normalzustande war er gut, lebensfroh, überlegen, klug und aufgeklärt, aber in einer dritten psychischen Organisation huldigte er dem Aberglauben und der Askese, so daß er zwei Überzeugungen haben und zweierlei Weltanschauungen vertreten konnte. Diese vorbewußte Person enthielt vorwiegend die Reaktionsbildungen auf seine verdrängten Wünsche, und es war leicht vorherzusehen, daß sie bei weiterem Bestande der Krankheit die normale Person aufgezehrt hätte. Ich habe jetzt Gelegenheit, eine an schweren Zwangshandlungen leidende Dame zu studieren, die in ähnlicher Weise in eine tolerante, heitere und in eine schwer verdüsterte, asketische Persönlichkeit zerfallen ist, die erstere als ihr offizielles Ich vorschiebt, während sie von der letzteren beherrscht wird. Beide psychischen Organisationen haben Zugang zu ihrem Bewußtsein, und hinter der asketischen Person ist das ihr völlig unbekannte Unbewußte ihres Wesens aufzufinden, bestehend aus uralten, längst verdrängten Wunschregungen.[¹](#freud-07-13-0222)
+Zum Schlusse dieser Arbeit will ich die Hoffnung aussprechen, daß meine in jedem Sinne unvollständigen Mitteilungen wenigstens anderen die Anregung bringen mögen, durch weitere Vertiefung in das Studium der Zwangsneurose mehr zutage zu fördern. Das Charakteristische dieser Neurose, das, was sie von der Hysterie unterscheidet, ist meines Erachtens nicht im Triebleben, sondern in den psychologischen Verhältnissen zu suchen. Ich kann meinen Patienten nicht verlassen, ohne dem Eindrucke Worte zu leihen, daß er gleichsam in drei Persönlichkeiten zerfallen war; ich würde sagen: in eine unbewußte und zwei vorbewußte, zwischen denen sein Bewußtsein oszillieren konnte. Sein Unbewußtes umschloß die frühzeitig unterdrückten, als leidenschaftlich und böse zu bezeichnenden Regungen; in seinem Normalzustande war er gut, lebensfroh, überlegen, klug und aufgeklärt, aber in einer dritten psychischen Organisation huldigte er dem Aberglauben und der Askese, so daß er zwei Überzeugungen haben und zweierlei Weltanschauungen vertreten konnte. Diese vorbewußte Person enthielt vorwiegend die Reaktionsbildungen auf seine verdrängten Wünsche, und es war leicht vorherzusehen, daß sie bei weiterem Bestande der Krankheit die normale Person aufgezehrt hätte. Ich habe jetzt Gelegenheit, eine an schweren Zwangshandlungen leidende Dame zu studieren, die in ähnlicher Weise in eine tolerante, heitere und in eine schwer verdüsterte, asketische Persönlichkeit zerfallen ist, die erstere als ihr offizielles Ich vorschiebt, während sie von der letzteren beherrscht wird. Beide psychischen Organisationen haben Zugang zu ihrem Bewußtsein, und hinter der asketischen Person ist das ihr völlig unbekannte Unbewußte ihres Wesens aufzufinden, bestehend aus uralten, längst verdrängten Wunschregungen.[⁶³](#freud-07-13-0222)
 
 <!-- id: freud-07-13-0222 -->
 
@@ -2286,6 +2383,8 @@ Zum Schlusse dieser Arbeit will ich die Hoffnung aussprechen, daß meine in jede
 <!-- gw-status: collated -->
 <!-- gw-order: 199 -->
 <!-- gw-note-anchor: freud-07-13-0131 -->
+<!-- gw-note-number: 63 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-13-0131) &#91;Zusatz 1923:&#93; Der Patient, dem die mitgeteilte Analyse seine psychische Gesundheit wiedergegeben hatte, ist wie soviele andere wertvolle und hoffnungsvolle junge Männer im großen Krieg umgekommen.
+> [63)](#freud-07-13-0131) &#91;Zusatz 1923:&#93; Der Patient, dem die mitgeteilte Analyse seine psychische Gesundheit wiedergegeben hatte, ist wie soviele andere wertvolle und hoffnungsvolle junge Männer im großen Krieg umgekommen.

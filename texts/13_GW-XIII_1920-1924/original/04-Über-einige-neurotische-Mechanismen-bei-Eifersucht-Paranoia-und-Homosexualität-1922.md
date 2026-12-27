@@ -56,13 +56,45 @@ Die Eifersucht gehört zu den Affektzuständen, die man ähnlich wie die Trauer 
 
 Die Eifersucht der zweiten Schichte oder die projizierte geht beim Manne wie beim Weibe aus der eigenen, im Leben betätigten Untreue oder aus Antrieben zur Untreue hervor, die der Verdrängung verfallen sind. Es ist eine alltägliche Erfahrung, daß die Treue, zumal die in der Ehe geforderte, nur gegen beständige Versuchungen aufrechterhalten werden kann. Wer dieselben in sich verleugnet, verspürt deren Andrängen doch so stark, daß er gerne einen unbewußten Mechanismus zu seiner Erleichterung in Anspruch nimmt. Eine solche Erleichterung, ja einen Freispruch vor seinem Gewissen erreicht er, wenn er die eigenen Antriebe zur Untreue auf die andere Partei, welcher er die Treue schuldig ist, projiziert. Dieses starke Motiv kann sich dann des Wahrnehmungsmaterials bedienen, welches die gleichartigen unbewußten Regungen des anderen Teiles verrät, und könnte sich durch die Überlegung rechtfertigen, daß der Partner oder die Partnerin wahrscheinlich auch nicht viel besser ist, als man selbst.[¹](#freud-13-04-0027)
 
+<!-- id: freud-13-04-0027 -->
+
+<a id="freud-13-04-0027"></a>
+
+<!-- gw-pages: 197 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 5 -->
+<!-- gw-note-anchor: freud-13-04-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-13-04-0004) Vergl. die Strophe im Liede der Desdemona:
+>
+> <!-- id: freud-13-04-0029 -->
+> <!-- gw-pages: 197 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 6 -->
+> <!-- gw-note-anchor: freud-13-04-0004 -->
+> <!-- gw-note-head: freud-13-04-0027 -->
+> <!-- gw-type: note -->
+> <a id="freud-13-04-0029"></a>I called him thou false one, what answered he then?<br>If I court more women, you will couch with more men.
+>
+> <!-- id: freud-13-04-0031 -->
+> <!-- gw-pages: 197 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 7 -->
+> <!-- gw-note-anchor: freud-13-04-0004 -->
+> <!-- gw-note-head: freud-13-04-0027 -->
+> <!-- gw-type: note -->
+> <a id="freud-13-04-0031"></a>(Ich nannt’ ihn: Du Falscher. Was sagt er dazu?<br>Schau ich nach den Mägdlein, nach den Büblein schielst du.)
+
 <!-- id: freud-13-04-0005 -->
 
 <a id="freud-13-04-0005"></a>
 
 <!-- gw-pages: 197 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 8 -->
 <!-- gw-type: body -->
 
 Die gesellschaftlichen Sitten haben diesem allgemeinen Sachverhalt in kluger Weise Rechnung getragen, indem sie der Gefallsucht der verheirateten Frau und der Eroberungssucht des Ehemannes einen gewissen Spielraum gestatten in der Erwartung, die unabweisbare Neigung zur Untreue dadurch zu drainieren und unschädlich zu machen. Die Konvention setzt fest, daß beide Teile diese kleinen Schrittchen in der Richtung der Untreue einander nicht anzurechnen haben, und erreicht zumeist, daß die am fremden Objekt entzündete Begierde in einer gewissen Rückkehr zur Treue am eigenen Objekt befriedigt wird. Der Eifersüchtige will aber diese konventionelle Toleranz nicht anerkennen, er glaubt nicht, daß es ein Stillhalten oder Umkehren auf dem einmal betretenen Weg gibt, daß der gesellschaftliche „Flirt“ auch eine Versicherung gegen wirkliche Untreue sein kann. In der Behandlung eines solchen Eifersüchtigen muß man es vermeiden, ihm das Material, auf das er sich stützt, zu bestreiten, man kann ihn nur zu einer anderen Einschätzung desselben bestimmen wollen.
@@ -73,57 +105,10 @@ Die gesellschaftlichen Sitten haben diesem allgemeinen Sachverhalt in kluger Wei
 
 <!-- gw-pages: 197,198 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
 Die durch solche Projektion entstandene Eifersucht hat zwar fast wahnhaften Charakter, sie widersteht aber nicht der analytischen Arbeit, welche die unbewußten Phantasien der eigenen Untreue aufdeckt. Schlimmer ist es mit der Eifersucht der dritten Schicht, der eigentlich wahnhaften. Auch diese geht aus verdrängten Untreuestrebungen hervor, aber die Objekte dieser Phantasien sind gleichgeschlechtlicher Art. Die wahnhafte Eifersucht entspricht einer vergorenen Homosexualität und behauptet mit Recht ihren Platz unter den klassischen Formen der Paranoia. Als Versuch zur Abwehr einer überstarken homosexuellen Regung wäre sie (beim Manne) durch die Formel zu umschreiben:
-
-<!-- id: freud-13-04-0027 -->
-
-<a id="freud-13-04-0027"></a>
-
-<!-- gw-pages: 197 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 7 -->
-<!-- gw-note-anchor: freud-13-04-0004 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-04-0004) Vergl. die Strophe im Liede der Desdemona:
-
-<!-- gw-navigation -->
-[↪](#freud-13-04-0029) [↪](#freud-13-04-0031)
-
-<!-- id: freud-13-04-0029 -->
-
-<a id="freud-13-04-0029"></a>
-
-<!-- gw-pages: 197 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 8 -->
-<!-- gw-note-anchor: freud-13-04-0004 -->
-<!-- gw-note-head: freud-13-04-0027 -->
-<!-- gw-type: note -->
-
-> I called him thou false one, what answered he then?<br>If I court more women, you will couch with more men.
-
-<!-- gw-navigation -->
-[↩](#freud-13-04-0027)
-
-<!-- id: freud-13-04-0031 -->
-
-<a id="freud-13-04-0031"></a>
-
-<!-- gw-pages: 197 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 9 -->
-<!-- gw-note-anchor: freud-13-04-0004 -->
-<!-- gw-note-head: freud-13-04-0027 -->
-<!-- gw-type: note -->
-
-> (Ich nannt’ ihn: Du Falscher. Was sagt er dazu?<br>Schau ich nach den Mägdlein, nach den Büblein schielst du.)
-
-<!-- gw-navigation -->
-[↩](#freud-13-04-0027)
 
 <!-- id: freud-13-04-0032 -->
 
@@ -134,7 +119,21 @@ Die durch solche Projektion entstandene Eifersucht hat zwar fast wahnhaften Char
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
-Ich liebe ihn ja nicht, sie liebt ihn.[¹](#freud-13-04-0033)
+Ich liebe ihn ja nicht, sie liebt ihn.[²](#freud-13-04-0033)
+
+<!-- id: freud-13-04-0033 -->
+
+<a id="freud-13-04-0033"></a>
+
+<!-- gw-pages: 198 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 11 -->
+<!-- gw-note-anchor: freud-13-04-0032 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-13-04-0032) Vergl. die Ausführungen zum Falle Schreber: Psychoanalytische Bemerkungen über einen autobiographisch beschriebenen Fall von Paranoia (Dementia paranoides) &#91;enthalten in Band VIII dieser Gesamtausgabe&#93;.
 
 <!-- id: freud-13-04-0007 -->
 
@@ -142,7 +141,7 @@ Ich liebe ihn ja nicht, sie liebt ihn.[¹](#freud-13-04-0033)
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 11 -->
+<!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
 In einem Falle von Eifersuchtswahn wird man darauf vorbereitet sein, die Eifersucht aus allen drei Schichten zu finden, niemals die aus der dritten allein.
@@ -153,7 +152,7 @@ In einem Falle von Eifersuchtswahn wird man darauf vorbereitet sein, die Eifersu
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 12 -->
+<!-- gw-order: 13 -->
 <!-- gw-type: heading -->
 
 ## B
@@ -164,7 +163,7 @@ In einem Falle von Eifersuchtswahn wird man darauf vorbereitet sein, die Eifersu
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 14 -->
 <!-- gw-type: body -->
 
 Paranoia. Aus bekannten Gründen entziehen sich Fälle von Paranoia zumeist der analytischen Untersuchung. Indes konnte ich doch in letzter Zeit aus dem intensiven Studium zweier Paranoiker einiges, was mir neu war, entnehmen.
@@ -175,7 +174,7 @@ Paranoia. Aus bekannten Gründen entziehen sich Fälle von Paranoia zumeist der 
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 14 -->
+<!-- gw-order: 15 -->
 <!-- gw-type: body -->
 
 Der erste Fall betraf einen jugendlichen Mann mit voll ausgebildeter Eifersuchtsparanoia, deren Objekt seine tadellos getreue Frau war. Eine stürmische Periode, in der ihn der Wahn ohne Unterbrechung beherrscht hatte, lag bereits hinter ihm. Als ich ihn sah, produzierte er nur noch gut gesonderte Anfälle, die über mehrere Tage anhielten und interessanterweise regelmäßig am Tage nach einem, übrigens für beide Teile befriedigenden, Sexualakt auftraten. Es ist der Schluß berechtigt, daß jedesmal nach der Sättigung der heterosexuellen Libido die mitgereizte homosexuelle Komponente sich ihren Ausdruck im Eifersuchtsanfall erzwang.
@@ -186,22 +185,10 @@ Der erste Fall betraf einen jugendlichen Mann mit voll ausgebildeter Eifersuchts
 
 <!-- gw-pages: 198,199 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 15 -->
+<!-- gw-order: 16 -->
 <!-- gw-type: body -->
 
 Sein Material bezog der Anfall aus der Beobachtung der kleinsten Anzeichen, durch welche sich die völlig unbewußte Koketterie der Frau, einem anderen unmerklich, ihm verraten hatte. Bald hatte sie den Herrn, der neben ihr saß, unabsichtlich mit ihrer Hand gestreift, bald ihr Gesicht zu sehr gegen ihn geneigt oder ein freundlicheres Lächeln aufgesetzt, als wenn sie mit ihrem Mann allein war. Für all diese Äußerungen ihres Unbewußten zeigte er eine außerordentliche Aufmerksamkeit und verstand sie immer richtig zu deuten, so daß er eigentlich immer Recht hatte und die Analyse noch zur Rechtfertigung seiner Eifersucht anrufen konnte. Eigentlich reduzierte sich seine Abnormität darauf, daß er das Unbewußte seiner Frau schärfer beobachtete und dann weit höher einschätzte, als einem anderen eingefallen wäre.
-
-<!-- id: freud-13-04-0033 -->
-
-<a id="freud-13-04-0033"></a>
-
-<!-- gw-pages: 198 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 16 -->
-<!-- gw-note-anchor: freud-13-04-0032 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-04-0032) Vergl. die Ausführungen zum Falle Schreber: Psychoanalytische Bemerkungen über einen autobiographisch beschriebenen Fall von Paranoia (Dementia paranoides) &#91;enthalten in Band VIII dieser Gesamtausgabe&#93;.
 
 <!-- id: freud-13-04-0012 -->
 
@@ -333,7 +320,21 @@ Homosexualität. Die Anerkennung des organischen Faktors der Homosexualität üb
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
-Wir haben aber niemals geglaubt, daß diese Analyse der Entstehung der Homosexualität vollständig ist. Ich kann heute auf einen neuen Mechanismus hinweisen, der zur homosexuellen Objektwahl führt, wenngleich ich nicht angeben kann, wie groß seine Rolle bei der Gestaltung der extremen, der manifesten und ausschließlichen Homosexualität anzuschlagen ist. Die Beobachtung machte mich auf mehrere Fälle aufmerksam, bei denen in früher Kindheit besonders starke eifersüchtige Regungen aus dem Mutterkomplex gegen Rivalen, meist ältere Brüder, aufgetreten waren. Diese Eifersucht führte zu intensiv feindseligen und aggressiven Einstellungen gegen die Geschwister, die sich bis zum Todeswunsch steigern konnten, aber der Entwicklung nicht standhielten. Unter den Einflüssen der Erziehung, gewiß auch infolge der anhaltenden Ohnmacht dieser Regungen, kam es zur Verdrängung derselben und zu einer Gefühlsumwandlung, so daß die früheren Rivalen nun die ersten homosexuellen Liebesobjekte wurden. Ein solcher Ausgang der Mutterbindung zeigt mehrfache interessante Beziehungen zu anderen uns bekannten Prozessen. Er ist zunächst das volle Gegenstück zur Entwicklung der Paranoia persecutoria, bei welcher die zuerst geliebten Personen zu den gehaßten Verfolgern werden, während hier die gehaßten Rivalen sich in Liebesobjekte umwandeln. Er stellt sich ferner als eine Übertreibung des Vorganges dar, welcher nach meiner Anschauung zur individuellen Genese der sozialen Triebe führt.[¹](#freud-13-04-0036) Hier wie dort sind zunächst eifersüchtige und feindselige Regungen vorhanden, die es nicht zur Befriedigung bringen können, und die zärtlichen wie die sozialen Identifizierungsgefühle entstehen als Reaktionsbildungen gegen die verdrängten Aggressionsimpulse.
+Wir haben aber niemals geglaubt, daß diese Analyse der Entstehung der Homosexualität vollständig ist. Ich kann heute auf einen neuen Mechanismus hinweisen, der zur homosexuellen Objektwahl führt, wenngleich ich nicht angeben kann, wie groß seine Rolle bei der Gestaltung der extremen, der manifesten und ausschließlichen Homosexualität anzuschlagen ist. Die Beobachtung machte mich auf mehrere Fälle aufmerksam, bei denen in früher Kindheit besonders starke eifersüchtige Regungen aus dem Mutterkomplex gegen Rivalen, meist ältere Brüder, aufgetreten waren. Diese Eifersucht führte zu intensiv feindseligen und aggressiven Einstellungen gegen die Geschwister, die sich bis zum Todeswunsch steigern konnten, aber der Entwicklung nicht standhielten. Unter den Einflüssen der Erziehung, gewiß auch infolge der anhaltenden Ohnmacht dieser Regungen, kam es zur Verdrängung derselben und zu einer Gefühlsumwandlung, so daß die früheren Rivalen nun die ersten homosexuellen Liebesobjekte wurden. Ein solcher Ausgang der Mutterbindung zeigt mehrfache interessante Beziehungen zu anderen uns bekannten Prozessen. Er ist zunächst das volle Gegenstück zur Entwicklung der Paranoia persecutoria, bei welcher die zuerst geliebten Personen zu den gehaßten Verfolgern werden, während hier die gehaßten Rivalen sich in Liebesobjekte umwandeln. Er stellt sich ferner als eine Übertreibung des Vorganges dar, welcher nach meiner Anschauung zur individuellen Genese der sozialen Triebe führt.[³](#freud-13-04-0036) Hier wie dort sind zunächst eifersüchtige und feindselige Regungen vorhanden, die es nicht zur Befriedigung bringen können, und die zärtlichen wie die sozialen Identifizierungsgefühle entstehen als Reaktionsbildungen gegen die verdrängten Aggressionsimpulse.
+
+<!-- id: freud-13-04-0036 -->
+
+<a id="freud-13-04-0036"></a>
+
+<!-- gw-pages: 206 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 29 -->
+<!-- gw-note-anchor: freud-13-04-0023 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-13-04-0023) Siehe Massenpsychologie und Ich-Analyse, 1921. &#91;Ges. Werke, Bd. XIII.&#93;
 
 <!-- id: freud-13-04-0024 -->
 
@@ -341,7 +342,7 @@ Wir haben aber niemals geglaubt, daß diese Analyse der Entstehung der Homosexua
 
 <!-- gw-pages: 206 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 29 -->
+<!-- gw-order: 30 -->
 <!-- gw-type: body -->
 
 Dieser neue Mechanismus der homosexuellen Objektwahl, die Entstehung aus überwundener Rivalität und verdrängter Aggressionsneigung, mengt sich in manchen Fällen den uns bekannten typischen Bedingungen bei. Man erfährt nicht selten aus der Lebensgeschichte Homosexueller, daß ihre Wendung eintrat, nachdem die Mutter einen anderen Knaben gelobt und als Vorbild angepriesen hatte. Dadurch wurde die Tendenz zur narzißtischen Objektwahl gereizt, und nach einer kurzen Phase scharfer Eifersucht war der Rivale zum Liebesobjekt geworden. Sonst aber sondert sich der neue Mechanismus dadurch ab, daß bei ihm die Umwandlung in viel früheren Jahren vor sich geht und die Mutteridentifizierung in den Hintergrund tritt. Auch führte er in den von mir beobachteten Fällen nur zu homosexuellen Einstellungen, welche die Heterosexualität nicht ausschlossen und keinen horror feminae mit sich brachten.
@@ -352,22 +353,10 @@ Dieser neue Mechanismus der homosexuellen Objektwahl, die Entstehung aus überwu
 
 <!-- gw-pages: 206,207 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 30 -->
+<!-- gw-order: 31 -->
 <!-- gw-type: body -->
 
 Es ist bekannt, daß eine ziemliche Anzahl homosexueller Personen sich durch besondere Entwicklung der sozialen Triebregungen und durch Hingabe an gemeinnützige Interessen auszeichnet. Man wäre versucht, dafür die theoretische Erklärung zu geben, daß ein Mann, der in anderen Männern mögliche Liebesobjekte sieht, sich gegen die Gemeinschaft der Männer anders benehmen muß, als ein anderer, der genötigt ist, im Mann zunächst den Rivalen beim Weibe zu erblicken. Dem steht nur die Erwägung entgegen, daß es auch bei homosexueller Liebe Eifersucht und Rivalität gibt, und daß die Gemeinschaft der Männer auch diese möglichen Rivalen umschließt. Aber auch, wenn man von dieser spekulativen Begründung absieht, kann die Tatsache für den Zusammenhang von Homosexualität und sozialem Empfinden nicht gleichgültig sein, daß die homosexuelle Objektwahl nicht selten aus frühzeitiger Überwindung der Rivalität mit dem Manne hervorgeht.
-
-<!-- id: freud-13-04-0036 -->
-
-<a id="freud-13-04-0036"></a>
-
-<!-- gw-pages: 206 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 31 -->
-<!-- gw-note-anchor: freud-13-04-0023 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-04-0023) Siehe Massenpsychologie und Ich-Analyse, 1921. &#91;Ges. Werke, Bd. XIII.&#93;
 
 <!-- id: freud-13-04-0026 -->
 

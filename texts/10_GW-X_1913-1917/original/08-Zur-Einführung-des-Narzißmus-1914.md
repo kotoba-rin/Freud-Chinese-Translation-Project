@@ -53,6 +53,8 @@ Es ist dann der psychoanalytischen Beobachtung aufgefallen, daß einzelne Züge 
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-10-08-0068 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-08-0068) O. Rank, Ein Beitrag zum Narzißmus. Jahrbuch f. psychoanalyt. Forschungen, Bd. III, 1911.
@@ -66,7 +68,7 @@ Es ist dann der psychoanalytischen Beobachtung aufgefallen, daß einzelne Züge 
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
 
-Ein dringendes Motiv, sich mit der Vorstellung eines primären und normalen Narzißmus zu beschäftigen, ergab sich, als der Versuch unternommen wurde, das Verständnis der Dementia praecox (Kraepelin) oder Schizophrenie (Bleuler) unter die Voraussetzung der Libidotheorie zu bringen. Zwei fundamentale Charakterzüge zeigen solche Kranke, die ich vorgeschlagen habe als Paraphreniker zu bezeichnen: den Größenwahn und die Abwendung ihres Interesses von der Außenwelt (Personen und Dingen). Infolge der letzteren Veränderung entziehen sie sich der Beeinflussung durch die Psychoanalyse, werden sie für unsere Bemühungen unheilbar. Die Abwendung des Paraphrenikers von der Außenwelt bedarf aber einer genaueren Kennzeichnung. Auch der Hysteriker und Zwangsneurotiker hat, soweit seine Krankheit reicht, die Beziehung zur Realität aufgegeben. Die Analyse zeigt aber, daß er die erotische Beziehung zu Personen und Dingen keineswegs aufgehoben hat. Er hält sie noch in der Phantasie fest, das heißt er hat einerseits die realen Objekte durch imaginäre seiner Erinnerung ersetzt oder sie mit ihnen vermengt, anderseits darauf verzichtet, die motorischen Aktionen zur Erreichung seiner Ziele an diesen Objekten einzuleiten. Für diesen Zustand der Libido sollte man allein den von Jung ohne Unterscheidung gebrauchten Ausdruck: Introversion der Libido gelten lassen. Anders der Paraphreniker. Dieser scheint seine Libido von den Personen und Dingen der Außenwelt wirklich zurückgezogen zu haben, ohne diese durch andere in seiner Phantasie zu ersetzen. Wo dies dann geschieht, scheint es sekundär zu sein und einem Heilungsversuch anzugehören, welcher die Libido zum Objekt zurückführen will.[¹](#freud-10-08-0070)
+Ein dringendes Motiv, sich mit der Vorstellung eines primären und normalen Narzißmus zu beschäftigen, ergab sich, als der Versuch unternommen wurde, das Verständnis der Dementia praecox (Kraepelin) oder Schizophrenie (Bleuler) unter die Voraussetzung der Libidotheorie zu bringen. Zwei fundamentale Charakterzüge zeigen solche Kranke, die ich vorgeschlagen habe als Paraphreniker zu bezeichnen: den Größenwahn und die Abwendung ihres Interesses von der Außenwelt (Personen und Dingen). Infolge der letzteren Veränderung entziehen sie sich der Beeinflussung durch die Psychoanalyse, werden sie für unsere Bemühungen unheilbar. Die Abwendung des Paraphrenikers von der Außenwelt bedarf aber einer genaueren Kennzeichnung. Auch der Hysteriker und Zwangsneurotiker hat, soweit seine Krankheit reicht, die Beziehung zur Realität aufgegeben. Die Analyse zeigt aber, daß er die erotische Beziehung zu Personen und Dingen keineswegs aufgehoben hat. Er hält sie noch in der Phantasie fest, das heißt er hat einerseits die realen Objekte durch imaginäre seiner Erinnerung ersetzt oder sie mit ihnen vermengt, anderseits darauf verzichtet, die motorischen Aktionen zur Erreichung seiner Ziele an diesen Objekten einzuleiten. Für diesen Zustand der Libido sollte man allein den von Jung ohne Unterscheidung gebrauchten Ausdruck: Introversion der Libido gelten lassen. Anders der Paraphreniker. Dieser scheint seine Libido von den Personen und Dingen der Außenwelt wirklich zurückgezogen zu haben, ohne diese durch andere in seiner Phantasie zu ersetzen. Wo dies dann geschieht, scheint es sekundär zu sein und einem Heilungsversuch anzugehören, welcher die Libido zum Objekt zurückführen will.[²](#freud-10-08-0070)
 
 <!-- id: freud-10-08-0070 -->
 
@@ -76,9 +78,11 @@ Ein dringendes Motiv, sich mit der Vorstellung eines primären und normalen Narz
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
 <!-- gw-note-anchor: freud-10-08-0002 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-08-0002) Vgl. für diese Aufstellungen die Diskussion des „Weltunterganges“ in der Analyse des Senatspräsidenten Schreber. Jahrbuch, Bd. III &#91;Ges. Werke, Bd. VIII&#93;, agii. Ferner: Abraham, Die psychosexuellen Differenzen der Hysterie und der Dementia praecox. 1908. (Klinische Beiträge zur Psychoanalyse. S. 23 ff.)
+> [2)](#freud-10-08-0002) Vgl. für diese Aufstellungen die Diskussion des „Weltunterganges“ in der Analyse des Senatspräsidenten Schreber. Jahrbuch, Bd. III &#91;Ges. Werke, Bd. VIII&#93;, 1911. Ferner: Abraham, Die psychosexuellen Differenzen der Hysterie und der Dementia praecox. 1908. (Klinische Beiträge zur Psychoanalyse. S. 23 ff.)
 
 <!-- id: freud-10-08-0003 -->
 
@@ -111,7 +115,7 @@ Ich bemerke nochmals, daß ich hier keine Klärung oder Vertiefung des Schizophr
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
-Ein dritter Zufluß zu dieser, wie ich meine, legitimen Weiterbildung der Libidotheorie ergibt sich aus unseren Beobachtungen und Auffassungen des Seelenlebens von Kindern und von primitiven Völkern. Wir finden bei diesen letzteren Züge, welche, wenn sie vereinzelt wären, dem Größenwahn zugerechnet werden könnten, eine Überschätzung der Macht ihrer Wünsche und psychischen Akte, die „Allmacht der Gedanken“, einen Glauben an die Zauberkraft der Worte, eine Technik gegen die Außenwelt, die „Magie“, welche als konsequente Anwendung dieser größensüchtigen Voraussetzungen erscheint.[¹](#freud-10-08-0071) Wir erwarten eine ganz analoge Einstellung zur Außenwelt beim Kinde unserer Zeit, dessen Entwicklung für uns weit undurchsichtiger ist.[²](#freud-10-08-0072) Wir bilden so die Vorstellung einer ursprünglichen Libidobesetzung des Ichs, von der später an die Objekte abgegeben wird, die aber, im Grunde genommen, verbleibt und sich zu den Objektbesetzungen verhält wie der Körper eines Protoplasmatierchens zu den von ihm ausgeschickten Pseudopodien. Dieses Stück der Libidounterbringung mußte für unsere von den neurotischen Symptomen ausgehende Forschung zunächst verdeckt bleiben. Die Emanationen dieser Libido, die Objektbesetzungen, die ausgeschickt und wieder zurückgezogen werden können, wurden uns allein auffällig. Wir sehen auch im groben einen Gegensatz zwischen der Ichlibido und der Objektlibido. Je mehr die eine verbraucht, desto mehr verarmt die andere. Als die höchste Entwicklungsphase, zu der es die letztere bringt, erscheint uns der Zustand der Verliebtheit, der sich uns wie ein Aufgeben der eigenen Persönlichkeit gegen die Objektbesetzung darstellt und seinen Gegensatz in der Phantasie (oder Selbstwahrnehmung) der Paranoiker vom Weltuntergang findet.[¹](#freud-10-08-0073) Endlich folgern wir für die Unterscheidung der psychischen Energien, daß sie zunächst im Zustande des Narzißmus beisammen und für unsere grobe Analyse ununterscheidbar sind, und daß es erst mit der Objektbesetzung möglich wird, eine Sexualenergie, die Libido, von einer Energie der Ichtriebe zu unterscheiden.
+Ein dritter Zufluß zu dieser, wie ich meine, legitimen Weiterbildung der Libidotheorie ergibt sich aus unseren Beobachtungen und Auffassungen des Seelenlebens von Kindern und von primitiven Völkern. Wir finden bei diesen letzteren Züge, welche, wenn sie vereinzelt wären, dem Größenwahn zugerechnet werden könnten, eine Überschätzung der Macht ihrer Wünsche und psychischen Akte, die „Allmacht der Gedanken“, einen Glauben an die Zauberkraft der Worte, eine Technik gegen die Außenwelt, die „Magie“, welche als konsequente Anwendung dieser größensüchtigen Voraussetzungen erscheint.[³](#freud-10-08-0071) Wir erwarten eine ganz analoge Einstellung zur Außenwelt beim Kinde unserer Zeit, dessen Entwicklung für uns weit undurchsichtiger ist.[⁴](#freud-10-08-0072) Wir bilden so die Vorstellung einer ursprünglichen Libidobesetzung des Ichs, von der später an die Objekte abgegeben wird, die aber, im Grunde genommen, verbleibt und sich zu den Objektbesetzungen verhält wie der Körper eines Protoplasmatierchens zu den von ihm ausgeschickten Pseudopodien. Dieses Stück der Libidounterbringung mußte für unsere von den neurotischen Symptomen ausgehende Forschung zunächst verdeckt bleiben. Die Emanationen dieser Libido, die Objektbesetzungen, die ausgeschickt und wieder zurückgezogen werden können, wurden uns allein auffällig. Wir sehen auch im groben einen Gegensatz zwischen der Ichlibido und der Objektlibido. Je mehr die eine verbraucht, desto mehr verarmt die andere. Als die höchste Entwicklungsphase, zu der es die letztere bringt, erscheint uns der Zustand der Verliebtheit, der sich uns wie ein Aufgeben der eigenen Persönlichkeit gegen die Objektbesetzung darstellt und seinen Gegensatz in der Phantasie (oder Selbstwahrnehmung) der Paranoiker vom Weltuntergang findet.[⁵](#freud-10-08-0073) Endlich folgern wir für die Unterscheidung der psychischen Energien, daß sie zunächst im Zustande des Narzißmus beisammen und für unsere grobe Analyse ununterscheidbar sind, und daß es erst mit der Objektbesetzung möglich wird, eine Sexualenergie, die Libido, von einer Energie der Ichtriebe zu unterscheiden.
 
 <!-- id: freud-10-08-0071 -->
 
@@ -121,9 +125,11 @@ Ein dritter Zufluß zu dieser, wie ich meine, legitimen Weiterbildung der Libido
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
 <!-- gw-note-anchor: freud-10-08-0005 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-08-0005) Siehe die entsprechenden Abschnitte in meinem Buch „Totem und Tabu“, 1913 &#91;Ges. Werke, Bd. IX&#93;.
+> [3)](#freud-10-08-0005) Siehe die entsprechenden Abschnitte in meinem Buch „Totem und Tabu“, 1913 &#91;Ges. Werke, Bd. IX&#93;.
 
 <!-- id: freud-10-08-0072 -->
 
@@ -133,20 +139,11 @@ Ein dritter Zufluß zu dieser, wie ich meine, legitimen Weiterbildung der Libido
 <!-- gw-status: collated -->
 <!-- gw-order: 11 -->
 <!-- gw-note-anchor: freud-10-08-0005 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-10-08-0005) S. Ferenczi, Entwicklungsstufen des Wirklichkeitssinnes. Intern. Zschr. f. PsA. I, 1913.
-
-<!-- id: freud-10-08-0006 -->
-
-<a id="freud-10-08-0006"></a>
-
-<!-- gw-pages: 141,142 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 12 -->
-<!-- gw-type: body -->
-
-Ehe ich weiter gehe, muß ich zwei Fragen berühren, welche mitten in die Schwierigkeiten des Themas leiten. Erstens: Wie verhält sich der Narzißmus, von dem wir jetzt handeln, zum Autoerotismus, den wir als einen Frühzustand der Libido beschrieben haben? Zweitens: Wenn wir dem Ich eine primäre Besetzung mit Libido zuerkennen, wozu ist es überhaupt noch nötig, eine sexuelle Libido von einer nicht sexuellen Energie der Ichtriebe zu trennen? Würde die Zugrundelegung einer einheitlichen psychischen Energie nicht alle Schwierigkeiten der Sonderung von Ichtriebenergie und Ichlibido, Ichlibido und Objektlibido ersparen? Zur ersten Frage bemerke ich: Es ist eine notwendige Annahme, daß eine dem Ich vergleichbare Einheit nicht von Anfang an im Individuum vorhanden ist; das Ich muß entwickelt werden. Die autoerotischen Triebe sind aber uranfänglich; es muß also irgend etwas zum Autoerotismus hinzukommen, eine neue psychische Aktion, um den Narzißmus zu gestalten.
+> [4)](#freud-10-08-0005) S. Ferenczi, Entwicklungsstufen des Wirklichkeitssinnes. Intern. Zschr. f. PsA. I, 1913.
 
 <!-- id: freud-10-08-0073 -->
 
@@ -154,11 +151,24 @@ Ehe ich weiter gehe, muß ich zwei Fragen berühren, welche mitten in die Schwie
 
 <!-- gw-pages: 141 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 12 -->
 <!-- gw-note-anchor: freud-10-08-0005 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-08-0005) Es gibt zwei Mechanismen dieses Weltunterganges, wenn alle Libidobesetzung auf das geliebte Objekt abströmt, und wenn alle in das Ich zurückfließt.
+> [5)](#freud-10-08-0005) Es gibt zwei Mechanismen dieses Weltunterganges, wenn alle Libidobesetzung auf das geliebte Objekt abströmt, und wenn alle in das Ich zurückfließt.
+
+<!-- id: freud-10-08-0006 -->
+
+<a id="freud-10-08-0006"></a>
+
+<!-- gw-pages: 141,142 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 13 -->
+<!-- gw-type: body -->
+
+Ehe ich weiter gehe, muß ich zwei Fragen berühren, welche mitten in die Schwierigkeiten des Themas leiten. Erstens: Wie verhält sich der Narzißmus, von dem wir jetzt handeln, zum Autoerotismus, den wir als einen Frühzustand der Libido beschrieben haben? Zweitens: Wenn wir dem Ich eine primäre Besetzung mit Libido zuerkennen, wozu ist es überhaupt noch nötig, eine sexuelle Libido von einer nicht sexuellen Energie der Ichtriebe zu trennen? Würde die Zugrundelegung einer einheitlichen psychischen Energie nicht alle Schwierigkeiten der Sonderung von Ichtriebenergie und Ichlibido, Ichlibido und Objektlibido ersparen? Zur ersten Frage bemerke ich: Es ist eine notwendige Annahme, daß eine dem Ich vergleichbare Einheit nicht von Anfang an im Individuum vorhanden ist; das Ich muß entwickelt werden. Die autoerotischen Triebe sind aber uranfänglich; es muß also irgend etwas zum Autoerotismus hinzukommen, eine neue psychische Aktion, um den Narzißmus zu gestalten.
 
 <!-- id: freud-10-08-0007 -->
 
@@ -213,7 +223,7 @@ Gerade weil ich sonst bemüht bin, alles andersartige, auch das biologische Denk
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
-Anders stünde es natürlich, wenn der Beweis erbracht wäre, daß die Libidotheorie an der Erklärung der letztgenannten Krankheit bereits gescheitert ist. C. G. Jung hat diese Behauptung aufgestellt[¹](#freud-10-08-0074) und mich dadurch zu den letzten Ausführungen, die ich mir gern erspart hätte, genötigt. Ich hätte es vorgezogen, den in der Analyse des Falles Schreber betretenen Weg unter Stillschweigen über dessen Voraussetzungen bis zum Ende zu gehen. Die Behauptung von Jung ist aber zum mindesten eine Voreiligkeit. Seine Begründungen sind spärlich. Er beruft sich zunächst auf mein eigenes Zeugnis, daß ich selbst mich genötigt gesehen habe, angesichts der Schwierigkeiten der Schreber-Analyse den Begriff der Libido zu erweitern, das heißt seinen sexuellen Inhalt aufzugeben, Libido mit psychischem Interesse überhaupt zusammenfallen zu lassen. Was zur Richtigstellung dieser Fehldeutung zu sagen ist, hat Ferenczi in einer gründlichen Kritik der Jungschen Arbeit bereits vorgebracht.[²](#freud-10-08-0075) Ich kann dem Kritiker nur beipflichten und wiederholen, daß ich keinen derartigen Verzicht auf die Libidotheorie ausgesprochen habe. Ein weiteres Argument von Jung, es sei nicht anzunehmen, daß der Verlust der normalen Realfunktion allein durch die Zurückziehung der Libido verursacht werden könne, ist kein Argument, sondern ein Dekret; it begs the question, es nimmt die Entscheidung vorweg und erspart die Diskussion, denn ob und wie das möglich ist, sollte eben untersucht werden. In seiner nächsten großen Arbeit[¹](#freud-10-08-0076) ist Jung an der von mir längst angedeuteten Lösung knapp vorbeigekommen: „Dabei ist nun allerdings noch in Betracht zu ziehen — worauf übrigens Freud in seiner Arbeit in dem Schreberschen Falle Bezug nimmt — daß die Introversion der Libido sexualis zu einer Besetzung des „Ich“ führt, wodurch möglicherweise jener Effekt des Realitätsverlustes herausgebracht wird. Es ist in der Tat eine verlockende Möglichkeit, die Psychologie des Realitätsverlustes in dieser Art zu erklären.“ Allein Jung läßt sich mit dieser Möglichkeit nicht viel weiter ein. Wenige Seiten später tut er sie mit der Bemerkung ab, daß aus dieser Bedingung „die Psychologie eines asketischen Anachoreten hervorgehen würde, nicht aber eine Dementia praecox.“ Wie wenig dieser ungeeignete Vergleich eine Entscheidung bringen kann, mag die Bemerkung lehren, daß ein solcher Anachoret, der „jede Spur von Sexualinteresse auszurotten bestrebt ist“ (doch nur im populären Sinne des Wortes „sexual“), nicht einmal eine pathogene Unterbringung der Libido aufzuweisen braucht. Er mag sein sexuelles Interesse von den Menschen gänzlich abgewendet und kann es doch zum gesteigerten Interesse für Göttliches, Natürliches, Tierisches sublimiert haben, ohne einer Introversion seiner Libido auf seine Phantasien oder einer Rückkehr derselben zu seinem Ich verfallen zu sein. Es scheint, daß dieser Vergleich die mögliche Unterscheidung vom Interesse aus erotischen Quellen und anderen von vornherein vernachlässigt. Erinnern wir uns ferner daran, daß die Untersuchungen der Schweizer Schule trotz all ihrer Verdienstlichkeit doch nur über zwei Punkte im Bilde der Dementia praecox Aufklärung gebracht haben, über die Existenz der von Gesunden wie von Neurotikern bekannten Komplexe und über die Ähnlichkeit ihrer Phantasiebildungen mit den Völkermythen, auf den Mechanismus der Erkrankung aber sonst kein Licht werfen konnten, so werden wir die Behauptung Jungs zurückweisen können, daß die Libidotheorie an der Bewältigung der Dementia praecox gescheitert und damit auch für die anderen Neurosen erledigt sei.
+Anders stünde es natürlich, wenn der Beweis erbracht wäre, daß die Libidotheorie an der Erklärung der letztgenannten Krankheit bereits gescheitert ist. C. G. Jung hat diese Behauptung aufgestellt[⁶](#freud-10-08-0074) und mich dadurch zu den letzten Ausführungen, die ich mir gern erspart hätte, genötigt. Ich hätte es vorgezogen, den in der Analyse des Falles Schreber betretenen Weg unter Stillschweigen über dessen Voraussetzungen bis zum Ende zu gehen. Die Behauptung von Jung ist aber zum mindesten eine Voreiligkeit. Seine Begründungen sind spärlich. Er beruft sich zunächst auf mein eigenes Zeugnis, daß ich selbst mich genötigt gesehen habe, angesichts der Schwierigkeiten der Schreber-Analyse den Begriff der Libido zu erweitern, das heißt seinen sexuellen Inhalt aufzugeben, Libido mit psychischem Interesse überhaupt zusammenfallen zu lassen. Was zur Richtigstellung dieser Fehldeutung zu sagen ist, hat Ferenczi in einer gründlichen Kritik der Jungschen Arbeit bereits vorgebracht.[⁷](#freud-10-08-0075) Ich kann dem Kritiker nur beipflichten und wiederholen, daß ich keinen derartigen Verzicht auf die Libidotheorie ausgesprochen habe. Ein weiteres Argument von Jung, es sei nicht anzunehmen, daß der Verlust der normalen Realfunktion allein durch die Zurückziehung der Libido verursacht werden könne, ist kein Argument, sondern ein Dekret; it begs the question, es nimmt die Entscheidung vorweg und erspart die Diskussion, denn ob und wie das möglich ist, sollte eben untersucht werden. In seiner nächsten großen Arbeit[⁸](#freud-10-08-0076) ist Jung an der von mir längst angedeuteten Lösung knapp vorbeigekommen: „Dabei ist nun allerdings noch in Betracht zu ziehen — worauf übrigens Freud in seiner Arbeit in dem Schreberschen Falle Bezug nimmt — daß die Introversion der Libido sexualis zu einer Besetzung des „Ich“ führt, wodurch möglicherweise jener Effekt des Realitätsverlustes herausgebracht wird. Es ist in der Tat eine verlockende Möglichkeit, die Psychologie des Realitätsverlustes in dieser Art zu erklären.“ Allein Jung läßt sich mit dieser Möglichkeit nicht viel weiter ein. Wenige Seiten später tut er sie mit der Bemerkung ab, daß aus dieser Bedingung „die Psychologie eines asketischen Anachoreten hervorgehen würde, nicht aber eine Dementia praecox.“ Wie wenig dieser ungeeignete Vergleich eine Entscheidung bringen kann, mag die Bemerkung lehren, daß ein solcher Anachoret, der „jede Spur von Sexualinteresse auszurotten bestrebt ist“ (doch nur im populären Sinne des Wortes „sexual“), nicht einmal eine pathogene Unterbringung der Libido aufzuweisen braucht. Er mag sein sexuelles Interesse von den Menschen gänzlich abgewendet und kann es doch zum gesteigerten Interesse für Göttliches, Natürliches, Tierisches sublimiert haben, ohne einer Introversion seiner Libido auf seine Phantasien oder einer Rückkehr derselben zu seinem Ich verfallen zu sein. Es scheint, daß dieser Vergleich die mögliche Unterscheidung vom Interesse aus erotischen Quellen und anderen von vornherein vernachlässigt. Erinnern wir uns ferner daran, daß die Untersuchungen der Schweizer Schule trotz all ihrer Verdienstlichkeit doch nur über zwei Punkte im Bilde der Dementia praecox Aufklärung gebracht haben, über die Existenz der von Gesunden wie von Neurotikern bekannten Komplexe und über die Ähnlichkeit ihrer Phantasiebildungen mit den Völkermythen, auf den Mechanismus der Erkrankung aber sonst kein Licht werfen konnten, so werden wir die Behauptung Jungs zurückweisen können, daß die Libidotheorie an der Bewältigung der Dementia praecox gescheitert und damit auch für die anderen Neurosen erledigt sei.
 
 <!-- id: freud-10-08-0074 -->
 
@@ -223,9 +233,11 @@ Anders stünde es natürlich, wenn der Beweis erbracht wäre, daß die Libidothe
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
 <!-- gw-note-anchor: freud-10-08-0011 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-08-0011) Wandlungen und Symbole der Libido. Jahrbuch für psa. Forschungen, Bd. IV, 1912.
+> [6)](#freud-10-08-0011) Wandlungen und Symbole der Libido. Jahrbuch für psa. Forschungen, Bd. IV, 1912.
 
 <!-- id: freud-10-08-0075 -->
 
@@ -235,9 +247,11 @@ Anders stünde es natürlich, wenn der Beweis erbracht wäre, daß die Libidothe
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
 <!-- gw-note-anchor: freud-10-08-0011 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-10-08-0011) Intern. Zschr. f. PsA., Bd. I, 1913.
+> [7)](#freud-10-08-0011) Intern. Zschr. f. PsA., Bd. I, 1913.
 
 <!-- id: freud-10-08-0076 -->
 
@@ -247,9 +261,11 @@ Anders stünde es natürlich, wenn der Beweis erbracht wäre, daß die Libidothe
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
 <!-- gw-note-anchor: freud-10-08-0011 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-08-0011) Versuch einer Darstellung der psychoanalytischen Theorie. Jahrbuch, Bd. V, 1913.
+> [8)](#freud-10-08-0011) Versuch einer Darstellung der psychoanalytischen Theorie. Jahrbuch, Bd. V, 1913.
 
 <!-- id: freud-10-08-0012 -->
 
@@ -326,18 +342,7 @@ Wir wollen uns hier durch die Erfahrung bestimmen lassen, daß Körpersensatione
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
-Wir merken, wenn wir diesen Gedankengang fortsetzen, stoßen wir auf das Problem nicht nur der Hypochondrie, sondern auch der anderen Aktualneurosen, der Neurasthenie und der Angstneurose. Wir wollen darum an dieser Stelle halt machen; es liegt nicht in der Absicht einer rein psychologischen Untersuchung, die Grenze so weit ins Gebiet der physiologischen Forschung zu überschreiten. Es sei nur erwähnt, daß sich von hier aus vermuten läßt, die Hypochondrie stehe in einem ähnlichen Verhältnis zur Paraphrenie wie die anderen Aktualneurosen zur Hysterie und Zwangsneurose, hänge also von der Ichlibido ab, wie die anderen von der Objektlibido; die hypochondrische Angst sei das Gegenstück von der Ichlibido her zur neurotischen Angst. Ferner: Wenn wir mit der Vorstellung bereits vertraut sind, den Mechanismus der Erkrankung und Symptombildung bei den Übertragungsneurosen, den Fortschritt von der Introversion zur Regression, an eine Stauung der Objektlibido zu knüpfen[¹](#freud-10-08-0077), so dürfen wir auch der Vorstellung einer Stauung der. Ichlibido nähertreten und sie in Beziehung zu den Phänomenen der Hypochondrie und der Paraphrenie bringen.
-
-<!-- id: freud-10-08-0019 -->
-
-<a id="freud-10-08-0019"></a>
-
-<!-- gw-pages: 151,152 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 29 -->
-<!-- gw-type: body -->
-
-Natürlich wird unsere Wißbegierde hier die Frage aufwerfen, warum eine solche Libidostauung im Ich als unlustvoll empfunden werden muß. Ich möchte mich da mit der Antwort begnügen, daß Unlust überhaupt der Ausdruck der höheren Spannung ist, daß es also eine Quantität des materiellen Geschehens ist, die sich hier wie anderwärts in die psychische Qualität der Unlust umsetzt; für die Unlustentwicklung mag dann immerhin nicht die absolute Größe jenes materiellen Vorganges entscheidend sein, sondern eher eine gewisse Funktion dieser absoluten Größe. Von hier aus mag man es selbst wagen, an die Frage heranzutreten, woher denn überhaupt die Nötigung für das Seelenleben rührt, über die Grenzen des Narzißmus hinauszugehen und die Libido auf Objekte zu setzen. Die aus unserem Gedankengang abfolgende Antwort würde wiederum sagen, diese Nötigung trete ein, wenn die Ichbesetzung mit Libido ein gewisses Maß überschritten habe. Ein starker Egoismus schützt vor Erkrankung, aber endlich muß man beginnen zu lieben, um nicht krank zu werden, und muß erkranken, wenn man infolge von Versagung nicht lieben kann. Etwa nach dem Vorbild, wie sich H. Heine die Psychogenese der Weltschöpfung vorstellt:
+Wir merken, wenn wir diesen Gedankengang fortsetzen, stoßen wir auf das Problem nicht nur der Hypochondrie, sondern auch der anderen Aktualneurosen, der Neurasthenie und der Angstneurose. Wir wollen darum an dieser Stelle halt machen; es liegt nicht in der Absicht einer rein psychologischen Untersuchung, die Grenze so weit ins Gebiet der physiologischen Forschung zu überschreiten. Es sei nur erwähnt, daß sich von hier aus vermuten läßt, die Hypochondrie stehe in einem ähnlichen Verhältnis zur Paraphrenie wie die anderen Aktualneurosen zur Hysterie und Zwangsneurose, hänge also von der Ichlibido ab, wie die anderen von der Objektlibido; die hypochondrische Angst sei das Gegenstück von der Ichlibido her zur neurotischen Angst. Ferner: Wenn wir mit der Vorstellung bereits vertraut sind, den Mechanismus der Erkrankung und Symptombildung bei den Übertragungsneurosen, den Fortschritt von der Introversion zur Regression, an eine Stauung der Objektlibido zu knüpfen[⁹](#freud-10-08-0077), so dürfen wir auch der Vorstellung einer Stauung der. Ichlibido nähertreten und sie in Beziehung zu den Phänomenen der Hypochondrie und der Paraphrenie bringen.
 
 <!-- id: freud-10-08-0077 -->
 
@@ -345,11 +350,24 @@ Natürlich wird unsere Wißbegierde hier die Frage aufwerfen, warum eine solche 
 
 <!-- gw-pages: 151 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 30 -->
+<!-- gw-order: 29 -->
 <!-- gw-note-anchor: freud-10-08-0018 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-08-0018) Vgl. „Über neurotische Erkrankungstypen“, 1913. &#91;Ges. Werke, Bd. VIII&#93;.
+> [9)](#freud-10-08-0018) Vgl. „Über neurotische Erkrankungstypen“, 1913. &#91;Ges. Werke, Bd. VIII&#93;.
+
+<!-- id: freud-10-08-0019 -->
+
+<a id="freud-10-08-0019"></a>
+
+<!-- gw-pages: 151,152 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 30 -->
+<!-- gw-type: body -->
+
+Natürlich wird unsere Wißbegierde hier die Frage aufwerfen, warum eine solche Libidostauung im Ich als unlustvoll empfunden werden muß. Ich möchte mich da mit der Antwort begnügen, daß Unlust überhaupt der Ausdruck der höheren Spannung ist, daß es also eine Quantität des materiellen Geschehens ist, die sich hier wie anderwärts in die psychische Qualität der Unlust umsetzt; für die Unlustentwicklung mag dann immerhin nicht die absolute Größe jenes materiellen Vorganges entscheidend sein, sondern eher eine gewisse Funktion dieser absoluten Größe. Von hier aus mag man es selbst wagen, an die Frage heranzutreten, woher denn überhaupt die Nötigung für das Seelenleben rührt, über die Grenzen des Narzißmus hinauszugehen und die Libido auf Objekte zu setzen. Die aus unserem Gedankengang abfolgende Antwort würde wiederum sagen, diese Nötigung trete ein, wenn die Ichbesetzung mit Libido ein gewisses Maß überschritten habe. Ein starker Egoismus schützt vor Erkrankung, aber endlich muß man beginnen zu lieben, um nicht krank zu werden, und muß erkranken, wenn man infolge von Versagung nicht lieben kann. Etwa nach dem Vorbild, wie sich H. Heine die Psychogenese der Weltschöpfung vorstellt:
 
 <!-- id: freud-10-08-0020 -->
 
@@ -723,18 +741,7 @@ Große Beträge von wesentlich homosexueller Libido wurden so zur Bildung des na
 <!-- gw-order: 64 -->
 <!-- gw-type: body -->
 
-Die Klage der Paranoia zeigt auch, daß die Selbstkritik des Gewissens im Grunde mit der Selbstbeobachtung, auf die sie gebaut ist, zusammenfällt. Dieselbe psychische Tätigkeit, welche die Funktion des Gewissens übernommen hat, hat sich also auch in den Dienst der Innenforschung gestellt, welche der Philosophie das Material für ihre Gedankenoperationen liefert. Das mag für den Antrieb zur spekulativen Systembildung, welcher die Paranoia auszeichnet, nicht gleichgültig sein.[¹](#freud-10-08-0081)
-
-<!-- id: freud-10-08-0051 -->
-
-<a id="freud-10-08-0051"></a>
-
-<!-- gw-pages: 164 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 65 -->
-<!-- gw-type: body -->
-
-Es wird uns gewiß bedeutsam sein, wenn wir die Anzeichen von der Tätigkeit dieser kritisch beobachtenden — zum Gewissen und zur philosophischen Introspektion gesteigerten — Instanz noch auf anderen Gebieten zu erkennen vermögen. Ich ziehe hier heran, was H. Silberer als das „funktionelle Phänomen“ beschrieben hat, eine der wenigen Ergänzungen zur Traumlehre, deren Wert unbestreitbar ist. Silberer hat bekanntlich gezeigt, daß man in Zuständen zwischen Schlafen und Wachen die Umsetzung von Gedanken in visuelle Bilder direkt beobachten kann, daß aber unter solchen Verhältnissen häufig nicht eine Darstellung des Gedankeninhalts auftritt, sondern des Zustandes (von Bereitwilligkeit, Ermüdung usw.), in welchem sich die mit dem Schlaf kämpfende Person befindet. Ebenso hat er gezeigt, daß manche Schlüsse von Träumen und Absätze innerhalb des Trauminhaltes nichts anderes bedeuten als die Selbstwahrnehmung des Schlafens und Erwachens. Er hat also den Anteil der Selbstbeobachtung — im Sinne des paranoischen Beobachtungswahnes — an der Traumbildung nachgewiesen. Dieser Anteil ist ein inkonstanter; ich habe ihn wahrscheinlich darum übersehen, weil er in meinen eigenen Träumen keine große Rolle spielt; bei philosophisch begabten, an Introspektion gewöhnten Personen mag er sehr deutlich werden.
+Die Klage der Paranoia zeigt auch, daß die Selbstkritik des Gewissens im Grunde mit der Selbstbeobachtung, auf die sie gebaut ist, zusammenfällt. Dieselbe psychische Tätigkeit, welche die Funktion des Gewissens übernommen hat, hat sich also auch in den Dienst der Innenforschung gestellt, welche der Philosophie das Material für ihre Gedankenoperationen liefert. Das mag für den Antrieb zur spekulativen Systembildung, welcher die Paranoia auszeichnet, nicht gleichgültig sein.[¹⁰](#freud-10-08-0081)
 
 <!-- id: freud-10-08-0081 -->
 
@@ -742,11 +749,24 @@ Es wird uns gewiß bedeutsam sein, wenn wir die Anzeichen von der Tätigkeit die
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 66 -->
+<!-- gw-order: 65 -->
 <!-- gw-note-anchor: freud-10-08-0050 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-08-0050) Nur als Vermutung füge ich an, daß die Ausbildung und Erstarkung dieser beobachtenden Instanz auch die späte Entstehung des (subjektiven) Gedächtnisses und des für unbewußte Vorgänge nicht geltenden Zeitmoments in sich fassen könnte.
+> [10)](#freud-10-08-0050) Nur als Vermutung füge ich an, daß die Ausbildung und Erstarkung dieser beobachtenden Instanz auch die späte Entstehung des (subjektiven) Gedächtnisses und des für unbewußte Vorgänge nicht geltenden Zeitmoments in sich fassen könnte.
+
+<!-- id: freud-10-08-0051 -->
+
+<a id="freud-10-08-0051"></a>
+
+<!-- gw-pages: 164 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 66 -->
+<!-- gw-type: body -->
+
+Es wird uns gewiß bedeutsam sein, wenn wir die Anzeichen von der Tätigkeit dieser kritisch beobachtenden — zum Gewissen und zur philosophischen Introspektion gesteigerten — Instanz noch auf anderen Gebieten zu erkennen vermögen. Ich ziehe hier heran, was H. Silberer als das „funktionelle Phänomen“ beschrieben hat, eine der wenigen Ergänzungen zur Traumlehre, deren Wert unbestreitbar ist. Silberer hat bekanntlich gezeigt, daß man in Zuständen zwischen Schlafen und Wachen die Umsetzung von Gedanken in visuelle Bilder direkt beobachten kann, daß aber unter solchen Verhältnissen häufig nicht eine Darstellung des Gedankeninhalts auftritt, sondern des Zustandes (von Bereitwilligkeit, Ermüdung usw.), in welchem sich die mit dem Schlaf kämpfende Person befindet. Ebenso hat er gezeigt, daß manche Schlüsse von Träumen und Absätze innerhalb des Trauminhaltes nichts anderes bedeuten als die Selbstwahrnehmung des Schlafens und Erwachens. Er hat also den Anteil der Selbstbeobachtung — im Sinne des paranoischen Beobachtungswahnes — an der Traumbildung nachgewiesen. Dieser Anteil ist ein inkonstanter; ich habe ihn wahrscheinlich darum übersehen, weil er in meinen eigenen Träumen keine große Rolle spielt; bei philosophisch begabten, an Introspektion gewöhnten Personen mag er sehr deutlich werden.
 
 <!-- id: freud-10-08-0052 -->
 
@@ -757,7 +777,21 @@ Es wird uns gewiß bedeutsam sein, wenn wir die Anzeichen von der Tätigkeit die
 <!-- gw-order: 67 -->
 <!-- gw-type: body -->
 
-Wir erinnern uns, daß wir gefunden haben, die Traumbildung entstehe unter der Herrschaft einer Zensur, welche die Traumgedanken zur Entstellung nötigt. Unter dieser Zensur stellten wir uns aber keine besondere Macht vor, sondern wählten diesen Ausdruck für die den Traumgedanken zugewandte Seite der das Ich beherrschenden, verdrängenden Tendenzen. Gehen wir in die Struktur des Ichs weiter ein, so dürfen wir im Ichideal und den dynamischen Äußerungen des Gewissens auch den Traumzensor erkennen. Merkt dieser Zensor ein wenig auch während des Schlafes auf, so werden wir verstehen, daß die Voraussetzung seiner Tätigkeit, die Selbstbeobachtung und Selbstkritik, mit Inhalten, wie: jetzt ist er zu schläfrig, um zu denken — jetzt wacht er auf, einen Beitrag zum Trauminhalt leistet.[¹](#freud-10-08-0082)
+Wir erinnern uns, daß wir gefunden haben, die Traumbildung entstehe unter der Herrschaft einer Zensur, welche die Traumgedanken zur Entstellung nötigt. Unter dieser Zensur stellten wir uns aber keine besondere Macht vor, sondern wählten diesen Ausdruck für die den Traumgedanken zugewandte Seite der das Ich beherrschenden, verdrängenden Tendenzen. Gehen wir in die Struktur des Ichs weiter ein, so dürfen wir im Ichideal und den dynamischen Äußerungen des Gewissens auch den Traumzensor erkennen. Merkt dieser Zensor ein wenig auch während des Schlafes auf, so werden wir verstehen, daß die Voraussetzung seiner Tätigkeit, die Selbstbeobachtung und Selbstkritik, mit Inhalten, wie: jetzt ist er zu schläfrig, um zu denken — jetzt wacht er auf, einen Beitrag zum Trauminhalt leistet.[¹¹](#freud-10-08-0082)
+
+<!-- id: freud-10-08-0082 -->
+
+<a id="freud-10-08-0082"></a>
+
+<!-- gw-pages: 165 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 68 -->
+<!-- gw-note-anchor: freud-10-08-0052 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [11)](#freud-10-08-0052) Ob die Sonderung dieser zensorischen Instanz vom anderen Ich imstande ist, die philosophische Scheidung eines Bewußtseins von einem Selbstbewußtsein psychologisch zu fundieren, kann ich hier nicht entscheiden.
 
 <!-- id: freud-10-08-0053 -->
 
@@ -765,7 +799,7 @@ Wir erinnern uns, daß wir gefunden haben, die Traumbildung entstehe unter der H
 
 <!-- gw-pages: 165 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 68 -->
+<!-- gw-order: 69 -->
 <!-- gw-type: body -->
 
 Von hier aus dürfen wir die Diskussion des Selbstgefühls beim Normalen und beim Neurotischen versuchen.
@@ -776,7 +810,7 @@ Von hier aus dürfen wir die Diskussion des Selbstgefühls beim Normalen und bei
 
 <!-- gw-pages: 165 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 69 -->
+<!-- gw-order: 70 -->
 <!-- gw-type: body -->
 
 Das Selbstgefühl erscheint uns zunächst als Ausdruck der Ichgröße, deren Zusammengesetztheit nicht weiter in Betracht kommt. Alles, was man besitzt oder erreicht hat, jeder durch die Erfahrung bestätigte Rest des primitiven Allmachtgefühls hilft das Selbstgefühl steigern.
@@ -787,22 +821,10 @@ Das Selbstgefühl erscheint uns zunächst als Ausdruck der Ichgröße, deren Zus
 
 <!-- gw-pages: 165 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 70 -->
+<!-- gw-order: 71 -->
 <!-- gw-type: body -->
 
 Wenn wir unsere Unterscheidung von Sexual- und Ichtrieben einführen, müssen wir dem Selbstgefühl eine besonders innige Abhängigkeit von der narzißtischen Libido zuerkennen. Wir lehnen uns dabei an die zwei Grundtatsachen an, daß bei den Paraphrenien das Selbstgefühl gesteigert, bei den Übertragungsneurosen herabgesetzt ist, und daß im Liebesleben das Nichtgeliebtwerden das Selbstgefühl erniedrigt, das Geliebtwerden dasselbe erhöht. Wir haben angegeben, daß Geliebtwerden das Ziel und die Befriedigung bei narzißtischer Objektwahl darstellt.
-
-<!-- id: freud-10-08-0082 -->
-
-<a id="freud-10-08-0082"></a>
-
-<!-- gw-pages: 165 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 71 -->
-<!-- gw-note-anchor: freud-10-08-0052 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-08-0052) Ob die Sonderung dieser zensorischen Instanz vom anderen Ich imstande ist, die philosophische Scheidung eines Bewußtseins von einem Selbstbewußtsein psychologisch zu fundieren, kann ich hier nicht entscheiden.
 
 <!-- id: freud-10-08-0083 -->
 

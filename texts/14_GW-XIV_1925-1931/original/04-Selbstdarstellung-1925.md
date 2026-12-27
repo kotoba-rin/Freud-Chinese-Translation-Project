@@ -43,7 +43,7 @@ Mehrere der Mitarbeiter an dieser Sammlung von „Selbstdarstellungen“ leiten 
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-Die erste Darstellung der Entwicklung und des Inhalts der Psychoanalyse gab ich 1909 in fünf Vorlesungen an der Clark University in Worcester, Mass., wohin ich zur zwanzigjährigen Gründungsfeier der Institution berufen worden war.[¹](#freud-14-04-0004) Vor kurzem erst gab ich der Versuchung nach, einem amerikanischen Sammelwerk einen Beitrag ähnlichen Inhalts zu leisten, weil diese Publikation „Über die Anfänge des zwanzigsten Jahrhunderts“ die Bedeutung der Psychoanalyse durch das Zugeständnis eines besonderen Kapitels anerkannt hatte.[²](#freud-14-04-0005) Zwischen beiden liegt eine Schrift „Zur Geschichte der psychoanalytischen Bewegung“, 1914,[¹](#freud-14-04-0008) welche eigentlich alles Wesentliche bringt, das ich an gegenwärtiger Stelle mitzuteilen hätte. Da ich mir nicht widersprechen darf und mich nicht ohne Abänderung wiederholen möchte, muß ich versuchen, nun ein neues Mengungsverhältnis zwischen subjektiver und objektiver Darstellung, zwischen biographischem und historischem Interesse zu finden.
+Die erste Darstellung der Entwicklung und des Inhalts der Psychoanalyse gab ich 1909 in fünf Vorlesungen an der Clark University in Worcester, Mass., wohin ich zur zwanzigjährigen Gründungsfeier der Institution berufen worden war.[¹](#freud-14-04-0004) Vor kurzem erst gab ich der Versuchung nach, einem amerikanischen Sammelwerk einen Beitrag ähnlichen Inhalts zu leisten, weil diese Publikation „Über die Anfänge des zwanzigsten Jahrhunderts“ die Bedeutung der Psychoanalyse durch das Zugeständnis eines besonderen Kapitels anerkannt hatte.[²](#freud-14-04-0005) Zwischen beiden liegt eine Schrift „Zur Geschichte der psychoanalytischen Bewegung“, 1914,[³](#freud-14-04-0008) welche eigentlich alles Wesentliche bringt, das ich an gegenwärtiger Stelle mitzuteilen hätte. Da ich mir nicht widersprechen darf und mich nicht ohne Abänderung wiederholen möchte, muß ich versuchen, nun ein neues Mengungsverhältnis zwischen subjektiver und objektiver Darstellung, zwischen biographischem und historischem Interesse zu finden.
 
 <!-- id: freud-14-04-0004 -->
 
@@ -53,6 +53,8 @@ Die erste Darstellung der Entwicklung und des Inhalts der Psychoanalyse gab ich 
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-14-04-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-04-0003) Englisch erschienen im American Journal of Psychology, 1910, deutsch unter dem Titel „Über Psychoanalyse“ bei F. Deuticke, Wien, 7. Aufl. 1924. &#91;Enthalten in Bd. VIII dieser Gesamtausgabe.&#93;
@@ -65,9 +67,25 @@ Die erste Darstellung der Entwicklung und des Inhalts der Psychoanalyse gab ich 
 <!-- gw-status: read -->
 <!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-14-04-0003 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-14-04-0003) These eventful years. The twentieth Century in the making as told by many of its makers. Two volumes. London and New York, The Encyclopaedia Britannica Company. Mein Aufsatz, übersetzt von Dr. A. A. Brill, bildet Cap. LXXIII des zweiten Bandes. &#91;Deutsch in Ges. Werke, Bd. XIII, S. 403 ff.&#93;
+
+<!-- id: freud-14-04-0008 -->
+
+<a id="freud-14-04-0008"></a>
+
+<!-- gw-pages: 34 -->
+<!-- gw-status: read -->
+<!-- gw-order: 6 -->
+<!-- gw-note-anchor: freud-14-04-0003 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-14-04-0003) Erschienen im Jahrbuch der Psychoanalyse Bd. VI (Bd. X dieser Gesamtausgabe).
 
 <!-- id: freud-14-04-0006 -->
 
@@ -75,7 +93,7 @@ Die erste Darstellung der Entwicklung und des Inhalts der Psychoanalyse gab ich 
 
 <!-- gw-pages: 34 -->
 <!-- gw-status: read -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
 Ich bin am 6. Mai 1856 zu Freiberg in Mähren geboren, einem kleinen Städtchen der heutigen Tschechoslowakei. Meine Eltern waren Juden, auch ich bin Jude geblieben. Von meiner väterlichen Familie glaube ich zu wissen, daß sie lange Zeiten am Rhein (in Köln) gelebt hat, aus Anlaß einer Judenverfolgung im vierzehnten oder fünfzehnten Jahrhundert nach dem Osten floh und im Laufe des neunzehnten Jahrhunderts die Rückwanderung von Litauen über Galizien nach dem deutschen Österreich antrat. Als Kind von vier Jahren kam ich nach Wien, wo ich alle Schulen durchmachte. Auf dem Gymnasium war ich durch sieben Jahre Primus, hatte eine bevorzugte Stellung, wurde kaum je geprüft. Obwohl wir in sehr beengten Verhältnissen lebten, verlangte mein Vater, daß ich in der Berufswahl nur meinen Neigungen folgen sollte. Eine besondere Vorliebe für die Stellung und Tätigkeit des Arztes habe ich in jenen Jugendjahren nicht verspürt, übrigens auch später nicht. Eher bewegte mich eine Art von Wißbegierde, die sich aber mehr auf menschliche Verhältnisse als auf natürliche Objekte bezog und auch den Wert der Beobachtung als eines Hauptmittels zu ihrer Befriedigung nicht erkannt hatte. Indes, die damals aktuelle Lehre Darwins zog mich mächtig an, weil sie eine außerordentliche Förderung des Weltverständnisses versprach, und ich weiß, daß der Vortrag von Goethes schönem Aufsatz „Die Natur“ in einer populären Vorlesung kurz vor der Reifeprüfung die Entscheidung gab, daß ich Medizin inskribierte.
@@ -86,22 +104,10 @@ Ich bin am 6. Mai 1856 zu Freiberg in Mähren geboren, einem kleinen Städtchen 
 
 <!-- gw-pages: 34,35 -->
 <!-- gw-status: read -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 8 -->
 <!-- gw-type: body -->
 
 Die Universität, die ich 1873 bezog, brachte mir zunächst einige fühlbare Enttäuschungen. Vor allem traf mich die Zumutung, daß ich mich als minderwertig und nicht volkszugehörig fühlen sollte, weil ich Jude war. Das erstere lehnte ich mit aller Entschiedenheit ab. Ich habe nie begriffen, warum ich mich meiner Abkunft, oder wie man zu sagen begann: Rasse, schämen sollte. Auf die mir verweigerte Volksgemeinschaft verzichtete ich ohne viel Bedauern. Ich meinte, daß sich für einen eifrigen Mitarbeiter ein Plätzchen innerhalb des Rahmens des Menschtums auch ohne solche Einreihung finden müsse. Aber eine für später wichtige Folge dieser ersten Eindrücke von der Universität war, daß ich so frühzeitig mit dem Lose vertraut wurde, in der Opposition zu stehen und von der „kompakten Majorität“ in Bann getan zu werden. Eine gewisse Unabhängigkeit des Urteils wurde so vorbereitet.
-
-<!-- id: freud-14-04-0008 -->
-
-<a id="freud-14-04-0008"></a>
-
-<!-- gw-pages: 34 -->
-<!-- gw-status: read -->
-<!-- gw-order: 8 -->
-<!-- gw-note-anchor: freud-14-04-0003 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-14-04-0003) Erschienen im Jahrbuch der Psychoanalyse Bd. VI (Bd. X dieser Gesamtausgabe).
 
 <!-- id: freud-14-04-0009 -->
 
@@ -645,10 +651,7 @@ Die Sexualfunktion war von Anfang an vorhanden, lehnte sich zunächst an die and
 <!-- gw-order: 57 -->
 <!-- gw-type: body -->
 
-Neben der Organisation der Libido geht der Prozeß der Objektfindung einher, dem eine große Rolle im Seelenleben vorbehalten ist. Das erste Liebesobjekt nach dem Stadium des Autoerotismus wird für beide Geschlechter die Mutter, deren nährendes Organ wahrscheinlich anfänglich vom eigenen Körper nicht unterschieden wurde. Später, aber noch in den ersten Kinderjahren, stellt sich die Relation des Ödipus-Komplexes her, in welcher der Knabe seine sexuellen Wünsche auf die Person der Mutter konzentriert und feindselige Regungen gegen den Vater als Rivalen entwickelt. In analoger Weise stellt sich das kleine Mädchen ein,[¹](#freud-14-04-0063) alle Variationen und Abfolgen des Ödipus-Komplexes werden bedeutungsvoll, die angeborene bisexuelle Konstitution macht sich geltend und vermehrt die Anzahl der gleichzeitig vorhandenen Strebungen. Es dauert eine ganze Weile, bis das Kind über die Unterschiede der Geschlechter Klarheit gewinnt; in dieser Zeit der Sexualforschung schafft es sich typische Sexualtheorien, die, abhängig von der Unvollkommenheit der eigenen körperlichen Organisation, Richtiges und Falsches vermengen und die Probleme des Geschlechtslebens (das Rätsel der Sphinx: woher die Kinder kommen) nicht lösen können. Die erste Objektwahl des Kindes ist also eine inzestuöse. Die ganze hier beschriebene Entwicklung wird rasch durchlaufen. Der merkwürdigste Charakter des menschlichen Sexuallebens ist sein zweizeitiger Ansatz mit dazwischenliegender Pause. Im vierten und fünften Lebensjahr erreicht es einen ersten Höhepunkt, dann aber vergeht diese Frühblüte der Sexualität, die bisher lebhaften Strebungen verfallen der Verdrängung und es tritt die bis zur Pubertät dauernde Latenzzeit ein, während welcher die Reaktionsbildungen der Moral, der Scham, des Ekels aufgerichtet weden.[²](#freud-14-04-0064) Die Zweizeitigkeit der Sexualentwicklung scheint von allen Lebewesen allein dem Menschen zuzukommen, sie ist vielleicht die biologische Bedingung seiner Disposition zur Neurose. Mit der Pubertät werden die Strebungen und Objektbesetzungen der Frühzeit wieder belebt, auch die Gefühlsbindungen des Ödipus-Komplexes. Im Sexualleben der Pubertät ringen miteinander die Anregungen der Frühzeit und die Hemmungen der Latenzperiode. Noch auf der Höhe der infantilen Sexualentwicklung hatte sich eine Art von genitaler Organisation hergestellt, in der aber nur das männliche Genitale eine Rolle spielte, das weibliche unentdeckt geblieben war (der sogenannte phallische Primat). Der Gegensatz der Geschlechter hieß damals noch nicht männlich oder weiblich, sondern: im Besitze eines Penis oder kastriert. Der hier anschließende Kastrationskomplex wird überaus bedeutsam für die Bildung von Charakter und Neurose.
-
-<!-- gw-navigation -->
-[↪](#freud-14-04-0058) [↪](#freud-14-04-0062)
+Neben der Organisation der Libido geht der Prozeß der Objektfindung einher, dem eine große Rolle im Seelenleben vorbehalten ist. Das erste Liebesobjekt nach dem Stadium des Autoerotismus wird für beide Geschlechter die Mutter, deren nährendes Organ wahrscheinlich anfänglich vom eigenen Körper nicht unterschieden wurde. Später, aber noch in den ersten Kinderjahren, stellt sich die Relation des Ödipus-Komplexes her, in welcher der Knabe seine sexuellen Wünsche auf die Person der Mutter konzentriert und feindselige Regungen gegen den Vater als Rivalen entwickelt. In analoger Weise stellt sich das kleine Mädchen ein,[⁴](#freud-14-04-0063) alle Variationen und Abfolgen des Ödipus-Komplexes werden bedeutungsvoll, die angeborene bisexuelle Konstitution macht sich geltend und vermehrt die Anzahl der gleichzeitig vorhandenen Strebungen. Es dauert eine ganze Weile, bis das Kind über die Unterschiede der Geschlechter Klarheit gewinnt; in dieser Zeit der Sexualforschung schafft es sich typische Sexualtheorien, die, abhängig von der Unvollkommenheit der eigenen körperlichen Organisation, Richtiges und Falsches vermengen und die Probleme des Geschlechtslebens (das Rätsel der Sphinx: woher die Kinder kommen) nicht lösen können. Die erste Objektwahl des Kindes ist also eine inzestuöse. Die ganze hier beschriebene Entwicklung wird rasch durchlaufen. Der merkwürdigste Charakter des menschlichen Sexuallebens ist sein zweizeitiger Ansatz mit dazwischenliegender Pause. Im vierten und fünften Lebensjahr erreicht es einen ersten Höhepunkt, dann aber vergeht diese Frühblüte der Sexualität, die bisher lebhaften Strebungen verfallen der Verdrängung und es tritt die bis zur Pubertät dauernde Latenzzeit ein, während welcher die Reaktionsbildungen der Moral, der Scham, des Ekels aufgerichtet weden.[⁵](#freud-14-04-0064) Die Zweizeitigkeit der Sexualentwicklung scheint von allen Lebewesen allein dem Menschen zuzukommen, sie ist vielleicht die biologische Bedingung seiner Disposition zur Neurose. Mit der Pubertät werden die Strebungen und Objektbesetzungen der Frühzeit wieder belebt, auch die Gefühlsbindungen des Ödipus-Komplexes. Im Sexualleben der Pubertät ringen miteinander die Anregungen der Frühzeit und die Hemmungen der Latenzperiode. Noch auf der Höhe der infantilen Sexualentwicklung hatte sich eine Art von genitaler Organisation hergestellt, in der aber nur das männliche Genitale eine Rolle spielte, das weibliche unentdeckt geblieben war (der sogenannte phallische Primat). Der Gegensatz der Geschlechter hieß damals noch nicht männlich oder weiblich, sondern: im Besitze eines Penis oder kastriert. Der hier anschließende Kastrationskomplex wird überaus bedeutsam für die Bildung von Charakter und Neurose.
 
 <!-- id: freud-14-04-0058 -->
 
@@ -660,10 +663,47 @@ Neben der Organisation der Libido geht der Prozeß der Objektfindung einher, dem
 <!-- gw-note-anchor: freud-14-04-0057 -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-04-0063) und [2)](#freud-14-04-0064) Siehe Fußnoten Seite 64.
+> [4)](#freud-14-04-0063) und [5)](#freud-14-04-0064) Siehe Fußnoten Seite 64.
 
-<!-- gw-navigation -->
-[↩](#freud-14-04-0057)
+<!-- id: freud-14-04-0062 -->
+
+<a id="freud-14-04-0062"></a>
+
+<!-- gw-pages: 64 -->
+<!-- gw-status: read -->
+<!-- gw-order: 59 -->
+<!-- gw-note-anchor: freud-14-04-0057 -->
+<!-- gw-type: note -->
+
+> Fußnoten zu Seite 62:
+
+<!-- id: freud-14-04-0063 -->
+
+<a id="freud-14-04-0063"></a>
+
+<!-- gw-pages: 64 -->
+<!-- gw-status: read -->
+<!-- gw-order: 60 -->
+<!-- gw-note-anchor: freud-14-04-0057 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [4)](#freud-14-04-0057) Zusatz aus dem Jahre 1935: Die Ermittlungen über die infantile Sexualität waren am Mann gewonnen und die aus ihnen abgeleitete Theorie für das männliche Kind zugerichtet worden. Die Erwartung eines durchgehenden Parallelismus zwischen den beiden Geschlechtern war natürlich genug, aber sie erwies sich als unzutreffend. Weitere Untersuchungen und Erwägungen deckten tiefgehende Unterschiede in der Geschlechtsentwicklung zwischen Mann und Weib auf. Auch für das kleine Mädchen ist die Mutter das erste Sexualobjekt, aber um das Ziel der normalen Entwicklung zu erreichen, soll das Weib nicht nur das Sexualobjekt, sondern auch die leitende Genitalzone wechseln. Daraus ergeben sich Schwierigkeiten und mögliche Hemmungen, die für den Mann entfallen.
+
+<!-- id: freud-14-04-0064 -->
+
+<a id="freud-14-04-0064"></a>
+
+<!-- gw-pages: 64 -->
+<!-- gw-status: read -->
+<!-- gw-order: 61 -->
+<!-- gw-note-anchor: freud-14-04-0057 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [5)](#freud-14-04-0057) Zusatz aus dem Jahre 1935: Die Latenzzeit ist ein physiologisches Phänomen. Eine völlige Unterbrechung des Sexuallebens kann sie aber nur in jenen kulturellen Organisationen hervorrufen, die eine Unterdrückung der infantilen Sexualität in ihren Plan aufgenommen haben. Dies ist bei den meisten Primitiven nicht der Fall.
 
 <!-- id: freud-14-04-0059 -->
 
@@ -671,7 +711,7 @@ Neben der Organisation der Libido geht der Prozeß der Objektfindung einher, dem
 
 <!-- gw-pages: 63,64 -->
 <!-- gw-status: read -->
-<!-- gw-order: 59 -->
+<!-- gw-order: 62 -->
 <!-- gw-type: body -->
 
 In dieser verkürzten Darstellung meiner Befunde über das menschliche Sexualleben habe ich dem Verständnis zuliebe vielfach zusammengetragen, was zu verschiedenen Zeiten entstand und als Ergänzung oder Berichtigung in die aufeinanderfolgenden Auflagen meiner „Drei Abhandlungen zur Sexualtheorie“ Aufnahme fand. Ich hoffe, es läßt sich aus ihr leicht entnehmen, worin die oft betonte und beanstandete Erweiterung des Begriffes Sexualität besteht. Diese Erweiterung ist eine zweifache. Erstens wird die Sexualität aus ihren allzu engen Beziehungen zu den Genitalien gelöst und als eine umfassendere, nach Lust strebende Körperfunktion hingestellt, welche erst sekundär in den Dienst der Fortpflanzung tritt; zweitens werden zu den sexuellen Regungen alle die bloß zärtlichen und freundschaftlichen gerechnet, für welche unser Sprachgebrauch das vieldeutige Wort „Liebe“ verwendet. Allein ich meine, diese Erweiterungen sind nicht Neuerungen, sondern Wiederherstellungen, sie bedeuten die Aufhebung von unzweckmäßigen Einengungen des Begriffes, zu denen wir uns haben bewegen lassen. Die Loslösung der Sexualität von den Genitalien hat den Vorteil, daß sie uns gestattet, die Sexualbetätigung der Kinder und der Perversen unter dieselben Gesichtspunkte zu bringen wie die der normalen Erwachsenen, während die erstere bisher völlig vernachlässigt, die andere zwar mit moralischer Entrüstung, aber ohne Verständnis aufgenommen wurde. Der psychoanalytischen Auffassung erklären sich auch die absonderlichsten und abstoßendsten Perversionen als Äußerung von sexuellen Partialtrieben, die sich dem Genitalprimat entzogen haben und wie in den Urzeiten der Libidoentwicklung selbständig dem Lusterwerb nachgehen. Die wichtigste dieser Perversionen, die Homosexualität, verdient kaum diesen Namen. Sie führt sich auf die konstitutionelle Bisexualität und auf die Nachwirkung des phallischen Primats zurück; durch Psychoanalyse kann man bei jedermann ein Stück homosexueller Objektwahl nachweisen. Wenn man die Kinder „polymorph pervers“ genannt hat, so war das nur eine Beschreibung in allgemein gebräuchlichen Ausdrücken; eine moralische Wertung sollte damit nicht ausgesprochen werden. Solche Werturteile liegen der Psychoanalyse überhaupt fern.
@@ -682,7 +722,7 @@ In dieser verkürzten Darstellung meiner Befunde über das menschliche Sexualleb
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
-<!-- gw-order: 60 -->
+<!-- gw-order: 63 -->
 <!-- gw-type: body -->
 
 Die andere der angeblichen Erweiterungen rechtfertigt sich durch den Hinweis auf die psychoanalytische Untersuchung, welche zeigt, daß all diese zärtlichen Gefühlsregungen ursprünglich vollsexuelle Strebungen waren, die dann „zielgehemmt“ oder „sublimiert“ worden sind. Auf dieser Beeinflußbarkeit und Ablenkbarkeit der Sexualtriebe beruht auch ihre Verwendbarkeit für mannigfache kulturelle Leistungen, zu denen sie die bedeutsamsten Beiträge stellen.
@@ -693,49 +733,10 @@ Die andere der angeblichen Erweiterungen rechtfertigt sich durch den Hinweis auf
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
-<!-- gw-order: 61 -->
+<!-- gw-order: 64 -->
 <!-- gw-type: body -->
 
 Die überraschenden Ermittlungen über die Sexualität des Kindes wurden zunächst durch die Analyse Erwachsener gewonnen, konnten aber später, etwa von 1908 an, durch direkte Beobachtungen an Kindern bis in alle Einzelheiten und in beliebigem Ausmaße bestätigt werden. Es ist wirklich so leicht, sich von den regulären sexuellen Betätigungen der Kinder zu überzeugen, daß man sich verwundert fragen muß, wie es die Menschen zustande gebracht haben, diese Tatsachen zu übersehen und die Wunschlegende von der asexuellen Kindheit solange aufrecht zu halten. Dies muß mit der Amnesie der meisten Erwachsenen für ihre eigene Kindheit zusammenhängen.
-
-<!-- id: freud-14-04-0062 -->
-
-<a id="freud-14-04-0062"></a>
-
-<!-- gw-pages: 64 -->
-<!-- gw-status: read -->
-<!-- gw-order: 62 -->
-<!-- gw-note-anchor: freud-14-04-0057 -->
-<!-- gw-type: note -->
-
-> Fußnoten zu Seite 62:
-
-<!-- gw-navigation -->
-[↩](#freud-14-04-0057)
-
-<!-- id: freud-14-04-0063 -->
-
-<a id="freud-14-04-0063"></a>
-
-<!-- gw-pages: 64 -->
-<!-- gw-status: read -->
-<!-- gw-order: 63 -->
-<!-- gw-note-anchor: freud-14-04-0057 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-14-04-0057) Zusatz aus dem Jahre 1935: Die Ermittlungen über die infantile Sexualität waren am Mann gewonnen und die aus ihnen abgeleitete Theorie für das männliche Kind zugerichtet worden. Die Erwartung eines durchgehenden Parallelismus zwischen den beiden Geschlechtern war natürlich genug, aber sie erwies sich als unzutreffend. Weitere Untersuchungen und Erwägungen deckten tiefgehende Unterschiede in der Geschlechtsentwicklung zwischen Mann und Weib auf. Auch für das kleine Mädchen ist die Mutter das erste Sexualobjekt, aber um das Ziel der normalen Entwicklung zu erreichen, soll das Weib nicht nur das Sexualobjekt, sondern auch die leitende Genitalzone wechseln. Daraus ergeben sich Schwierigkeiten und mögliche Hemmungen, die für den Mann entfallen.
-
-<!-- id: freud-14-04-0064 -->
-
-<a id="freud-14-04-0064"></a>
-
-<!-- gw-pages: 64 -->
-<!-- gw-status: read -->
-<!-- gw-order: 64 -->
-<!-- gw-note-anchor: freud-14-04-0057 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-14-04-0057) Zusatz aus dem Jahre 1935: Die Latenzzeit ist ein physiologisches Phänomen. Eine völlige Unterbrechung des Sexuallebens kann sie aber nur in jenen kulturellen Organisationen hervorrufen, die eine Unterdrückung der infantilen Sexualität in ihren Plan aufgenommen haben. Dies ist bei den meisten Primitiven nicht der Fall.
 
 <!-- id: freud-14-04-0065 -->
 
@@ -856,21 +857,7 @@ Die allgemeine Funktion des Träumens ist leicht aufzufinden. Es dient dazu, um 
 <!-- gw-order: 75 -->
 <!-- gw-type: body -->
 
-Indem sich die unbewußte Triebregung des Traumes mit einem Tagesrest, einem unerledigten Interesse des Wachlebens, in Verbindung setzt, verschafft sie dem von ihr gebildeten Traume einen zweifachen Wert für die analytische Arbeit. Der gedeutete Traum erweist sich ja einerseits als die Erfüllung eines verdrängten Wunsches, anderseits kann er die vorbewußte Denktätigkeit des Tages fortgesetzt und sich mit beliebigem Inhalt erfüllt haben, einem Vorsatz, einer Warnung, Überlegung und wiederum einer Wunscherfüllung Ausdruck geben. Die Analyse verwertet ihn nach beiden Richtungen, sowohl für die Kenntnis der bewußten wie der unbewußten Vorgänge beim Analysierten. Auch zieht sie aus dem Umstande Vorteil, daß dem Traume der vergessene Stoff des Kindheitslebens zugänglich ist, so daß die infantile Amnesie zumeist im Anschluß an die Deutung von Träumen überwunden wird. Der Traum leistet hier ein Stück von dem, was früher der Hypnose auferlegt war. Dagegen habe ich nie die mir oft zugeschriebene Behauptung aufgestellt, die Traumdeutung ergebe, daß alle Träume sexuellen Inhalt haben oder auf sexuelle Triebkräfte zurückgehen. Es ist leicht zu sehen, daß Hunger, Durst und Exkretionsdrang ebensogut Befriedigungsträume erzeugen wie irgendeine verdrängte sexuelle oder egoistische Regung. Bei kleinen Kindern stellt sich eine bequeme Probe auf die Richtigkeit unserer Traumtheorie zur Verfügung. Hier, wo die verschiedenen psychischen Systeme noch nicht scharf gesondert, die Verdrängungen noch nicht tiefer ausgebildet sind, erfährt man häufig von Träumen, die nichts anderes sind als unverhüllte Erfüllungen irgendwelcher vom Tage erübrigten Wunschregungen. Unter dem Einfluß imperativer Bedürfnisse können auch Erwachsene solche Träume vom infantilen Typus produzieren.[¹](#freud-14-04-0078)
-
-<!-- gw-navigation -->
-[↪](#freud-14-04-0077)
-
-<!-- id: freud-14-04-0076 -->
-
-<a id="freud-14-04-0076"></a>
-
-<!-- gw-pages: 72,73 -->
-<!-- gw-status: read -->
-<!-- gw-order: 76 -->
-<!-- gw-type: body -->
-
-In ähnlicher Weise wie der Traumdeutung bedient sich die Analyse des Studiums der so häufigen kleinen Fehlleistungen und Symptomhandlungen der Menschen, denen ich eine 1904 zuerst als Buch veröffentlichte Untersuchung „Zur Psychopathologie des Alltagslebens“ gewidmet habe. Den Inhalt dieses vielgelesenen Werkes bildet der Nachweis, daß diese Phänomene nichts Zufälliges sind, daß sie über physiologische Erklärungen hinausgehen, sinnvoll und deutbar sind und zum Schluß auf zurückgehaltene oder verdrängte Regungen und Intentionen berechtigen. Der überragende Wert der Traumdeutung wie dieser Studie liegt aber nicht in der Unterstützung, die sie der analytischen Arbeit leihen, sondern in einer anderen Eigenschaft derselben. Bisher hatte die Psychoanalyse sich nur mit der Auflösung pathologischer Phänomene beschäftigt und zu deren Erklärung oft Annahmen machen müssen, deren Tragweite außer Verhältnis zur Wichtigkeit des behandelten Stoffes stand. Der Traum aber, den sie dann in Angriff nahm, war kein krankhaftes Symptom, er war ein Phänomen des normalen Seelenlebens, konnte sich bei jedem gesunden Menschen ereignen. Wenn der Traum so gebaut ist wie ein Symptom, wenn seine Erklärung die nämlichen Annahmen erfordert, die der Verdrängung von Triebregungen, der Ersatz- und Kompromißbildung, der verschiedenen psychischen Systeme zur Unterbringung des Bewußten und Unbewußten, dann ist die Psychoanalyse nicht mehr eine Hilfswissenschaft der Psychopathologie, dann ist sie vielmehr der Ansatz zu einer neuen und gründlicheren Seelenkunde, die auch für das Verständnis des Normalen unentbehrlich wird. Man darf ihre Voraussetzungen und Ergebnisse auf andere Gebiete des seelischen und geistigen Geschehens übertragen; der Weg ins Weite, zum Weltinteresse, ist ihr eröffnet.
+Indem sich die unbewußte Triebregung des Traumes mit einem Tagesrest, einem unerledigten Interesse des Wachlebens, in Verbindung setzt, verschafft sie dem von ihr gebildeten Traume einen zweifachen Wert für die analytische Arbeit. Der gedeutete Traum erweist sich ja einerseits als die Erfüllung eines verdrängten Wunsches, anderseits kann er die vorbewußte Denktätigkeit des Tages fortgesetzt und sich mit beliebigem Inhalt erfüllt haben, einem Vorsatz, einer Warnung, Überlegung und wiederum einer Wunscherfüllung Ausdruck geben. Die Analyse verwertet ihn nach beiden Richtungen, sowohl für die Kenntnis der bewußten wie der unbewußten Vorgänge beim Analysierten. Auch zieht sie aus dem Umstande Vorteil, daß dem Traume der vergessene Stoff des Kindheitslebens zugänglich ist, so daß die infantile Amnesie zumeist im Anschluß an die Deutung von Träumen überwunden wird. Der Traum leistet hier ein Stück von dem, was früher der Hypnose auferlegt war. Dagegen habe ich nie die mir oft zugeschriebene Behauptung aufgestellt, die Traumdeutung ergebe, daß alle Träume sexuellen Inhalt haben oder auf sexuelle Triebkräfte zurückgehen. Es ist leicht zu sehen, daß Hunger, Durst und Exkretionsdrang ebensogut Befriedigungsträume erzeugen wie irgendeine verdrängte sexuelle oder egoistische Regung. Bei kleinen Kindern stellt sich eine bequeme Probe auf die Richtigkeit unserer Traumtheorie zur Verfügung. Hier, wo die verschiedenen psychischen Systeme noch nicht scharf gesondert, die Verdrängungen noch nicht tiefer ausgebildet sind, erfährt man häufig von Träumen, die nichts anderes sind als unverhüllte Erfüllungen irgendwelcher vom Tage erübrigten Wunschregungen. Unter dem Einfluß imperativer Bedürfnisse können auch Erwachsene solche Träume vom infantilen Typus produzieren.[⁶](#freud-14-04-0078)
 
 <!-- id: freud-14-04-0077 -->
 
@@ -878,14 +865,11 @@ In ähnlicher Weise wie der Traumdeutung bedient sich die Analyse des Studiums d
 
 <!-- gw-pages: 72 -->
 <!-- gw-status: read -->
-<!-- gw-order: 77 -->
+<!-- gw-order: 76 -->
 <!-- gw-note-anchor: freud-14-04-0075 -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-04-0078) Siehe Fußnote Seite 73.
-
-<!-- gw-navigation -->
-[↩](#freud-14-04-0075)
+> [6)](#freud-14-04-0078) Siehe Fußnote Seite 73.
 
 <!-- id: freud-14-04-0078 -->
 
@@ -893,11 +877,24 @@ In ähnlicher Weise wie der Traumdeutung bedient sich die Analyse des Studiums d
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: read -->
-<!-- gw-order: 78 -->
+<!-- gw-order: 77 -->
 <!-- gw-note-anchor: freud-14-04-0075 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-04-0075) Fußnote zu Seite 72: Zusatz aus dem Jahre 1935: Wenn man das so häufige Mißlingen der Traumfunktion berücksichtigt, kann man den Traum zutreffend charakterisieren als einen Versuch zur Wunscherfüllung. Unbestritten bleibt die alte Definition des Traums durch Aristoteles als das Seelenleben während des Schlafes. Es ist nicht ohne Sinn, daß ich mein Buch nicht den „Traum“ betitelt habe, sondern die „Traumdeutung“.
+> [6)](#freud-14-04-0075) Fußnote zu Seite 72: Zusatz aus dem Jahre 1935: Wenn man das so häufige Mißlingen der Traumfunktion berücksichtigt, kann man den Traum zutreffend charakterisieren als einen Versuch zur Wunscherfüllung. Unbestritten bleibt die alte Definition des Traums durch Aristoteles als das Seelenleben während des Schlafes. Es ist nicht ohne Sinn, daß ich mein Buch nicht den „Traum“ betitelt habe, sondern die „Traumdeutung“.
+
+<!-- id: freud-14-04-0076 -->
+
+<a id="freud-14-04-0076"></a>
+
+<!-- gw-pages: 72,73 -->
+<!-- gw-status: read -->
+<!-- gw-order: 78 -->
+<!-- gw-type: body -->
+
+In ähnlicher Weise wie der Traumdeutung bedient sich die Analyse des Studiums der so häufigen kleinen Fehlleistungen und Symptomhandlungen der Menschen, denen ich eine 1904 zuerst als Buch veröffentlichte Untersuchung „Zur Psychopathologie des Alltagslebens“ gewidmet habe. Den Inhalt dieses vielgelesenen Werkes bildet der Nachweis, daß diese Phänomene nichts Zufälliges sind, daß sie über physiologische Erklärungen hinausgehen, sinnvoll und deutbar sind und zum Schluß auf zurückgehaltene oder verdrängte Regungen und Intentionen berechtigen. Der überragende Wert der Traumdeutung wie dieser Studie liegt aber nicht in der Unterstützung, die sie der analytischen Arbeit leihen, sondern in einer anderen Eigenschaft derselben. Bisher hatte die Psychoanalyse sich nur mit der Auflösung pathologischer Phänomene beschäftigt und zu deren Erklärung oft Annahmen machen müssen, deren Tragweite außer Verhältnis zur Wichtigkeit des behandelten Stoffes stand. Der Traum aber, den sie dann in Angriff nahm, war kein krankhaftes Symptom, er war ein Phänomen des normalen Seelenlebens, konnte sich bei jedem gesunden Menschen ereignen. Wenn der Traum so gebaut ist wie ein Symptom, wenn seine Erklärung die nämlichen Annahmen erfordert, die der Verdrängung von Triebregungen, der Ersatz- und Kompromißbildung, der verschiedenen psychischen Systeme zur Unterbringung des Bewußten und Unbewußten, dann ist die Psychoanalyse nicht mehr eine Hilfswissenschaft der Psychopathologie, dann ist sie vielmehr der Ansatz zu einer neuen und gründlicheren Seelenkunde, die auch für das Verständnis des Normalen unentbehrlich wird. Man darf ihre Voraussetzungen und Ergebnisse auf andere Gebiete des seelischen und geistigen Geschehens übertragen; der Weg ins Weite, zum Weltinteresse, ist ihr eröffnet.
 
 <!-- id: freud-14-04-0079 -->
 
@@ -1172,21 +1169,7 @@ In Frankreich ist das Interesse an der Psychoanalyse von den Männern der schön
 <!-- gw-order: 103 -->
 <!-- gw-type: body -->
 
-Eine Reihe von Anregungen ging für mich vom Ödipus-Komplex aus, dessen Ubiquität ich allmählich erkannte. War schon immer die Wahl, ja die Schöpfung des grauenhaften Stoffes rätselhaft gewesen, die erschütternde Wirkung seiner poetischen Darstellung und das Wesen der Schicksalstragödie überhaupt, so erklärte sich dies alles durch die Einsicht, daß hier eine Gesetzmäßigkeit des seelischen Geschehens in ihrer vollen affektiven Bedeutung erfaßt worden war. Verhängnis und Orakel waren nur die Materialisationen der inneren Notwendigkeit; daß der Held ohne sein Wissen und gegen seine Absicht sündigte, verstand sich als der richtige Ausdruck der unbewußten Natur seiner verbrecherischen Strebungen. Vom Verständnis dieser Schicksalstragödie war dann nur ein Schritt bis zur Aufhellung der Charaktertragödie des Hamlet, die man seit dreihundert Jahren bewunderte, ohne ihren Sinn angeben und die Motive des Dichters erraten zu können. Es war doch merkwürdig, daß dieser vom Dichter erschaffene Neurotiker am Ödipus-Komplex scheitert wie seine zahlreichen Gefährten in der realen Welt, denn Hamlet ist vor die Aufgabe gestellt, an einem anderen die beiden Taten zu rächen, die den Inhalt des Ödipusstrebens bilden, wobei ihm sein eigenes dunkles Schuldgefühl lähmend in den Arm fallen darf. Der Hamlet ist von Shakespeare sehr bald nach dem Tode seines Vaters geschrieben worden.[¹](#freud-14-04-0119) Meine Andeutungen zur Analyse dieses Trauerspiels haben später durch Ernest Jones eine gründliche Ausarbeitung erfahren. Dasselbe Beispiel nahm dann Otto Rank zum Ausgangspunkt seiner Untersuchungen über die Stoffwahl der dramatischen Dichter. In seinem großen Buche über das „Inzest-Motiv“ konnte er zeigen, wie häufig die Dichter gerade die Motive der Ödipussituation zur Darstellung wählen und die Wandlungen, Abänderungen und Milderungen des Stoffes durch die Weltliteratur verfolgen.
-
-<!-- gw-navigation -->
-[↪](#freud-14-04-0105)
-
-<!-- id: freud-14-04-0104 -->
-
-<a id="freud-14-04-0104"></a>
-
-<!-- gw-pages: 90,91 -->
-<!-- gw-status: read -->
-<!-- gw-order: 104 -->
-<!-- gw-type: body -->
-
-Es lag nahe, von da aus die Analyse des dichterischen und künstlerischen Schaffens überhaupt in Angriff zu nehmen. Man erkannte, daß das Reich der Phantasie eine „Schonung“ war, die beim schmerzlich empfundenen Übergang vom Lust- zum Realitätsprinzip eingerichtet wurde, um einen Ersatz für Triebbefriedigung zu gestatten, auf die man im wirklichen Leben hatte verzichten müssen. Der Künstler hatte sich wie der Neurotiker von der unbefriedigenden Wirklichkeit in diese Phantasiewelt zurückgezogen, aber anders als der Neurotiker verstand er den Rückweg aus ihr zu finden und in der Wirklichkeit wieder festen Fuß zu fassen. Seine Schöpfungen, die Kunstwerke, waren Phantasiebefriedigungen unbewußter Wünsche, ganz wie die Träume, mit denen sie auch den Charakter des Kompromisses gemein hatten, denn auch sie mußten den offenen Konflikt mit den Mächten der Verdrängung vermeiden. Aber zum Unterschied von den asozialen, narzißtischen Traumproduktionen waren sie auf die Anteilnahme anderer Menschen berechnet, konnten bei diesen die nämlichen unbewußten Wunschregungen beleben und befriedigen. Überdies bedienten sie sich der Wahrnehmungslust der Formschönheit als „Verlockungsprämie“. Was die Psychoanalyse leisten konnte, war, aus der Aufeinanderbeziehung der Lebenseindrücke, zufälligen Schicksale, und der Werke des Künstlers seine Konstitution und die in ihr wirksamen Triebregungen, also das allgemein Menschliche an ihm, zu konstruieren. In solcher Absicht habe ich z. B. Leonardo da Vinci zum Gegenstand einer Studie genommen, die auf einer einzigen, von ihm mitgeteilten Kindheitserinnerung ruht und im wesentlichen auf die Erklärung seines Bildes „Die heilige Anna selbdritt“ hinzielt. Meine Freunde und Schüler haben dann zahlreiche ähnliche Analysen an Künstlern und ihren Werken unternommen. Es ist nicht eingetroffen, daß der Genuß am Kunstwerk durch das so gewonnene analytische Verständnis geschädigt wird. Dem Laien, der aber hier vielleicht von der Analyse zu viel erwartet, muß eingestanden werden, daß sie auf zwei Probleme kein Licht wirft, die ihn wahrscheinlich am meisten interessieren. Die Analyse kann nichts zur Aufklärung der künstlerischen Begabung sagen und auch die Aufdeckung der Mittel, mit denen der Künstler arbeitet, der künstlerischen Technik, fällt ihr nicht zu.
+Eine Reihe von Anregungen ging für mich vom Ödipus-Komplex aus, dessen Ubiquität ich allmählich erkannte. War schon immer die Wahl, ja die Schöpfung des grauenhaften Stoffes rätselhaft gewesen, die erschütternde Wirkung seiner poetischen Darstellung und das Wesen der Schicksalstragödie überhaupt, so erklärte sich dies alles durch die Einsicht, daß hier eine Gesetzmäßigkeit des seelischen Geschehens in ihrer vollen affektiven Bedeutung erfaßt worden war. Verhängnis und Orakel waren nur die Materialisationen der inneren Notwendigkeit; daß der Held ohne sein Wissen und gegen seine Absicht sündigte, verstand sich als der richtige Ausdruck der unbewußten Natur seiner verbrecherischen Strebungen. Vom Verständnis dieser Schicksalstragödie war dann nur ein Schritt bis zur Aufhellung der Charaktertragödie des Hamlet, die man seit dreihundert Jahren bewunderte, ohne ihren Sinn angeben und die Motive des Dichters erraten zu können. Es war doch merkwürdig, daß dieser vom Dichter erschaffene Neurotiker am Ödipus-Komplex scheitert wie seine zahlreichen Gefährten in der realen Welt, denn Hamlet ist vor die Aufgabe gestellt, an einem anderen die beiden Taten zu rächen, die den Inhalt des Ödipusstrebens bilden, wobei ihm sein eigenes dunkles Schuldgefühl lähmend in den Arm fallen darf. Der Hamlet ist von Shakespeare sehr bald nach dem Tode seines Vaters geschrieben worden.[⁷](#freud-14-04-0119) Meine Andeutungen zur Analyse dieses Trauerspiels haben später durch Ernest Jones eine gründliche Ausarbeitung erfahren. Dasselbe Beispiel nahm dann Otto Rank zum Ausgangspunkt seiner Untersuchungen über die Stoffwahl der dramatischen Dichter. In seinem großen Buche über das „Inzest-Motiv“ konnte er zeigen, wie häufig die Dichter gerade die Motive der Ödipussituation zur Darstellung wählen und die Wandlungen, Abänderungen und Milderungen des Stoffes durch die Weltliteratur verfolgen.
 
 <!-- id: freud-14-04-0105 -->
 
@@ -1194,19 +1177,41 @@ Es lag nahe, von da aus die Analyse des dichterischen und künstlerischen Schaff
 
 <!-- gw-pages: 90 -->
 <!-- gw-status: read -->
-<!-- gw-order: 105 -->
+<!-- gw-order: 104 -->
 <!-- gw-note-anchor: freud-14-04-0103 -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-04-0119) Siehe Fußnote Seite 96.
-
-<!-- gw-navigation -->
-[↩](#freud-14-04-0103)
+> [7)](#freud-14-04-0119) Siehe Fußnote Seite 96.
 
 <!-- gw-figure -->
 ![Sigm. Freud · Nach einer Zeichnung von Prof. Ferdinand Schmutzer · Imago 1948](../../../assets/full/14-097.png)
 
 Sigm. Freud · Nach einer Zeichnung von Prof. Ferdinand Schmutzer · Imago 1948 · GW XIV, Tafel
+
+<!-- id: freud-14-04-0119 -->
+
+<a id="freud-14-04-0119"></a>
+
+<!-- gw-pages: 96 -->
+<!-- gw-status: read -->
+<!-- gw-order: 105 -->
+<!-- gw-note-anchor: freud-14-04-0103 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [7)](#freud-14-04-0103) Fußnote zu Seite 90 aus dem Jahre 1935: Dies ist eine Konstruktion, die ich ausdrücklich zurücknehmen möchte. Ich glaube nicht mehr, daß der Schauspieler William Shakespeare aus Stratford der Verfasser der Werke ist, die ihm so lange zugeschrieben wurden. Seit der Veröffentlichung des Buches „Shakespeare Identified“ von I. Th. Looney bin ich nahezu überzeugt davon, daß sich hinter diesem Decknamen tatsächlich Edward de Vere, Earl of Oxford, verbirgt.
+
+<!-- id: freud-14-04-0104 -->
+
+<a id="freud-14-04-0104"></a>
+
+<!-- gw-pages: 90,91 -->
+<!-- gw-status: read -->
+<!-- gw-order: 106 -->
+<!-- gw-type: body -->
+
+Es lag nahe, von da aus die Analyse des dichterischen und künstlerischen Schaffens überhaupt in Angriff zu nehmen. Man erkannte, daß das Reich der Phantasie eine „Schonung“ war, die beim schmerzlich empfundenen Übergang vom Lust- zum Realitätsprinzip eingerichtet wurde, um einen Ersatz für Triebbefriedigung zu gestatten, auf die man im wirklichen Leben hatte verzichten müssen. Der Künstler hatte sich wie der Neurotiker von der unbefriedigenden Wirklichkeit in diese Phantasiewelt zurückgezogen, aber anders als der Neurotiker verstand er den Rückweg aus ihr zu finden und in der Wirklichkeit wieder festen Fuß zu fassen. Seine Schöpfungen, die Kunstwerke, waren Phantasiebefriedigungen unbewußter Wünsche, ganz wie die Träume, mit denen sie auch den Charakter des Kompromisses gemein hatten, denn auch sie mußten den offenen Konflikt mit den Mächten der Verdrängung vermeiden. Aber zum Unterschied von den asozialen, narzißtischen Traumproduktionen waren sie auf die Anteilnahme anderer Menschen berechnet, konnten bei diesen die nämlichen unbewußten Wunschregungen beleben und befriedigen. Überdies bedienten sie sich der Wahrnehmungslust der Formschönheit als „Verlockungsprämie“. Was die Psychoanalyse leisten konnte, war, aus der Aufeinanderbeziehung der Lebenseindrücke, zufälligen Schicksale, und der Werke des Künstlers seine Konstitution und die in ihr wirksamen Triebregungen, also das allgemein Menschliche an ihm, zu konstruieren. In solcher Absicht habe ich z. B. Leonardo da Vinci zum Gegenstand einer Studie genommen, die auf einer einzigen, von ihm mitgeteilten Kindheitserinnerung ruht und im wesentlichen auf die Erklärung seines Bildes „Die heilige Anna selbdritt“ hinzielt. Meine Freunde und Schüler haben dann zahlreiche ähnliche Analysen an Künstlern und ihren Werken unternommen. Es ist nicht eingetroffen, daß der Genuß am Kunstwerk durch das so gewonnene analytische Verständnis geschädigt wird. Dem Laien, der aber hier vielleicht von der Analyse zu viel erwartet, muß eingestanden werden, daß sie auf zwei Probleme kein Licht wirft, die ihn wahrscheinlich am meisten interessieren. Die Analyse kann nichts zur Aufklärung der künstlerischen Begabung sagen und auch die Aufdeckung der Mittel, mit denen der Künstler arbeitet, der künstlerischen Technik, fällt ihr nicht zu.
 
 <!-- id: freud-14-04-0106 -->
 
@@ -1214,7 +1219,7 @@ Sigm. Freud · Nach einer Zeichnung von Prof. Ferdinand Schmutzer · Imago 1948 
 
 <!-- gw-pages: 91 -->
 <!-- gw-status: read -->
-<!-- gw-order: 106 -->
+<!-- gw-order: 107 -->
 <!-- gw-type: body -->
 
 An einer kleinen, an sich nicht besonders wertvollen Novelle, der „Gradiva“ von W. Jensen, konnte ich nachweisen, daß erdichtete Träume dieselben Deutungen zulassen wie reale, daß also in der Produktion des Dichters die uns aus der Traumarbeit bekannten Mechanismen des Unbewußten wirksam sind.
@@ -1225,7 +1230,7 @@ An einer kleinen, an sich nicht besonders wertvollen Novelle, der „Gradiva“ 
 
 <!-- gw-pages: 91,92 -->
 <!-- gw-status: read -->
-<!-- gw-order: 107 -->
+<!-- gw-order: 108 -->
 <!-- gw-type: body -->
 
 Mein Buch über den „Witz und seine Beziehung zum Unbewußten“ ist direkt ein Seitensprung von der „Traumdeutung“ her. Der einzige Freund, der damals an meinen Arbeiten Anteil nahm, hatte mir bemerkt, daß meine Traumdeutungen häufig einen „witzigen“ Eindruck machten. Um diesen Eindruck aufzuklären, nahm ich die Untersuchung der Witze vor und fand, das Wesen des Witzes liege in seinen technischen Mitteln, diese seien aber dieselben wie die Arbeitsweisen der „Traumarbeit“, also Verdichtung, Verschiebung, Darstellung durch das Gegenteil, durch ein Kleinstes usw. Daran schloß sich die ökonomische Untersuchung, wie der hohe Lustgewinn beim Hörer des Witzes zustande komme. Die Antwort war: durch momentane Aufhebung von Verdrängungsaufwand nach der Verlockung durch eine dargebotene Lustprämie (Vorlust).
@@ -1236,7 +1241,7 @@ Mein Buch über den „Witz und seine Beziehung zum Unbewußten“ ist direkt ei
 
 <!-- gw-pages: 92 -->
 <!-- gw-status: read -->
-<!-- gw-order: 108 -->
+<!-- gw-order: 109 -->
 <!-- gw-type: body -->
 
 Höher schätze ich selbst meine Beiträge zur Religionspsychologie ein, die 1907 mit der Feststellung einer überraschenden Ähnlichkeit zwischen Zwangshandlungen und Religionsübungen (Ritus) begannen. Ohne noch die tieferen Zusammenhänge zu kennen, bezeichnete ich die Zwangsneurose als eine verzerrte Privatreligion, die Religion sozusagen als eine universelle Zwangsneurose. Später, 1912, wurde der nachdrückliche Hinweis von Jung auf die weitgehenden Analogien zwischen den geistigen Produktionen der Neurotiker und der Primitiven mir zum Anlaß, meine Aufmerksamkeit diesem Thema zuzuwenden. In den vier Aufsätzen, welche zu einem Buch mit dem Titel „Totem und Tabu“ zusammengefaßt wurden, führte ich aus, daß bei den Primitiven die Inzestscheu noch stärker ausgeprägt ist als bei den Kultivierten und ganz besondere Abwehrmaßregeln hervorgerufen hat, untersuchte die Beziehungen der Tabuverbote, in welcher Form die ersten Moraleinschränkungen auftreten, zur Gefühlsambivalenz, und deckte im primitiven Weltsystem des Animismus das Prinzip der Überschätzung der seelischen Realität, der „Allmacht der Gedanken“ auf, welches auch der Magie zugrunde liegt. Überall wurde die Vergleichung mit der Zwangsneurose durchgeführt und gezeigt, wie viel von den Voraussetzungen des primitiven Geisteslebens bei dieser merkwürdigen Affektion noch in Kraft ist. Vor allem zog mich aber der Totemismus an, dies erste Organisationssystem primitiver Stämme, in dem die Anfänge sozialer Ordnung mit einer rudimentären Religion und der unerbittlichen Herrschaft einiger weniger Tabuverbote vereinigt sind. Das „verehrte“ Wesen ist hier ursprünglich immer ein Tier, von dem der Clan auch abzustammen behauptet. Aus verschiedenen Anzeichen wird erschlossen, daß alle, auch die höchststehenden Völker, einst dieses Stadium des Totemismus durchgemacht haben.
@@ -1247,7 +1252,7 @@ Höher schätze ich selbst meine Beiträge zur Religionspsychologie ein, die 190
 
 <!-- gw-pages: 93 -->
 <!-- gw-status: read -->
-<!-- gw-order: 109 -->
+<!-- gw-order: 110 -->
 <!-- gw-type: body -->
 
 Meine literarische Hauptquelle für die Arbeiten auf diesem Gebiete waren die bekannten Werke von J. G. Frazer („Totemism and Exogamy“, „The Golden Bough“), eine Fundgrube wertvoller Tatsachen und Gesichtspunkte. Aber zur Aufklärung der Probleme des Totemismus leistete Frazer wenig; er hatte seine Ansicht über diesen Gegenstand mehrmals grundstürzend verändert und die anderen Ethnologen und Prähistoriker schienen ebenso unsicher als uneinig in diesen Dingen. Mein Ausgangspunkt war die auffällige Übereinstimmung der beiden Tabusatzungen des Totemismus, den Totem nicht zu töten und kein Weib des gleichen Totemclans geschlechtlich zu gebrauchen, mit den beiden Inhalten des Ödipus-Komplexes, den Vater zu beseitigen und die Mutter zum Weibe zu nehmen. Es ergab sich so die Versuchung, das Totemtier dem Vater gleichzustellen, wie es die Primitiven ohnedies ausdrücklich taten, indem sie es als den Ahnherrn des Clans verehrten. Von psychoanalytischer Seite kamen mir dann zwei Tatsachen zu Hilfe, eine glückliche Beobachtung Ferenczis am Kinde, welche gestattete, von einer infantilen Wiederkehr des Totemismus zu sprechen, und die Analyse der frühen Tierphobien der Kinder, welche so oft zeigte, daß dies Tier ein Vaterersatz war, auf welchen die im Ödipus-Komplex begründete Furcht vor dem Vater verschoben wurde. Es fehlte nun nicht mehr viel, um die Vatertötung als Kern des Totemismus und als Ausgangspunkt der Religionsbildung zu erkennen.
@@ -1258,7 +1263,7 @@ Meine literarische Hauptquelle für die Arbeiten auf diesem Gebiete waren die be
 
 <!-- gw-pages: 93,94 -->
 <!-- gw-status: read -->
-<!-- gw-order: 110 -->
+<!-- gw-order: 111 -->
 <!-- gw-type: body -->
 
 Dies fehlende Stück kam durch die Kenntnisnahme von W. Robertson Smith’s Werk „The Religion of the Semites“ hinzu — der geniale Mann, Physiker und Bibelforscher, hatte als ein wesentliches Stück der Totemreligion die sogenannte Totemmahlzeit hingestellt. Einmal im Jahre wurde das sonst heilig gehaltene Totemtier feierlich unter Beteiligung aller Stammesgenossen getötet, verzehrt und dann betrauert. An diese Trauer schloß sich ein großes Fest an. Nahm ich die Darwinsche Vermutung hinzu, daß die Menschen ursprünglich in Horden lebten, deren jede unter der Herrschaft eines einzigen, starken, gewalttätigen und eifersüchtigen Männchens stand, so gestaltete sich mir aus all diesen Komponenten die Hypothese, oder ich möchte lieber sagen: die Vision, des folgenden Hergangs: Der Vater der Urhorde hatte als unumschränkter Despot alle Frauen für sich in Anspruch genommen, die als Rivalen gefährlichen Söhne getötet oder verjagt. Eines Tages aber taten sich diese Söhne zusammen, überwältigten, töteten und verzehrten ihn gemeinsam, der ihr Feind, aber auch ihr Ideal gewesen war. Nach der Tat waren sie außerstande, sein Erbe anzutreten, da einer dem anderen im Wege stand. Unter dem Einfluß des Mißerfolges und der Reue lernten sie, sich miteinander zu vertragen, banden sich zu einem Brüderclan durch die Satzungen des Totemismus, welche die Wiederholung einer solchen Tat ausschließen sollten, und verzichteten insgesamt auf den Besitz der Frauen, um welche sie den Vater getötet hatten. Sie waren nun auf fremde Frauen angewiesen; dies der Ursprung der mit dem Totemismus eng verknüpften Exogamie. Die Totemmahlzeit war die Gedächtnisfeier der ungeheuerlichen Tat, von der das Schuldbewußtsein der Menschheit (die Erbsünde) herrührte, mit der soziale Organisation, Religion und sittliche Beschränkung gleichzeitig ihren Anfang nahmen.
@@ -1269,7 +1274,7 @@ Dies fehlende Stück kam durch die Kenntnisnahme von W. Robertson Smith’s Werk
 
 <!-- gw-pages: 94 -->
 <!-- gw-status: read -->
-<!-- gw-order: 111 -->
+<!-- gw-order: 112 -->
 <!-- gw-type: body -->
 
 Ob nun eine solche Möglichkeit als historisch anzunehmen ist oder nicht, die Religionsbildung war hiemit auf den Boden des Vaterkomplexes gestellt und über der Ambivalenz aufgebaut, welche diesen beherrscht. Nachdem der Vaterersatz durch das Totemtier verlassen war, wurde der gefürchtete und gehaßte, verehrte und beneidete Urvater selbst das Vorbild Gottes. Der Sohnestrotz und seine Vatersehnsucht rangen miteinander in immer neuen Kompromißbildungen, durch welche einerseits die Tat des Vatermordes gesühnt, anderseits deren Gewinn behauptet werden sollte. Ein besonders helles Licht wirft diese Auffassung der Religion auf die psychologische Fundierung des Christentums, in dem ja die Zeremonie der Totemmahlzeit noch wenig entstellt als Kommunion fortlebt. Ich will ausdrücklich bemerken, daß diese letztere Agnoszierung nicht von mir herrührt, sondern sich bereits bei Robertson Smith und Frazer findet.
@@ -1280,7 +1285,7 @@ Ob nun eine solche Möglichkeit als historisch anzunehmen ist oder nicht, die Re
 
 <!-- gw-pages: 94,95 -->
 <!-- gw-status: read -->
-<!-- gw-order: 112 -->
+<!-- gw-order: 113 -->
 <!-- gw-type: body -->
 
 Th. Reik und der Ethnologe G. Róheim haben in zahlreichen beachtenswerten Arbeiten an die Gedankengänge von „Totem und Tabu“ angeknüpft, sie fortgeführt, vertieft oder berichtigt. Ich selbst bin später noch einige Male auf sie zurückgekommen, bei Untersuchungen über das „unbewußte Schuldgefühl“, dem auch unter den Motiven des neurotischen Leidens eine so große Bedeutung zukommt, und bei Bemühungen, die soziale Psychologie enger an die Psychologie des Individuums zu binden („Das Ich und das Es“ — „Massenpsychologie und Ich-Analyse“). Auch zur Erklärung der Hypnotisierbarkeit habe ich die archaische Erbschaft aus der Urhordenzeit der Menschen herangezogen.
@@ -1291,7 +1296,7 @@ Th. Reik und der Ethnologe G. Róheim haben in zahlreichen beachtenswerten Arbei
 
 <!-- gw-pages: 95 -->
 <!-- gw-status: read -->
-<!-- gw-order: 113 -->
+<!-- gw-order: 114 -->
 <!-- gw-type: body -->
 
 Gering ist mein direkter Anteil an anderen Anwendungen der Psychoanalyse, die doch des allgemeinsten Interesses würdig sind. Von den Phantasien des einzelnen Neurotikers führt ein breiter Weg zu den Phantasieschöpfungen der Massen und Völker, wie sie in den Mythen, Sagen und Märchen zutage liegen. Die Mythologie ist das Arbeitsgebiet von Otto Rank geworden, die Deutung der Mythen, ihre Zurückführung auf die bekannten unbewußten Kindheitskomplexe, der Ersatz astraler Erklärungen durch menschliche Motivierung war in vielen Fällen der Erfolg seiner analytischen Bemühung. Auch das Thema der Symbolik hat zahlreiche Bearbeiter in meinen Kreisen gefunden. Die Symbolik hat der Psychoanalyse viel Feindschaften eingetragen; manche allzu nüchterne Forscher haben ihr die Anerkennung der Symbolik, wie sie sich aus der Deutung der Träume ergab, niemals verzeihen können. Aber die Analyse ist an der Entdeckung der Symbolik unschuldig, sie war auf anderen Gebieten längst bekannt und spielt dort (Folklore, Sage, Mythus) selbst eine größere Rolle als in der „Sprache des Traumes“.
@@ -1302,13 +1307,10 @@ Gering ist mein direkter Anteil an anderen Anwendungen der Psychoanalyse, die do
 
 <!-- gw-pages: 95,96 -->
 <!-- gw-status: read -->
-<!-- gw-order: 114 -->
+<!-- gw-order: 115 -->
 <!-- gw-type: body -->
 
-Zur Anwendung der Analyse auf die Pädagogik habe ich persönlich nichts beigetragen; aber es war natürlich, daß die analytischen Ermittlungen über das Sexualleben und die seelische Entwicklung der Kinder die Aufmerksamkeit der Erzieher auf sich zogen und sie ihre Aufgaben in einem neuen Lichte sehen ließen. Als unermüdlicher Vorkämpfer dieser Richtung in der Pädagogik hat sich der protestantische Pfarrer O. Pfister in Zürich hervorgetan, der die Pflege der Analyse auch mit dem Festhalten an einer allerdings sublimierten Religiosität vereinbar fand; neben ihm Frau Dr. Hug-Hellmuth und Dr. S. Bernfeld in Wien sowie viele andere.[¹](#freud-14-04-0120) Aus der Verwendung der Analyse zur vorbeugenden Erziehung des gesunden und zur Korrektur des noch nicht neurotischen, aber in seiner Entwicklung entgleisten Kindes hat sich eine praktisch wichtige Folge ergeben. Es ist nicht mehr möglich, die Ausübung der Psychoanalyse den Ärzten vorzubehalten und die Laien von ihr auszuschließen. In der Tat ist der Arzt, der nicht eine besondere Ausbildung erfahren hat, trotz seines Diploms ein Laie in der Analyse und der Nichtarzt kann bei entsprechender Vorbereitung und gelegentlicher Anlehnung an einen Arzt auch die Aufgabe der analytischen Behandlung von Neurosen erfüllen.
-
-<!-- gw-navigation -->
-[↪](#freud-14-04-0115)
+Zur Anwendung der Analyse auf die Pädagogik habe ich persönlich nichts beigetragen; aber es war natürlich, daß die analytischen Ermittlungen über das Sexualleben und die seelische Entwicklung der Kinder die Aufmerksamkeit der Erzieher auf sich zogen und sie ihre Aufgaben in einem neuen Lichte sehen ließen. Als unermüdlicher Vorkämpfer dieser Richtung in der Pädagogik hat sich der protestantische Pfarrer O. Pfister in Zürich hervorgetan, der die Pflege der Analyse auch mit dem Festhalten an einer allerdings sublimierten Religiosität vereinbar fand; neben ihm Frau Dr. Hug-Hellmuth und Dr. S. Bernfeld in Wien sowie viele andere.[⁸](#freud-14-04-0120) Aus der Verwendung der Analyse zur vorbeugenden Erziehung des gesunden und zur Korrektur des noch nicht neurotischen, aber in seiner Entwicklung entgleisten Kindes hat sich eine praktisch wichtige Folge ergeben. Es ist nicht mehr möglich, die Ausübung der Psychoanalyse den Ärzten vorzubehalten und die Laien von ihr auszuschließen. In der Tat ist der Arzt, der nicht eine besondere Ausbildung erfahren hat, trotz seines Diploms ein Laie in der Analyse und der Nichtarzt kann bei entsprechender Vorbereitung und gelegentlicher Anlehnung an einen Arzt auch die Aufgabe der analytischen Behandlung von Neurosen erfüllen.
 
 <!-- id: freud-14-04-0115 -->
 
@@ -1316,14 +1318,25 @@ Zur Anwendung der Analyse auf die Pädagogik habe ich persönlich nichts beigetr
 
 <!-- gw-pages: 95 -->
 <!-- gw-status: read -->
-<!-- gw-order: 115 -->
+<!-- gw-order: 116 -->
 <!-- gw-note-anchor: freud-14-04-0114 -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-04-0120) Siehe Fußnote Seite 96.
+> [8)](#freud-14-04-0120) Siehe Fußnote Seite 96.
 
-<!-- gw-navigation -->
-[↩](#freud-14-04-0114)
+<!-- id: freud-14-04-0120 -->
+
+<a id="freud-14-04-0120"></a>
+
+<!-- gw-pages: 96 -->
+<!-- gw-status: read -->
+<!-- gw-order: 117 -->
+<!-- gw-note-anchor: freud-14-04-0114 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 2) -->
+<!-- gw-type: note -->
+
+> [8)](#freud-14-04-0114) Fußnote zu Seite 95 aus dem Jahre 1935: Seither hat gerade die Kinderanalyse durch die Arbeiten von Frau Melanie Klein und meiner Tochter Anna Freud einen mächtigen Aufschwung gewonnen.
 
 <!-- id: freud-14-04-0116 -->
 
@@ -1331,7 +1344,7 @@ Zur Anwendung der Analyse auf die Pädagogik habe ich persönlich nichts beigetr
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: read -->
-<!-- gw-order: 116 -->
+<!-- gw-order: 118 -->
 <!-- gw-type: body -->
 
 Durch eine jener Entwicklungen, gegen deren Erfolg man sich vergebens sträuben würde, ist das Wort Psychoanalyse selbst mehrdeutig geworden. Ursprünglich die Bezeichnung eines bestimmten therapeutischen Verfahrens, ist es jetzt auch der Name einer Wissenschaft geworden, der vom Unbewußt-Seelischen. Diese Wissenschaft kann nur selten für sich allein ein Problem voll erledigen; aber sie scheint berufen, zu den verschiedensten Wissensgebieten wichtige Beiträge zu liefern. Das Anwendungsgebiet der Psychoanalyse reicht ebensoweit wie das der Psychologie, zu der sie eine Ergänzung von mächtiger Tragweite hinzufügt.
@@ -1342,13 +1355,10 @@ Durch eine jener Entwicklungen, gegen deren Erfolg man sich vergebens sträuben 
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: read -->
-<!-- gw-order: 117 -->
+<!-- gw-order: 119 -->
 <!-- gw-type: body -->
 
 So kann ich denn, rückschauend auf das Stückwerk meiner Lebensarbeit, sagen, daß ich vielerlei Anfänge gemacht und manche Anregungen ausgeteilt habe, woraus dann in der Zukunft etwas werden soll. Ich kann selbst nicht wissen, ob es viel sein wird oder wenig. Aber ich darf die Hoffnung aussprechen, daß ich für einen wichtigen Fortschritt in unserer Erkenntnis den Weg eröffnet habe.
-
-<!-- gw-navigation -->
-[↪](#freud-14-04-0118)
 
 <!-- id: freud-14-04-0118 -->
 
@@ -1356,35 +1366,8 @@ So kann ich denn, rückschauend auf das Stückwerk meiner Lebensarbeit, sagen, d
 
 <!-- gw-pages: 96 -->
 <!-- gw-status: read -->
-<!-- gw-order: 118 -->
+<!-- gw-order: 120 -->
 <!-- gw-note-anchor: freud-14-04-0117 -->
 <!-- gw-type: note -->
 
 > ‚Nachschrift 1935‘ zur Selbstdarstellung ist im Band XVI enthalten. Anm. d. Herausgeber.
-
-<!-- gw-navigation -->
-[↩](#freud-14-04-0117)
-
-<!-- id: freud-14-04-0119 -->
-
-<a id="freud-14-04-0119"></a>
-
-<!-- gw-pages: 96 -->
-<!-- gw-status: read -->
-<!-- gw-order: 119 -->
-<!-- gw-note-anchor: freud-14-04-0103 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-14-04-0103) Fußnote zu Seite 90 aus dem Jahre 1935: Dies ist eine Konstruktion, die ich ausdrücklich zurücknehmen möchte. Ich glaube nicht mehr, daß der Schauspieler William Shakespeare aus Stratford der Verfasser der Werke ist, die ihm so lange zugeschrieben wurden. Seit der Veröffentlichung des Buches „Shakespeare Identified“ von I. Th. Looney bin ich nahezu überzeugt davon, daß sich hinter diesem Decknamen tatsächlich Edward de Vere, Earl of Oxford, verbirgt.
-
-<!-- id: freud-14-04-0120 -->
-
-<a id="freud-14-04-0120"></a>
-
-<!-- gw-pages: 96 -->
-<!-- gw-status: read -->
-<!-- gw-order: 120 -->
-<!-- gw-note-anchor: freud-14-04-0114 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-14-04-0114) Fußnote zu Seite 95 aus dem Jahre 1935: Seither hat gerade die Kinderanalyse durch die Arbeiten von Frau Melanie Klein und meiner Tochter Anna Freud einen mächtigen Aufschwung gewonnen.

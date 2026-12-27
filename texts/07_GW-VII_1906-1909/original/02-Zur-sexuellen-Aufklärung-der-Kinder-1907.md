@@ -67,28 +67,30 @@ Ich soll Ihnen also die Fragen beantworten, ob man den Kindern überhaupt Aufkl�
 
 Ich weiß wirklich nicht, in welcher dieser Absichten ich das Motiv für das tatsächlich geübte Verstecken des Sexuellen vor den Kindern erblicken soll; ich weiß nur, daß sie alle gleich töricht sind, und daß es mir schwer fällt, sie durch ernsthafte Widerlegungen auszuzeichnen. Ich erinnere mich aber, daß ich in den Familienbriefen des großen Denkers und Menschenfreundes Multatuli einige Zeilen gefunden habe, die als Antwort mehr als bloß genügen können.[¹](#freud-07-02-0022)
 
-<!-- id: freud-07-02-0006 -->
-
-<a id="freud-07-02-0006"></a>
-
-<!-- gw-pages: 20,21 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 6 -->
-<!-- gw-type: body -->
-
-„Im allgemeinen werden einzelne Dinge nach meinem Gefühl zu sehr umschleiert. Man tut recht, die Phantasie der Kinder reinzuhalten, aber diese Reinheit wird nicht bewahrt durch Unwissenheit. Ich glaube eher, daß das Verdecken von etwas den Knaben und das Mädchen um so mehr die Wahrheit argwöhnen läßt. Man spürt aus Neugierde Dingen nach, die uns, wenn sie uns ohne viel Umstände mitgeteilt würden, wenig oder kein Interesse einflößen würden. Wäre diese Unwissenheit noch zu bewahren, so könnte ich mich damit versöhnen, aber das ist nicht möglich; das Kind kommt in Berührung mit anderen Kindern, es bekommt Bücher in die Hände, die es zum Nachdenken bringen; gerade die Geheimtuerei, womit das dennoch Begriffene von den Eltern behandelt wird, erhöht das Verlangen, mehr zu wissen. Dieses Verlangen, nur zum Teil, nur heimlich befriedigt, erhitzt das Herz und verdirbt die Phantasie, das Kind sündigt bereits, und die Eltern meinen noch, daß es nicht weiß, was Sünde ist.“
-
 <!-- id: freud-07-02-0022 -->
 
 <a id="freud-07-02-0022"></a>
 
 <!-- gw-pages: 20 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 6 -->
 <!-- gw-note-anchor: freud-07-02-0005 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-07-02-0005) Multatuli-Briefe, herausgegeben von W. Spohr, 1906, Bd. I, S. 26.
+
+<!-- id: freud-07-02-0006 -->
+
+<a id="freud-07-02-0006"></a>
+
+<!-- gw-pages: 20,21 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 7 -->
+<!-- gw-type: body -->
+
+„Im allgemeinen werden einzelne Dinge nach meinem Gefühl zu sehr umschleiert. Man tut recht, die Phantasie der Kinder reinzuhalten, aber diese Reinheit wird nicht bewahrt durch Unwissenheit. Ich glaube eher, daß das Verdecken von etwas den Knaben und das Mädchen um so mehr die Wahrheit argwöhnen läßt. Man spürt aus Neugierde Dingen nach, die uns, wenn sie uns ohne viel Umstände mitgeteilt würden, wenig oder kein Interesse einflößen würden. Wäre diese Unwissenheit noch zu bewahren, so könnte ich mich damit versöhnen, aber das ist nicht möglich; das Kind kommt in Berührung mit anderen Kindern, es bekommt Bücher in die Hände, die es zum Nachdenken bringen; gerade die Geheimtuerei, womit das dennoch Begriffene von den Eltern behandelt wird, erhöht das Verlangen, mehr zu wissen. Dieses Verlangen, nur zum Teil, nur heimlich befriedigt, erhitzt das Herz und verdirbt die Phantasie, das Kind sündigt bereits, und die Eltern meinen noch, daß es nicht weiß, was Sünde ist.“
 
 <!-- id: freud-07-02-0007 -->
 
@@ -110,7 +112,7 @@ Ich weiß nicht, was man hierüber Besseres sagen könnte, aber vielleicht läß
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
-Das intellektuelle Interesse des Kindes für die Rätsel des Geschlechtslebens, seine sexuelle Wißbegierde äußert sich denn auch zu einer unvermutet frühen Lebenszeit. Es muß wohl so zugehen, daß die Eltern für dieses Interesse des Kindes wie mit Blindheit geschlagen sind oder sich sofort bemühen, es zu ersticken, falls sie es nicht übersehen können, wenn Beobachtungen wie die nun mitzuteilende nicht häufiger gemacht werden können. Ich kenne da einen prächtigen Jungen von jetzt vier Jahren, dessen verständige Eltern darauf verzichten, ein Stück der Entwicklung des Kindes gewaltsam zu unterdrücken. Der kleine Hans, der sicherlich keinem verführenden Einflusse von seiten einer Warteperson unterlegen ist, zeigt schon seit einiger Zeit das lebhafteste Interesse für jenes Stück seines Körpers, das er als „Wiwimacher“ zu bezeichnen pflegt. Schon mit drei Jahren hat er die Mutter gefragt: „Mama, hast du auch einen Wiwimacher?“ Worauf die Mama geantwortet: „Natürlich, was hast du denn gedacht?“ Dieselbe Frage hat er zu wiederholten Malen an den Vater gerichtet. Im selben Alter zuerst in einen Stall geführt, hat er beim Melken einer Kuh zugeschaut und dann verwundert ausgerufen: „Schau, aus dem Wiwimacher kommt Milch.“ Mit dreidreiviertel Jahren ist er auf dem Wege, durch seine Beobachtungen selbständig richtige Kategorien zu entdecken. Er sieht, wie aus einer Lokomotive Wasser ausgelassen wird und sagt: „Schau, die Lokomotive macht Wiwi; wo hat sie denn den Wiwimacher?“ Später setzt er nachdenklich hinzu: „Ein Hund und ein Pferd hat einen Wiwimacher; ein Tisch und ein Sessel nicht.“ Vor kurzem hat er zugesehen, wie man sein einwöchiges Schwesterchen badet, und dabei bemerkt: „Aber ihr Wiwimacher ist noch klein. Wenn sie wächst, wird er schon größer werden.“ (Dieselbe Stellung zum Problem der Geschlechtsunterschiede ist mir auch von anderen Knaben gleichen Alters berichtet worden.) Ich möchte ausdrücklich bestreiten, daß der kleine Hans ein sinnliches oder gar ein pathologisch veranlagtes Kind sei; ich meine nur, er ist nicht eingeschüchtert worden, wird nicht vom Schuldbewußtsein geplagt und gibt darum arglos von seinen Denkvorgängen Kunde.[¹](#freud-07-02-0019)
+Das intellektuelle Interesse des Kindes für die Rätsel des Geschlechtslebens, seine sexuelle Wißbegierde äußert sich denn auch zu einer unvermutet frühen Lebenszeit. Es muß wohl so zugehen, daß die Eltern für dieses Interesse des Kindes wie mit Blindheit geschlagen sind oder sich sofort bemühen, es zu ersticken, falls sie es nicht übersehen können, wenn Beobachtungen wie die nun mitzuteilende nicht häufiger gemacht werden können. Ich kenne da einen prächtigen Jungen von jetzt vier Jahren, dessen verständige Eltern darauf verzichten, ein Stück der Entwicklung des Kindes gewaltsam zu unterdrücken. Der kleine Hans, der sicherlich keinem verführenden Einflusse von seiten einer Warteperson unterlegen ist, zeigt schon seit einiger Zeit das lebhafteste Interesse für jenes Stück seines Körpers, das er als „Wiwimacher“ zu bezeichnen pflegt. Schon mit drei Jahren hat er die Mutter gefragt: „Mama, hast du auch einen Wiwimacher?“ Worauf die Mama geantwortet: „Natürlich, was hast du denn gedacht?“ Dieselbe Frage hat er zu wiederholten Malen an den Vater gerichtet. Im selben Alter zuerst in einen Stall geführt, hat er beim Melken einer Kuh zugeschaut und dann verwundert ausgerufen: „Schau, aus dem Wiwimacher kommt Milch.“ Mit dreidreiviertel Jahren ist er auf dem Wege, durch seine Beobachtungen selbständig richtige Kategorien zu entdecken. Er sieht, wie aus einer Lokomotive Wasser ausgelassen wird und sagt: „Schau, die Lokomotive macht Wiwi; wo hat sie denn den Wiwimacher?“ Später setzt er nachdenklich hinzu: „Ein Hund und ein Pferd hat einen Wiwimacher; ein Tisch und ein Sessel nicht.“ Vor kurzem hat er zugesehen, wie man sein einwöchiges Schwesterchen badet, und dabei bemerkt: „Aber ihr Wiwimacher ist noch klein. Wenn sie wächst, wird er schon größer werden.“ (Dieselbe Stellung zum Problem der Geschlechtsunterschiede ist mir auch von anderen Knaben gleichen Alters berichtet worden.) Ich möchte ausdrücklich bestreiten, daß der kleine Hans ein sinnliches oder gar ein pathologisch veranlagtes Kind sei; ich meine nur, er ist nicht eingeschüchtert worden, wird nicht vom Schuldbewußtsein geplagt und gibt darum arglos von seinen Denkvorgängen Kunde.[²](#freud-07-02-0019)
 
 <!-- id: freud-07-02-0019 -->
 
@@ -120,9 +122,11 @@ Das intellektuelle Interesse des Kindes für die Rätsel des Geschlechtslebens, 
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
 <!-- gw-note-anchor: freud-07-02-0008 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-02-0008) &#91;Zusatz 1924:&#93; Über die spätere neurotische Erkrankung und Herstellung dieses „kleinen Hans“ siehe „Analyse der Phobie eines fünfjährigen Knaben“ im VII. Band dieser Gesamtausgabe.
+> [2)](#freud-07-02-0008) &#91;Zusatz 1924:&#93; Über die spätere neurotische Erkrankung und Herstellung dieses „kleinen Hans“ siehe „Analyse der Phobie eines fünfjährigen Knaben“ im VII. Band dieser Gesamtausgabe.
 
 <!-- id: freud-07-02-0009 -->
 
@@ -188,7 +192,21 @@ Deine neugierige Lilli.“
 <!-- gw-order: 16 -->
 <!-- gw-type: body -->
 
-Ich glaube nicht, daß dieser rührende Brief den beiden Schwestern die geforderte Aufklärung brachte. Die Schreiberin ist später an jener Neurose erkrankt, die sich von unbeantworteten unbewußten Fragen ableitet, an Zwangsgrübelsucht.[¹](#freud-07-02-0020)
+Ich glaube nicht, daß dieser rührende Brief den beiden Schwestern die geforderte Aufklärung brachte. Die Schreiberin ist später an jener Neurose erkrankt, die sich von unbeantworteten unbewußten Fragen ableitet, an Zwangsgrübelsucht.[³](#freud-07-02-0020)
+
+<!-- id: freud-07-02-0020 -->
+
+<a id="freud-07-02-0020"></a>
+
+<!-- gw-pages: 25 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 17 -->
+<!-- gw-note-anchor: freud-07-02-0014 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-07-02-0014) Die Grübelsucht machte aber nach Jahren einer Dementia praecox Platz.
 
 <!-- id: freud-07-02-0015 -->
 
@@ -196,7 +214,7 @@ Ich glaube nicht, daß dieser rührende Brief den beiden Schwestern die geforder
 
 <!-- gw-pages: 25 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 17 -->
+<!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
 Ich glaube nicht, daß nur ein einziger Grund vorliegt, um Kindern die Aufklärung, nach der ihre Wißbegierde verlangt, zu verweigern. Freilich, wenn es die Absicht der Erzieher ist, die Fähigkeit der Kinder zum selbständigen Denken möglichst frühzeitig zugunsten der so hochgeschätzten „Bravheit“ zu ersticken, so kann dies nicht besser als durch Irreführung auf sexuellem und durch Einschüchterung auf religiösem Gebiete versucht werden. Die stärkeren Naturen widerstehen allerdings diesen Beeinflussungen und werden zu Rebellen gegen die elterliche und später gegen jede andere Autorität. Erhalten die Kinder jene Aufklärungen nicht, um die sie sich an Ältere gewendet haben, so quälen sie sich im Geheimen mit dem Problem weiter und bringen Lösungsversuche zustande, in denen das geahnte Richtige auf die merkwürdigste Weise mit grotesk Unrichtigem vermengt ist, oder sie flüstern einander Mitteilungen zu, in welchen zufolge des Schuldbewußtseins der jugendlichen Forscher dem Sexualleben das Gepräge des Gräßlichen und Ekelhaften aufgedrückt wird. Diese kindlichen Sexualtheorien wären wohl einer Sammlung und Würdigung wert. Meist haben die Kinder von diesem Zeitpunkte an die einzig richtige Stellung zu den Fragen des Geschlechts verloren, und viele unter ihnen finden sie überhaupt nicht wieder.
@@ -207,22 +225,10 @@ Ich glaube nicht, daß nur ein einziger Grund vorliegt, um Kindern die Aufkläru
 
 <!-- gw-pages: 25,26,27 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 18 -->
+<!-- gw-order: 19 -->
 <!-- gw-type: body -->
 
-Es scheint, daß die überwiegende Mehrheit männlicher und weiblicher Autoren, welche über die sexuelle Aufklärung der Jugend geschrieben haben, sich im bejahenden Sinn entscheiden. Aber aus dem Ungeschick der meisten Vorschläge, wann und wie dies zu geschehen hat, ist man versucht zu schließen, daß dies Zugeständnis den Betreffenden nicht leicht geworden ist. Ganz vereinzelt steht nach meiner Literaturkenntnis jener reizende Aufklärungsbrief da, den eine Frau Emma Eckstein an ihren etwa zehnjährigen Sohn zu schreiben vorgibt.[¹](#freud-07-02-0021) Wie man es sonst macht, daß man den Kindern die längste Zeit jede Kenntnis des Sexuellen vorenthält, um ihnen dann einmal in schwülstig-feierlichen Worten eine auch nur halb aufrichtige Eröffnung zu schenken, die überdies meist zu spät kommt, das ist offenbar nicht ganz das Richtige. Die meisten Beantwortungen der Frage „wie sag’s ich meinem Kinde?“ machen mir wenigstens einen so kläglichen Eindruck, daß ich vorziehen würde, wenn die Eltern sich überhaupt nicht um die Aufklärung bekümmern würden. Es kommt vielmehr darauf an, daß die Kinder niemals auf die Idee geraten, man wolle ihnen aus den Tatsachen des Geschlechtslebens eher ein Geheimnis machen als aus anderem, was ihrem Verständnisse noch nicht zugänglich ist. Und um dies zu erzielen, ist es erforderlich, daß das Geschlechtliche von allem Anfange an gleich wie anderes Wissenswerte behandelt werde. Vor allem ist es Aufgabe der Schule, der Erwähnung des Geschlechtlichen nicht auszuweichen, die großen Tatsachen der Fortpflanzung beim Unterrichte über die Tierwelt in ihre Bedeutung einzusetzen und sogleich zu betonen, daß der Mensch alles Wesentliche seiner Organisation mit den höheren Tieren teilt. Wenn dann das Haus nicht auf Denkabschreckung hinarbeitet, wird es sich wohl öfter ereignen, was ich einmal in einer Kinderstube belauscht habe, daß ein Knabe seinem jüngeren Schwesterchen vorhält: „Aber wie kannst du denken, daß der Storch die kleinen Kinder bringt. Du weißt ja, daß der Mensch ein Säugetier ist, und glaubst du denn, daß der Storch den anderen Säugetieren die Jungen bringt?“ Die Neugierde des Kindes wird dann nie einen hohen Grad erreichen, wenn sie auf jeder Stufe des Lernens die entsprechende Befriedigung findet. Die Aufklärung über die spezifisch menschlichen Verhältnisse des Geschlechtslebens und der Hinweis auf die soziale Bedeutung desselben hätte sich dann am Schlusse des Volksschulunterrichtes (und vor Eintritt in die Mittelschule), also nicht nach dem Alter von zehn Jahren, anzuschließen. Endlich würde sich der Zeitpunkt der Konfirmation wie kein anderer dazu eignen, dem bereits über alles Körperliche aufgeklärten Kinde die sittlichen Verpflichtungen, welche an die Ausübung des Triebes geknüpft sind, darzulegen. Eine solche stufenweise fortschreitende und eigentlich zu keiner Zeit unterbrochene Aufklärung über das Geschlechtsleben, zu welcher die Schule die Initiative ergreift, erscheint mir als die einzige, welche der Entwicklung des Kindes Rechnung trägt und darum die vorhandene Gefahr glücklich vermeidet.
-
-<!-- id: freud-07-02-0020 -->
-
-<a id="freud-07-02-0020"></a>
-
-<!-- gw-pages: 25 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 19 -->
-<!-- gw-note-anchor: freud-07-02-0014 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-02-0014) Die Grübelsucht machte aber nach Jahren einer Dementia praecox Platz.
+Es scheint, daß die überwiegende Mehrheit männlicher und weiblicher Autoren, welche über die sexuelle Aufklärung der Jugend geschrieben haben, sich im bejahenden Sinn entscheiden. Aber aus dem Ungeschick der meisten Vorschläge, wann und wie dies zu geschehen hat, ist man versucht zu schließen, daß dies Zugeständnis den Betreffenden nicht leicht geworden ist. Ganz vereinzelt steht nach meiner Literaturkenntnis jener reizende Aufklärungsbrief da, den eine Frau Emma Eckstein an ihren etwa zehnjährigen Sohn zu schreiben vorgibt.[⁴](#freud-07-02-0021) Wie man es sonst macht, daß man den Kindern die längste Zeit jede Kenntnis des Sexuellen vorenthält, um ihnen dann einmal in schwülstig-feierlichen Worten eine auch nur halb aufrichtige Eröffnung zu schenken, die überdies meist zu spät kommt, das ist offenbar nicht ganz das Richtige. Die meisten Beantwortungen der Frage „wie sag’s ich meinem Kinde?“ machen mir wenigstens einen so kläglichen Eindruck, daß ich vorziehen würde, wenn die Eltern sich überhaupt nicht um die Aufklärung bekümmern würden. Es kommt vielmehr darauf an, daß die Kinder niemals auf die Idee geraten, man wolle ihnen aus den Tatsachen des Geschlechtslebens eher ein Geheimnis machen als aus anderem, was ihrem Verständnisse noch nicht zugänglich ist. Und um dies zu erzielen, ist es erforderlich, daß das Geschlechtliche von allem Anfange an gleich wie anderes Wissenswerte behandelt werde. Vor allem ist es Aufgabe der Schule, der Erwähnung des Geschlechtlichen nicht auszuweichen, die großen Tatsachen der Fortpflanzung beim Unterrichte über die Tierwelt in ihre Bedeutung einzusetzen und sogleich zu betonen, daß der Mensch alles Wesentliche seiner Organisation mit den höheren Tieren teilt. Wenn dann das Haus nicht auf Denkabschreckung hinarbeitet, wird es sich wohl öfter ereignen, was ich einmal in einer Kinderstube belauscht habe, daß ein Knabe seinem jüngeren Schwesterchen vorhält: „Aber wie kannst du denken, daß der Storch die kleinen Kinder bringt. Du weißt ja, daß der Mensch ein Säugetier ist, und glaubst du denn, daß der Storch den anderen Säugetieren die Jungen bringt?“ Die Neugierde des Kindes wird dann nie einen hohen Grad erreichen, wenn sie auf jeder Stufe des Lernens die entsprechende Befriedigung findet. Die Aufklärung über die spezifisch menschlichen Verhältnisse des Geschlechtslebens und der Hinweis auf die soziale Bedeutung desselben hätte sich dann am Schlusse des Volksschulunterrichtes (und vor Eintritt in die Mittelschule), also nicht nach dem Alter von zehn Jahren, anzuschließen. Endlich würde sich der Zeitpunkt der Konfirmation wie kein anderer dazu eignen, dem bereits über alles Körperliche aufgeklärten Kinde die sittlichen Verpflichtungen, welche an die Ausübung des Triebes geknüpft sind, darzulegen. Eine solche stufenweise fortschreitende und eigentlich zu keiner Zeit unterbrochene Aufklärung über das Geschlechtsleben, zu welcher die Schule die Initiative ergreift, erscheint mir als die einzige, welche der Entwicklung des Kindes Rechnung trägt und darum die vorhandene Gefahr glücklich vermeidet.
 
 <!-- id: freud-07-02-0021 -->
 
@@ -232,9 +238,11 @@ Es scheint, daß die überwiegende Mehrheit männlicher und weiblicher Autoren, 
 <!-- gw-status: collated -->
 <!-- gw-order: 20 -->
 <!-- gw-note-anchor: freud-07-02-0016 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-02-0016) E. Eckstein, Die Sexualfrage in der Erziehung des Kindes. 1904.
+> [4)](#freud-07-02-0016) E. Eckstein, Die Sexualfrage in der Erziehung des Kindes. 1904.
 
 <!-- id: freud-07-02-0017 -->
 

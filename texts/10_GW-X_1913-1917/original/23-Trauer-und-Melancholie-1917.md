@@ -42,6 +42,8 @@ Die Zusammenstellung von Melancholie und Trauer erscheint durch das Gesamtbild d
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
 <!-- gw-note-anchor: freud-10-23-0002 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-23-0002) Auch Abraham, dem wir die bedeutsamste unter den wenigen analytischen Studien über den Gegenstand verdanken, ist von dieser Vergleichung ausgegangen. (Zentralblatt für Psychoanalyse, II, 6, 1912.)
@@ -110,7 +112,7 @@ Bei der Trauer fanden wir Hemmung und Interesselosigkeit durch die das Ich absor
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
-Es wäre wissenschaftlich wie therapeutisch gleich unfruchtbar, dem Kranken zu widersprechen, der solche Anklagen gegen sein Ich vorbringt. Er muß wohl irgendwie recht haben und etwas schildern, was sich so verhält, wie es ihm erscheint. Einige seiner Angaben müssen wir ja ohne Einschränkung sofort bestätigen. Er ist wirklich so interesselos, so unfähig zur Liebe und zur Leistung, wie er sagt. Aber das ist, wie wir wissen, sekundär, ist die Folge der inneren, uns unbekannten, der Trauer vergleichbaren Arbeit, welche sein Ich aufzehrt. In einigen anderen Selbstanklagen scheint er uns gleichfalls recht zu haben und die Wahrheit nur schärfer zu erfassen als andere, die nicht melancholisch sind. Wenn er sich in gesteigerter Selbstkritik als ‚kleinlichen, egoistischen, unaufrichtigen, unselbständigen Menschen schildert, der nur immer bestrebt war, die Schwächen seines Wesens zu verbergen, so mag er sich unseres Wissens der Selbsterkenntnis ziemlich angenähert haben, und wir fragen uns nur, warum man erst krank werden muß, um solcher Wahrheit zugänglich zu sein. Denn es leidet keinen Zweifel, wer eine solche Selbsteinschätzung gefunden hat und sie vor anderen äußert — eine Schätzung, wie sie Prinz Hamlet für sich und alle anderen bereit hat,[¹](#freud-10-23-0030) — der ist krank, ob er nun die Wahrheit sagt oder sich mehr oder weniger Unrecht tut. Es ist auch nicht schwer zu bemerken, daß zwischen dem Ausmaß der Selbsterniedrigung und ihrer realen Berechtigung nach unserem Urteil keine Entsprechung besteht. Die früher brave, tüchtige und pflichttreue Frau wird in der Melancholie nicht besser von sich sprechen als die in Wahrheit nichtsnutzige, ja vielleicht hat die erstere mehr Aussicht, an Melancholie zu erkranken, als die andere, von der auch wir nichts Gutes zu sagen wüßten. Endlich muß uns auffallen, daß der Melancholiker sich doch nicht ganz so benimmt wie ein normalerweise von Reue und Selbstvorwurf Zerknirschter. Es fehlt das Schämen vor anderen, welches diesen letzteren Zustand vor allem charakterisieren würde, oder es tritt wenigstens nicht auffällig hervor. Man könnte am Melancholiker beinahe den gegenteiligen Zug einer aufdringlichen Mitteilsamkeit hervorheben, die an der eigenen Bloßstellung eine Befriedigung findet.
+Es wäre wissenschaftlich wie therapeutisch gleich unfruchtbar, dem Kranken zu widersprechen, der solche Anklagen gegen sein Ich vorbringt. Er muß wohl irgendwie recht haben und etwas schildern, was sich so verhält, wie es ihm erscheint. Einige seiner Angaben müssen wir ja ohne Einschränkung sofort bestätigen. Er ist wirklich so interesselos, so unfähig zur Liebe und zur Leistung, wie er sagt. Aber das ist, wie wir wissen, sekundär, ist die Folge der inneren, uns unbekannten, der Trauer vergleichbaren Arbeit, welche sein Ich aufzehrt. In einigen anderen Selbstanklagen scheint er uns gleichfalls recht zu haben und die Wahrheit nur schärfer zu erfassen als andere, die nicht melancholisch sind. Wenn er sich in gesteigerter Selbstkritik als ‚kleinlichen, egoistischen, unaufrichtigen, unselbständigen Menschen schildert, der nur immer bestrebt war, die Schwächen seines Wesens zu verbergen, so mag er sich unseres Wissens der Selbsterkenntnis ziemlich angenähert haben, und wir fragen uns nur, warum man erst krank werden muß, um solcher Wahrheit zugänglich zu sein. Denn es leidet keinen Zweifel, wer eine solche Selbsteinschätzung gefunden hat und sie vor anderen äußert — eine Schätzung, wie sie Prinz Hamlet für sich und alle anderen bereit hat,[²](#freud-10-23-0030) — der ist krank, ob er nun die Wahrheit sagt oder sich mehr oder weniger Unrecht tut. Es ist auch nicht schwer zu bemerken, daß zwischen dem Ausmaß der Selbsterniedrigung und ihrer realen Berechtigung nach unserem Urteil keine Entsprechung besteht. Die früher brave, tüchtige und pflichttreue Frau wird in der Melancholie nicht besser von sich sprechen als die in Wahrheit nichtsnutzige, ja vielleicht hat die erstere mehr Aussicht, an Melancholie zu erkranken, als die andere, von der auch wir nichts Gutes zu sagen wüßten. Endlich muß uns auffallen, daß der Melancholiker sich doch nicht ganz so benimmt wie ein normalerweise von Reue und Selbstvorwurf Zerknirschter. Es fehlt das Schämen vor anderen, welches diesen letzteren Zustand vor allem charakterisieren würde, oder es tritt wenigstens nicht auffällig hervor. Man könnte am Melancholiker beinahe den gegenteiligen Zug einer aufdringlichen Mitteilsamkeit hervorheben, die an der eigenen Bloßstellung eine Befriedigung findet.
 
 <!-- id: freud-10-23-0030 -->
 
@@ -120,9 +122,11 @@ Es wäre wissenschaftlich wie therapeutisch gleich unfruchtbar, dem Kranken zu w
 <!-- gw-status: collated -->
 <!-- gw-order: 10 -->
 <!-- gw-note-anchor: freud-10-23-0008 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-23-0008) Use every man after his desert, and who should scape whipping? Hamlet, II, 2.
+> [2)](#freud-10-23-0008) Use every man after his desert, and who should scape whipping? Hamlet, II, 2.
 
 <!-- id: freud-10-23-0009 -->
 
@@ -188,18 +192,7 @@ Es hat dann keine Schwierigkeit, diesen Vorgang zu rekonstruieren. Es hatte eine
 <!-- gw-order: 16 -->
 <!-- gw-type: body -->
 
-Von den Voraussetzungen und Ergebnissen eines solchen Vorganges läßt sich einiges unmittelbar erraten. Es muß einerseits eine starke Fixierung an das Liebesobjekt vorhanden sein, anderseits aber im Widerspruch dazu eine geringe Resistenz der Objektbesetzung. Dieser Widerspruch scheint nach einer treffenden Bemerkung von O. Rank zu fordern, daß die Objektwahl auf narzißtischer Grundlage erfolgt sei, so daß die Objektbesetzung, wenn sich Schwierigkeiten gegen sie erheben, auf den Narzißmus regredieren kann. Die narzißtische Identifizierung mit dem Objekt wird dann zum Ersatz der Liebesbesetzung, was den Erfolg hat, daß die Liebesbeziehung trotz des Konflikts mit der geliebten Person nicht aufgegeben werden muß. Ein solcher Ersatz der Objektliebe durch Identifizierung ist ein für die narzißtischen Affektionen bedeutsamer Mechanismus; K. Landauer hat ihn kürzlich in dem Heilungsvorgang einer Schizophrenie aufdecken können.[¹](#freud-10-23-0031) Er entspricht natürlich der Regression von einem Typus der Objektwahl auf den ursprünglichen Narzißmus. Wir haben an anderer Stelle ausgeführt, daß die Identifizierung die Vorstufe der Ojektwahl ist und die erste, in ihrem Ausdruck ambivalente, Art, wie das Ich ein Objekt auszeichnet. Es möchte sich dieses Objekt einverleiben, und zwar der oralen oder kannibalischen Phase der Libidoentwicklung entsprechend auf dem Wege des Fressens. Auf diesen Zusammenhang führt Abraham wohl mit Recht die Ablehnung der Nahrungsaufnahme zurück, welche sich bei schwerer Ausbildung des melancholischen Zustandes kundgibt.
-
-<!-- id: freud-10-23-0015 -->
-
-<a id="freud-10-23-0015"></a>
-
-<!-- gw-pages: 436,437 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 17 -->
-<!-- gw-type: body -->
-
-Der von der Theorie geforderte Schluß, welcher die Disposition zur melancholischen Erkrankung oder eines Stückes von ihr in die Vorherrschaft des narzißtischen Typus der Objektwahl verlegt, entbehrt leider noch der Bestätigung durch die Untersuchung. Ich habe in den einleitenden Sätzen dieser Abhandlung bekannt, daß das empirische Material, auf welches diese Studie gebaut ist, für unsere Ansprüche nicht zureicht. Dürfen wir eine Übereinstimmung der Beobachtung mit unseren Ableitungen annehmen, so würden wir nicht zögern, die Regression von der Objektbesetzung auf die noch dem Narzißmus angehörige orale Libidophase in die Charakteristik der Melancholie aufzunehmen. Identifizierungen mit dem Objekt sind auch bei den Übertragungsneurosen keineswegs selten, vielmehr ein bekannter Mechanismus der Symptombildung, zumal bei der Hysterie. Wir dürfen aber den Unterschied der narzißtischen Identifizierung von der hysterischen darin erblicken, daß bei ersterer die Objektbesetzung aufgelassen wird, während sie bei letzterer bestehen bleibt und eine Wirkung äußert, die sich gewöhnlich auf gewisse einzelne Aktionen und Innervationen beschränkt. Immerhin ist die Identifizierung auch bei den Übertragungsneurosen der Ausdruck einer Gemeinschaft, welche Liebe bedeuten kann. Die narzißtische Identifizierung ist die ursprünglichere und eröffnet uns den Zugang zum Verständnis der weniger gut studierten hysterischen.
+Von den Voraussetzungen und Ergebnissen eines solchen Vorganges läßt sich einiges unmittelbar erraten. Es muß einerseits eine starke Fixierung an das Liebesobjekt vorhanden sein, anderseits aber im Widerspruch dazu eine geringe Resistenz der Objektbesetzung. Dieser Widerspruch scheint nach einer treffenden Bemerkung von O. Rank zu fordern, daß die Objektwahl auf narzißtischer Grundlage erfolgt sei, so daß die Objektbesetzung, wenn sich Schwierigkeiten gegen sie erheben, auf den Narzißmus regredieren kann. Die narzißtische Identifizierung mit dem Objekt wird dann zum Ersatz der Liebesbesetzung, was den Erfolg hat, daß die Liebesbeziehung trotz des Konflikts mit der geliebten Person nicht aufgegeben werden muß. Ein solcher Ersatz der Objektliebe durch Identifizierung ist ein für die narzißtischen Affektionen bedeutsamer Mechanismus; K. Landauer hat ihn kürzlich in dem Heilungsvorgang einer Schizophrenie aufdecken können.[³](#freud-10-23-0031) Er entspricht natürlich der Regression von einem Typus der Objektwahl auf den ursprünglichen Narzißmus. Wir haben an anderer Stelle ausgeführt, daß die Identifizierung die Vorstufe der Ojektwahl ist und die erste, in ihrem Ausdruck ambivalente, Art, wie das Ich ein Objekt auszeichnet. Es möchte sich dieses Objekt einverleiben, und zwar der oralen oder kannibalischen Phase der Libidoentwicklung entsprechend auf dem Wege des Fressens. Auf diesen Zusammenhang führt Abraham wohl mit Recht die Ablehnung der Nahrungsaufnahme zurück, welche sich bei schwerer Ausbildung des melancholischen Zustandes kundgibt.
 
 <!-- id: freud-10-23-0031 -->
 
@@ -207,11 +200,24 @@ Der von der Theorie geforderte Schluß, welcher die Disposition zur melancholisc
 
 <!-- gw-pages: 436 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 18 -->
+<!-- gw-order: 17 -->
 <!-- gw-note-anchor: freud-10-23-0014 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-23-0014) Intern. Zeitschr. für ärztl. Psychoanalyse, II, 1914.
+> [3)](#freud-10-23-0014) Intern. Zeitschr. für ärztl. Psychoanalyse, II, 1914.
+
+<!-- id: freud-10-23-0015 -->
+
+<a id="freud-10-23-0015"></a>
+
+<!-- gw-pages: 436,437 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 18 -->
+<!-- gw-type: body -->
+
+Der von der Theorie geforderte Schluß, welcher die Disposition zur melancholischen Erkrankung oder eines Stückes von ihr in die Vorherrschaft des narzißtischen Typus der Objektwahl verlegt, entbehrt leider noch der Bestätigung durch die Untersuchung. Ich habe in den einleitenden Sätzen dieser Abhandlung bekannt, daß das empirische Material, auf welches diese Studie gebaut ist, für unsere Ansprüche nicht zureicht. Dürfen wir eine Übereinstimmung der Beobachtung mit unseren Ableitungen annehmen, so würden wir nicht zögern, die Regression von der Objektbesetzung auf die noch dem Narzißmus angehörige orale Libidophase in die Charakteristik der Melancholie aufzunehmen. Identifizierungen mit dem Objekt sind auch bei den Übertragungsneurosen keineswegs selten, vielmehr ein bekannter Mechanismus der Symptombildung, zumal bei der Hysterie. Wir dürfen aber den Unterschied der narzißtischen Identifizierung von der hysterischen darin erblicken, daß bei ersterer die Objektbesetzung aufgelassen wird, während sie bei letzterer bestehen bleibt und eine Wirkung äußert, die sich gewöhnlich auf gewisse einzelne Aktionen und Innervationen beschränkt. Immerhin ist die Identifizierung auch bei den Übertragungsneurosen der Ausdruck einer Gemeinschaft, welche Liebe bedeuten kann. Die narzißtische Identifizierung ist die ursprünglichere und eröffnet uns den Zugang zum Verständnis der weniger gut studierten hysterischen.
 
 <!-- id: freud-10-23-0016 -->
 
@@ -222,18 +228,7 @@ Der von der Theorie geforderte Schluß, welcher die Disposition zur melancholisc
 <!-- gw-order: 19 -->
 <!-- gw-type: body -->
 
-Die Melancholie entlehnt also einen Teil ihrer Charaktere der Trauer, den anderen Teil dem Vorgang der Regression von der narzißtischen Objektwahl zum Narzißmus. Sie ist einerseits wie die Trauer Reaktion auf den realen Verlust des Liebesobjekts, aber sie ist überdies mit einer Bedingung behaftet, welche der normalen Trauer abgeht oder dieselbe, wo sie hinzutritt, in eine pathologische verwandelt. Der Verlust des Liebesobjekts ist ein ausgezeichneter Anlaß, um die Ambivalenz der Liebesbeziehungen zur Geltung und zum Vorschein zu bringen. Wo die Disposition zur Zwangsneurose vorhanden ist, verleiht darum der Ambivalenzkonflikt der Trauer eine pathologische Gestaltung und zwingt sie, sich in der Form von Selbstvorwürfen, daß man den Verlust des Liebesobjekts selbst verschuldet, d. h. gewollt habe, zu äußern. In solchen zwangsneurotischen Depressionen nach dem Tode geliebter Personen wird uns vorgeführt, was der Ambivalenzkonflikt für sich allein leistet, wenn die regressive Einziehung der Libido nicht mit dabei ist. Die Anlässe der Melancholie gehen meist über den klaren Fall des Verlustes durch den Tod hinaus und umfassen alle die Situationen von Kränkung, Zurücksetzung und Enttäuschung, durch welche ein Gegensatz von Lieben und Hassen in die Beziehung eingetragen oder eine vorhandene Ambivalenz verstärkt werden kann. Dieser Ambivalenzkonflikt, bald mehr realer, bald mehr konstitutiver Herkunft, ist unter den Voraussetzungen der Melancholie nicht zu vernachlässigen. Hat sich die Liebe zum Objekt, die nicht aufgegeben werden kann, während das Objekt selbst aufgegeben wird, in die narzißtische Identifizierung geflüchtet, so betätigt sich an diesem Ersatzobjekt der Haß, indem er es beschimpft, erniedrigt, leiden macht und an diesem Leiden eine sadistische Befriedigung gewinnt. Die unzweifelhaft genußreiche Selbstquälerei der Melancholie bedeutet ganz wie das entsprechende Phänomen der Zwangsneurose die Befriedigung von sadistischen und Haßtendenzen,[¹](#freud-10-23-0033) die einem Objekt gelten und auf diesem Wege eine Wendung gegen die eigene Person erfahren haben. Bei beiden Affektionen pflegt es den Kranken noch zu gelingen,. auf dem Umwege über die Selbstbestrafung Rache an den ursprünglichen Objekten zu nehmen und ihre Lieben durch Vermittlung des Krankseins zu quälen, nachdem sie sich in die Krankheit begeben haben, um ihnen ihre Feindseligkeit nicht direkt zeigen zu müssen. Die Person, welche die Gefühlsstörung des Kranken hervorgerufen, nach welcher sein Kranksein orientiert ist, ist doch gewöhnlich in der nächsten Umgebung des Kranken zu finden. So hat die Liebesbesetzung des Melancholischen für sein Objekt ein zweifaches Schicksal erfahren; sie ist zum Teil auf die Identifizierung regrediert, zum anderen Teil aber unter dem Einfluß des Ambivalenzkonflikts auf die ihm nähere Stufe des Sadismus zurückversetzt worden.
-
-<!-- id: freud-10-23-0017 -->
-
-<a id="freud-10-23-0017"></a>
-
-<!-- gw-pages: 438,439 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 20 -->
-<!-- gw-type: body -->
-
-Erst dieser Sadismus löst uns das Rätsel der Selbstmordneigung, durch welche die Melancholie so interessant und so — gefährlich wird. Wir haben als den Urzustand, von dem das Triebleben ausgeht, eine so großartige Selbstliebe des Ichs erkannt, wir sehen in der Angst, die bei Lebensbedrohung auftritt, einen so riesigen Betrag der narzißtischen Libido frei werden, daß wir es nicht erfassen, wie dies Ich seiner Selbstzerstörung zustimmen könne. Wir wußten zwar längst, daß kein Neurotiker Selbstmordabsichten verspürt, der solche nicht von einem Mordimpuls gegen andere auf sich zurückwendet, aber es blieb unverständlich, durch welches Kräftespiel eine solche Absicht sich zur Tat durchsetzen kann. Nun lehrt uns die Analyse der Melancholie, daß das Ich sich nur dann töten kann, wenn es durch die Rückkehr der Objektbesetzung sich selbst wie ein Objekt behandeln kann, wenn es die Feindseligkeit gegen sich richten darf, die einem Objekt gilt, und die die ursprüngliche Reaktion des Ichs gegen Objekte der Außenwelt vertritt. (Siehe „Triebe und Triebschicksale“.) So ist bei der Regression von der narzißtischen Objektwahl das Objekt zwar aufgehoben worden, aber es hat sich doch mächtiger erwiesen als das Ich selbst. In den zwei entgegengesetzten Situationen der äußersten Verliebtheit und des Selbstmordes wird das Ich, wenn auch auf gänzlich verschiedenen Wegen, vom Objekt überwältigt.
+Die Melancholie entlehnt also einen Teil ihrer Charaktere der Trauer, den anderen Teil dem Vorgang der Regression von der narzißtischen Objektwahl zum Narzißmus. Sie ist einerseits wie die Trauer Reaktion auf den realen Verlust des Liebesobjekts, aber sie ist überdies mit einer Bedingung behaftet, welche der normalen Trauer abgeht oder dieselbe, wo sie hinzutritt, in eine pathologische verwandelt. Der Verlust des Liebesobjekts ist ein ausgezeichneter Anlaß, um die Ambivalenz der Liebesbeziehungen zur Geltung und zum Vorschein zu bringen. Wo die Disposition zur Zwangsneurose vorhanden ist, verleiht darum der Ambivalenzkonflikt der Trauer eine pathologische Gestaltung und zwingt sie, sich in der Form von Selbstvorwürfen, daß man den Verlust des Liebesobjekts selbst verschuldet, d. h. gewollt habe, zu äußern. In solchen zwangsneurotischen Depressionen nach dem Tode geliebter Personen wird uns vorgeführt, was der Ambivalenzkonflikt für sich allein leistet, wenn die regressive Einziehung der Libido nicht mit dabei ist. Die Anlässe der Melancholie gehen meist über den klaren Fall des Verlustes durch den Tod hinaus und umfassen alle die Situationen von Kränkung, Zurücksetzung und Enttäuschung, durch welche ein Gegensatz von Lieben und Hassen in die Beziehung eingetragen oder eine vorhandene Ambivalenz verstärkt werden kann. Dieser Ambivalenzkonflikt, bald mehr realer, bald mehr konstitutiver Herkunft, ist unter den Voraussetzungen der Melancholie nicht zu vernachlässigen. Hat sich die Liebe zum Objekt, die nicht aufgegeben werden kann, während das Objekt selbst aufgegeben wird, in die narzißtische Identifizierung geflüchtet, so betätigt sich an diesem Ersatzobjekt der Haß, indem er es beschimpft, erniedrigt, leiden macht und an diesem Leiden eine sadistische Befriedigung gewinnt. Die unzweifelhaft genußreiche Selbstquälerei der Melancholie bedeutet ganz wie das entsprechende Phänomen der Zwangsneurose die Befriedigung von sadistischen und Haßtendenzen,[⁴](#freud-10-23-0033) die einem Objekt gelten und auf diesem Wege eine Wendung gegen die eigene Person erfahren haben. Bei beiden Affektionen pflegt es den Kranken noch zu gelingen,. auf dem Umwege über die Selbstbestrafung Rache an den ursprünglichen Objekten zu nehmen und ihre Lieben durch Vermittlung des Krankseins zu quälen, nachdem sie sich in die Krankheit begeben haben, um ihnen ihre Feindseligkeit nicht direkt zeigen zu müssen. Die Person, welche die Gefühlsstörung des Kranken hervorgerufen, nach welcher sein Kranksein orientiert ist, ist doch gewöhnlich in der nächsten Umgebung des Kranken zu finden. So hat die Liebesbesetzung des Melancholischen für sein Objekt ein zweifaches Schicksal erfahren; sie ist zum Teil auf die Identifizierung regrediert, zum anderen Teil aber unter dem Einfluß des Ambivalenzkonflikts auf die ihm nähere Stufe des Sadismus zurückversetzt worden.
 
 <!-- id: freud-10-23-0033 -->
 
@@ -241,11 +236,24 @@ Erst dieser Sadismus löst uns das Rätsel der Selbstmordneigung, durch welche d
 
 <!-- gw-pages: 438 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 21 -->
+<!-- gw-order: 20 -->
 <!-- gw-note-anchor: freud-10-23-0016 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-23-0016) Über deren Unterscheidung siehe den Aufsatz über „Triebe und Triebschicksale.&#42;
+> [4)](#freud-10-23-0016) Über deren Unterscheidung siehe den Aufsatz über „Triebe und Triebschicksale.&#42;
+
+<!-- id: freud-10-23-0017 -->
+
+<a id="freud-10-23-0017"></a>
+
+<!-- gw-pages: 438,439 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 21 -->
+<!-- gw-type: body -->
+
+Erst dieser Sadismus löst uns das Rätsel der Selbstmordneigung, durch welche die Melancholie so interessant und so — gefährlich wird. Wir haben als den Urzustand, von dem das Triebleben ausgeht, eine so großartige Selbstliebe des Ichs erkannt, wir sehen in der Angst, die bei Lebensbedrohung auftritt, einen so riesigen Betrag der narzißtischen Libido frei werden, daß wir es nicht erfassen, wie dies Ich seiner Selbstzerstörung zustimmen könne. Wir wußten zwar längst, daß kein Neurotiker Selbstmordabsichten verspürt, der solche nicht von einem Mordimpuls gegen andere auf sich zurückwendet, aber es blieb unverständlich, durch welches Kräftespiel eine solche Absicht sich zur Tat durchsetzen kann. Nun lehrt uns die Analyse der Melancholie, daß das Ich sich nur dann töten kann, wenn es durch die Rückkehr der Objektbesetzung sich selbst wie ein Objekt behandeln kann, wenn es die Feindseligkeit gegen sich richten darf, die einem Objekt gilt, und die die ursprüngliche Reaktion des Ichs gegen Objekte der Außenwelt vertritt. (Siehe „Triebe und Triebschicksale“.) So ist bei der Regression von der narzißtischen Objektwahl das Objekt zwar aufgehoben worden, aber es hat sich doch mächtiger erwiesen als das Ich selbst. In den zwei entgegengesetzten Situationen der äußersten Verliebtheit und des Selbstmordes wird das Ich, wenn auch auf gänzlich verschiedenen Wegen, vom Objekt überwältigt.
 
 <!-- id: freud-10-23-0018 -->
 
@@ -322,7 +330,21 @@ Diese Aufklärung klingt ja plausibel, aber sie ist erstens noch zu wenig bestim
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
-Zunächst: Die normale Trauer überwindet ja auch den Verlust des Objekts und absorbiert gleichfalls während ihres Bestandes alle Energien des Ichs. Warum stellt sich bei ihr die ökonomische Bedingung für eine Phase des Triumphes nach ihrem Ablaufe auch nicht andeutungsweise her? Ich finde es unmöglich, auf diesen Einwand kurzerhand zu antworten. Er macht uns auch darauf aufmerksam, daß wir nicht einmal sagen können, durch welche ökonomischen Mittel die Trauer ihre Aufgabe löst; aber vielleicht kann hier eine Vermutung aushelfen. An jede einzelne der Erinnerungen und Erwartungssituationen, welche die Libido an das verlorene Objekt geknüpft zeigen, bringt die Realität ihr Verdikt heran, daß das Objekt nicht mehr existiere, und das Ich, gleichsam vor die Frage gestellt, ob es dieses Schicksal teilen will, läßt sich durch die Summe der narzißtischen Befriedigungen, am Leben zu sein, bestimmen, seine Bindung an das vernichtete Objekt zu lösen. Man kann sich etwa vorstellen, diese Lösung gehe so langsam und schrittweise vor sich, daß mit der Beendigung der Arbeit auch der für sie erforderliche Aufwand zerstreut ist.[¹](#freud-10-23-0035)
+Zunächst: Die normale Trauer überwindet ja auch den Verlust des Objekts und absorbiert gleichfalls während ihres Bestandes alle Energien des Ichs. Warum stellt sich bei ihr die ökonomische Bedingung für eine Phase des Triumphes nach ihrem Ablaufe auch nicht andeutungsweise her? Ich finde es unmöglich, auf diesen Einwand kurzerhand zu antworten. Er macht uns auch darauf aufmerksam, daß wir nicht einmal sagen können, durch welche ökonomischen Mittel die Trauer ihre Aufgabe löst; aber vielleicht kann hier eine Vermutung aushelfen. An jede einzelne der Erinnerungen und Erwartungssituationen, welche die Libido an das verlorene Objekt geknüpft zeigen, bringt die Realität ihr Verdikt heran, daß das Objekt nicht mehr existiere, und das Ich, gleichsam vor die Frage gestellt, ob es dieses Schicksal teilen will, läßt sich durch die Summe der narzißtischen Befriedigungen, am Leben zu sein, bestimmen, seine Bindung an das vernichtete Objekt zu lösen. Man kann sich etwa vorstellen, diese Lösung gehe so langsam und schrittweise vor sich, daß mit der Beendigung der Arbeit auch der für sie erforderliche Aufwand zerstreut ist.[⁵](#freud-10-23-0035)
+
+<!-- id: freud-10-23-0035 -->
+
+<a id="freud-10-23-0035"></a>
+
+<!-- gw-pages: 443 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 29 -->
+<!-- gw-note-anchor: freud-10-23-0023 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [5)](#freud-10-23-0023) Der ökonomische Gesichtspunkt ist bisher in psychoanalytischen Arbeiten wenig berücksichtigt worden. Als Ausnahme sei der Aufsatz von V. Tausk, Entwertung des Verdrängungsmotives durch Rekompense (Intern. Zeitschr. für ärztl. Psychoanalyse, I, 1913) hervorgehoben.
 
 <!-- id: freud-10-23-0024 -->
 
@@ -330,7 +352,7 @@ Zunächst: Die normale Trauer überwindet ja auch den Verlust des Objekts und ab
 
 <!-- gw-pages: 443 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 29 -->
+<!-- gw-order: 30 -->
 <!-- gw-type: body -->
 
 Es ist verlockend, von der Mutmaßung über die Arbeit der Trauer den Weg zu einer Darstellung der melancholischen Arbeit zu suchen. Da kommt uns zuerst eine Unsicherheit in den Weg. Wir haben bisher den topischen Gesichtspunkt bei der Melancholie noch kaum berücksichtigt und die Frage nicht aufgeworfen, in und zwischen welchen psychischen Systemen die Arbeit der Melancholie vor sich geht. Was von den psychischen Vorgängen der Affektion spielt sich noch an den aufgelassenen unbewußten Objektbesetzungen, was an deren Identifizierungsersatz im Ich ab?
@@ -341,22 +363,10 @@ Es ist verlockend, von der Mutmaßung über die Arbeit der Trauer den Weg zu ein
 
 <!-- gw-pages: 443,444 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 30 -->
+<!-- gw-order: 31 -->
 <!-- gw-type: body -->
 
 Es spricht sich nun rasch aus und schreibt sich leicht nieder, daß die „unbewußte (Ding-) Vorstellung des Objekts von der Libido verlassen wird“. Aber in Wirklichkeit ist diese Vorstellung durch ungezählte Einzeleindrücke (unbewußte Spuren derselben) vertreten, und die Durchführung dieser Libidoabziehung kann nicht ein momentaner Vorgang sein, sondern gewiß wie bei der Trauer ein langwieriger, allmählich fortschreitender Prozeß. Ob er an vielen Stellen gleichzeitig beginnt oder eine irgendwie bestimmte Reihenfolge enthält, läßt sich ja nicht leicht unterscheiden; in den Analysen kann man oft feststellen, daß bald diese, bald jene Erinnerung aktiviert ist, und daß die gleichlautenden, durch ihre Monotonie ermüdenden Klagen doch jedesmal von einer anderen unbewußten Begründung herrühren. Wenn das Objekt keine so große, durch tausendfältige Verknüpfung verstärkte Bedeutung für das Ich hat, so ist sein Verlust auch nicht geeignet, eine Trauer oder eine Melancholie zu verursachen. Der Charakter der Einzeldurchführung der Libidoablösung ist also der Melancholie wie der Trauer in gleicher Weise zuzuschreiben, stützt sich wahrscheinlich auf die gleichen ökonomischen Verhältnisse und dient denselben Tendenzen.
-
-<!-- id: freud-10-23-0035 -->
-
-<a id="freud-10-23-0035"></a>
-
-<!-- gw-pages: 443 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 31 -->
-<!-- gw-note-anchor: freud-10-23-0023 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-23-0023) Der ökonomische Gesichtspunkt ist bisher in psychoanalytischen Arbeiten wenig berücksichtigt worden. Als Ausnahme sei der Aufsatz von V. Tausk, Entwertung des Verdrängungsmotives durch Rekompense (Intern. Zeitschr. für ärztl. Psychoanalyse, I, 1913) hervorgehoben.
 
 <!-- id: freud-10-23-0026 -->
 
@@ -389,7 +399,7 @@ Was das Bewußtsein von der melancholischen Arbeit erfährt, ist also nicht das 
 <!-- gw-order: 34 -->
 <!-- gw-type: body -->
 
-Mögen wir diese Auffassung der melancholischen Arbeit auch annehmen, sie kann uns doch das eine nicht leisten, auf dessen Erklärung wir ausgegangen sind. Unsere Erwartung, die ökonomische Bedingung für das Zustandekommen der Manie nach abgelaufener Melancholie aus der Ambivalenz abzuleiten, welche diese Affektion beherrscht, könnte sich auf Analogien aus verschiedenen anderen Gebieten stützen; aber es gibt eine Tatsache, vor welcher sie sich beugen muß. Von den drei Voraussetzungen der Melancholie: Verlust des Objekts, Ambivalenz und Regression der Libido ins Ich, finden wir die beiden ersten bei den Zwangsvorwürfen nach Todesfällen wieder. Dort ist es die Ambivalenz, die unzweifelhaft die Triebfeder des Konflikts darstellt, und die Beobachtung zeigt, daß nach Ablauf desselben nichts von einem Triumph einer manischen Verfassung erübrigt. Wir werden so auf das dritte Moment als das einzig wirksame hingewiesen. Jene Anhäufung von zunächst gebundener Besetzung, welche nach Beendigung der melancholischen Arbeit frei wird und die Manie ermöglicht, muß mit der Regression der Libido auf den Narzißmus zusammenhängen. Der Konflikt im Ich, den die Melancholie für den Kampf um das Objekt eintauscht, muß ähnlich wie eine schmerzhafte Wunde wirken, die eine außerordentlich hohe Gegenbesetzung in Anspruch nimmt. Aber hier wird es wiederum zweckmäßig sein, Halt zu machen und die weitere Aufklärung der Manie zu verschieben, bis wir Einsicht in die ökonomische Natur zunächst des körperlichen und dann des ihm analogen seelischen Schmerzes gewonnen haben. Wir wissen es ja schon, daß der Zusammenhang der verwickelten seelischen Probleme uns nötigt, jede Untersuchung unvollendet abzubrechen, bis ihr die Ergebnisse einer anderen zu Hilfe kommen können.[¹](#freud-10-23-0036)
+Mögen wir diese Auffassung der melancholischen Arbeit auch annehmen, sie kann uns doch das eine nicht leisten, auf dessen Erklärung wir ausgegangen sind. Unsere Erwartung, die ökonomische Bedingung für das Zustandekommen der Manie nach abgelaufener Melancholie aus der Ambivalenz abzuleiten, welche diese Affektion beherrscht, könnte sich auf Analogien aus verschiedenen anderen Gebieten stützen; aber es gibt eine Tatsache, vor welcher sie sich beugen muß. Von den drei Voraussetzungen der Melancholie: Verlust des Objekts, Ambivalenz und Regression der Libido ins Ich, finden wir die beiden ersten bei den Zwangsvorwürfen nach Todesfällen wieder. Dort ist es die Ambivalenz, die unzweifelhaft die Triebfeder des Konflikts darstellt, und die Beobachtung zeigt, daß nach Ablauf desselben nichts von einem Triumph einer manischen Verfassung erübrigt. Wir werden so auf das dritte Moment als das einzig wirksame hingewiesen. Jene Anhäufung von zunächst gebundener Besetzung, welche nach Beendigung der melancholischen Arbeit frei wird und die Manie ermöglicht, muß mit der Regression der Libido auf den Narzißmus zusammenhängen. Der Konflikt im Ich, den die Melancholie für den Kampf um das Objekt eintauscht, muß ähnlich wie eine schmerzhafte Wunde wirken, die eine außerordentlich hohe Gegenbesetzung in Anspruch nimmt. Aber hier wird es wiederum zweckmäßig sein, Halt zu machen und die weitere Aufklärung der Manie zu verschieben, bis wir Einsicht in die ökonomische Natur zunächst des körperlichen und dann des ihm analogen seelischen Schmerzes gewonnen haben. Wir wissen es ja schon, daß der Zusammenhang der verwickelten seelischen Probleme uns nötigt, jede Untersuchung unvollendet abzubrechen, bis ihr die Ergebnisse einer anderen zu Hilfe kommen können.[⁶](#freud-10-23-0036)
 
 <!-- id: freud-10-23-0036 -->
 
@@ -399,6 +409,8 @@ Mögen wir diese Auffassung der melancholischen Arbeit auch annehmen, sie kann u
 <!-- gw-status: collated -->
 <!-- gw-order: 35 -->
 <!-- gw-note-anchor: freud-10-23-0028 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-23-0028) Siehe die weitere Fortsetzung des Problems der Manie in „Massenpsychologie und Ich-Analyse“ &#91;Ges. Werke, Bd. XIII&#93;.
+> [6)](#freud-10-23-0028) Siehe die weitere Fortsetzung des Problems der Manie in „Massenpsychologie und Ich-Analyse“ &#91;Ges. Werke, Bd. XIII&#93;.

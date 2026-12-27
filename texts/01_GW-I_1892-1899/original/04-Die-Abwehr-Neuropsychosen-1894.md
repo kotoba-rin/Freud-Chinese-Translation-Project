@@ -67,28 +67,30 @@ Daß der Symptomkomplex der Hysterie, soweit er bis jetzt ein Verständnis zulä
 
 Nach der Lehre von Janet[¹](#freud-01-04-0007) ist die Bewußtseinsspaltung ein primärer Zug der hysterischen Veränderung. Sie beruht auf einer angeborenen Schwäche der Fähigkeit zur psychischen Synthese, auf der Enge des „Bewußtseinsfeldes“ (champ de conscience), welche als psychisches Stigma die Degeneration der hysterischen Individuen bezeugt.
 
-<!-- id: freud-01-04-0006 -->
-
-<a id="freud-01-04-0006"></a>
-
-<!-- gw-pages: 60 -->
-<!-- gw-status: read -->
-<!-- gw-order: 6 -->
-<!-- gw-type: body -->
-
-Im Gegensatz zur Anschauung Janets, welche mir die mannigfaltigsten Einwände zuzulassen scheint, steht jene, die J. Breuer in unserer gemeinsamen Mitteilung[²](#freud-01-04-0008) vertreten hat. Nach Breuer ist „Grundlage und Bedingung“ der Hysterie das Vorkommen von eigentümlichen traumartigen Bewußtseinszuständen mit eingeschränkter Assoziationsfähigkeit, für welche er den Namen „hypnoide Zustände“ vorschlägt. Die Bewußtseinsspaltung ist dann eine sekundäre, erworbene; sie kommt dadurch zustande, daß die in hypnoiden Zuständen aufgetauchten Vorstellungen vom assoziativen Verkehr mit dem übrigen Bewußtseinsinhalte abgeschnitten sind.
-
 <!-- id: freud-01-04-0007 -->
 
 <a id="freud-01-04-0007"></a>
 
 <!-- gw-pages: 60 -->
 <!-- gw-status: read -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 6 -->
 <!-- gw-note-anchor: freud-01-04-0005 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-01-04-0005) État mental des hystériques. Paris 1893 und 1894. — Quelques définitions récentes de l’hystérie. Arch. de Neurol. 1893. XXXV—VI.
+
+<!-- id: freud-01-04-0006 -->
+
+<a id="freud-01-04-0006"></a>
+
+<!-- gw-pages: 60 -->
+<!-- gw-status: read -->
+<!-- gw-order: 7 -->
+<!-- gw-type: body -->
+
+Im Gegensatz zur Anschauung Janets, welche mir die mannigfaltigsten Einwände zuzulassen scheint, steht jene, die J. Breuer in unserer gemeinsamen Mitteilung[²](#freud-01-04-0008) vertreten hat. Nach Breuer ist „Grundlage und Bedingung“ der Hysterie das Vorkommen von eigentümlichen traumartigen Bewußtseinszuständen mit eingeschränkter Assoziationsfähigkeit, für welche er den Namen „hypnoide Zustände“ vorschlägt. Die Bewußtseinsspaltung ist dann eine sekundäre, erworbene; sie kommt dadurch zustande, daß die in hypnoiden Zuständen aufgetauchten Vorstellungen vom assoziativen Verkehr mit dem übrigen Bewußtseinsinhalte abgeschnitten sind.
 
 <!-- id: freud-01-04-0008 -->
 
@@ -98,6 +100,8 @@ Im Gegensatz zur Anschauung Janets, welche mir die mannigfaltigsten Einwände zu
 <!-- gw-status: read -->
 <!-- gw-order: 8 -->
 <!-- gw-note-anchor: freud-01-04-0006 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-01-04-0006) Über den psychischen Mechanismus hysterischer Phänomene. Neurologisches Zentralblatt, 1893, Nr. 1 und 2. &#91;Als einleitender Teil der „Studien über Hysterie“ enthalten in diesem Bande der Gesamtausgabe.&#93;
@@ -122,7 +126,21 @@ Ich kann nun den Nachweis zweier weiterer extremer Formen von Hysterie erbringen
 <!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
-Bei der dritten Form der Hysterie, die wir durch psychische Analyse von intelligenten Kranken erwiesen haben, spielt die Bewußtseinsspaltung eine geringfügige, vielleicht überhaupt keine Rolle. Es sind dies jene Fälle, in denen bloß die Reaktion auf traumatische Reize unterblieben ist, die dann auch durch „Abreagieren“[¹](#freud-01-04-0013) erledigt und geheilt werden, die reinen Retentionshysterien.
+Bei der dritten Form der Hysterie, die wir durch psychische Analyse von intelligenten Kranken erwiesen haben, spielt die Bewußtseinsspaltung eine geringfügige, vielleicht überhaupt keine Rolle. Es sind dies jene Fälle, in denen bloß die Reaktion auf traumatische Reize unterblieben ist, die dann auch durch „Abreagieren“[³](#freud-01-04-0013) erledigt und geheilt werden, die reinen Retentionshysterien.
+
+<!-- id: freud-01-04-0013 -->
+
+<a id="freud-01-04-0013"></a>
+
+<!-- gw-pages: 61 -->
+<!-- gw-status: read -->
+<!-- gw-order: 11 -->
+<!-- gw-note-anchor: freud-01-04-0010 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-01-04-0010) Vgl. unsere gemeinsame Mitteilung.
 
 <!-- id: freud-01-04-0011 -->
 
@@ -130,7 +148,7 @@ Bei der dritten Form der Hysterie, die wir durch psychische Analyse von intellig
 
 <!-- gw-pages: 61 -->
 <!-- gw-status: read -->
-<!-- gw-order: 11 -->
+<!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
 Für die Anknüpfung an die Phobien und Zwangsvorstellungen habe ich es hier nur mit der zweiten Form der Hysterie zu tun, die ich aus bald ersichtlichen Gründen als Abwehrhysterie bezeichnen und durch diesen Namen von den Hypnoid- und Retentionshysterien sondern will. Ich kann meine Fälle von Abwehrhysterie auch vorläufig als „akquirierte“ Hysterie aufführen, weil bei ihnen weder von schwerer hereditärer Belastung, noch von eigener degenerativer Verkümmerung die Rede war.
@@ -141,22 +159,10 @@ Für die Anknüpfung an die Phobien und Zwangsvorstellungen habe ich es hier nur
 
 <!-- gw-pages: 61,62 -->
 <!-- gw-status: read -->
-<!-- gw-order: 12 -->
+<!-- gw-order: 13 -->
 <!-- gw-type: body -->
 
 Bei den von mir analysierten Patienten hatte nämlich psychische Gesundheit bis zu dem Moment bestanden, in dem ein Fall von Unverträglichkeit in ihrem Vorstellungsleben vorfiel, d. h. bis ein Erlebnis, eine Vorstellung, Empfindung an ihr Ich heran trat, welches einen so peinlichen Affekt erweckte, daß die Person beschloß, daran zu vergessen, weil sie sich nicht die Kraft zutraute, den Widerspruch dieser unverträglichen Vorstellung mit ihrem Ich durch Denkarbeit zu lösen.
-
-<!-- id: freud-01-04-0013 -->
-
-<a id="freud-01-04-0013"></a>
-
-<!-- gw-pages: 61 -->
-<!-- gw-status: read -->
-<!-- gw-order: 13 -->
-<!-- gw-note-anchor: freud-01-04-0010 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-01-04-0010) Vgl. unsere gemeinsame Mitteilung.
 
 <!-- id: freud-01-04-0014 -->
 
@@ -167,18 +173,7 @@ Bei den von mir analysierten Patienten hatte nämlich psychische Gesundheit bis 
 <!-- gw-order: 14 -->
 <!-- gw-type: body -->
 
-Solche unverträgliche Vorstellungen erwachsen bei weiblichen Personen zumeist auf dem Boden des sexualen Erlebens und Empfindens, und die Erkrankten erinnern sich auch mit aller wünschenswerten Bestimmtheit ihrer Bemühungen zur Abwehr, ihrer Absicht, das Ding „fortzuschieben“, nicht daran zu denken, es zu unterdrücken. Hieher gehörige Beispiele aus meiner Erfahrung, deren Anzahl ich mühelos vermehren könnte, sind etwa: Der Fall eines jungen Mädchens, welches es sich verübelt, während der Pflege ihres kranken Vaters an den jungen Mann zu denken, der ihr einen leisen erotischen Eindruck gemacht hat; der Fall einer Erzieherin, die sich in ihren Herrn verliebt hatte, und die beschloß, sich diese Neigung aus dem Sinne zu schlagen, weil sie ihr mit ihrem Stolze unverträglich schien u. dgl. m.[¹](#freud-01-04-0016)
-
-<!-- id: freud-01-04-0015 -->
-
-<a id="freud-01-04-0015"></a>
-
-<!-- gw-pages: 62,63 -->
-<!-- gw-status: read -->
-<!-- gw-order: 15 -->
-<!-- gw-type: body -->
-
-Ich kann nun nicht behaupten, daß die Willensanstrengung, etwas Derartiges aus seinen Gedanken zu drängen, ein pathologischer Akt ist, auch weiß ich nicht zu sagen, ob und auf welche Weise das beabsichtigte Vergessen jenen Personen gelingt, welche unter denselben psychischen Einwirkungen gesund bleiben. Ich weiß nur, daß ein solches „Vergessen“ den von mir analysierten Patienten nicht gelungen ist, sondern zu verschiedenen pathologischen Reaktionen geführt hat, die entweder eine Hysterie oder eine Zwangsvorstellung, oder eine halluzinatorische Psychose erzeugten. In der Fähigkeit, durch jene Willensanstrengung einen dieser Zustände hervorzurufen, die sämtlich mit Bewußtseinsspaltung verbunden sind, ist der Ausdruck einer pathologischen Disposition zu sehen, die aber nicht notwendig mit persönlicher oder hereditärer „Degeneration“ identisch zu sein braucht.
+Solche unverträgliche Vorstellungen erwachsen bei weiblichen Personen zumeist auf dem Boden des sexualen Erlebens und Empfindens, und die Erkrankten erinnern sich auch mit aller wünschenswerten Bestimmtheit ihrer Bemühungen zur Abwehr, ihrer Absicht, das Ding „fortzuschieben“, nicht daran zu denken, es zu unterdrücken. Hieher gehörige Beispiele aus meiner Erfahrung, deren Anzahl ich mühelos vermehren könnte, sind etwa: Der Fall eines jungen Mädchens, welches es sich verübelt, während der Pflege ihres kranken Vaters an den jungen Mann zu denken, der ihr einen leisen erotischen Eindruck gemacht hat; der Fall einer Erzieherin, die sich in ihren Herrn verliebt hatte, und die beschloß, sich diese Neigung aus dem Sinne zu schlagen, weil sie ihr mit ihrem Stolze unverträglich schien u. dgl. m.[⁴](#freud-01-04-0016)
 
 <!-- id: freud-01-04-0016 -->
 
@@ -186,11 +181,24 @@ Ich kann nun nicht behaupten, daß die Willensanstrengung, etwas Derartiges aus 
 
 <!-- gw-pages: 62 -->
 <!-- gw-status: read -->
-<!-- gw-order: 16 -->
+<!-- gw-order: 15 -->
 <!-- gw-note-anchor: freud-01-04-0014 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-01-04-0014) Diese Beispiele sind der noch nicht veröffentlichten ausführlichen Arbeit von Breuer und mir über den psychischen Mechanismus der Hysterie entnommen. &#91;„Studien über Hysterie“.&#93;
+> [4)](#freud-01-04-0014) Diese Beispiele sind der noch nicht veröffentlichten ausführlichen Arbeit von Breuer und mir über den psychischen Mechanismus der Hysterie entnommen. &#91;„Studien über Hysterie“.&#93;
+
+<!-- id: freud-01-04-0015 -->
+
+<a id="freud-01-04-0015"></a>
+
+<!-- gw-pages: 62,63 -->
+<!-- gw-status: read -->
+<!-- gw-order: 16 -->
+<!-- gw-type: body -->
+
+Ich kann nun nicht behaupten, daß die Willensanstrengung, etwas Derartiges aus seinen Gedanken zu drängen, ein pathologischer Akt ist, auch weiß ich nicht zu sagen, ob und auf welche Weise das beabsichtigte Vergessen jenen Personen gelingt, welche unter denselben psychischen Einwirkungen gesund bleiben. Ich weiß nur, daß ein solches „Vergessen“ den von mir analysierten Patienten nicht gelungen ist, sondern zu verschiedenen pathologischen Reaktionen geführt hat, die entweder eine Hysterie oder eine Zwangsvorstellung, oder eine halluzinatorische Psychose erzeugten. In der Fähigkeit, durch jene Willensanstrengung einen dieser Zustände hervorzurufen, die sämtlich mit Bewußtseinsspaltung verbunden sind, ist der Ausdruck einer pathologischen Disposition zu sehen, die aber nicht notwendig mit persönlicher oder hereditärer „Degeneration“ identisch zu sein braucht.
 
 <!-- id: freud-01-04-0017 -->
 
@@ -267,7 +275,49 @@ Wir erkennen demnach das für die Hysterie charakteristische Moment nicht in der
 <!-- gw-order: 23 -->
 <!-- gw-type: body -->
 
-Diese Eignung schließt an und für sich psychische Gesundheit nicht aus und führt zur Hysterie nur im Falle einer psychischen Unverträglichkeit oder einer Aufspeicherung der Erregung. Mit dieser Wendung nähern wir, Breuer und ich, uns den bekannten Definitionen der Hysterie von Oppenheim[¹](#freud-01-04-0026) und Strümpell[²](#freud-01-04-0027) und sind von Janet abgewichen, welcher der Bewußtseinsspaltung eine übergroße Rolle in der Charakteristik der Hysterie zuweist.[³](#freud-01-04-0028) Die hier gegebene Darstellung darf den Anspruch erheben, daß sie den Zusammenhang der Konversion mit der hysterischen Bewußtseinsspaltung verstehen läßt.
+Diese Eignung schließt an und für sich psychische Gesundheit nicht aus und führt zur Hysterie nur im Falle einer psychischen Unverträglichkeit oder einer Aufspeicherung der Erregung. Mit dieser Wendung nähern wir, Breuer und ich, uns den bekannten Definitionen der Hysterie von Oppenheim[⁵](#freud-01-04-0026) und Strümpell[⁶](#freud-01-04-0027) und sind von Janet abgewichen, welcher der Bewußtseinsspaltung eine übergroße Rolle in der Charakteristik der Hysterie zuweist.[⁷](#freud-01-04-0028) Die hier gegebene Darstellung darf den Anspruch erheben, daß sie den Zusammenhang der Konversion mit der hysterischen Bewußtseinsspaltung verstehen läßt.
+
+<!-- id: freud-01-04-0026 -->
+
+<a id="freud-01-04-0026"></a>
+
+<!-- gw-pages: 65 -->
+<!-- gw-status: read -->
+<!-- gw-order: 24 -->
+<!-- gw-note-anchor: freud-01-04-0023 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [5)](#freud-01-04-0023) Oppenheim: Die Hysterie ist ein gesteigerter Ausdruck der Gemütsbewegung. Der „Ausdruck der Gemütsbewegung“ stellt aber jenen Betrag psychischer Erregung dar, der normalerweise eine Konversion erfährt.
+
+<!-- id: freud-01-04-0027 -->
+
+<a id="freud-01-04-0027"></a>
+
+<!-- gw-pages: 65 -->
+<!-- gw-status: read -->
+<!-- gw-order: 25 -->
+<!-- gw-note-anchor: freud-01-04-0023 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [6)](#freud-01-04-0023) Strümpell: Die Störung der Hysterie liegt im Psychophysischen, dort, wo Körperliches und Seelisches miteinander zusammenhängen.
+
+<!-- id: freud-01-04-0028 -->
+
+<a id="freud-01-04-0028"></a>
+
+<!-- gw-pages: 65 -->
+<!-- gw-status: read -->
+<!-- gw-order: 26 -->
+<!-- gw-note-anchor: freud-01-04-0023 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ³ / 3) -->
+<!-- gw-type: note -->
+
+> [7)](#freud-01-04-0023) Janet hat im zweiten Abschnitt seines geistvollen Aufsatzes „Quelques définitions etc.“ den Einwand, daß die Bewußtseinsspaltung auch den Psychosen und der sogenannten Psychasthenie zukommt, selbst behandelt, aber nach meinem Ermessen nicht befriedigend gelöst. Dieser Einwand ist es wesentlich, der ihn dazu drängt, die Hysterie für eine Degenerationsform zu erklären. Er kann aber die hysterische Bewußtseinsspaltung durch keine Charakteristik genügend von der psychotischen u. dgl. sondern.
 
 <!-- id: freud-01-04-0024 -->
 
@@ -275,7 +325,7 @@ Diese Eignung schließt an und für sich psychische Gesundheit nicht aus und fü
 
 <!-- gw-pages: 65 -->
 <!-- gw-status: read -->
-<!-- gw-order: 24 -->
+<!-- gw-order: 27 -->
 <!-- gw-type: heading -->
 
 ## II
@@ -286,46 +336,10 @@ Diese Eignung schließt an und für sich psychische Gesundheit nicht aus und fü
 
 <!-- gw-pages: 65,66 -->
 <!-- gw-status: read -->
-<!-- gw-order: 25 -->
+<!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
 Wenn bei einer disponierten Person die Eignung zur Konversion nicht vorhanden ist und doch zur Abwehr einer unerträglichen Vorstellung die Trennung derselben von ihrem Affekt vorgenommen wird, dann muß dieser Affekt auf psychischem Gebiet verbleiben. Die nun geschwächte Vorstellung bleibt abseits von aller Assoziation im Bewußtsein übrig, ihr frei gewordener Affekt aber hängt sich an andere, an sich nicht unverträgliche Vorstellungen an, die durch diese „falsche Verknüpfung“ zu Zwangsvorstellungen werden. Dies ist in wenig Worten die psychologische Theorie der Zwangsvorstellungen und Phobien, von der ich eingangs gesprochen habe.
-
-<!-- id: freud-01-04-0026 -->
-
-<a id="freud-01-04-0026"></a>
-
-<!-- gw-pages: 65 -->
-<!-- gw-status: read -->
-<!-- gw-order: 26 -->
-<!-- gw-note-anchor: freud-01-04-0023 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-01-04-0023) Oppenheim: Die Hysterie ist ein gesteigerter Ausdruck der Gemütsbewegung. Der „Ausdruck der Gemütsbewegung“ stellt aber jenen Betrag psychischer Erregung dar, der normalerweise eine Konversion erfährt.
-
-<!-- id: freud-01-04-0027 -->
-
-<a id="freud-01-04-0027"></a>
-
-<!-- gw-pages: 65 -->
-<!-- gw-status: read -->
-<!-- gw-order: 27 -->
-<!-- gw-note-anchor: freud-01-04-0023 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-01-04-0023) Strümpell: Die Störung der Hysterie liegt im Psychophysischen, dort, wo Körperliches und Seelisches miteinander zusammenhängen.
-
-<!-- id: freud-01-04-0028 -->
-
-<a id="freud-01-04-0028"></a>
-
-<!-- gw-pages: 65 -->
-<!-- gw-status: read -->
-<!-- gw-order: 28 -->
-<!-- gw-note-anchor: freud-01-04-0023 -->
-<!-- gw-type: note -->
-
-> [3)](#freud-01-04-0023) Janet hat im zweiten Abschnitt seines geistvollen Aufsatzes „Quelques définitions etc.“ den Einwand, daß die Bewußtseinsspaltung auch den Psychosen und der sogenannten Psychasthenie zukommt, selbst behandelt, aber nach meinem Ermessen nicht befriedigend gelöst. Dieser Einwand ist es wesentlich, der ihn dazu drängt, die Hysterie für eine Degenerationsform zu erklären. Er kann aber die hysterische Bewußtseinsspaltung durch keine Charakteristik genügend von der psychotischen u. dgl. sondern.
 
 <!-- id: freud-01-04-0029 -->
 
@@ -468,7 +482,7 @@ Ich will das hier über die Zwangsvorstellungen Gesagte durch einige Beispiele e
 <!-- gw-order: 41 -->
 <!-- gw-type: body -->
 
-Ich habe mir derartige Erfahrungen für die Therapie zunutze gemacht, um bei Phobien und Zwangsvorstellungen trotz alles Sträubens der Kranken die Aufmerksamkeit auf die verdrängten sexuellen Vorstellungen zurückzulenken und, wo es anging, die Quellen, aus denen dieselben stammten, zu verstopfen. Ich kann natürlich nicht behaupten, daß alle Phobien und Zwangsvorstellungen auf die hier aufgedeckte Weise entstehen; erstens umfaßt meine Erfahrung eine im Verhältnis zur Reichhaltigkeit dieser Neurosen nur beschränkte Anzahl, und zweitens weiß ich selbst, daß diese „psychasthenischen“ Symptome (nach Janets Bezeichnung) nicht alle gleichwertig sind.[¹](#freud-01-04-0042) Es gibt z. B. rein hysterische Phobien. Ich meine aber, daß der Mechanismus der Transposition des Affekts bei der großen Mehrzahl der Phobien und Zwangsvorstellungen nachzuweisen sein wird, und möchte dafür eintreten, diese Neurosen, die sich ebenso oft isoliert als mit Hysterie oder Neurasthenie kombiniert finden, nicht mit der gemeinen Neurasthenie zusammenzuwerfen, für deren Grundsymptome ein psychischer Mechanismus gar nicht anzunehmen ist.
+Ich habe mir derartige Erfahrungen für die Therapie zunutze gemacht, um bei Phobien und Zwangsvorstellungen trotz alles Sträubens der Kranken die Aufmerksamkeit auf die verdrängten sexuellen Vorstellungen zurückzulenken und, wo es anging, die Quellen, aus denen dieselben stammten, zu verstopfen. Ich kann natürlich nicht behaupten, daß alle Phobien und Zwangsvorstellungen auf die hier aufgedeckte Weise entstehen; erstens umfaßt meine Erfahrung eine im Verhältnis zur Reichhaltigkeit dieser Neurosen nur beschränkte Anzahl, und zweitens weiß ich selbst, daß diese „psychasthenischen“ Symptome (nach Janets Bezeichnung) nicht alle gleichwertig sind.[⁸](#freud-01-04-0042) Es gibt z. B. rein hysterische Phobien. Ich meine aber, daß der Mechanismus der Transposition des Affekts bei der großen Mehrzahl der Phobien und Zwangsvorstellungen nachzuweisen sein wird, und möchte dafür eintreten, diese Neurosen, die sich ebenso oft isoliert als mit Hysterie oder Neurasthenie kombiniert finden, nicht mit der gemeinen Neurasthenie zusammenzuwerfen, für deren Grundsymptome ein psychischer Mechanismus gar nicht anzunehmen ist.
 
 <!-- id: freud-01-04-0042 -->
 
@@ -478,9 +492,11 @@ Ich habe mir derartige Erfahrungen für die Therapie zunutze gemacht, um bei Pho
 <!-- gw-status: read -->
 <!-- gw-order: 42 -->
 <!-- gw-note-anchor: freud-01-04-0041 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-01-04-0041) Die Gruppe von typischen Phobien, für welche die Agoraphobie Vorbild ist, läßt sich nicht auf den oben entwickelten psychischen Mechanismus zurückführen, vielmehr weicht der Mechanismus der Agoraphobie von dem der echten Zwangsvorstellungen und der auf solche reduzierbaren Phobien in einem entscheidenden Punkte ab. Es findet sich hier keine verdrängte Vorstellung, von welcher der Angstaffekt abgetrennt wäre. Die Angst dieser Phobien hat einen anderen Ursprung.
+> [8)](#freud-01-04-0041) Die Gruppe von typischen Phobien, für welche die Agoraphobie Vorbild ist, läßt sich nicht auf den oben entwickelten psychischen Mechanismus zurückführen, vielmehr weicht der Mechanismus der Agoraphobie von dem der echten Zwangsvorstellungen und der auf solche reduzierbaren Phobien in einem entscheidenden Punkte ab. Es findet sich hier keine verdrängte Vorstellung, von welcher der Angstaffekt abgetrennt wäre. Die Angst dieser Phobien hat einen anderen Ursprung.
 
 <!-- id: freud-01-04-0043 -->
 

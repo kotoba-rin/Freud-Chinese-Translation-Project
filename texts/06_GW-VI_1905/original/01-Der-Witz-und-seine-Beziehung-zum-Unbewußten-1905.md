@@ -97,6 +97,8 @@ Nach Th. Lipps (Komik und Humor, 1898)[¹](#freud-06-01-0687) ist der Witz „di
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
 <!-- gw-note-anchor: freud-06-01-0005 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-06-01-0005) Beiträge zur Ästhetik, herausgegeben von Theodor Lipps und Richard Maria Werner. VI. — Ein Buch, dem ich den Mut und die Möglichkeit verdanke, diesen Versuch zu unternehmen.
@@ -319,7 +321,7 @@ Wir wären also nicht in Verlegenheit, einer weiteren Bemühung zur Aufklärung 
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
-Ob das Thema des Witzes solcher Bemühung wert ist? Ich meine, daran ist nicht zu zweifeln. Wenn ich von persönlichen, während der Entwicklung dieser Studien aufzudeckenden, Motiven absehe, die mich drängen, Einsicht in die Probleme des Witzes zu gewinnen, kann ich mich auf die Tatsache des intimen Zusammenhanges alles seelischen Geschehens berufen, welche einer psychologischen Erkenntnis auch auf einem entlegenen Gebiet einen im vorhinein nicht abschätzbaren Wert für andere Gebiete zusichert. Man darf auch daran mahnen, welch eigentümlichen, geradezu faszinierenden Reiz der Witz in unserer Gesellschaft äußert. Ein neuer Witz wirkt fast wie ein Ereignis von allgemeinstem Interesse; er wird wie die neueste Siegesnachricht von dem einen dem anderen zugetragen. Selbst bedeutende Männer, die es für mitteilenswert halten, wie sie geworden sind, welche Städte und Länder sie gesehen, und mit welchen hervorragenden Menschen sie verkehrt haben, verschmähen es nicht, in ihre Lebensbeschreibung aufzunehmen, diese und jene vortrefflichen Witze hätten sie gehört.[¹](#freud-06-01-0691)
+Ob das Thema des Witzes solcher Bemühung wert ist? Ich meine, daran ist nicht zu zweifeln. Wenn ich von persönlichen, während der Entwicklung dieser Studien aufzudeckenden, Motiven absehe, die mich drängen, Einsicht in die Probleme des Witzes zu gewinnen, kann ich mich auf die Tatsache des intimen Zusammenhanges alles seelischen Geschehens berufen, welche einer psychologischen Erkenntnis auch auf einem entlegenen Gebiet einen im vorhinein nicht abschätzbaren Wert für andere Gebiete zusichert. Man darf auch daran mahnen, welch eigentümlichen, geradezu faszinierenden Reiz der Witz in unserer Gesellschaft äußert. Ein neuer Witz wirkt fast wie ein Ereignis von allgemeinstem Interesse; er wird wie die neueste Siegesnachricht von dem einen dem anderen zugetragen. Selbst bedeutende Männer, die es für mitteilenswert halten, wie sie geworden sind, welche Städte und Länder sie gesehen, und mit welchen hervorragenden Menschen sie verkehrt haben, verschmähen es nicht, in ihre Lebensbeschreibung aufzunehmen, diese und jene vortrefflichen Witze hätten sie gehört.[²](#freud-06-01-0691)
 
 <!-- id: freud-06-01-0691 -->
 
@@ -329,9 +331,11 @@ Ob das Thema des Witzes solcher Bemühung wert ist? Ich meine, daran ist nicht z
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
 <!-- gw-note-anchor: freud-06-01-0022 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0022) J. v. Falke, Lebenserinnerungen, 1897.
+> [2)](#freud-06-01-0022) J. v. Falke, Lebenserinnerungen, 1897.
 
 <!-- id: freud-06-01-0692 -->
 
@@ -397,18 +401,7 @@ An diesem als ausgezeichnet anerkannten und sehr lachkräftigen Beispiel haben H
 <!-- gw-order: 35 -->
 <!-- gw-type: body -->
 
-Ein Gedanke kann ja im allgemeinen in verschiedenen sprachlichen Formen — in Worten also — zum Ausdruck gebracht werden, die ihn gleich zutreffend wiedergeben mögen. In der Rede des Hirsch-Hyacinth liegt uns nun eine bestimmte Ausdrucksform. eines Gedankens vor und, wie uns ahnt, eine besonders eigentümliche, nicht diejenige, welche am leichtesten verständlich ist. Versuchen wir, denselben Gedanken möglichst getreulich in anderen Worten auszudrücken. Lipps hat dies bereits getan und damit die Fassung des Dichters gewissermaßen erläutert. Er sagt (S. 87): „Wir verstehen, daß Heine sagen will, die Aufnahme sei eine familiäre gewesen, nämlich von der bekannten Art, die durch den Beigeschmack des Millionärtums an Annehmlichkeiten nicht zu gewinnen pflegt.“ Wir verändern nichts an diesem Sinn, wenn wir eine andere Fassung annehmen, die sich vielleicht besser in die Rede des Hirsch-Hyacinth einfügt: „Rothschild behandelte mich ganz wie seinesgleichen, ganz familiär, d. h. soweit ein Millionär das zu stande bringt.“ „Die Herablassung eines reichen Mannes hat immer etwas Mißliches für den, der sie an sich erfährt,“ würden wir noch hinzusetzen.[¹](#freud-06-01-0694)
-
-<!-- id: freud-06-01-0028 -->
-
-<a id="freud-06-01-0028"></a>
-
-<!-- gw-pages: 15,16 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 36 -->
-<!-- gw-type: body -->
-
-Ob wir nun bei dieser oder einer anderen gleichwertigen Textierung des Gedankens verbleiben, wir sehen, daß die Frage, welche wir uns vorgelegt haben, bereits entschieden ist. Der Witzcharakter haftet in diesem Beispiel nicht am Gedanken. Es ist eine richtige und scharfsinnige Bemerkung, die Heine seinem Hirsch-Hyacinth in den Mund legt, eine Bemerkung von unverkennbarer Bitterkeit, wie sie bei dem armen Manne angesichts so großen Reichtums leicht begreiflich ist, aber wir würden uns nicht getrauen, sie witzig zu heißen. Meinte nun jemand, der bei der Übertragung die Erinnerung an die Fassung des Dichters nicht los zu werden vermag, der Gedanke sei doch auch an sich witzig, so können wir ja auf ein sicheres Kriterium des bei der Übertragung verloren gegangenen Witzcharakters verweisen. Die Rede des Hirsch-Hyacinth machte uns laut lachen, die sinngetreue Übertragung derselben nach Lipps oder in unserer Fassung mag uns gefallen, zum Nachdenken anregen, aber zum Lachen bringen kann sie uns nicht.
+Ein Gedanke kann ja im allgemeinen in verschiedenen sprachlichen Formen — in Worten also — zum Ausdruck gebracht werden, die ihn gleich zutreffend wiedergeben mögen. In der Rede des Hirsch-Hyacinth liegt uns nun eine bestimmte Ausdrucksform. eines Gedankens vor und, wie uns ahnt, eine besonders eigentümliche, nicht diejenige, welche am leichtesten verständlich ist. Versuchen wir, denselben Gedanken möglichst getreulich in anderen Worten auszudrücken. Lipps hat dies bereits getan und damit die Fassung des Dichters gewissermaßen erläutert. Er sagt (S. 87): „Wir verstehen, daß Heine sagen will, die Aufnahme sei eine familiäre gewesen, nämlich von der bekannten Art, die durch den Beigeschmack des Millionärtums an Annehmlichkeiten nicht zu gewinnen pflegt.“ Wir verändern nichts an diesem Sinn, wenn wir eine andere Fassung annehmen, die sich vielleicht besser in die Rede des Hirsch-Hyacinth einfügt: „Rothschild behandelte mich ganz wie seinesgleichen, ganz familiär, d. h. soweit ein Millionär das zu stande bringt.“ „Die Herablassung eines reichen Mannes hat immer etwas Mißliches für den, der sie an sich erfährt,“ würden wir noch hinzusetzen.[³](#freud-06-01-0694)
 
 <!-- id: freud-06-01-0694 -->
 
@@ -416,11 +409,24 @@ Ob wir nun bei dieser oder einer anderen gleichwertigen Textierung des Gedankens
 
 <!-- gw-pages: 15 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 37 -->
+<!-- gw-order: 36 -->
 <!-- gw-note-anchor: freud-06-01-0027 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0027) Derselbe Witz wird uns noch an anderer Stelle beschäftigen, und dort werden wir Anlaß finden, an der von Lipps gegebenen Übertragung desselben, der sich die unsrige anschließt, eine Korrektur vorzunehmen, welche aber die hier nachfolgenden Erörterungen nicht zu stören vermag.
+> [3)](#freud-06-01-0027) Derselbe Witz wird uns noch an anderer Stelle beschäftigen, und dort werden wir Anlaß finden, an der von Lipps gegebenen Übertragung desselben, der sich die unsrige anschließt, eine Korrektur vorzunehmen, welche aber die hier nachfolgenden Erörterungen nicht zu stören vermag.
+
+<!-- id: freud-06-01-0028 -->
+
+<a id="freud-06-01-0028"></a>
+
+<!-- gw-pages: 15,16 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 37 -->
+<!-- gw-type: body -->
+
+Ob wir nun bei dieser oder einer anderen gleichwertigen Textierung des Gedankens verbleiben, wir sehen, daß die Frage, welche wir uns vorgelegt haben, bereits entschieden ist. Der Witzcharakter haftet in diesem Beispiel nicht am Gedanken. Es ist eine richtige und scharfsinnige Bemerkung, die Heine seinem Hirsch-Hyacinth in den Mund legt, eine Bemerkung von unverkennbarer Bitterkeit, wie sie bei dem armen Manne angesichts so großen Reichtums leicht begreiflich ist, aber wir würden uns nicht getrauen, sie witzig zu heißen. Meinte nun jemand, der bei der Übertragung die Erinnerung an die Fassung des Dichters nicht los zu werden vermag, der Gedanke sei doch auch an sich witzig, so können wir ja auf ein sicheres Kriterium des bei der Übertragung verloren gegangenen Witzcharakters verweisen. Die Rede des Hirsch-Hyacinth machte uns laut lachen, die sinngetreue Übertragung derselben nach Lipps oder in unserer Fassung mag uns gefallen, zum Nachdenken anregen, aber zum Lachen bringen kann sie uns nicht.
 
 <!-- id: freud-06-01-0029 -->
 
@@ -442,7 +448,21 @@ Wenn aber der Witzcharakter unseres Beispiels nicht dem Gedanken anhaftet, so is
 <!-- gw-order: 39 -->
 <!-- gw-type: body -->
 
-Worin besteht nun die „Technik“ dieses Witzes? Was ist mit dem Gedanken etwa in unserer Fassung vorgegangen, bis aus ihm der Witz wurde, über den wir’ so herzlich lachen? Zweierlei, wie die Vergleichung unserer Fassung mit dem Text des Dichters lehrt. Erstens hat eine erhebliche Verkürzung stattgefunden. Wir mußten, um den im Witz enthaltenen Gedanken voll auszudrücken, an die Worte „R. behandelte mich ganz wie seinesgleichen, ganz familiär“, einen Nachsatz anfügen, der aufs kürzeste eingeengt lautete: d. h. soweit ein Millionär das zustande bringt, und dann fühlten wir erst noch das Bedürfnis nach einem erläuternden Zusatz.[¹](#freud-06-01-0698) Beim Dichter heißt es weit kürzer:
+Worin besteht nun die „Technik“ dieses Witzes? Was ist mit dem Gedanken etwa in unserer Fassung vorgegangen, bis aus ihm der Witz wurde, über den wir’ so herzlich lachen? Zweierlei, wie die Vergleichung unserer Fassung mit dem Text des Dichters lehrt. Erstens hat eine erhebliche Verkürzung stattgefunden. Wir mußten, um den im Witz enthaltenen Gedanken voll auszudrücken, an die Worte „R. behandelte mich ganz wie seinesgleichen, ganz familiär“, einen Nachsatz anfügen, der aufs kürzeste eingeengt lautete: d. h. soweit ein Millionär das zustande bringt, und dann fühlten wir erst noch das Bedürfnis nach einem erläuternden Zusatz.[⁴](#freud-06-01-0698) Beim Dichter heißt es weit kürzer:
+
+<!-- id: freud-06-01-0698 -->
+
+<a id="freud-06-01-0698"></a>
+
+<!-- gw-pages: 17 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 40 -->
+<!-- gw-note-anchor: freud-06-01-0030 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [4)](#freud-06-01-0030) Ganz ähnliches gilt für die Übertragung von Lipps.
 
 <!-- id: freud-06-01-0032 -->
 
@@ -450,7 +470,7 @@ Worin besteht nun die „Technik“ dieses Witzes? Was ist mit dem Gedanken etwa
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 40 -->
+<!-- gw-order: 41 -->
 <!-- gw-type: body -->
 
 „R.: behandelte mich ganz wie seinesgleichen, ganz famillionär.“ Die ganze Einschränkung, die der zweite Satz an den ersten anfügt, welcher die familiäre Behandlung konstatiert, ist im Witze verloren gegangen.
@@ -461,10 +481,10 @@ Worin besteht nun die „Technik“ dieses Witzes? Was ist mit dem Gedanken etwa
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 41 -->
+<!-- gw-order: 42 -->
 <!-- gw-type: body -->
 
-Aber doch nicht ganz ohne einen Ersatz, aus dem man sie rekonstruieren kann. Es hat auch noch eine zweite Abänderung stattgefunden. Das Wort „familiär“ im witzlosen Ausdruck des Gedankens ist im Text des Witzes zu „famillionär“ umgewandelt worden, und ohne Zweifel hängt gerade an diesem Wortgebilde der Witzcharakter und der Lacheffekt des Witzes. Das neugebildete Wort deckt sich in seinem Anfang mit dem „familiär“ des ersten, in seinen auslautenden Silben mit dem „Millionär“ des zweiten Satzes, es vertritt gleichsam den einen Bestandteil „Millionär“ aus dem zweiten Satze, infolgedessen den ganzen zweiten Satz, und setzt uns auf diese Weise in den Stand, den im Text des Witzes ausgelassenen zweiten Satz zu erraten. Es ist als ein Mischgebilde aus den zwei Komponenten „familiär“ und „Millionär“ zu beschreiben, und man wäre versucht, sich seine Entstehung aus diesen beiden Worten graphisch zu veranschaulichen.[²](#freud-06-01-0699)
+Aber doch nicht ganz ohne einen Ersatz, aus dem man sie rekonstruieren kann. Es hat auch noch eine zweite Abänderung stattgefunden. Das Wort „familiär“ im witzlosen Ausdruck des Gedankens ist im Text des Witzes zu „famillionär“ umgewandelt worden, und ohne Zweifel hängt gerade an diesem Wortgebilde der Witzcharakter und der Lacheffekt des Witzes. Das neugebildete Wort deckt sich in seinem Anfang mit dem „familiär“ des ersten, in seinen auslautenden Silben mit dem „Millionär“ des zweiten Satzes, es vertritt gleichsam den einen Bestandteil „Millionär“ aus dem zweiten Satze, infolgedessen den ganzen zweiten Satz, und setzt uns auf diese Weise in den Stand, den im Text des Witzes ausgelassenen zweiten Satz zu erraten. Es ist als ein Mischgebilde aus den zwei Komponenten „familiär“ und „Millionär“ zu beschreiben, und man wäre versucht, sich seine Entstehung aus diesen beiden Worten graphisch zu veranschaulichen.[⁵](#freud-06-01-0699)
 
 <!-- gw-formula -->
 $$
@@ -476,13 +496,27 @@ $$
 
 Familionär · GW VI, 17
 
+<!-- id: freud-06-01-0699 -->
+
+<a id="freud-06-01-0699"></a>
+
+<!-- gw-pages: 17 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 43 -->
+<!-- gw-note-anchor: freud-06-01-0033 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [5)](#freud-06-01-0033) Die beiden Worten gemeinsamen Silben sind hier fett gedruckt im Gegensatz zu den verschiedenen Typen der besonderen Bestandteile beider Worte. Das zweite Z, welches in der Aussprache kaum zur Geltung kommt, durfte natürlich übergangen werden. Es ist naheliegend, daß die Übereinstimmung der beiden Worte in mehreren Silben der Witztechnik den Anlaß zur Herstellung des Mischwortes bietet.
+
 <!-- id: freud-06-01-0695 -->
 
 <a id="freud-06-01-0695"></a>
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 42 -->
+<!-- gw-order: 44 -->
 <!-- gw-type: body -->
 
 Famili är
@@ -493,7 +527,7 @@ Famili är
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 43 -->
+<!-- gw-order: 45 -->
 <!-- gw-type: body -->
 
 Millionär
@@ -504,7 +538,7 @@ Millionär
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 44 -->
+<!-- gw-order: 46 -->
 <!-- gw-type: body -->
 
 Familionär
@@ -515,34 +549,10 @@ Familionär
 
 <!-- gw-pages: 17,18 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 45 -->
+<!-- gw-order: 47 -->
 <!-- gw-type: body -->
 
 Den Vorgang aber, welcher den Gedanken in den Witz übergeführt hat, kann man sich in folgender Weise darstellen, die zunächst recht phantastisch erscheinen mag, aber nichtsdestoweniger genau das wirklich vorhandene Ergebnis liefert:
-
-<!-- id: freud-06-01-0698 -->
-
-<a id="freud-06-01-0698"></a>
-
-<!-- gw-pages: 17 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 46 -->
-<!-- gw-note-anchor: freud-06-01-0030 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0030) Ganz ähnliches gilt für die Übertragung von Lipps.
-
-<!-- id: freud-06-01-0699 -->
-
-<a id="freud-06-01-0699"></a>
-
-<!-- gw-pages: 17 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 47 -->
-<!-- gw-note-anchor: freud-06-01-0033 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-06-01-0033) Die beiden Worten gemeinsamen Silben sind hier fett gedruckt im Gegensatz zu den verschiedenen Typen der besonderen Bestandteile beider Worte. Das zweite Z, welches in der Aussprache kaum zur Geltung kommt, durfte natürlich übergangen werden. Es ist naheliegend, daß die Übereinstimmung der beiden Worte in mehreren Silben der Witztechnik den Anlaß zur Herstellung des Mischwortes bietet.
 
 <!-- id: freud-06-01-0036 -->
 
@@ -780,18 +790,7 @@ Carthaginois · chinoiserie · GW VI, 21
 <!-- gw-order: 65 -->
 <!-- gw-type: body -->
 
-Das vorzüglichste Witzbeispiel dieser Gruppe hat einen der ersten Männer Österreichs zum Urheber, der nach bedeutsamer wissenschaftlicher und öffentlicher Tätigkeit nun ein oberstes Amt im Staate bekleidet. Ich habe mir die Freiheit genommen, die Witze, die dieser Person zugeschrieben werden und in der Tat alle das gleiche Gepräge tragen, als Material für diese Untersuchungen zu verwenden,[¹](#freud-06-01-0704) vor allem darum, weil es schwer gehalten hätte, sich ein besseres zu verschaffen.
-
-<!-- id: freud-06-01-0062 -->
-
-<a id="freud-06-01-0062"></a>
-
-<!-- gw-pages: 21 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 66 -->
-<!-- gw-type: body -->
-
-Herr N. wird eines Tages auf die Person eines Schriftstellers aufmerksam gemacht, der durch eine Reihe von wirklich langweiligen Aufsätzen bekannt geworden ist, welche er in einer Wiener Tageszeitung veröffentlicht hat. Die Aufsätze behandeln durchweg kleine Episoden aus den Beziehungen des ersten Napoleon zu Österreich. Der Verfasser ist rothaarig. Herr N. fragt, sobald er den Namen gehört hat: Ist das nicht der rote Fadian, der sich durch die Geschichte der Napoleoniden zieht?
+Das vorzüglichste Witzbeispiel dieser Gruppe hat einen der ersten Männer Österreichs zum Urheber, der nach bedeutsamer wissenschaftlicher und öffentlicher Tätigkeit nun ein oberstes Amt im Staate bekleidet. Ich habe mir die Freiheit genommen, die Witze, die dieser Person zugeschrieben werden und in der Tat alle das gleiche Gepräge tragen, als Material für diese Untersuchungen zu verwenden,[⁶](#freud-06-01-0704) vor allem darum, weil es schwer gehalten hätte, sich ein besseres zu verschaffen.
 
 <!-- id: freud-06-01-0704 -->
 
@@ -799,11 +798,24 @@ Herr N. wird eines Tages auf die Person eines Schriftstellers aufmerksam gemacht
 
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 67 -->
+<!-- gw-order: 66 -->
 <!-- gw-note-anchor: freud-06-01-0061 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0061) Ob ich ein Recht dazu habe? Ich bin wenigstens nicht durch eine Indiskretion zur Kenntnis dieser Witze gekommen, die in dieser Stadt (Wien) allgemein bekannt sind und in jedermanns Munde gefunden werden. Eine Anzahl derselben hat Ed. Hanslick in der „Neuen Freien Presse“ und in seiner Autobiographie der Öffentlichkeit übergeben. Für die bei mündlicher Tradition kaum vermeidlichen Entstellungen, die/etwa die anderen betroffen hätten, bitte ich um Entschuldigung:
+> [6)](#freud-06-01-0061) Ob ich ein Recht dazu habe? Ich bin wenigstens nicht durch eine Indiskretion zur Kenntnis dieser Witze gekommen, die in dieser Stadt (Wien) allgemein bekannt sind und in jedermanns Munde gefunden werden. Eine Anzahl derselben hat Ed. Hanslick in der „Neuen Freien Presse“ und in seiner Autobiographie der Öffentlichkeit übergeben. Für die bei mündlicher Tradition kaum vermeidlichen Entstellungen, die/etwa die anderen betroffen hätten, bitte ich um Entschuldigung:
+
+<!-- id: freud-06-01-0062 -->
+
+<a id="freud-06-01-0062"></a>
+
+<!-- gw-pages: 21 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 67 -->
+<!-- gw-type: body -->
+
+Herr N. wird eines Tages auf die Person eines Schriftstellers aufmerksam gemacht, der durch eine Reihe von wirklich langweiligen Aufsätzen bekannt geworden ist, welche er in einer Wiener Tageszeitung veröffentlicht hat. Die Aufsätze behandeln durchweg kleine Episoden aus den Beziehungen des ersten Napoleon zu Österreich. Der Verfasser ist rothaarig. Herr N. fragt, sobald er den Namen gehört hat: Ist das nicht der rote Fadian, der sich durch die Geschichte der Napoleoniden zieht?
 
 <!-- id: freud-06-01-0063 -->
 
@@ -814,18 +826,7 @@ Herr N. wird eines Tages auf die Person eines Schriftstellers aufmerksam gemacht
 <!-- gw-order: 68 -->
 <!-- gw-type: body -->
 
-Um die Technik dieses Witzes zu finden, müssen wir auf ihn jenes Reduktionsverfahren anwenden, welches den Witz durch Änderung des Ausdruckes aufhebt und dafür den ursprünglichen vollen Sinn wieder einsetzt, wie er sich aus einem guten Witz mit Sicherheit erraten läßt. Der Witz des Herrn N. vom roten. Fadian ist aus zwei Komponenten. hervorgegangen, aus einem absprechenden Urteil über den Schriftsteller und aus der Reminiszenz an das berühmte Gleichnis, mit welchem Goethe die Auszüge: „Aus Ottiliens Tagebuche“ in den „Wahlverwandtschaften“ einleitet.[¹](#freud-06-01-0705) Die unmutige Kritik mag gelautet haben: Das also ist der Mensch, der ewig und immer wieder nur langweilige Feuilletons über Napoleon in Österreich zu schreiben weiß! Diese Äußerung ist nun gar nicht witzig. Auch der schöne Vergleich Goethes ist kein witziger und ganz gewiß nicht geeignet, uns zum Lachen zu bringen. Erst wenn diese beiden in: Beziehung zueinander gesetzt werden und dem eigentümlichen Verdichtungs- und Verschmelzungsprozeß unterliegen, entsteht ein Witz, und zwar von erstem Range.[²](#freud-06-01-0706)
-
-<!-- id: freud-06-01-0064 -->
-
-<a id="freud-06-01-0064"></a>
-
-<!-- gw-pages: 22,23 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 69 -->
-<!-- gw-type: body -->
-
-Die Verknüpfung zwischen dem schimpflichen Urteil über den langweiligen Geschichtschreiber und dem schönen Gleichnis in den Wahlverwandtschaften muß sich aus Gründen, die ich hier noch nicht verständlich machen kann, auf weniger einfache Weise hergestellt haben als in vielen ähnlichen ‚Fällen. Ich werde es versuchen, den vermutlichen wirklichen Hergang durch folgende Konstruktion zu ersetzen. Zunächst mag das Element der beständigen Wiederkehr desselben Themas bei Herrn N. eine leise Reminiszenz an die bekannte Stelle der Wahlverwandtschaften geweckt haben, die ja zumeist fälschlich mit dem Wortlaut „es zieht sich wie ein roter Faden“ zitiert wird. Der „rote Faden“ des Gleichnisses übt nun eine verändernde Wirkung auf den Ausdruck des ersten Satzes aus, infolge des zufälligen Umstandes, daß auch der Geschmähte rot, nämlich rothaarig ist. Es mag nun gelautet haben: Also dieser rote Mensch ist es, der die langweiligen Feuilletons über Napoleon schreibt. Nun griff der Prozeß ein, der die Verdichtung beider Stücke zu einem bezweckte. Unter dem Drucke desselben, der in der Gleichheit des Elements „rot“ den ersten Stützpunkt gefunden hatte, assimilierte sich das „langweilig“ dem „Faden“ und verwandelte sich in „fad“, und nun konnten die beiden Komponenten verschmelzen zu dem Wortlaut des Witzes, an welchem diesmal das Zitat fast mehr Anteil hat als das gewiß ursprünglich allein vorhandene schmähende Urteil.
+Um die Technik dieses Witzes zu finden, müssen wir auf ihn jenes Reduktionsverfahren anwenden, welches den Witz durch Änderung des Ausdruckes aufhebt und dafür den ursprünglichen vollen Sinn wieder einsetzt, wie er sich aus einem guten Witz mit Sicherheit erraten läßt. Der Witz des Herrn N. vom roten. Fadian ist aus zwei Komponenten. hervorgegangen, aus einem absprechenden Urteil über den Schriftsteller und aus der Reminiszenz an das berühmte Gleichnis, mit welchem Goethe die Auszüge: „Aus Ottiliens Tagebuche“ in den „Wahlverwandtschaften“ einleitet.[⁷](#freud-06-01-0705) Die unmutige Kritik mag gelautet haben: Das also ist der Mensch, der ewig und immer wieder nur langweilige Feuilletons über Napoleon in Österreich zu schreiben weiß! Diese Äußerung ist nun gar nicht witzig. Auch der schöne Vergleich Goethes ist kein witziger und ganz gewiß nicht geeignet, uns zum Lachen zu bringen. Erst wenn diese beiden in: Beziehung zueinander gesetzt werden und dem eigentümlichen Verdichtungs- und Verschmelzungsprozeß unterliegen, entsteht ein Witz, und zwar von erstem Range.[⁸](#freud-06-01-0706)
 
 <!-- id: freud-06-01-0705 -->
 
@@ -833,11 +834,13 @@ Die Verknüpfung zwischen dem schimpflichen Urteil über den langweiligen Geschi
 
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 70 -->
+<!-- gw-order: 69 -->
 <!-- gw-note-anchor: freud-06-01-0063 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0063) „Wir hören von einer besonderen Einrichtung in der englischen Marine. Sämtliche Tauwerke der königlichen Flotte, vom stärksten bis zum schwächsten, sind dergestalt gesponnen, daß ein roter Faden durch das Ganze durchgeht, den man nicht herauswinden kann, ohne alles aufzulösen, und woran auch die kleinsten Stücke kenntlich sind, daß sie der Krone gehören. Ebenso zieht sich durch Ottiliens Tagebuch ein Faden der Neigung und Anhänglichkeit, der alles verbindet und das Ganze bezeichnet.“ (20. Band der Sophien-Ausgabe, S. 212.).
+> [7)](#freud-06-01-0063) „Wir hören von einer besonderen Einrichtung in der englischen Marine. Sämtliche Tauwerke der königlichen Flotte, vom stärksten bis zum schwächsten, sind dergestalt gesponnen, daß ein roter Faden durch das Ganze durchgeht, den man nicht herauswinden kann, ohne alles aufzulösen, und woran auch die kleinsten Stücke kenntlich sind, daß sie der Krone gehören. Ebenso zieht sich durch Ottiliens Tagebuch ein Faden der Neigung und Anhänglichkeit, der alles verbindet und das Ganze bezeichnet.“ (20. Band der Sophien-Ausgabe, S. 212.).
 
 <!-- id: freud-06-01-0706 -->
 
@@ -845,11 +848,24 @@ Die Verknüpfung zwischen dem schimpflichen Urteil über den langweiligen Geschi
 
 <!-- gw-pages: 22 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 71 -->
+<!-- gw-order: 70 -->
 <!-- gw-note-anchor: freud-06-01-0063 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-06-01-0063) Wie wenig diese regelmäßig zu wiederholende Beobachtung mit der Behauptung stimmt, der Witz sei ein spielendes Urteil, brauche ich nur anzudeuten.
+> [8)](#freud-06-01-0063) Wie wenig diese regelmäßig zu wiederholende Beobachtung mit der Behauptung stimmt, der Witz sei ein spielendes Urteil, brauche ich nur anzudeuten.
+
+<!-- id: freud-06-01-0064 -->
+
+<a id="freud-06-01-0064"></a>
+
+<!-- gw-pages: 22,23 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 71 -->
+<!-- gw-type: body -->
+
+Die Verknüpfung zwischen dem schimpflichen Urteil über den langweiligen Geschichtschreiber und dem schönen Gleichnis in den Wahlverwandtschaften muß sich aus Gründen, die ich hier noch nicht verständlich machen kann, auf weniger einfache Weise hergestellt haben als in vielen ähnlichen ‚Fällen. Ich werde es versuchen, den vermutlichen wirklichen Hergang durch folgende Konstruktion zu ersetzen. Zunächst mag das Element der beständigen Wiederkehr desselben Themas bei Herrn N. eine leise Reminiszenz an die bekannte Stelle der Wahlverwandtschaften geweckt haben, die ja zumeist fälschlich mit dem Wortlaut „es zieht sich wie ein roter Faden“ zitiert wird. Der „rote Faden“ des Gleichnisses übt nun eine verändernde Wirkung auf den Ausdruck des ersten Satzes aus, infolge des zufälligen Umstandes, daß auch der Geschmähte rot, nämlich rothaarig ist. Es mag nun gelautet haben: Also dieser rote Mensch ist es, der die langweiligen Feuilletons über Napoleon schreibt. Nun griff der Prozeß ein, der die Verdichtung beider Stücke zu einem bezweckte. Unter dem Drucke desselben, der in der Gleichheit des Elements „rot“ den ersten Stützpunkt gefunden hatte, assimilierte sich das „langweilig“ dem „Faden“ und verwandelte sich in „fad“, und nun konnten die beiden Komponenten verschmelzen zu dem Wortlaut des Witzes, an welchem diesmal das Zitat fast mehr Anteil hat als das gewiß ursprünglich allein vorhandene schmähende Urteil.
 
 <!-- id: freud-06-01-0065 -->
 
@@ -980,7 +996,7 @@ Keiner der beiden Sätze ist witzig. Oder in einen Satz zusammengezogen: Ich bin
 <!-- gw-order: 82 -->
 <!-- gw-type: body -->
 
-Ganz ähnlich, obwohl nicht unkompliziert, ist die Technik eines anderen Witzes. Herr N. sagt im Wechselgespräch über eine Person, an der manches zu rühmen und vieles auszusetzen ist: Ja, die Eitelkeit ist eine seiner vier Achillesfersen.[¹](#freud-06-01-0709) ‚Die leichte Modifikation besteht hier darin, daß anstatt der einen Achillesferse, die man ja auch beim Helden zugestehen muß, deren vier behauptet werden. Vier Fersen, also vier Füße hat aber nur das Vieh. Somit haben die beiden im Witz verdichteten Gedanken gelautet:
+Ganz ähnlich, obwohl nicht unkompliziert, ist die Technik eines anderen Witzes. Herr N. sagt im Wechselgespräch über eine Person, an der manches zu rühmen und vieles auszusetzen ist: Ja, die Eitelkeit ist eine seiner vier Achillesfersen.[⁹](#freud-06-01-0709) ‚Die leichte Modifikation besteht hier darin, daß anstatt der einen Achillesferse, die man ja auch beim Helden zugestehen muß, deren vier behauptet werden. Vier Fersen, also vier Füße hat aber nur das Vieh. Somit haben die beiden im Witz verdichteten Gedanken gelautet:
 
 <!-- id: freud-06-01-0709 -->
 
@@ -990,9 +1006,11 @@ Ganz ähnlich, obwohl nicht unkompliziert, ist die Technik eines anderen Witzes.
 <!-- gw-status: collated -->
 <!-- gw-order: 83 -->
 <!-- gw-note-anchor: freud-06-01-0075 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0075) Dasselbe Witzwort soll schon vorher von H. Heine auf Alfred de Musset geprägt worden sein.
+> [9)](#freud-06-01-0075) Dasselbe Witzwort soll schon vorher von H. Heine auf Alfred de Musset geprägt worden sein.
 
 <!-- id: freud-06-01-0710 -->
 
@@ -1003,7 +1021,21 @@ Ganz ähnlich, obwohl nicht unkompliziert, ist die Technik eines anderen Witzes.
 <!-- gw-order: 84 -->
 <!-- gw-type: body -->
 
-„Y. ist bis auf seine Eitelkeit ein hervorragender Mensch; aber ich mag ihn doch nicht, er ist doch eher ein Vieh als ein Mensch.“[¹](#freud-06-01-0711)
+„Y. ist bis auf seine Eitelkeit ein hervorragender Mensch; aber ich mag ihn doch nicht, er ist doch eher ein Vieh als ein Mensch.“[¹⁰](#freud-06-01-0711)
+
+<!-- id: freud-06-01-0711 -->
+
+<a id="freud-06-01-0711"></a>
+
+<!-- gw-pages: 25 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 85 -->
+<!-- gw-note-anchor: freud-06-01-0710 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [10)](#freud-06-01-0710) Eine der Komplikationen der Technik dieses Beispiels liegt darin, daß die Modifikation, durch welche sich die ausgelassene Schmähung ersetzt, als Anspielung auf diese letztere zu bezeichnen ist, da sie erst über einen Schlußprozeß zu ihr hinführt. Über ein anderes Moment, welches hier die Technik kompliziert, s. u.
 
 <!-- id: freud-06-01-0076 -->
 
@@ -1011,7 +1043,7 @@ Ganz ähnlich, obwohl nicht unkompliziert, ist die Technik eines anderen Witzes.
 
 <!-- gw-pages: 25 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 85 -->
+<!-- gw-order: 86 -->
 <!-- gw-type: body -->
 
 Ähnlich, nur viel einfacher, ist ein anderer Witz, den ich in einem Familienkreise in statu nascendi zu hören bekam. Von zwei Brüdern, Gymnasiasten, ist der eine ein vortrefflicher, der andere ein recht mittelmäßiger Schüler. Nun passiert auch dem Musterknaben einmal ein Unfall in der Schule, den die Mutter zur Sprache bringt, um der Besorgnis Ausdruck zu geben, das Ereignis könne den Anfang einer dauernden Verschlechterung bedeuten. Der bisher durch seinen Bruder verdunkelte Knabe greift diesen Anlaß bereitwillig auf. Ja, sagt er, Karl geht auf allen Vieren zurück.
@@ -1022,7 +1054,7 @@ Ganz ähnlich, obwohl nicht unkompliziert, ist die Technik eines anderen Witzes.
 
 <!-- gw-pages: 25 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 86 -->
+<!-- gw-order: 87 -->
 <!-- gw-type: body -->
 
 Die Modifikation besteht hier in einem kleinen Zusatz zur Versicherung, daß der andere auch nach seinem Urteil zurückgeht. Diese Modifikation vertritt und ersetzt aber ein leidenschaftliches Plaidoyer für die eigene Sache: Überhaupt müßt ihr nicht glauben, daß er darum soviel gescheiter ist als ich, weil er in der Schule besseren Erfolg hat. Er ist doch nur ein dummes Vieh, d. h. viel dümmer, als ich bin.
@@ -1033,22 +1065,24 @@ Die Modifikation besteht hier in einem kleinen Zusatz zur Versicherung, daß der
 
 <!-- gw-pages: 25,26 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 87 -->
+<!-- gw-order: 88 -->
 <!-- gw-type: body -->
 
-Ein schönes Beispiel von Verdichtung mit leichter Modifikation zeigt ein anderer sehr bekannter Witz des Herrn N., der von einer im öffentlichen Leben stehenden Persönlichkeit behauptete, sie habe eine große Zukunft hinter sich. Es war einjüngerer Mann, auf den dieser Witz zielte, der durch seine Abstammung, Erziehung und seine persönlichen Eigenschaften berufen erschien, dereinst die Führung einer großen Partei zu übernehmen und an ihrer Spitze zur Regierung zu gelangen. Aber die Zeiten änderten sich, die Partei wurde regierungsunfähig, und nun ließ sich vorhersehen, daß auch der zu ihrem Führer prädestinierte Mann es zu nichts bringen werde. Die kürzeste reduzierte Fassung, durch die man diesen Witz ersetzen könnte, würde lauten: Der Mann hat eine große Zukunft vor sich gehabt, mit der ist es aber jetzt aus. Anstatt des „gehabt“ und des Nachsatzes die kleine Veränderung im Hauptsatze, daß das „vor“ durch ein „hinter“, sein Gegenteil, abgelöst wird.[¹](#freud-06-01-0712)
+Ein schönes Beispiel von Verdichtung mit leichter Modifikation zeigt ein anderer sehr bekannter Witz des Herrn N., der von einer im öffentlichen Leben stehenden Persönlichkeit behauptete, sie habe eine große Zukunft hinter sich. Es war einjüngerer Mann, auf den dieser Witz zielte, der durch seine Abstammung, Erziehung und seine persönlichen Eigenschaften berufen erschien, dereinst die Führung einer großen Partei zu übernehmen und an ihrer Spitze zur Regierung zu gelangen. Aber die Zeiten änderten sich, die Partei wurde regierungsunfähig, und nun ließ sich vorhersehen, daß auch der zu ihrem Führer prädestinierte Mann es zu nichts bringen werde. Die kürzeste reduzierte Fassung, durch die man diesen Witz ersetzen könnte, würde lauten: Der Mann hat eine große Zukunft vor sich gehabt, mit der ist es aber jetzt aus. Anstatt des „gehabt“ und des Nachsatzes die kleine Veränderung im Hauptsatze, daß das „vor“ durch ein „hinter“, sein Gegenteil, abgelöst wird.[¹¹](#freud-06-01-0712)
 
-<!-- id: freud-06-01-0711 -->
+<!-- id: freud-06-01-0712 -->
 
-<a id="freud-06-01-0711"></a>
+<a id="freud-06-01-0712"></a>
 
-<!-- gw-pages: 25 -->
+<!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 88 -->
-<!-- gw-note-anchor: freud-06-01-0710 -->
+<!-- gw-order: 89 -->
+<!-- gw-note-anchor: freud-06-01-0078 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0710) Eine der Komplikationen der Technik dieses Beispiels liegt darin, daß die Modifikation, durch welche sich die ausgelassene Schmähung ersetzt, als Anspielung auf diese letztere zu bezeichnen ist, da sie erst über einen Schlußprozeß zu ihr hinführt. Über ein anderes Moment, welches hier die Technik kompliziert, s. u.
+> [11)](#freud-06-01-0078) An der Technik dieses Witzes wirkt noch ein anderes Moment mit, welches ich mir später anzuführen aufspare. Es betrifft den inhaltlichen Charakter der Modifikation (Darstellung durch das Gegenteil, Widersinn). Die Witztechnik ist durch nichts behindert, sich mehrerer Mittel gleichzeitig zu bedienen, die wir aber nur der Reihe nach kennen lernen können.
 
 <!-- id: freud-06-01-0079 -->
 
@@ -1056,7 +1090,7 @@ Ein schönes Beispiel von Verdichtung mit leichter Modifikation zeigt ein andere
 
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 89 -->
+<!-- gw-order: 90 -->
 <!-- gw-type: body -->
 
 Fast der nämlichen Modifikation bediente sich Herr N. im Falle eines Kavaliers, der Ackerbauminister geworden war ohne anderes Anrecht, als daß er selbst Landwirtschaft betrieb. Die öffentliche Meinung hatte Gelegenheit, ihn als den mindest begabten, der je mit diesem Amt betraut gewesen, zu erkennen. Als er aber das Amt niedergelegt und sich auf seine landwirtschaftlichen Interessen zurückgezogen hatte, sagte Herr N. von ihm:
@@ -1067,7 +1101,7 @@ Fast der nämlichen Modifikation bediente sich Herr N. im Falle eines Kavaliers,
 
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 90 -->
+<!-- gw-order: 91 -->
 <!-- gw-type: body -->
 
 Er ist, wie Cincinnatus, auf seinen Platz vor dem Pflug zurückgekehrt.
@@ -1078,7 +1112,7 @@ Er ist, wie Cincinnatus, auf seinen Platz vor dem Pflug zurückgekehrt.
 
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 91 -->
+<!-- gw-order: 92 -->
 <!-- gw-type: body -->
 
 Der Römer, den man auch von der Landwirtschaft weg zum Amt berufen hatte, nahm seinen Platz hinter dem Pflug wieder ein. Vor dem Pflug ging damals wie heute nur — der Ochs.
@@ -1089,22 +1123,10 @@ Der Römer, den man auch von der Landwirtschaft weg zum Amt berufen hatte, nahm 
 
 <!-- gw-pages: 26,27 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 92 -->
+<!-- gw-order: 93 -->
 <!-- gw-type: body -->
 
 Eine gelungene Verdichtung mit leiser Modifikation ist es auch, wenn Karl Kraus von einem sogenannten Revolverjournalisten mitteilt, er sei mit dem Orienterpreßzug in eines der Balkanländer gefahren. Gewiß treffen in diesem Wort die beiden anderen „Orientexpreßzug“ und „Erpressung“ zusammen. Infolge des Zusammenhanges macht sich das Element „Erpressung“ nur als Modifikation des vom Verbum geforderten „Orientexpreßzuges" geltend. Dieser Witz hat für uns, indem er einen Druckfehler vorspiegelt, noch ein anderes Interesse.
-
-<!-- id: freud-06-01-0712 -->
-
-<a id="freud-06-01-0712"></a>
-
-<!-- gw-pages: 26 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 93 -->
-<!-- gw-note-anchor: freud-06-01-0078 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0078) An der Technik dieses Witzes wirkt noch ein anderes Moment mit, welches ich mir später anzuführen aufspare. Es betrifft den inhaltlichen Charakter der Modifikation (Darstellung durch das Gegenteil, Widersinn). Die Witztechnik ist durch nichts behindert, sich mehrerer Mittel gleichzeitig zu bedienen, die wir aber nur der Reihe nach kennen lernen können.
 
 <!-- id: freud-06-01-0083 -->
 
@@ -1137,7 +1159,7 @@ Wir dürfen aber hier einen ersten Halt machen und uns fragen, mit welchem aus d
 <!-- gw-order: 96 -->
 <!-- gw-type: body -->
 
-Sind ähnliche Vorgänge, wie wir sie hier als Technik des Witzes beschrieben haben, auf irgend einem anderen Gebiete des seelischen Geschehens schon bekannt geworden? Allerdings, auf einem einzigen und scheinbar recht weit abliegenden. Im Jahre 1900 habe ich ein Buch veröffentlicht, welches, wie sein Titel („Die Traumdeutung“) besagt, den Versuch macht, das Rätselhafte des Traumes aufzuklären und ihn als Abkömmling normaler seelischer Leistung hinzustellen. Ich finde dort Anlaß, den manifesten, oft sonderbaren, Trauminhalt in Gegensatz zu bringen zu den latenten, aber völlig korrekten Traumgedanken, von denen er abstammt, und gehe auf die Untersuchung der Vorgänge ein, welche aus den latenten Traumgedanken den Traum machen; sowie der psychischen Kräfte, die bei dieser Umwandlung beteiligt sind. Die Gesamtheit der umwandelnden Vorgänge nenne ich die Traumarbeit und als ein Stück dieser Traumarbeit habe ich einen Verdichtungsvorgang beschrieben, der mit dem der Witztechnik die größte Ähnlichkeit zeigt, wie dieser zur Verkürzung führt und Ersatzbildungen von gleichem Charakter schafft. Jedem werden aus eigener Erinnerung an seine Träume die Mischgebilde von Personen und auch von Objekten bekannt sein, die in den Träumen auftreten; ja, der Traum bildet auch solche von Worten, die sich dann in der Analyse zerlegen lassen (z. B. $\text{Autodidasker} = \text{Autodidakt} + \text{Lasker}$ &#91;„Die Traumdeutung“, 1900, S. 206&#93;).[¹](#freud-06-01-0713) Andere Male, und zwar noch viel häufiger, werden von der Verdichtungsarbeit des Traumes nicht Mischgebilde erzeugt, sondern Bilder, die völlig einem Objekt oder einer Person gleichen bis auf eine Zutat oder Abänderung, die aus anderer Quelle stammt, also Modifikationen ganz wie die in den Witzen des Herrn N. Wir können nicht bezweifeln, daß wir hier wie dort den nämlichen psychischen Prozeß vor uns haben, den wir an den identischen Leistungen erkennen dürfen. Eine so weitgehende Analogie der Witztechnik mit der Traumarbeit wird gewiß unser Interesse für die erstere steigern und die Erwartung in uns rege machen, aus einem Vergleich von Witz und Traum manches zur Aufklärung des Witzes zu ziehen. Aber wir enthalten uns, auf diese Arbeit einzugehen, indem wir uns sagen, daß wir die Technik erst bei einer sehr geringen Zahl von Witzen erforscht haben, so daß wir nicht wissen können, ob die Analogie, deren Leitung wir uns überlassen wollen, auch vorhalten wird. Wir wenden uns also von dem Vergleich mit dem Traume ab und kehren zur Witztechnik zurück, lassen an dieser Stelle unserer Untersuchung gleichsam einen Faden heraushängen, den wir vielleicht später wieder aufnehmen werden.
+Sind ähnliche Vorgänge, wie wir sie hier als Technik des Witzes beschrieben haben, auf irgend einem anderen Gebiete des seelischen Geschehens schon bekannt geworden? Allerdings, auf einem einzigen und scheinbar recht weit abliegenden. Im Jahre 1900 habe ich ein Buch veröffentlicht, welches, wie sein Titel („Die Traumdeutung“) besagt, den Versuch macht, das Rätselhafte des Traumes aufzuklären und ihn als Abkömmling normaler seelischer Leistung hinzustellen. Ich finde dort Anlaß, den manifesten, oft sonderbaren, Trauminhalt in Gegensatz zu bringen zu den latenten, aber völlig korrekten Traumgedanken, von denen er abstammt, und gehe auf die Untersuchung der Vorgänge ein, welche aus den latenten Traumgedanken den Traum machen; sowie der psychischen Kräfte, die bei dieser Umwandlung beteiligt sind. Die Gesamtheit der umwandelnden Vorgänge nenne ich die Traumarbeit und als ein Stück dieser Traumarbeit habe ich einen Verdichtungsvorgang beschrieben, der mit dem der Witztechnik die größte Ähnlichkeit zeigt, wie dieser zur Verkürzung führt und Ersatzbildungen von gleichem Charakter schafft. Jedem werden aus eigener Erinnerung an seine Träume die Mischgebilde von Personen und auch von Objekten bekannt sein, die in den Träumen auftreten; ja, der Traum bildet auch solche von Worten, die sich dann in der Analyse zerlegen lassen (z. B. $\text{Autodidasker} = \text{Autodidakt} + \text{Lasker}$ &#91;„Die Traumdeutung“, 1900, S. 206&#93;).[¹²](#freud-06-01-0713) Andere Male, und zwar noch viel häufiger, werden von der Verdichtungsarbeit des Traumes nicht Mischgebilde erzeugt, sondern Bilder, die völlig einem Objekt oder einer Person gleichen bis auf eine Zutat oder Abänderung, die aus anderer Quelle stammt, also Modifikationen ganz wie die in den Witzen des Herrn N. Wir können nicht bezweifeln, daß wir hier wie dort den nämlichen psychischen Prozeß vor uns haben, den wir an den identischen Leistungen erkennen dürfen. Eine so weitgehende Analogie der Witztechnik mit der Traumarbeit wird gewiß unser Interesse für die erstere steigern und die Erwartung in uns rege machen, aus einem Vergleich von Witz und Traum manches zur Aufklärung des Witzes zu ziehen. Aber wir enthalten uns, auf diese Arbeit einzugehen, indem wir uns sagen, daß wir die Technik erst bei einer sehr geringen Zahl von Witzen erforscht haben, so daß wir nicht wissen können, ob die Analogie, deren Leitung wir uns überlassen wollen, auch vorhalten wird. Wir wenden uns also von dem Vergleich mit dem Traume ab und kehren zur Witztechnik zurück, lassen an dieser Stelle unserer Untersuchung gleichsam einen Faden heraushängen, den wir vielleicht später wieder aufnehmen werden.
 
 <!-- id: freud-06-01-0713 -->
 
@@ -1147,9 +1169,11 @@ Sind ähnliche Vorgänge, wie wir sie hier als Technik des Witzes beschrieben ha
 <!-- gw-status: collated -->
 <!-- gw-order: 97 -->
 <!-- gw-note-anchor: freud-06-01-0085 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0085) Ges. Werke, Bd. II/III.
+> [12)](#freud-06-01-0085) Ges. Werke, Bd. II/III.
 
 <!-- id: freud-06-01-0714 -->
 
@@ -1215,7 +1239,21 @@ ja freilich ist er uns allen ein Stein
 <!-- gw-order: 103 -->
 <!-- gw-type: body -->
 
-des Anstoßes und Ärgernisses“.[¹](#freud-06-01-0717)
+des Anstoßes und Ärgernisses“.[¹³](#freud-06-01-0717)
+
+<!-- id: freud-06-01-0717 -->
+
+<a id="freud-06-01-0717"></a>
+
+<!-- gw-pages: 30 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 104 -->
+<!-- gw-note-anchor: freud-06-01-0716 -->
+<!-- gw-note-number: 13 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [13)](#freud-06-01-0716) Daß dieser Witz infolge eines anderen Moments doch einer höheren Einschätzung würdig ist, kann erst an späterer Stelle gezeigt werden..
 
 <!-- id: freud-06-01-0090 -->
 
@@ -1223,7 +1261,7 @@ des Anstoßes und Ärgernisses“.[¹](#freud-06-01-0717)
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 104 -->
+<!-- gw-order: 105 -->
 <!-- gw-type: body -->
 
 Welches ist aber die Technik dieses Witzes?
@@ -1234,7 +1272,7 @@ Welches ist aber die Technik dieses Witzes?
 
 <!-- gw-pages: 30 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 105 -->
+<!-- gw-order: 106 -->
 <!-- gw-type: body -->
 
 Da zeigt es sich, daß der Charakter, welchen wir vielleicht hofften allgemein nachzuweisen, schon bei dem ersten neuen Fall versagt. Es liegt hier keine Auslassung, kaum eine Verkürzung vor. Die Dame sagt im Witze selbst fast alles aus, was wir ihren Gedanken unterlegen können. „Sie haben mich auf einen Verwandten von J. J. Rousseau gespannt gemacht, vielleicht einen Geistesverwandten, und siehe da, es ist ein rothaariger dummer Junge, ein roux et sot.“ Ich habe da allerdings einen Zusatz, eine Einschaltung machen können, aber dieser Reduktionsversuch hebt den Witz nicht auf. Er bleibt und haftet an dem Gleichklang von $\frac{\text{Rousseau}}{\text{roux sot}}$. Damit ist nun erwiesen, daß die Verdichtung mit Ersatzbildung an dem Zustandekommen dieses Witzes keinen Anteil hat.
@@ -1245,22 +1283,10 @@ Da zeigt es sich, daß der Charakter, welchen wir vielleicht hofften allgemein n
 
 <!-- gw-pages: 30,31 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 106 -->
+<!-- gw-order: 107 -->
 <!-- gw-type: body -->
 
 Was aber sonst? Neue Versuche zur Reduktion können mich belehren, daß der Witz so lange resistent bleibt, bis der Name Rousseau durch einen anderen ersetzt wird. Ich setze z. B. anstatt desselben Racine ein und sofort hat die Kritik der Dame, die ebenso möglich bleibt wie vorhin, jede Spur von Witz eingebüßt,. Nun weiß ich, wo ich die Technik dieses Witzes zu suchen habe, kann aber noch über deren Formulierung schwanken; ich will folgende versuchen: Die Technik des Witzes liegt darin, daß ein und dasselbe Wort — der Name — in zweifacher Verwendung vorkommt, einmal als Ganzes und dann in seine Silben zerteilt wie in einer Scharade.
-
-<!-- id: freud-06-01-0717 -->
-
-<a id="freud-06-01-0717"></a>
-
-<!-- gw-pages: 30 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 107 -->
-<!-- gw-note-anchor: freud-06-01-0716 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0716) Daß dieser Witz infolge eines anderen Moments doch einer höheren Einschätzung würdig ist, kann erst an späterer Stelle gezeigt werden..
 
 <!-- id: freud-06-01-0093 -->
 
@@ -1315,18 +1341,7 @@ In ärztlichen Kreisen ist ein analoger Zerteilungswitz heimisch. Wenn man einen
 <!-- gw-order: 112 -->
 <!-- gw-type: body -->
 
-In allen drei Beispielen, die für die Gattung genügen mögen, dieselbe Technik des Witzes. Ein Name wird in ihnen zweimal verwendet, das eine Mal ganz, das andere Mal in seine Silben zerteilt, in welcher Zerteilung seine Silben einen gewissen anderen Sinn ergeben.[¹](#freud-06-01-0718)
-
-<!-- id: freud-06-01-0099 -->
-
-<a id="freud-06-01-0099"></a>
-
-<!-- gw-pages: 31,32 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 113 -->
-<!-- gw-type: body -->
-
-Die mehrfache Verwendung desselben Wortes einmal als eines Ganzen und dann der Silben, in die es sich zerfällen läßt, war der erste Fall einer von der Verdichtung abweichenden Technik, der uns begegnet ist. Nach kurzer Besinnung müssen wir aber aus der Fülle der uns zuströmenden Beispiele erraten, daß die neu aufgefundene Technik kaum auf dieses Mittel beschränkt sein dürfte. Es gibt offenbar eine zunächst noch gar nicht übersehbare Anzahl von Möglichkeiten, wie man dasselbe Wort oder dasselbe Material von Worten zur mehrfachen Verwendung. in einem Satze ausnützen kann. Sollten uns alle diese Möglichkeiten als technische Mittel des Witzes entgegentreten? Es scheint so zu sein; die nachfolgenden Beispiele von Witzen werden es erweisen.
+In allen drei Beispielen, die für die Gattung genügen mögen, dieselbe Technik des Witzes. Ein Name wird in ihnen zweimal verwendet, das eine Mal ganz, das andere Mal in seine Silben zerteilt, in welcher Zerteilung seine Silben einen gewissen anderen Sinn ergeben.[¹⁴](#freud-06-01-0718)
 
 <!-- id: freud-06-01-0718 -->
 
@@ -1334,14 +1349,51 @@ Die mehrfache Verwendung desselben Wortes einmal als eines Ganzen und dann der S
 
 <!-- gw-pages: 31,32 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 114 -->
+<!-- gw-order: 113 -->
 <!-- gw-note-anchor: freud-06-01-0097 -->
+<!-- gw-note-number: 14 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0097) Die Güte dieser Witze beruht darauf, daß gleichzeitig ein anderes Mittel der Technik von weit höherer Ordnung zur Anwendung gekommen ist (s. u.). — An dieser Stelle kann ich übrigens auch auf eine Beziehung des Witzes zum Rätsel aufmerksam machen. Der Philosoph Fr. Brentano hat eine Gattung von Rätseln gedichtet, in denen eine kleine Anzahl von Silben zu erraten ist, die, zu einem Worte vereinigt, oder so oder anders zusammengefaßt, einen anderen Sinn ergeben, z. B.:
+> [14)](#freud-06-01-0097) Die Güte dieser Witze beruht darauf, daß gleichzeitig ein anderes Mittel der Technik von weit höherer Ordnung zur Anwendung gekommen ist (s. u.). — An dieser Stelle kann ich übrigens auch auf eine Beziehung des Witzes zum Rätsel aufmerksam machen. Der Philosoph Fr. Brentano hat eine Gattung von Rätseln gedichtet, in denen eine kleine Anzahl von Silben zu erraten ist, die, zu einem Worte vereinigt, oder so oder anders zusammengefaßt, einen anderen Sinn ergeben, z. B.:
+>
+> <!-- id: freud-06-01-0721 -->
+> <!-- gw-pages: 32 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 114 -->
+> <!-- gw-note-anchor: freud-06-01-0097 -->
+> <!-- gw-note-head: freud-06-01-0718 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0721"></a>... ließ mich das Platanenblatt ahnen<br>oder:<br>wie du dem Inder hast verschrieben, in der Hast verschrieben?
+>
+> <!-- id: freud-06-01-0722 -->
+> <!-- gw-pages: 32 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 115 -->
+> <!-- gw-note-anchor: freud-06-01-0097 -->
+> <!-- gw-note-head: freud-06-01-0718 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0722"></a>Die zu erratenden Silben werden im Zusammenhang des Satzes durch das entsprechend oft zu wiederholende Füllwort dal ersetzt. Ein Kollege des Philosophen übte eine geistreiche Rache, als er von der Verlobung des in reiferen Jahren stehenden Mannes hörte, indem er fragte: Daldaldal daldaldal? (Brentano brennt-a-no?)
+>
+> <!-- id: freud-06-01-0723 -->
+> <!-- gw-pages: 32 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 116 -->
+> <!-- gw-note-anchor: freud-06-01-0097 -->
+> <!-- gw-note-head: freud-06-01-0718 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0723"></a>Was macht den Unterschied zwischen diesen Daldal-Rätseln und den obenstehenden Witzen? Daß in ersteren die Technik als Bedingung angegeben ist und der Wortlaut erraten werden soll, während in den Witzen der Wortlaut mitgeteilt und die Technik versteckt ist.
 
-<!-- gw-navigation -->
-[↪](#freud-06-01-0721) [↪](#freud-06-01-0722) [↪](#freud-06-01-0723)
+<!-- id: freud-06-01-0099 -->
+
+<a id="freud-06-01-0099"></a>
+
+<!-- gw-pages: 31,32 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 117 -->
+<!-- gw-type: body -->
+
+Die mehrfache Verwendung desselben Wortes einmal als eines Ganzen und dann der Silben, in die es sich zerfällen läßt, war der erste Fall einer von der Verdichtung abweichenden Technik, der uns begegnet ist. Nach kurzer Besinnung müssen wir aber aus der Fülle der uns zuströmenden Beispiele erraten, daß die neu aufgefundene Technik kaum auf dieses Mittel beschränkt sein dürfte. Es gibt offenbar eine zunächst noch gar nicht übersehbare Anzahl von Möglichkeiten, wie man dasselbe Wort oder dasselbe Material von Worten zur mehrfachen Verwendung. in einem Satze ausnützen kann. Sollten uns alle diese Möglichkeiten als technische Mittel des Witzes entgegentreten? Es scheint so zu sein; die nachfolgenden Beispiele von Witzen werden es erweisen.
 
 <!-- id: freud-06-01-0100 -->
 
@@ -1349,7 +1401,7 @@ Die mehrfache Verwendung desselben Wortes einmal als eines Ganzen und dann der S
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 115 -->
+<!-- gw-order: 118 -->
 <!-- gw-type: body -->
 
 Man kann zunächst dasselbe Material von Worten nehmen und nur etwas an der Anordnung derselben ändern. Je geringer, die Abänderung ist, je eher man den Eindruck empfängt, verschiedener Sinn sei doch mit denselben Worten gesagt worden, desto besser ist in technischer Hinsicht der Witz.
@@ -1360,7 +1412,7 @@ Man kann zunächst dasselbe Material von Worten nehmen und nur etwas an der Anor
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 116 -->
+<!-- gw-order: 119 -->
 <!-- gw-type: body -->
 
 D. Spitzer (Wiener Spaziergänge, II. Bd., S. 42):
@@ -1371,7 +1423,7 @@ D. Spitzer (Wiener Spaziergänge, II. Bd., S. 42):
 
 <!-- gw-pages: 32 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 117 -->
+<!-- gw-order: 120 -->
 <!-- gw-type: body -->
 
 „Das Ehepaar X lebt auf ziemlich großem Fuße. Nach der Ansicht der einen soll der Mann viel verdient und sich dabei etwas zurückgelegt haben, nach anderen wieder soll sich die Frau etwas zurückgelegt und dabei viel verdient haben.“
@@ -1382,58 +1434,24 @@ D. Spitzer (Wiener Spaziergänge, II. Bd., S. 42):
 
 <!-- gw-pages: 32,33 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 118 -->
+<!-- gw-order: 121 -->
 <!-- gw-type: body -->
 
-Ein geradezu diabolisch guter Witz! Und mit wie geringen Mitteln er hergestellt ist! Viel verdient — sich etwas zurückgelegt, sich etwas zurückgelegt — viel verdient; es ist eigentlich nichts als eine Umstellung dieser beiden Phrasen, wodurch sich das vom Manne Ausgesagte von dem über die Frau Angedeuteten unterscheidet. Allerdings ist dies auch hier wiederum nicht die ganze Technik dieses Witzes.[¹](#freud-06-01-0724)
+Ein geradezu diabolisch guter Witz! Und mit wie geringen Mitteln er hergestellt ist! Viel verdient — sich etwas zurückgelegt, sich etwas zurückgelegt — viel verdient; es ist eigentlich nichts als eine Umstellung dieser beiden Phrasen, wodurch sich das vom Manne Ausgesagte von dem über die Frau Angedeuteten unterscheidet. Allerdings ist dies auch hier wiederum nicht die ganze Technik dieses Witzes.[¹⁵](#freud-06-01-0724)
 
-<!-- id: freud-06-01-0721 -->
+<!-- id: freud-06-01-0724 -->
 
-<a id="freud-06-01-0721"></a>
+<a id="freud-06-01-0724"></a>
 
-<!-- gw-pages: 32 -->
+<!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 119 -->
-<!-- gw-note-anchor: freud-06-01-0097 -->
-<!-- gw-note-head: freud-06-01-0718 -->
+<!-- gw-order: 122 -->
+<!-- gw-note-anchor: freud-06-01-0103 -->
+<!-- gw-note-number: 15 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> ... ließ mich das Platanenblatt ahnen<br>oder:<br>wie du dem Inder hast verschrieben, in der Hast verschrieben?
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0718)
-
-<!-- id: freud-06-01-0722 -->
-
-<a id="freud-06-01-0722"></a>
-
-<!-- gw-pages: 32 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 120 -->
-<!-- gw-note-anchor: freud-06-01-0097 -->
-<!-- gw-note-head: freud-06-01-0718 -->
-<!-- gw-type: note -->
-
-> Die zu erratenden Silben werden im Zusammenhang des Satzes durch das entsprechend oft zu wiederholende Füllwort dal ersetzt. Ein Kollege des Philosophen übte eine geistreiche Rache, als er von der Verlobung des in reiferen Jahren stehenden Mannes hörte, indem er fragte: Daldaldal daldaldal? (Brentano brennt-a-no?)
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0718)
-
-<!-- id: freud-06-01-0723 -->
-
-<a id="freud-06-01-0723"></a>
-
-<!-- gw-pages: 32 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 121 -->
-<!-- gw-note-anchor: freud-06-01-0097 -->
-<!-- gw-note-head: freud-06-01-0718 -->
-<!-- gw-type: note -->
-
-> Was macht den Unterschied zwischen diesen Daldal-Rätseln und den obenstehenden Witzen? Daß in ersteren die Technik als Bedingung angegeben ist und der Wortlaut erraten werden soll, während in den Witzen der Wortlaut mitgeteilt und die Technik versteckt ist.
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0718)
+> [15)](#freud-06-01-0103) Ebensowenig wie in dem vortrefflichen, bei Brill angeführten Witz von Oliver Wendell Holmes: „Put not your trust in money, but put your money in trust“ Es wird hier ein Widerspruch angekündigt, der nicht erfolgt. Der zweite Teil des Satzes nimmt diesen Widerspruch zurück. Übrigens ein gutes Beispiel für die Unübersetzbarkeit der Witze von solcher Technik.
 
 <!-- id: freud-06-01-0104 -->
 
@@ -1441,7 +1459,7 @@ Ein geradezu diabolisch guter Witz! Und mit wie geringen Mitteln er hergestellt 
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 122 -->
+<!-- gw-order: 123 -->
 <!-- gw-type: body -->
 
 Ein reicher Spielraum eröffnet sich der Witztechnik, wenn man die „mehrfache Verwendung des gleichen Materials“ dahin ausdehnt, daß das Wort — oder die Worte —, an denen der Witz haftet, das eine Mal unverändert, das andere Mal mit einer kleinen Modifikation gebraucht werden dürfe.
@@ -1452,7 +1470,7 @@ Ein reicher Spielraum eröffnet sich der Witztechnik, wenn man die „mehrfache 
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 123 -->
+<!-- gw-order: 124 -->
 <!-- gw-type: body -->
 
 Z. B. ein anderer Witz des Herrn N.:
@@ -1463,7 +1481,7 @@ Z. B. ein anderer Witz des Herrn N.:
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 124 -->
+<!-- gw-order: 125 -->
 <!-- gw-type: body -->
 
 Er hört von einem Herrn, der selbst als Jude geboren ist, eine gehässige Äußerung über jüdisches Wesen. „Herr Hofrat,“ meint er, „Ihr Antesemitismus war mir bekannt, Ihr Antisemitismus ist mir neu.“
@@ -1474,7 +1492,7 @@ Er hört von einem Herrn, der selbst als Jude geboren ist, eine gehässige Äuß
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 125 -->
+<!-- gw-order: 126 -->
 <!-- gw-type: body -->
 
 Hier ist nur ein einziger Buchstabe verändert, dessen Modifikation bei sorgloser Aussprache kaum bemerkt wird. Das Beispiel erinnert an die anderen Modifikationswitze des Herrn N. (s. S. 21), aber zum Unterschiede von ihnen fehlt ihm die Verdichtung; es ist im Witze selbst alles gesagt, was gesagt werden soll. „Ich weiß, daß Sie früher selbst Jude waren; es wundert mich also, daß gerade Sie über Juden schimpfen.“
@@ -1485,7 +1503,7 @@ Hier ist nur ein einziger Buchstabe verändert, dessen Modifikation bei sorglose
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 126 -->
+<!-- gw-order: 127 -->
 <!-- gw-type: body -->
 
 Ein vortreffliches Beispiel eines solchen Modifikationswitzes ist auch der bekannte Ausruf: Traduttore — Traditore!
@@ -1496,22 +1514,10 @@ Ein vortreffliches Beispiel eines solchen Modifikationswitzes ist auch der bekan
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 127 -->
+<!-- gw-order: 128 -->
 <!-- gw-type: body -->
 
-Die fast bis zur Identität gehende Ähnlichkeit der beiden Worte ergibt eine sehr eindrucksvolle Darstellung der Notwendigkeit, die den Übersetzer zum Frevler an seinem Autor werden läßt.[²](#freud-06-01-0725)
-
-<!-- id: freud-06-01-0724 -->
-
-<a id="freud-06-01-0724"></a>
-
-<!-- gw-pages: 33 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 128 -->
-<!-- gw-note-anchor: freud-06-01-0103 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0103) Ebensowenig wie in dem vortrefflichen, bei Brill angeführten Witz von Oliver Wendell Holmes: „Put not your trust in money, but put your money in trust“ Es wird hier ein Widerspruch angekündigt, der nicht erfolgt. Der zweite Teil des Satzes nimmt diesen Widerspruch zurück. Übrigens ein gutes Beispiel für die Unübersetzbarkeit der Witze von solcher Technik.
+Die fast bis zur Identität gehende Ähnlichkeit der beiden Worte ergibt eine sehr eindrucksvolle Darstellung der Notwendigkeit, die den Übersetzer zum Frevler an seinem Autor werden läßt.[¹⁶](#freud-06-01-0725)
 
 <!-- id: freud-06-01-0725 -->
 
@@ -1521,9 +1527,11 @@ Die fast bis zur Identität gehende Ähnlichkeit der beiden Worte ergibt eine se
 <!-- gw-status: collated -->
 <!-- gw-order: 129 -->
 <!-- gw-note-anchor: freud-06-01-0109 -->
+<!-- gw-note-number: 16 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-06-01-0109) Brill zitiert einen ganz analogen Modifikationswitz: Amantes amentes (Verliebte = Narren).
+> [16)](#freud-06-01-0109) Brill zitiert einen ganz analogen Modifikationswitz: Amantes amentes (Verliebte = Narren).
 
 <!-- id: freud-06-01-0110 -->
 
@@ -1776,18 +1784,7 @@ Von einer satirischen Komödie sagte Heine: „Diese Satire wäre nicht so bissi
 <!-- gw-order: 152 -->
 <!-- gw-type: body -->
 
-‘Ein anderes gutes Wortspiel wird bei den Autoren (Heymans, Lipps) in einer Form erzählt, durch die ein Verständnis desselben verhindert wird.[¹](#freud-06-01-0727) Die richtige Fassung und Einkleidung fand ich unlängst in einer sonst wenig brauchbaren Sammlung von Witzen.[²](#freud-06-01-0729)
-
-<!-- id: freud-06-01-0133 -->
-
-<a id="freud-06-01-0133"></a>
-
-<!-- gw-pages: 38,39 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 153 -->
-<!-- gw-type: body -->
-
-„Saphir kam einst mit Rothschild zusammen. Sie hatten kaum ein Weilchen miteinander geplaudert, als Saphir sagte: ‚Hören Sie, Rothschild, meine Kasse ist dünn geworden, Sie könnten mir 100 Dukaten pumpen.“ ‚Je nun,‘ erwiderte Rothschild, ‚darauf soll es mir nicht ankommen, aber nur unter der Bedingung, daß Sie einen Witz machen.‘ ‚Darauf soll’s mir ebenfalls nicht ankommen‘, versetzte Saphir. ‚Gut, so kommen Sie morgen auf mein Bureau.‘ Saphir stellte sich pünktlich ein. ‚Ach,‘ sagte Rothschild, als er den Eintretenden gewahrte. ‚Sie kommen um Ihre 100 Dukaten.‘ ‚Nein,‘ erwiderte dieser, ‚Sie kommen um Ihre 100 Dukaten, da es mir bis zum Jüngsten Tage nicht einfallen wird, sie wieder zu bezahlen.‘“
+‘Ein anderes gutes Wortspiel wird bei den Autoren (Heymans, Lipps) in einer Form erzählt, durch die ein Verständnis desselben verhindert wird.[¹⁷](#freud-06-01-0727) Die richtige Fassung und Einkleidung fand ich unlängst in einer sonst wenig brauchbaren Sammlung von Witzen.[¹⁸](#freud-06-01-0729)
 
 <!-- id: freud-06-01-0727 -->
 
@@ -1795,30 +1792,22 @@ Von einer satirischen Komödie sagte Heine: „Diese Satire wäre nicht so bissi
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 154 -->
+<!-- gw-order: 153 -->
 <!-- gw-note-anchor: freud-06-01-0131 -->
+<!-- gw-note-number: 17 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0131) „‚Wenn Saphir‘, so sagt Heymans, ‚einem reichen Gläubiger, dem er einen Besuch abstattet, auf die Frage: Sie kommen wohl um die 300 Gulden, antwortet: Nein, Sie kommen um die 300 Gulden, so ist eben dasjenige, was er meint, in einer sprachlich vollkommen korrekten und auch keineswegs ungewöhnlichen Form ausgedrückt.‘ In der Tat ist es so: Die Antwort Saphirs ist an sich betrachtet in schönster Ordnung. Wir verstehen auch, was er sagen will, nämlich daß er seine Schuld nicht zu bezahlen beabsichtige. Aber Saphir gebraucht dieselben Worte, die vorher von seinem Gläubiger gebraucht wurden. Wir können also nicht umhin, sie auch in dem Sinne zu nehmen, in welchem sie von jenem gebraucht wurden. Und dann hat Saphirs Antwort gar keinen Sinn mehr. Der Gläubiger „kommt“ ja überhaupt nicht. Er kann ja auch nicht um die 300 Gulden kommen, d. h.: er kann nicht kommen, um 300 Gulden zu bringen. Zudem hat er als Gläubiger nicht zu bringen, sondern zu fordern. Indem die Worte Saphirs in solcher Weise zugleich als Sinn und als Unsinn erkannt werden, entsteht die Komik“ (Lipps, S. 97).
-
-<!-- gw-navigation -->
-[↪](#freud-06-01-0728)
-
-<!-- id: freud-06-01-0728 -->
-
-<a id="freud-06-01-0728"></a>
-
-<!-- gw-pages: 38 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 155 -->
-<!-- gw-note-anchor: freud-06-01-0131 -->
-<!-- gw-note-head: freud-06-01-0727 -->
-<!-- gw-type: note -->
-
-> Nach der obenstehenden, zur Aufklärung vollständig wiedergegebenen Fassung ist die Technik dieses Witzes weit einfacher als Lipps meint. Saphir kommt nicht, um die 300 Gulden zu bringen, sondern um sie erst von dem Reichen zu holen. Somit entfallen die Erörterungen über „Sinn und Unsinn" in diesem Witz.
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0727)
+> [17)](#freud-06-01-0131) „‚Wenn Saphir‘, so sagt Heymans, ‚einem reichen Gläubiger, dem er einen Besuch abstattet, auf die Frage: Sie kommen wohl um die 300 Gulden, antwortet: Nein, Sie kommen um die 300 Gulden, so ist eben dasjenige, was er meint, in einer sprachlich vollkommen korrekten und auch keineswegs ungewöhnlichen Form ausgedrückt.‘ In der Tat ist es so: Die Antwort Saphirs ist an sich betrachtet in schönster Ordnung. Wir verstehen auch, was er sagen will, nämlich daß er seine Schuld nicht zu bezahlen beabsichtige. Aber Saphir gebraucht dieselben Worte, die vorher von seinem Gläubiger gebraucht wurden. Wir können also nicht umhin, sie auch in dem Sinne zu nehmen, in welchem sie von jenem gebraucht wurden. Und dann hat Saphirs Antwort gar keinen Sinn mehr. Der Gläubiger „kommt“ ja überhaupt nicht. Er kann ja auch nicht um die 300 Gulden kommen, d. h.: er kann nicht kommen, um 300 Gulden zu bringen. Zudem hat er als Gläubiger nicht zu bringen, sondern zu fordern. Indem die Worte Saphirs in solcher Weise zugleich als Sinn und als Unsinn erkannt werden, entsteht die Komik“ (Lipps, S. 97).
+>
+> <!-- id: freud-06-01-0728 -->
+> <!-- gw-pages: 38 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 154 -->
+> <!-- gw-note-anchor: freud-06-01-0131 -->
+> <!-- gw-note-head: freud-06-01-0727 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0728"></a>Nach der obenstehenden, zur Aufklärung vollständig wiedergegebenen Fassung ist die Technik dieses Witzes weit einfacher als Lipps meint. Saphir kommt nicht, um die 300 Gulden zu bringen, sondern um sie erst von dem Reichen zu holen. Somit entfallen die Erörterungen über „Sinn und Unsinn" in diesem Witz.
 
 <!-- id: freud-06-01-0729 -->
 
@@ -1826,11 +1815,24 @@ Von einer satirischen Komödie sagte Heine: „Diese Satire wäre nicht so bissi
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 156 -->
+<!-- gw-order: 155 -->
 <!-- gw-note-anchor: freud-06-01-0131 -->
+<!-- gw-note-number: 18 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-06-01-0131) Das große Buch der Witze, gesammelt und herausgegeben von Willy Hermann. Berlin 1904.
+> [18)](#freud-06-01-0131) Das große Buch der Witze, gesammelt und herausgegeben von Willy Hermann. Berlin 1904.
+
+<!-- id: freud-06-01-0133 -->
+
+<a id="freud-06-01-0133"></a>
+
+<!-- gw-pages: 38,39 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 156 -->
+<!-- gw-type: body -->
+
+„Saphir kam einst mit Rothschild zusammen. Sie hatten kaum ein Weilchen miteinander geplaudert, als Saphir sagte: ‚Hören Sie, Rothschild, meine Kasse ist dünn geworden, Sie könnten mir 100 Dukaten pumpen.“ ‚Je nun,‘ erwiderte Rothschild, ‚darauf soll es mir nicht ankommen, aber nur unter der Bedingung, daß Sie einen Witz machen.‘ ‚Darauf soll’s mir ebenfalls nicht ankommen‘, versetzte Saphir. ‚Gut, so kommen Sie morgen auf mein Bureau.‘ Saphir stellte sich pünktlich ein. ‚Ach,‘ sagte Rothschild, als er den Eintretenden gewahrte. ‚Sie kommen um Ihre 100 Dukaten.‘ ‚Nein,‘ erwiderte dieser, ‚Sie kommen um Ihre 100 Dukaten, da es mir bis zum Jüngsten Tage nicht einfallen wird, sie wieder zu bezahlen.‘“
 
 <!-- id: freud-06-01-0134 -->
 
@@ -1841,7 +1843,21 @@ Von einer satirischen Komödie sagte Heine: „Diese Satire wäre nicht so bissi
 <!-- gw-order: 157 -->
 <!-- gw-type: body -->
 
-„Was stellen diese Statuen vor?“ fragt ein Fremder einen einheimischen Berliner angesichts einer Front von Denkmälern auf einem öffentlichen Platz. „Je nu,“ antwortet dieser, „entweder das rechte oder das linke Bein.“[¹](#freud-06-01-0730)
+„Was stellen diese Statuen vor?“ fragt ein Fremder einen einheimischen Berliner angesichts einer Front von Denkmälern auf einem öffentlichen Platz. „Je nu,“ antwortet dieser, „entweder das rechte oder das linke Bein.“[¹⁹](#freud-06-01-0730)
+
+<!-- id: freud-06-01-0730 -->
+
+<a id="freud-06-01-0730"></a>
+
+<!-- gw-pages: 39 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 158 -->
+<!-- gw-note-anchor: freud-06-01-0134 -->
+<!-- gw-note-number: 19 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [19)](#freud-06-01-0134) Weiteres zur Analyse dieses Wortspiels siehe unten.
 
 <!-- id: freud-06-01-0135 -->
 
@@ -1849,7 +1865,7 @@ Von einer satirischen Komödie sagte Heine: „Diese Satire wäre nicht so bissi
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 158 -->
+<!-- gw-order: 159 -->
 <!-- gw-type: body -->
 
 Heine in der Harzreise: „Auch sind mir in diesem Augenblicke nicht alle Studentennamen im Gedächtnisse und unter den Professoren sind manche, die noch gar keinen Namen haben.“
@@ -1860,22 +1876,10 @@ Heine in der Harzreise: „Auch sind mir in diesem Augenblicke nicht alle Studen
 
 <!-- gw-pages: 39,40 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 159 -->
+<!-- gw-order: 160 -->
 <!-- gw-type: body -->
 
 Wir üben uns vielleicht in der diagnostischen Differenzierung, wenn wir hier einen anderen allbekannten Professorenwitz anschließen. „Der Unterschied zwischen ordentlichen und außerordentlichen Professoren besteht darin, daß die ordentlichen nichts außerordentliches und die außerordentlichen nichts ordentliches leisten.“ Das ist gewiß ein Spiel mit den zwei Bedeutungen der Worte „ordentlich“ und „außerordentlich“, in und außer der ordo (dem Stande) einerseits und tüchtig, beziehungsweise hervorragend, anderseits. Die Übereinstimmung dieses Witzes aber mit anderen uns bekanntgewordenen Beispielen mahnt uns daran, daß hier die mehrfache Verwendung weit auffälliger ist als der Doppelsinn. Man hört ja in dem Satz nichts anderes als das immer wiederkehrende „ordentlich“, bald als solches, bald negativ modifiziert (vgl. S. 35). Außerdem ist hier wiederum das Kunststück vollbracht, einen Begriff durch seinen Wortlaut zu definieren (vgl. Eifersucht ist eine Leidenschaft usw.), genauer beschrieben, zwei korrelative Begriffe durcheinander, wenn auch negativ, zu definieren, was eine kunstvolle Verschränkung ergibt. Endlich kann man den Gesichtspunkt der Unifizierung auch hier hervorheben, die Herstellung eines innigeren Zusammenhanges zwischen den Elementen der Aussage, als man nach deren Natur zu erwarten ein Recht hätte.
-
-<!-- id: freud-06-01-0730 -->
-
-<a id="freud-06-01-0730"></a>
-
-<!-- gw-pages: 39 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 160 -->
-<!-- gw-note-anchor: freud-06-01-0134 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0134) Weiteres zur Analyse dieses Wortspiels siehe unten.
 
 <!-- id: freud-06-01-0137 -->
 
@@ -1974,7 +1978,7 @@ Ein ausgezeichnetes Beispiel solch eines zweideutigen Witzes ist der auf Seite 3
 <!-- gw-order: 169 -->
 <!-- gw-type: body -->
 
-Vergleicht man aber dieses Beispiel von Doppelsinn mit Zweideutigkeit mit anderen, so fällt ein Unterschied ins Auge, der für die Technik nicht ganz belanglos ist. In dem Witz von der „Unschuld“ liegt der eine Sinn des Wortes unserem Erfassen ebenso nahe wie der andere; man wüßte wirklich nicht zu unterscheiden, ob die sexuelle oder die nichtsexuelle Bedeutung des Wortes die gebräuchlichere und uns vertrautere ist. Anders in dem Beispiel von D. Spitzer; in diesem ist der eine, banale, Sinn der Worte „sich etwas zurückgelegt“ der bei weitem aufdringlichere, verdeckt und versteckt gleichsam den sexuellen Sinn, der einem Arglosen etwa gar entgehen könnte. Setzen wir zum scharfen Gegensatz ein anderes Beispiel von Doppelsinn hin, in dem auf solches Verstecken der sexuellen Bedeutung verzichtet ist, z. B. Heines Charakterschilderung einer gefälligen Dame: „Sie konnte nichts abschlagen außer ihr Wasser.“ Es klingt wie eine Zote, der Eindruck des Witzes kommt kaum zur Geltung.[¹](#freud-06-01-0731) Nun kann die Eigentümlichkeit, daß die beiden Bedeutungen des Doppelsinnes uns nicht gleich nahe liegen, auch bei Witzen ohne sexuelle Beziehung vorkommen, sei es, daß der eine Sinn der an sich gebräuchlichere ist, sei es, daß er durch den Zusammenhang mit den anderen Teilen des Satzes vorangestellt wird (z.B. c’est le premier vol de l’aigle); alle diese Fälle schlage ich vor als Doppelsinn mit Anspielung zu bezeichnen.
+Vergleicht man aber dieses Beispiel von Doppelsinn mit Zweideutigkeit mit anderen, so fällt ein Unterschied ins Auge, der für die Technik nicht ganz belanglos ist. In dem Witz von der „Unschuld“ liegt der eine Sinn des Wortes unserem Erfassen ebenso nahe wie der andere; man wüßte wirklich nicht zu unterscheiden, ob die sexuelle oder die nichtsexuelle Bedeutung des Wortes die gebräuchlichere und uns vertrautere ist. Anders in dem Beispiel von D. Spitzer; in diesem ist der eine, banale, Sinn der Worte „sich etwas zurückgelegt“ der bei weitem aufdringlichere, verdeckt und versteckt gleichsam den sexuellen Sinn, der einem Arglosen etwa gar entgehen könnte. Setzen wir zum scharfen Gegensatz ein anderes Beispiel von Doppelsinn hin, in dem auf solches Verstecken der sexuellen Bedeutung verzichtet ist, z. B. Heines Charakterschilderung einer gefälligen Dame: „Sie konnte nichts abschlagen außer ihr Wasser.“ Es klingt wie eine Zote, der Eindruck des Witzes kommt kaum zur Geltung.[²⁰](#freud-06-01-0731) Nun kann die Eigentümlichkeit, daß die beiden Bedeutungen des Doppelsinnes uns nicht gleich nahe liegen, auch bei Witzen ohne sexuelle Beziehung vorkommen, sei es, daß der eine Sinn der an sich gebräuchlichere ist, sei es, daß er durch den Zusammenhang mit den anderen Teilen des Satzes vorangestellt wird (z.B. c’est le premier vol de l’aigle); alle diese Fälle schlage ich vor als Doppelsinn mit Anspielung zu bezeichnen.
 
 <!-- id: freud-06-01-0731 -->
 
@@ -1984,9 +1988,11 @@ Vergleicht man aber dieses Beispiel von Doppelsinn mit Zweideutigkeit mit andere
 <!-- gw-status: collated -->
 <!-- gw-order: 170 -->
 <!-- gw-note-anchor: freud-06-01-0145 -->
+<!-- gw-note-number: 20 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0145) Vergl. hiezu K. Fischer (S.85), der für solche doppelsinnige Witze, in denen die beiden Bedeutungen nicht gleichmäßig im Vordergrunde stehen, sondern die eine hinter der anderen, den Namen „Zweideutigkeit“ beansprucht, den ich oben anders verwendet habe. Solche Namengebung ist Sache des Übereinkommens, der Sprachgebrauch hat keine sichere Entscheidung getroffen.
+> [20)](#freud-06-01-0145) Vergl. hiezu K. Fischer (S.85), der für solche doppelsinnige Witze, in denen die beiden Bedeutungen nicht gleichmäßig im Vordergrunde stehen, sondern die eine hinter der anderen, den Namen „Zweideutigkeit“ beansprucht, den ich oben anders verwendet habe. Solche Namengebung ist Sache des Übereinkommens, der Sprachgebrauch hat keine sichere Entscheidung getroffen.
 
 <!-- id: freud-06-01-0146 -->
 
@@ -2570,7 +2576,7 @@ Wenn nun gerade in dieser Ablenkung der Antwort von dem Sinn des Vorwurfes die T
 <!-- gw-order: 223 -->
 <!-- gw-type: body -->
 
-Siehe da, dieser Nachweis gelingt ganz leicht und deckt in der Tat die Technik dieser Beispiele auf. Soulié macht Heine darauf aufmerksam, daß die Gesellschaft im neunzehnten Jahrhundert das „goldene Kalb“ anbetet, geradeso wie einst das Volk der Juden in der Wüste. Dazu paßte eine Antwort von Heine etwa wie: „Ja, so ist die menschliche Natur, die Jahrtausende haben an ihr nichts geändert“, oder irgend etwas anderes Beipflichtendes. Heine lenkt aber in seiner Antwort von dem angeregten Gedanken ab, er antwortet überhaupt nicht darauf, er bedient sich des Doppelsinnes, dessen die Phrase „goldenes Kalb“ fähig ist, um einen Seitenweg einzuschlagen, greift den einen Bestandteil der Phrase, das „Kalb“, auf und antwortet, als ob auf dieses der Akzent in der Rede Souliés gefallen wäre: „Oh, das ist kein Kalb mehr“ usw.[¹](#freud-06-01-0752)
+Siehe da, dieser Nachweis gelingt ganz leicht und deckt in der Tat die Technik dieser Beispiele auf. Soulié macht Heine darauf aufmerksam, daß die Gesellschaft im neunzehnten Jahrhundert das „goldene Kalb“ anbetet, geradeso wie einst das Volk der Juden in der Wüste. Dazu paßte eine Antwort von Heine etwa wie: „Ja, so ist die menschliche Natur, die Jahrtausende haben an ihr nichts geändert“, oder irgend etwas anderes Beipflichtendes. Heine lenkt aber in seiner Antwort von dem angeregten Gedanken ab, er antwortet überhaupt nicht darauf, er bedient sich des Doppelsinnes, dessen die Phrase „goldenes Kalb“ fähig ist, um einen Seitenweg einzuschlagen, greift den einen Bestandteil der Phrase, das „Kalb“, auf und antwortet, als ob auf dieses der Akzent in der Rede Souliés gefallen wäre: „Oh, das ist kein Kalb mehr“ usw.[²¹](#freud-06-01-0752)
 
 <!-- id: freud-06-01-0752 -->
 
@@ -2580,9 +2586,11 @@ Siehe da, dieser Nachweis gelingt ganz leicht und deckt in der Tat die Technik d
 <!-- gw-status: collated -->
 <!-- gw-order: 224 -->
 <!-- gw-note-anchor: freud-06-01-0182 -->
+<!-- gw-note-number: 21 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0182) Die Antwort Heines ist eine Kombination von zwei Witztechniken, einer Ablenkung mit einer Anspielung. Er sagt ja nicht direkt: Das ist ein Ochs.
+> [21)](#freud-06-01-0182) Die Antwort Heines ist eine Kombination von zwei Witztechniken, einer Ablenkung mit einer Anspielung. Er sagt ja nicht direkt: Das ist ein Ochs.
 
 <!-- id: freud-06-01-0183 -->
 
@@ -2626,18 +2634,7 @@ Der zweite antwortet, als hätte die Frage gelautet: „Hast du g e n o m m e n 
 <!-- gw-order: 228 -->
 <!-- gw-type: body -->
 
-Der Wortlaut „genommen ein Bad?“ soll nur diese Verschiebung des Akzents ermöglichen. Lautete es: „Hast du gebadet?“ so wäre ja jede Verschiebung unmöglich. Die unwitzige Antwort wäre dann: „Gebadet? Was meinst du? Ich weiß nicht, was das ist‘“ Die Technik des Witzes aber liegt in der Verschiebung des Akzents von „Baden“ auf „nehmen“.[¹](#freud-06-01-0753)
-
-<!-- id: freud-06-01-0187 -->
-
-<a id="freud-06-01-0187"></a>
-
-<!-- gw-pages: 53,54 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 229 -->
-<!-- gw-type: body -->
-
-Kehren wir zum Beispiel „Lachs mit Mayonnaise“ als dem reinsten zurück. Das Neue an demselben darf uns nach verschiedenen Richtungen beschäftigen. Zunächst müssen wir die hier aufgedeckte Technik mit einem Namen belegen. Ich schlage vor, sie als Verschiebung zu bezeichnen, weil das Wesentliche an ihr die Ablenkung des Gedankenganges, die Verschiebung des psychischen Akzents auf ein anderes als das angefangene Thema ist. Sodann obliegt uns die Untersuchung, in welchem Verhältnis die Verschiebungstechnik zum Ausdruck des Witzes steht. Unser Beispiel (Lachs mit Mayonnaise) läßt uns erkennen, daß der Verschiebungswitz in hohem Grade unabhängig vom wörtlichen Ausdruck ist. Er hängt nicht am Worte, sondern am Gedankengange. Um ihn wegzuschaffen, fruchtet uns keine Ersetzung der Worte bei Festhaltung des Sinnes der Antwort. Die Reduktion ist nur möglich, wenn wir den Gedankengang abändern und den Feinschmecker auf den Vorwurf direkt antworten lassen, welchem er in der Fassung des Witzes ausgewichen ist. Die reduzierte Fassung würde dann lauten: „Was mir schmeckt, kann ich mir nicht versagen, und woher ich das Geld dafür nehme, ist mir gleichgültig. Da haben Sie die Erklärung, warum ich gerade heute Lachs mit Mayonnaise esse, nachdem Sie mir Geld geliehen haben.“ — Das wäre aber kein Witz, sondern ein Zynismus.
+Der Wortlaut „genommen ein Bad?“ soll nur diese Verschiebung des Akzents ermöglichen. Lautete es: „Hast du gebadet?“ so wäre ja jede Verschiebung unmöglich. Die unwitzige Antwort wäre dann: „Gebadet? Was meinst du? Ich weiß nicht, was das ist‘“ Die Technik des Witzes aber liegt in der Verschiebung des Akzents von „Baden“ auf „nehmen“.[²²](#freud-06-01-0753)
 
 <!-- id: freud-06-01-0753 -->
 
@@ -2645,11 +2642,24 @@ Kehren wir zum Beispiel „Lachs mit Mayonnaise“ als dem reinsten zurück. Das
 
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 230 -->
+<!-- gw-order: 229 -->
 <!-- gw-note-anchor: freud-06-01-0186 -->
+<!-- gw-note-number: 22 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0186) Das Wort „nehmen“ eignet sich infolge seiner vielseitigen Gebrauchsfähigkeiten sehr gut für die Herstellung von Wortspielen, von denen ich ein reines Beispiel zum Gegensatz gegen den obenstehenden Verschiebungswitz mitteilen will: „Ein bekannter Börsenspekulant und Bankdirektor geht mit einem Freunde über die Ringstraße spazieren. Vor einem Kaffeehaus macht er diesem den Vorschlag: ‚Gehen wir hinein und nehmen wir etwas.“ Der Freund hält ihn zurück: ‚Aber Herr Hofrat, es sind doch Leute darin.‘ “
+> [22)](#freud-06-01-0186) Das Wort „nehmen“ eignet sich infolge seiner vielseitigen Gebrauchsfähigkeiten sehr gut für die Herstellung von Wortspielen, von denen ich ein reines Beispiel zum Gegensatz gegen den obenstehenden Verschiebungswitz mitteilen will: „Ein bekannter Börsenspekulant und Bankdirektor geht mit einem Freunde über die Ringstraße spazieren. Vor einem Kaffeehaus macht er diesem den Vorschlag: ‚Gehen wir hinein und nehmen wir etwas.“ Der Freund hält ihn zurück: ‚Aber Herr Hofrat, es sind doch Leute darin.‘ “
+
+<!-- id: freud-06-01-0187 -->
+
+<a id="freud-06-01-0187"></a>
+
+<!-- gw-pages: 53,54 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 230 -->
+<!-- gw-type: body -->
+
+Kehren wir zum Beispiel „Lachs mit Mayonnaise“ als dem reinsten zurück. Das Neue an demselben darf uns nach verschiedenen Richtungen beschäftigen. Zunächst müssen wir die hier aufgedeckte Technik mit einem Namen belegen. Ich schlage vor, sie als Verschiebung zu bezeichnen, weil das Wesentliche an ihr die Ablenkung des Gedankenganges, die Verschiebung des psychischen Akzents auf ein anderes als das angefangene Thema ist. Sodann obliegt uns die Untersuchung, in welchem Verhältnis die Verschiebungstechnik zum Ausdruck des Witzes steht. Unser Beispiel (Lachs mit Mayonnaise) läßt uns erkennen, daß der Verschiebungswitz in hohem Grade unabhängig vom wörtlichen Ausdruck ist. Er hängt nicht am Worte, sondern am Gedankengange. Um ihn wegzuschaffen, fruchtet uns keine Ersetzung der Worte bei Festhaltung des Sinnes der Antwort. Die Reduktion ist nur möglich, wenn wir den Gedankengang abändern und den Feinschmecker auf den Vorwurf direkt antworten lassen, welchem er in der Fassung des Witzes ausgewichen ist. Die reduzierte Fassung würde dann lauten: „Was mir schmeckt, kann ich mir nicht versagen, und woher ich das Geld dafür nehme, ist mir gleichgültig. Da haben Sie die Erklärung, warum ich gerade heute Lachs mit Mayonnaise esse, nachdem Sie mir Geld geliehen haben.“ — Das wäre aber kein Witz, sondern ein Zynismus.
 
 <!-- id: freud-06-01-0188 -->
 
@@ -2726,18 +2736,7 @@ Eine ganz ähnliche Rolle spielt der Doppelsinn im Heineschen Witz über das „
 <!-- gw-order: 237 -->
 <!-- gw-type: body -->
 
-An dieser Stelle dürfen wir uns auf den Einwand gefaßt machen, daß uns vorgehalten werde, diese heikeln Unterscheidungen suchen auseinanderzureißen, was doch zusammengehöre. Gibt nicht jeder Doppelsinn Anlaß zu einer Verschiebung, zu einer Ablenkung des Gedankenganges von dem einen Sinn zum anderen? Und wir. sollten damit einverstanden sein, daß „Doppelsinn“ und „Verschiebung“ als Repräsentanten zweier ganz verschiedener Typen der Witztechnik aufgestellt werden? Nun, diese Beziehung zwischen Doppelsinn und Verschiebung besteht allerdings, aber sie hat mit unserer Unterscheidung der Witztechniken nichts zu tun. Beim Doppelsinn enthält der Witz nichts als ein mehrfacher Deutung fähiges Wort, welches dem Hörer gestattet, den Übergang von einem Gedanken zu einem anderen zu finden, den man etwa — mit einigem Zwang — einer Verschiebung gleichstellen kann. Beim Verschiebungswitz aber enthält der Witz selbst einen Gedankengang, in dem eine solche Verschiebung vollzogen ist; die Verschiebung gehört hier der Arbeit an, die den Witz hergestellt hat, nicht jener, die zu seinem Verständnis notwendig ist. Sollte uns dieser Unterschied nicht einleuchten, so haben wir an den Reduktionsversuchen ein nie versagendes Mittel, uns denselben greifbar vor Augen zu führen. Einen Wert wollen wir aber jenem Einwand nicht bestreiten. Wir werden durch ihn aufmerksam gemacht, daß wir die psychischen Vorgänge bei der Bildung des Witzes (die Witzarbeit) nicht mit den psychischen Vorgängen bei der Aufnahme des Witzes (die Verständnisarbeit) zusammenwerfen dürfen. Nur die ersteren[¹](#freud-06-01-0755) sind der Gegenstand unserer gegenwärtigen Untersuchung.[²](#freud-06-01-0756)
-
-<!-- id: freud-06-01-0195 -->
-
-<a id="freud-06-01-0195"></a>
-
-<!-- gw-pages: 56 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 238 -->
-<!-- gw-type: body -->
-
-Gibt es noch andere Beispiele der Verschiebungstechnik? Sie sind nicht leicht aufzufinden. Ein ganz reines Beispiel, dem auch die bei unserem Vorbild so sehr überbetonte Logik abgeht, ist folgender Witz:
+An dieser Stelle dürfen wir uns auf den Einwand gefaßt machen, daß uns vorgehalten werde, diese heikeln Unterscheidungen suchen auseinanderzureißen, was doch zusammengehöre. Gibt nicht jeder Doppelsinn Anlaß zu einer Verschiebung, zu einer Ablenkung des Gedankenganges von dem einen Sinn zum anderen? Und wir. sollten damit einverstanden sein, daß „Doppelsinn“ und „Verschiebung“ als Repräsentanten zweier ganz verschiedener Typen der Witztechnik aufgestellt werden? Nun, diese Beziehung zwischen Doppelsinn und Verschiebung besteht allerdings, aber sie hat mit unserer Unterscheidung der Witztechniken nichts zu tun. Beim Doppelsinn enthält der Witz nichts als ein mehrfacher Deutung fähiges Wort, welches dem Hörer gestattet, den Übergang von einem Gedanken zu einem anderen zu finden, den man etwa — mit einigem Zwang — einer Verschiebung gleichstellen kann. Beim Verschiebungswitz aber enthält der Witz selbst einen Gedankengang, in dem eine solche Verschiebung vollzogen ist; die Verschiebung gehört hier der Arbeit an, die den Witz hergestellt hat, nicht jener, die zu seinem Verständnis notwendig ist. Sollte uns dieser Unterschied nicht einleuchten, so haben wir an den Reduktionsversuchen ein nie versagendes Mittel, uns denselben greifbar vor Augen zu führen. Einen Wert wollen wir aber jenem Einwand nicht bestreiten. Wir werden durch ihn aufmerksam gemacht, daß wir die psychischen Vorgänge bei der Bildung des Witzes (die Witzarbeit) nicht mit den psychischen Vorgängen bei der Aufnahme des Witzes (die Verständnisarbeit) zusammenwerfen dürfen. Nur die ersteren[²³](#freud-06-01-0755) sind der Gegenstand unserer gegenwärtigen Untersuchung.[²⁴](#freud-06-01-0756)
 
 <!-- id: freud-06-01-0755 -->
 
@@ -2745,11 +2744,13 @@ Gibt es noch andere Beispiele der Verschiebungstechnik? Sie sind nicht leicht au
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 239 -->
+<!-- gw-order: 238 -->
 <!-- gw-note-anchor: freud-06-01-0194 -->
+<!-- gw-note-number: 23 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0194) Über die letzteren siehe die späteren Abschnitte.
+> [23)](#freud-06-01-0194) Über die letzteren siehe die späteren Abschnitte.
 
 <!-- id: freud-06-01-0756 -->
 
@@ -2757,11 +2758,24 @@ Gibt es noch andere Beispiele der Verschiebungstechnik? Sie sind nicht leicht au
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 240 -->
+<!-- gw-order: 239 -->
 <!-- gw-note-anchor: freud-06-01-0194 -->
+<!-- gw-note-number: 24 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-06-01-0194) Vielleicht sind hier einige Worte zur weiteren Klärung nicht überflüssig: Die Verschiebung findet regelmäßig statt zwischen einer Rede und einer Antwort, welche den Gedankengang nach anderer Richtung fortsetzt, als er in der Rede begonnen wurde. Die Berechtigung, Verschiebung von Doppelsinn zu sondern, geht am schönsten aus den Beispielen hervor, in denen sich beide kombinieren, wo also der Wortlaut der Rede einen Doppelsinn zuläßt, der vom Redner nicht beabsichtigt ist, aber der Antwort den Weg zur Verschiebung weist, (Siehe die Beispiele.)
+> [24)](#freud-06-01-0194) Vielleicht sind hier einige Worte zur weiteren Klärung nicht überflüssig: Die Verschiebung findet regelmäßig statt zwischen einer Rede und einer Antwort, welche den Gedankengang nach anderer Richtung fortsetzt, als er in der Rede begonnen wurde. Die Berechtigung, Verschiebung von Doppelsinn zu sondern, geht am schönsten aus den Beispielen hervor, in denen sich beide kombinieren, wo also der Wortlaut der Rede einen Doppelsinn zuläßt, der vom Redner nicht beabsichtigt ist, aber der Antwort den Weg zur Verschiebung weist, (Siehe die Beispiele.)
+
+<!-- id: freud-06-01-0195 -->
+
+<a id="freud-06-01-0195"></a>
+
+<!-- gw-pages: 56 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 240 -->
+<!-- gw-type: body -->
+
+Gibt es noch andere Beispiele der Verschiebungstechnik? Sie sind nicht leicht aufzufinden. Ein ganz reines Beispiel, dem auch die bei unserem Vorbild so sehr überbetonte Logik abgeht, ist folgender Witz:
 
 <!-- id: freud-06-01-0196 -->
 
@@ -2816,7 +2830,21 @@ Mehr Schwierigkeiten. bietet ein anderes, in seiner Technik recht undurchsichtig
 <!-- gw-order: 245 -->
 <!-- gw-type: body -->
 
-Der Doppelsinn liegt in dem Worte „Leben“ und die Verschiebung besteht darin, daß der Schadchen sich von dem gemeinen Sinn des Wortes, in dem es den Gegensatz zu „Tod“ bildet, auf den Sinn wirft, den das Wort in der Redensart: Das ist kein Leben, hat. Er erklärt dabei seine damalige Äußerung nachträglich für doppelsinnig, obwohl diese mehrfache Bedeutung gerade hier recht fernliegt. Soweit wäre die Technik ähnlich wie im Witz vom „goldenen Kalb“ und im „Badewitz“. Aber es ist hier noch ein anderes Moment zu beachten, welches durch seine Vordringlichkeit das Verständnis der Technik stört. Man könnte sagen, dieser Witz sei ein „charakterisierender“, er bemüht sich, die für den Heiratsvermittler charakteristische Mischung von verlogener Dreistigkeit und schlagfertigem Witz durch ein Beispiel zu illustrieren. Wir werden hören, daß dies nur die Schauseite, die Fassade, des Witzes ist; sein Sinn, d. h. seine Absicht ist eine andere. Wir schieben es auch auf, eine Reduktion von ihm zu versuchen.[¹](#freud-06-01-0757)
+Der Doppelsinn liegt in dem Worte „Leben“ und die Verschiebung besteht darin, daß der Schadchen sich von dem gemeinen Sinn des Wortes, in dem es den Gegensatz zu „Tod“ bildet, auf den Sinn wirft, den das Wort in der Redensart: Das ist kein Leben, hat. Er erklärt dabei seine damalige Äußerung nachträglich für doppelsinnig, obwohl diese mehrfache Bedeutung gerade hier recht fernliegt. Soweit wäre die Technik ähnlich wie im Witz vom „goldenen Kalb“ und im „Badewitz“. Aber es ist hier noch ein anderes Moment zu beachten, welches durch seine Vordringlichkeit das Verständnis der Technik stört. Man könnte sagen, dieser Witz sei ein „charakterisierender“, er bemüht sich, die für den Heiratsvermittler charakteristische Mischung von verlogener Dreistigkeit und schlagfertigem Witz durch ein Beispiel zu illustrieren. Wir werden hören, daß dies nur die Schauseite, die Fassade, des Witzes ist; sein Sinn, d. h. seine Absicht ist eine andere. Wir schieben es auch auf, eine Reduktion von ihm zu versuchen.[²⁵](#freud-06-01-0757)
+
+<!-- id: freud-06-01-0757 -->
+
+<a id="freud-06-01-0757"></a>
+
+<!-- gw-pages: 58 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 246 -->
+<!-- gw-note-anchor: freud-06-01-0200 -->
+<!-- gw-note-number: 25 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [25)](#freud-06-01-0200) Siehe unten Abschnitt III.
 
 <!-- id: freud-06-01-0201 -->
 
@@ -2824,7 +2852,7 @@ Der Doppelsinn liegt in dem Worte „Leben“ und die Verschiebung besteht darin
 
 <!-- gw-pages: 58 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 246 -->
+<!-- gw-order: 247 -->
 <!-- gw-type: body -->
 
 Nach diesen komplizierten und schwierig zu analysierenden Beispielen wird es uns wiederum Befriedigung bereiten, wenn wir in einem Falle ein völlig reines und durchsichtiges Vorbild eines „Verschiebungswitzes“ zu erkennen vermögen. Ein Schnorrer trägt dem reichen Baron seine Bitte um Gewährung einer Unterstützung für die Reise nach Ostende vor; die Ärzte hätten ihm Seebäder zur Herstellung seiner Gesundheit empfohlen. „Gut, ich will Ihnen etwas dazu geben,“ ‘meint der Reiche, „aber müssen Sie gerade nach Ostende gehen, dem teuersten aller Seebäder?“ — „Herr Baron,“ lautet die zurechtweisende Antwort, „für meine Gesundheit ist mir nichts zu teuer.“ — Gewiß, ein richtiger Standpunkt, nur eben nicht richtig für den Bittsteller. Die Antwort ist vom Standpunkt eines reichen Mannes gegeben. Der Schnorrer benimmt sich, als wäre es sein eigenes Geld, das er für seine Gesundheit opfern soll, als gingen Geld und Gesundheit die nämliche Person an.
@@ -2835,22 +2863,10 @@ Nach diesen komplizierten und schwierig zu analysierenden Beispielen wird es uns
 
 <!-- gw-pages: 58,59 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 247 -->
+<!-- gw-order: 248 -->
 <!-- gw-type: body -->
 
 Knüpfen wir nun von neuem an das so lehrreiche Beispiel „Lachs mit Mayonnaise“ an. Es kehrte uns gleichfalls eine Schauseite zu, an welcher ein auffälliges Aufgebot von logischer Arbeit zu bemerken war, und wir haben durch die Analyse erfahren, daß diese Logik einen Denkfehler, nämlich eine Verschiebung des Gedankenganges zu verdecken hatte. Von hier aus mögen wir, wenn auch nur auf dem Wege der Kontrastverknüpfung, an andere Witze gemahnt werden, die ganz im Gegenteil etwas Widersinniges, einen Unsinn, eine Dummheit unverhüllt zur Schau stellen. Wir werden neugierig sein, worin die Technik dieser Witze bestehen mag.
-
-<!-- id: freud-06-01-0757 -->
-
-<a id="freud-06-01-0757"></a>
-
-<!-- gw-pages: 58 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 248 -->
-<!-- gw-note-anchor: freud-06-01-0200 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0200) Siehe unten Abschnitt III.
 
 <!-- id: freud-06-01-0203 -->
 
@@ -3092,7 +3108,21 @@ Ein Herr kommt in eine Konditorei und läßt sich eine Torte geben; bringt diese
 <!-- gw-order: 270 -->
 <!-- gw-type: body -->
 
-Auch dieses Geschichtchen trägt den Schein von Logik zur Schau, den wir als geeignete Fassade für einen Denkfehler bereits kennen. Der Fehler liegt offenbar darin, daß der schlaue Kunde zwischen dem Zurückgeben der Torte und dem Dafürnehmen des Likörs eine Beziehung herstellt, die nicht besteht. Der Sachverhalt zerfällt vielmehr in zwei Vorgänge, die für den Verkäufer voneinander unabhängig sind, nur in seiner eigenen Absicht im Verhältnisse ‚des Ersatzes stehen. Er hat zuerst die Torte genommen und zurückgegeben, für die er also nichts schuldig ist, dann nimmt er den Likör, und den ist er schuldig zu bezahlen. Man kann sagen, der Kunde wende die Relation „dafür“ doppelsinnig an; richtiger, er stelle vermittels eines Doppelsinnes eine Verbindung her, die sachlich nicht stichhaltig ist.[¹](#freud-06-01-0758)
+Auch dieses Geschichtchen trägt den Schein von Logik zur Schau, den wir als geeignete Fassade für einen Denkfehler bereits kennen. Der Fehler liegt offenbar darin, daß der schlaue Kunde zwischen dem Zurückgeben der Torte und dem Dafürnehmen des Likörs eine Beziehung herstellt, die nicht besteht. Der Sachverhalt zerfällt vielmehr in zwei Vorgänge, die für den Verkäufer voneinander unabhängig sind, nur in seiner eigenen Absicht im Verhältnisse ‚des Ersatzes stehen. Er hat zuerst die Torte genommen und zurückgegeben, für die er also nichts schuldig ist, dann nimmt er den Likör, und den ist er schuldig zu bezahlen. Man kann sagen, der Kunde wende die Relation „dafür“ doppelsinnig an; richtiger, er stelle vermittels eines Doppelsinnes eine Verbindung her, die sachlich nicht stichhaltig ist.[²⁶](#freud-06-01-0758)
+
+<!-- id: freud-06-01-0758 -->
+
+<a id="freud-06-01-0758"></a>
+
+<!-- gw-pages: 64 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 271 -->
+<!-- gw-note-anchor: freud-06-01-0224 -->
+<!-- gw-note-number: 26 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [26)](#freud-06-01-0224) Eine ähnliche Unsinnstechnik ergibt sich, wenn der Witz einen Zusammenhang aufrecht erhalten will, der durch die besonderen Bedingungen seines Inhalts aufgehoben erscheint. Dazu gehört Lichtenbergs Messer ohne Klinge, wo der Stiel fehlt. Ähnlich der von J. Falke (l. c.) erzählte Witz: „Ist das die Stelle, wo der Duke of Wellington diese Worte gesprochen hat?“ — Ja, das ist die Stelle, aber die Worte hat er nie gesprochen.
 
 <!-- id: freud-06-01-0225 -->
 
@@ -3100,7 +3130,7 @@ Auch dieses Geschichtchen trägt den Schein von Logik zur Schau, den wir als gee
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 271 -->
+<!-- gw-order: 272 -->
 <!-- gw-type: body -->
 
 Es ist nun die Gelegenheit da, ein nicht unwichtiges Bekenntnis abzulegen. Wir beschäftigen uns hier mit der Erforschung der Technik des Witzes an Beispielen und sollten also sicher sein, daß die von uns gewählten Beispiele wirklich richtige Witze sind. Es steht aber so, daß wir in einer Reihe von Fällen ins Schwanken geraten, ob das betreffende Beispiel ein Witz genannt werden darf oder nicht. Ein Kriterium steht uns ja nicht zu Gebote, ehe die Untersuchung ein solches ergeben hat; der Sprachgebrauch ist unzuverlässig und bedarf selbst der Prüfung auf seine Berechtigung; wir können uns bei der Entscheidung auf nichts anderes stützen als auf eine gewisse „Empfindung“, welche wir dahin interpretieren dürfen, daß sich in unserem Urteilen die Entscheidung nach bestimmten Kriterien vollziehe, die unserer Erkenntnis noch nicht zugänglich sind. Für eine zureichende Begründung werden wir die Berufung auf diese „Empfindung“ nicht ausgeben dürfen. Bei dem letzterwähnten Beispiel werden wir nun zweifeln müssen, ob wir es als Witz darstellen dürfen, als einen sophistischen Witz etwa, oder als ein Sophisma schlechtweg. Wir wissen eben noch nicht, worin der Charakter des Witzes liegt.
@@ -3111,22 +3141,10 @@ Es ist nun die Gelegenheit da, ein nicht unwichtiges Bekenntnis abzulegen. Wir b
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 272 -->
+<!-- gw-order: 273 -->
 <!-- gw-type: body -->
 
 Hingegen ist das nächstfolgende Beispiel, welches den sozusagen komplementären Denkfehler aufweist, ein unzweifelhafter Witz. Es ist wiederum eine Heiratsvermittlergeschichte:
-
-<!-- id: freud-06-01-0758 -->
-
-<a id="freud-06-01-0758"></a>
-
-<!-- gw-pages: 64 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 273 -->
-<!-- gw-note-anchor: freud-06-01-0224 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0224) Eine ähnliche Unsinnstechnik ergibt sich, wenn der Witz einen Zusammenhang aufrecht erhalten will, der durch die besonderen Bedingungen seines Inhalts aufgehoben erscheint. Dazu gehört Lichtenbergs Messer ohne Klinge, wo der Stiel fehlt. Ähnlich der von J. Falke (l. c.) erzählte Witz: „Ist das die Stelle, wo der Duke of Wellington diese Worte gesprochen hat?“ — Ja, das ist die Stelle, aber die Worte hat er nie gesprochen.
 
 <!-- id: freud-06-01-0227 -->
 
@@ -3214,7 +3232,21 @@ Der Schein von Logik ist hier recht dünn, und niemand wird dem bereits „ferti
 <!-- gw-order: 281 -->
 <!-- gw-type: body -->
 
-Im Tempel zu Krakau sitzt der große Rabbi N. und betet mit seinen Schülern. Er stößt plötzlich einen Schrei aus und äußert, von den besorgten Schülern befragt: „Eben jetzt ist der große Rabbi L. in Lemberg gestorben.“ Die Gemeinde legt Trauer um den Verstorbenen an. Im Laufe der nächsten Tage werden nun die aus Lemberg Ankommenden befragt, wie der Rabbi gestorben, was ihm gefehlt, aber sie wissen nichts davon, sie haben ihn im besten Wohlbefinden verlassen. Es stellt sich endlich als ganz gesichert heraus, daß Rabbi L. in Lemberg nicht zu jener Stunde gestorben ist, in der Rabbi N. seinen Tod telepathisch verspürte, da er immer noch weiter lebt. Ein Fremder ergreift die Gelegenheit, einen Schüler des Krakauer Rabbi mit dieser Begebenheit aufzuziehen. „Es war doch eine große Blamage von eurem Rabbi, daß er damals den Rabbi L. in Lemberg sterben gesehen hat. Der Mann lebt noch heute.“ „Macht nichts,“ erwidert der Schüler, „der Kück[¹](#freud-06-01-0759) von Krakau bis nach Lemberg war doch großartig.“
+Im Tempel zu Krakau sitzt der große Rabbi N. und betet mit seinen Schülern. Er stößt plötzlich einen Schrei aus und äußert, von den besorgten Schülern befragt: „Eben jetzt ist der große Rabbi L. in Lemberg gestorben.“ Die Gemeinde legt Trauer um den Verstorbenen an. Im Laufe der nächsten Tage werden nun die aus Lemberg Ankommenden befragt, wie der Rabbi gestorben, was ihm gefehlt, aber sie wissen nichts davon, sie haben ihn im besten Wohlbefinden verlassen. Es stellt sich endlich als ganz gesichert heraus, daß Rabbi L. in Lemberg nicht zu jener Stunde gestorben ist, in der Rabbi N. seinen Tod telepathisch verspürte, da er immer noch weiter lebt. Ein Fremder ergreift die Gelegenheit, einen Schüler des Krakauer Rabbi mit dieser Begebenheit aufzuziehen. „Es war doch eine große Blamage von eurem Rabbi, daß er damals den Rabbi L. in Lemberg sterben gesehen hat. Der Mann lebt noch heute.“ „Macht nichts,“ erwidert der Schüler, „der Kück[²⁷](#freud-06-01-0759) von Krakau bis nach Lemberg war doch großartig.“
+
+<!-- id: freud-06-01-0759 -->
+
+<a id="freud-06-01-0759"></a>
+
+<!-- gw-pages: 67 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 282 -->
+<!-- gw-note-anchor: freud-06-01-0234 -->
+<!-- gw-note-number: 27 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [27)](#freud-06-01-0234) „Kück“ von „gucken“, also Blick, Fernblick.
 
 <!-- id: freud-06-01-0235 -->
 
@@ -3222,7 +3254,7 @@ Im Tempel zu Krakau sitzt der große Rabbi N. und betet mit seinen Schülern. Er
 
 <!-- gw-pages: 67 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 282 -->
+<!-- gw-order: 283 -->
 <!-- gw-type: body -->
 
 Hier wird der beiden letzten Beispielen gemeinsame Denkfehler unverhüllt eingestanden. Der Wert der Phantasievorstellung wird gegen die Realität ungebührlich erhoben, die Möglichkeit fast der Wirklichkeit gleichgestellt. Der Fernblick über die Krakau von Lemberg trennende Länderstrecke wäre eine imposante telepathische Leistung, wenn er etwas Wahres ergeben hätte, aber darauf kommt es dem Schüler nicht an. Es wäre doch möglich gewesen, daß der Rabbi in Lemberg in jenem Moment gestorben wäre, in dem der Krakauer Rabbi seinen Tod verkündete, und dem Schüler verschiebt sich der Akzent von der Bedingung,. unter der die Leistung des Lehrers bewundernswert ist, zur unbedingten Bewunderung dieser Leistung. „In magnis rebus voluisse sat est“ bezeugt einen ähnlichen Standpunkt. Ebenso wie in diesem Beispiel von der Realität abgesehen wird zugunsten der Möglichkeit, so mutet im vorigen der Heiratsvermittler dem Bewerber zu,. die Möglichkeit, daß eine Frau durch einen Unfall lahm werden kann, als das bei weitem Bedeutsamere ins Auge zu fassen, wogegen die Frage, ob sie wirklich lahm ist oder nicht, ganz zurücktreten soll.
@@ -3233,22 +3265,10 @@ Hier wird der beiden letzten Beispielen gemeinsame Denkfehler unverhüllt einges
 
 <!-- gw-pages: 67,68 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 283 -->
+<!-- gw-order: 284 -->
 <!-- gw-type: body -->
 
 Dieser Gruppe der sophistischen Denkfehler reiht sich eine interessante andere an, in welcher man den Denkfehler als einen automatischen bezeichnen kann. Es ist vielleicht nur eine Laune des Zufalls, daß alle Beispiele, die ich aus dieser neuen Gruppe anführen werde, wiederum den Schadchengeschichten angehören:
-
-<!-- id: freud-06-01-0759 -->
-
-<a id="freud-06-01-0759"></a>
-
-<!-- gw-pages: 67 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 284 -->
-<!-- gw-note-anchor: freud-06-01-0234 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0234) „Kück“ von „gucken“, also Blick, Fernblick.
 
 <!-- id: freud-06-01-0237 -->
 
@@ -3391,7 +3411,7 @@ Da diese Witze eher fein als stark zu nennen sind und mit wenig aufdringlichen M
 <!-- gw-order: 297 -->
 <!-- gw-type: body -->
 
-Es ist unvermeidlich, daß wir durch diese Beispiele an eine früher behandelte Gruppe gemahnt werden, welche sich durch die „mehrfache Verwendung desselben Materials“ auszeichnet. Das letzte Beispiel besonders wird uns veranlassen, die Frage aufzuwerfen, warum wir es nicht dort angereiht haben, anstatt es hier in neuem Zusammenhange aufzuführen. Die Erfahrung wird wieder durch ihren eigenen Wortlaut beschrieben, wie an jener Stelle die Eifersucht (vgl. S. 35). Auch würde ich mich gegen diese Zuweisung nicht viel sträuben. An den beiden anderen Beispielen, meine ich aber, die ja ähnlichen Charakters sind, ist ein anderes Moment auffälliger und bedeutsamer als die mehrfache Verwendung derselben Worte, der hier alles an Doppelsinn Streifende abgeht. Und zwar möchte ich hervorheben, daß hier neue und unerwartete Einheiten hergestellt sind, Beziehungen von Vorstellungen zueinander, und Definitionen durcheinander oder durch die Beziehung auf ein gemeinsames Drittes. Ich möchte diesen Vorgang Unifizierung heißen; er ist offenbar der Verdichtung durch Zusammendrängung in die nämlichen Worte analog. So werden die zwei Hälften des menschlichen Lebens durch eine zwischen ihnen entdeckte gegenseitige Beziehung beschrieben; in der ersten wünscht man die zweite herbei, in der zweiten die erste zurück. Es sind, genauer gesagt, zwei sehr ähnliche Beziehungen zueinander, die zur Darstellung gewählt wurden. Der Ähnlichkeit der Beziehungen entspricht dann die Ähnlichkeit der Worte, welche uns eben an die mehrfache Verwendung des nämlichen Materials mahnen konnte (herbei-wünschen — zurückwünschen). In dem Witz von Lichtenberg sind der Januar und die ihm gegenübergestellten Monate durch eine wiederum modifizierte Beziehung zu etwas Drittem charakterisiert; dies sind die Glückwünsche, die man in dem einen Monat empfängt und die sich in den anderen nicht erfüllen. Der Unterschied von der mehrfachen Verwendung des gleichen Materials, die sich ja dem Doppelsinn annähert, ist hier recht deutlich.[¹](#freud-06-01-0760)
+Es ist unvermeidlich, daß wir durch diese Beispiele an eine früher behandelte Gruppe gemahnt werden, welche sich durch die „mehrfache Verwendung desselben Materials“ auszeichnet. Das letzte Beispiel besonders wird uns veranlassen, die Frage aufzuwerfen, warum wir es nicht dort angereiht haben, anstatt es hier in neuem Zusammenhange aufzuführen. Die Erfahrung wird wieder durch ihren eigenen Wortlaut beschrieben, wie an jener Stelle die Eifersucht (vgl. S. 35). Auch würde ich mich gegen diese Zuweisung nicht viel sträuben. An den beiden anderen Beispielen, meine ich aber, die ja ähnlichen Charakters sind, ist ein anderes Moment auffälliger und bedeutsamer als die mehrfache Verwendung derselben Worte, der hier alles an Doppelsinn Streifende abgeht. Und zwar möchte ich hervorheben, daß hier neue und unerwartete Einheiten hergestellt sind, Beziehungen von Vorstellungen zueinander, und Definitionen durcheinander oder durch die Beziehung auf ein gemeinsames Drittes. Ich möchte diesen Vorgang Unifizierung heißen; er ist offenbar der Verdichtung durch Zusammendrängung in die nämlichen Worte analog. So werden die zwei Hälften des menschlichen Lebens durch eine zwischen ihnen entdeckte gegenseitige Beziehung beschrieben; in der ersten wünscht man die zweite herbei, in der zweiten die erste zurück. Es sind, genauer gesagt, zwei sehr ähnliche Beziehungen zueinander, die zur Darstellung gewählt wurden. Der Ähnlichkeit der Beziehungen entspricht dann die Ähnlichkeit der Worte, welche uns eben an die mehrfache Verwendung des nämlichen Materials mahnen konnte (herbei-wünschen — zurückwünschen). In dem Witz von Lichtenberg sind der Januar und die ihm gegenübergestellten Monate durch eine wiederum modifizierte Beziehung zu etwas Drittem charakterisiert; dies sind die Glückwünsche, die man in dem einen Monat empfängt und die sich in den anderen nicht erfüllen. Der Unterschied von der mehrfachen Verwendung des gleichen Materials, die sich ja dem Doppelsinn annähert, ist hier recht deutlich.[²⁸](#freud-06-01-0760)
 
 <!-- id: freud-06-01-0760 -->
 
@@ -3401,28 +3421,74 @@ Es ist unvermeidlich, daß wir durch diese Beispiele an eine früher behandelte 
 <!-- gw-status: collated -->
 <!-- gw-order: 298 -->
 <!-- gw-note-anchor: freud-06-01-0249 -->
+<!-- gw-note-number: 28 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0249) Ich will mich der früher erwähnten eigentümlichen Negativrelation des Witzes zum Rätsel, daß der eine verbirgt, was das andere zur Schau stellt, bedienen, um die „Unifizierung‘ besser, als obige Beispiele es gestatten, zu beschreiben. Viele der Rätsel, mit deren Produktion sich der Philosoph G. Th. Fechner die Zeit seiner Erblindung vertrieb, zeichnen sich durch einen hohen Grad von Unifizierung aus, der ihnen einen besonderen Reiz verleiht. Man nehme z. B. das schöne Rätsel Nr. 203 (Rätselbüchlein von Dr. Mises. Vierte vermehrte Auflage, Jahreszahl nicht angegeben):
-
-<!-- gw-navigation -->
-[↪](#freud-06-01-0762) [↪](#freud-06-01-0763) [↪](#freud-06-01-0764) [↪](#freud-06-01-0771) [↪](#freud-06-01-0772) [↪](#freud-06-01-0775) [↪](#freud-06-01-0776)
-
-<!-- id: freud-06-01-0762 -->
-
-<a id="freud-06-01-0762"></a>
-
-<!-- gw-pages: 71 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 299 -->
-<!-- gw-note-anchor: freud-06-01-0249 -->
-<!-- gw-note-head: freud-06-01-0760 -->
-<!-- gw-type: note -->
-
-> „Die beiden ersten finden ihre Ruhestätte<br>Im Paar der andern, und das Ganze macht ihr Bette.“
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0760)
+> [28)](#freud-06-01-0249) Ich will mich der früher erwähnten eigentümlichen Negativrelation des Witzes zum Rätsel, daß der eine verbirgt, was das andere zur Schau stellt, bedienen, um die „Unifizierung‘ besser, als obige Beispiele es gestatten, zu beschreiben. Viele der Rätsel, mit deren Produktion sich der Philosoph G. Th. Fechner die Zeit seiner Erblindung vertrieb, zeichnen sich durch einen hohen Grad von Unifizierung aus, der ihnen einen besonderen Reiz verleiht. Man nehme z. B. das schöne Rätsel Nr. 203 (Rätselbüchlein von Dr. Mises. Vierte vermehrte Auflage, Jahreszahl nicht angegeben):
+>
+> <!-- id: freud-06-01-0762 -->
+> <!-- gw-pages: 71 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 299 -->
+> <!-- gw-note-anchor: freud-06-01-0249 -->
+> <!-- gw-note-head: freud-06-01-0760 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0762"></a>„Die beiden ersten finden ihre Ruhestätte<br>Im Paar der andern, und das Ganze macht ihr Bette.“
+>
+> <!-- id: freud-06-01-0763 -->
+> <!-- gw-pages: 72 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 300 -->
+> <!-- gw-note-anchor: freud-06-01-0249 -->
+> <!-- gw-note-head: freud-06-01-0760 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0763"></a>Von den beiden Silbenpaaren, die zu erraten sind, ist nichts angegeben als eine Beziehung zueinander, und vom Ganzen nur eine solche zum ersten Paar. (Die Auflösung lautet: Totengräber.) Oder folgende zwei Beispiele von Beschreibung durch Relation zu dem nämlichen oder wenig modifizierten dritten:
+>
+> <!-- id: freud-06-01-0764 -->
+> <!-- gw-pages: 72 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 301 -->
+> <!-- gw-note-anchor: freud-06-01-0249 -->
+> <!-- gw-note-head: freud-06-01-0760 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0764"></a>Nr. 170. „Die erste Silb’ hat Zähn’ und Haare,<br>Die zweite Zähne in den Haaren.<br>Wer auf den Zähnen nicht hat Haare,<br>Vom Ganzen kaufe keine Ware.“ (Roßkamm.)
+>
+> <!-- id: freud-06-01-0771 -->
+> <!-- gw-pages: 72 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 302 -->
+> <!-- gw-note-anchor: freud-06-01-0249 -->
+> <!-- gw-note-head: freud-06-01-0760 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0771"></a>Nr. 168. „Die erste Silbe frißt,<br>Die andere Silbe ißt,<br>Die dritte wird gefressen,<br>Das Ganze wird gegessen.“ (Sauerkraut.)
+>
+> <!-- id: freud-06-01-0772 -->
+> <!-- gw-pages: 72 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 303 -->
+> <!-- gw-note-anchor: freud-06-01-0249 -->
+> <!-- gw-note-head: freud-06-01-0760 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0772"></a>Die vollendetste Unifizierung findet sich in einem Rätsel von Schleiermacher, das man nicht anders als witzig heißen kann:
+>
+> <!-- id: freud-06-01-0775 -->
+> <!-- gw-pages: 72 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 304 -->
+> <!-- gw-note-anchor: freud-06-01-0249 -->
+> <!-- gw-note-head: freud-06-01-0760 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0775"></a>„Von der letzten umschlungen<br>Schwebt das vollendete Ganze<br>Zu den zwei ersten empor.“ (Galgenstrick.)
+>
+> <!-- id: freud-06-01-0776 -->
+> <!-- gw-pages: 72 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 305 -->
+> <!-- gw-note-anchor: freud-06-01-0249 -->
+> <!-- gw-note-head: freud-06-01-0760 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0776"></a>Die größte Mehrzahl aller Silbenrätsel ist der Unifizierung bar, d. h. das Merkmal, aus dem die eine Silbe erraten werden soll, ist ganz unabhängig von dem für die zweite, dritte Silbe und wiederum von dem Anhaltspunkt fürs selbständige Erraten des Ganzen.
 
 <!-- id: freud-06-01-0251 -->
 
@@ -3430,7 +3496,7 @@ Es ist unvermeidlich, daß wir durch diese Beispiele an eine früher behandelte 
 
 <!-- gw-pages: 72 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 300 -->
+<!-- gw-order: 306 -->
 <!-- gw-type: body -->
 
 Ein schönes Beispiel von Unifizierungswitz, das der Erläuterung nicht bedarf, ist folgendes:
@@ -3441,7 +3507,7 @@ Ein schönes Beispiel von Unifizierungswitz, das der Erläuterung nicht bedarf, 
 
 <!-- gw-pages: 72 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 301 -->
+<!-- gw-order: 307 -->
 <!-- gw-type: body -->
 
 Der französische Odendichter J. B. Rousseau schrieb eine Ode an die Nachwelt (à la postérité); Voltaire fand, daß der Wert des Gedichtes dasselbe keineswegs berechtige, auf die Nachwelt zu kommen, und sagte witzig: „Dieses Gedicht wird nicht an seine Adresse gelangen.“ (Nach K. Fischer.)
@@ -3452,7 +3518,7 @@ Der französische Odendichter J. B. Rousseau schrieb eine Ode an die Nachwelt (�
 
 <!-- gw-pages: 72 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 302 -->
+<!-- gw-order: 308 -->
 <!-- gw-type: body -->
 
 Das letzte Beispiel kann uns darauf aufmerksam machen, daß es wesentlich die Unifizierung ist, welche den sogenannt schlagfertigen Witzen zugrunde liegt. Die Schlagfertigkeit besteht ja im Eingehen der Abwehr auf die Aggression, im „Umkehren des Spießes“, im „Bezahlen mit gleicher Münze“, also in Herstellung einer unerwarteten Einheit zwischen Angriff und Gegenangriff.
@@ -3463,106 +3529,10 @@ Das letzte Beispiel kann uns darauf aufmerksam machen, daß es wesentlich die Un
 
 <!-- gw-pages: 72,73 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 303 -->
+<!-- gw-order: 309 -->
 <!-- gw-type: body -->
 
 Z. B.: Bäcker zum Wirt, der einen schwärenden Finger hat: „Der ist dir wohl in dein Bier hineingekommen?“ Wirt: „Das nicht, aber es ist mir eine von deinen Semmeln unter den Nagel geraten.“ (Nach Überhorst, Das Komische, II, 1900.)
-
-<!-- id: freud-06-01-0763 -->
-
-<a id="freud-06-01-0763"></a>
-
-<!-- gw-pages: 72 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 304 -->
-<!-- gw-note-anchor: freud-06-01-0249 -->
-<!-- gw-note-head: freud-06-01-0760 -->
-<!-- gw-type: note -->
-
-> Von den beiden Silbenpaaren, die zu erraten sind, ist nichts angegeben als eine Beziehung zueinander, und vom Ganzen nur eine solche zum ersten Paar. (Die Auflösung lautet: Totengräber.) Oder folgende zwei Beispiele von Beschreibung durch Relation zu dem nämlichen oder wenig modifizierten dritten:
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0760)
-
-<!-- id: freud-06-01-0764 -->
-
-<a id="freud-06-01-0764"></a>
-
-<!-- gw-pages: 72 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 305 -->
-<!-- gw-note-anchor: freud-06-01-0249 -->
-<!-- gw-note-head: freud-06-01-0760 -->
-<!-- gw-type: note -->
-
-> Nr. 170. „Die erste Silb’ hat Zähn’ und Haare,<br>Die zweite Zähne in den Haaren.<br>Wer auf den Zähnen nicht hat Haare,<br>Vom Ganzen kaufe keine Ware.“ (Roßkamm.)
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0760)
-
-<!-- id: freud-06-01-0771 -->
-
-<a id="freud-06-01-0771"></a>
-
-<!-- gw-pages: 72 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 306 -->
-<!-- gw-note-anchor: freud-06-01-0249 -->
-<!-- gw-note-head: freud-06-01-0760 -->
-<!-- gw-type: note -->
-
-> Nr. 168. „Die erste Silbe frißt,<br>Die andere Silbe ißt,<br>Die dritte wird gefressen,<br>Das Ganze wird gegessen.“ (Sauerkraut.)
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0760)
-
-<!-- id: freud-06-01-0772 -->
-
-<a id="freud-06-01-0772"></a>
-
-<!-- gw-pages: 72 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 307 -->
-<!-- gw-note-anchor: freud-06-01-0249 -->
-<!-- gw-note-head: freud-06-01-0760 -->
-<!-- gw-type: note -->
-
-> Die vollendetste Unifizierung findet sich in einem Rätsel von Schleiermacher, das man nicht anders als witzig heißen kann:
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0760)
-
-<!-- id: freud-06-01-0775 -->
-
-<a id="freud-06-01-0775"></a>
-
-<!-- gw-pages: 72 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 308 -->
-<!-- gw-note-anchor: freud-06-01-0249 -->
-<!-- gw-note-head: freud-06-01-0760 -->
-<!-- gw-type: note -->
-
-> „Von der letzten umschlungen<br>Schwebt das vollendete Ganze<br>Zu den zwei ersten empor.“ (Galgenstrick.)
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0760)
-
-<!-- id: freud-06-01-0776 -->
-
-<a id="freud-06-01-0776"></a>
-
-<!-- gw-pages: 72 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 309 -->
-<!-- gw-note-anchor: freud-06-01-0249 -->
-<!-- gw-note-head: freud-06-01-0760 -->
-<!-- gw-type: note -->
-
-> Die größte Mehrzahl aller Silbenrätsel ist der Unifizierung bar, d. h. das Merkmal, aus dem die eine Silbe erraten werden soll, ist ganz unabhängig von dem für die zweite, dritte Silbe und wiederum von dem Anhaltspunkt fürs selbständige Erraten des Ganzen.
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0760)
 
 <!-- id: freud-06-01-0255 -->
 
@@ -3727,7 +3697,21 @@ Die Reduktion dieses irischen Witzes würde lauten: Unverschämt, was diese Wach
 <!-- gw-order: 324 -->
 <!-- gw-type: body -->
 
-Von diesem Beispiel ist es nicht weit zu einer kleinen Gruppe, die man als Überbietungswitze benennen könnte. In ihnen wird das „Ja“, welches in der Reduktion am Platze wäre, durch ein „Nein“ ersetzt, das aber mit einem noch verstärkten „Ja“ infolge seines Inhalts gleichwertig ist, und ebenso im umgekehrten Falle. Der Widerspruch steht an Stelle einer Bestätigung mit Überbietung; so z. B. das Epigramm von Lessing:[¹](#freud-06-01-0778)
+Von diesem Beispiel ist es nicht weit zu einer kleinen Gruppe, die man als Überbietungswitze benennen könnte. In ihnen wird das „Ja“, welches in der Reduktion am Platze wäre, durch ein „Nein“ ersetzt, das aber mit einem noch verstärkten „Ja“ infolge seines Inhalts gleichwertig ist, und ebenso im umgekehrten Falle. Der Widerspruch steht an Stelle einer Bestätigung mit Überbietung; so z. B. das Epigramm von Lessing:[²⁹](#freud-06-01-0778)
+
+<!-- id: freud-06-01-0778 -->
+
+<a id="freud-06-01-0778"></a>
+
+<!-- gw-pages: 77 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 325 -->
+<!-- gw-note-anchor: freud-06-01-0270 -->
+<!-- gw-note-number: 29 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [29)](#freud-06-01-0270) Nach einem Vorbild der „Griechischen Anthologie‘.
 
 <!-- id: freud-06-01-0777 -->
 
@@ -3735,7 +3719,7 @@ Von diesem Beispiel ist es nicht weit zu einer kleinen Gruppe, die man als Über
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 325 -->
+<!-- gw-order: 326 -->
 <!-- gw-type: body -->
 
 „Die gute Galathee! Man sagt, sie schwärz’ ihr Haar;
@@ -3746,7 +3730,7 @@ Von diesem Beispiel ist es nicht weit zu einer kleinen Gruppe, die man als Über
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 326 -->
+<!-- gw-order: 327 -->
 <!-- gw-type: body -->
 
 Da doch ihr Haar schon schwarz, als sie es kaufte, war.“
@@ -3757,7 +3741,7 @@ Da doch ihr Haar schon schwarz, als sie es kaufte, war.“
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 327 -->
+<!-- gw-order: 328 -->
 <!-- gw-type: body -->
 
 Oder die boshafte Scheinverteidigung der Schulweisheit durch Lichtenberg:
@@ -3768,7 +3752,7 @@ Oder die boshafte Scheinverteidigung der Schulweisheit durch Lichtenberg:
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 328 -->
+<!-- gw-order: 329 -->
 <!-- gw-type: body -->
 
 „Es gibt mehr Dinge im Himmel und auf Erden, als Eure Schulweisheit sich träumen läßt“, hatte Prinz Hamlet verächtlich gesagt. Lichtenberg weiß, daß diese Verurteilung lange nicht scharf genug ist, indem sie nicht alles verwertet, was man gegen die Schulweisheit einwenden kann. Er fügt also das noch Fehlende hinzu: „Aber es gibt auch vieles in der Schulweisheit, das sich weder im Himmel noch auf Erden findet.“ Seine Darstellung hebt zwar hervor, wodurch uns die Schulweisheit für den von Hamlet gerügten Mangel entschädigt, aber in dieser Entschädigung liegt ein zweiter und noch größerer Vorwurf.
@@ -3779,7 +3763,7 @@ Oder die boshafte Scheinverteidigung der Schulweisheit durch Lichtenberg:
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 329 -->
+<!-- gw-order: 330 -->
 <!-- gw-type: body -->
 
 Durchsichtiger noch, weil frei von jeder Spur von Verschiebung, sind zwei Judenwitze, allerdings von grobem Kaliber.
@@ -3790,7 +3774,7 @@ Durchsichtiger noch, weil frei von jeder Spur von Verschiebung, sind zwei Judenw
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 330 -->
+<!-- gw-order: 331 -->
 <!-- gw-type: body -->
 
 Zwei Juden sprechen über das Baden. „Ich nehme jedes Jahr ein Bad,“ sagt der eine, „ob ich es nötig habe oder nicht“
@@ -3801,7 +3785,7 @@ Zwei Juden sprechen über das Baden. „Ich nehme jedes Jahr ein Bad,“ sagt de
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 331 -->
+<!-- gw-order: 332 -->
 <!-- gw-type: body -->
 
 Es ist klar, daß er sich durch solche prahlerische Versicherung seiner Reinlichkeit erst recht der Unreinlichkeit überführt.
@@ -3812,7 +3796,7 @@ Es ist klar, daß er sich durch solche prahlerische Versicherung seiner Reinlich
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 332 -->
+<!-- gw-order: 333 -->
 <!-- gw-type: body -->
 
 Ein Jude bemerkt Speisereste am Bart des anderen. „Ich kann dir sagen, was du gestern gegessen hast.“ — „Nun, sag’.“ — „Also Linsen.“ — „Gefehlt, vorgestern!“
@@ -3823,7 +3807,7 @@ Ein Jude bemerkt Speisereste am Bart des anderen. „Ich kann dir sagen, was du 
 
 <!-- gw-pages: 77 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 333 -->
+<!-- gw-order: 334 -->
 <!-- gw-type: body -->
 
 Ein prächtiger Überbietungswitz, der leicht auf Darstellung durchs Gegenteil zurückzuführen ist, ist auch folgender:
@@ -3834,22 +3818,10 @@ Ein prächtiger Überbietungswitz, der leicht auf Darstellung durchs Gegenteil z
 
 <!-- gw-pages: 77,78 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 334 -->
+<!-- gw-order: 335 -->
 <!-- gw-type: body -->
 
 Der König besucht in seiner Herablassung die chirurgische Klinik und trifft den Professor bei der Vornahme der Amputation eines Beines, deren einzelne Stadien er nun mit lauten Äußerungen seines königlichen Wohlgefallens begleitet. „Bravo, bravo, mein lieber Geheimrat.“ Nach vollendeter Operation tritt der Professor an ihn heran und fragt, sich tief verneigend: „Befehlen Majestät auch das andere Bein?“
-
-<!-- id: freud-06-01-0778 -->
-
-<a id="freud-06-01-0778"></a>
-
-<!-- gw-pages: 77 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 335 -->
-<!-- gw-note-anchor: freud-06-01-0270 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0270) Nach einem Vorbild der „Griechischen Anthologie‘.
 
 <!-- id: freud-06-01-0280 -->
 
@@ -4575,18 +4547,7 @@ Kehren wir zu den Lichtenbergschen Vergleichen zurück.
 <!-- gw-order: 401 -->
 <!-- gw-type: body -->
 
-„Die Bewegungsgründe,[¹](#freud-06-01-0780) woraus man etwas tut, könnten so wie die 32 Winde geordnet und ihre Namen auf eine ähnliche Art formiert werden, z. B. Brot— Brot— Ruhm oder Ruhm — Ruhm — Brot“
-
-<!-- id: freud-06-01-0345 -->
-
-<a id="freud-06-01-0345"></a>
-
-<!-- gw-pages: 92,93 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 402 -->
-<!-- gw-type: body -->
-
-Wie so häufig bei den Lichtenbergschen Witzen, ist auch hier der Eindruck des Treffenden, Geistreichen, ‚Scharfsinnigen so vorherrschend, daß unser Urteil über den Charakter des Witzigen hiedurch irregeführt wird. Wenn in einem solchen Ausspruch etwas Witz sich dem ausgezeichneten Sinn beimengt, werden wir wahrscheinlich verleitet, das Ganze für einen vortrefflichen Witz zu erklären. Ich möchte vielmehr die Behauptung wagen, daß alles, was hieran wirklich witzig ist, aus dem Befremden über die sonderbare Kombination „Brot—Brot—Ruhm“ hervorgeht. Also als Witz eine Darstellung durch Widersinn.
+„Die Bewegungsgründe,[³⁰](#freud-06-01-0780) woraus man etwas tut, könnten so wie die 32 Winde geordnet und ihre Namen auf eine ähnliche Art formiert werden, z. B. Brot— Brot— Ruhm oder Ruhm — Ruhm — Brot“
 
 <!-- id: freud-06-01-0780 -->
 
@@ -4594,11 +4555,24 @@ Wie so häufig bei den Lichtenbergschen Witzen, ist auch hier der Eindruck des T
 
 <!-- gw-pages: 92 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 403 -->
+<!-- gw-order: 402 -->
 <!-- gw-note-anchor: freud-06-01-0344 -->
+<!-- gw-note-number: 30 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0344) Wir würden heute: Beweggründe, Mctive sagen.
+> [30)](#freud-06-01-0344) Wir würden heute: Beweggründe, Mctive sagen.
+
+<!-- id: freud-06-01-0345 -->
+
+<a id="freud-06-01-0345"></a>
+
+<!-- gw-pages: 92,93 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 403 -->
+<!-- gw-type: body -->
+
+Wie so häufig bei den Lichtenbergschen Witzen, ist auch hier der Eindruck des Treffenden, Geistreichen, ‚Scharfsinnigen so vorherrschend, daß unser Urteil über den Charakter des Witzigen hiedurch irregeführt wird. Wenn in einem solchen Ausspruch etwas Witz sich dem ausgezeichneten Sinn beimengt, werden wir wahrscheinlich verleitet, das Ganze für einen vortrefflichen Witz zu erklären. Ich möchte vielmehr die Behauptung wagen, daß alles, was hieran wirklich witzig ist, aus dem Befremden über die sonderbare Kombination „Brot—Brot—Ruhm“ hervorgeht. Also als Witz eine Darstellung durch Widersinn.
 
 <!-- id: freud-06-01-0346 -->
 
@@ -4730,7 +4704,7 @@ Einen Grund aber, uns zu beklagen, daß diese erste Untersuchung ergebnislos ver
 <!-- gw-order: 415 -->
 <!-- gw-type: body -->
 
-Sind wir sicher, daß keine der möglichen Techniken des Witzes unserer Untersuchung entgangen ist? Das wohl nicht, aber wir können uns bei fortgesetzter Prüfung an neuem Material überzeugen, daß wir die häufigsten und wichtigsten technischen Mittel der Witzarbeit kennengelernt haben, zum mindesten soviel, als zur Schöpfung eines Urteils über die Natur dieses psychischen Vorganges erfordert wird. Ein solches Urteil steht gegenwärtig noch aus; hingegen sind wir in den Besitz einer wichtigen Anzeige gelangt, von welcher Richtung wir eine weitere Aufklärung des Problems zu erwarten haben. Die interessanten Vorgänge der Verdichtung mit Ersatzbildung, die wir als den Kern der Technik des Wortwitzes erkannt haben, wiesen uns auf die Traumbildung hin, in deren Mechanismus die nämlichen psychischen Vorgänge aufgedeckt worden sind. Eben dahin weisen aber auch die Techniken des Gedankenwitzes, die Verschiebung, die Denkfehler, der Widersinn, die indirekte Darstellung, die Darstellung durchs Gegenteil, die samt und sonders in der Technik der Traumarbeit wiederkehren. Der Verschiebung verdankt der Traum das befremdende Ansehen, das uns abhält, in ihm die Fortsetzung unserer Wachgedanken zu erkennen; die Verwendung von Widersinn und Absurdität im Traum hat ihn die Würde eines psychischen Produkts gekostet und hat die Autoren verleitet, Zerfall der geistigen Tätigkeiten, Sistierung von Kritik, Moral und Logik als Bedingungen der Traumbildung anzunehmen. Die Darstellung durchs Gegenteil ist im Traum so gebräuchlich, daß selbst die populären, gänzlich irregehenden Traumdeutungsbücher mit ihr zu rechnen pflegen; die indirekte Darstellung, der Ersatz des Traumgedankens durch eine Anspielung, ein Kleines, eine dem Gleichnis analoge Symbolik, ist gerade das, was die Ausdrucksweise des Traumes von der unseres wachen Denkens unterscheidet.[¹](#freud-06-01-0782) Eine so weitgehende Übereinstimmung wie die zwischen den Mitteln der Witzarbeit und denen der Traumarbeit wird kaum eine zufällige sein können. Diese Übereinstimmung ausführlich nachzuweisen und ihrer Begründung nachzuspüren, wird eine unserer späteren Aufgaben werden.
+Sind wir sicher, daß keine der möglichen Techniken des Witzes unserer Untersuchung entgangen ist? Das wohl nicht, aber wir können uns bei fortgesetzter Prüfung an neuem Material überzeugen, daß wir die häufigsten und wichtigsten technischen Mittel der Witzarbeit kennengelernt haben, zum mindesten soviel, als zur Schöpfung eines Urteils über die Natur dieses psychischen Vorganges erfordert wird. Ein solches Urteil steht gegenwärtig noch aus; hingegen sind wir in den Besitz einer wichtigen Anzeige gelangt, von welcher Richtung wir eine weitere Aufklärung des Problems zu erwarten haben. Die interessanten Vorgänge der Verdichtung mit Ersatzbildung, die wir als den Kern der Technik des Wortwitzes erkannt haben, wiesen uns auf die Traumbildung hin, in deren Mechanismus die nämlichen psychischen Vorgänge aufgedeckt worden sind. Eben dahin weisen aber auch die Techniken des Gedankenwitzes, die Verschiebung, die Denkfehler, der Widersinn, die indirekte Darstellung, die Darstellung durchs Gegenteil, die samt und sonders in der Technik der Traumarbeit wiederkehren. Der Verschiebung verdankt der Traum das befremdende Ansehen, das uns abhält, in ihm die Fortsetzung unserer Wachgedanken zu erkennen; die Verwendung von Widersinn und Absurdität im Traum hat ihn die Würde eines psychischen Produkts gekostet und hat die Autoren verleitet, Zerfall der geistigen Tätigkeiten, Sistierung von Kritik, Moral und Logik als Bedingungen der Traumbildung anzunehmen. Die Darstellung durchs Gegenteil ist im Traum so gebräuchlich, daß selbst die populären, gänzlich irregehenden Traumdeutungsbücher mit ihr zu rechnen pflegen; die indirekte Darstellung, der Ersatz des Traumgedankens durch eine Anspielung, ein Kleines, eine dem Gleichnis analoge Symbolik, ist gerade das, was die Ausdrucksweise des Traumes von der unseres wachen Denkens unterscheidet.[³¹](#freud-06-01-0782) Eine so weitgehende Übereinstimmung wie die zwischen den Mitteln der Witzarbeit und denen der Traumarbeit wird kaum eine zufällige sein können. Diese Übereinstimmung ausführlich nachzuweisen und ihrer Begründung nachzuspüren, wird eine unserer späteren Aufgaben werden.
 
 <!-- id: freud-06-01-0782 -->
 
@@ -4740,9 +4714,11 @@ Sind wir sicher, daß keine der möglichen Techniken des Witzes unserer Untersuc
 <!-- gw-status: collated -->
 <!-- gw-order: 416 -->
 <!-- gw-note-anchor: freud-06-01-0356 -->
+<!-- gw-note-number: 31 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0356) Vgl. meine „Traumdeutung“, Abschnitt VI, Traumarbeit.
+> [31)](#freud-06-01-0356) Vgl. meine „Traumdeutung“, Abschnitt VI, Traumarbeit.
 
 <!-- id: freud-06-01-0783 -->
 
@@ -4973,7 +4949,21 @@ Die Lichtenbergschen Witze sind vor allem durch ihren Gedankeninhalt und ihre Tr
 <!-- gw-order: 437 -->
 <!-- gw-type: body -->
 
-„Er: las immer Agamemnon anstatt angenommen, so sehr hatte er den Homer gelesen“ (technisch): $\text{Dummheit} + \text{Wortgleichklang}$, so hat er damit nichts weniger als das Geheimnis des Verlesens selbst aufgedeckt.[¹](#freud-06-01-0786) Ähnlich ist der Witz, dessen Technik (S. 62) uns wohl recht unbefriedigend erschienen ist:
+„Er: las immer Agamemnon anstatt angenommen, so sehr hatte er den Homer gelesen“ (technisch): $\text{Dummheit} + \text{Wortgleichklang}$, so hat er damit nichts weniger als das Geheimnis des Verlesens selbst aufgedeckt.[³²](#freud-06-01-0786) Ähnlich ist der Witz, dessen Technik (S. 62) uns wohl recht unbefriedigend erschienen ist:
+
+<!-- id: freud-06-01-0786 -->
+
+<a id="freud-06-01-0786"></a>
+
+<!-- gw-pages: 101 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 438 -->
+<!-- gw-note-anchor: freud-06-01-0375 -->
+<!-- gw-note-number: 32 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [32)](#freud-06-01-0375) Vgl. meine „Psychopathologie des Alltagslebens“. 1904. 10. Aufl., 1923 &#91;Ges. Werke, Bd. IV&#93;.
 
 <!-- id: freud-06-01-0377 -->
 
@@ -4981,7 +4971,7 @@ Die Lichtenbergschen Witze sind vor allem durch ihren Gedankeninhalt und ihre Tr
 
 <!-- gw-pages: 101 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 438 -->
+<!-- gw-order: 439 -->
 <!-- gw-type: body -->
 
 „Er wunderte sich, daß den Katzen gerade an der Stelle zwei Löcher in den Pelz geschnitten wären, wo sie die Augen hätten.“ Die Dummheit, die hier zur Schau getragen wird, ist nur eine scheinbare; in Wirklichkeit steckt hinter dieser einfältigen Bemerkung das große Problem der Teleologie im tierischen Aufbau; es ist gar nicht so selbstverständlich, daß die Lidspalte sich dort öffnet, wo die Hornhaut freiliegt, bis die Entwicklungsgeschichte uns dieses Zusammentreffen aufklärt.
@@ -4992,22 +4982,10 @@ Die Lichtenbergschen Witze sind vor allem durch ihren Gedankeninhalt und ihre Tr
 
 <!-- gw-pages: 101,102 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 439 -->
+<!-- gw-order: 440 -->
 <!-- gw-type: body -->
 
 Wir wollen es im Gedächtnis behalten, daß wir von einem witzigen Satz einen Gesamteindruck empfangen, in dem wir den Anteil des Gedankeninhalts von dem Anteil der Witzarbeit nicht zu sondern vermögen; vielleicht findet sich später hiezu eine noch bedeutsamere Parallele.
-
-<!-- id: freud-06-01-0786 -->
-
-<a id="freud-06-01-0786"></a>
-
-<!-- gw-pages: 101 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 440 -->
-<!-- gw-note-anchor: freud-06-01-0375 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0375) Vgl. meine „Psychopathologie des Alltagslebens“. 1904. 10. Aufl., 1923 &#91;Ges. Werke, Bd. IV).
 
 <!-- id: freud-06-01-0379 -->
 
@@ -5040,7 +5018,21 @@ Ich wähle ein möglichst harmloses Beispiel von Wortwitz:
 <!-- gw-order: 443 -->
 <!-- gw-type: body -->
 
-Ein Mädchen, welches während seiner Toilette die Ankündigung eines Besuches erhält, klagt: „Ach wie schade, gerade wenn man am anziehendsten ist, darf man sich nicht sehen lassen.“[¹](#freud-06-01-0787)
+Ein Mädchen, welches während seiner Toilette die Ankündigung eines Besuches erhält, klagt: „Ach wie schade, gerade wenn man am anziehendsten ist, darf man sich nicht sehen lassen.“[³³](#freud-06-01-0787)
+
+<!-- id: freud-06-01-0787 -->
+
+<a id="freud-06-01-0787"></a>
+
+<!-- gw-pages: 102 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 444 -->
+<!-- gw-note-anchor: freud-06-01-0381 -->
+<!-- gw-note-number: 33 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [33)](#freud-06-01-0381) R. Kleinpaul, Die Rätsel der Sprache, 1890.
 
 <!-- id: freud-06-01-0382 -->
 
@@ -5048,7 +5040,7 @@ Ein Mädchen, welches während seiner Toilette die Ankündigung eines Besuches e
 
 <!-- gw-pages: 102 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 444 -->
+<!-- gw-order: 445 -->
 <!-- gw-type: body -->
 
 Da mir aber Bedenken aufsteigen, ob ich diesen Witz für einen tendenzlosen auszugeben das Recht habe, ersetze ich ihn durch einen anderen, herzlich einfältigen, der von solcher Einwendung frei sein dürfte.
@@ -5059,7 +5051,7 @@ Da mir aber Bedenken aufsteigen, ob ich diesen Witz für einen tendenzlosen ausz
 
 <!-- gw-pages: 102 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 445 -->
+<!-- gw-order: 446 -->
 <!-- gw-type: body -->
 
 In einem Hause, wo ich zu Gast geladen bin, wird zum Schluß der Mahlzeit die Roulard genannte Mehlspeise gereicht, deren Herstellung einiges Geschick bei der Köchin voraussetzt. „Zu Hause gemacht?“ fragt darum einer der Gäste, und der Hausherr antwortet: „Ja, gewiß, ein Home-Roulard“ (Home Rule).
@@ -5070,22 +5062,10 @@ In einem Hause, wo ich zu Gast geladen bin, wird zum Schluß der Mahlzeit die Ro
 
 <!-- gw-pages: 102,103 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 446 -->
+<!-- gw-order: 447 -->
 <!-- gw-type: body -->
 
 Wir wollen diesmal nicht die Technik des Witzes untersuchen, sondern gedenken unsere Aufmerksamkeit einem anderen, dem wichtigsten Momente zwar, zuzuwenden. Das Anhören dieses improvisierten Witzes bereitete den Anwesenden ein — von mir klar erinnertes — Vergnügen und machte uns lachen. In diesem wie in ungezählten anderen Fällen kann die Lustempfindung des Hörers nicht von der Tendenz und nicht vom Gedankeninhalt des Witzes herrühren; es bleibt nichts übrig als diese Lustempfindung mit der Technik des Witzes "In Zusammenhang zu bringen. Die von uns vorhin beschriebenen technischen Mittel des Witzes — die Verdichtung, Verschiebung, indirekte Darstellung usw. — "haben also das Vermögen, beim Hörer eine Lustempfindung hervorzurufen, wenngleich wir noch gar nicht einsehen können, wie ihnen dies Vermögen zukommen mag. Auf so leichte Art gewinnen wir den zweiten Satz zur Aufklärung des Witzes; der erste lautete (S. 15), daß der Charakter des Witzes an der Ausdrucksform hängt. Besinnen wir uns noch, daß der zweite Satz uns eigentlich nichts ‘Neues gelehrt hat. Er isoliert nur, was bereits in einer früher von uns gemachten Erfahrung enthalten war. Wir erinnern ja, wenn es gelang, den Witz zu reduzieren, d. h. mit sorgfältiger Erhaltung des Sinnes dessen Ausdruck durch einen anderen zu ersetzen, so war damit nicht nur der Witzcharakter, sondern auch der Lacheffekt, also das Vergnügen am Witze, aufgehoben.
-
-<!-- id: freud-06-01-0787 -->
-
-<a id="freud-06-01-0787"></a>
-
-<!-- gw-pages: 102 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 447 -->
-<!-- gw-note-anchor: freud-06-01-0381 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0381) R. Kleinpaul, Die Rätsel der Sprache, 1890.
 
 <!-- id: freud-06-01-0385 -->
 
@@ -5184,7 +5164,21 @@ Man weiß, was unter der „Zote“ verstanden wird: Die beabsichtigte Hervorheb
 <!-- gw-order: 456 -->
 <!-- gw-type: body -->
 
-Das Sexuelle, welches den Inhalt der Zote bildet, umfaßt mehr als das bei beiden Geschlechtern Besondere, nämlich noch überdies das beiden Geschlechtern Gemeinsame, auf das die Scham sich erstreckt, also das Exkrementelle in seinem ganzen Umfang. Dies ist aber der Umfang, den das Sexuelle im Kindesalter hat, wo für die Vorstellung gleichsam eine Kloake existiert, innerhalb deren Sexuelles und Exkrementelles schlecht oder gar nicht gesondert werden.[¹](#freud-06-01-0788) Überall im Gedankenbereich der Neurosenpsychologie schließt das Sexuelle noch das Exkrementelle ein, wird es im’ alten, infantilen, Sinne verstanden.
+Das Sexuelle, welches den Inhalt der Zote bildet, umfaßt mehr als das bei beiden Geschlechtern Besondere, nämlich noch überdies das beiden Geschlechtern Gemeinsame, auf das die Scham sich erstreckt, also das Exkrementelle in seinem ganzen Umfang. Dies ist aber der Umfang, den das Sexuelle im Kindesalter hat, wo für die Vorstellung gleichsam eine Kloake existiert, innerhalb deren Sexuelles und Exkrementelles schlecht oder gar nicht gesondert werden.[³⁴](#freud-06-01-0788) Überall im Gedankenbereich der Neurosenpsychologie schließt das Sexuelle noch das Exkrementelle ein, wird es im’ alten, infantilen, Sinne verstanden.
+
+<!-- id: freud-06-01-0788 -->
+
+<a id="freud-06-01-0788"></a>
+
+<!-- gw-pages: 106 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 457 -->
+<!-- gw-note-anchor: freud-06-01-0393 -->
+<!-- gw-note-number: 34 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [34)](#freud-06-01-0393) Siehe meine gleichzeitig erscheinenden „Drei Abhandlungen zur Sexualtheorie“, 1905 &#91;Ges. Werke, Bd. V&#93;.
 
 <!-- id: freud-06-01-0394 -->
 
@@ -5192,7 +5186,7 @@ Das Sexuelle, welches den Inhalt der Zote bildet, umfaßt mehr als das bei beide
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 457 -->
+<!-- gw-order: 458 -->
 <!-- gw-type: body -->
 
 Die Zote ist wie eine Entblößung der sexuell differenten Person, an die sie gerichtet ist. Durch das Aussprechen der obszönen Worte zwingt sie die angegriffene Person zur Vorstellung des betreffenden Körperteiles oder der Verrichtung und zeigt ihr, daß der Angreifer selbst sich solches vorstellt. Es ist nicht zu bezweifeln, daß die Lust, das Sexuelle entblößt zu sehen, das ursprüngliche Motiv der Zote ist.
@@ -5203,33 +5197,10 @@ Die Zote ist wie eine Entblößung der sexuell differenten Person, an die sie ge
 
 <!-- gw-pages: 106,107 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 458 -->
-<!-- gw-type: body -->
-
-Es kann der Klärung nur förderlich sein, wenn wir hier bis auf die Fundamente zurückgehen. Die Neigung, das Geschlechtsbesondere entblößt zu schauen, ist eine der ursprünglichen Komponenten unserer Libido. Sie ist selbst vielleicht bereits eine Ersetzung, geht auf eine als primär zu supponierende Lust, das Sexuelle zu berühren, zurück. Wie so: häufig, ‚hat das Schauen das Tasten auch hier abgelöst.[¹](#freud-06-01-0789) Die Schau- oder Tastlibido ist bei jedermann in zweifacher Art, aktiv und passiv, männlich und weiblich, vorhanden, und bildet sich je nach dem Überwiegen des Geschlechtscharakters nach der einen oder der anderen Richtung überwiegend aus. Bei jungen Kindern kann man die Neigung zur Selbstentblößung leicht beobachten. Wo der Keim dieser Neigung nicht das gewöhnliche Schicksal der Überlagerung und Unterdrückung erfährt, da entwickelt er sich zu der als Exhibitionsdrang bekannten Perversion erwachsener Männer. Beim Weibe wird die passive Exhibitionsneigung fast regelmäßig durch die großartige Reaktionsleistung der sexuellen Schamhaftigkeit überlagert, aber nicht ohne daß ihr in der Kleidung ein Ausfallspförtchen gespart bliebe. Wie dehnbar und nach Konvention und Umständen variabel dann das der Frau als erlaubt verbliebene Maß von Exhibition ist, brauche ich nur anzudeuten.
-
-<!-- id: freud-06-01-0788 -->
-
-<a id="freud-06-01-0788"></a>
-
-<!-- gw-pages: 106 -->
-<!-- gw-status: collated -->
 <!-- gw-order: 459 -->
-<!-- gw-note-anchor: freud-06-01-0393 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0393) Siehe meine gleichzeitig erscheinenden „Drei Abhandlungen zur Sexualtheorie“, 1905 &#91;Ges. Werke, Bd. V&#93;.
-
-<!-- id: freud-06-01-0396 -->
-
-<a id="freud-06-01-0396"></a>
-
-<!-- gw-pages: 107,108 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 460 -->
 <!-- gw-type: body -->
 
-Beim Manne bleibt ein hoher Grad dieser Strebung als Teilstück der Libido bestehen und dient zur Einleitung des Geschlechtsaktes. Wenn diese Strebung sich bei der ersten Annäherung an das Weib geltend macht, muß sie sich aus zwei Motiven der Rede bedienen. Erstens um sich dem Weibe anzuzeigen, und zweitens weil die Erweckung der Vorstellung durch die Rede das Weib selbst in die korrespondierende Erregung versetzen und die Neigung zur passiven Exhibition bei ihr erwecken kann. Diese werbende Rede ist noch nicht die Zote, geht aber in sie über. Wo nämlich die Bereitschaft des Weibes sich rasch einstellt, da ist die obszöne Rede kurzlebig, sie weicht alsbald der sexuellen Handlung. Anders, wenn auf die rasche Bereitschaft des Weibes nicht zu rechnen ist, sondern an deren Statt die Abwehrreaktionen desselben auftreten. Dann wird die sexuell erregende Rede als Zote Selbstzweck; da die sexuelle Aggression in ihrem Fortschreiten bis zum Akt aufgehalten ist, verweilt sie bei der Hervorrufung der Erregung und zieht Lust aus den Anzeichen derselben beim Weibe. Die Aggression ändert dabei wohl auch ihren Charakter in dem nämlichen Sinne wie jede libidinöse Regung, der sich ein Hindernis entgegenstellt; sie wird direkt feindselig, grausam, ruft also die sadistische Komponente des Geschlechtstriebes gegen das Hindernis zur Hilfe.
+Es kann der Klärung nur förderlich sein, wenn wir hier bis auf die Fundamente zurückgehen. Die Neigung, das Geschlechtsbesondere entblößt zu schauen, ist eine der ursprünglichen Komponenten unserer Libido. Sie ist selbst vielleicht bereits eine Ersetzung, geht auf eine als primär zu supponierende Lust, das Sexuelle zu berühren, zurück. Wie so: häufig, ‚hat das Schauen das Tasten auch hier abgelöst.[³⁵](#freud-06-01-0789) Die Schau- oder Tastlibido ist bei jedermann in zweifacher Art, aktiv und passiv, männlich und weiblich, vorhanden, und bildet sich je nach dem Überwiegen des Geschlechtscharakters nach der einen oder der anderen Richtung überwiegend aus. Bei jungen Kindern kann man die Neigung zur Selbstentblößung leicht beobachten. Wo der Keim dieser Neigung nicht das gewöhnliche Schicksal der Überlagerung und Unterdrückung erfährt, da entwickelt er sich zu der als Exhibitionsdrang bekannten Perversion erwachsener Männer. Beim Weibe wird die passive Exhibitionsneigung fast regelmäßig durch die großartige Reaktionsleistung der sexuellen Schamhaftigkeit überlagert, aber nicht ohne daß ihr in der Kleidung ein Ausfallspförtchen gespart bliebe. Wie dehnbar und nach Konvention und Umständen variabel dann das der Frau als erlaubt verbliebene Maß von Exhibition ist, brauche ich nur anzudeuten.
 
 <!-- id: freud-06-01-0789 -->
 
@@ -5237,11 +5208,24 @@ Beim Manne bleibt ein hoher Grad dieser Strebung als Teilstück der Libido beste
 
 <!-- gw-pages: 107 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 461 -->
+<!-- gw-order: 460 -->
 <!-- gw-note-anchor: freud-06-01-0395 -->
+<!-- gw-note-number: 35 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0395) Molls Kontrektationstrieb (Untersuchungen über die Libido sexualis, 1898).
+> [35)](#freud-06-01-0395) Molls Kontrektationstrieb (Untersuchungen über die Libido sexualis, 1898).
+
+<!-- id: freud-06-01-0396 -->
+
+<a id="freud-06-01-0396"></a>
+
+<!-- gw-pages: 107,108 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 461 -->
+<!-- gw-type: body -->
+
+Beim Manne bleibt ein hoher Grad dieser Strebung als Teilstück der Libido bestehen und dient zur Einleitung des Geschlechtsaktes. Wenn diese Strebung sich bei der ersten Annäherung an das Weib geltend macht, muß sie sich aus zwei Motiven der Rede bedienen. Erstens um sich dem Weibe anzuzeigen, und zweitens weil die Erweckung der Vorstellung durch die Rede das Weib selbst in die korrespondierende Erregung versetzen und die Neigung zur passiven Exhibition bei ihr erwecken kann. Diese werbende Rede ist noch nicht die Zote, geht aber in sie über. Wo nämlich die Bereitschaft des Weibes sich rasch einstellt, da ist die obszöne Rede kurzlebig, sie weicht alsbald der sexuellen Handlung. Anders, wenn auf die rasche Bereitschaft des Weibes nicht zu rechnen ist, sondern an deren Statt die Abwehrreaktionen desselben auftreten. Dann wird die sexuell erregende Rede als Zote Selbstzweck; da die sexuelle Aggression in ihrem Fortschreiten bis zum Akt aufgehalten ist, verweilt sie bei der Hervorrufung der Erregung und zieht Lust aus den Anzeichen derselben beim Weibe. Die Aggression ändert dabei wohl auch ihren Charakter in dem nämlichen Sinne wie jede libidinöse Regung, der sich ein Hindernis entgegenstellt; sie wird direkt feindselig, grausam, ruft also die sadistische Komponente des Geschlechtstriebes gegen das Hindernis zur Hilfe.
 
 <!-- id: freud-06-01-0397 -->
 
@@ -5428,7 +5412,7 @@ Die obige Deutung der Vermittlergeschichten läßt eine Fortsetzung zu. Es ist w
 <!-- gw-order: 478 -->
 <!-- gw-type: body -->
 
-Jedenfalls, wenn unsere Vermittlergeschichten Witze sind, so sind sie um so bessere Witze, weil sie dank ihrer Fassade imstande sind zu verbergen, nicht nur, was sie zu sagen haben, sondern auch, daß sie etwas — Verbotenes — zu sagen haben. Die Fortsetzung der Deutung aber, welche dies Verborgene aufdeckt und diese Geschichten mit komischer Fassade als tendenziöse Witze entlarvt, wäre folgende: Jeder, der sich die Wahrheit so in einem unbewachten Moment entschlüpfen läßt, ist eigentlich froh darüber, daß er der Verstellung ledig wird. Das ist eine richtige und tief reichende psychologische Einsicht. Ohne solche innerliche Zustimmung läßt sich niemand von dem Automatismus, der hier die Wahrheit an den Tag bringt, übermannen.[¹](#freud-06-01-0793) Hiemit wandelt sich aber die lächerliche Person des Schadchen in eine bedauernswert sympathische. Wie selig muß der Mann sein, die Last der Verstellung endlich abwerfen zu können, wenn er sofort die erste Gelegenheit benützt, um das letzte Stück der Wahrheit herauszuschreien! Sowie er merkt, daß die Sache verloren ist, daß die Braut dem jungen Manne nicht gefällt, verrät er gern, daß sie noch einen versteckten Fehler hat, der jenem nicht aufgefallen ist, oder er bedient sich des Anlasses, ein für ein Detail entscheidendes Argument anzuführen, um dabei den Leuten, in deren Dienst er arbeitet, seine Verachtung auszudrücken: Ich bitt’ Sie, wer borgt denn den Leuten was! Die ganze Lächerlichkeit fällt nun auf die in der Geschichte nur gestreiften Eltern, die solchen Schwindel für gestattet halten, um nur ihre Töchter an den Mann zu bringen, auf die Erbärmlichkeit der Mädchen, die sich unter solchen Veranstaltungen verheiraten lassen, auf die Unwürdigkeit der Ehen, die nach solchen Einleitungen geschlossen werden. Der Vermittler ist der richtige Mann, der solche Kritik zum Ausdruck bringen darf, denn er weiß am meisten von diesen Mißbräuchen, er darf sie aber nicht laut verkünden, denn er ist ein armer Mann, der gerade nur von deren Ausnützung leben kann. In einem ähnlichen Konflikt befindet sich aber auch der Volksgeist, der diese und ähnliche Geschichten geschaffen hat; denn er weiß, die Heiligkeit der geschlossenen Ehen leidet arg durch den Hinweis auf die Vorgänge bei der Eheschließung.
+Jedenfalls, wenn unsere Vermittlergeschichten Witze sind, so sind sie um so bessere Witze, weil sie dank ihrer Fassade imstande sind zu verbergen, nicht nur, was sie zu sagen haben, sondern auch, daß sie etwas — Verbotenes — zu sagen haben. Die Fortsetzung der Deutung aber, welche dies Verborgene aufdeckt und diese Geschichten mit komischer Fassade als tendenziöse Witze entlarvt, wäre folgende: Jeder, der sich die Wahrheit so in einem unbewachten Moment entschlüpfen läßt, ist eigentlich froh darüber, daß er der Verstellung ledig wird. Das ist eine richtige und tief reichende psychologische Einsicht. Ohne solche innerliche Zustimmung läßt sich niemand von dem Automatismus, der hier die Wahrheit an den Tag bringt, übermannen.[³⁶](#freud-06-01-0793) Hiemit wandelt sich aber die lächerliche Person des Schadchen in eine bedauernswert sympathische. Wie selig muß der Mann sein, die Last der Verstellung endlich abwerfen zu können, wenn er sofort die erste Gelegenheit benützt, um das letzte Stück der Wahrheit herauszuschreien! Sowie er merkt, daß die Sache verloren ist, daß die Braut dem jungen Manne nicht gefällt, verrät er gern, daß sie noch einen versteckten Fehler hat, der jenem nicht aufgefallen ist, oder er bedient sich des Anlasses, ein für ein Detail entscheidendes Argument anzuführen, um dabei den Leuten, in deren Dienst er arbeitet, seine Verachtung auszudrücken: Ich bitt’ Sie, wer borgt denn den Leuten was! Die ganze Lächerlichkeit fällt nun auf die in der Geschichte nur gestreiften Eltern, die solchen Schwindel für gestattet halten, um nur ihre Töchter an den Mann zu bringen, auf die Erbärmlichkeit der Mädchen, die sich unter solchen Veranstaltungen verheiraten lassen, auf die Unwürdigkeit der Ehen, die nach solchen Einleitungen geschlossen werden. Der Vermittler ist der richtige Mann, der solche Kritik zum Ausdruck bringen darf, denn er weiß am meisten von diesen Mißbräuchen, er darf sie aber nicht laut verkünden, denn er ist ein armer Mann, der gerade nur von deren Ausnützung leben kann. In einem ähnlichen Konflikt befindet sich aber auch der Volksgeist, der diese und ähnliche Geschichten geschaffen hat; denn er weiß, die Heiligkeit der geschlossenen Ehen leidet arg durch den Hinweis auf die Vorgänge bei der Eheschließung.
 
 <!-- id: freud-06-01-0793 -->
 
@@ -5438,9 +5422,11 @@ Jedenfalls, wenn unsere Vermittlergeschichten Witze sind, so sind sie um so bess
 <!-- gw-status: collated -->
 <!-- gw-order: 479 -->
 <!-- gw-note-anchor: freud-06-01-0413 -->
+<!-- gw-note-number: 36 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0413) Es ist derselbe Mechanismus, der das „Versprechen“ und andere Phänomene des Selbstverrats beherrscht. Siehe „Zur Psychopathologie des Alltagslebens“ &#91;Ges. Werke, Bd. IV&#93;.
+> [36)](#freud-06-01-0413) Es ist derselbe Mechanismus, der das „Versprechen“ und andere Phänomene des Selbstverrats beherrscht. Siehe „Zur Psychopathologie des Alltagslebens“ &#91;Ges. Werke, Bd. IV&#93;.
 
 <!-- id: freud-06-01-0414 -->
 
@@ -5506,7 +5492,7 @@ Ich erinnere an die beiden Geschichten vom verarmten Gourmand, der bei „Lachs 
 <!-- gw-order: 485 -->
 <!-- gw-type: body -->
 
-„Di doman’ non c’è certezza.“[¹](#freud-06-01-0794)
+„Di doman’ non c’è certezza.“[³⁷](#freud-06-01-0794)
 
 <!-- id: freud-06-01-0794 -->
 
@@ -5516,9 +5502,11 @@ Ich erinnere an die beiden Geschichten vom verarmten Gourmand, der bei „Lachs 
 <!-- gw-status: collated -->
 <!-- gw-order: 486 -->
 <!-- gw-note-anchor: freud-06-01-0419 -->
+<!-- gw-note-number: 37 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0419) Lorenzo dei Medici,
+> [37)](#freud-06-01-0419) Lorenzo dei Medici,
 
 <!-- id: freud-06-01-0420 -->
 
@@ -5573,18 +5561,7 @@ Unter den Institutionen, die der zynische Witz anzugreifen pflegt, ist keine wic
 <!-- gw-order: 491 -->
 <!-- gw-type: body -->
 
-Die komplizierte Technik dieses Beispiels haben wir bereits erörtert: ein verblüffender, anscheinend unmöglicher Vergleich, der aber, wie wir jetzt sehen, an sich nicht witzig ist, ferner eine Anspielung (Komfortabel = öffentliches Fuhrwerk) und als stärkstes technisches Mittel eine die Unverständlichkeit erhöhende Auslassung. Die Vergleichung wäre in folgender Art auszuführen: Man heiratet, um sich gegen die Anfechtungen der Sinnlichkeit zu sichern, und dann stellt sich doch heraus, daß die Ehe keine Befriedigung eines etwas stärkeren Bedürfnisses gestattet, geradeso wie man einen Regenschirm mitnimmt, um sich gegen den Regen zu schützen, und dann im Regen doch naß wird. In beiden Fällen muß man sich um stärkeren Schutz umsehen, hier öffentliches Fuhrwerk, dort für Geld ‘zugängliche Frauen nehmen. Jetzt ist der Witz fast völlig durch Zynismus ersetzt. Daß die Ehe nicht die Veranstaltung ist, die Sexualität des Mannes zu befriedigen, getraut man sich nicht laut und öffentlich zu sagen, wenn man nicht etwa von der Wahrheitsliebe und dem Reformeifer eines Christian v. Ehrenfels[¹](#freud-06-01-0795) dazu gedrängt wird. Die Stärke dieses Witzes liegt nun darin, daß er es doch — auf allerlei Umwegen — gesagt hat.
-
-<!-- id: freud-06-01-0425 -->
-
-<a id="freud-06-01-0425"></a>
-
-<!-- gw-pages: 122,123 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 492 -->
-<!-- gw-type: body -->
-
-Ein für den tendenziösen Witz besonders günstiger Fall wird hergestellt, wenn die beabsichtigte Kritik der Auflehnung sich gegen die eigene Person richtet, vorsichtiger ausgedrückt, eine Person, an der die eigene Anteil hat, eine Sammelperson also, das eigene Volk zum Beispiel. Diese Bedingung der Selbstkritik mag uns erklären, daß gerade auf dem Boden des jüdischen Volkslebens eine Anzahl der trefflichsten Witze erwachsen sind, von denen wir ja hier reichliche Proben gegeben haben. Es sind Geschichten, die von Juden geschaffen und gegen jüdische Eigentümlichkeiten gerichtet sind. Die Witze, die von Fremden über: Juden gemacht werden, sind zu allermeist brutale Schwänke, in denen der Witz durch die Tatsache erspart wird, daß der Jude den Fremden als komische Figur gilt. Auch die Judenwitze, die von Juden herrühren, geben dies zu, aber sie kennen ihre wirklichen Fehler wie deren Zusammenhang mit ihren Vorzügen, und der Anteil der eigenen Person an dem zu Tadelnden schafft die sonst schwierig: herzustellende subjektive Bedingung der Witzarbeit. Ich weiß übrigens nicht, ob es sonst noch häufig vorkommt, daß sich ein Volk in solchem Ausmaß über sein eigenes Wesen lustig macht.
+Die komplizierte Technik dieses Beispiels haben wir bereits erörtert: ein verblüffender, anscheinend unmöglicher Vergleich, der aber, wie wir jetzt sehen, an sich nicht witzig ist, ferner eine Anspielung (Komfortabel = öffentliches Fuhrwerk) und als stärkstes technisches Mittel eine die Unverständlichkeit erhöhende Auslassung. Die Vergleichung wäre in folgender Art auszuführen: Man heiratet, um sich gegen die Anfechtungen der Sinnlichkeit zu sichern, und dann stellt sich doch heraus, daß die Ehe keine Befriedigung eines etwas stärkeren Bedürfnisses gestattet, geradeso wie man einen Regenschirm mitnimmt, um sich gegen den Regen zu schützen, und dann im Regen doch naß wird. In beiden Fällen muß man sich um stärkeren Schutz umsehen, hier öffentliches Fuhrwerk, dort für Geld ‘zugängliche Frauen nehmen. Jetzt ist der Witz fast völlig durch Zynismus ersetzt. Daß die Ehe nicht die Veranstaltung ist, die Sexualität des Mannes zu befriedigen, getraut man sich nicht laut und öffentlich zu sagen, wenn man nicht etwa von der Wahrheitsliebe und dem Reformeifer eines Christian v. Ehrenfels[³⁸](#freud-06-01-0795) dazu gedrängt wird. Die Stärke dieses Witzes liegt nun darin, daß er es doch — auf allerlei Umwegen — gesagt hat.
 
 <!-- id: freud-06-01-0795 -->
 
@@ -5592,11 +5569,24 @@ Ein für den tendenziösen Witz besonders günstiger Fall wird hergestellt, wenn
 
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 493 -->
+<!-- gw-order: 492 -->
 <!-- gw-note-anchor: freud-06-01-0424 -->
+<!-- gw-note-number: 38 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0424) S. dessen Aufsätze in der Politisch-anthropologischen Revue II, 1903.
+> [38)](#freud-06-01-0424) S. dessen Aufsätze in der Politisch-anthropologischen Revue II, 1903.
+
+<!-- id: freud-06-01-0425 -->
+
+<a id="freud-06-01-0425"></a>
+
+<!-- gw-pages: 122,123 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 493 -->
+<!-- gw-type: body -->
+
+Ein für den tendenziösen Witz besonders günstiger Fall wird hergestellt, wenn die beabsichtigte Kritik der Auflehnung sich gegen die eigene Person richtet, vorsichtiger ausgedrückt, eine Person, an der die eigene Anteil hat, eine Sammelperson also, das eigene Volk zum Beispiel. Diese Bedingung der Selbstkritik mag uns erklären, daß gerade auf dem Boden des jüdischen Volkslebens eine Anzahl der trefflichsten Witze erwachsen sind, von denen wir ja hier reichliche Proben gegeben haben. Es sind Geschichten, die von Juden geschaffen und gegen jüdische Eigentümlichkeiten gerichtet sind. Die Witze, die von Fremden über: Juden gemacht werden, sind zu allermeist brutale Schwänke, in denen der Witz durch die Tatsache erspart wird, daß der Jude den Fremden als komische Figur gilt. Auch die Judenwitze, die von Juden herrühren, geben dies zu, aber sie kennen ihre wirklichen Fehler wie deren Zusammenhang mit ihren Vorzügen, und der Anteil der eigenen Person an dem zu Tadelnden schafft die sonst schwierig: herzustellende subjektive Bedingung der Witzarbeit. Ich weiß übrigens nicht, ob es sonst noch häufig vorkommt, daß sich ein Volk in solchem Ausmaß über sein eigenes Wesen lustig macht.
 
 <!-- id: freud-06-01-0426 -->
 
@@ -5882,7 +5872,30 @@ Eine gewisse Unklarheit, die wir bei der Behandlung des Lustmechanismus beim ten
 <!-- gw-order: 519 -->
 <!-- gw-type: body -->
 
-Aus geeigneten Beispielen harmlosen Witzes, bei denen keine Störung unseres Urteils durch Inhalt oder Tendenz zu befürchten stand, mußten wir den Schluß ziehen, daß die Techniken des Witzes selbst Lustquellen sind, und wollen nun prüfen, ob sich diese Lust etwa auf Ersparung an psychischem Aufwand zurückführen lasse. In einer Gruppe dieser Witze (den Wortspielen) bestand die Technik darin, unsere psychische Einstellung auf den Wortklang anstatt auf den Sinn des Wortes zu richten, die (akustische) Wortvorstellung selbst an Stelle ihrer durch Relationen zu den Dingvorstellungen gegebenen Bedeutung treten zu lassen. Wir dürfen wirklich vermuten, daß damit eine große Erleichterung der psychischen Arbeit gegeben ist, und daß wir uns bei der ernsthaften Verwendung der Worte durch eine gewisse Anstrengung von diesem bequemen Verfahren abhalten müssen. Wir können beobachten, daß krankhafte Zustände der Denktätigkeit, in denen die Möglichkeit, psychischen Aufwand auf eine Stelle zu konzentrieren, wahrscheinlich eingeschränkt ist, tatsächlich die Wortklangvorstellung solcher Art gegen die Wortbedeutung in den Vordergrund rücken lassen, und daß solche Kranke in ihren Reden nach den „äußeren“ anstatt nach den „inneren“ Assoziationen der Wortvorstellung, wie die Formel lautet, fortschreiten. Auch beim Kinde, welches ja die Worte noch als Dinge zu behandeln gewohnt ist, bemerken wir die Neigung, hinter gleichem oder ähnlichem Wortlaut gleichen Sinn zu suchen, die zur Quelle vieler von den Erwachsenen belachter Irrtümer wird. Wenn es uns dann im Witz ein unverkennbares Vergnügen bereitet, durch den Gebrauch des nämlichen Wortes oder eines ihm ähnlichen aus dem einen Vorstellungskreis in einen anderen entfernten zu gelangen (wie bei Home-Roulard aus dem der Küche in den der Politik), so ist dies Vergnügen wohl mit Recht auf die Ersparung an psychischem Aufwand zurückzuführen. Die Witzeslust aus solchem „Kurzschluß“ scheint auch um so größer zu sein, je fremder die beiden durch das gleiche Wort in Verbindung gebrachten Vorstellungskreise einander sind, je weiter ab sie von einander liegen, je größer also die Ersparung an Gedankenweg durch das technische Mittel des Witzes ausfällt. Merken wir übrigens an, daß sich der Witz hier eines Mittels der Verknüpfung bedient, welches vom ernsthaften Denken verworfen und sorgfältig vermieden wird.[¹](#freud-06-01-0803)
+Aus geeigneten Beispielen harmlosen Witzes, bei denen keine Störung unseres Urteils durch Inhalt oder Tendenz zu befürchten stand, mußten wir den Schluß ziehen, daß die Techniken des Witzes selbst Lustquellen sind, und wollen nun prüfen, ob sich diese Lust etwa auf Ersparung an psychischem Aufwand zurückführen lasse. In einer Gruppe dieser Witze (den Wortspielen) bestand die Technik darin, unsere psychische Einstellung auf den Wortklang anstatt auf den Sinn des Wortes zu richten, die (akustische) Wortvorstellung selbst an Stelle ihrer durch Relationen zu den Dingvorstellungen gegebenen Bedeutung treten zu lassen. Wir dürfen wirklich vermuten, daß damit eine große Erleichterung der psychischen Arbeit gegeben ist, und daß wir uns bei der ernsthaften Verwendung der Worte durch eine gewisse Anstrengung von diesem bequemen Verfahren abhalten müssen. Wir können beobachten, daß krankhafte Zustände der Denktätigkeit, in denen die Möglichkeit, psychischen Aufwand auf eine Stelle zu konzentrieren, wahrscheinlich eingeschränkt ist, tatsächlich die Wortklangvorstellung solcher Art gegen die Wortbedeutung in den Vordergrund rücken lassen, und daß solche Kranke in ihren Reden nach den „äußeren“ anstatt nach den „inneren“ Assoziationen der Wortvorstellung, wie die Formel lautet, fortschreiten. Auch beim Kinde, welches ja die Worte noch als Dinge zu behandeln gewohnt ist, bemerken wir die Neigung, hinter gleichem oder ähnlichem Wortlaut gleichen Sinn zu suchen, die zur Quelle vieler von den Erwachsenen belachter Irrtümer wird. Wenn es uns dann im Witz ein unverkennbares Vergnügen bereitet, durch den Gebrauch des nämlichen Wortes oder eines ihm ähnlichen aus dem einen Vorstellungskreis in einen anderen entfernten zu gelangen (wie bei Home-Roulard aus dem der Küche in den der Politik), so ist dies Vergnügen wohl mit Recht auf die Ersparung an psychischem Aufwand zurückzuführen. Die Witzeslust aus solchem „Kurzschluß“ scheint auch um so größer zu sein, je fremder die beiden durch das gleiche Wort in Verbindung gebrachten Vorstellungskreise einander sind, je weiter ab sie von einander liegen, je größer also die Ersparung an Gedankenweg durch das technische Mittel des Witzes ausfällt. Merken wir übrigens an, daß sich der Witz hier eines Mittels der Verknüpfung bedient, welches vom ernsthaften Denken verworfen und sorgfältig vermieden wird.[³⁹](#freud-06-01-0803)
+
+<!-- id: freud-06-01-0803 -->
+
+<a id="freud-06-01-0803"></a>
+
+<!-- gw-pages: 135 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 520 -->
+<!-- gw-note-anchor: freud-06-01-0447 -->
+<!-- gw-note-number: 39 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [39)](#freud-06-01-0447) Wenn ich mir hier gestatten darf, der Darstellung im Texte vorzugreifen, so kann ich an dieser Stelle ein Licht auf die Bedingung werfen, welche für den Sprachgebrauch maßgebend scheint, um einen Witz einen „guten“ oder einen „schlechten“ zu heißen. Wenn ich mittels eines doppelsinnigen oder wenig modifizierten Wortes auf kurzem Wege aus einem Vorstellungskreis in einen anderen geraten bin, während sich zwischen den beiden Vorstellungskreisen nicht auch gleichzeitig eine sinnvolle Verknüpfung ergibt, dann habe ich einen „schlechten“ Witz gemacht. In diesem schlechten Witz ist das eine Wort, die „Pointe“, die einzig vorhandene Verknüpfung zwischen den beiden disparaten Vorstellungen. Ein solcher Fall ist das oben verwendete Beispiel: Home-Roulard. Ein „guter Witz“ kommt aber zustande, wenn die Kindererwartung recht behält und mit der Ähnlichkeit der Worte wirklich gleichzeitig eine andere wesentliche Ähnlichkeit des Sinnes angezeigt ist, wie im Beispiel: Traduttore-Traditore. Die beiden disparaten Vorstellungen, die hier durch eine äußerliche Assoziation verknüpft sind, stehen außerdem in einem sinnreichen Zusammenhang, welcher eine Wesensverwandtschaft von ihnen aussagt. Die äußerliche Assoziation ersetzt nur den innerlichen Zusammenhang; sie dient dazu, ihn anzuzeigen oder klarzustellen. Der „Übersetzer“ heißt nicht nur ähnlich wie der „Verräter“; er ist auch eine Art von Verräter, er führt gleichsam mit Recht seinen Namen.
+>
+> <!-- id: freud-06-01-0804 -->
+> <!-- gw-pages: 135 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 521 -->
+> <!-- gw-note-anchor: freud-06-01-0447 -->
+> <!-- gw-note-head: freud-06-01-0803 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0804"></a>Der hier entwickelte Unterschied fällt mit der später einzuführenden Scheidung von „Scherz“ und „Witz“ zusammen. Es wäre aber unrecht, Beispiele wie Home-Roulard von der Erörterung über die Natur des Witzes auszuschließen. Sowie wir die eigentümliche Lust des Witzes in Betracht ziehen, finden wir, daß die „schlechten“ Witze keineswegs als Witze schlecht, d. h. ungeeignet zur Erzeugung von Lust sind.
 
 <!-- id: freud-06-01-0448 -->
 
@@ -5890,7 +5903,7 @@ Aus geeigneten Beispielen harmlosen Witzes, bei denen keine Störung unseres Urt
 
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 520 -->
+<!-- gw-order: 522 -->
 <!-- gw-type: body -->
 
 Eine zweite Gruppe technischer Mittel des Witzes — Unifizierung, Gleichklang, mehrfache Verwendung, Modifikation bekannter Redensarten, Anspielung auf Zitate — läßt als gemeinsamen Charakter herausheben, daß jedesmal etwas Bekanntes wiedergefunden wird, wo man anstatt dessen etwas Neues hätte erwarten können. Dieses Wiederfinden des Bekannten ist lustvoll, und es kann uns wiederum nicht schwerfallen, solche Lust als Ersparungslust zu erkennen, auf die Ersparung an psychischem Aufwand zu beziehen.
@@ -5901,41 +5914,10 @@ Eine zweite Gruppe technischer Mittel des Witzes — Unifizierung, Gleichklang, 
 
 <!-- gw-pages: 135,136 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 521 -->
+<!-- gw-order: 523 -->
 <!-- gw-type: body -->
 
-Daß das Wiederfinden des Bekannten, das „Wiedererkennen“ lustvoll ist, scheint allgemein zugestanden zu werden. Groos[²](#freud-06-01-0805) sagt (S. 153): „Das Wiedererkennen ist nun überall, wo es nicht allzusehr mechanisiert ist (wie etwa beim Ankleiden, wo ...), ‘mit Lustgefühlen verbunden. Schon die bloße Qualität der Bekanntheit ist leicht von jenem sanften Behagen begleitet, das Faust erfüllt, wie er nach einer unheimlichen Begegnung wieder in sein Studierzimmer tritt...“ „Wenn so der Akt des Wiedererkennens lusterregend ist, so werden wir erwarten dürfen, daß der Mensch darauf verfällt, diese Fähigkeit um ihrer selbst willen zu üben, also spielend mit ihr zu experimentieren. In der Tat hat Aristoteles in der Freude am Wiedererkennen die Grundlage des Kunstgenusses erblickt, und es läßt sich nicht leugnen, daß dieses Prinzip nicht übersehen werden darf, wenn es auch keine so weittragende Bedeutung hat, wie Aristoteles annimmt.“
-
-<!-- id: freud-06-01-0803 -->
-
-<a id="freud-06-01-0803"></a>
-
-<!-- gw-pages: 135 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 522 -->
-<!-- gw-note-anchor: freud-06-01-0447 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0447) Wenn ich mir hier gestatten darf, der Darstellung im Texte vorzugreifen, so kann ich an dieser Stelle ein Licht auf die Bedingung werfen, welche für den Sprachgebrauch maßgebend scheint, um einen Witz einen „guten“ oder einen „schlechten“ zu heißen. Wenn ich mittels eines doppelsinnigen oder wenig modifizierten Wortes auf kurzem Wege aus einem Vorstellungskreis in einen anderen geraten bin, während sich zwischen den beiden Vorstellungskreisen nicht auch gleichzeitig eine sinnvolle Verknüpfung ergibt, dann habe ich einen „schlechten“ Witz gemacht. In diesem schlechten Witz ist das eine Wort, die „Pointe“, die einzig vorhandene Verknüpfung zwischen den beiden disparaten Vorstellungen. Ein solcher Fall ist das oben verwendete Beispiel: Home-Roulard. Ein „guter Witz“ kommt aber zustande, wenn die Kindererwartung recht behält und mit der Ähnlichkeit der Worte wirklich gleichzeitig eine andere wesentliche Ähnlichkeit des Sinnes angezeigt ist, wie im Beispiel: Traduttore-Traditore. Die beiden disparaten Vorstellungen, die hier durch eine äußerliche Assoziation verknüpft sind, stehen außerdem in einem sinnreichen Zusammenhang, welcher eine Wesensverwandtschaft von ihnen aussagt. Die äußerliche Assoziation ersetzt nur den innerlichen Zusammenhang; sie dient dazu, ihn anzuzeigen oder klarzustellen. Der „Übersetzer“ heißt nicht nur ähnlich wie der „Verräter“; er ist auch eine Art von Verräter, er führt gleichsam mit Recht seinen Namen.
-
-<!-- gw-navigation -->
-[↪](#freud-06-01-0804)
-
-<!-- id: freud-06-01-0804 -->
-
-<a id="freud-06-01-0804"></a>
-
-<!-- gw-pages: 135 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 523 -->
-<!-- gw-note-anchor: freud-06-01-0447 -->
-<!-- gw-note-head: freud-06-01-0803 -->
-<!-- gw-type: note -->
-
-> Der hier entwickelte Unterschied fällt mit der später einzuführenden Scheidung von „Scherz“ und „Witz“ zusammen. Es wäre aber unrecht, Beispiele wie Home-Roulard von der Erörterung über die Natur des Witzes auszuschließen. Sowie wir die eigentümliche Lust des Witzes in Betracht ziehen, finden wir, daß die „schlechten“ Witze keineswegs als Witze schlecht, d. h. ungeeignet zur Erzeugung von Lust sind.
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0803)
+Daß das Wiederfinden des Bekannten, das „Wiedererkennen“ lustvoll ist, scheint allgemein zugestanden zu werden. Groos[⁴⁰](#freud-06-01-0805) sagt (S. 153): „Das Wiedererkennen ist nun überall, wo es nicht allzusehr mechanisiert ist (wie etwa beim Ankleiden, wo ...), ‘mit Lustgefühlen verbunden. Schon die bloße Qualität der Bekanntheit ist leicht von jenem sanften Behagen begleitet, das Faust erfüllt, wie er nach einer unheimlichen Begegnung wieder in sein Studierzimmer tritt...“ „Wenn so der Akt des Wiedererkennens lusterregend ist, so werden wir erwarten dürfen, daß der Mensch darauf verfällt, diese Fähigkeit um ihrer selbst willen zu üben, also spielend mit ihr zu experimentieren. In der Tat hat Aristoteles in der Freude am Wiedererkennen die Grundlage des Kunstgenusses erblickt, und es läßt sich nicht leugnen, daß dieses Prinzip nicht übersehen werden darf, wenn es auch keine so weittragende Bedeutung hat, wie Aristoteles annimmt.“
 
 <!-- id: freud-06-01-0805 -->
 
@@ -5945,9 +5927,11 @@ Daß das Wiederfinden des Bekannten, das „Wiedererkennen“ lustvoll ist, sche
 <!-- gw-status: collated -->
 <!-- gw-order: 524 -->
 <!-- gw-note-anchor: freud-06-01-0449 -->
+<!-- gw-note-number: 40 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-06-01-0449) Die Spiele des Menschen, 1899.
+> [40)](#freud-06-01-0449) Die Spiele des Menschen, 1899.
 
 <!-- id: freud-06-01-0450 -->
 
@@ -6013,7 +5997,21 @@ Eine große Zahl der im Umlauf befindlichen Witze gelangt so zu einer gewissen L
 <!-- gw-order: 530 -->
 <!-- gw-type: body -->
 
-Die Unifizierung, die ja nur die Wiederholung auf dem Gebiete des Gedankenzusammenhanges anstatt des Materials ist, hat bei G. Th. Fechner eine besondere Anerkennung als Lustquelle des Witzes gefunden. Fechner äußert (Vorschule der Ästhetik I, XVII): „Meines Erachtens spielt in dem Felde, was wir hier vor Augen haben, das Prinzip der einheitlichen Verknüpfung des Mannigfaltigen die Hauptrolle, bedarf aber noch unterstützender Nebenbedingungen, um das Vergnügen, was die hieher gehörigen Fälle gewähren können, mit seinem eigentümlichen Charakter über die Schwelle zu treiben.“[¹](#freud-06-01-0806)
+Die Unifizierung, die ja nur die Wiederholung auf dem Gebiete des Gedankenzusammenhanges anstatt des Materials ist, hat bei G. Th. Fechner eine besondere Anerkennung als Lustquelle des Witzes gefunden. Fechner äußert (Vorschule der Ästhetik I, XVII): „Meines Erachtens spielt in dem Felde, was wir hier vor Augen haben, das Prinzip der einheitlichen Verknüpfung des Mannigfaltigen die Hauptrolle, bedarf aber noch unterstützender Nebenbedingungen, um das Vergnügen, was die hieher gehörigen Fälle gewähren können, mit seinem eigentümlichen Charakter über die Schwelle zu treiben.“[⁴¹](#freud-06-01-0806)
+
+<!-- id: freud-06-01-0806 -->
+
+<a id="freud-06-01-0806"></a>
+
+<!-- gw-pages: 139 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 531 -->
+<!-- gw-note-anchor: freud-06-01-0455 -->
+<!-- gw-note-number: 41 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [41)](#freud-06-01-0455) Abschnitt XVII ist überschrieben: Von sinnreichen und witzigen Vergleichen, Wortspielen u. a. Fällen, welche den Charakter der Ergötzlichkeit, Lustigkeit, Lächerlichkeit tragen:
 
 <!-- id: freud-06-01-0456 -->
 
@@ -6021,7 +6019,7 @@ Die Unifizierung, die ja nur die Wiederholung auf dem Gebiete des Gedankenzusamm
 
 <!-- gw-pages: 139 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 531 -->
+<!-- gw-order: 532 -->
 <!-- gw-type: body -->
 
 In allen diesen Fällen von Wiederholung des nämlichen Zusammenhanges oder des nämlichen Materials von Worten, von Wiederfinden des Bekannten und Rezenten, die dabei verspürte Lust von der Ersparung an psychischem Aufwand abzuleiten, kann uns wohl nicht verwehrt werden, wenn dieser Gesichtspunkt sich fruchtbar zur Aufklärung von Einzelheiten und zur Gewinnung neuer Allgemeinheiten erweist. Wir wissen, daß wir noch die Art, wie die Ersparung zustande kommt, und den Sinn des Ausdrucks „psychischer Aufwand“ deutlich zu machen haben.
@@ -6032,22 +6030,10 @@ In allen diesen Fällen von Wiederholung des nämlichen Zusammenhanges oder des 
 
 <!-- gw-pages: 139,140 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 532 -->
+<!-- gw-order: 533 -->
 <!-- gw-type: body -->
 
 Die dritte Gruppe der Techniken des Witzes — zumeist des Gedankenwitzes —, welche die Denkfehler, Verschiebungen, den Widersinn, die Darstellung durch das Gegenteil u. a. umfaßt, mag für den ersten Anschein ein besonderes Gepräge tragen und keine Verwandtschaft mit den Techniken des Wiederfindens des Bekannten oder des Ersatzes der Gegenstandsassoziationen durch die Wortassoziationen verraten; es ist nichtsdestoweniger gerade hier sehr leicht, den Gesichtspunkt der Ersparung oder Erleichterung des psychischen Aufwandes zur Geltung zu bringen.
-
-<!-- id: freud-06-01-0806 -->
-
-<a id="freud-06-01-0806"></a>
-
-<!-- gw-pages: 139 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 533 -->
-<!-- gw-note-anchor: freud-06-01-0455 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0455) Abschnitt XVII ist überschrieben: Von sinnreichen und witzigen Vergleichen, Wortspielen u. a. Fällen, welche den Charakter der Ergötzlichkeit, Lustigkeit, Lächerlichkeit tragen:
 
 <!-- id: freud-06-01-0458 -->
 
@@ -6190,18 +6176,7 @@ Damit setzt die zweite Vorstufe des Witzes ein, der Scherz. Es gilt nun den Lust
 <!-- gw-order: 546 -->
 <!-- gw-type: body -->
 
-Ein bloßer Scherz ist es z. B, wenn Schleiermacher die Eifersucht definiert als die Leidenschaft, die mit Eifer sucht, was Leiden schafft. Ein Scherz ist es, wenn der Professor Kästner, der im 18. Jahrhundert in Göttingen Physik lehrte — und Witze machte—, einen Studenten namens Kriegk bei der Inskription nach seinem Alter fragte und auf die Antwort, er sei dreißig Jahre alt, meinte: Ei, so habe ich ja die Ehre, den 30 jährigen Krieg zu sehen.[¹](#freud-06-01-0807) Mit einem Scherz antwortete Meister Rokitansky auf die Frage, welchen Berufen sich seine vier Söhne zugewendet hätten: „Zwei heilen und zwei heulen“ (zwei Ärzte und zwei Sänger). Die Auskunft war richtig und darum nicht weiter angreifbar; aber sie fügte nichts hinzu, was nicht in dem in Klammern stehenden Ausdruck enthalten gewesen wäre. Es ist unverkennbar, daß die Antwort die andere Form nur wegen der Lust angenommen hat, welche sich aus der Unifizierung und aus dem Gleichklang der beiden Worte ableitet.
-
-<!-- id: freud-06-01-0471 -->
-
-<a id="freud-06-01-0471"></a>
-
-<!-- gw-pages: 145,146 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 547 -->
-<!-- gw-type: body -->
-
-‚Ich meine, wir sehen nun endlich klar. Es hat uns in der Bewertung der Techniken des Witzes immer gestört, daß diese nicht dem Witz allein zu eigen sind, und doch schien das Wesen des Witzes an ihnen zu hängen, da mit ihrer Beseitigung durch die Reduktion Witzcharakter und Witzeslust verloren waren. Nun merken wir, was wir als die Techniken des Witzes beschrieben haben — und in gewissem Sinne fortfahren müssen so zu nennen — ‚das sind vielmehr die Quellen, aus denen der Witz die Lust bezieht, und wir finden es nicht befremdend, daß andere Verfahren zum nämlichen Zweck aus den gleichen Quellen schöpfen. Die dem Witze eigentümliche und ihm allein zukommende Technik besteht aber in seinem Verfahren, die Anwendung dieser lustbereitenden Mittel gegen den Einspruch der Kritik sicherzustellen, welcher die Lust aufheben würde. Wir können von diesem Verfahren wenig Allgemeines aussagen; die Witzarbeit äußert sich, wie schon erwähnt, in der Auswahl eines solchen Wortmaterials und solcher Denksituationen, welche es gestatten, daß das alte Spiel mit Worten und Gedanken die Prüfung der Kritik bestehe, und zu diesem Zwecke müssen alle Eigentümlichkeiten des Wortschatzes und alle Konstellationen des Gedankenzusammenhanges auf das geschickteste ausgenützt werden. Vielleicht werden wir späterhin noch in die Lage kommen, die Witzarbeit durch eine bestimmte Eigenschaft zu charakterisieren; vorläufig bleibt es unerklärt, wie die dem Witze ersprießliche Auswahl getroffen werden kann. Die Tendenz und Leistung des Witzes, die lustbereitenden Wort- und Gedankenverbindungen vor der Kritik zu schützen, stellt sich aber schon beim Scherz als sein wesentliches Merkmal heraus. Von Anfang an besteht seine Leistung darin, innere Hemmungen aufzuheben und durch sie unzugänglich gewordene Lustquellen ergiebig zu machen, und wir werden finden, daß er diesem Charakter durch seine ganze Entwicklung treu bleibt.
+Ein bloßer Scherz ist es z. B, wenn Schleiermacher die Eifersucht definiert als die Leidenschaft, die mit Eifer sucht, was Leiden schafft. Ein Scherz ist es, wenn der Professor Kästner, der im 18. Jahrhundert in Göttingen Physik lehrte — und Witze machte—, einen Studenten namens Kriegk bei der Inskription nach seinem Alter fragte und auf die Antwort, er sei dreißig Jahre alt, meinte: Ei, so habe ich ja die Ehre, den 30 jährigen Krieg zu sehen.[⁴²](#freud-06-01-0807) Mit einem Scherz antwortete Meister Rokitansky auf die Frage, welchen Berufen sich seine vier Söhne zugewendet hätten: „Zwei heilen und zwei heulen“ (zwei Ärzte und zwei Sänger). Die Auskunft war richtig und darum nicht weiter angreifbar; aber sie fügte nichts hinzu, was nicht in dem in Klammern stehenden Ausdruck enthalten gewesen wäre. Es ist unverkennbar, daß die Antwort die andere Form nur wegen der Lust angenommen hat, welche sich aus der Unifizierung und aus dem Gleichklang der beiden Worte ableitet.
 
 <!-- id: freud-06-01-0807 -->
 
@@ -6209,11 +6184,24 @@ Ein bloßer Scherz ist es z. B, wenn Schleiermacher die Eifersucht definiert als
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 548 -->
+<!-- gw-order: 547 -->
 <!-- gw-note-anchor: freud-06-01-0470 -->
+<!-- gw-note-number: 42 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0470) Kleinpaul, Die Rätsel der Sprache, 1890.
+> [42)](#freud-06-01-0470) Kleinpaul, Die Rätsel der Sprache, 1890.
+
+<!-- id: freud-06-01-0471 -->
+
+<a id="freud-06-01-0471"></a>
+
+<!-- gw-pages: 145,146 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 548 -->
+<!-- gw-type: body -->
+
+‚Ich meine, wir sehen nun endlich klar. Es hat uns in der Bewertung der Techniken des Witzes immer gestört, daß diese nicht dem Witz allein zu eigen sind, und doch schien das Wesen des Witzes an ihnen zu hängen, da mit ihrer Beseitigung durch die Reduktion Witzcharakter und Witzeslust verloren waren. Nun merken wir, was wir als die Techniken des Witzes beschrieben haben — und in gewissem Sinne fortfahren müssen so zu nennen — ‚das sind vielmehr die Quellen, aus denen der Witz die Lust bezieht, und wir finden es nicht befremdend, daß andere Verfahren zum nämlichen Zweck aus den gleichen Quellen schöpfen. Die dem Witze eigentümliche und ihm allein zukommende Technik besteht aber in seinem Verfahren, die Anwendung dieser lustbereitenden Mittel gegen den Einspruch der Kritik sicherzustellen, welcher die Lust aufheben würde. Wir können von diesem Verfahren wenig Allgemeines aussagen; die Witzarbeit äußert sich, wie schon erwähnt, in der Auswahl eines solchen Wortmaterials und solcher Denksituationen, welche es gestatten, daß das alte Spiel mit Worten und Gedanken die Prüfung der Kritik bestehe, und zu diesem Zwecke müssen alle Eigentümlichkeiten des Wortschatzes und alle Konstellationen des Gedankenzusammenhanges auf das geschickteste ausgenützt werden. Vielleicht werden wir späterhin noch in die Lage kommen, die Witzarbeit durch eine bestimmte Eigenschaft zu charakterisieren; vorläufig bleibt es unerklärt, wie die dem Witze ersprießliche Auswahl getroffen werden kann. Die Tendenz und Leistung des Witzes, die lustbereitenden Wort- und Gedankenverbindungen vor der Kritik zu schützen, stellt sich aber schon beim Scherz als sein wesentliches Merkmal heraus. Von Anfang an besteht seine Leistung darin, innere Hemmungen aufzuheben und durch sie unzugänglich gewordene Lustquellen ergiebig zu machen, und wir werden finden, daß er diesem Charakter durch seine ganze Entwicklung treu bleibt.
 
 <!-- id: freud-06-01-0472 -->
 
@@ -6235,7 +6223,7 @@ Wir sind nun auch in der Lage, dem Moment des „Sinnes im Unsinn“ (vgl. Einle
 <!-- gw-order: 550 -->
 <!-- gw-type: body -->
 
-Somit wäre das Problem des wesentlichen Charakters des Witzes bereits am Scherz erklärt. Wir dürfen uns der weiteren Entwicklung des Scherzes bis zu ihrer Höhe im tendenziösen Witz zuwenden. Der Scherz stellt noch die Tendenz voran, uns Vergnügen zu bereiten, und begnügt sich damit, daß seine Aussage nicht unsinnig oder völlig gehaltlos erscheine. Wenn diese Aussage selbst eine gehalt- und wertvolle ist, wandelt sich der Scherz zum Witz. Ein Gedanke, der unseres Interesses würdig gewesen wäre auch in schlichtester Form ausgedrückt, ist nun in eine Form gekleidet, die an und für sich unser Wohlgefallen erregen muß.[¹](#freud-06-01-0808) Gewiß ist eine solche Vergesellschaftung nicht ohne Absicht zustande gekommen, müssen wir denken und werden uns bemühen, die der Bildung des Witzes zugrunde liegende Absicht zu erraten. Eine bereits früher, wie beiläufig gemachte Beobachtung wird uns auf die Spur führen. Wir haben oben bemerkt, daß ein guter Witz uns sozusagen einen Gesamteindruck von Wohlgefallen macht, ohne daß wir imstande wären, unmittelbar zu unterscheiden, welcher Anteil der Lust von der witzigen Form, welcher von dem trefflichen Gedankeninhalt herrührt (S. 99). Wir täuschen uns beständig über diese Aufteilung, überschätzen das eine Mal die Güte des Witzes infolge unserer Bewunderung für den in ihm enthaltenen Gedanken, bald umgekehrt den Wert des Gedankens wegen des Vergnügens, das uns die witzige Einkleidung bereitet. Wir wissen nicht, was uns Vergnügen macht und worüber wir lachen. Diese als tatsächlich anzunehmende Unsicherheit unseres Urteils mag das Motiv für die Bildung des Witzes im eigentlichen Sinne abgegeben haben. Der Gedanke sucht die Witzverkleidung, weil er durch sie sich unserer Aufmerksamkeit empfiehlt, uns bedeutsamer, wertvoller erscheinen kann, vor allem aber, weil dieses Kleid unsere Kritik besticht und verwirrt. Wir haben die Neigung, dem Gedanken zugute zu schreiben, was uns an der witzigen‘'Form gefallen hat, sind auch nicht mehr geneigt, etwas unrichtig zu finden, was uns Vergnügen bereitet hat, um uns so die Quelle einer Lust zu verschütten. Hat der Witz uns zum Lachen gebracht, so ist übrigens die für die Kritik ungünstigste Disposition in uns hergestellt, denn dann ist uns von einem Punkte aus jene Stimmung aufgezwungen worden, der bereits das Spiel genügt hat, und die zu ersetzen der Witz mit allen Mitteln bemüht war. Wenngleich wir vorhin festgesetzt haben, daß solcher Witz als harmloser, noch nicht tendenziöser, zu bezeichnen sei, werden wir doch nicht verkennen dürfen, daß streng genommen nur der Scherz tendenzlos ist, d. h. allein der Absicht Lust zu erzeugen dient. Der Witz — mag der in ihm enthaltene Gedanke auch tendenzlos sein, also bloß theoretischem. Denkinteresse dienen — ist eigentlich nie tendenzlos; er verfolgt die zweite Absicht, den Gedanken durch Vergrößerung zu fördern und ihn gegen die Kritik zu sichern. Er äußert hier wiederum seine ursprüngliche Natur, indem er sich einer hemmenden und einschränkenden Macht, nun dem kritischen Urteil, entgegenstellt.
+Somit wäre das Problem des wesentlichen Charakters des Witzes bereits am Scherz erklärt. Wir dürfen uns der weiteren Entwicklung des Scherzes bis zu ihrer Höhe im tendenziösen Witz zuwenden. Der Scherz stellt noch die Tendenz voran, uns Vergnügen zu bereiten, und begnügt sich damit, daß seine Aussage nicht unsinnig oder völlig gehaltlos erscheine. Wenn diese Aussage selbst eine gehalt- und wertvolle ist, wandelt sich der Scherz zum Witz. Ein Gedanke, der unseres Interesses würdig gewesen wäre auch in schlichtester Form ausgedrückt, ist nun in eine Form gekleidet, die an und für sich unser Wohlgefallen erregen muß.[⁴³](#freud-06-01-0808) Gewiß ist eine solche Vergesellschaftung nicht ohne Absicht zustande gekommen, müssen wir denken und werden uns bemühen, die der Bildung des Witzes zugrunde liegende Absicht zu erraten. Eine bereits früher, wie beiläufig gemachte Beobachtung wird uns auf die Spur führen. Wir haben oben bemerkt, daß ein guter Witz uns sozusagen einen Gesamteindruck von Wohlgefallen macht, ohne daß wir imstande wären, unmittelbar zu unterscheiden, welcher Anteil der Lust von der witzigen Form, welcher von dem trefflichen Gedankeninhalt herrührt (S. 99). Wir täuschen uns beständig über diese Aufteilung, überschätzen das eine Mal die Güte des Witzes infolge unserer Bewunderung für den in ihm enthaltenen Gedanken, bald umgekehrt den Wert des Gedankens wegen des Vergnügens, das uns die witzige Einkleidung bereitet. Wir wissen nicht, was uns Vergnügen macht und worüber wir lachen. Diese als tatsächlich anzunehmende Unsicherheit unseres Urteils mag das Motiv für die Bildung des Witzes im eigentlichen Sinne abgegeben haben. Der Gedanke sucht die Witzverkleidung, weil er durch sie sich unserer Aufmerksamkeit empfiehlt, uns bedeutsamer, wertvoller erscheinen kann, vor allem aber, weil dieses Kleid unsere Kritik besticht und verwirrt. Wir haben die Neigung, dem Gedanken zugute zu schreiben, was uns an der witzigen‘'Form gefallen hat, sind auch nicht mehr geneigt, etwas unrichtig zu finden, was uns Vergnügen bereitet hat, um uns so die Quelle einer Lust zu verschütten. Hat der Witz uns zum Lachen gebracht, so ist übrigens die für die Kritik ungünstigste Disposition in uns hergestellt, denn dann ist uns von einem Punkte aus jene Stimmung aufgezwungen worden, der bereits das Spiel genügt hat, und die zu ersetzen der Witz mit allen Mitteln bemüht war. Wenngleich wir vorhin festgesetzt haben, daß solcher Witz als harmloser, noch nicht tendenziöser, zu bezeichnen sei, werden wir doch nicht verkennen dürfen, daß streng genommen nur der Scherz tendenzlos ist, d. h. allein der Absicht Lust zu erzeugen dient. Der Witz — mag der in ihm enthaltene Gedanke auch tendenzlos sein, also bloß theoretischem. Denkinteresse dienen — ist eigentlich nie tendenzlos; er verfolgt die zweite Absicht, den Gedanken durch Vergrößerung zu fördern und ihn gegen die Kritik zu sichern. Er äußert hier wiederum seine ursprüngliche Natur, indem er sich einer hemmenden und einschränkenden Macht, nun dem kritischen Urteil, entgegenstellt.
 
 <!-- id: freud-06-01-0808 -->
 
@@ -6245,9 +6233,11 @@ Somit wäre das Problem des wesentlichen Charakters des Witzes bereits am Scherz
 <!-- gw-status: collated -->
 <!-- gw-order: 551 -->
 <!-- gw-note-anchor: freud-06-01-0473 -->
+<!-- gw-note-number: 43 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0473) Als Beispiel, welches den Unterschied von Scherz und eigentlichem Witz erkennen läßt, diene das ausgezeichnete Witzwort, mit welchem ein Mitglied des „Bürgerministeriums“ in Österreich die Frage nach der Solidarität. des Kabinetts beantwortete: „Wie sollen wir füreinander einstehen können, wenn wir einander nicht ausstehen können?“ "Technik: Verwendung des nämlichen Materials mit geringer (gegensätzlicher) Modifikation; der korrekte und treffende Gedanke: es gibt keine Solidarität ohne persönliches Einvernehmen. Die Gegensätzlichkeit der Modifikation (einstehen—ausstehen) entspricht der vom Gedanken behaupteten Unvereinbarkeit und dient ihr als Darstellung.
+> [43)](#freud-06-01-0473) Als Beispiel, welches den Unterschied von Scherz und eigentlichem Witz erkennen läßt, diene das ausgezeichnete Witzwort, mit welchem ein Mitglied des „Bürgerministeriums“ in Österreich die Frage nach der Solidarität. des Kabinetts beantwortete: „Wie sollen wir füreinander einstehen können, wenn wir einander nicht ausstehen können?“ "Technik: Verwendung des nämlichen Materials mit geringer (gegensätzlicher) Modifikation; der korrekte und treffende Gedanke: es gibt keine Solidarität ohne persönliches Einvernehmen. Die Gegensätzlichkeit der Modifikation (einstehen—ausstehen) entspricht der vom Gedanken behaupteten Unvereinbarkeit und dient ihr als Darstellung.
 
 <!-- id: freud-06-01-0474 -->
 
@@ -6291,18 +6281,7 @@ Man kann gern zugeben, daß dies die Leistungen des tendenziösen Witzes sind, u
 <!-- gw-order: 555 -->
 <!-- gw-type: body -->
 
-G. Th. Fechner hat in seiner „Vorschule der Ästhetik“ (I. Bd., V) das „Prinzip der ästhetischen Hilfe oder Steigerung“ aufgestellt, das er in folgenden Worten ausführt: „Aus dem widerspruchslosen Zusammentreffen von Lustbedingungen, die für sich wenig leisten, geht ein größeres, oft viel größeres Lustresultat hervor, als dem Lustwerte der einzelnen Bedingungen für sich entspricht, ein größeres, als daß es als Summe der Einzelwirkungen erklärt werden könnte; ja es kann selbst durch ein Zusammentreffen dieser Art ein positives Lustergebnis erzielt, die Schwelle der Lust überstiegen werden, wo die einzelnen Faktoren zu schwach dazu sind; nur daß sie vergleichungsweise mit anderen einen Vorteil der Wohlgefälligkeit spürbar werden lassen müssen.“[¹](#freud-06-01-0809) Ich meine, das Thema des Witzes gibt uns nicht viel Gelegenheit, die Richtigkeit dieses Prinzips, das sich an vielen anderen künstlerischen Bildungen erweisen läßt, zu bestätigen. Am Witz haben wir etwas anderes gelernt, was wenigstens in die Nähe dieses Prinzips gehört, daß wir beim Zusammenwirken mehrerer lusterzeugender Faktoren nicht imstande sind, jedem derselben den ihm am Ergebnis wirklich zukommenden Anteil zuzuweisen (siehe S. 100). Man kann aber die in dem Prinzip der Hilfe angenommene Situation variieren und für diese neuen Bedingungen eine Reihe von Fragestellungen erzielen, die der Beantwortung würdig wären. Was geschieht allgemein, wenn in einer Konstellation Lustbedingungen mit Unlustbedingungen zusammentreffen? Wovon hängt dann das Ergebnis und das Vorzeichen desselben ab? Der Fall des tendenziösen Witzes ist ein spezieller unter diesen Möglichkeiten. Es ist eine Regung oder Strebung vorhanden, welche Lust aus einer bestimmten Quelle entbinden wollte und bei ungehindertem Gewähren auch entbinden würde, außerdem besteht eine andere Strebung, welche dieser Lustentwicklung entgegenwirkt, sie also hemmt oder unterdrückt. Die unterdrückende Strömung muß, wie der Erfolg zeigt, um ein Gewisses stärker sein als die unterdrückte, die darum doch nicht aufgehoben ist.
-
-<!-- id: freud-06-01-0478 -->
-
-<a id="freud-06-01-0478"></a>
-
-<!-- gw-pages: 152,153 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 556 -->
-<!-- gw-type: body -->
-
-Nun trete eine zweite Strebung hinzu, die aus dem nämlichen Vorgang Lust entbinden würde, wenn auch von anderen Quellen her, die also der unterdrückten gleichsinnig wirkt. Welches kann in solchem Falle der Erfolg sein? Ein Beispiel wird uns besser orientieren, als diese Schematisierung es könnte. Es bestehe die Strebung, eine gewisse Person zu beschimpfen; dieser stehe aber das Anstandsgefühl, die ästhetische Kultur, so sehr im Wege, daß das Schimpfen unterbleiben muß; könnte es z. B. infolge einer veränderten Affektlage oder Stimmung durchbrechen, so würde dieser Durchbruch der schimpfenden Tendenz nachträglich mit - Unlust empfunden werden. Das Schimpfen unterbleibt also. Es biete sich aber die Möglichkeit, aus dem Material der zur Beschimpfung dienenden Worte und Gedanken einen guten Witz zu ziehen, also Lust aus anderen Quellen zu entbinden, denen die nämliche Unterdrückung nicht im Wege steht. Doch müßte diese zweite Lustentwicklung unterbleiben, wenn nicht das Schimpfen zugelassen würde; sowie letzteres aber zugelassen wird, ist mit ihm noch die neue Lustentbindung verbunden. Die Erfahrung am tendenziösen Witze zeigt, daß unter solchen Umständen die unterdrückte Tendenz durch die Hilfe der Witzeslust die Stärke bekommen kann, die sonst stärkere Hemmung zu überwinden. Es wird geschimpft, weil damit der Witz ermöglicht ist. Aber das erzielte Wohlgefallen ist nicht nur das vom Witz erzeugte; es ist unvergleichlich größer, um so viel größer als die Witzeslust, daß wir annehmen müssen, es sei der vorhin unterdrückten Tendenz gelungen, sich etwa ganz ohne Abzug durchzusetzen. Unter diesen Verhältnissen wird beim tendenziösen Witz am ausgiebigsten gelacht.
+G. Th. Fechner hat in seiner „Vorschule der Ästhetik“ (I. Bd., V) das „Prinzip der ästhetischen Hilfe oder Steigerung“ aufgestellt, das er in folgenden Worten ausführt: „Aus dem widerspruchslosen Zusammentreffen von Lustbedingungen, die für sich wenig leisten, geht ein größeres, oft viel größeres Lustresultat hervor, als dem Lustwerte der einzelnen Bedingungen für sich entspricht, ein größeres, als daß es als Summe der Einzelwirkungen erklärt werden könnte; ja es kann selbst durch ein Zusammentreffen dieser Art ein positives Lustergebnis erzielt, die Schwelle der Lust überstiegen werden, wo die einzelnen Faktoren zu schwach dazu sind; nur daß sie vergleichungsweise mit anderen einen Vorteil der Wohlgefälligkeit spürbar werden lassen müssen.“[⁴⁴](#freud-06-01-0809) Ich meine, das Thema des Witzes gibt uns nicht viel Gelegenheit, die Richtigkeit dieses Prinzips, das sich an vielen anderen künstlerischen Bildungen erweisen läßt, zu bestätigen. Am Witz haben wir etwas anderes gelernt, was wenigstens in die Nähe dieses Prinzips gehört, daß wir beim Zusammenwirken mehrerer lusterzeugender Faktoren nicht imstande sind, jedem derselben den ihm am Ergebnis wirklich zukommenden Anteil zuzuweisen (siehe S. 100). Man kann aber die in dem Prinzip der Hilfe angenommene Situation variieren und für diese neuen Bedingungen eine Reihe von Fragestellungen erzielen, die der Beantwortung würdig wären. Was geschieht allgemein, wenn in einer Konstellation Lustbedingungen mit Unlustbedingungen zusammentreffen? Wovon hängt dann das Ergebnis und das Vorzeichen desselben ab? Der Fall des tendenziösen Witzes ist ein spezieller unter diesen Möglichkeiten. Es ist eine Regung oder Strebung vorhanden, welche Lust aus einer bestimmten Quelle entbinden wollte und bei ungehindertem Gewähren auch entbinden würde, außerdem besteht eine andere Strebung, welche dieser Lustentwicklung entgegenwirkt, sie also hemmt oder unterdrückt. Die unterdrückende Strömung muß, wie der Erfolg zeigt, um ein Gewisses stärker sein als die unterdrückte, die darum doch nicht aufgehoben ist.
 
 <!-- id: freud-06-01-0809 -->
 
@@ -6310,11 +6289,24 @@ Nun trete eine zweite Strebung hinzu, die aus dem nämlichen Vorgang Lust entbin
 
 <!-- gw-pages: 152 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 557 -->
+<!-- gw-order: 556 -->
 <!-- gw-note-anchor: freud-06-01-0477 -->
+<!-- gw-note-number: 44 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0477) S. 51 der zweiten Auflage, Leipzig 1897. — Die Hervorhebung ist die Fechners.
+> [44)](#freud-06-01-0477) S. 51 der zweiten Auflage, Leipzig 1897. — Die Hervorhebung ist die Fechners.
+
+<!-- id: freud-06-01-0478 -->
+
+<a id="freud-06-01-0478"></a>
+
+<!-- gw-pages: 152,153 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 557 -->
+<!-- gw-type: body -->
+
+Nun trete eine zweite Strebung hinzu, die aus dem nämlichen Vorgang Lust entbinden würde, wenn auch von anderen Quellen her, die also der unterdrückten gleichsinnig wirkt. Welches kann in solchem Falle der Erfolg sein? Ein Beispiel wird uns besser orientieren, als diese Schematisierung es könnte. Es bestehe die Strebung, eine gewisse Person zu beschimpfen; dieser stehe aber das Anstandsgefühl, die ästhetische Kultur, so sehr im Wege, daß das Schimpfen unterbleiben muß; könnte es z. B. infolge einer veränderten Affektlage oder Stimmung durchbrechen, so würde dieser Durchbruch der schimpfenden Tendenz nachträglich mit - Unlust empfunden werden. Das Schimpfen unterbleibt also. Es biete sich aber die Möglichkeit, aus dem Material der zur Beschimpfung dienenden Worte und Gedanken einen guten Witz zu ziehen, also Lust aus anderen Quellen zu entbinden, denen die nämliche Unterdrückung nicht im Wege steht. Doch müßte diese zweite Lustentwicklung unterbleiben, wenn nicht das Schimpfen zugelassen würde; sowie letzteres aber zugelassen wird, ist mit ihm noch die neue Lustentbindung verbunden. Die Erfahrung am tendenziösen Witze zeigt, daß unter solchen Umständen die unterdrückte Tendenz durch die Hilfe der Witzeslust die Stärke bekommen kann, die sonst stärkere Hemmung zu überwinden. Es wird geschimpft, weil damit der Witz ermöglicht ist. Aber das erzielte Wohlgefallen ist nicht nur das vom Witz erzeugte; es ist unvergleichlich größer, um so viel größer als die Witzeslust, daß wir annehmen müssen, es sei der vorhin unterdrückten Tendenz gelungen, sich etwa ganz ohne Abzug durchzusetzen. Unter diesen Verhältnissen wird beim tendenziösen Witz am ausgiebigsten gelacht.
 
 <!-- id: freud-06-01-0479 -->
 
@@ -6336,7 +6328,7 @@ Vielleicht werden wir durch die Untersuchung der Bedingungen des Lachens dazukom
 <!-- gw-order: 559 -->
 <!-- gw-type: body -->
 
-Wir können nun die Formel für die Wirkungsweise des tendenziösen Witzes aussprechen: Er stellt sich in den Dienst von Tendenzen, um vermittels der Witzeslust als Vorlust durch die Aufhebung von Unterdrückungen und Verdrängungen neue Lust zu erzeugen. Wenn wir nun seine Entwicklung überschauen, dürfen wir sagen, daß der Witz seinem Wesen von Anfang an bis zu seiner Vollendung treu geblieben ist. Er beginnt als ein Spiel, um Lust aus der freien Verwendung von Worten und Gedanken zu ziehen. Sowie das Erstarken der Vernunft ihm dieses Spiel mit Worten als sinnlos und mit Gedanken als unsinnig verwehrt, wandelt er sich zum Scherz, um diese Lustquellen festhalten und aus der Befreiung des Unsinns neue Lust gewinnen zu können. Als eigentlicher, noch tendenzloser, Witz leiht er dann Gedanken seine Hilfe und stärkt sie gegen die Anfechtung des kritischen Urteils, wobei ihm das Prinzip der Verwechslung der Lustquellen dienlich ist, und endlich tritt er großen, mit der Unterdrückung kämpfenden Tendenzen bei, um nach dem Prinzip der Vorlust innere Hemmungen aufzuheben. Die Vernunft — das kritische Urteil — die Unterdrückung, dies sind die Mächte, die er der Reihe nach bekämpft; die ursprünglichen Wortlustquellen hält er fest und eröffnet sich von der Stufe des Scherzes an neue Lustquellen durch die Aufhebung von Hemmungen. Die Lust, die er erzeugt, sei es nun Spiellust oder Aufhebungslust, können wir alle Male von Ersparung an psychischem Aufwand ableiten, falls solche Auffassung nicht dem Wesen der Lust widerspricht und sich noch anderweitig fruchtbar erweist.[¹](#freud-06-01-0810)
+Wir können nun die Formel für die Wirkungsweise des tendenziösen Witzes aussprechen: Er stellt sich in den Dienst von Tendenzen, um vermittels der Witzeslust als Vorlust durch die Aufhebung von Unterdrückungen und Verdrängungen neue Lust zu erzeugen. Wenn wir nun seine Entwicklung überschauen, dürfen wir sagen, daß der Witz seinem Wesen von Anfang an bis zu seiner Vollendung treu geblieben ist. Er beginnt als ein Spiel, um Lust aus der freien Verwendung von Worten und Gedanken zu ziehen. Sowie das Erstarken der Vernunft ihm dieses Spiel mit Worten als sinnlos und mit Gedanken als unsinnig verwehrt, wandelt er sich zum Scherz, um diese Lustquellen festhalten und aus der Befreiung des Unsinns neue Lust gewinnen zu können. Als eigentlicher, noch tendenzloser, Witz leiht er dann Gedanken seine Hilfe und stärkt sie gegen die Anfechtung des kritischen Urteils, wobei ihm das Prinzip der Verwechslung der Lustquellen dienlich ist, und endlich tritt er großen, mit der Unterdrückung kämpfenden Tendenzen bei, um nach dem Prinzip der Vorlust innere Hemmungen aufzuheben. Die Vernunft — das kritische Urteil — die Unterdrückung, dies sind die Mächte, die er der Reihe nach bekämpft; die ursprünglichen Wortlustquellen hält er fest und eröffnet sich von der Stufe des Scherzes an neue Lustquellen durch die Aufhebung von Hemmungen. Die Lust, die er erzeugt, sei es nun Spiellust oder Aufhebungslust, können wir alle Male von Ersparung an psychischem Aufwand ableiten, falls solche Auffassung nicht dem Wesen der Lust widerspricht und sich noch anderweitig fruchtbar erweist.[⁴⁵](#freud-06-01-0810)
 
 <!-- id: freud-06-01-0810 -->
 
@@ -6346,76 +6338,47 @@ Wir können nun die Formel für die Wirkungsweise des tendenziösen Witzes aussp
 <!-- gw-status: collated -->
 <!-- gw-order: 560 -->
 <!-- gw-note-anchor: freud-06-01-0480 -->
+<!-- gw-note-number: 45 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0480) Eine kurze nachträgliche Berücksichtigung verdienen noch die Unsinnswitze, die in der Darstellung nicht zu ihrem vollen Recht gelangt sind.
-
-<!-- gw-navigation -->
-[↪](#freud-06-01-0811) [↪](#freud-06-01-0812) [↪](#freud-06-01-0813) [↪](#freud-06-01-0814)
-
-<!-- id: freud-06-01-0811 -->
-
-<a id="freud-06-01-0811"></a>
-
-<!-- gw-pages: 155 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 561 -->
-<!-- gw-note-anchor: freud-06-01-0480 -->
-<!-- gw-note-head: freud-06-01-0810 -->
-<!-- gw-type: note -->
-
-> Bei der Bedeutung, die unsere Auffassung dem Moment „Sinn im Unsinn“ zugesteht, könnte man versucht sein zu fordern, daß jeder Witz ein Unsinnswitz sein müßte. Dies ist aber nicht notwendig, weil nur das Spiel mit Gedanken unvermeidlich zum Unsinn führt, die andere Quelle der Witzeslust, das Spiel mit Worten, diesen Eindruck nur gelegentlich macht und die mit ihm verbundene Kritik nicht regelmäßig aufruft. Die zweifache Wurzel der Witzeslust — aus dem Spiel mit Worten und aus dem Spiel mit Gedanken, die der wichtigsten Einteilung in Wort- und Gedankenwitze entspricht — tritt einer knappen Formulierung allgemeiner Sätze über den Witz als fühlbare Erschwerung entgegen. Das Spielen mit Worten ergibt offenkundige Lust infolge der oben aufgezählten Momente des Erkennens usw. und ist der Unterdrückung infolgedessen nur in geringem Maße unterlegen. Das Spiel mit Gedanken kann durch solche Lust nicht motiviert werden; es ist einer sehr energischen Unterdrückung verfallen, und die Lust, die es liefern kann, ist nur die Lust der aufgehobenen Hemmung; die Witzeslust, kann man demnach sagen, zeige einen Kern von ursprünglicher Spiellust und eine Hülle von Aufhebungslust. — Wir nehmen es natürlich nicht wahr, daß die Lust beim Unsinnswitz daher rührt, daß es uns gelungen ist, einen Unsinn der Unterdrückung zum Trotz freizumachen, während wir ohne weiteres merken, daß ein Spielen mit Worten uns Lust bereitet hat. — Der Unsinn, der im Gedankenwitz stehengeblieben ist, erwirbt sekundär die Funktion, unsere Aufmerksamkeit durch Verblüffung zu spannen, er dient als Verstärkungsmittel für die Wirkung des Witzes, aber nur dann, wenn er aufdringlich ist, so daß die Verblüffung dem Verständnis um ein deutliches Zeitteilchen voraneilen kann. Daß der Unsinn im Witze überdies zur Darstellung eines im Gedanken enthaltenen Urteils verwendet werden kann, ist an den Beispielen S. 59 u. f. gezeigt worden. Auch dies ist aber nicht die primäre Bedeutung des Unsinns im Witze.
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0810)
-
-<!-- id: freud-06-01-0812 -->
-
-<a id="freud-06-01-0812"></a>
-
-<!-- gw-pages: 155 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 562 -->
-<!-- gw-note-anchor: freud-06-01-0480 -->
-<!-- gw-note-head: freud-06-01-0810 -->
-<!-- gw-type: note -->
-
-> An die Unsinnswitze kann man eine Reihe von witzähnlichen Produktionen anschließen, für die es an einem passenden Namen fehlt, die aber auf die Bezeichnung „witzig scheinender Blödsinn“ Anspruch haben könnten. Es gibt deren ungezählt viele; ich will nur zwei als Proben herausheben: Ein Mann greift bei Tische, als ihm der Fisch serviert wird, zweimal mit beiden Händen in die Mayonnaise und streicht sie sich dann durch die Haare. Vom Nachbar erstaunt angesehen, scheint er seinen Irrtum zu bemerken und entschuldigt sich: Pardon, ich glaubte, es wäre Spinat.
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0810)
-
-<!-- id: freud-06-01-0813 -->
-
-<a id="freud-06-01-0813"></a>
-
-<!-- gw-pages: 155 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 563 -->
-<!-- gw-note-anchor: freud-06-01-0480 -->
-<!-- gw-note-head: freud-06-01-0810 -->
-<!-- gw-type: note -->
-
-> Oder: Das Leben ist eine Kettenbrück’, sagt der eine. — Wieso? fragt der andere. — Weiß ich? lautet die Antwort.
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0810)
-
-<!-- id: freud-06-01-0814 -->
-
-<a id="freud-06-01-0814"></a>
-
-<!-- gw-pages: 155 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 564 -->
-<!-- gw-note-anchor: freud-06-01-0480 -->
-<!-- gw-note-head: freud-06-01-0810 -->
-<!-- gw-type: note -->
-
-> Diese extremen Beispiele wirken dadurch, daß sie die Erwartung des Witzes erwecken, so daß man hinter dem Unsinn den verborgenen Sinn zu finden sich bemüht. Man findet aber keinen, sie sind wirklich Unsinn. Unter jener Vorspiegelung ist es für einen Augenblick ermöglicht geworden, die Lust am Unsinn freizumachen. Diese Witze sind nicht ganz ohne Tendenz; es sind „Aufsitzer“, sie bereiten dem Erzähler eine gewisse Lust, indem sie den Hörer irreführen und ärgern. Letzterer dämpft dann diesen Ärger durch den Vorsatz, selbst zum Erzähler zu werden.
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0810)
+> [45)](#freud-06-01-0480) Eine kurze nachträgliche Berücksichtigung verdienen noch die Unsinnswitze, die in der Darstellung nicht zu ihrem vollen Recht gelangt sind.
+>
+> <!-- id: freud-06-01-0811 -->
+> <!-- gw-pages: 155 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 561 -->
+> <!-- gw-note-anchor: freud-06-01-0480 -->
+> <!-- gw-note-head: freud-06-01-0810 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0811"></a>Bei der Bedeutung, die unsere Auffassung dem Moment „Sinn im Unsinn“ zugesteht, könnte man versucht sein zu fordern, daß jeder Witz ein Unsinnswitz sein müßte. Dies ist aber nicht notwendig, weil nur das Spiel mit Gedanken unvermeidlich zum Unsinn führt, die andere Quelle der Witzeslust, das Spiel mit Worten, diesen Eindruck nur gelegentlich macht und die mit ihm verbundene Kritik nicht regelmäßig aufruft. Die zweifache Wurzel der Witzeslust — aus dem Spiel mit Worten und aus dem Spiel mit Gedanken, die der wichtigsten Einteilung in Wort- und Gedankenwitze entspricht — tritt einer knappen Formulierung allgemeiner Sätze über den Witz als fühlbare Erschwerung entgegen. Das Spielen mit Worten ergibt offenkundige Lust infolge der oben aufgezählten Momente des Erkennens usw. und ist der Unterdrückung infolgedessen nur in geringem Maße unterlegen. Das Spiel mit Gedanken kann durch solche Lust nicht motiviert werden; es ist einer sehr energischen Unterdrückung verfallen, und die Lust, die es liefern kann, ist nur die Lust der aufgehobenen Hemmung; die Witzeslust, kann man demnach sagen, zeige einen Kern von ursprünglicher Spiellust und eine Hülle von Aufhebungslust. — Wir nehmen es natürlich nicht wahr, daß die Lust beim Unsinnswitz daher rührt, daß es uns gelungen ist, einen Unsinn der Unterdrückung zum Trotz freizumachen, während wir ohne weiteres merken, daß ein Spielen mit Worten uns Lust bereitet hat. — Der Unsinn, der im Gedankenwitz stehengeblieben ist, erwirbt sekundär die Funktion, unsere Aufmerksamkeit durch Verblüffung zu spannen, er dient als Verstärkungsmittel für die Wirkung des Witzes, aber nur dann, wenn er aufdringlich ist, so daß die Verblüffung dem Verständnis um ein deutliches Zeitteilchen voraneilen kann. Daß der Unsinn im Witze überdies zur Darstellung eines im Gedanken enthaltenen Urteils verwendet werden kann, ist an den Beispielen S. 59 u. f. gezeigt worden. Auch dies ist aber nicht die primäre Bedeutung des Unsinns im Witze.
+>
+> <!-- id: freud-06-01-0812 -->
+> <!-- gw-pages: 155 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 562 -->
+> <!-- gw-note-anchor: freud-06-01-0480 -->
+> <!-- gw-note-head: freud-06-01-0810 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0812"></a>An die Unsinnswitze kann man eine Reihe von witzähnlichen Produktionen anschließen, für die es an einem passenden Namen fehlt, die aber auf die Bezeichnung „witzig scheinender Blödsinn“ Anspruch haben könnten. Es gibt deren ungezählt viele; ich will nur zwei als Proben herausheben: Ein Mann greift bei Tische, als ihm der Fisch serviert wird, zweimal mit beiden Händen in die Mayonnaise und streicht sie sich dann durch die Haare. Vom Nachbar erstaunt angesehen, scheint er seinen Irrtum zu bemerken und entschuldigt sich: Pardon, ich glaubte, es wäre Spinat.
+>
+> <!-- id: freud-06-01-0813 -->
+> <!-- gw-pages: 155 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 563 -->
+> <!-- gw-note-anchor: freud-06-01-0480 -->
+> <!-- gw-note-head: freud-06-01-0810 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0813"></a>Oder: Das Leben ist eine Kettenbrück’, sagt der eine. — Wieso? fragt der andere. — Weiß ich? lautet die Antwort.
+>
+> <!-- id: freud-06-01-0814 -->
+> <!-- gw-pages: 155 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 564 -->
+> <!-- gw-note-anchor: freud-06-01-0480 -->
+> <!-- gw-note-head: freud-06-01-0810 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0814"></a>Diese extremen Beispiele wirken dadurch, daß sie die Erwartung des Witzes erwecken, so daß man hinter dem Unsinn den verborgenen Sinn zu finden sich bemüht. Man findet aber keinen, sie sind wirklich Unsinn. Unter jener Vorspiegelung ist es für einen Augenblick ermöglicht geworden, die Lust am Unsinn freizumachen. Diese Witze sind nicht ganz ohne Tendenz; es sind „Aufsitzer“, sie bereiten dem Erzähler eine gewisse Lust, indem sie den Hörer irreführen und ärgern. Letzterer dämpft dann diesen Ärger durch den Vorsatz, selbst zum Erzähler zu werden.
 
 <!-- id: freud-06-01-0815 -->
 
@@ -6657,18 +6620,7 @@ Es kann nun nicht unsere Absicht sein, hier alles in Betracht zu ziehen, was üb
 <!-- gw-order: 586 -->
 <!-- gw-type: body -->
 
-Hingegen werden wir es uns nicht entgehen lassen, eine Ansicht über den Mechanismus des Lachens für unsere Zwecke zu verwerten, die sich in unseren eigenen Gedankenkreis vortrefflich einfügt. Ich meine den Erklärungsversuch von H. Spencer in seinem Aufsatze „Physiology of Laughter“.[¹](#freud-06-01-0821)
-
-<!-- id: freud-06-01-0498 -->
-
-<a id="freud-06-01-0498"></a>
-
-<!-- gw-pages: 163,164 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 587 -->
-<!-- gw-type: body -->
-
-Nach Spencer ist das Lachen ein Phänomen der Abfuhr seelischer Erregung und ein. Beweis dafür, daß die psychische Verwendung dieser Erregung plötzlich auf ein Hindernis gestoßen ist. Die psychologische Situation, die in Lachen ausläuft, schildert er in den folgenden Worten: „Laughter naturally results only when consciousness is unawares transferred from great things to small — only when there is what we may call a descending incongruity.“[¹](#freud-06-01-0822)
+Hingegen werden wir es uns nicht entgehen lassen, eine Ansicht über den Mechanismus des Lachens für unsere Zwecke zu verwerten, die sich in unseren eigenen Gedankenkreis vortrefflich einfügt. Ich meine den Erklärungsversuch von H. Spencer in seinem Aufsatze „Physiology of Laughter“.[⁴⁶](#freud-06-01-0821)
 
 <!-- id: freud-06-01-0821 -->
 
@@ -6676,11 +6628,38 @@ Nach Spencer ist das Lachen ein Phänomen der Abfuhr seelischer Erregung und ein
 
 <!-- gw-pages: 163 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 588 -->
+<!-- gw-order: 587 -->
 <!-- gw-note-anchor: freud-06-01-0820 -->
+<!-- gw-note-number: 46 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0820) H. Spencer, The physiology of laughter (first published in Macmillans Magazine for March 1860), Essays II. Bd., 1901.
+> [46)](#freud-06-01-0820) H. Spencer, The physiology of laughter (first published in Macmillans Magazine for March 1860), Essays II. Bd., 1901.
+
+<!-- id: freud-06-01-0498 -->
+
+<a id="freud-06-01-0498"></a>
+
+<!-- gw-pages: 163,164 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 588 -->
+<!-- gw-type: body -->
+
+Nach Spencer ist das Lachen ein Phänomen der Abfuhr seelischer Erregung und ein. Beweis dafür, daß die psychische Verwendung dieser Erregung plötzlich auf ein Hindernis gestoßen ist. Die psychologische Situation, die in Lachen ausläuft, schildert er in den folgenden Worten: „Laughter naturally results only when consciousness is unawares transferred from great things to small — only when there is what we may call a descending incongruity.“[⁴⁷](#freud-06-01-0822)
+
+<!-- id: freud-06-01-0822 -->
+
+<a id="freud-06-01-0822"></a>
+
+<!-- gw-pages: 164 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 589 -->
+<!-- gw-note-anchor: freud-06-01-0498 -->
+<!-- gw-note-number: 47 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [47)](#freud-06-01-0498) Verschiedene Punkte dieser Bestimmung würden bei einer Untersuchung über die komische Lust eine eingehende Prüfung verlangen, die bereits von anderen Autoren vorgenommen worden ist und jedenfalls nicht auf unserem Wege liegt. — In der Erklärung, warum die Abfuhr gerade jene Wege findet, deren Erregung das somatische Bild des Lachens ergibt, scheint mir Spencer nicht glücklich gewesen zu sein. Zu dem vor und seit Darwin ausführlich behandelten, aber immer noch nicht endgültig erledigten Thema der physiologischen Aufklärung des Lachens, also der Ableitung oder Deutung der für das Lachen charakteristischen Muskelaktionen, möchte ich einen einzigen Beitrag liefern. Meines Wissens tritt die für das Lächeln bezeichnende Grimasse der Mundwinkelverziehung zuerst beim befriedigten und übersättigten Säugling auf, wenn er eingeschläfert die Brust fahren läßt. Sie ist dort eine richtige Ausdrucksbewegung, da sie dem Entschluß, keine Nahrung mehr aufzunehmen, entspricht, gleichsam ein „Genug“ oder vielmehr „Übergenug“ darstellt. Dieser ursprüngliche Sinn der lustvollen Übersättigung mag dem Lächeln, welches ja das Grundphänomen des Lachens bleibt, die spätere Beziehung zu den lustvollen Abfuhrvorgängen verschafft haben.
 
 <!-- id: freud-06-01-0499 -->
 
@@ -6688,7 +6667,7 @@ Nach Spencer ist das Lachen ein Phänomen der Abfuhr seelischer Erregung und ein
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 589 -->
+<!-- gw-order: 590 -->
 <!-- gw-type: body -->
 
 In ganz ähnlichem Sinne bezeichnen französische Autoren (Dugas) das Lachen als eine „détente", eine Erscheinung der Entspannung, und auch die Formel A. Bains: „Laughter a relief from restraint“ scheint mir von der Auffassung Spencers weit weniger abzustehen, als manche Autoren uns glauben machen wollen.
@@ -6699,22 +6678,10 @@ In ganz ähnlichem Sinne bezeichnen französische Autoren (Dugas) das Lachen als
 
 <!-- gw-pages: 164,165 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 590 -->
+<!-- gw-order: 591 -->
 <!-- gw-type: body -->
 
-Wir empfinden allerdings das Bedürfnis, den Gedanken Spencers zu modifizieren und die in ihm enthaltenen Vorstellungen zum Teil bestimmter zu fassen, zum Teil abzuändern. Wir würden sagen, das Lachen entstehe, wenn ein früher zur Besetzung gewisser psychischer Wege verwendeter Betrag von psychischer Energie unverwendbar geworden ist, so daß er freie Abfuhr erfahren kann. Wir sind uns klar darüber, welchen „übeln Schein“ wir bei solcher Aufstellung auf uns laden, aber wir wagen es, aus der Schrift von Lipps über Komik und Humor, aus welcher Aufklärung über mehr als nur über Komik und Humor zu holen ist, zu unserer Deckung den trefflichen Satz zu zitieren: „Schließlich führen psychologische Einzelprobleme immer ziemlich tief in die Psychologie hinein, so daß im Grunde kein psychologisches Problem isoliert sich behandeln läßt“ (S. 71). Die Begriffe „psychische Energie“, „Abfuhr“ und die Behandlung der psychischen Energie als einer Quantität sind mir zur Denkgewohnheit geworden, seitdem ich begonnen habe, mir die Tatsachen der Psychopathologie philosophisch zurechtzulegen, und bereits in meiner „Traumdeutung“ (1900) habe ich gleichsinnig mit Lipps die an sich unbewußten psychischen Vorgänge, und nicht die Bewußtseinsinhalte als das „eigentlich psychisch Wirkungsfähige“ hinzustellen versucht.[¹](#freud-06-01-0823) Nur wenn ich von der „Besetzung psychischer Wege“ rede, scheine ich mich von den bei Lipps gebräuchlichen Gleichnissen zu entfernen. Die Erfahrungen über die Verschiebbarkeit der psychischen Energie längs gewisser Assoziationsbahnen und über die fast unverwüstliche Erhaltung der Spuren psychischer Vorgänge haben es mir in der Tat nahegelegt, eine solche Verbildlichung für das Unbekannte zu versuchen. Um dem Mißverständnis auszuweichen, muß ich hinzufügen, daß ich keinen Versuch mache, Zellen und Fasern oder die heute ihre Stelle einnehmenden Neuronsysteme als diese psychischen Wege zu proklamieren, wenngleich solche Wege in noch nicht angebbarer Weise durch organische Elemente des Nervensystems darstellbar sein müßten.
-
-<!-- id: freud-06-01-0822 -->
-
-<a id="freud-06-01-0822"></a>
-
-<!-- gw-pages: 164 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 591 -->
-<!-- gw-note-anchor: freud-06-01-0498 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0498) Verschiedene Punkte dieser Bestimmung würden bei einer Untersuchung über die komische Lust eine eingehende Prüfung verlangen, die bereits von anderen Autoren vorgenommen worden ist und jedenfalls nicht auf unserem Wege liegt. — In der Erklärung, warum die Abfuhr gerade jene Wege findet, deren Erregung das somatische Bild des Lachens ergibt, scheint mir Spencer nicht glücklich gewesen zu sein. Zu dem vor und seit Darwin ausführlich behandelten, aber immer noch nicht endgültig erledigten Thema der physiologischen Aufklärung des Lachens, also der Ableitung oder Deutung der für das Lachen charakteristischen Muskelaktionen, möchte ich einen einzigen Beitrag liefern. Meines Wissens tritt die für das Lächeln bezeichnende Grimasse der Mundwinkelverziehung zuerst beim befriedigten und übersättigten Säugling auf, wenn er eingeschläfert die Brust fahren läßt. Sie ist dort eine richtige Ausdrucksbewegung, da sie dem Entschluß, keine Nahrung mehr aufzunehmen, entspricht, gleichsam ein „Genug“ oder vielmehr „Übergenug“ darstellt. Dieser ursprüngliche Sinn der lustvollen Übersättigung mag dem Lächeln, welches ja das Grundphänomen des Lachens bleibt, die spätere Beziehung zu den lustvollen Abfuhrvorgängen verschafft haben.
+Wir empfinden allerdings das Bedürfnis, den Gedanken Spencers zu modifizieren und die in ihm enthaltenen Vorstellungen zum Teil bestimmter zu fassen, zum Teil abzuändern. Wir würden sagen, das Lachen entstehe, wenn ein früher zur Besetzung gewisser psychischer Wege verwendeter Betrag von psychischer Energie unverwendbar geworden ist, so daß er freie Abfuhr erfahren kann. Wir sind uns klar darüber, welchen „übeln Schein“ wir bei solcher Aufstellung auf uns laden, aber wir wagen es, aus der Schrift von Lipps über Komik und Humor, aus welcher Aufklärung über mehr als nur über Komik und Humor zu holen ist, zu unserer Deckung den trefflichen Satz zu zitieren: „Schließlich führen psychologische Einzelprobleme immer ziemlich tief in die Psychologie hinein, so daß im Grunde kein psychologisches Problem isoliert sich behandeln läßt“ (S. 71). Die Begriffe „psychische Energie“, „Abfuhr“ und die Behandlung der psychischen Energie als einer Quantität sind mir zur Denkgewohnheit geworden, seitdem ich begonnen habe, mir die Tatsachen der Psychopathologie philosophisch zurechtzulegen, und bereits in meiner „Traumdeutung“ (1900) habe ich gleichsinnig mit Lipps die an sich unbewußten psychischen Vorgänge, und nicht die Bewußtseinsinhalte als das „eigentlich psychisch Wirkungsfähige“ hinzustellen versucht.[⁴⁸](#freud-06-01-0823) Nur wenn ich von der „Besetzung psychischer Wege“ rede, scheine ich mich von den bei Lipps gebräuchlichen Gleichnissen zu entfernen. Die Erfahrungen über die Verschiebbarkeit der psychischen Energie längs gewisser Assoziationsbahnen und über die fast unverwüstliche Erhaltung der Spuren psychischer Vorgänge haben es mir in der Tat nahegelegt, eine solche Verbildlichung für das Unbekannte zu versuchen. Um dem Mißverständnis auszuweichen, muß ich hinzufügen, daß ich keinen Versuch mache, Zellen und Fasern oder die heute ihre Stelle einnehmenden Neuronsysteme als diese psychischen Wege zu proklamieren, wenngleich solche Wege in noch nicht angebbarer Weise durch organische Elemente des Nervensystems darstellbar sein müßten.
 
 <!-- id: freud-06-01-0823 -->
 
@@ -6724,9 +6691,11 @@ Wir empfinden allerdings das Bedürfnis, den Gedanken Spencers zu modifizieren u
 <!-- gw-status: collated -->
 <!-- gw-order: 592 -->
 <!-- gw-note-anchor: freud-06-01-0500 -->
+<!-- gw-note-number: 48 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0500) Vgl. die Abschnitte in dem zitierten Buch von Lipps, Kap. VIII. „Über die psychische Kraft“ usf. (Dazu „Traumdeutung“, VIII.) — „Es gilt also der allgemeine Satz: Die Faktoren des psychischen Lebens sind nicht die Bewußtseinsinhalte, sondern die an sich unbewußten psychischen Vorgänge. Die Aufgabe der Psychologie, falls sie nicht bloß Bewußtseinsinhalte beschreiben will, muß dann darin bestehen, aus der Beschaffenheit der Bewußtseinsinhalte und ihres zeitlichen Zusammenhanges die Natur dieser unbewußten Vorgänge zu erschließen. Die Psychologie muß sein eine Theorie dieser Vorgänge. Eine solche Psychologie wird aber sehr bald finden, daß es gar mancherlei Eigenschaften dieser Vorgänge gibt, die in den entsprechenden Bewußtseinsinhalten nicht repräsentiert sind.“ (Lipps, l. c. S. 123.)
+> [48)](#freud-06-01-0500) Vgl. die Abschnitte in dem zitierten Buch von Lipps, Kap. VIII. „Über die psychische Kraft“ usf. (Dazu „Traumdeutung“, VIII.) — „Es gilt also der allgemeine Satz: Die Faktoren des psychischen Lebens sind nicht die Bewußtseinsinhalte, sondern die an sich unbewußten psychischen Vorgänge. Die Aufgabe der Psychologie, falls sie nicht bloß Bewußtseinsinhalte beschreiben will, muß dann darin bestehen, aus der Beschaffenheit der Bewußtseinsinhalte und ihres zeitlichen Zusammenhanges die Natur dieser unbewußten Vorgänge zu erschließen. Die Psychologie muß sein eine Theorie dieser Vorgänge. Eine solche Psychologie wird aber sehr bald finden, daß es gar mancherlei Eigenschaften dieser Vorgänge gibt, die in den entsprechenden Bewußtseinsinhalten nicht repräsentiert sind.“ (Lipps, l. c. S. 123.)
 
 <!-- id: freud-06-01-0501 -->
 
@@ -6770,18 +6739,7 @@ Immerhin sind wir nun, wenn wir diese Anschauungen über die Bedingungen des Lac
 <!-- gw-order: 596 -->
 <!-- gw-type: body -->
 
-Die erste dieser Bedingungen legt eine der Eignungen der dritten Person als Hörer des Witzes fest. Sie muß durchaus so viel psychische Übereinstimmung mit der ersten Person besitzen, daß sie über die nämlichen inneren Hemmungen verfügt, welche die Witzarbeit bei der ersten überwunden hat. Wer auf Zoten eingestellt ist, der wird von geistreichen entblößenden Witzen keine Lust ableiten können; die Aggressionen des Herrn N. werden bei Ungebildeten, die gewohnt sind, ihrer Schimpflust freien Lauf zu lassen, kein Verständnis finden. Jeder Witz verlangt so sein eigenes Publikum, und über die gleichen Witze zu lachen ist ein Beweis weitgehender psychischer Übereinstimmung. Wir sind hier übrigens an einem Punkte angelangt, der uns gestattet, den Vorgang bei der dritten Person noch genauer zu erraten. Dieselbe muß die nämliche Hemmung, welche der Witz bei der ersten Person überwunden hat, gewohnheitsmäßig in sich herstellen können, so daß in ihr, sobald sie den Witz hört, die Bereitschaft. zu dieser Hemmung zwangsartig oder automatisch erwacht. Diese Hemmungsbereitschaft, die ich als einen wirklichen Aufwand analog einer Mobilmachung im Armeewesen fassen muß, wird gleichzeitig als überflüssig oder als verspätet erkannt und somit in statu nascendi durch Lachen abgeführt.[¹](#freud-06-01-0824)
-
-<!-- id: freud-06-01-0505 -->
-
-<a id="freud-06-01-0505"></a>
-
-<!-- gw-pages: 169,170 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 597 -->
-<!-- gw-type: body -->
-
-Die zweite Bedingung für die Herstellung der freien Abfuhr, daß eine andersartige Verwendung der frei gewordenen Energie hintangehalten werde, erscheint als die weitaus wichtigere. Sie gibt die theoretische Aufklärung für die Unsicherheit der Witzwirkung, wenn bei dem Hörer durch den im Witze ausgedrückten Gedanken stark 'erregende Vorstellungen wachgerufen werden, wobei es dann von der Übereinstimmung oder dem Widerspruch zwischen den Tendenzen des Witzes und der den Hörer beherrschenden Gedankenreihe abhängt, ob dem Witzvorgang die Aufmerksamkeit belassen oder entzogen wird. Von noch größerem theoretischen Interesse sind aber eine Reihe von Hilfstechniken des Witzes, welche offenbar der Absicht dienen, die Aufmerksamkeit des Hörers überhaupt vom Witzvorgang abzuziehen, den letzteren automatisch verlaufen zu lassen. Ich sage absichtlich: automatisch und nicht: unbewußt, weil letztere Bezeichnung irreführend wäre. Es handelt sich hier nur darum, die Mehrbesetzung der Aufmerksamkeit von dem psychischen Vorgang beim Anhören des Witzes fernzuhalten, und die Brauchbarkeit dieser Hilfstechniken läßt uns mit Recht vermuten, daß gerade die Aufmerksamkeitsbesetzung an der Überwachung und Neuverwendung von frei gewordener Besetzungsenergie einen großen Anteil hat.
+Die erste dieser Bedingungen legt eine der Eignungen der dritten Person als Hörer des Witzes fest. Sie muß durchaus so viel psychische Übereinstimmung mit der ersten Person besitzen, daß sie über die nämlichen inneren Hemmungen verfügt, welche die Witzarbeit bei der ersten überwunden hat. Wer auf Zoten eingestellt ist, der wird von geistreichen entblößenden Witzen keine Lust ableiten können; die Aggressionen des Herrn N. werden bei Ungebildeten, die gewohnt sind, ihrer Schimpflust freien Lauf zu lassen, kein Verständnis finden. Jeder Witz verlangt so sein eigenes Publikum, und über die gleichen Witze zu lachen ist ein Beweis weitgehender psychischer Übereinstimmung. Wir sind hier übrigens an einem Punkte angelangt, der uns gestattet, den Vorgang bei der dritten Person noch genauer zu erraten. Dieselbe muß die nämliche Hemmung, welche der Witz bei der ersten Person überwunden hat, gewohnheitsmäßig in sich herstellen können, so daß in ihr, sobald sie den Witz hört, die Bereitschaft. zu dieser Hemmung zwangsartig oder automatisch erwacht. Diese Hemmungsbereitschaft, die ich als einen wirklichen Aufwand analog einer Mobilmachung im Armeewesen fassen muß, wird gleichzeitig als überflüssig oder als verspätet erkannt und somit in statu nascendi durch Lachen abgeführt.[⁴⁹](#freud-06-01-0824)
 
 <!-- id: freud-06-01-0824 -->
 
@@ -6789,11 +6747,24 @@ Die zweite Bedingung für die Herstellung der freien Abfuhr, daß eine andersart
 
 <!-- gw-pages: 169 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 598 -->
+<!-- gw-order: 597 -->
 <!-- gw-note-anchor: freud-06-01-0504 -->
+<!-- gw-note-number: 49 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0504) Der Gesichtspunkt des status nascendi ist von Heymans (Zeitschrift für Psychol., XI) in etwas anderem Zusammenhange geltend gemacht worden.
+> [49)](#freud-06-01-0504) Der Gesichtspunkt des status nascendi ist von Heymans (Zeitschrift für Psychol., XI) in etwas anderem Zusammenhange geltend gemacht worden.
+
+<!-- id: freud-06-01-0505 -->
+
+<a id="freud-06-01-0505"></a>
+
+<!-- gw-pages: 169,170 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 598 -->
+<!-- gw-type: body -->
+
+Die zweite Bedingung für die Herstellung der freien Abfuhr, daß eine andersartige Verwendung der frei gewordenen Energie hintangehalten werde, erscheint als die weitaus wichtigere. Sie gibt die theoretische Aufklärung für die Unsicherheit der Witzwirkung, wenn bei dem Hörer durch den im Witze ausgedrückten Gedanken stark 'erregende Vorstellungen wachgerufen werden, wobei es dann von der Übereinstimmung oder dem Widerspruch zwischen den Tendenzen des Witzes und der den Hörer beherrschenden Gedankenreihe abhängt, ob dem Witzvorgang die Aufmerksamkeit belassen oder entzogen wird. Von noch größerem theoretischen Interesse sind aber eine Reihe von Hilfstechniken des Witzes, welche offenbar der Absicht dienen, die Aufmerksamkeit des Hörers überhaupt vom Witzvorgang abzuziehen, den letzteren automatisch verlaufen zu lassen. Ich sage absichtlich: automatisch und nicht: unbewußt, weil letztere Bezeichnung irreführend wäre. Es handelt sich hier nur darum, die Mehrbesetzung der Aufmerksamkeit von dem psychischen Vorgang beim Anhören des Witzes fernzuhalten, und die Brauchbarkeit dieser Hilfstechniken läßt uns mit Recht vermuten, daß gerade die Aufmerksamkeitsbesetzung an der Überwachung und Neuverwendung von frei gewordener Besetzungsenergie einen großen Anteil hat.
 
 <!-- id: freud-06-01-0506 -->
 
@@ -6804,7 +6775,7 @@ Die zweite Bedingung für die Herstellung der freien Abfuhr, daß eine andersart
 <!-- gw-order: 599 -->
 <!-- gw-type: body -->
 
-Es scheint überhaupt nicht leicht zu sein, die endopsychische Verwendung entbehrlich gewordener Besetzungen zu vermeiden, denn wir sind ja bei unseren Denkvorgängen beständig in der Übung, solche Besetzungen von einem Weg auf den anderen zu verschieben, ohne von deren Energie etwas durch Abfuhr zu verlieren. Der Witz bedient sich hiezu folgender Mittel. Erstens strebt er einen möglichst kurzen Ausdruck an, um der Aufmerksamkeit weniger Angriffspunkte zu bieten. Zweitens hält er die Bedingung der leichten Verständlichkeit ein (vgl. oben); sowie er Denkarbeit in Anspruch nehmen, eine Auswahl unter verschiedenen Gedankenwegen erfordern würde, müßte er die Wirkung nicht nur durch den unvermeidlichen Denkaufwand, sondern auch durch die Erweckung der Aufmerksamkeit gefährden. Außerdem aber bedient er sich des Kunstgriffs, die Aufmerksamkeit abzulenken, indem er ihr im Ausdruck des Witzes etwas darbietet, was sie fesselt, so daß sich unterdes die Befreiung der Hemmungsbesetzung und deren Abfuhr ungestört durch sie vollziehen kann. Bereits die Auslassungen im Wortlaut des Witzes erfüllen diese Absicht; sie regen zur Ausfüllung der Lücken an und bringen es auf diese Weise zustande, den Witzvorgang von der Aufmerksamkeit zu befreien. Hier wird gleichsam die Technik des Rätsels, welches die Aufmerksamkeit anzieht, in den Dienst der Witzarbeit gestellt. Noch viel wirksamer sind die Fassadenbildungen, die wir zumal bei manchen Gruppen von tendenziösen Witzen gefunden haben (vgl. S. 116). Die syllogistischen Fassaden erfüllen den Zweck, die Aufmerksamkeit durch eine ihr gestellte Aufgabe festzuhalten, in ausgezeichneter Weise. Während wir nachzudenken beginnen, worin wohl diese Antwort gefehlt haben mag, lachen wir bereits; unsere Aufmerksamkeit ist überrumpelt worden, die Abfuhr der frei gewordenen Hemmungsbesetzung ist vollzogen. Das nämliche gilt für die Witze mit komischer Fassade, bei denen die Komik der Witztechnik Hilfsdienste leistet. Eine komische Fassade fördert die Wirkung des Witzes auf mehr als eine Weise, sie ermöglicht nicht nur den Automatismus des Witzvorganges durch die Fesselung der Aufmerksamkeit, sondern erleichtert auch die Abfuhr vom Witz her, indem sie eine Abfuhr vom Komischen her vorausschickt. Die Komik wirkt hier ganz wie eine bestechende Vorlust, und so mögen wir es verstehen, daß manche Witze auf die durch die sonstigen Mittel des Witzes hergestellte Vorlust ganz zu verzichten vermögen und sich nur des Komischen als Vorlust bedienen. Unter den eigentlichen Techniken des Witzes sind es insbesondere die Verschiebung und die Darstellung durch Absurdes, welche außer ihrer sonstigen Eignung auch die für den automatischen Ablauf des Witzvorganges wünschenswerte Ablenkung der Aufmerksamkeit entfalten.[¹](#freud-06-01-0825)
+Es scheint überhaupt nicht leicht zu sein, die endopsychische Verwendung entbehrlich gewordener Besetzungen zu vermeiden, denn wir sind ja bei unseren Denkvorgängen beständig in der Übung, solche Besetzungen von einem Weg auf den anderen zu verschieben, ohne von deren Energie etwas durch Abfuhr zu verlieren. Der Witz bedient sich hiezu folgender Mittel. Erstens strebt er einen möglichst kurzen Ausdruck an, um der Aufmerksamkeit weniger Angriffspunkte zu bieten. Zweitens hält er die Bedingung der leichten Verständlichkeit ein (vgl. oben); sowie er Denkarbeit in Anspruch nehmen, eine Auswahl unter verschiedenen Gedankenwegen erfordern würde, müßte er die Wirkung nicht nur durch den unvermeidlichen Denkaufwand, sondern auch durch die Erweckung der Aufmerksamkeit gefährden. Außerdem aber bedient er sich des Kunstgriffs, die Aufmerksamkeit abzulenken, indem er ihr im Ausdruck des Witzes etwas darbietet, was sie fesselt, so daß sich unterdes die Befreiung der Hemmungsbesetzung und deren Abfuhr ungestört durch sie vollziehen kann. Bereits die Auslassungen im Wortlaut des Witzes erfüllen diese Absicht; sie regen zur Ausfüllung der Lücken an und bringen es auf diese Weise zustande, den Witzvorgang von der Aufmerksamkeit zu befreien. Hier wird gleichsam die Technik des Rätsels, welches die Aufmerksamkeit anzieht, in den Dienst der Witzarbeit gestellt. Noch viel wirksamer sind die Fassadenbildungen, die wir zumal bei manchen Gruppen von tendenziösen Witzen gefunden haben (vgl. S. 116). Die syllogistischen Fassaden erfüllen den Zweck, die Aufmerksamkeit durch eine ihr gestellte Aufgabe festzuhalten, in ausgezeichneter Weise. Während wir nachzudenken beginnen, worin wohl diese Antwort gefehlt haben mag, lachen wir bereits; unsere Aufmerksamkeit ist überrumpelt worden, die Abfuhr der frei gewordenen Hemmungsbesetzung ist vollzogen. Das nämliche gilt für die Witze mit komischer Fassade, bei denen die Komik der Witztechnik Hilfsdienste leistet. Eine komische Fassade fördert die Wirkung des Witzes auf mehr als eine Weise, sie ermöglicht nicht nur den Automatismus des Witzvorganges durch die Fesselung der Aufmerksamkeit, sondern erleichtert auch die Abfuhr vom Witz her, indem sie eine Abfuhr vom Komischen her vorausschickt. Die Komik wirkt hier ganz wie eine bestechende Vorlust, und so mögen wir es verstehen, daß manche Witze auf die durch die sonstigen Mittel des Witzes hergestellte Vorlust ganz zu verzichten vermögen und sich nur des Komischen als Vorlust bedienen. Unter den eigentlichen Techniken des Witzes sind es insbesondere die Verschiebung und die Darstellung durch Absurdes, welche außer ihrer sonstigen Eignung auch die für den automatischen Ablauf des Witzvorganges wünschenswerte Ablenkung der Aufmerksamkeit entfalten.[⁵⁰](#freud-06-01-0825)
 
 <!-- id: freud-06-01-0825 -->
 
@@ -6814,9 +6785,11 @@ Es scheint überhaupt nicht leicht zu sein, die endopsychische Verwendung entbeh
 <!-- gw-status: collated -->
 <!-- gw-order: 600 -->
 <!-- gw-note-anchor: freud-06-01-0506 -->
+<!-- gw-note-number: 50 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0506) An einem Beispiel von Verschiebungswitz möchte ich noch einen anderen interessanten Charakter der Witztechnik erörtern. Die geniale Schauspielerin Gallmeyer soll einmal auf die unerwünschte Frage „Wie alt?“ „im Gretchenton und mit verschämtem Augenniederschlag‘ geantwortet haben: „In Brünn.“ Das ist nun das Muster einer Verschiebung; nach dem Alter gefragt, antwortet sie mit der Angabe ihres Geburtsortes, antizipiert also die nächste Frage und gibt zu verstehen: Diese eine Frage möchte ich übergangen wissen. Und doch fühlen wir, daß der Charakter des Witzes hier nicht ungetrübt zum Ausdruck kommt. Das Abspringen von der Frage ist zu klar, die Verschiebung allzu augenfällig. Unsere Aufmerksamkeit versteht sofort, daß es sich um eine beabsichtigte Verschiebung handelt. Bei den anderen Verschiebungswitzen ist die Verschiebung verhüllt, unsere Aufmerksamkeit wird durch das Bemühen sie festzustellen gefesselt. In einem der Verschiebungswitze (S. 57) „Was mache ich um $\frac{1}{2}7$ Uhr in Preßburg?“ als Antwort auf die Empfehlung des Reitpferdes ist die Verschiebung gleichfalls eine vordringliche, aber zum Ersatz dafür wirkt sie als unsinnig verwirrend auf die Aufmerksamkeit, während wir beim Verhör der Schauspielerin ihre Verschiebungsantwort sofort unterzubringen wissen. — In anderer Richtung weichen vom Witz die sogenannten „Scherzfragen‘“ ab, die sich sonst der besten Techniken bedienen mögen. Ein Beispiel einer Scherzfrage mit Verschiebungstechnik ist folgendes: Was ist ein Kannibale, der seinen Vater und seine Mutter aufgefressen hat? — Antwort: Waise. — Und wenn er alle seine anderen Verwandten mit dazu gefressen hat? — Universalerbe, — Und wo findet solch ein Scheusal noch Sympathie? — Im Konversationslexikon unter S. Die Scherzfragen sind darum keine vollen Witze, weil die geforderten witzigen ‘Antworten nicht wie die Anspielungen, Auslassungen usw. des Witzes erraten werden können.
+> [50)](#freud-06-01-0506) An einem Beispiel von Verschiebungswitz möchte ich noch einen anderen interessanten Charakter der Witztechnik erörtern. Die geniale Schauspielerin Gallmeyer soll einmal auf die unerwünschte Frage „Wie alt?“ „im Gretchenton und mit verschämtem Augenniederschlag‘ geantwortet haben: „In Brünn.“ Das ist nun das Muster einer Verschiebung; nach dem Alter gefragt, antwortet sie mit der Angabe ihres Geburtsortes, antizipiert also die nächste Frage und gibt zu verstehen: Diese eine Frage möchte ich übergangen wissen. Und doch fühlen wir, daß der Charakter des Witzes hier nicht ungetrübt zum Ausdruck kommt. Das Abspringen von der Frage ist zu klar, die Verschiebung allzu augenfällig. Unsere Aufmerksamkeit versteht sofort, daß es sich um eine beabsichtigte Verschiebung handelt. Bei den anderen Verschiebungswitzen ist die Verschiebung verhüllt, unsere Aufmerksamkeit wird durch das Bemühen sie festzustellen gefesselt. In einem der Verschiebungswitze (S. 57) „Was mache ich um $\frac{1}{2}7$ Uhr in Preßburg?“ als Antwort auf die Empfehlung des Reitpferdes ist die Verschiebung gleichfalls eine vordringliche, aber zum Ersatz dafür wirkt sie als unsinnig verwirrend auf die Aufmerksamkeit, während wir beim Verhör der Schauspielerin ihre Verschiebungsantwort sofort unterzubringen wissen. — In anderer Richtung weichen vom Witz die sogenannten „Scherzfragen‘“ ab, die sich sonst der besten Techniken bedienen mögen. Ein Beispiel einer Scherzfrage mit Verschiebungstechnik ist folgendes: Was ist ein Kannibale, der seinen Vater und seine Mutter aufgefressen hat? — Antwort: Waise. — Und wenn er alle seine anderen Verwandten mit dazu gefressen hat? — Universalerbe, — Und wo findet solch ein Scheusal noch Sympathie? — Im Konversationslexikon unter S. Die Scherzfragen sind darum keine vollen Witze, weil die geforderten witzigen ‘Antworten nicht wie die Anspielungen, Auslassungen usw. des Witzes erraten werden können.
 
 <!-- id: freud-06-01-0507 -->
 
@@ -7102,7 +7075,7 @@ Witze zeigen auch assoziativ ein besonderes Benehmen. Sie stehen unserem Gedäch
 <!-- gw-order: 626 -->
 <!-- gw-type: body -->
 
-Suchen wir nun die Charaktere des Witzes zusammen, die sich auf seine Bildung im Unbewußten beziehen lassen. Da ist vor allem die eigentümliche Kürze des Witzes, ein zwar nicht unerläßliches, aber ungemein bezeichnendes Merkmal desselben. Als wir ihr zuerst begegneten, waren wir geneigt, einen Ausdruck sparender Tendenzen in ihr zu sehen, entwerteten aber diese Auffassung selbst durch naheliegende Einwendungen. Sie erscheint uns jetzt vielmehr als ein Zeichen der unbewußten Bearbeitung, welche der Witzgedanke erfahren hat. Das ihr beim Traum entsprechende, die Verdichtung, können wir nämlich mit keinem anderen Moment als mit der Lokalisation im Unbewußten zusammenbringen und müssen annehmen, daß im unbewußten Denkvorgang die im Vorbewußten fehlenden Bedingungen für solche Verdichtungen gegeben sind.[¹](#freud-06-01-0830) Es steht zu erwarten, daß beim Verdichtungsvorgang einige der ihm unterworfenen Elemente verloren gehen, während andere, welche deren Besetzungsenergie übernehmen, durch die Verdichtung erstarken oder überstark aufgebaut werden. Die Kürze des Witzes wäre also wie die des Traumes eine notwendige Begleiterscheinung der in beiden vorkommenden Verdichtungen, beide Male ein Ergebnis des Verdichtungsvorganges. Dieser Herkunft verdankte auch die Kürze des Witzes ihren besonderen, nicht weiter angebbaren, aber der Empfindung auffälligen Charakter.
+Suchen wir nun die Charaktere des Witzes zusammen, die sich auf seine Bildung im Unbewußten beziehen lassen. Da ist vor allem die eigentümliche Kürze des Witzes, ein zwar nicht unerläßliches, aber ungemein bezeichnendes Merkmal desselben. Als wir ihr zuerst begegneten, waren wir geneigt, einen Ausdruck sparender Tendenzen in ihr zu sehen, entwerteten aber diese Auffassung selbst durch naheliegende Einwendungen. Sie erscheint uns jetzt vielmehr als ein Zeichen der unbewußten Bearbeitung, welche der Witzgedanke erfahren hat. Das ihr beim Traum entsprechende, die Verdichtung, können wir nämlich mit keinem anderen Moment als mit der Lokalisation im Unbewußten zusammenbringen und müssen annehmen, daß im unbewußten Denkvorgang die im Vorbewußten fehlenden Bedingungen für solche Verdichtungen gegeben sind.[⁵¹](#freud-06-01-0830) Es steht zu erwarten, daß beim Verdichtungsvorgang einige der ihm unterworfenen Elemente verloren gehen, während andere, welche deren Besetzungsenergie übernehmen, durch die Verdichtung erstarken oder überstark aufgebaut werden. Die Kürze des Witzes wäre also wie die des Traumes eine notwendige Begleiterscheinung der in beiden vorkommenden Verdichtungen, beide Male ein Ergebnis des Verdichtungsvorganges. Dieser Herkunft verdankte auch die Kürze des Witzes ihren besonderen, nicht weiter angebbaren, aber der Empfindung auffälligen Charakter.
 
 <!-- id: freud-06-01-0830 -->
 
@@ -7112,9 +7085,11 @@ Suchen wir nun die Charaktere des Witzes zusammen, die sich auf seine Bildung im
 <!-- gw-status: collated -->
 <!-- gw-order: 627 -->
 <!-- gw-note-anchor: freud-06-01-0530 -->
+<!-- gw-note-number: 51 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0530) Die Verdichtung als regelmäßigen und bedeutungsvollen Vorgang habe ich außer bei der Traumarbeit und Witztechnik noch in einem anderen seelischen Geschehen nachweisen können, beim Mechanismus des normalen (nicht tendenziösen) Vergessens. Singuläre Eindrücke setzen dem Vergessen Schwierigkeiten entgegen; irgendwie analoge werden vergessen, indem sie von ihren Berührungspunkten aus verdichtet werden. Die Verwechslung analoger Eindrücke ist eine der Vorstufen des Vergessens.
+> [51)](#freud-06-01-0530) Die Verdichtung als regelmäßigen und bedeutungsvollen Vorgang habe ich außer bei der Traumarbeit und Witztechnik noch in einem anderen seelischen Geschehen nachweisen können, beim Mechanismus des normalen (nicht tendenziösen) Vergessens. Singuläre Eindrücke setzen dem Vergessen Schwierigkeiten entgegen; irgendwie analoge werden vergessen, indem sie von ihren Berührungspunkten aus verdichtet werden. Die Verwechslung analoger Eindrücke ist eine der Vorstufen des Vergessens.
 
 <!-- id: freud-06-01-0531 -->
 
@@ -7125,18 +7100,7 @@ Suchen wir nun die Charaktere des Witzes zusammen, die sich auf seine Bildung im
 <!-- gw-order: 628 -->
 <!-- gw-type: body -->
 
-Wir haben vorhin (S. 139) das eine Ergebnis der Verdichtung, die mehrfache Verwendung desselben Materials, das Wortspiel, den Gleichklang, als lokalisierte Ersparung aufgefaßt und die Lust, die der (harmlose) Witz schafft, aus solcher Ersparung abgeleitet; späterhin haben wir die ursprüngliche Absicht des Witzes darin gefunden, derartigen Lustgewinn an Worten zu machen, was ihm auf der Stufe des Spieles unverwehrt war, im Verlaufe der intellektuellen Entwicklung aber durch die vernünftige Kritik eingedämmt wurde. Nun haben wir uns zu der Annahme entschlossen, daß derartige Verdichtungen, wie sie der Technik des Witzes dienen, automatisch, ohne besondere Absicht, während des Denkvorganges im Unbewußten entstehen. Liegen da nicht zwei verschiedene Auffassungen derselben Tatsache vor, die miteinander unverträglich scheinen? Ich glaube nicht; es sind allerdings zwei verschiedene Auffassungen, und sie verlangen miteinander in Einklang gebracht zu werden, aber sie widersprechen einander nicht. Die eine ist bloß der anderen fremd, und wenn wir eine Beziehung zwischen ihnen hergestellt haben, werden wir wahrscheinlich um ein Stück Erkenntnis weiter gekommen sein. Daß solche Verdichtungen Quellen von Lustgewinn sind, verträgt sich sehr wohl mit der Voraussetzung, daß sie im Unbewußten leicht die Bedingungen zu ihrer Entstehung finden; wir sehen im Gegenteile die Motivierung für das Eintauchen ins Unbewußte in dem Umstande, daß dort die lustbringende Verdichtung, welcher der Witz bedarf, sich leicht ergibt. Auch zwei andere Momente, welche für die erste Betrachtung einander völlig fremd scheinen und wie durch einen unerwünschten Zufall zusammentreffen, werden sich bei tieferem Eingehen als innig verknüpft, ja wesenseinig erkennen lassen. Ich meine die beiden Aufstellungen, daß der Witz einerseits während seiner Entwicklung auf der Stufe des Spieles, also im Kindesalter der Vernunft, solche lustbringende Verdichtungen hervorbringen konnte, und daß er anderseits auf höheren Stufen dieselbe Leistung durch das Eintauchen des Gedankens ins Unbewußte vollbringt. Das Infantile ist nämlich die Quelle des Unbewußten, die unbewußten Denkvorgänge sind keine anderen, als welche im frühen Kindesalter einzig und allein hergestellt werden. Der Gedanke, der zum Zwecke der Witzbildung ins Unbewußte eintaucht, sucht dort nur die alte Heimstätte des einstigen Spieles mit Worten auf. Das Denken wird für einen Moment auf die kindliche Stufe zurückversetzt, um so der kindlichen Lustquelle wieder habhaft zu werden. Wüßte man es nicht bereits aus der Erforschung der Neurosenpsychologie, so müßte man beim Witz auf die Ahnung geraten, daß die sonderbare unbewußte Bearbeitung nichts anderes als der infantile Typus der Denkarbeit ist. Es ist bloß nicht sehr leicht, dieses infantile Denken mit seinen im Unbewußten des Erwachsenen erhaltenen Eigentümlichkeiten beim Kinde zu erhaschen, weil es meist sozusagen in statu nascendi korrigiert wird. In einer Reihe von Fällen gelingt es aber doch, und dann lachen wir jedesmal über die „Kinderdummheit“. Jede Aufdeckung eines solchen Unbewußten wirkt auf uns überhaupt als „komisch“.[¹](#freud-06-01-0831)
-
-<!-- id: freud-06-01-0532 -->
-
-<a id="freud-06-01-0532"></a>
-
-<!-- gw-pages: 194,195 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 629 -->
-<!-- gw-type: body -->
-
-Leichter zu fassen sind die Charaktere dieser unbewußten Denkvorgänge in den Äußerungen der Kranken bei manchen psychischen Störungen. Es ist sehr wahrscheinlich, daß wir nach des alten Griesinger Vermutung imstande wären, die Delirien der Geisteskranken zu verstehen und als Mitteilungen zu verwerten, wenn wir nicht die Anforderungen des bewußten Denkens an sie stellen, sondern sie mit unserer Deutungskunst behandeln würden wie etwa die Träume.[¹](#freud-06-01-0832) Auch für den Traum haben wir ja seinerzeit die „Rückkehr des Seelenlebens auf den embryonalen Standpunkt“ zur Geltung gebracht.[²](#freud-06-01-0833)
+Wir haben vorhin (S. 139) das eine Ergebnis der Verdichtung, die mehrfache Verwendung desselben Materials, das Wortspiel, den Gleichklang, als lokalisierte Ersparung aufgefaßt und die Lust, die der (harmlose) Witz schafft, aus solcher Ersparung abgeleitet; späterhin haben wir die ursprüngliche Absicht des Witzes darin gefunden, derartigen Lustgewinn an Worten zu machen, was ihm auf der Stufe des Spieles unverwehrt war, im Verlaufe der intellektuellen Entwicklung aber durch die vernünftige Kritik eingedämmt wurde. Nun haben wir uns zu der Annahme entschlossen, daß derartige Verdichtungen, wie sie der Technik des Witzes dienen, automatisch, ohne besondere Absicht, während des Denkvorganges im Unbewußten entstehen. Liegen da nicht zwei verschiedene Auffassungen derselben Tatsache vor, die miteinander unverträglich scheinen? Ich glaube nicht; es sind allerdings zwei verschiedene Auffassungen, und sie verlangen miteinander in Einklang gebracht zu werden, aber sie widersprechen einander nicht. Die eine ist bloß der anderen fremd, und wenn wir eine Beziehung zwischen ihnen hergestellt haben, werden wir wahrscheinlich um ein Stück Erkenntnis weiter gekommen sein. Daß solche Verdichtungen Quellen von Lustgewinn sind, verträgt sich sehr wohl mit der Voraussetzung, daß sie im Unbewußten leicht die Bedingungen zu ihrer Entstehung finden; wir sehen im Gegenteile die Motivierung für das Eintauchen ins Unbewußte in dem Umstande, daß dort die lustbringende Verdichtung, welcher der Witz bedarf, sich leicht ergibt. Auch zwei andere Momente, welche für die erste Betrachtung einander völlig fremd scheinen und wie durch einen unerwünschten Zufall zusammentreffen, werden sich bei tieferem Eingehen als innig verknüpft, ja wesenseinig erkennen lassen. Ich meine die beiden Aufstellungen, daß der Witz einerseits während seiner Entwicklung auf der Stufe des Spieles, also im Kindesalter der Vernunft, solche lustbringende Verdichtungen hervorbringen konnte, und daß er anderseits auf höheren Stufen dieselbe Leistung durch das Eintauchen des Gedankens ins Unbewußte vollbringt. Das Infantile ist nämlich die Quelle des Unbewußten, die unbewußten Denkvorgänge sind keine anderen, als welche im frühen Kindesalter einzig und allein hergestellt werden. Der Gedanke, der zum Zwecke der Witzbildung ins Unbewußte eintaucht, sucht dort nur die alte Heimstätte des einstigen Spieles mit Worten auf. Das Denken wird für einen Moment auf die kindliche Stufe zurückversetzt, um so der kindlichen Lustquelle wieder habhaft zu werden. Wüßte man es nicht bereits aus der Erforschung der Neurosenpsychologie, so müßte man beim Witz auf die Ahnung geraten, daß die sonderbare unbewußte Bearbeitung nichts anderes als der infantile Typus der Denkarbeit ist. Es ist bloß nicht sehr leicht, dieses infantile Denken mit seinen im Unbewußten des Erwachsenen erhaltenen Eigentümlichkeiten beim Kinde zu erhaschen, weil es meist sozusagen in statu nascendi korrigiert wird. In einer Reihe von Fällen gelingt es aber doch, und dann lachen wir jedesmal über die „Kinderdummheit“. Jede Aufdeckung eines solchen Unbewußten wirkt auf uns überhaupt als „komisch“.[⁵²](#freud-06-01-0831)
 
 <!-- id: freud-06-01-0831 -->
 
@@ -7144,22 +7108,24 @@ Leichter zu fassen sind die Charaktere dieser unbewußten Denkvorgänge in den �
 
 <!-- gw-pages: 194 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 630 -->
+<!-- gw-order: 629 -->
 <!-- gw-note-anchor: freud-06-01-0531 -->
+<!-- gw-note-number: 52 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0531) Viele meiner neurotischen, in psychoanalytischer Behandlung stehenden Patienten pflegen regelmäßig durch ein Lachen zu bezeugen, daß es gelungen ist, ihrer bewußten Wahrnehmung das verhüllte Unbewußte getreulich zu zeigen, und sie lachen auch dann, wenn der Inhalt des Enthüllten es keineswegs rechtfertigen würde. Bedingung dafür ist allerdings, daß sie diesem Unbewußten nahe genug gekommen sind, um es zu erfassen, wenn der Arzt es erraten und ihnen vorgeführt hat.
+> [52)](#freud-06-01-0531) Viele meiner neurotischen, in psychoanalytischer Behandlung stehenden Patienten pflegen regelmäßig durch ein Lachen zu bezeugen, daß es gelungen ist, ihrer bewußten Wahrnehmung das verhüllte Unbewußte getreulich zu zeigen, und sie lachen auch dann, wenn der Inhalt des Enthüllten es keineswegs rechtfertigen würde. Bedingung dafür ist allerdings, daß sie diesem Unbewußten nahe genug gekommen sind, um es zu erfassen, wenn der Arzt es erraten und ihnen vorgeführt hat.
 
-<!-- id: freud-06-01-0533 -->
+<!-- id: freud-06-01-0532 -->
 
-<a id="freud-06-01-0533"></a>
+<a id="freud-06-01-0532"></a>
 
-<!-- gw-pages: 195,196 -->
+<!-- gw-pages: 194,195 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 631 -->
+<!-- gw-order: 630 -->
 <!-- gw-type: body -->
 
-Wir haben an den Verdichtungsvorgängen die Bedeutung der Analogie von Witz und Traum so eingehend erörtert, daß wir uns im folgenden kürzer fassen dürfen. Wir wissen, daß die Verschiebungen bei der Traumarbeit auf die Einwirkung der Zensur des bewußten Denkens hindeuten, und werden demgemäß, wenn wir der Verschiebung unter den Techniken des Witzes begegnen, geneigt sein anzunehmen, daß auch bei der Witzbildung eine hemmende Macht eine Rolle spielt. Wir wissen auch bereits, daß dies ganz allgemein der Fall ist; das Bestreben des Witzes, die alte Lust am Unsinn oder die alte Wortlust zu gewinnen, findet bei normaler Stimmung an dem Einspruch der kritischen Vernunft eine Hemmung, die für jeden Einzelfall überwunden werden muß. Aber in der Art und Weise, wie die Witzarbeit diese Aufgabe löst, zeigt sich ein durchgreifender Unterschied zwischen dem Witz und dem Traum. In der Traumarbeit geschieht die Lösung dieser Aufgabe regelmäßig durch Verschiebungen, durch die Auswahl von Vorstellungen, welche weit genug entfernt von den beanstandeten sind, um Durchlaß bei der Zensur zu finden, und doch Abkömmlinge dieser sind, deren psychische Besetzung sie durch volle Übertragung auf sich übernommen haben. Die Verschiebungen fehlen darum bei keinem Traum und sind weit umfassender; nicht nur die Ablenkungen vom Gedankengang, sondern auch alle Arten der indirekten Darstellung sind zu den Verschiebungen zu rechnen, insbesondere der Ersatz eines bedeutsamen, aber anstößigen Elements durch ein indifferentes, aber der Zensur ‚harmlos erscheinendes, welches wie eine entfernteste Anspielung an das erstere steht, der Ersatz durch eine Symbolik, ein Gleichnis, ein Kleines. Es ist nicht abzuweisen, daß Stücke dieser indirekten Darstellung bereits in den vorbewußten Gedanken des Traumes zustande kommen, so z. B. die symbolische und die Gleichnisdarstellung, weil sonst der Gedanke es überhaupt nicht zur Stufe des vorbewußten Ausdrucks gebracht hätte. Indirekte Darstellungen dieser Art und Anspielungen, deren Beziehung zum Eigentlichen leicht auffindbar ist, sind ja zulässige und vielgebrauchte Ausdrucksmittel auch in unserem bewußten Denken. Die Traumarbeit übertreibt aber die Anwendung dieser Mittel der indirekten Darstellung ins Schrankenlose. Jede Art von Zusammenhang wird unter dem Drucke der Zensur zum Ersatz durch Anspielung gut genug, die Verschiebung von einem Element her ist auf jedes andere gestattet. Ganz besonders auffällig und für die Traumarbeit charakteristisch ist die Ersetzung der inneren Assoziationen (Ähnlichkeit, Kausalzusammenhang usw,) durch die sogenannten äußeren (Gleichzeitigkeit, Kontiguität im Raum, Gleichklang).
+Leichter zu fassen sind die Charaktere dieser unbewußten Denkvorgänge in den Äußerungen der Kranken bei manchen psychischen Störungen. Es ist sehr wahrscheinlich, daß wir nach des alten Griesinger Vermutung imstande wären, die Delirien der Geisteskranken zu verstehen und als Mitteilungen zu verwerten, wenn wir nicht die Anforderungen des bewußten Denkens an sie stellen, sondern sie mit unserer Deutungskunst behandeln würden wie etwa die Träume.[⁵³](#freud-06-01-0832) Auch für den Traum haben wir ja seinerzeit die „Rückkehr des Seelenlebens auf den embryonalen Standpunkt“ zur Geltung gebracht.[⁵⁴](#freud-06-01-0833)
 
 <!-- id: freud-06-01-0832 -->
 
@@ -7167,11 +7133,13 @@ Wir haben an den Verdichtungsvorgängen die Bedeutung der Analogie von Witz und 
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 632 -->
+<!-- gw-order: 631 -->
 <!-- gw-note-anchor: freud-06-01-0532 -->
+<!-- gw-note-number: 53 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0532) Dabei dürften wir nicht vergessen, der Entstellung infolge der auch in der Psychose noch wirksamen Zensur Rechnung zu tragen.
+> [53)](#freud-06-01-0532) Dabei dürften wir nicht vergessen, der Entstellung infolge der auch in der Psychose noch wirksamen Zensur Rechnung zu tragen.
 
 <!-- id: freud-06-01-0833 -->
 
@@ -7179,11 +7147,24 @@ Wir haben an den Verdichtungsvorgängen die Bedeutung der Analogie von Witz und 
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 633 -->
+<!-- gw-order: 632 -->
 <!-- gw-note-anchor: freud-06-01-0532 -->
+<!-- gw-note-number: 54 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-06-01-0532) Traumdeutung.
+> [54)](#freud-06-01-0532) Traumdeutung.
+
+<!-- id: freud-06-01-0533 -->
+
+<a id="freud-06-01-0533"></a>
+
+<!-- gw-pages: 195,196 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 633 -->
+<!-- gw-type: body -->
+
+Wir haben an den Verdichtungsvorgängen die Bedeutung der Analogie von Witz und Traum so eingehend erörtert, daß wir uns im folgenden kürzer fassen dürfen. Wir wissen, daß die Verschiebungen bei der Traumarbeit auf die Einwirkung der Zensur des bewußten Denkens hindeuten, und werden demgemäß, wenn wir der Verschiebung unter den Techniken des Witzes begegnen, geneigt sein anzunehmen, daß auch bei der Witzbildung eine hemmende Macht eine Rolle spielt. Wir wissen auch bereits, daß dies ganz allgemein der Fall ist; das Bestreben des Witzes, die alte Lust am Unsinn oder die alte Wortlust zu gewinnen, findet bei normaler Stimmung an dem Einspruch der kritischen Vernunft eine Hemmung, die für jeden Einzelfall überwunden werden muß. Aber in der Art und Weise, wie die Witzarbeit diese Aufgabe löst, zeigt sich ein durchgreifender Unterschied zwischen dem Witz und dem Traum. In der Traumarbeit geschieht die Lösung dieser Aufgabe regelmäßig durch Verschiebungen, durch die Auswahl von Vorstellungen, welche weit genug entfernt von den beanstandeten sind, um Durchlaß bei der Zensur zu finden, und doch Abkömmlinge dieser sind, deren psychische Besetzung sie durch volle Übertragung auf sich übernommen haben. Die Verschiebungen fehlen darum bei keinem Traum und sind weit umfassender; nicht nur die Ablenkungen vom Gedankengang, sondern auch alle Arten der indirekten Darstellung sind zu den Verschiebungen zu rechnen, insbesondere der Ersatz eines bedeutsamen, aber anstößigen Elements durch ein indifferentes, aber der Zensur ‚harmlos erscheinendes, welches wie eine entfernteste Anspielung an das erstere steht, der Ersatz durch eine Symbolik, ein Gleichnis, ein Kleines. Es ist nicht abzuweisen, daß Stücke dieser indirekten Darstellung bereits in den vorbewußten Gedanken des Traumes zustande kommen, so z. B. die symbolische und die Gleichnisdarstellung, weil sonst der Gedanke es überhaupt nicht zur Stufe des vorbewußten Ausdrucks gebracht hätte. Indirekte Darstellungen dieser Art und Anspielungen, deren Beziehung zum Eigentlichen leicht auffindbar ist, sind ja zulässige und vielgebrauchte Ausdrucksmittel auch in unserem bewußten Denken. Die Traumarbeit übertreibt aber die Anwendung dieser Mittel der indirekten Darstellung ins Schrankenlose. Jede Art von Zusammenhang wird unter dem Drucke der Zensur zum Ersatz durch Anspielung gut genug, die Verschiebung von einem Element her ist auf jedes andere gestattet. Ganz besonders auffällig und für die Traumarbeit charakteristisch ist die Ersetzung der inneren Assoziationen (Ähnlichkeit, Kausalzusammenhang usw,) durch die sogenannten äußeren (Gleichzeitigkeit, Kontiguität im Raum, Gleichklang).
 
 <!-- id: freud-06-01-0534 -->
 
@@ -7227,29 +7208,7 @@ Die reichliche und zügellose Anwendung der indirekten Darstellung, der Verschie
 <!-- gw-order: 637 -->
 <!-- gw-type: body -->
 
-Ein gewisses Interesse nehmen unter den Techniken, die Witz und Traum gemeinsam sind, die Darstellung durch das Gegenteil und die Verwendung des Widersinnes in Anspruch. Die erstere gehört zu den kräftig wirkenden Mitteln des Witzes, wie wir unter anderen an den Beispielen von „Überbietungswitz“ ersehen konnten (S. 77). Die Darstellung durchs Gegenteil vermochte sich übrigens der bewußten Aufmerksamkeit nicht wie die meisten anderen Witztechniken zu entziehen; wer den Mechanismus der Witzarbeit bei sich möglichst absichtlich in Tätigkeit zu bringen sucht, der habituelle Witzling, pflegt bald herauszufinden, daß man auf eine Behauptung am leichtesten mit einem Witz erwidert, wenn man deren Gegenteil festhält und es dem Einfall überläßt, den gegen dies Gegenteil zu befürchtenden Einspruch durch eine Umdeutung zu beseitigen. Vielleicht verdankt die Darstellung durchs Gegenteil solche Bevorzugung dem Umstande, daß sie den Kern einer anderen lustbringenden Ausdrucksweise des Gedankens bildet, für deren Verständnis wir das Unbewußte nicht zu bemühen brauchen. Ich meine die Ironie, die sich dem Witze sehr annähert und zu den Unterarten der Komik gerechnet wird. Ihr Wesen besteht darin, das Gegenteil von dem, was man dem anderen mitzuteilen beabsichtigt, auszusagen, diesem aber den Widerspruch dadurch zu ersparen, daß man im Tonfall, in den begleitenden Gesten, in kleinen stilistischen Anzeichen — wenn es sich um schriftliche Darstellung handelt — zu verstehen gibt, man, meine selbst das Gegenteil seiner Aussage. Die Ironie ist nur dort anwendbar, wo der andere das Gegenteil zu hören vorbereitet ist, so daß seine Neigung zum Widerspruch nicht ausbleiben kann. Infolge dieser Bedingtheit ist die Ironie der Gefahr, nicht verstanden zu werden, besonders leicht ausgesetzt. Sie bringt der sie anwendenden Person den Vorteil, daß sie die Schwierigkeiten direkter Äußerungen, z. B. bei Invektiven, leicht umgehen läßt; bei dem Hörer. erzeugt sie komische Lust, wahrscheinlich, indem sie ihn zu einem Widerspruchsaufwand bewegt, der sofort als überflüssig erkannt wird. Ein solcher Vergleich des Witzes mit einer ihm nahestehenden Gattung des Komischen mag uns in der Annahme bestärken, daß die Beziehung zum Unbewußten das dem Witz Besondere ist, das ihn vielleicht auch von der Komik scheidet.[¹](#freud-06-01-0834)
-
-<!-- id: freud-06-01-0538 -->
-
-<a id="freud-06-01-0538"></a>
-
-<!-- gw-pages: 199 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 638 -->
-<!-- gw-type: body -->
-
-In der Traumarbeit fällt der Darstellung durchs Gegenteil eine noch weit größere Rolle zu als beim Witz. Der Traum liebt es nicht nur, zwei Gegensätze durch ein und dasselbe Mischgebilde darzustellen; er verwandelt auch so häufig ein Ding aus den Traumgedanken in sein Gegenteil, daß hieraus der Deutungsarbeit eine große Schwierigkeit erwächst. „Man weiß zunächst von keinem, eines Gegenteils fähigen Elemente, ob es in den Traumgedanken positiv oder negativ enthalten ist.“[²](#freud-06-01-0835)
-
-<!-- id: freud-06-01-0539 -->
-
-<a id="freud-06-01-0539"></a>
-
-<!-- gw-pages: 199 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 639 -->
-<!-- gw-type: body -->
-
-Ich muß hervorheben, daß diese Tatsache noch keineswegs Verständnis gefunden hat. Sie scheint aber einen wichtigen Charakter des unbewußten Denkens anzudeuten, dem aller Wahrscheinlichkeit nach ein dem „Urteilen“ vergleichbarer Vorgang abgeht. An Stelle der Urteilsverwerfung findet man im Unbewußten die „Verdrängung“. Die Verdrängung kann wohl richtig als die Zwischenstufe zwischen dem Abwehrreflex und der Verurteilung beschrieben werden.[³](#freud-06-01-0836)
+Ein gewisses Interesse nehmen unter den Techniken, die Witz und Traum gemeinsam sind, die Darstellung durch das Gegenteil und die Verwendung des Widersinnes in Anspruch. Die erstere gehört zu den kräftig wirkenden Mitteln des Witzes, wie wir unter anderen an den Beispielen von „Überbietungswitz“ ersehen konnten (S. 77). Die Darstellung durchs Gegenteil vermochte sich übrigens der bewußten Aufmerksamkeit nicht wie die meisten anderen Witztechniken zu entziehen; wer den Mechanismus der Witzarbeit bei sich möglichst absichtlich in Tätigkeit zu bringen sucht, der habituelle Witzling, pflegt bald herauszufinden, daß man auf eine Behauptung am leichtesten mit einem Witz erwidert, wenn man deren Gegenteil festhält und es dem Einfall überläßt, den gegen dies Gegenteil zu befürchtenden Einspruch durch eine Umdeutung zu beseitigen. Vielleicht verdankt die Darstellung durchs Gegenteil solche Bevorzugung dem Umstande, daß sie den Kern einer anderen lustbringenden Ausdrucksweise des Gedankens bildet, für deren Verständnis wir das Unbewußte nicht zu bemühen brauchen. Ich meine die Ironie, die sich dem Witze sehr annähert und zu den Unterarten der Komik gerechnet wird. Ihr Wesen besteht darin, das Gegenteil von dem, was man dem anderen mitzuteilen beabsichtigt, auszusagen, diesem aber den Widerspruch dadurch zu ersparen, daß man im Tonfall, in den begleitenden Gesten, in kleinen stilistischen Anzeichen — wenn es sich um schriftliche Darstellung handelt — zu verstehen gibt, man, meine selbst das Gegenteil seiner Aussage. Die Ironie ist nur dort anwendbar, wo der andere das Gegenteil zu hören vorbereitet ist, so daß seine Neigung zum Widerspruch nicht ausbleiben kann. Infolge dieser Bedingtheit ist die Ironie der Gefahr, nicht verstanden zu werden, besonders leicht ausgesetzt. Sie bringt der sie anwendenden Person den Vorteil, daß sie die Schwierigkeiten direkter Äußerungen, z. B. bei Invektiven, leicht umgehen läßt; bei dem Hörer. erzeugt sie komische Lust, wahrscheinlich, indem sie ihn zu einem Widerspruchsaufwand bewegt, der sofort als überflüssig erkannt wird. Ein solcher Vergleich des Witzes mit einer ihm nahestehenden Gattung des Komischen mag uns in der Annahme bestärken, daß die Beziehung zum Unbewußten das dem Witz Besondere ist, das ihn vielleicht auch von der Komik scheidet.[⁵⁵](#freud-06-01-0834)
 
 <!-- id: freud-06-01-0834 -->
 
@@ -7257,11 +7216,24 @@ Ich muß hervorheben, daß diese Tatsache noch keineswegs Verständnis gefunden 
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 640 -->
+<!-- gw-order: 638 -->
 <!-- gw-note-anchor: freud-06-01-0537 -->
+<!-- gw-note-number: 55 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0537) Auf der Scheidung von Aussage und begleitenden Gebärden (im weitesten Sinne) beruht auch der Charakter der Komik, der als ihre „Trockenheit“ bezeichnet wird.
+> [55)](#freud-06-01-0537) Auf der Scheidung von Aussage und begleitenden Gebärden (im weitesten Sinne) beruht auch der Charakter der Komik, der als ihre „Trockenheit“ bezeichnet wird.
+
+<!-- id: freud-06-01-0538 -->
+
+<a id="freud-06-01-0538"></a>
+
+<!-- gw-pages: 199 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 639 -->
+<!-- gw-type: body -->
+
+In der Traumarbeit fällt der Darstellung durchs Gegenteil eine noch weit größere Rolle zu als beim Witz. Der Traum liebt es nicht nur, zwei Gegensätze durch ein und dasselbe Mischgebilde darzustellen; er verwandelt auch so häufig ein Ding aus den Traumgedanken in sein Gegenteil, daß hieraus der Deutungsarbeit eine große Schwierigkeit erwächst. „Man weiß zunächst von keinem, eines Gegenteils fähigen Elemente, ob es in den Traumgedanken positiv oder negativ enthalten ist.“[⁵⁶](#freud-06-01-0835)
 
 <!-- id: freud-06-01-0835 -->
 
@@ -7269,11 +7241,24 @@ Ich muß hervorheben, daß diese Tatsache noch keineswegs Verständnis gefunden 
 
 <!-- gw-pages: 199 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 641 -->
+<!-- gw-order: 640 -->
 <!-- gw-note-anchor: freud-06-01-0538 -->
+<!-- gw-note-number: 56 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-06-01-0538) Traumdeutung,'(Ges. Werke, Bd. II/II).
+> [56)](#freud-06-01-0538) Traumdeutung,'(Ges. Werke, Bd. II/III).
+
+<!-- id: freud-06-01-0539 -->
+
+<a id="freud-06-01-0539"></a>
+
+<!-- gw-pages: 199 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 641 -->
+<!-- gw-type: body -->
+
+Ich muß hervorheben, daß diese Tatsache noch keineswegs Verständnis gefunden hat. Sie scheint aber einen wichtigen Charakter des unbewußten Denkens anzudeuten, dem aller Wahrscheinlichkeit nach ein dem „Urteilen“ vergleichbarer Vorgang abgeht. An Stelle der Urteilsverwerfung findet man im Unbewußten die „Verdrängung“. Die Verdrängung kann wohl richtig als die Zwischenstufe zwischen dem Abwehrreflex und der Verurteilung beschrieben werden.[⁵⁷](#freud-06-01-0836)
 
 <!-- id: freud-06-01-0836 -->
 
@@ -7283,9 +7268,11 @@ Ich muß hervorheben, daß diese Tatsache noch keineswegs Verständnis gefunden 
 <!-- gw-status: collated -->
 <!-- gw-order: 642 -->
 <!-- gw-note-anchor: freud-06-01-0539 -->
+<!-- gw-note-number: 57 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-06-01-0539) Dies höchst merkwürdige und immer noch ungenügend erkannte Verhalten der Gegensatzrelation im Unbewußten ist wohl nicht ohne Wert für das Verständnis des „Negativismus‘“ bei Neurotikern und Geisteskranken. (Vgl. die beiden letzten Arbeiten darüber: Bleuler, Über die negative Suggestibilität, Psych.-Neurol. Wochenschrift, 1904, und Otto Groß, Zur Differentialdiagnostik negativistischer Phänomene, ebenda, ferner mein Referat über den „Gegensinn der Urworte‘‘ &#91;Ges. Werke, Bd. VIII&#93;.)
+> [57)](#freud-06-01-0539) Dies höchst merkwürdige und immer noch ungenügend erkannte Verhalten der Gegensatzrelation im Unbewußten ist wohl nicht ohne Wert für das Verständnis des „Negativismus‘“ bei Neurotikern und Geisteskranken. (Vgl. die beiden letzten Arbeiten darüber: Bleuler, Über die negative Suggestibilität, Psych.-Neurol. Wochenschrift, 1904, und Otto Groß, Zur Differentialdiagnostik negativistischer Phänomene, ebenda, ferner mein Referat über den „Gegensinn der Urworte‘‘ &#91;Ges. Werke, Bd. VIII&#93;.)
 
 <!-- id: freud-06-01-0540 -->
 
@@ -7296,7 +7283,7 @@ Ich muß hervorheben, daß diese Tatsache noch keineswegs Verständnis gefunden 
 <!-- gw-order: 643 -->
 <!-- gw-type: body -->
 
-Der Unsinn, die Absurdität, die so häufig im Traum vorkommt und ihm soviel unverdiente Verachtung zugezogen hat, ist doch niemals zufällig durch die Zusammenwürfelung von Vorstellungselementen entstanden, sondern jedesmal als von der Traumarbeit absichtlich zugelassen nachzuweisen und zur Darstellung von erbitterter Kritik und verächtlichem Widerspruch innerhalb der Traumgedanken bestimmt. Die Absurdität des Trauminhalts ersetzt also das Urteil: Es ist ein Unsinn, in den Traumgedanken. Ich habe in meiner „Traumdeutung“ großen Nachdruck auf diesen Nachweis gelegt, weil ich den Irrtum, der Traum sei überhaupt kein psychisches Phänomen, der den Weg zur Erkenntnis des Unbewußten versperrt, auf diese Weise am eindringlichsten zu bekämpfen gedachte. Wir haben nun erfahren (bei der Auflösung gewisser tendenziöser Witze, S. 59), daß der Unsinn im Witze den gleichen Zwecken der Darstellung dienstbar gemacht wird. Wir wissen auch, daß eine unsinnige Fassade des Witzes ganz besonders geeignet ist, den psychischen Aufwand bei dem Hörer zu steigern und somit auch den zur Abfuhr durch Lachen frei werdenden Betrag zu erhöhen. Außerdem aber wollen wir nicht daran vergessen, daß der Unsinn im Witz Selbstzweck ist, da die Absicht, die alte Lust am Unsinn wiederzugewinnen, zu den Motiven der Witzarbeit gehört. Es gibt andere Wege, um. den Unsinn wiederzugewinnen und Lust aus ihm zu ziehen; Karikatur, Übertreibung, Parodie und Travestie bedienen sich derselben und schaffen so den „komischen Unsinn“. Unterwerfen wir diese Ausdrucksformen einer ähnlichen Analyse, wie wir sie am Witz geübt haben, so werden wir finden, daß sich bei ihnen allen kein Anlaß ergibt, unbewußte Vorgänge in unserem Sinne zur Erklärung heranzuziehen. Wir verstehen nun auch, warum der Charakter des „Witzigen“ zur Karikatur, Übertreibung, Parodie als Zutat hinzukommen kann; es ist die Verschiedenheit des „psychischen Schauplatzes“, die dies ermöglicht.[¹](#freud-06-01-0837)
+Der Unsinn, die Absurdität, die so häufig im Traum vorkommt und ihm soviel unverdiente Verachtung zugezogen hat, ist doch niemals zufällig durch die Zusammenwürfelung von Vorstellungselementen entstanden, sondern jedesmal als von der Traumarbeit absichtlich zugelassen nachzuweisen und zur Darstellung von erbitterter Kritik und verächtlichem Widerspruch innerhalb der Traumgedanken bestimmt. Die Absurdität des Trauminhalts ersetzt also das Urteil: Es ist ein Unsinn, in den Traumgedanken. Ich habe in meiner „Traumdeutung“ großen Nachdruck auf diesen Nachweis gelegt, weil ich den Irrtum, der Traum sei überhaupt kein psychisches Phänomen, der den Weg zur Erkenntnis des Unbewußten versperrt, auf diese Weise am eindringlichsten zu bekämpfen gedachte. Wir haben nun erfahren (bei der Auflösung gewisser tendenziöser Witze, S. 59), daß der Unsinn im Witze den gleichen Zwecken der Darstellung dienstbar gemacht wird. Wir wissen auch, daß eine unsinnige Fassade des Witzes ganz besonders geeignet ist, den psychischen Aufwand bei dem Hörer zu steigern und somit auch den zur Abfuhr durch Lachen frei werdenden Betrag zu erhöhen. Außerdem aber wollen wir nicht daran vergessen, daß der Unsinn im Witz Selbstzweck ist, da die Absicht, die alte Lust am Unsinn wiederzugewinnen, zu den Motiven der Witzarbeit gehört. Es gibt andere Wege, um. den Unsinn wiederzugewinnen und Lust aus ihm zu ziehen; Karikatur, Übertreibung, Parodie und Travestie bedienen sich derselben und schaffen so den „komischen Unsinn“. Unterwerfen wir diese Ausdrucksformen einer ähnlichen Analyse, wie wir sie am Witz geübt haben, so werden wir finden, daß sich bei ihnen allen kein Anlaß ergibt, unbewußte Vorgänge in unserem Sinne zur Erklärung heranzuziehen. Wir verstehen nun auch, warum der Charakter des „Witzigen“ zur Karikatur, Übertreibung, Parodie als Zutat hinzukommen kann; es ist die Verschiedenheit des „psychischen Schauplatzes“, die dies ermöglicht.[⁵⁸](#freud-06-01-0837)
 
 <!-- id: freud-06-01-0837 -->
 
@@ -7306,9 +7293,11 @@ Der Unsinn, die Absurdität, die so häufig im Traum vorkommt und ihm soviel unv
 <!-- gw-status: collated -->
 <!-- gw-order: 644 -->
 <!-- gw-note-anchor: freud-06-01-0540 -->
+<!-- gw-note-number: 58 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0540) Ein für meine Auffassung bedeutsam gewordener Ausdruck von G. Th. Fechner.
+> [58)](#freud-06-01-0540) Ein für meine Auffassung bedeutsam gewordener Ausdruck von G. Th. Fechner.
 
 <!-- id: freud-06-01-0541 -->
 
@@ -7517,18 +7506,7 @@ Man könnte die einfachere Darstellung bevorzugen, durch die Überlegung, daß d
 <!-- gw-order: 663 -->
 <!-- gw-type: body -->
 
-Dieser Vergleich, diese Ersparung an Aufwand beim Sichhineinversetzen in den seelischen Vorgang der produzierenden Person, können für das Naive nur dann eine Bedeutung beanspruchen, wenn sie nicht ihm allein zukommen. In der Tat entsteht bei uns die Vermutung, daß dieser dem Witz völlig fremde Mechanismus ein Stück, vielleicht das wesentliche Stück des psychischen Vorganges beim Komischen ist. Von dieser Seite — es ist gewiß die wichtigste Ansicht des Naiven — stellt sich das Naive also als eine Art des Komischen dar. Was bei unseren Beispielen von naiven Reden zur Witzeslust dazukommt, ist „komische“ Lust. Von dieser wären wir geneigt ganz allgemein anzunehmen, daß sie durch ersparten Aufwand bei Vergleichung der Äußerungen eines anderen mit den unserigen entstehe. Da wir aber hier vor weit ausgreifenden Anschauungen stehen, wollen wir vorerst die Würdigung des Naiven abschließen. Das Naive wäre also eine Art des Komischen, insofern seine Lust aus der Aufwanddifferenz entspringt, die sich beim Verstehenwollen des anderen ergibt, und es näherte sich dem Witz durch die Bedingung, daß der bei der Vergleichung ersparte Aufwand ein Hemmungsaufwand sein muß.[¹](#freud-06-01-0839)
-
-<!-- id: freud-06-01-0559 -->
-
-<a id="freud-06-01-0559"></a>
-
-<!-- gw-pages: 214,215 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 664 -->
-<!-- gw-type: body -->
-
-Stellen wir noch rasch einige Übereinstimmungen und Unterscheidungen fest zwischen den Begriffen, zu denen wir zuletzt gelangt sind, und jenen, die seit langem in der Psychologie der Komik genannt werden. Das Sichhineinversetzen, Verstehenwollen ist offenbar nichts anderes als das „komische Leihen“, das seit Jean Paul in der Analyse des Komischen eine Rolle spielt; das „Vergleichen“ des seelischen Vorganges beim anderen mit dem eigenen entspricht dem „psychologischen Kontrast“, für den wir hier endlich eine Stelle finden, nachdem wir beim Witze mit ihm nichts anzufangen wußten. In der Erklärung der komischen Lust weichen wir aber von vielen Autoren ab, bei denen die Lust durch das Hin- und Herschwanken der Aufmerksamkeit zwischen den kontrastierenden Vorstellungen entstehen soll. Wir wüßten einen solchen Mechanismus der Lust nicht zu begreifen, wir weisen darauf hin, daß bei der Vergleichung der Kontraste sich eine Aufwanddifferenz herausstellt, welche, wenn sie keine andere Verwendung erfährt, abfuhrfähig und dadurch Lustquelle wird.[¹](#freud-06-01-0840)
+Dieser Vergleich, diese Ersparung an Aufwand beim Sichhineinversetzen in den seelischen Vorgang der produzierenden Person, können für das Naive nur dann eine Bedeutung beanspruchen, wenn sie nicht ihm allein zukommen. In der Tat entsteht bei uns die Vermutung, daß dieser dem Witz völlig fremde Mechanismus ein Stück, vielleicht das wesentliche Stück des psychischen Vorganges beim Komischen ist. Von dieser Seite — es ist gewiß die wichtigste Ansicht des Naiven — stellt sich das Naive also als eine Art des Komischen dar. Was bei unseren Beispielen von naiven Reden zur Witzeslust dazukommt, ist „komische“ Lust. Von dieser wären wir geneigt ganz allgemein anzunehmen, daß sie durch ersparten Aufwand bei Vergleichung der Äußerungen eines anderen mit den unserigen entstehe. Da wir aber hier vor weit ausgreifenden Anschauungen stehen, wollen wir vorerst die Würdigung des Naiven abschließen. Das Naive wäre also eine Art des Komischen, insofern seine Lust aus der Aufwanddifferenz entspringt, die sich beim Verstehenwollen des anderen ergibt, und es näherte sich dem Witz durch die Bedingung, daß der bei der Vergleichung ersparte Aufwand ein Hemmungsaufwand sein muß.[⁵⁹](#freud-06-01-0839)
 
 <!-- id: freud-06-01-0839 -->
 
@@ -7536,11 +7514,38 @@ Stellen wir noch rasch einige Übereinstimmungen und Unterscheidungen fest zwisc
 
 <!-- gw-pages: 214 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 665 -->
+<!-- gw-order: 664 -->
 <!-- gw-note-anchor: freud-06-01-0558 -->
+<!-- gw-note-number: 59 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0558) Ich habe hier überall das Naive mit dem Naivkomischen identifiziert, was gewiß nicht allgemein zulässig ist. Aber es genügt unseren Absichten, die Charaktere des Naiven am „naiven Witz“ und an der „naiven Zote‘‘ zu studieren. Ein weiteres Eingehen würde die Absicht voraussetzen, von hier aus das Wesen des Komischen zu ergründen.
+> [59)](#freud-06-01-0558) Ich habe hier überall das Naive mit dem Naivkomischen identifiziert, was gewiß nicht allgemein zulässig ist. Aber es genügt unseren Absichten, die Charaktere des Naiven am „naiven Witz“ und an der „naiven Zote‘‘ zu studieren. Ein weiteres Eingehen würde die Absicht voraussetzen, von hier aus das Wesen des Komischen zu ergründen.
+
+<!-- id: freud-06-01-0559 -->
+
+<a id="freud-06-01-0559"></a>
+
+<!-- gw-pages: 214,215 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 665 -->
+<!-- gw-type: body -->
+
+Stellen wir noch rasch einige Übereinstimmungen und Unterscheidungen fest zwischen den Begriffen, zu denen wir zuletzt gelangt sind, und jenen, die seit langem in der Psychologie der Komik genannt werden. Das Sichhineinversetzen, Verstehenwollen ist offenbar nichts anderes als das „komische Leihen“, das seit Jean Paul in der Analyse des Komischen eine Rolle spielt; das „Vergleichen“ des seelischen Vorganges beim anderen mit dem eigenen entspricht dem „psychologischen Kontrast“, für den wir hier endlich eine Stelle finden, nachdem wir beim Witze mit ihm nichts anzufangen wußten. In der Erklärung der komischen Lust weichen wir aber von vielen Autoren ab, bei denen die Lust durch das Hin- und Herschwanken der Aufmerksamkeit zwischen den kontrastierenden Vorstellungen entstehen soll. Wir wüßten einen solchen Mechanismus der Lust nicht zu begreifen, wir weisen darauf hin, daß bei der Vergleichung der Kontraste sich eine Aufwanddifferenz herausstellt, welche, wenn sie keine andere Verwendung erfährt, abfuhrfähig und dadurch Lustquelle wird.[⁶⁰](#freud-06-01-0840)
+
+<!-- id: freud-06-01-0840 -->
+
+<a id="freud-06-01-0840"></a>
+
+<!-- gw-pages: 215 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 666 -->
+<!-- gw-note-anchor: freud-06-01-0559 -->
+<!-- gw-note-number: 60 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [60)](#freud-06-01-0559) Auch Bergson (Le rire, 1904) weist (S. 99) eine solche Ableitung der komischen Lust, die unverkennbar durch das Bestreben beeinflußt worden ist, eine Analogie mit dem Lachen des Gekitzelten zu schaffen, mit guten Argumenten ab. — Auf einem ganz anderen Niveau steht die Erklärung der komischen Lust bei Lipps, die im Zusammenhange mit seiner Auffassung des Komischen als eines „unerwarteten Kleinen“ darzustellen wäre.
 
 <!-- id: freud-06-01-0560 -->
 
@@ -7548,7 +7553,7 @@ Stellen wir noch rasch einige Übereinstimmungen und Unterscheidungen fest zwisc
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 666 -->
+<!-- gw-order: 667 -->
 <!-- gw-type: body -->
 
 An das Problem des Komischen selbst wagen wir uns nur mit Bangen heran. Es wäre vermessen zu erwarten, daß unsere Bemühungen etwas Entscheidendes zu dessen Lösung beitragen könnten, nachdem die Arbeiten einer großen Reihe von ausgezeichneten Denkern eine allseitig befriedigende Aufklärung nicht ergeben haben. Wir beabsichtigen wirklich nichts anderes als jene Gesichtspunkte, die sich uns ‘als wertvoll für den Witz erwiesen haben, eine Strecke weit ins Gebiet des Komischen zu verfolgen.
@@ -7559,22 +7564,10 @@ An das Problem des Komischen selbst wagen wir uns nur mit Bangen heran. Es wäre
 
 <!-- gw-pages: 215,216 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 667 -->
+<!-- gw-order: 668 -->
 <!-- gw-type: body -->
 
 Das Komische ergibt sich zunächst als ein unbeabsichtigter Fund aus den sozialen Beziehungen der Menschen. Es wird an Personen gefunden, und zwar an deren Bewegungen, Formen, Handlungen und Charakterzügen, wahrscheinlich ursprünglich nur an den körperlichen, später auch an den seelischen Eigenschaften derselben, beziehungsweise an deren Äußerungen. Durch eine sehr gebräuchliche Art von Personifizierung werden dann auch Tiere und unbelebte Objekte komisch. Das Komische ist indes der Ablösung von den Personen fähig, indem die Bedingung erkannt wird, unter welcher eine Person komisch erscheint. So entsteht das Komische der Situation, und mit solcher Erkenntnis ist die Möglichkeit vorhanden, eine Person nach Belieben komisch zu machen, indem man sie in Situationen versetzt, in denen ihrem Tun diese Bedingungen des Komischen anhängen. Die Entdeckung, daß man es in seiner Macht hat, einen anderen komisch zu machen, eröffnet den Zugang zu ungeahntem Gewinn an komischer Lust und gibt einer hochausgebildeten Technik den Ursprung. Man kann auch sich selbst ebensowohl komisch machen wie andere. Die Mittel, die zum Komischmachen dienen, sind: die Versetzung in komische Situationen, die Nachahmung, Verkleidung, Entlarvung, Karikatur, Parodie und Travestie u. a. Wie selbstverständlich, können diese Techniken in den Dienst feindseliger und aggressiver Tendenzen treten. Man kann eine Person komisch machen, um sie verächtlich werden zu lassen, um ihr den Anspruch auf Würde und Autorität zu benehmen. Aber selbst wenn solche Absicht dem Komischmachen regelmäßig zugrunde läge, brauchte dies nicht der Sinn des spontan Komischen zu sein.
-
-<!-- id: freud-06-01-0840 -->
-
-<a id="freud-06-01-0840"></a>
-
-<!-- gw-pages: 215 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 668 -->
-<!-- gw-note-anchor: freud-06-01-0559 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0559) Auch Bergson (Le rire, 1904) weist (S. 99) eine solche Ableitung der komischen Lust, die unverkennbar durch das Bestreben beeinflußt worden ist, eine Analogie mit dem Lachen des Gekitzelten zu schaffen, mit guten Argumenten ab. — Auf einem ganz anderen Niveau steht die Erklärung der komischen Lust bei Lipps, die im Zusammenhange mit seiner Auffassung des Komischen als eines „unerwarteten Kleinen“ darzustellen wäre.
 
 <!-- id: freud-06-01-0562 -->
 
@@ -7618,18 +7611,7 @@ Was wir hier in Beziehung zueinander setzen, ist einerseits der psychische Aufwa
 <!-- gw-order: 672 -->
 <!-- gw-type: body -->
 
-Die Vorstellung von einer bestimmt großen Bewegung habe ich erworben, indem ich diese Bewegung ausführte oder nachahmte, und bei dieser Aktion habe ich in meinen Innervationsempfindungen ein Maß für diese Bewegung kennengelernt.[¹](#freud-06-01-0841)
-
-<!-- id: freud-06-01-0566 -->
-
-<a id="freud-06-01-0566"></a>
-
-<!-- gw-pages: 218,219 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 673 -->
-<!-- gw-type: body -->
-
-Wenn ich nun eine ähnliche, mehr oder minder große Bewegung bei einem anderen wahrnehme, wird der sicherste Weg zum Verständnis — zur Apperzeption — derselben sein, daß ich sie nachahmend ausführe, und dann kann ich durch den Vergleich entscheiden, bei welcher Bewegung mein Aufwand größer war. Ein solcher Drang zur Nachahmung tritt gewiß beim Wahrnehmen von Bewegungen auf. In Wirklichkeit aber führe ich die Nachahmung nicht durch, so wenig wie ich noch buchstabiere, wenn ich durch das Buchstabieren das Lesen erlernt habe. An Stelle der Nachahmung der Bewegung durch meine Muskeln setze ich das Vorstellen derselben vermittels meiner Erinnerungsspuren an die Aufwände bei ähnlichen Bewegungen. Das Vorstellen oder „Denken“ unterscheidet sich vom Handeln oder Ausführen vor allem dadurch, daß es sehr viel geringere Besetzungsenergien in Verschiebung bringt und den Hauptaufwand vom Abfluß zurückhält. Auf welche Weise wird aber das quantitative Moment — das mehr oder minder Große — der wahrgenommenen Bewegung in der Vorstellung zum Ausdruck gebracht? Und wenn eine Darstellung der Quantität in der aus Qualitäten zusammengesetzten Vorstellung wegfällt, wie kann ich dann die Vorstellungen verschieden großer Bewegungen unterscheiden, den Vergleich anstellen, auf den es hier ankommt?
+Die Vorstellung von einer bestimmt großen Bewegung habe ich erworben, indem ich diese Bewegung ausführte oder nachahmte, und bei dieser Aktion habe ich in meinen Innervationsempfindungen ein Maß für diese Bewegung kennengelernt.[⁶¹](#freud-06-01-0841)
 
 <!-- id: freud-06-01-0841 -->
 
@@ -7637,11 +7619,24 @@ Wenn ich nun eine ähnliche, mehr oder minder große Bewegung bei einem anderen 
 
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 674 -->
+<!-- gw-order: 673 -->
 <!-- gw-note-anchor: freud-06-01-0565 -->
+<!-- gw-note-number: 61 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0565) Die Erinnerung an diesen Innervationsaufwand wird das wesentliche Stück der Vorstellung von dieser Bewegung bleiben, und es wird immer Denkweisen in meinem Seelenleben geben, bei welchen die Vorstellung durch nichts anderes als diesen Aufwand repräsentiert wird. In anderen Zusammenhängen mag ja ein Ersatz dieses Elements durch andere, z. B. durch die visuellen Vorstellungen des Bewegungszieles, durch die Wortvorstellung, eintreten, und bei gewissen Arten des abstrakten Denkens wird ein Zeichen anstatt des vollen Inhalts der Vorstellung genügen.
+> [61)](#freud-06-01-0565) Die Erinnerung an diesen Innervationsaufwand wird das wesentliche Stück der Vorstellung von dieser Bewegung bleiben, und es wird immer Denkweisen in meinem Seelenleben geben, bei welchen die Vorstellung durch nichts anderes als diesen Aufwand repräsentiert wird. In anderen Zusammenhängen mag ja ein Ersatz dieses Elements durch andere, z. B. durch die visuellen Vorstellungen des Bewegungszieles, durch die Wortvorstellung, eintreten, und bei gewissen Arten des abstrakten Denkens wird ein Zeichen anstatt des vollen Inhalts der Vorstellung genügen.
+
+<!-- id: freud-06-01-0566 -->
+
+<a id="freud-06-01-0566"></a>
+
+<!-- gw-pages: 218,219 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 674 -->
+<!-- gw-type: body -->
+
+Wenn ich nun eine ähnliche, mehr oder minder große Bewegung bei einem anderen wahrnehme, wird der sicherste Weg zum Verständnis — zur Apperzeption — derselben sein, daß ich sie nachahmend ausführe, und dann kann ich durch den Vergleich entscheiden, bei welcher Bewegung mein Aufwand größer war. Ein solcher Drang zur Nachahmung tritt gewiß beim Wahrnehmen von Bewegungen auf. In Wirklichkeit aber führe ich die Nachahmung nicht durch, so wenig wie ich noch buchstabiere, wenn ich durch das Buchstabieren das Lesen erlernt habe. An Stelle der Nachahmung der Bewegung durch meine Muskeln setze ich das Vorstellen derselben vermittels meiner Erinnerungsspuren an die Aufwände bei ähnlichen Bewegungen. Das Vorstellen oder „Denken“ unterscheidet sich vom Handeln oder Ausführen vor allem dadurch, daß es sehr viel geringere Besetzungsenergien in Verschiebung bringt und den Hauptaufwand vom Abfluß zurückhält. Auf welche Weise wird aber das quantitative Moment — das mehr oder minder Große — der wahrgenommenen Bewegung in der Vorstellung zum Ausdruck gebracht? Und wenn eine Darstellung der Quantität in der aus Qualitäten zusammengesetzten Vorstellung wegfällt, wie kann ich dann die Vorstellungen verschieden großer Bewegungen unterscheiden, den Vergleich anstellen, auf den es hier ankommt?
 
 <!-- id: freud-06-01-0567 -->
 
@@ -7740,29 +7735,7 @@ Wir können den komischen Unsinn, wie er von unwissenden Kandidaten im Examen pr
 <!-- gw-order: 683 -->
 <!-- gw-type: body -->
 
-Das Komische, das an geistigen und seelischen Eigenschaften eines anderen gefunden wird, ist offenbar wiederum Ergebnis einer Vergleichung zwischen ihm und meinem Ich, aber merkwürdigerweise einer Vergleichung, die zumeist das entgegengesetzte Resultat geliefert hat wie im Falle der komischen Bewegung oder Handlung. In diesem letzteren Falle war es komisch, wenn der andere sich mehr Aufwand auferlegt hatte, als ich zu gebrauchen glaubte; im Falle der seelischen Leistung wird es hingegen komisch, wenn der andere sich Aufwand erspart hat, den ich für unerläßlich halte, denn Unsinn und Dummheit sind ja Minderleistungen. Im ersteren Falle lache ich, weil er es sich zu schwer, im letzteren, weil er es sich zu leicht gemacht hat. Es kommt also scheinbar für die komische Wirkung nur auf die Differenz zwischen den beiden Besetzungsaufwänden — dem der „Einfühlung“ und dem des Ichs — an und nicht darauf, zu wessen Gunsten diese Differenz aussagt. Diese unser Urteil zunächst verwirrende Sonderbarkeit schwindet aber, wenn man in Erwägung zieht, daß es in der Richtung unserer persönlichen Entwicklung zu einer höheren Kulturstufe liegt, unsere Muskelarbeit einzuschränken und unsere Gedankenarbeit zu steigern. Durch Erhöhung unseres Denkaufwandes erzielen wir eine Verringerung unseres Bewegungsaufwandes für die nämliche Leistung, von welchem Kulturerfolg ja unsere Maschinen Zeugnis ablegen.[¹](#freud-06-01-0842)
-
-<!-- id: freud-06-01-0576 -->
-
-<a id="freud-06-01-0576"></a>
-
-<!-- gw-pages: 223 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 684 -->
-<!-- gw-type: body -->
-
-Es fügt sich also einem einheitlichen Verständnis, wenn derjenige uns komisch erscheint, der für seine körperlichen Leistungen zu viel und für seine seelischen Leistungen zu wenig Aufwand im Vergleich mit uns treibt, und es ist nicht abzuweisen, daß unser Lachen in diesen beiden Fällen der. Ausdruck der lustvoll empfundenen Überlegenheit ist, die wir uns ihm gegenüber zusprechen. Wenn das Verhältnis sich in beiden Fällen umkehrt, der somatische Aufwand des anderen geringer und sein seelischer größer gefunden wird als der unserige, dann lachen wir nicht mehr, dann staunen und bewundern wir.[²](#freud-06-01-0843)
-
-<!-- id: freud-06-01-0577 -->
-
-<a id="freud-06-01-0577"></a>
-
-<!-- gw-pages: 223,224,225 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 685 -->
-<!-- gw-type: body -->
-
-Der hier erörterte Ursprung der komischen Lust aus der Vergleichung der anderen Person mit dem eigenen Ich — aus der Differenz zwischen dem Einfühlungsaufwand und dem eigenen — ist wahrscheinlich der genetisch bedeutsamste. Sicher steht aber, daß er nicht der einzige geblieben ist. Wir haben irgend einmal gelernt, von solcher Vergleichung zwischen dem anderen und dem Ich abzusehen und die lustbringende Differenz uns von nur einer Seite her zu holen, sei es von der Einfühlung her, sei es aus den Vorgängen im eigenen Ich, womit der Beweis erbracht ist, daß das Gefühl der Überlegenheit keine wesentliche Beziehung zur. komischen Lust hat. Eine Vergleichung ist für die Entstehung dieser Lust unentbehrlich; wir finden, daß diese Vergleichung statthat zwischen zwei rasch aufeinanderfolgenden und auf dieselbe Leistung bezüglichen Besetzungsaufwänden, die wir entweder auf dem Wege der Einfühlung in den anderen bei uns herstellen oder ohne solche Beziehung in unseren eigenen seelischen Vorgängen finden. Der erste Fall, bei dem die andere Person also noch eine Rolle spielt, nur nicht ihr Vergleich mit unserem Ich, ergibt sich, wenn die lustbringende Differenz der Besetzungsaufwände hergestellt wird durch äußere Einflüsse, die wir als „Situation“ zusammenfassen können, weshalb diese Art Komik auch S i t u a t i o n s k o m i k genannt wird. Die Eigenschaften der Person, welche das Komische liefert, kommen dabei nicht hauptsächlich in Betracht; wir lachen, auch wenn wir uns sagen müssen, daß wir in derselben Situation das nämliche hätten tun müssen. Wir ziehen hier die Komik aus dem Verhältnis des Menschen zur oft übermächtigen Außenwelt, als welche sich für die seelischen Vorgänge im Menschen auch die Konventionen und Notwendigkeiten der Gesellschaft, ja selbst seine eigenen leiblichen Bedürfnisse darstellen. Ein typischer Fall der letzten Art ist es, wenn jemand in einer Tätigkeit, die seine seelischen Kräfte in Anspruch nimmt, plötzlich gestört wird durch einen Schmerz oder ein exkrementelles Bedürfnis. Der Gegensatz, welcher uns bei der Einfühlung die komische Differenz liefert, ist der zwischen dem hohen Interesse vor der Störung und dem minimalen, welches er nach Eintritt der Störung noch für seine seelische Tätigkeit übrig hat. Die Person, die uns diese Differenz liefert, wird uns wiederum als eine unterlegene komisch; sie ist aber nur unterlegen im Vergleiche mit ihrem früheren Ich und nicht im Vergleiche zu uns, da wir wissen, daß wir uns im gleichen Falle nicht anders benehmen könnten. Es ist aber bemerkenswert, daß wir dieses Unterliegen des Menschen nur im Falle der Einfühlung, also beim anderen komisch finden können, während wir selbst im Falle solcher und ähnlicher Verlegenheiten uns nur peinlicher Gefühle bewußt würden. Wahrscheinlich ermöglicht uns erst dieses Fernhalten des Peinlichen von unserer Person, die aus der Vergleichung der wechselnden Besetzungen sich ergebende Differenz als eine lustvolle zu genießen..
+Das Komische, das an geistigen und seelischen Eigenschaften eines anderen gefunden wird, ist offenbar wiederum Ergebnis einer Vergleichung zwischen ihm und meinem Ich, aber merkwürdigerweise einer Vergleichung, die zumeist das entgegengesetzte Resultat geliefert hat wie im Falle der komischen Bewegung oder Handlung. In diesem letzteren Falle war es komisch, wenn der andere sich mehr Aufwand auferlegt hatte, als ich zu gebrauchen glaubte; im Falle der seelischen Leistung wird es hingegen komisch, wenn der andere sich Aufwand erspart hat, den ich für unerläßlich halte, denn Unsinn und Dummheit sind ja Minderleistungen. Im ersteren Falle lache ich, weil er es sich zu schwer, im letzteren, weil er es sich zu leicht gemacht hat. Es kommt also scheinbar für die komische Wirkung nur auf die Differenz zwischen den beiden Besetzungsaufwänden — dem der „Einfühlung“ und dem des Ichs — an und nicht darauf, zu wessen Gunsten diese Differenz aussagt. Diese unser Urteil zunächst verwirrende Sonderbarkeit schwindet aber, wenn man in Erwägung zieht, daß es in der Richtung unserer persönlichen Entwicklung zu einer höheren Kulturstufe liegt, unsere Muskelarbeit einzuschränken und unsere Gedankenarbeit zu steigern. Durch Erhöhung unseres Denkaufwandes erzielen wir eine Verringerung unseres Bewegungsaufwandes für die nämliche Leistung, von welchem Kulturerfolg ja unsere Maschinen Zeugnis ablegen.[⁶²](#freud-06-01-0842)
 
 <!-- id: freud-06-01-0842 -->
 
@@ -7770,11 +7743,24 @@ Der hier erörterte Ursprung der komischen Lust aus der Vergleichung der anderen
 
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 686 -->
+<!-- gw-order: 684 -->
 <!-- gw-note-anchor: freud-06-01-0575 -->
+<!-- gw-note-number: 62 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0575) „Was man nicht im Kopfe hat,“ sagt das Sprichwort, „muß man in den Beinen haben.“
+> [62)](#freud-06-01-0575) „Was man nicht im Kopfe hat,“ sagt das Sprichwort, „muß man in den Beinen haben.“
+
+<!-- id: freud-06-01-0576 -->
+
+<a id="freud-06-01-0576"></a>
+
+<!-- gw-pages: 223 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 685 -->
+<!-- gw-type: body -->
+
+Es fügt sich also einem einheitlichen Verständnis, wenn derjenige uns komisch erscheint, der für seine körperlichen Leistungen zu viel und für seine seelischen Leistungen zu wenig Aufwand im Vergleich mit uns treibt, und es ist nicht abzuweisen, daß unser Lachen in diesen beiden Fällen der. Ausdruck der lustvoll empfundenen Überlegenheit ist, die wir uns ihm gegenüber zusprechen. Wenn das Verhältnis sich in beiden Fällen umkehrt, der somatische Aufwand des anderen geringer und sein seelischer größer gefunden wird als der unserige, dann lachen wir nicht mehr, dann staunen und bewundern wir.[⁶³](#freud-06-01-0843)
 
 <!-- id: freud-06-01-0843 -->
 
@@ -7782,11 +7768,24 @@ Der hier erörterte Ursprung der komischen Lust aus der Vergleichung der anderen
 
 <!-- gw-pages: 223 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 687 -->
+<!-- gw-order: 686 -->
 <!-- gw-note-anchor: freud-06-01-0576 -->
+<!-- gw-note-number: 63 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-06-01-0576) Diese durchgehende Gegensätzlichkeit in den Bedingungen des Komischen, daß bald ein Zuviel, bald ein Zuwenig als die Quelle der komischen Lust erscheint, hat zur Verwirrung des Problems nicht wenig beigetragen. Vgl. Lipps (l. c. S. 47).
+> [63)](#freud-06-01-0576) Diese durchgehende Gegensätzlichkeit in den Bedingungen des Komischen, daß bald ein Zuviel, bald ein Zuwenig als die Quelle der komischen Lust erscheint, hat zur Verwirrung des Problems nicht wenig beigetragen. Vgl. Lipps (l. c. S. 47).
+
+<!-- id: freud-06-01-0577 -->
+
+<a id="freud-06-01-0577"></a>
+
+<!-- gw-pages: 223,224,225 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 687 -->
+<!-- gw-type: body -->
+
+Der hier erörterte Ursprung der komischen Lust aus der Vergleichung der anderen Person mit dem eigenen Ich — aus der Differenz zwischen dem Einfühlungsaufwand und dem eigenen — ist wahrscheinlich der genetisch bedeutsamste. Sicher steht aber, daß er nicht der einzige geblieben ist. Wir haben irgend einmal gelernt, von solcher Vergleichung zwischen dem anderen und dem Ich abzusehen und die lustbringende Differenz uns von nur einer Seite her zu holen, sei es von der Einfühlung her, sei es aus den Vorgängen im eigenen Ich, womit der Beweis erbracht ist, daß das Gefühl der Überlegenheit keine wesentliche Beziehung zur. komischen Lust hat. Eine Vergleichung ist für die Entstehung dieser Lust unentbehrlich; wir finden, daß diese Vergleichung statthat zwischen zwei rasch aufeinanderfolgenden und auf dieselbe Leistung bezüglichen Besetzungsaufwänden, die wir entweder auf dem Wege der Einfühlung in den anderen bei uns herstellen oder ohne solche Beziehung in unseren eigenen seelischen Vorgängen finden. Der erste Fall, bei dem die andere Person also noch eine Rolle spielt, nur nicht ihr Vergleich mit unserem Ich, ergibt sich, wenn die lustbringende Differenz der Besetzungsaufwände hergestellt wird durch äußere Einflüsse, die wir als „Situation“ zusammenfassen können, weshalb diese Art Komik auch S i t u a t i o n s k o m i k genannt wird. Die Eigenschaften der Person, welche das Komische liefert, kommen dabei nicht hauptsächlich in Betracht; wir lachen, auch wenn wir uns sagen müssen, daß wir in derselben Situation das nämliche hätten tun müssen. Wir ziehen hier die Komik aus dem Verhältnis des Menschen zur oft übermächtigen Außenwelt, als welche sich für die seelischen Vorgänge im Menschen auch die Konventionen und Notwendigkeiten der Gesellschaft, ja selbst seine eigenen leiblichen Bedürfnisse darstellen. Ein typischer Fall der letzten Art ist es, wenn jemand in einer Tätigkeit, die seine seelischen Kräfte in Anspruch nimmt, plötzlich gestört wird durch einen Schmerz oder ein exkrementelles Bedürfnis. Der Gegensatz, welcher uns bei der Einfühlung die komische Differenz liefert, ist der zwischen dem hohen Interesse vor der Störung und dem minimalen, welches er nach Eintritt der Störung noch für seine seelische Tätigkeit übrig hat. Die Person, die uns diese Differenz liefert, wird uns wiederum als eine unterlegene komisch; sie ist aber nur unterlegen im Vergleiche mit ihrem früheren Ich und nicht im Vergleiche zu uns, da wir wissen, daß wir uns im gleichen Falle nicht anders benehmen könnten. Es ist aber bemerkenswert, daß wir dieses Unterliegen des Menschen nur im Falle der Einfühlung, also beim anderen komisch finden können, während wir selbst im Falle solcher und ähnlicher Verlegenheiten uns nur peinlicher Gefühle bewußt würden. Wahrscheinlich ermöglicht uns erst dieses Fernhalten des Peinlichen von unserer Person, die aus der Vergleichung der wechselnden Besetzungen sich ergebende Differenz als eine lustvolle zu genießen..
 
 <!-- id: freud-06-01-0877 -->
 
@@ -7852,7 +7851,7 @@ Als Mittel, einen anderen komisch zu machen, dient vor allem die Versetzung in S
 <!-- gw-order: 693 -->
 <!-- gw-type: body -->
 
-Es gibt aber noch andere Mittel zum Komischmachen, die eine besondere Würdigung verdienen und zum Teil auch neue Ursprünge der komischen Lust aufzeigen. Hieher gehört z. B. die Nachahmung, die dem Hörer eine ganz außerordentliche Lust gewährt und ihren Gegenstand komisch macht, auch wenn sie sich von der karikierenden Übertreibung noch fernhält. Es ist viel leichter, die komische Wirkung der Karikatur als die der bloßen Nachahmung zu ergründen. Karikatur, Parodie und Travestie, sowie deren praktisches Gegenstück: die Entlarvung, richten sich gegen Personen und Objekte, die Autorität und Respekt beanspruchen, in irgend einem Sinne erhaben sind. Es sind Verfahren zur Herabsetzung, wie der glückliche Ausdruck der deutschen Sprache besagt.[¹](#freud-06-01-0844) Das Erhabene ist ein Großes im übertragenen, im psychischen Sinne, und ich möchte die Annahme machen oder vielmehr erneuern, daß dasselbe wie das somatisch Große durch einen Mehraufwand dargestellt wird. Es gehört wenig Beobachtung dazu, um festzustellen, daß ich, wenn ich vom Erhabenen rede, meine Stimme anders innerviere, andere Mienen mache und meine ganze Körperhaltung gleichsam in Einklang mit der Würde dessen zu bringen suche, was ich vorstelle. Ich lege mir einen feierlichen Zwang auf, nicht viel anders, als wenn ich mich in die Gegenwart einer erhabenen Persönlichkeit, eines Monarchen, eines Fürsten der Wissenschaft begeben soll. Ich werde kaum irregehen, wenn ich annehme, daß diese andere Innervation der Vorstellungsmimik einem Mehraufwand entspricht. Den dritten Fall eines solchen Mehraufwandes finde ich wohl, wenn ich mich in abstrakten Gedankengängen anstatt in den gewohnten konkreten und plastischen Vorstellungen ergehe. Wenn nun die besprochenen Verfahren zur Herabsetzung des Erhabenen mich dieses wie ein Gewöhnliches vorstellen lassen, bei dem ich mich nicht zusammennehmen muß, in dessen idealer Gegenwart ich es mir „kommod“ machen kann, wie die militärische Formel lautet, ersparen sie mir den Mehraufwand des feierlichen Zwanges, und der Vergleich dieser durch die Einfühlung angeregten Vorstellungsweise mit der bisher gewohnten, die sich gleichzeitig herzustellen sucht, schafft wiederum die Aufwanddifferenz, die durch Lachen abgeführt werden kann.
+Es gibt aber noch andere Mittel zum Komischmachen, die eine besondere Würdigung verdienen und zum Teil auch neue Ursprünge der komischen Lust aufzeigen. Hieher gehört z. B. die Nachahmung, die dem Hörer eine ganz außerordentliche Lust gewährt und ihren Gegenstand komisch macht, auch wenn sie sich von der karikierenden Übertreibung noch fernhält. Es ist viel leichter, die komische Wirkung der Karikatur als die der bloßen Nachahmung zu ergründen. Karikatur, Parodie und Travestie, sowie deren praktisches Gegenstück: die Entlarvung, richten sich gegen Personen und Objekte, die Autorität und Respekt beanspruchen, in irgend einem Sinne erhaben sind. Es sind Verfahren zur Herabsetzung, wie der glückliche Ausdruck der deutschen Sprache besagt.[⁶⁴](#freud-06-01-0844) Das Erhabene ist ein Großes im übertragenen, im psychischen Sinne, und ich möchte die Annahme machen oder vielmehr erneuern, daß dasselbe wie das somatisch Große durch einen Mehraufwand dargestellt wird. Es gehört wenig Beobachtung dazu, um festzustellen, daß ich, wenn ich vom Erhabenen rede, meine Stimme anders innerviere, andere Mienen mache und meine ganze Körperhaltung gleichsam in Einklang mit der Würde dessen zu bringen suche, was ich vorstelle. Ich lege mir einen feierlichen Zwang auf, nicht viel anders, als wenn ich mich in die Gegenwart einer erhabenen Persönlichkeit, eines Monarchen, eines Fürsten der Wissenschaft begeben soll. Ich werde kaum irregehen, wenn ich annehme, daß diese andere Innervation der Vorstellungsmimik einem Mehraufwand entspricht. Den dritten Fall eines solchen Mehraufwandes finde ich wohl, wenn ich mich in abstrakten Gedankengängen anstatt in den gewohnten konkreten und plastischen Vorstellungen ergehe. Wenn nun die besprochenen Verfahren zur Herabsetzung des Erhabenen mich dieses wie ein Gewöhnliches vorstellen lassen, bei dem ich mich nicht zusammennehmen muß, in dessen idealer Gegenwart ich es mir „kommod“ machen kann, wie die militärische Formel lautet, ersparen sie mir den Mehraufwand des feierlichen Zwanges, und der Vergleich dieser durch die Einfühlung angeregten Vorstellungsweise mit der bisher gewohnten, die sich gleichzeitig herzustellen sucht, schafft wiederum die Aufwanddifferenz, die durch Lachen abgeführt werden kann.
 
 <!-- id: freud-06-01-0844 -->
 
@@ -7862,9 +7861,11 @@ Es gibt aber noch andere Mittel zum Komischmachen, die eine besondere Würdigung
 <!-- gw-status: collated -->
 <!-- gw-order: 694 -->
 <!-- gw-note-anchor: freud-06-01-0583 -->
+<!-- gw-note-number: 64 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0583) Degradation. A. Bain (The emotions and the will, 2nd edit. 1865) sagt: The occasion of the Ludicrous is the degradation of some person or interest, possessing dignity, in circumstances that excite no other strong emotion (S. 248).
+> [64)](#freud-06-01-0583) Degradation. A. Bain (The emotions and the will, 2nd edit. 1865) sagt: The occasion of the Ludicrous is the degradation of some person or interest, possessing dignity, in circumstances that excite no other strong emotion (S. 248).
 
 <!-- id: freud-06-01-0584 -->
 
@@ -7886,7 +7887,7 @@ Die Karikatur stellt die Herabsetzung bekanntlich her, indem sie aus dem Gesamta
 <!-- gw-order: 696 -->
 <!-- gw-type: body -->
 
-Parodie und Travestie erreichen die Herabsetzung des Erhabenen auf andere Weise, indem sie die Einheitlichkeit zwischen den uns bekannten Charakteren von Personen und deren Reden “ und Handlungen zerstören, entweder die erhabenen Personen oder deren Äußerungen durch niedrige ersetzen. Darin unterscheiden sie sich von der Karikatur, nicht aber durch den Mechanismus der Produktion von komischer Lust. Der nämliche Mechanismus gilt auch noch für die Entlarvung, die nur dort in Betracht kommt, wo jemand Würde und Autorität durch einen Trug an sich gerissen hat, die ihm in der Wirklichkeit abgenommen werden müssen. Den komischen Effekt der Entlarvung haben wir durch einige Beispiele beim Witze kennengelernt, z. B. in jener Geschichte von der vornehmen Dame, die in den ersten Geburtswehen: Ah, mon dieu ruft, welcher der Arzt aber nicht eher Beistand leisten will, als bis sie: Ai, waih geschrien hat. Nachdem wir nun die Charaktere des Komischen kennengelernt haben, können wir nicht mehr bestreiten, daß diese Geschichte eigentlich ein Beispiel von komischer Entlarvung ist und keinen berechtigten Anspruch hat, ein Witz geheißen zu werden. An den Witz erinnert sie bloß durch die Inszenierung, durch das technische Mittel der „Darstellung durch ein Kleinstes“, hier also den Schrei, der zur Indikationsstellung ausreichend gefunden wird. Es bleibt indes bestehen, daß unser Sprachgefühl, wenn wir es zur Entscheidung anrufen, sich nicht dagegen sträubt, eine solche Geschichte einen. Witz zu heißen. Wir mögen die: Erklärung hiefür in der Überlegung finden, daß der Sprachgebrauch nicht von der wissenschaftlichen Einsicht in das Wesen des Witzes ausgeht, welche wir uns in dieser mühseligen Untersuchung erworben haben. Da es zu den Leistungen des Witzes gehört, verdeckte Quellen der komischen Lust wieder zugänglich zu machen (S. 113), kann in lockerer Analogie jeder Kunstgriff, der nicht offenkundige Komik an den Tag bringt, ein Witz genannt werden. Dies letztere trifft aber vorzugsweise für die Entlarvung zu, wie auch sonst für andere Methoden des Komischmachens.[¹](#freud-06-01-0847)
+Parodie und Travestie erreichen die Herabsetzung des Erhabenen auf andere Weise, indem sie die Einheitlichkeit zwischen den uns bekannten Charakteren von Personen und deren Reden “ und Handlungen zerstören, entweder die erhabenen Personen oder deren Äußerungen durch niedrige ersetzen. Darin unterscheiden sie sich von der Karikatur, nicht aber durch den Mechanismus der Produktion von komischer Lust. Der nämliche Mechanismus gilt auch noch für die Entlarvung, die nur dort in Betracht kommt, wo jemand Würde und Autorität durch einen Trug an sich gerissen hat, die ihm in der Wirklichkeit abgenommen werden müssen. Den komischen Effekt der Entlarvung haben wir durch einige Beispiele beim Witze kennengelernt, z. B. in jener Geschichte von der vornehmen Dame, die in den ersten Geburtswehen: Ah, mon dieu ruft, welcher der Arzt aber nicht eher Beistand leisten will, als bis sie: Ai, waih geschrien hat. Nachdem wir nun die Charaktere des Komischen kennengelernt haben, können wir nicht mehr bestreiten, daß diese Geschichte eigentlich ein Beispiel von komischer Entlarvung ist und keinen berechtigten Anspruch hat, ein Witz geheißen zu werden. An den Witz erinnert sie bloß durch die Inszenierung, durch das technische Mittel der „Darstellung durch ein Kleinstes“, hier also den Schrei, der zur Indikationsstellung ausreichend gefunden wird. Es bleibt indes bestehen, daß unser Sprachgefühl, wenn wir es zur Entscheidung anrufen, sich nicht dagegen sträubt, eine solche Geschichte einen. Witz zu heißen. Wir mögen die: Erklärung hiefür in der Überlegung finden, daß der Sprachgebrauch nicht von der wissenschaftlichen Einsicht in das Wesen des Witzes ausgeht, welche wir uns in dieser mühseligen Untersuchung erworben haben. Da es zu den Leistungen des Witzes gehört, verdeckte Quellen der komischen Lust wieder zugänglich zu machen (S. 113), kann in lockerer Analogie jeder Kunstgriff, der nicht offenkundige Komik an den Tag bringt, ein Witz genannt werden. Dies letztere trifft aber vorzugsweise für die Entlarvung zu, wie auch sonst für andere Methoden des Komischmachens.[⁶⁵](#freud-06-01-0847)
 
 <!-- id: freud-06-01-0847 -->
 
@@ -7896,9 +7897,11 @@ Parodie und Travestie erreichen die Herabsetzung des Erhabenen auf andere Weise,
 <!-- gw-status: collated -->
 <!-- gw-order: 697 -->
 <!-- gw-note-anchor: freud-06-01-0585 -->
+<!-- gw-note-number: 65 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0585) „So heißt überhaupt Witz jedes bewußte und geschickte Hervorrufen der Komik, sei es der Komik der Anschauung oder der Situation. Natürlich können wir auch diesen Begriff des Witzes hier nicht brauchen.“ Lipps, l. c. S. 78.
+> [65)](#freud-06-01-0585) „So heißt überhaupt Witz jedes bewußte und geschickte Hervorrufen der Komik, sei es der Komik der Anschauung oder der Situation. Natürlich können wir auch diesen Begriff des Witzes hier nicht brauchen.“ Lipps, l. c. S. 78.
 
 <!-- id: freud-06-01-0586 -->
 
@@ -7964,7 +7967,7 @@ In diesem Falle kommt dem Witz nun etwas anderes zugute. Die Denkfehler, die er 
 <!-- gw-order: 703 -->
 <!-- gw-type: body -->
 
-Die Geschichte vom geborgten Kessel, der bei der Zurückstellung ein Loch hatte, wobei sich der Entlehner verantwortete, erstens habe er überhaupt keinen Kessel geborgt, zweitens sei dieser schon bei der Entlehnung durchlöchert gewesen, und drittens habe er ihn unversehrt, ohne Loch, zurückgestellt (S. 65), ist ein vortreffliches Beispiel einer rein komischen Wirkung durch Gewährenlassen unbewußter Denkweise. Gerade dieses Einanderaufheben von mehreren Gedanken, von denen jeder für sich gut motiviert ist, fällt im Unbewußten weg. Der Traum, an dem ja die Denkweisen des Unbewußten manifest werden, kennt dementsprechend auch kein Entweder-Oder,[¹](#freud-06-01-0850) nur ein gleichzeitiges Nebeneinander. In jenem Traumbeispiel meiner Traumdeutung, das ich trotz seiner Komplikation zum Muster für die Deutungsarbeit gewählt habe[²](#freud-06-01-0851), suche ich mich von dem Vorwurf zu entlasten, daß ich’ die Schmerzen einer Patientin nicht durch psychische Kur zum Verschwinden gebracht habe. Meine Begründungen lauten: 1. sie sei selbst an ihrem Kranksein schuld, weil sie meine Lösung nicht annehmen wolle, 2. ihre Schmerzen seien organischer Herkunft, gehen mich also gar nichts an, 3. ihre Schmerzen hängen mit ihrer Witwenschaft zusammen, an der ich ja nicht schuld bin, 4. ihre Schmerzen rühren von einer Injektion mit verunreinigter Spritze her, die ihr ein anderer gegeben hat. Alle diese Gründe stehen nun so nebeneinander, als schlösse nicht der eine den anderen aus. Ich müßte für das „Und“ des Traumes ein „Entweder-Oder“ einsetzen, um dem Vorwurf des Unsinns zu entgehen.
+Die Geschichte vom geborgten Kessel, der bei der Zurückstellung ein Loch hatte, wobei sich der Entlehner verantwortete, erstens habe er überhaupt keinen Kessel geborgt, zweitens sei dieser schon bei der Entlehnung durchlöchert gewesen, und drittens habe er ihn unversehrt, ohne Loch, zurückgestellt (S. 65), ist ein vortreffliches Beispiel einer rein komischen Wirkung durch Gewährenlassen unbewußter Denkweise. Gerade dieses Einanderaufheben von mehreren Gedanken, von denen jeder für sich gut motiviert ist, fällt im Unbewußten weg. Der Traum, an dem ja die Denkweisen des Unbewußten manifest werden, kennt dementsprechend auch kein Entweder-Oder,[⁶⁶](#freud-06-01-0850) nur ein gleichzeitiges Nebeneinander. In jenem Traumbeispiel meiner Traumdeutung, das ich trotz seiner Komplikation zum Muster für die Deutungsarbeit gewählt habe[⁶⁷](#freud-06-01-0851), suche ich mich von dem Vorwurf zu entlasten, daß ich’ die Schmerzen einer Patientin nicht durch psychische Kur zum Verschwinden gebracht habe. Meine Begründungen lauten: 1. sie sei selbst an ihrem Kranksein schuld, weil sie meine Lösung nicht annehmen wolle, 2. ihre Schmerzen seien organischer Herkunft, gehen mich also gar nichts an, 3. ihre Schmerzen hängen mit ihrer Witwenschaft zusammen, an der ich ja nicht schuld bin, 4. ihre Schmerzen rühren von einer Injektion mit verunreinigter Spritze her, die ihr ein anderer gegeben hat. Alle diese Gründe stehen nun so nebeneinander, als schlösse nicht der eine den anderen aus. Ich müßte für das „Und“ des Traumes ein „Entweder-Oder“ einsetzen, um dem Vorwurf des Unsinns zu entgehen.
 
 <!-- id: freud-06-01-0850 -->
 
@@ -7974,9 +7977,11 @@ Die Geschichte vom geborgten Kessel, der bei der Zurückstellung ein Loch hatte,
 <!-- gw-status: collated -->
 <!-- gw-order: 704 -->
 <!-- gw-note-anchor: freud-06-01-0591 -->
+<!-- gw-note-number: 66 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0591) Dies wird höchstens vom Erzähler als Deutung eingesetzt.
+> [66)](#freud-06-01-0591) Dies wird höchstens vom Erzähler als Deutung eingesetzt.
 
 <!-- id: freud-06-01-0851 -->
 
@@ -7986,9 +7991,11 @@ Die Geschichte vom geborgten Kessel, der bei der Zurückstellung ein Loch hatte,
 <!-- gw-status: collated -->
 <!-- gw-order: 705 -->
 <!-- gw-note-anchor: freud-06-01-0591 -->
+<!-- gw-note-number: 67 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-06-01-0591) (Ges. Werke, Bd. I/II).
+> [67)](#freud-06-01-0591) (Ges. Werke, Bd. II/III).
 
 <!-- id: freud-06-01-0592 -->
 
@@ -8109,7 +8116,7 @@ Während dieser Untersuchungen über die Beziehungen von Witz und Komik enthüll
 <!-- gw-order: 716 -->
 <!-- gw-type: body -->
 
-Wir brauchen uns nicht zu beschuldigen, daß wir uns in eine Abschweifung eingelassen haben, da ja das Verhältnis des Witzes zur Komik der Anlaß ist, welcher uns zur Untersuchung des Komischen gedrängt hat. Es ist aber wohl an der Zeit, daß wir zu unserem dermaligen Thema zurückkehren, zur Behandlung der Mittel, welche dem Komischmachen dienen. Wir haben die Erörterung der Karikatur und der Entlarvung vorausgeschickt, weil wir aus ihnen beiden einige Anknüpfungen für die Analyse der Komik der Nachahmung entnehmen können. Die Nachahmung ist wohl zumeist mit Karikatur, Übertreibung einiger sonst nicht auffälliger Züge versetzt und trägt auch den Charakter der Herabsetzung an sich. Doch scheint ihr Wesen hiemit nicht erschöpft; es ist unleugbar, daß sie an sich eine außerordentlich ergiebige Quelle der komischen Lust darstellt, indem wir gerade über die Treue der Nachahmung besonders lachen. Es ist nicht leicht, hiefür eine befriedigende Aufklärung zu geben, wenn man sich nicht der Ansicht von Bergson[¹](#freud-06-01-0852) anschließen will, durch welche die Komik der Nachahmung nahe an die durch Aufdeckung des psychischen Automatismus herangerückt wird. Bergson meint, daß alles dasjenige komisch wirkt, was bei einer lebenden Person an einen unbelebten Mechanismus denken läßt. Seine Formel hiefür lautet: Mécanisation de la vie. Er erklärt die Komik der Nachahmung, indem er an ein Problem anknüpft, welches Pascal in seinen „Pensées" aufgestellt, warum man bei der Vergleichung zweier ähnlicher Gesichter lache, von denen’ keines an sich komisch wirke. „Das Lebende soll sich nach unserer Erwartung niemals völlig ähnlich wiederholen. Wo wir solche Wiederholung finden, vermuten wir jedesmal einen Mechanismus, der hinter diesem Lebenden steckt.“ Wenn man zwei Gesichter von zu weitgehender Ähnlichkeit sieht, denkt man an zwei Abdrücke aus derselben Form oder an ein ähnliches Verfahren der mechanischen Herstellung. Kurz, die Ursache des Lachens wäre in diesen Fällen die Abweichung des Lebenden gegen das Leblose hin; wir können sagen, die Degradierung des Lebenden zum Leblosen (l. c. 35). Wenn wir diese einschmeichelnden Ausführungen Bergsons gelten lassen, fällt es uns übrigens nicht schwer, seine Ansicht unserer eigenen Formel zu unterwerfen. Durch die Erfahrung belehrt, daß jedes Lebende ein anderes ist und eine Art von Aufwand von unserem Verständnis fordert, finden wir uns enttäuscht, wenn wir infolge vollkommener Übereinstimmung oder täuschender Nachahmung keines neuen Aufwandes bedürfen. Wir sind aber enttäuscht im Sinne der Erleichterung, und der überflüssig gewordene Erwartungsaufwand wird durch Lachen abgeführt. Die nämliche Formel würde auch alle bei Bergson gewürdigten Fälle der komischen Erstarrung (raideur), der professionellen Gewohnheiten, fixen Ideen und bei jedem Anlaß wiederholten Redensarten decken. Alle diese Fälle würden auf den Vergleich des Erwartungsaufwandes mit dem zum Verständnis des sich gleich Gebliebenen erforderlichen ausgehen, wobei die größere Erwartung sich auf die Beobachtung der individuellen Mannigfaltigkeit und Plastizität des Lebenden stützt. Bei der Nachahmung wäre also nicht die Situations-, sondern die Erwartungskomik die Quelle der komischen Lust.
+Wir brauchen uns nicht zu beschuldigen, daß wir uns in eine Abschweifung eingelassen haben, da ja das Verhältnis des Witzes zur Komik der Anlaß ist, welcher uns zur Untersuchung des Komischen gedrängt hat. Es ist aber wohl an der Zeit, daß wir zu unserem dermaligen Thema zurückkehren, zur Behandlung der Mittel, welche dem Komischmachen dienen. Wir haben die Erörterung der Karikatur und der Entlarvung vorausgeschickt, weil wir aus ihnen beiden einige Anknüpfungen für die Analyse der Komik der Nachahmung entnehmen können. Die Nachahmung ist wohl zumeist mit Karikatur, Übertreibung einiger sonst nicht auffälliger Züge versetzt und trägt auch den Charakter der Herabsetzung an sich. Doch scheint ihr Wesen hiemit nicht erschöpft; es ist unleugbar, daß sie an sich eine außerordentlich ergiebige Quelle der komischen Lust darstellt, indem wir gerade über die Treue der Nachahmung besonders lachen. Es ist nicht leicht, hiefür eine befriedigende Aufklärung zu geben, wenn man sich nicht der Ansicht von Bergson[⁶⁸](#freud-06-01-0852) anschließen will, durch welche die Komik der Nachahmung nahe an die durch Aufdeckung des psychischen Automatismus herangerückt wird. Bergson meint, daß alles dasjenige komisch wirkt, was bei einer lebenden Person an einen unbelebten Mechanismus denken läßt. Seine Formel hiefür lautet: Mécanisation de la vie. Er erklärt die Komik der Nachahmung, indem er an ein Problem anknüpft, welches Pascal in seinen „Pensées" aufgestellt, warum man bei der Vergleichung zweier ähnlicher Gesichter lache, von denen’ keines an sich komisch wirke. „Das Lebende soll sich nach unserer Erwartung niemals völlig ähnlich wiederholen. Wo wir solche Wiederholung finden, vermuten wir jedesmal einen Mechanismus, der hinter diesem Lebenden steckt.“ Wenn man zwei Gesichter von zu weitgehender Ähnlichkeit sieht, denkt man an zwei Abdrücke aus derselben Form oder an ein ähnliches Verfahren der mechanischen Herstellung. Kurz, die Ursache des Lachens wäre in diesen Fällen die Abweichung des Lebenden gegen das Leblose hin; wir können sagen, die Degradierung des Lebenden zum Leblosen (l. c. 35). Wenn wir diese einschmeichelnden Ausführungen Bergsons gelten lassen, fällt es uns übrigens nicht schwer, seine Ansicht unserer eigenen Formel zu unterwerfen. Durch die Erfahrung belehrt, daß jedes Lebende ein anderes ist und eine Art von Aufwand von unserem Verständnis fordert, finden wir uns enttäuscht, wenn wir infolge vollkommener Übereinstimmung oder täuschender Nachahmung keines neuen Aufwandes bedürfen. Wir sind aber enttäuscht im Sinne der Erleichterung, und der überflüssig gewordene Erwartungsaufwand wird durch Lachen abgeführt. Die nämliche Formel würde auch alle bei Bergson gewürdigten Fälle der komischen Erstarrung (raideur), der professionellen Gewohnheiten, fixen Ideen und bei jedem Anlaß wiederholten Redensarten decken. Alle diese Fälle würden auf den Vergleich des Erwartungsaufwandes mit dem zum Verständnis des sich gleich Gebliebenen erforderlichen ausgehen, wobei die größere Erwartung sich auf die Beobachtung der individuellen Mannigfaltigkeit und Plastizität des Lebenden stützt. Bei der Nachahmung wäre also nicht die Situations-, sondern die Erwartungskomik die Quelle der komischen Lust.
 
 <!-- id: freud-06-01-0852 -->
 
@@ -8119,9 +8126,11 @@ Wir brauchen uns nicht zu beschuldigen, daß wir uns in eine Abschweifung eingel
 <!-- gw-status: collated -->
 <!-- gw-order: 717 -->
 <!-- gw-note-anchor: freud-06-01-0602 -->
+<!-- gw-note-number: 68 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0602) Bergson, Le rire, essai sur la signification du comique. ame edition, Paris 1904.
+> [68)](#freud-06-01-0602) Bergson, Le rire, essai sur la signification du comique. ame edition, Paris 1904.
 
 <!-- id: freud-06-01-0603 -->
 
@@ -8407,7 +8416,21 @@ Es gibt nämlich andere leicht zu durchschauende Fälle, in denen solche Unzulä
 <!-- gw-order: 743 -->
 <!-- gw-type: body -->
 
-Noch geringere Schwierigkeiten bereitet dem Verständnis der Fall der unfreiwilligen Komik der Rede, den wir etwa in den Gedichten der Friederike Kempner[¹](#freud-06-01-0861) in uns beliebender Häufigkeit verwirklicht finden können.
+Noch geringere Schwierigkeiten bereitet dem Verständnis der Fall der unfreiwilligen Komik der Rede, den wir etwa in den Gedichten der Friederike Kempner[⁶⁹](#freud-06-01-0861) in uns beliebender Häufigkeit verwirklicht finden können.
+
+<!-- id: freud-06-01-0861 -->
+
+<a id="freud-06-01-0861"></a>
+
+<!-- gw-pages: 246 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 744 -->
+<!-- gw-note-anchor: freud-06-01-0626 -->
+<!-- gw-note-number: 69 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [69)](#freud-06-01-0626) Sechste Auflage, Berlin 1891.
 
 <!-- id: freud-06-01-0627 -->
 
@@ -8415,7 +8438,7 @@ Noch geringere Schwierigkeiten bereitet dem Verständnis der Fall der unfreiwill
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 744 -->
+<!-- gw-order: 745 -->
 <!-- gw-type: body -->
 
 Gegen die Vivisektion.
@@ -8426,7 +8449,7 @@ Gegen die Vivisektion.
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 745 -->
+<!-- gw-order: 746 -->
 <!-- gw-type: body -->
 
 Ein unbekanntes Band der Seelen kettet
@@ -8437,7 +8460,7 @@ Ein unbekanntes Band der Seelen kettet
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 746 -->
+<!-- gw-order: 747 -->
 <!-- gw-type: body -->
 
 Den Menschen an das arme Tier.
@@ -8448,7 +8471,7 @@ Den Menschen an das arme Tier.
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 747 -->
+<!-- gw-order: 748 -->
 <!-- gw-type: body -->
 
 Das Tier hat einen Willen — ergo Seele —
@@ -8459,7 +8482,7 @@ Das Tier hat einen Willen — ergo Seele —
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 748 -->
+<!-- gw-order: 749 -->
 <!-- gw-type: body -->
 
 Wenn auch ’ne kleinere als wir.
@@ -8470,7 +8493,7 @@ Wenn auch ’ne kleinere als wir.
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 749 -->
+<!-- gw-order: 750 -->
 <!-- gw-type: body -->
 
 Oder ein Gespräch zwischen zärtlichen Ehegatten:
@@ -8481,7 +8504,7 @@ Oder ein Gespräch zwischen zärtlichen Ehegatten:
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 750 -->
+<!-- gw-order: 751 -->
 <!-- gw-type: body -->
 
 Der Kontrast.
@@ -8492,7 +8515,7 @@ Der Kontrast.
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 751 -->
+<!-- gw-order: 752 -->
 <!-- gw-type: body -->
 
 „Wie glücklich bin ich“, ruft sie leise,
@@ -8503,7 +8526,7 @@ Der Kontrast.
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 752 -->
+<!-- gw-order: 753 -->
 <!-- gw-type: body -->
 
 „Auch ich,“ sagt lauter ihr Gemahl,
@@ -8514,7 +8537,7 @@ Der Kontrast.
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 753 -->
+<!-- gw-order: 754 -->
 <!-- gw-type: body -->
 
 „Es macht mich deine Art und Weise
@@ -8525,22 +8548,10 @@ Der Kontrast.
 
 <!-- gw-pages: 246 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 754 -->
+<!-- gw-order: 755 -->
 <!-- gw-type: body -->
 
 Sehr stolz auf meine gute Wahl!“
-
-<!-- id: freud-06-01-0861 -->
-
-<a id="freud-06-01-0861"></a>
-
-<!-- gw-pages: 246 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 755 -->
-<!-- gw-note-anchor: freud-06-01-0626 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0626) Sechste Auflage, Berlin 1891.
 
 <!-- id: freud-06-01-0632 -->
 
@@ -8650,7 +8661,7 @@ d) Die Gelegenheit zur Entbindung komischer Lust schwindet auch, wenn die Aufmer
 <!-- gw-order: 765 -->
 <!-- gw-type: body -->
 
-e) Es ist überaus störend für die Komik, wenn der Fall, aus dem sie entstehen soll, gleichzeitig zu starker Affektentbindung Anlaß gibt. Die Abfuhr der wirksamen Differenz ist dann in der Regel ausgeschlossen. Affekte, Disposition und Einstellung des Individuums im jeweiligen Falle lassen es verständlich werden, daß das Komische mit dem Standpunkt der einzelnen Person auftaucht oder schwindet, daß es ein absolut Komisches nur in Ausnahmsfällen gibt. Die Abhängigkeit oder Relativität des Komischen ist darum weit größer als die des Witzes, der sich niemals ergibt, der regelmäßig gemacht wird, und bei dessen Herstellung bereits auf die Bedingungen, unter denen er Annahme findet, geachtet werden kann. Die Affektentwicklung ist aber die intensivste unter den die Komik störenden Bedingungen und wird in dieser Bedeutung von keiner Seite verkannt.[¹](#freud-06-01-0862) Man sagt darum, das komische Gefühl käme am ehesten in halbwegs indifferenten Fällen ohne stärkere Gefühls- oder Interessenbeteiligung zustande. Doch kann man gerade in Fällen mit Affektentbindung eine besonders starke Aufwanddifferenz den Automatismus der Abfuhr herstellen sehen. Wenn der Oberst Butler die Mahnungen Octavios „bitter lachend“ mit dem Ausruf beantwortet:
+e) Es ist überaus störend für die Komik, wenn der Fall, aus dem sie entstehen soll, gleichzeitig zu starker Affektentbindung Anlaß gibt. Die Abfuhr der wirksamen Differenz ist dann in der Regel ausgeschlossen. Affekte, Disposition und Einstellung des Individuums im jeweiligen Falle lassen es verständlich werden, daß das Komische mit dem Standpunkt der einzelnen Person auftaucht oder schwindet, daß es ein absolut Komisches nur in Ausnahmsfällen gibt. Die Abhängigkeit oder Relativität des Komischen ist darum weit größer als die des Witzes, der sich niemals ergibt, der regelmäßig gemacht wird, und bei dessen Herstellung bereits auf die Bedingungen, unter denen er Annahme findet, geachtet werden kann. Die Affektentwicklung ist aber die intensivste unter den die Komik störenden Bedingungen und wird in dieser Bedeutung von keiner Seite verkannt.[⁷⁰](#freud-06-01-0862) Man sagt darum, das komische Gefühl käme am ehesten in halbwegs indifferenten Fällen ohne stärkere Gefühls- oder Interessenbeteiligung zustande. Doch kann man gerade in Fällen mit Affektentbindung eine besonders starke Aufwanddifferenz den Automatismus der Abfuhr herstellen sehen. Wenn der Oberst Butler die Mahnungen Octavios „bitter lachend“ mit dem Ausruf beantwortet:
 
 <!-- id: freud-06-01-0862 -->
 
@@ -8660,9 +8671,11 @@ e) Es ist überaus störend für die Komik, wenn der Fall, aus dem sie entstehen
 <!-- gw-status: collated -->
 <!-- gw-order: 766 -->
 <!-- gw-note-anchor: freud-06-01-0641 -->
+<!-- gw-note-number: 70 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0641) „Du hast leicht lachen, dich geht es nicht weiter an.“
+> [70)](#freud-06-01-0641) „Du hast leicht lachen, dich geht es nicht weiter an.“
 
 <!-- id: freud-06-01-0642 -->
 
@@ -8893,7 +8906,21 @@ Am meisten stößt auf Schwierigkeiten die infantile Begründung des dritten Fal
 <!-- gw-order: 787 -->
 <!-- gw-type: body -->
 
-Ergäbe sich nun auch aus dem Vorstehenden eine gewisse Wahrscheinlichkeit für eine Übersetzung des komischen Gefühls, die etwa lauten könnte: Komisch ist das, was sich für den Erwachsenen nicht schickt, so fühle ich mich doch, vermöge meiner ganzen Stellung zum komischen Problem, nicht kühn genug, diesen letzten Satz mit ähnlichem Ernst wie die vorhin aufgestellten zu verteidigen. Ich mag nicht entscheiden, ob die Herabsetzung zum Kinde nur ein Spezialfall der komischen Herabsetzung ist, oder ob alle Komik im Grunde auf einer Herabsetzung zum Kinde beruht.[¹](#freud-06-01-0864)
+Ergäbe sich nun auch aus dem Vorstehenden eine gewisse Wahrscheinlichkeit für eine Übersetzung des komischen Gefühls, die etwa lauten könnte: Komisch ist das, was sich für den Erwachsenen nicht schickt, so fühle ich mich doch, vermöge meiner ganzen Stellung zum komischen Problem, nicht kühn genug, diesen letzten Satz mit ähnlichem Ernst wie die vorhin aufgestellten zu verteidigen. Ich mag nicht entscheiden, ob die Herabsetzung zum Kinde nur ein Spezialfall der komischen Herabsetzung ist, oder ob alle Komik im Grunde auf einer Herabsetzung zum Kinde beruht.[⁷¹](#freud-06-01-0864)
+
+<!-- id: freud-06-01-0864 -->
+
+<a id="freud-06-01-0864"></a>
+
+<!-- gw-pages: 260 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 788 -->
+<!-- gw-note-anchor: freud-06-01-0666 -->
+<!-- gw-note-number: 71 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [71)](#freud-06-01-0666) Daß die komische Lust ihre Quelle im „quantitativen Kontrast“ im Vergleich von Klein und Groß hat, welcher schließlich auch die wesentliche Relation des Kindes zum Erwachsenen ausdrückt, dies wäre in der Tat ein seltsames Zusammentreffen, wenn das Komische weiter nichts mit dem Infantilen zu tun hätte.
 
 <!-- id: freud-06-01-0667 -->
 
@@ -8901,7 +8928,7 @@ Ergäbe sich nun auch aus dem Vorstehenden eine gewisse Wahrscheinlichkeit für 
 
 <!-- gw-pages: 260 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 788 -->
+<!-- gw-order: 789 -->
 <!-- gw-type: body -->
 
 Eine Untersuchung, die das Komische noch so flüchtig behandelt, wäre in arger Weise unvollständig, wenn sie nicht wenigstens einige Bemerkungen für den Humor übrig hätte. Die Wesensverwandtschaft zwischen beiden ist so wenig zweifelhaft, daß ein Erklärungsversuch des Komischen mindestens eine Komponente zum Verständnis des Humors abgeben muß. Soviel des Treffenden und Erhebenden auch zur Wertschätzung des Humors vorgebracht worden ist, der, selbst eine der höchsten psychischen Leistungen, auch die besondere Gunst der Denker genießt, so können wir doch dem Versuche nicht ausweichen, sein Wesen durch eine Annäherung an die Formeln für den Witz und für das Komische auszudrücken.
@@ -8912,22 +8939,10 @@ Eine Untersuchung, die das Komische noch so flüchtig behandelt, wäre in arger 
 
 <!-- gw-pages: 260,261 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 789 -->
+<!-- gw-order: 790 -->
 <!-- gw-type: body -->
 
 Wir haben gehört, daß die Entbindung peinlicher Affekte das stärkste Hindernis der komischen Wirkung ist. Sowie die zwecklose Bewegung Schaden stiftet, die Dummheit zum Unheil führt, die Enttäuschung Schmerz bereitet, ist es mit der Möglichkeit eines komischen Effekts zu Ende, für den wenigstens, der sich solcher Unlust nicht erwehren kann, selbst von ihr betroffen wird oder an ihr Anteil nehmen muß, während der Unbeteiligte durch sein Verhalten bezeugt, daß in der Situation des betreffenden Falles alles enthalten ist, was für eine komische Wirkung erfordert wird. Der Humor ist nun ein Mittel, um die Lust trotz der sie störenden peinlichen Affekte zu gewinnen; er tritt für diese Affektentwicklung ein, setzt sich an die Stelle derselben. Seine Bedingung ist gegeben, wenn eine Situation vorliegt, in welcher wir unseren Gewohnheiten gemäß versucht sind, peinlichen Affekt zu entbinden, und wenn nun Motive auf uns einwirken, um diesen Affekt in statu nascendi zu unterdrücken. In den eben angeführten Fällen könnte also die vom Schaden, Schmerz usw. betroffene Person humoristische Lust gewinnen, während die unbeteiligte aus komischer Lust lacht. Die Lust des Humors entsteht dann, wir können nicht anders sagen, auf Kosten dieser unterbliebenen Affektentbindung, sie geht aus erspartem Affektaufwand hervor.
-
-<!-- id: freud-06-01-0864 -->
-
-<a id="freud-06-01-0864"></a>
-
-<!-- gw-pages: 260 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 790 -->
-<!-- gw-note-anchor: freud-06-01-0666 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-06-01-0666) Daß die komische Lust ihre Quelle im „quantitativen Kontrast“ im Vergleich von Klein und Groß hat, welcher schließlich auch die wesentliche Relation des Kindes zum Erwachsenen ausdrückt, dies wäre in der Tat ein seltsames Zusammentreffen, wenn das Komische weiter nichts mit dem Infantilen zu tun hätte.
 
 <!-- id: freud-06-01-0669 -->
 
@@ -8993,18 +9008,7 @@ Dies ist großartiger Humor, und wenn wir als Hörer dabei nicht lachen, so gesc
 <!-- gw-order: 796 -->
 <!-- gw-type: body -->
 
-Erspartes Mitleid ist eine der häufigsten Quellen der humoristischen Lust. Der Humor Mark Twains arbeitet gewöhnlich mit diesem Mechanismus. Wenn er uns aus dem Leben seines Bruders erzählt, wie dieser als Angestellter einer großen Wegbauunternehmung durch die vorzeitige Explosion einer Mine in die Luft zu fliegen kam, um weit entfernt von seinem Arbeitsorte wieder zur Erde zu kommen, so werden unvermeidlich Regungen des Mitgefühls für den Verunglückten in uns wach; wir: möchten fragen, ob ihm bei seinem Unfall kein Schaden geschehen ist; aber die Fortsetzung der Geschichte, daß dem Bruder ein halber Tag Arbeitslohn abgezogen wurde „wegen Entfernung vom Arbeitsorte“ ‚ lenkt uns vollständig vom Mitleid ab und macht uns beinahe ebenso hartherzig wie jene Unternehmer, ebenso gleichgültig gegen die etwaige Gesundheitsschädigung des Bruders. Ein andermal legt uns Mark Twain seinen Stammbaum vor, den er etwa bis auf einen Gefährten des Kolumbus zurückführt. Nachdem uns aber der Charakter dieses Ahnen geschildert wurde, dessen ganzes Gepäck aus mehreren Wäschestücken besteht, von denen jedes eine andere Marke trägt, können wir nicht anders als auf Kosten der ersparten Pietät lachen, in welche wir uns zu Beginn dieser Familiengeschichte zu versetzen gedachten. Der Mechanismus der humoristischen Lust wird dabei nicht durch unser Wissen gestört, daß diese Ahnengeschichte eine fingierte ist, und daß diese Fiktion der satirischen Tendenz dient, die Schönfärberei, die sich in solchen Mitteilungen anderer kundgibt, bloßzustellen; er ist ebenso unabhängig von der Realitätsbedingung wie im Falle des Komischmachens. Eine andere Geschichte von Mark Twain, die berichtet, wie sein Bruder sich ein unterirdisches Quartier herstellte, in das er Bett, Tisch und Lampe brachte, und das als Dach ein großes, in der Mitte durchlöchertes Stück Segeltuch bekam, wie aber in der Nacht, nachdem die Stube fertig geworden, eine heimgetriebene Kuh durch die Öffnung der Decke auf den Tisch herabfiel und die Lampe auslöschte, wie der Bruder geduldig mithalf, das Tier hinaufzubefördern und die Einrichtung wiederherzustellen, wie er das gleiche tat, als sich die gleiche Störung in der nächsten Nacht wiederholte und dann jede weitere Nacht; eine solche Geschichte wird durch ihre Wiederholung komisch. Mark Twain beschließt sie aber mit der Mitteilung, der Bruder habe endlich in der 46. Nacht, als wiederum die Kuh herabfiel, bemerkt: Die Sache fange an, monoton zu werden, und da können wir unsere humoristische Lust nicht zurückhalten, denn wir hätten längst zu hören erwartet, wie sich der Bruder über dies hartnäckige Malheur — geärgert. Den kleinen Humor, den wir etwa selbst in unserem Leben aufbringen, produzieren wir in der Regel auf Kosten des Ärgers, anstatt uns zu ärgern.[¹](#freud-06-01-0867)
-
-<!-- id: freud-06-01-0674 -->
-
-<a id="freud-06-01-0674"></a>
-
-<!-- gw-pages: 264,265 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 797 -->
-<!-- gw-type: body -->
-
-Die Arten des Humors sind außerordentlich mannigfach je nach der Natur der Gefühlserregung, die zugunsten des Humors erspart wird: Mitleid, Ärger, Schmerz, Rührung usw. Die Reihe derselben erscheint auch unabgeschlossen, weil das Reich des Humors immer weitere Ausdehnung erfährt, wenn es dem Künstler oder Schriftsteller gelingt, bisher noch unbezwungene Gefühlsregungen humoristisch zu bändigen, sie durch ähnliche Kunstgriffe wie in den vorigen Beispielen zur Quelle humoristischer Lust zu machen. Die Künstler des „Simplizissimus“ z.B. haben Erstaunliches darin geleistet, den Humor auf Kosten von Grausen und Ekel zu gewinnen. Die Erscheinungsformen des Humors werden übrigens durch zwei Eigentümlichkeiten bestimmt, die mit den Bedingungen seiner Entstehung zusammenhängen. Der Humor kann erstens mit dem Witz oder einer anderen Art des Komischen verschmolzen auftreten, wobei ihm die Aufgabe zufällt, eine in der Situation enthaltene Möglichkeit von Affektentwicklung, die ein Hindernis für die Lustwirkung wäre, zu beseitigen. Er kann zweitens diese Affektentwicklung gänzlich aufheben oder bloß partiell, was sogar der häufigere Fall ist, weil die leichtere Leistung, und die verschiedenen Formen des „gebrochenen“[¹](#freud-06-01-0869) Humors, den Humor, der unter Tränen lächelt, ergibt. Er entzieht dem Affekt, einen Teil seiner Energie und gibt ihm dafür den humoristischen Beiklang.
+Erspartes Mitleid ist eine der häufigsten Quellen der humoristischen Lust. Der Humor Mark Twains arbeitet gewöhnlich mit diesem Mechanismus. Wenn er uns aus dem Leben seines Bruders erzählt, wie dieser als Angestellter einer großen Wegbauunternehmung durch die vorzeitige Explosion einer Mine in die Luft zu fliegen kam, um weit entfernt von seinem Arbeitsorte wieder zur Erde zu kommen, so werden unvermeidlich Regungen des Mitgefühls für den Verunglückten in uns wach; wir: möchten fragen, ob ihm bei seinem Unfall kein Schaden geschehen ist; aber die Fortsetzung der Geschichte, daß dem Bruder ein halber Tag Arbeitslohn abgezogen wurde „wegen Entfernung vom Arbeitsorte“ ‚ lenkt uns vollständig vom Mitleid ab und macht uns beinahe ebenso hartherzig wie jene Unternehmer, ebenso gleichgültig gegen die etwaige Gesundheitsschädigung des Bruders. Ein andermal legt uns Mark Twain seinen Stammbaum vor, den er etwa bis auf einen Gefährten des Kolumbus zurückführt. Nachdem uns aber der Charakter dieses Ahnen geschildert wurde, dessen ganzes Gepäck aus mehreren Wäschestücken besteht, von denen jedes eine andere Marke trägt, können wir nicht anders als auf Kosten der ersparten Pietät lachen, in welche wir uns zu Beginn dieser Familiengeschichte zu versetzen gedachten. Der Mechanismus der humoristischen Lust wird dabei nicht durch unser Wissen gestört, daß diese Ahnengeschichte eine fingierte ist, und daß diese Fiktion der satirischen Tendenz dient, die Schönfärberei, die sich in solchen Mitteilungen anderer kundgibt, bloßzustellen; er ist ebenso unabhängig von der Realitätsbedingung wie im Falle des Komischmachens. Eine andere Geschichte von Mark Twain, die berichtet, wie sein Bruder sich ein unterirdisches Quartier herstellte, in das er Bett, Tisch und Lampe brachte, und das als Dach ein großes, in der Mitte durchlöchertes Stück Segeltuch bekam, wie aber in der Nacht, nachdem die Stube fertig geworden, eine heimgetriebene Kuh durch die Öffnung der Decke auf den Tisch herabfiel und die Lampe auslöschte, wie der Bruder geduldig mithalf, das Tier hinaufzubefördern und die Einrichtung wiederherzustellen, wie er das gleiche tat, als sich die gleiche Störung in der nächsten Nacht wiederholte und dann jede weitere Nacht; eine solche Geschichte wird durch ihre Wiederholung komisch. Mark Twain beschließt sie aber mit der Mitteilung, der Bruder habe endlich in der 46. Nacht, als wiederum die Kuh herabfiel, bemerkt: Die Sache fange an, monoton zu werden, und da können wir unsere humoristische Lust nicht zurückhalten, denn wir hätten längst zu hören erwartet, wie sich der Bruder über dies hartnäckige Malheur — geärgert. Den kleinen Humor, den wir etwa selbst in unserem Leben aufbringen, produzieren wir in der Regel auf Kosten des Ärgers, anstatt uns zu ärgern.[⁷²](#freud-06-01-0867)
 
 <!-- id: freud-06-01-0867 -->
 
@@ -9012,41 +9016,33 @@ Die Arten des Humors sind außerordentlich mannigfach je nach der Natur der Gef�
 
 <!-- gw-pages: 264 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 798 -->
+<!-- gw-order: 797 -->
 <!-- gw-note-anchor: freud-06-01-0673 -->
+<!-- gw-note-number: 72 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0673) Die großartige humoristische Wirkung einer Figur wie des dicken Ritters Sir John Falstaff beruht auf ersparter Verachtung und Entrüstung. Wir erkennen zwar in ihm den unwürdigen Schlemmer und Hochstapler, aber unsere Verurteilung wird durch eine ganze Reihe von Momenten entwaffnet. Wir verstehen, daß er sich genau so kennt, wie wir ihn beurteilen; er imponiert uns durch seinen Witz, und außerdem übt seine körperliche Mißgestalt eine Kontaktwirkung zugunsten einer komischen Auffassung seiner Person anstatt einer ernsthaften aus, als ob unsere Anforderungen von Moral und Ehre von einem so dicken Bauch abprallen müßten. Sein Treiben ist im ganzen harmlos und wird durch die komische Niedrigkeit der von ihm Betrogenen fast entschuldigt. Wir geben zu, daß der Arme bemüht sein darf zu leben und zu genießen wie ein anderer, und bemitleiden ihn fast, weil wir ihn in den Hauptsituationen als Spielzeug in den Händen eines ihm weit Überlegenen finden. Darum können wir ihm nicht gram werden und schlagen alles, was wir bei ihm an Entrüstung ersparen, zur komischen Lust, die er sonst bereitet, hinzu. Sir Johns eigener Humor geht eigentlich aus der Überlegenheit eines Ichs hervor, dem weder seine leiblichen noch seine moralischen Defekte die Heiterkeit und Sicherheit rauben können.
+> [72)](#freud-06-01-0673) Die großartige humoristische Wirkung einer Figur wie des dicken Ritters Sir John Falstaff beruht auf ersparter Verachtung und Entrüstung. Wir erkennen zwar in ihm den unwürdigen Schlemmer und Hochstapler, aber unsere Verurteilung wird durch eine ganze Reihe von Momenten entwaffnet. Wir verstehen, daß er sich genau so kennt, wie wir ihn beurteilen; er imponiert uns durch seinen Witz, und außerdem übt seine körperliche Mißgestalt eine Kontaktwirkung zugunsten einer komischen Auffassung seiner Person anstatt einer ernsthaften aus, als ob unsere Anforderungen von Moral und Ehre von einem so dicken Bauch abprallen müßten. Sein Treiben ist im ganzen harmlos und wird durch die komische Niedrigkeit der von ihm Betrogenen fast entschuldigt. Wir geben zu, daß der Arme bemüht sein darf zu leben und zu genießen wie ein anderer, und bemitleiden ihn fast, weil wir ihn in den Hauptsituationen als Spielzeug in den Händen eines ihm weit Überlegenen finden. Darum können wir ihm nicht gram werden und schlagen alles, was wir bei ihm an Entrüstung ersparen, zur komischen Lust, die er sonst bereitet, hinzu. Sir Johns eigener Humor geht eigentlich aus der Überlegenheit eines Ichs hervor, dem weder seine leiblichen noch seine moralischen Defekte die Heiterkeit und Sicherheit rauben können.
+>
+> <!-- id: freud-06-01-0868 -->
+> <!-- gw-pages: 264 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 798 -->
+> <!-- gw-note-anchor: freud-06-01-0673 -->
+> <!-- gw-note-head: freud-06-01-0867 -->
+> <!-- gw-type: note -->
+> <a id="freud-06-01-0868"></a>Der geistreiche Ritter Don Quijote de la Mancha ist hingegen eine Gestalt, die selbst keinen Humor besitzt und uns in ihrem Ernst eine Lust bereitet, die man eine humoristische nennen könnte, obwohl deren Mechanismus eine wichtige Abweichung von dem des Humors erkennen läßt. Don Quijote ist ursprünglich eine rein komische Figur, ein großes Kind, dem die Phantasien seiner Ritterbücher zu Kopfe gestiegen sind. Es ist bekannt, daß der Dichter anfangs nichts anderes mit ihm wollte, und daß das Geschöpf allmählich weit über die ersten Absichten des Schöpfers hinauswuchs. Nachdem aber der Dichter diese lächerliche Person mit der tiefsten Weisheit und den edelsten Absichten ausgestattet und sie zum symbolischen Vertreter eines Idealismus gemacht hat, der an die Verwirklichung seiner Ziele glaubt, Pflichten ernst und Versprechen wörtlich nimmt, hört diese Person auf, komisch zu wirken. Ähnlich wie sonst die humoristische Lust durch Verhinderung einer Gefühlserregung entsteht sie hier durch Störung der komischen Lust. Doch entfernen wir uns mit diesen Beispielen bereits merklich von den einfachen Fällen des Humors.
 
-<!-- gw-navigation -->
-[↪](#freud-06-01-0868)
+<!-- id: freud-06-01-0674 -->
 
-<!-- id: freud-06-01-0868 -->
+<a id="freud-06-01-0674"></a>
 
-<a id="freud-06-01-0868"></a>
-
-<!-- gw-pages: 264 -->
+<!-- gw-pages: 264,265 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 799 -->
-<!-- gw-note-anchor: freud-06-01-0673 -->
-<!-- gw-note-head: freud-06-01-0867 -->
-<!-- gw-type: note -->
-
-> Der geistreiche Ritter Don Quijote de la Mancha ist hingegen eine Gestalt, die selbst keinen Humor besitzt und uns in ihrem Ernst eine Lust bereitet, die man eine humoristische nennen könnte, obwohl deren Mechanismus eine wichtige Abweichung von dem des Humors erkennen läßt. Don Quijote ist ursprünglich eine rein komische Figur, ein großes Kind, dem die Phantasien seiner Ritterbücher zu Kopfe gestiegen sind. Es ist bekannt, daß der Dichter anfangs nichts anderes mit ihm wollte, und daß das Geschöpf allmählich weit über die ersten Absichten des Schöpfers hinauswuchs. Nachdem aber der Dichter diese lächerliche Person mit der tiefsten Weisheit und den edelsten Absichten ausgestattet und sie zum symbolischen Vertreter eines Idealismus gemacht hat, der an die Verwirklichung seiner Ziele glaubt, Pflichten ernst und Versprechen wörtlich nimmt, hört diese Person auf, komisch zu wirken. Ähnlich wie sonst die humoristische Lust durch Verhinderung einer Gefühlserregung entsteht sie hier durch Störung der komischen Lust. Doch entfernen wir uns mit diesen Beispielen bereits merklich von den einfachen Fällen des Humors.
-
-<!-- gw-navigation -->
-[↩](#freud-06-01-0867)
-
-<!-- id: freud-06-01-0675 -->
-
-<a id="freud-06-01-0675"></a>
-
-<!-- gw-pages: 265,266 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 800 -->
 <!-- gw-type: body -->
 
-Die durch Nachfühlen gewonnene humoristische Lust entspringt, wie man an obigen Beispielen merken konnte, einer besonderen, der Verschiebung vergleichbaren Technik, durch welche die bereit gehaltene Affektentbindung enttäuscht und die Besetzung auf anderes, nicht selten Nebensächliches gelenkt wird. Für das Verständnis des Vorganges, durch welchen in der humoristischen Person selbst die Verschiebung von der Affektentwicklung weg vor sich geht, ist aber hiemit nichts gewonnen. Wir sehen, daß der Empfänger den Schöpfer des Humors in seinen seelischen Vorgängen nachahmt, erfahren dabei aber nichts über die Kräfte, welche diesen Vorgang bei letzterem ermöglichen.
+Die Arten des Humors sind außerordentlich mannigfach je nach der Natur der Gefühlserregung, die zugunsten des Humors erspart wird: Mitleid, Ärger, Schmerz, Rührung usw. Die Reihe derselben erscheint auch unabgeschlossen, weil das Reich des Humors immer weitere Ausdehnung erfährt, wenn es dem Künstler oder Schriftsteller gelingt, bisher noch unbezwungene Gefühlsregungen humoristisch zu bändigen, sie durch ähnliche Kunstgriffe wie in den vorigen Beispielen zur Quelle humoristischer Lust zu machen. Die Künstler des „Simplizissimus“ z.B. haben Erstaunliches darin geleistet, den Humor auf Kosten von Grausen und Ekel zu gewinnen. Die Erscheinungsformen des Humors werden übrigens durch zwei Eigentümlichkeiten bestimmt, die mit den Bedingungen seiner Entstehung zusammenhängen. Der Humor kann erstens mit dem Witz oder einer anderen Art des Komischen verschmolzen auftreten, wobei ihm die Aufgabe zufällt, eine in der Situation enthaltene Möglichkeit von Affektentwicklung, die ein Hindernis für die Lustwirkung wäre, zu beseitigen. Er kann zweitens diese Affektentwicklung gänzlich aufheben oder bloß partiell, was sogar der häufigere Fall ist, weil die leichtere Leistung, und die verschiedenen Formen des „gebrochenen“[⁷³](#freud-06-01-0869) Humors, den Humor, der unter Tränen lächelt, ergibt. Er entzieht dem Affekt, einen Teil seiner Energie und gibt ihm dafür den humoristischen Beiklang.
 
 <!-- id: freud-06-01-0869 -->
 
@@ -9054,11 +9050,24 @@ Die durch Nachfühlen gewonnene humoristische Lust entspringt, wie man an obigen
 
 <!-- gw-pages: 265 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 801 -->
+<!-- gw-order: 800 -->
 <!-- gw-note-anchor: freud-06-01-0674 -->
+<!-- gw-note-number: 73 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0674) Ein Terminus, der in der Ästhetik von Fr. Th. Vischer in ganz anderem Sinne verwendet wird.
+> [73)](#freud-06-01-0674) Ein Terminus, der in der Ästhetik von Fr. Th. Vischer in ganz anderem Sinne verwendet wird.
+
+<!-- id: freud-06-01-0675 -->
+
+<a id="freud-06-01-0675"></a>
+
+<!-- gw-pages: 265,266 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 801 -->
+<!-- gw-type: body -->
+
+Die durch Nachfühlen gewonnene humoristische Lust entspringt, wie man an obigen Beispielen merken konnte, einer besonderen, der Verschiebung vergleichbaren Technik, durch welche die bereit gehaltene Affektentbindung enttäuscht und die Besetzung auf anderes, nicht selten Nebensächliches gelenkt wird. Für das Verständnis des Vorganges, durch welchen in der humoristischen Person selbst die Verschiebung von der Affektentwicklung weg vor sich geht, ist aber hiemit nichts gewonnen. Wir sehen, daß der Empfänger den Schöpfer des Humors in seinen seelischen Vorgängen nachahmt, erfahren dabei aber nichts über die Kräfte, welche diesen Vorgang bei letzterem ermöglichen.
 
 <!-- id: freud-06-01-0676 -->
 
@@ -9091,18 +9100,7 @@ Zu einigem Aufschluß über die humoristische Verschiebung gelangt man, wenn man
 <!-- gw-order: 804 -->
 <!-- gw-type: body -->
 
-Im ganzen steht der Humor dem Komischen näher als dem Witz.. Er hat mit jenem auch die psychische Lokalisation im Vorbewußten gemeinsam, während der Witz, wie wir annehmen mußten, als Kompromiß zwischen Unbewußtem und Vorbewußtem gebildet wird. Dafür hat er keinen Anteil an einem eigentümlichen Charakter, in welchem Witz und Komik sich treffen, den wir vielleicht bisher nicht scharf genug hervorgehoben haben. Es ist Bedingung für die Entstehung des Komischen, daß wir veranlaßt werden, gleichzeitig oder in rascher Aufeinanderfolge für die nämliche Vorstellungsleistung zweierlei verschiedene Vorstellungsweisen anzuwenden, zwischen denen dann die „Vergleichung“ statthat, und die komische Differenz sich ergibt. Solche Aufwanddifferenzen entstehen zwischen dem Fremden und dem Eigenen, dem Gewohnten und dem Veränderten, dem Erwarteten und dem Eingetroffenen.[¹](#freud-06-01-0870)
-
-<!-- id: freud-06-01-0679 -->
-
-<a id="freud-06-01-0679"></a>
-
-<!-- gw-pages: 267,268 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 805 -->
-<!-- gw-type: body -->
-
-Beim Witz kommt die Differenz zwischen zwei sich gleichzeitig ergebenden Auffassungsweisen, die mit verschiedenem Aufwand arbeiten, für den Vorgang beim Witzhörer in Betracht. Die eine dieser beiden Auffassungen macht, den im Witze enthaltenen Andeutungen folgend, den Weg des Gedankens durch das Unbewußte nach, die andere verbleibt an der Oberfläche und stellt den Witz wie einen sonstigen aus dem Vorbewußten bewußt gewordenen Wortlaut vor. Es wäre vielleicht keine unberechtigte Darstellung, wenn man die Lust des angehörten Witzes aus der Differenz dieser beiden Vorstellungsweisen ableiten würde.[¹](#freud-06-01-0871)
+Im ganzen steht der Humor dem Komischen näher als dem Witz.. Er hat mit jenem auch die psychische Lokalisation im Vorbewußten gemeinsam, während der Witz, wie wir annehmen mußten, als Kompromiß zwischen Unbewußtem und Vorbewußtem gebildet wird. Dafür hat er keinen Anteil an einem eigentümlichen Charakter, in welchem Witz und Komik sich treffen, den wir vielleicht bisher nicht scharf genug hervorgehoben haben. Es ist Bedingung für die Entstehung des Komischen, daß wir veranlaßt werden, gleichzeitig oder in rascher Aufeinanderfolge für die nämliche Vorstellungsleistung zweierlei verschiedene Vorstellungsweisen anzuwenden, zwischen denen dann die „Vergleichung“ statthat, und die komische Differenz sich ergibt. Solche Aufwanddifferenzen entstehen zwischen dem Fremden und dem Eigenen, dem Gewohnten und dem Veränderten, dem Erwarteten und dem Eingetroffenen.[⁷⁴](#freud-06-01-0870)
 
 <!-- id: freud-06-01-0870 -->
 
@@ -9110,33 +9108,24 @@ Beim Witz kommt die Differenz zwischen zwei sich gleichzeitig ergebenden Auffass
 
 <!-- gw-pages: 267 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 806 -->
+<!-- gw-order: 805 -->
 <!-- gw-note-anchor: freud-06-01-0678 -->
+<!-- gw-note-number: 74 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0678) Wenn man sich nicht scheut, dem Begriff Erwartung einigen Zwang anzutun, kann man nach dem Vorgange von Lipps ein sehr großes Gebiet des Komischen der Erwartungskomik zurechnen, aber gerade die wahrscheinlich ursprünglichsten Fälle der Komik, die aus der Vergleichung eines fremden Aufwandes mit dem eigenen hervorgehen, würden sich dieser Zusammenfassung am wenigsten fügen.
+> [74)](#freud-06-01-0678) Wenn man sich nicht scheut, dem Begriff Erwartung einigen Zwang anzutun, kann man nach dem Vorgange von Lipps ein sehr großes Gebiet des Komischen der Erwartungskomik zurechnen, aber gerade die wahrscheinlich ursprünglichsten Fälle der Komik, die aus der Vergleichung eines fremden Aufwandes mit dem eigenen hervorgehen, würden sich dieser Zusammenfassung am wenigsten fügen.
 
-<!-- id: freud-06-01-0680 -->
+<!-- id: freud-06-01-0679 -->
 
-<a id="freud-06-01-0680"></a>
+<a id="freud-06-01-0679"></a>
 
-<!-- gw-pages: 268 -->
+<!-- gw-pages: 267,268 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 807 -->
+<!-- gw-order: 806 -->
 <!-- gw-type: body -->
 
-Wir sagen hier vom Witze das nämliche aus, was wir als seine Janusköpfigkeit beschrieben haben, solange uns die Beziehung zwischen Witz und Komik noch unerledigt erschien.[²](#freud-06-01-0872)
-
-<!-- id: freud-06-01-0681 -->
-
-<a id="freud-06-01-0681"></a>
-
-<!-- gw-pages: 268,269 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 808 -->
-<!-- gw-type: body -->
-
-Beim Humor verwischt sich der hier in den Vordergrund gerückte Charakter. Wir verspüren zwar die humoristische Lust, wo eine Gefühlsregung vermieden wird, die wir als eine der Situation gewohnheitsmäßig zugeordnete erwartet hätten, und insofern fällt auch der Humor unter den erweiterten Begriff der Erwartungskomik. Aber es handelt sich beim Humor nicht mehr um zwei verschiedene Vorstellungsweisen desselben Inhalts; daß die Situation durch die zu vermeidende Gefühlserregung mit Unlustcharakter beherrscht wird, macht der Vergleichbarkeit mit dem Charakter beim Komischen und beim Witze ein Ende. Die humoristische Verschiebung ist eigentlich ein Fall jener andersartigen Verwendung eines frei gewordenen Aufwandes, der sich als so gefährlich für die komische Wirkung herausgestellt hat.
+Beim Witz kommt die Differenz zwischen zwei sich gleichzeitig ergebenden Auffassungsweisen, die mit verschiedenem Aufwand arbeiten, für den Vorgang beim Witzhörer in Betracht. Die eine dieser beiden Auffassungen macht, den im Witze enthaltenen Andeutungen folgend, den Weg des Gedankens durch das Unbewußte nach, die andere verbleibt an der Oberfläche und stellt den Witz wie einen sonstigen aus dem Vorbewußten bewußt gewordenen Wortlaut vor. Es wäre vielleicht keine unberechtigte Darstellung, wenn man die Lust des angehörten Witzes aus der Differenz dieser beiden Vorstellungsweisen ableiten würde.[⁷⁵](#freud-06-01-0871)
 
 <!-- id: freud-06-01-0871 -->
 
@@ -9144,11 +9133,24 @@ Beim Humor verwischt sich der hier in den Vordergrund gerückte Charakter. Wir v
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 809 -->
+<!-- gw-order: 807 -->
 <!-- gw-note-anchor: freud-06-01-0679 -->
+<!-- gw-note-number: 75 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-06-01-0679) Man kann an dieser Formel ohne weiteres festhalten, denn sie läuft auf nichts heraus, was im Widerspruch zu früheren Erörterungen stünde. Die Differenz zwischen den beiden Aufwänden muß sich im wesentlichen auf den ersparten Hemmungsaufwand reduzieren. Das Fehlen dieser Hemmungsersparung 'beim Komischen und der Wegfall des quantitativen Kontrastes beim Witze würden, bei aller Übereinstimmung im Charakter der zweierlei Vorstellungsarbeit für die nämliche Auffassung, den Unterschied des komischen Gefühls vom Eindruck des Witzes bedingen.
+> [75)](#freud-06-01-0679) Man kann an dieser Formel ohne weiteres festhalten, denn sie läuft auf nichts heraus, was im Widerspruch zu früheren Erörterungen stünde. Die Differenz zwischen den beiden Aufwänden muß sich im wesentlichen auf den ersparten Hemmungsaufwand reduzieren. Das Fehlen dieser Hemmungsersparung 'beim Komischen und der Wegfall des quantitativen Kontrastes beim Witze würden, bei aller Übereinstimmung im Charakter der zweierlei Vorstellungsarbeit für die nämliche Auffassung, den Unterschied des komischen Gefühls vom Eindruck des Witzes bedingen.
+
+<!-- id: freud-06-01-0680 -->
+
+<a id="freud-06-01-0680"></a>
+
+<!-- gw-pages: 268 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 808 -->
+<!-- gw-type: body -->
+
+Wir sagen hier vom Witze das nämliche aus, was wir als seine Janusköpfigkeit beschrieben haben, solange uns die Beziehung zwischen Witz und Komik noch unerledigt erschien.[⁷⁶](#freud-06-01-0872)
 
 <!-- id: freud-06-01-0872 -->
 
@@ -9156,11 +9158,24 @@ Beim Humor verwischt sich der hier in den Vordergrund gerückte Charakter. Wir v
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 810 -->
+<!-- gw-order: 809 -->
 <!-- gw-note-anchor: freud-06-01-0680 -->
+<!-- gw-note-number: 76 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-06-01-0680) Die Eigentümlichkeit der „double face“ ist den Autoren natürlich nicht entgangen. Mélinaud, dem ich obigen Ausdruck entnahm (Pourquoi rit-on? Revue des deux mondes, Februar, 1895), faßt die Bedingung für das Lachen in folgende Formel: Ce qui fait rire, c’est ce qui est à la fois, d’un côté, absurde et de l’autre, familier. Die Formel paßt auf den Witz besser als aufs Komische, deckt aber auch den ersteren nicht ganz. — Bergson (l. c. S. 98) definiert die komische Situation durch die „interférence des séries“: „Une situation est toujours comique quand elle appartient en même temps à deux séries d’événements absolument indépendantes, et qu’elle peut s’interpréter à la fois dans deux sens tout différents." — Für Lipps ist die Komik „die Größe und Kleinheit desselben“.
+> [76)](#freud-06-01-0680) Die Eigentümlichkeit der „double face“ ist den Autoren natürlich nicht entgangen. Mélinaud, dem ich obigen Ausdruck entnahm (Pourquoi rit-on? Revue des deux mondes, Februar, 1895), faßt die Bedingung für das Lachen in folgende Formel: Ce qui fait rire, c’est ce qui est à la fois, d’un côté, absurde et de l’autre, familier. Die Formel paßt auf den Witz besser als aufs Komische, deckt aber auch den ersteren nicht ganz. — Bergson (l. c. S. 98) definiert die komische Situation durch die „interférence des séries“: „Une situation est toujours comique quand elle appartient en même temps à deux séries d’événements absolument indépendantes, et qu’elle peut s’interpréter à la fois dans deux sens tout différents." — Für Lipps ist die Komik „die Größe und Kleinheit desselben“.
+
+<!-- id: freud-06-01-0681 -->
+
+<a id="freud-06-01-0681"></a>
+
+<!-- gw-pages: 268,269 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 810 -->
+<!-- gw-type: body -->
+
+Beim Humor verwischt sich der hier in den Vordergrund gerückte Charakter. Wir verspüren zwar die humoristische Lust, wo eine Gefühlsregung vermieden wird, die wir als eine der Situation gewohnheitsmäßig zugeordnete erwartet hätten, und insofern fällt auch der Humor unter den erweiterten Begriff der Erwartungskomik. Aber es handelt sich beim Humor nicht mehr um zwei verschiedene Vorstellungsweisen desselben Inhalts; daß die Situation durch die zu vermeidende Gefühlserregung mit Unlustcharakter beherrscht wird, macht der Vergleichbarkeit mit dem Charakter beim Komischen und beim Witze ein Ende. Die humoristische Verschiebung ist eigentlich ein Fall jener andersartigen Verwendung eines frei gewordenen Aufwandes, der sich als so gefährlich für die komische Wirkung herausgestellt hat.
 
 <!-- id: freud-06-01-0682 -->
 

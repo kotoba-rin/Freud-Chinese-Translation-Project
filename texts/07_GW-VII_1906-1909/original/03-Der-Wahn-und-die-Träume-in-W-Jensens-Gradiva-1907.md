@@ -42,6 +42,8 @@ In einem Kreise von Männern, denen es als ausgemacht gilt, daß die wesentlichs
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
 <!-- gw-note-anchor: freud-07-03-0002 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-07-03-0002) Freud, Die Traumdeutung, 1900 &#91;Ges Werke, Bd. II/III&#93;.
@@ -715,18 +717,7 @@ Korrekt ist nun wirklich diese dichterische Darstellung einer Krankheits- und Be
 <!-- gw-order: 64 -->
 <!-- gw-type: body -->
 
-Der Zustand Norbert Hanolds wird vom Dichter oft genug ein „Wahn“ genannt, und auch wir haben keinen Grund, diese Bezeichnung zu verwerfen. Zwei Hauptcharaktere können wir vom „Wahn“ angeben, durch welche er zwar nicht erschöpfend beschrieben, aber doch von anderen Störungen kenntlich gesondert ist. Er gehört erstens zu jener Gruppe von Krankheitszuständen, denen eine unmittelbare Einwirkung aufs Körperliche nicht zukommt, sondern die sich nur durch seelische Anzeichen ausdrücken, und er ist zweitens durch die Tatsache gekennzeichnet, daß bei ihm „Phantasien“ zur Oberherrschaft gelangt sind, d..h. Glauben gefunden und Einfluß auf das Handeln genommen haben. Erinnern wir uns der Reise nach Pompeji, um in der Asche nach den besonders gestalteten Fußabdrücken der Gradiva zu suchen, so haben wir in ihr ein prächtiges Beispiel einer Handlung unter der Herrschaft des Wahnes. Der Psychiater würde den Wahn Norbert Hanolds vielleicht der großen Gruppe Paranoia zurechnen und etwa als eine „fetischistische Erotomanie“ bezeichnen, weil ihm die Verliebtheit in das Steinbild das Auffälligste wäre, und weil seiner alles vergröbernden Auffassung das Interesse des jungen Archäologen für die Füße und Fußstellungen weiblicher Personen als „Fetischismus“ verdächtig erscheinen muß. Indes haben alle solche Benennungen und Einteilungen der verschiedenen Arten von Wahn nach ihrem Inhalt etwas Mißliches und Unfruchtbares an sich.[¹](#freud-07-03-0156)
-
-<!-- id: freud-07-03-0067 -->
-
-<a id="freud-07-03-0067"></a>
-
-<!-- gw-pages: 71,72 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 65 -->
-<!-- gw-type: body -->
-
-Der gestrenge Psychiater würde ferner unseren Helden als Person, die fähig ist, auf Grund so sonderbarer Vorliebe einen Wahn zu entwickeln, sofort zum degenere stempeln und nach der Heredität forschen, die ihn unerbittlich in solches Schicksal getrieben hat. Hierin folgt ihm aber der Dichter nicht; mit gutem Grunde. Er will uns ja den Helden näher bringen, uns die „Einfühlung“ erleichtern; mit der Diagnose degenere, mag sie nun wissenschaftlich zu rechtfertigen sein oder nicht, ist uns der junge Archäologe sofort ferne gerückt; denn wir Leser sind ja die Normalmenschen und das Maß der Menschheit. Auch die hereditären und konstitutionellen Vorbedingungen des Zustandes kümmern den Dichter wenig; dafür vertieft er sich in die persönliche seelische Verfassung, die einem solchen Wahn den Ursprung geben kann.
+Der Zustand Norbert Hanolds wird vom Dichter oft genug ein „Wahn“ genannt, und auch wir haben keinen Grund, diese Bezeichnung zu verwerfen. Zwei Hauptcharaktere können wir vom „Wahn“ angeben, durch welche er zwar nicht erschöpfend beschrieben, aber doch von anderen Störungen kenntlich gesondert ist. Er gehört erstens zu jener Gruppe von Krankheitszuständen, denen eine unmittelbare Einwirkung aufs Körperliche nicht zukommt, sondern die sich nur durch seelische Anzeichen ausdrücken, und er ist zweitens durch die Tatsache gekennzeichnet, daß bei ihm „Phantasien“ zur Oberherrschaft gelangt sind, d..h. Glauben gefunden und Einfluß auf das Handeln genommen haben. Erinnern wir uns der Reise nach Pompeji, um in der Asche nach den besonders gestalteten Fußabdrücken der Gradiva zu suchen, so haben wir in ihr ein prächtiges Beispiel einer Handlung unter der Herrschaft des Wahnes. Der Psychiater würde den Wahn Norbert Hanolds vielleicht der großen Gruppe Paranoia zurechnen und etwa als eine „fetischistische Erotomanie“ bezeichnen, weil ihm die Verliebtheit in das Steinbild das Auffälligste wäre, und weil seiner alles vergröbernden Auffassung das Interesse des jungen Archäologen für die Füße und Fußstellungen weiblicher Personen als „Fetischismus“ verdächtig erscheinen muß. Indes haben alle solche Benennungen und Einteilungen der verschiedenen Arten von Wahn nach ihrem Inhalt etwas Mißliches und Unfruchtbares an sich.[²](#freud-07-03-0156)
 
 <!-- id: freud-07-03-0156 -->
 
@@ -734,11 +725,24 @@ Der gestrenge Psychiater würde ferner unseren Helden als Person, die fähig ist
 
 <!-- gw-pages: 71 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 66 -->
+<!-- gw-order: 65 -->
 <!-- gw-note-anchor: freud-07-03-0065 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-03-0065) Der Fall N. H. müßte in Wirklichkeit als hysterischer, nicht als paranoischer Wahn bezeichnet werden. Die Kennzeichen der Paranoia werden hier vermißt.
+> [2)](#freud-07-03-0065) Der Fall N. H. müßte in Wirklichkeit als hysterischer, nicht als paranoischer Wahn bezeichnet werden. Die Kennzeichen der Paranoia werden hier vermißt.
+
+<!-- id: freud-07-03-0067 -->
+
+<a id="freud-07-03-0067"></a>
+
+<!-- gw-pages: 71,72 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 66 -->
+<!-- gw-type: body -->
+
+Der gestrenge Psychiater würde ferner unseren Helden als Person, die fähig ist, auf Grund so sonderbarer Vorliebe einen Wahn zu entwickeln, sofort zum degenere stempeln und nach der Heredität forschen, die ihn unerbittlich in solches Schicksal getrieben hat. Hierin folgt ihm aber der Dichter nicht; mit gutem Grunde. Er will uns ja den Helden näher bringen, uns die „Einfühlung“ erleichtern; mit der Diagnose degenere, mag sie nun wissenschaftlich zu rechtfertigen sein oder nicht, ist uns der junge Archäologe sofort ferne gerückt; denn wir Leser sind ja die Normalmenschen und das Maß der Menschheit. Auch die hereditären und konstitutionellen Vorbedingungen des Zustandes kümmern den Dichter wenig; dafür vertieft er sich in die persönliche seelische Verfassung, die einem solchen Wahn den Ursprung geben kann.
 
 <!-- id: freud-07-03-0068 -->
 
@@ -859,7 +863,7 @@ Die Entwicklung des Wahnes bei Norbert Hanold schreitet mit einem Traume weiter,
 <!-- gw-order: 77 -->
 <!-- gw-type: body -->
 
-Und da müssen wir die vielleicht unerwartete Antwort geben, daß es sich in Wirklichkeit leider ganz umgekehrt verhält: die Wissenschaft besteht nicht vor der Leistung des Dichters. Zwischen den hereditär-konstitutionellen Vorbedingungen und den als fertig erscheinenden Schöpfungen des Wahnes läßt sie eine Lücke klaffen, die wir beim Dichter ausgefüllt finden. Sie ahnt noch nicht die Bedeutung der Verdrängung, erkennt nicht, daß sie zur Erklärung der Welt psychopathologischer Erscheinungen durchaus des Unbewußten bedarf, sie sucht den Grund des Wahnes nicht in einem psychischen Konflikt und erfaßt die Symptome desselben nicht als Kompromißbildung. So stünde denn der Dichter allein gegen die gesamte Wissenschaft? Nein, dies nicht, — wenn der Verfasser nämlich seine eigenen Arbeiten auch der Wissenschaft zurechnen darf. Denn er selbst vertritt seit einer Reihe von Jahren — und bis in die letzte Zeit ziemlich vereinsamt[¹](#freud-07-03-0157) — alle die Anschauungen, die er hier aus der „Gradiva“ von W. Jensen herausgeholt und in den Fachausdrücken dargestellt hat. Er hat, am ausführlichsten für die als Hysterie und Zwangsvorstellen bekannten Zustände, als individuelle Bedingung der psychischen Störung die Unterdrückung eines Stückes des Trieblebens und die Verdrängung der Vorstellungen, durch die der unterdrückte Trieb vertreten ist, aufgezeigt, und die gleiche Auffassung bald darauf für manche Formen des Wahnes wiederholt.[²](#freud-07-03-0158) Ob die für diese Verursachung in Betracht kommenden Triebe jedesmal Komponenten des Sexualtriebes sind oder auch andersartige sein können, das ist ein Problem, welches gerade für die Analyse der „Gradiva“ gleichgültig bleiben darf, da es sich in dem vom Dichter gewählten Falle sicherlich um nichts als um die Unterdrückung des erotischen Empfindens handelt. Die Gesichtspunkte des psychischen Konflikts und der Symptombildung durch Kompromisse zwischen den beiden miteinander ringenden Seelenströmungen hat der Verfasser an wirklich beobachteten und ärztlich behandelten Krankheitsfällen in ganz gleicher Weise zur Geltung gebracht, wie er es an den vom Dichter erfundenen Norbert Hanold tun konnte.[¹](#freud-07-03-0159) Die Rückführung der nervösen, speziell der hysterischen Krankheitsleistungen auf die Macht unbewußter Gedanken hatte vor dem Verfasser schon P. Janet, der Schüler des großen Charcot, und im Vereine mit dem Verfasser Josef Breuer in Wien unternommen.[²](#freud-07-03-0160)
+Und da müssen wir die vielleicht unerwartete Antwort geben, daß es sich in Wirklichkeit leider ganz umgekehrt verhält: die Wissenschaft besteht nicht vor der Leistung des Dichters. Zwischen den hereditär-konstitutionellen Vorbedingungen und den als fertig erscheinenden Schöpfungen des Wahnes läßt sie eine Lücke klaffen, die wir beim Dichter ausgefüllt finden. Sie ahnt noch nicht die Bedeutung der Verdrängung, erkennt nicht, daß sie zur Erklärung der Welt psychopathologischer Erscheinungen durchaus des Unbewußten bedarf, sie sucht den Grund des Wahnes nicht in einem psychischen Konflikt und erfaßt die Symptome desselben nicht als Kompromißbildung. So stünde denn der Dichter allein gegen die gesamte Wissenschaft? Nein, dies nicht, — wenn der Verfasser nämlich seine eigenen Arbeiten auch der Wissenschaft zurechnen darf. Denn er selbst vertritt seit einer Reihe von Jahren — und bis in die letzte Zeit ziemlich vereinsamt[³](#freud-07-03-0157) — alle die Anschauungen, die er hier aus der „Gradiva“ von W. Jensen herausgeholt und in den Fachausdrücken dargestellt hat. Er hat, am ausführlichsten für die als Hysterie und Zwangsvorstellen bekannten Zustände, als individuelle Bedingung der psychischen Störung die Unterdrückung eines Stückes des Trieblebens und die Verdrängung der Vorstellungen, durch die der unterdrückte Trieb vertreten ist, aufgezeigt, und die gleiche Auffassung bald darauf für manche Formen des Wahnes wiederholt.[⁴](#freud-07-03-0158) Ob die für diese Verursachung in Betracht kommenden Triebe jedesmal Komponenten des Sexualtriebes sind oder auch andersartige sein können, das ist ein Problem, welches gerade für die Analyse der „Gradiva“ gleichgültig bleiben darf, da es sich in dem vom Dichter gewählten Falle sicherlich um nichts als um die Unterdrückung des erotischen Empfindens handelt. Die Gesichtspunkte des psychischen Konflikts und der Symptombildung durch Kompromisse zwischen den beiden miteinander ringenden Seelenströmungen hat der Verfasser an wirklich beobachteten und ärztlich behandelten Krankheitsfällen in ganz gleicher Weise zur Geltung gebracht, wie er es an den vom Dichter erfundenen Norbert Hanold tun konnte.[⁵](#freud-07-03-0159) Die Rückführung der nervösen, speziell der hysterischen Krankheitsleistungen auf die Macht unbewußter Gedanken hatte vor dem Verfasser schon P. Janet, der Schüler des großen Charcot, und im Vereine mit dem Verfasser Josef Breuer in Wien unternommen.[⁶](#freud-07-03-0160)
 
 <!-- id: freud-07-03-0157 -->
 
@@ -869,9 +873,11 @@ Und da müssen wir die vielleicht unerwartete Antwort geben, daß es sich in Wir
 <!-- gw-status: collated -->
 <!-- gw-order: 78 -->
 <!-- gw-note-anchor: freud-07-03-0078 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-03-0078) Siehe die wichtige Schrift von E. Bleuler, Affektivität, Suggestibilität, Paranoia und die Diagnostischen Assoziationsstudien von C. G. Jung, beide aus Zürich, 1906. — (Der Verfasser darf heute — 1912 — die obige Darstellung als unzeitgemäß widerrufen. Die von ihm angeregte „psychoanalytische Bewegung‘ hat seither eine große Ausbreitung gewonnen und ist noch immer im Ansteigen.)
+> [3)](#freud-07-03-0078) Siehe die wichtige Schrift von E. Bleuler, Affektivität, Suggestibilität, Paranoia und die Diagnostischen Assoziationsstudien von C. G. Jung, beide aus Zürich, 1906. — (Der Verfasser darf heute — 1912 — die obige Darstellung als unzeitgemäß widerrufen. Die von ihm angeregte „psychoanalytische Bewegung‘ hat seither eine große Ausbreitung gewonnen und ist noch immer im Ansteigen.)
 
 <!-- id: freud-07-03-0158 -->
 
@@ -881,9 +887,39 @@ Und da müssen wir die vielleicht unerwartete Antwort geben, daß es sich in Wir
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
 <!-- gw-note-anchor: freud-07-03-0078 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-03-0078) Vgl. des Verfassers „Samml. kleiner Schrift. z. Neurosenlehre 1893—1906“ &#91;Ges. Werke, Bd. I.&#93;
+> [4)](#freud-07-03-0078) Vgl. des Verfassers „Samml. kleiner Schrift. z. Neurosenlehre 1893—1906“ &#91;Ges. Werke, Bd. I.&#93;
+
+<!-- id: freud-07-03-0159 -->
+
+<a id="freud-07-03-0159"></a>
+
+<!-- gw-pages: 81 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 80 -->
+<!-- gw-note-anchor: freud-07-03-0078 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [5)](#freud-07-03-0078) Vgl. Bruchstück einer Hysterie-Analyse 1905. &#91;Ges. Werke, Bd. V.&#93;
+
+<!-- id: freud-07-03-0160 -->
+
+<a id="freud-07-03-0160"></a>
+
+<!-- gw-pages: 81 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 81 -->
+<!-- gw-note-anchor: freud-07-03-0078 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [6)](#freud-07-03-0078) Vgl. Breuer und Freud, Studien über Hysterie, 1895. &#91;Ges Werke, Bd. I&#93;.
 
 <!-- id: freud-07-03-0083 -->
 
@@ -891,7 +927,7 @@ Und da müssen wir die vielleicht unerwartete Antwort geben, daß es sich in Wir
 
 <!-- gw-pages: 81 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 80 -->
+<!-- gw-order: 82 -->
 <!-- gw-type: body -->
 
 Es war dem Verfasser, als er sich in den auf 1893 folgenden Jahren in solche Forschungen über die Entstehung der Seelenstörungen vertiefte, wahrlich nicht eingefallen, Bekräftigung seiner Ergebnisse bei Dichtern zu suchen, und darum war. seine Überraschung nicht gering, als er an der 1903 veröffentlichten „Gradiva“ merkte, daß der Dichter seiner Schöpfung das nämliche zugrunde lege, was er aus den Quellen ärztlicher Erfahrung als neu zu schöpfen vermeinte. Wie kam der Dichter nur zu dem gleichen Wissen wie der Arzt, oder wenigstens zum Benehmen, als ob er das gleiche wisse? —
@@ -902,34 +938,10 @@ Es war dem Verfasser, als er sich in den auf 1893 folgenden Jahren in solche For
 
 <!-- gw-pages: 81,82 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 81 -->
+<!-- gw-order: 83 -->
 <!-- gw-type: body -->
 
 Der Wahn Norbert Hanolds, sagten wir, erfahre eine weitere Entwicklung durch einen Traum, der sich ihm mitten in seinen Bemühungen ereignet, eine Gangart wie die der Gradiva in den Straßen seines Heimatsortes nachzuweisen. Den Inhalt dieses Traumes können wir leicht in Kürze darstellen. Der Träumer befindet sich in Pompeji an jenem Tage, welcher der unglücklichen Stadt den Untergang brachte, macht die Schrecknisse mit, ohne selbst in Gefahr zu geraten, sieht dort plötzlich die Gradiva schreiten und versteht mit einem Male als ganz natürlich, da sie ja eine Pompejanerin sei, lebe sie in ihrer Vaterstadt und „ohne daß er’s geahnt habe, gleichzeitig mit ihm.“ Er wird von Angst um sie ergriffen, ruft sie an, worauf sie ihm flüchtig ihr Gesicht zuwendet. Doch geht sie, ohne auf ihn zu achten, weiter, legt sich an den Stufen des Apollotempels nieder, und wird vom Aschenregen verschüttet, nachdem ihr Gesicht sich entfärbt, wie wenn es sich zu weißem Marmor umwandelte, bis es völlig einem Steinbild gleicht. Beim Erwachen deutet er noch den Lärm der Großstadt, der an sein Bett dringt, in das Hilfegeschrei der verzweifelten Bewohner Pompejis und in das Getöse des wild erregten Meeres um. Das Gefühl, daß das, was er geträumt, sich wirklich mit ihm zugetragen, will ihn noch längere Zeit nach dem Erwachen nicht verlassen, und die Überzeugung, daß die Gradiva in Pompeji gelebt und an jenem Unglückstage gestorben sei, bleibt als neuer Ansatz an seinen Wahn von diesem Traume übrig.
-
-<!-- id: freud-07-03-0159 -->
-
-<a id="freud-07-03-0159"></a>
-
-<!-- gw-pages: 81 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 82 -->
-<!-- gw-note-anchor: freud-07-03-0078 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-03-0078) Vgl. Bruchstück einer Hysterie-Analyse 1905. &#91;Ges. Werke, Bd. V.&#93;
-
-<!-- id: freud-07-03-0160 -->
-
-<a id="freud-07-03-0160"></a>
-
-<!-- gw-pages: 81 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 83 -->
-<!-- gw-note-anchor: freud-07-03-0078 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-07-03-0078) Vgl. Breuer und Freud, Studien über Hysterie, 1895. &#91;Ges Werke, Bd. I&#93;.
 
 <!-- id: freud-07-03-0085 -->
 
@@ -940,18 +952,7 @@ Der Wahn Norbert Hanolds, sagten wir, erfahre eine weitere Entwicklung durch ein
 <!-- gw-order: 84 -->
 <!-- gw-type: body -->
 
-Weniger bequem wird es uns zu sagen, was der Dichter mit diesem Traum gewollt, und was ihn veranlaßt hat, die Entwicklung des Wahnes gerade an einen Traum zu knüpfen. Emsige Traumforscher haben zwar Beispiele genug gesammelt, wie Geistesstörung an Träume anknüpft und aus Träumen hervorgeht,[¹](#freud-07-03-0161) und auch in der Lebensgeschichte einzelner hervorragender Menschen sollen Impulse zu wichtigen Taten und Entschließungen durch Träume erzeugt worden sein. Aber unser Verständnis gewinnt gerade nicht viel durch diese Analogien; bleiben wir darum bei unserem Falle, bei dem vom Dichter fingierten Falle des Archäologen Norbert Hanold. An welchem Ende muß man einen solchen Traum wohl anfassen, um ihn in den Zusammenhang einzuflechten, wenn er nicht ein unnötiger Zierat der Darstellung bleiben soll?
-
-<!-- id: freud-07-03-0087 -->
-
-<a id="freud-07-03-0087"></a>
-
-<!-- gw-pages: 82,83 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 85 -->
-<!-- gw-type: body -->
-
-Ich kann mir etwa denken, daß ein Leser an dieser Stelle ausruft: Der Traum ist ja leicht zu erklären. Ein einfacher Angsttraum, veranlaßt durch den Lärm der Großstadt, der von dem mit seiner Pompejanerin beschäftigten Archäologen auf den Untergang Pompejis umgedeutet wird! Bei der allgemein herrschenden Geringschätzung für die Leistungen des Traumes pflegt man nämlich den Anspruch auf die Traumerklärung dahin einzuschränken, daß man für ein Stück des geträumten Inhaltes einen äußeren Reiz sucht, der sich etwa mit ihm deckt. Dieser äußere Anreiz zum Träumen wäre durch den Lärm gegeben, welcher den Schläfer weckt; das Interesse an diesem Traume wäre damit erledigt. Wenn wir nun einen Grund hätten anzunehmen, daß die Großstadt an diesem Morgen lärmender gewesen als sonst, wenn z. B. der Dichter nicht versäumt hätte uns mitzuteilen, daß Hanold diese Nacht gegen seine Gewohnheit bei geöffnetem Fenster geschlafen. Schade, daß der Dichter sich diese Mühe nicht gegeben hat! Und wenn ein Angsttraum nur etwas so Einfaches wäre! Nein, so einfach erledigt sich dies Interesse nicht.
+Weniger bequem wird es uns zu sagen, was der Dichter mit diesem Traum gewollt, und was ihn veranlaßt hat, die Entwicklung des Wahnes gerade an einen Traum zu knüpfen. Emsige Traumforscher haben zwar Beispiele genug gesammelt, wie Geistesstörung an Träume anknüpft und aus Träumen hervorgeht,[⁷](#freud-07-03-0161) und auch in der Lebensgeschichte einzelner hervorragender Menschen sollen Impulse zu wichtigen Taten und Entschließungen durch Träume erzeugt worden sein. Aber unser Verständnis gewinnt gerade nicht viel durch diese Analogien; bleiben wir darum bei unserem Falle, bei dem vom Dichter fingierten Falle des Archäologen Norbert Hanold. An welchem Ende muß man einen solchen Traum wohl anfassen, um ihn in den Zusammenhang einzuflechten, wenn er nicht ein unnötiger Zierat der Darstellung bleiben soll?
 
 <!-- id: freud-07-03-0161 -->
 
@@ -959,11 +960,24 @@ Ich kann mir etwa denken, daß ein Leser an dieser Stelle ausruft: Der Traum ist
 
 <!-- gw-pages: 82 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 86 -->
+<!-- gw-order: 85 -->
 <!-- gw-note-anchor: freud-07-03-0085 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-03-0085) Sante de Sanctis, Die Träume, 1901.
+> [7)](#freud-07-03-0085) Sante de Sanctis, Die Träume, 1901.
+
+<!-- id: freud-07-03-0087 -->
+
+<a id="freud-07-03-0087"></a>
+
+<!-- gw-pages: 82,83 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 86 -->
+<!-- gw-type: body -->
+
+Ich kann mir etwa denken, daß ein Leser an dieser Stelle ausruft: Der Traum ist ja leicht zu erklären. Ein einfacher Angsttraum, veranlaßt durch den Lärm der Großstadt, der von dem mit seiner Pompejanerin beschäftigten Archäologen auf den Untergang Pompejis umgedeutet wird! Bei der allgemein herrschenden Geringschätzung für die Leistungen des Traumes pflegt man nämlich den Anspruch auf die Traumerklärung dahin einzuschränken, daß man für ein Stück des geträumten Inhaltes einen äußeren Reiz sucht, der sich etwa mit ihm deckt. Dieser äußere Anreiz zum Träumen wäre durch den Lärm gegeben, welcher den Schläfer weckt; das Interesse an diesem Traume wäre damit erledigt. Wenn wir nun einen Grund hätten anzunehmen, daß die Großstadt an diesem Morgen lärmender gewesen als sonst, wenn z. B. der Dichter nicht versäumt hätte uns mitzuteilen, daß Hanold diese Nacht gegen seine Gewohnheit bei geöffnetem Fenster geschlafen. Schade, daß der Dichter sich diese Mühe nicht gegeben hat! Und wenn ein Angsttraum nur etwas so Einfaches wäre! Nein, so einfach erledigt sich dies Interesse nicht.
 
 <!-- id: freud-07-03-0088 -->
 
@@ -985,7 +999,7 @@ Die Anknüpfung an einen äußeren Sinnesreiz ist nichts Wesentliches für die T
 <!-- gw-order: 88 -->
 <!-- gw-type: body -->
 
-Vielleicht knüpfen wir an den Rückstand an, den der Traum im wachen Leben Hanolds zurückläßt. Es war bisher eine Phantasie von ihm gewesen, daß die Gradiva eine Pompejanerin gewesen sei. Jetzt wird ihm diese Annahme zur Gewißheit, und die zweite Gewißheit schließt sich daran, daß sie dort im Jahre 79 mit verschüttet worden sei.[¹](#freud-07-03-0162) Wehmütige Empfindungen begleiten diesen Fortschritt der Wahnbildung, wie ein Nachklang der Angst, die den Traum erfüllt hatte. Dieser neue Schmerz um die Gradiva will uns nicht recht begreiflich erscheinen; die Gradiva wäre doch heute auch seit vielen Jahrhunderten tot, selbst wenn sie im Jahre 79 ihr Leben vor dem Untergange gerettet hätte, oder sollte man in solcher Weise weder mit Norbert Hanold noch mit dem Dichter selbst rechten dürfen? Auch hier scheint kein Weg zur Aufklärung zu führen. Immerhin wollen wir uns anmerken, daß dem Zuwachs, den der Wahn aus diesem Traum bezieht, eine stark schmerzliche Gefühlsbetonung anhaftet.
+Vielleicht knüpfen wir an den Rückstand an, den der Traum im wachen Leben Hanolds zurückläßt. Es war bisher eine Phantasie von ihm gewesen, daß die Gradiva eine Pompejanerin gewesen sei. Jetzt wird ihm diese Annahme zur Gewißheit, und die zweite Gewißheit schließt sich daran, daß sie dort im Jahre 79 mit verschüttet worden sei.[⁸](#freud-07-03-0162) Wehmütige Empfindungen begleiten diesen Fortschritt der Wahnbildung, wie ein Nachklang der Angst, die den Traum erfüllt hatte. Dieser neue Schmerz um die Gradiva will uns nicht recht begreiflich erscheinen; die Gradiva wäre doch heute auch seit vielen Jahrhunderten tot, selbst wenn sie im Jahre 79 ihr Leben vor dem Untergange gerettet hätte, oder sollte man in solcher Weise weder mit Norbert Hanold noch mit dem Dichter selbst rechten dürfen? Auch hier scheint kein Weg zur Aufklärung zu führen. Immerhin wollen wir uns anmerken, daß dem Zuwachs, den der Wahn aus diesem Traum bezieht, eine stark schmerzliche Gefühlsbetonung anhaftet.
 
 <!-- id: freud-07-03-0162 -->
 
@@ -995,9 +1009,11 @@ Vielleicht knüpfen wir an den Rückstand an, den der Traum im wachen Leben Hano
 <!-- gw-status: collated -->
 <!-- gw-order: 89 -->
 <!-- gw-note-anchor: freud-07-03-0089 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-03-0089) Vgl. den Text der „Gradiva“, p. 15.
+> [8)](#freud-07-03-0089) Vgl. den Text der „Gradiva“, p. 15.
 
 <!-- id: freud-07-03-0091 -->
 
@@ -1085,7 +1101,7 @@ Obliegt uns etwa die Verpflichtung, jedes einzelne Stück des manifesten Traumin
 <!-- gw-order: 97 -->
 <!-- gw-type: body -->
 
-Der Traum Hanolds ist ja ein Angsttraum. Sein Inhalt ist schreckhaft, Angst wird vom Träumer im Schlafe verspürt, und schmerzliche Empfindungen bleiben nach ihm übrig. Das ist nun gar nicht bequem für unseren Erklärungsversuch; wir sind wiederum zu großen Anleihen bei der Lehre von der Traumdeutung genötigt. Diese mahnt uns dann, doch ja nicht in den Irrtum zu verfallen, die Angst, die man in einem Traum empfindet, von dem Inhalt des Traumes abzuleiten, den Trauminhalt doch nicht so zu behandeln wie einen Vorstellungsinhalt des wachen Lebens. Sie macht uns darauf aufmerksam, wie oft wir. die gräßlichsten Dinge träumen, ohne daß eine Spur von Angst dabei empfunden wird.. Vielmehr sei der wahre Sachverhalt ein ganz anderer, der nicht leicht zu erraten, aber sicher zu beweisen ist. Die Angst des Angsttraumes entspreche einem sexuellen Affekt, einer libidinösen Empfindung, wie überhaupt jede nervöse Angst, und sei durch den Prozeß der Verdrängung aus der Libido hervorgegangen.[¹](#freud-07-03-0163) Bei der Deutung des Traumes müsse man also die Angst durch sexuelle Erregtheit ersetzen. Die so entstandene Angst übe nun — nicht regelmäßig, aber häufig — einen auswählenden Einfluß auf den Trauminhalt aus und bringe Vorstellungselemente in den Traum, welche für die bewußte und mißverständliche Auffassung des Traumes zum Angstaffekt passend erscheinen. Dies sei, wie gesagt, keineswegs regelmäßig der Fall, denn es gebe genug Angstträume, in denen der Inhalt gar nicht schreckhaft ist, wo man sich also die verspürte Angst nicht bewußterweise erklären könne.
+Der Traum Hanolds ist ja ein Angsttraum. Sein Inhalt ist schreckhaft, Angst wird vom Träumer im Schlafe verspürt, und schmerzliche Empfindungen bleiben nach ihm übrig. Das ist nun gar nicht bequem für unseren Erklärungsversuch; wir sind wiederum zu großen Anleihen bei der Lehre von der Traumdeutung genötigt. Diese mahnt uns dann, doch ja nicht in den Irrtum zu verfallen, die Angst, die man in einem Traum empfindet, von dem Inhalt des Traumes abzuleiten, den Trauminhalt doch nicht so zu behandeln wie einen Vorstellungsinhalt des wachen Lebens. Sie macht uns darauf aufmerksam, wie oft wir. die gräßlichsten Dinge träumen, ohne daß eine Spur von Angst dabei empfunden wird.. Vielmehr sei der wahre Sachverhalt ein ganz anderer, der nicht leicht zu erraten, aber sicher zu beweisen ist. Die Angst des Angsttraumes entspreche einem sexuellen Affekt, einer libidinösen Empfindung, wie überhaupt jede nervöse Angst, und sei durch den Prozeß der Verdrängung aus der Libido hervorgegangen.[⁹](#freud-07-03-0163) Bei der Deutung des Traumes müsse man also die Angst durch sexuelle Erregtheit ersetzen. Die so entstandene Angst übe nun — nicht regelmäßig, aber häufig — einen auswählenden Einfluß auf den Trauminhalt aus und bringe Vorstellungselemente in den Traum, welche für die bewußte und mißverständliche Auffassung des Traumes zum Angstaffekt passend erscheinen. Dies sei, wie gesagt, keineswegs regelmäßig der Fall, denn es gebe genug Angstträume, in denen der Inhalt gar nicht schreckhaft ist, wo man sich also die verspürte Angst nicht bewußterweise erklären könne.
 
 <!-- id: freud-07-03-0163 -->
 
@@ -1095,9 +1111,11 @@ Der Traum Hanolds ist ja ein Angsttraum. Sein Inhalt ist schreckhaft, Angst wird
 <!-- gw-status: collated -->
 <!-- gw-order: 98 -->
 <!-- gw-note-anchor: freud-07-03-0098 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-03-0098) Über die Berechtigung von der Neurasthenie einen bestimmten Komplex als „Angstneurose‘‘ abzutrennen, 1895 &#91;Ges. Werke, Bd. I&#93;. Vgl. Traumdeutung, 1. Aufl., p- 344 (8. Aufl., p. 398).
+> [9)](#freud-07-03-0098) Über die Berechtigung von der Neurasthenie einen bestimmten Komplex als „Angstneurose‘‘ abzutrennen, 1895 &#91;Ges. Werke, Bd. I&#93;. Vgl. Traumdeutung, 1. Aufl., p. 344 (8. Aufl., p. 398).
 
 <!-- id: freud-07-03-0100 -->
 
@@ -1119,18 +1137,7 @@ Ich weiß, daß diese Aufklärung der Angst im Traume sehr befremdlich klingt un
 <!-- gw-order: 100 -->
 <!-- gw-type: body -->
 
-Ich meine, das klingt so weit ganz plausibel. Man könnte aber mit Recht die Forderung aufstellen, wenn erotische Wünsche den unentstellten Inhalt dieses Traumes bilden, so müsse man auch im umgeformten Traum wenigstens einen kenntlichen Rest derselben irgendwo versteckt aufzeigen können. Nun, vielleicht gelingt selbst dies mit Hilfe eines Hinweises aus der später folgenden Erzählung. Beim ersten Zusammentreffen mit der vermeintlichen Gradiva gedenkt Hanold dieses Traumes und richtet an die Erscheinung die Bitte, sich wieder so hinzulegen, wie er es damals gesehen.[¹](#freud-07-03-0164) Daraufhin aber erhebt sich die junge Dame entrüstet und verläßt ihren sonderbaren Partner, aus dessen wahnbeherrschten Reden sie den unziemlichen erotischen Wunsch herausgehört hat. Ich glaube, wir dürfen uns die Deutung der Gradiva zu eigen machen; eine größere Bestimmtheit für die Darstellung des erotischen Wunsches wird man auch von einem realen Traume nicht immer fordern dürfen.
-
-<!-- id: freud-07-03-0103 -->
-
-<a id="freud-07-03-0103"></a>
-
-<!-- gw-pages: 89,90 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 101 -->
-<!-- gw-type: body -->
-
-Somit hatte die Anwendung einiger Regeln der Traumdeutung auf den ersten Traum Hanolds den Erfolg gehabt, uns diesen Traum in seinen Hauptzügen verständlich zu machen und ihn in den Zusammenhang der Erzählung einzufügen. Er muß also wohl vom Dichter unter Beachtung dieser Regeln geschaffen worden sein? Man könnte nur noch eine Frage aufwerfen, warum der Dichter zur weiteren Entwicklung des Wahnes überhaupt einen Traum einführe. Nun, ich meine, das ist recht sinnreich komponiert und hält wiederum der Wirklichkeit die Treue. Wir haben schon gehört, daß in realen Krankheitsfällen eine Wahnbildung recht häufig an einen Traum anschließt, brauchen aber nach unseren Aufklärungen über das Wesen des Traumes kein neues Rätsel in diesem Sachverhalt zu finden. Traum und Wahn stammen aus derselben Quelle, vom Verdrängten her; der Traum ist der sozusagen physiologische Wahn des normalen Menschen. Ehe das Verdrängte stark genug geworden ist, um sich im Wachleben als Wahn durchzusetzen, kann es leicht seinen ersten Erfolg unter den günstigeren Umständen des Schlafzustandes in Gestalt eines nachhaltig wirkenden Traumes errungen haben. Während des Schlafes tritt nämlich, mit der Herabsetzung der seelischen Tätigkeit überhaupt, auch ein Nachlaß in der Stärke des Widerstandes ein, den die herrschenden psychischen Mächte dem Verdrängten entgegensetzen. Dieser Nachlaß ist es, der die Traumbildung ermöglicht, und darum wird der Traum für uns der beste Zugang zur Kenntnis des unbewußten Seelischen. Nur daß für gewöhnlich mit der Herstellung der psychischen Besetzungen des Wachens der Traum wieder verfliegt, der vom Unbewußten gewonnene Boden wieder geräumt wird.
+Ich meine, das klingt so weit ganz plausibel. Man könnte aber mit Recht die Forderung aufstellen, wenn erotische Wünsche den unentstellten Inhalt dieses Traumes bilden, so müsse man auch im umgeformten Traum wenigstens einen kenntlichen Rest derselben irgendwo versteckt aufzeigen können. Nun, vielleicht gelingt selbst dies mit Hilfe eines Hinweises aus der später folgenden Erzählung. Beim ersten Zusammentreffen mit der vermeintlichen Gradiva gedenkt Hanold dieses Traumes und richtet an die Erscheinung die Bitte, sich wieder so hinzulegen, wie er es damals gesehen.[¹⁰](#freud-07-03-0164) Daraufhin aber erhebt sich die junge Dame entrüstet und verläßt ihren sonderbaren Partner, aus dessen wahnbeherrschten Reden sie den unziemlichen erotischen Wunsch herausgehört hat. Ich glaube, wir dürfen uns die Deutung der Gradiva zu eigen machen; eine größere Bestimmtheit für die Darstellung des erotischen Wunsches wird man auch von einem realen Traume nicht immer fordern dürfen.
 
 <!-- id: freud-07-03-0164 -->
 
@@ -1138,11 +1145,24 @@ Somit hatte die Anwendung einiger Regeln der Traumdeutung auf den ersten Traum H
 
 <!-- gw-pages: 89 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 102 -->
+<!-- gw-order: 101 -->
 <!-- gw-note-anchor: freud-07-03-0101 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-03-0101) G. p. 70: Nein, gesprochen nicht. Aber ich rief dir zu, als du dich zum Schlafen hinlegtest, und stand dann bei dir — dein Gesicht war so ruhig-schön wie von Marmor. Darf ich dich bitten — leg’ es noch einmal wieder so auf die Stufe zurück.
+> [10)](#freud-07-03-0101) G. p. 70: Nein, gesprochen nicht. Aber ich rief dir zu, als du dich zum Schlafen hinlegtest, und stand dann bei dir — dein Gesicht war so ruhig-schön wie von Marmor. Darf ich dich bitten — leg’ es noch einmal wieder so auf die Stufe zurück.
+
+<!-- id: freud-07-03-0103 -->
+
+<a id="freud-07-03-0103"></a>
+
+<!-- gw-pages: 89,90 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 102 -->
+<!-- gw-type: body -->
+
+Somit hatte die Anwendung einiger Regeln der Traumdeutung auf den ersten Traum Hanolds den Erfolg gehabt, uns diesen Traum in seinen Hauptzügen verständlich zu machen und ihn in den Zusammenhang der Erzählung einzufügen. Er muß also wohl vom Dichter unter Beachtung dieser Regeln geschaffen worden sein? Man könnte nur noch eine Frage aufwerfen, warum der Dichter zur weiteren Entwicklung des Wahnes überhaupt einen Traum einführe. Nun, ich meine, das ist recht sinnreich komponiert und hält wiederum der Wirklichkeit die Treue. Wir haben schon gehört, daß in realen Krankheitsfällen eine Wahnbildung recht häufig an einen Traum anschließt, brauchen aber nach unseren Aufklärungen über das Wesen des Traumes kein neues Rätsel in diesem Sachverhalt zu finden. Traum und Wahn stammen aus derselben Quelle, vom Verdrängten her; der Traum ist der sozusagen physiologische Wahn des normalen Menschen. Ehe das Verdrängte stark genug geworden ist, um sich im Wachleben als Wahn durchzusetzen, kann es leicht seinen ersten Erfolg unter den günstigeren Umständen des Schlafzustandes in Gestalt eines nachhaltig wirkenden Traumes errungen haben. Während des Schlafes tritt nämlich, mit der Herabsetzung der seelischen Tätigkeit überhaupt, auch ein Nachlaß in der Stärke des Widerstandes ein, den die herrschenden psychischen Mächte dem Verdrängten entgegensetzen. Dieser Nachlaß ist es, der die Traumbildung ermöglicht, und darum wird der Traum für uns der beste Zugang zur Kenntnis des unbewußten Seelischen. Nur daß für gewöhnlich mit der Herstellung der psychischen Besetzungen des Wachens der Traum wieder verfliegt, der vom Unbewußten gewonnene Boden wieder geräumt wird.
 
 <!-- id: freud-07-03-0165 -->
 

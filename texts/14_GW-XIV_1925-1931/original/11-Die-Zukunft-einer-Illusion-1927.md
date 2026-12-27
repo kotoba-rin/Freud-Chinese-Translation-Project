@@ -614,6 +614,8 @@ Der zweite Versuch ist der der Philosophie des „Als ob“. Er führt aus, daß
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
 <!-- gw-note-anchor: freud-14-11-0053 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-11-0053) Ich hoffe kein Unrecht zu begehen, wenn ich den Philosophen des „Als ob“ eine Ansicht vertreten lasse, die auch anderen Denkern nicht fremd ist. Vgl. H. Vaihinger, Die Philosophie des Als ob. Siebente und achte Auflage 1922, S. 68: „Wir ziehen in den Kreis der Fiktion nicht nur gleichgiltige, theoretische Operationen herein, sondern Begriffsgebilde, welche die edelsten Menschen ersonnen haben, an denen das Herz des edleren Teiles der Menschheit hängt und welche diese sich nicht entreißen läßt. Wir wollen das auch gar nicht tun — als praktische Fiktion lassen wir das alles bestehen, als theoretische Wahrheit aber stirbt es dahin.“
@@ -1166,7 +1168,21 @@ Sie sollen mich nicht für Ihre Kritik unzugänglich finden. Ich weiß, wie schw
 <!-- gw-order: 105 -->
 <!-- gw-type: body -->
 
-Und bei zwei Punkten muß ich noch verweilen. Erstens, die Schwäche meiner Position bedeutet keine Stärkung der Ihrigen. Ich meine, Sie verteidigen eine verlorene Sache. Wir mögen noch so oft betonen, der menschliche Intellekt sei kraftlos im Vergleich zum menschlichen Triebleben, und Recht damit haben. Aber es ist doch etwas Besonderes um diese Schwäche; die Stimme des Intellekts ist leise, aber sie ruht nicht, ehe sie sich Gehör geschafft hat. Am Ende, nach unzählig oft wiederholten Abweisungen, findet sie es doch. Dies ist einer der wenigen Punkte, in denen man für die Zukunft der Menschheit optimistisch sein darf, aber er bedeutet an sich nicht wenig. An ihn kann man noch andere Hoffnungen anknüpfen. Der Primat des Intellekts liegt gewiß in weiter, weiter, aber wahrscheinlich doch nicht in unendlicher Ferne. Und da er sich voraussichtlich dieselben Ziele setzen wird, deren Verwirklichung Sie von Ihrem Gott erwarten — in menschlicher Ermäßigung natürlich, soweit die äußere Realität, die Ἀνάγκη, es gestattet —: die Menschenliebe und die Einschränkung des Leidens, dürfen wir uns sagen, daß unsere Gegnerschaft nur eine einstweilige ist, keine unversöhnliche. Wir erhoffen dasselbe, aber Sie sind ungeduldiger, anspruchsvoller und — warum soll ich es nicht sagen? — selbstsüchtiger als ich und die Meinigen. Sie wollen die Seligkeit gleich nach dem Tod beginnen lassen, verlangen von ihr das Unmögliche und wollen den Anspruch der Einzelpersonen nicht aufgeben. Unser Gott Λόγος[¹](#freud-14-11-0121) wird von diesen Wünschen verwirklichen, was die Natur außer uns gestattet, aber sehr allmählich, erst in unabsehbarer Zukunft und für neue Menschenkinder. Eine Entschädigung für uns, die wir schwer am Leben leiden, verspricht er nicht. Auf dem Wege zu diesem fernen Ziel müssen Ihre religiösen Lehren fallen gelassen werden, gleichgiltig ob die ersten Versuche mißlingen, gleichgiltig ob sich die ersten Ersatzbildungen als haltlos erweisen. Sie wissen warum; auf die Dauer kann der Vernunft und der Erfahrung nichts widerstehen, und der Widerspruch der Religion gegen beide ist allzu greifbar. Auch die geläuterten religiösen Ideen können sich diesem Schicksal nicht entziehen, solange sie noch etwas vom Trostgehalt der Religion retten wollen. Freilich, wenn sie sich auf die Behauptung eines höheren geistigen Wesens einschränken, dessen Eigenschaften unbestimmbar, dessen Absichten unerkennbar sind, dann sind sie gegen den Einspruch der Wissenschaft gefeit, dann werden sie aber auch vom Interesse der Menschen verlassen.
+Und bei zwei Punkten muß ich noch verweilen. Erstens, die Schwäche meiner Position bedeutet keine Stärkung der Ihrigen. Ich meine, Sie verteidigen eine verlorene Sache. Wir mögen noch so oft betonen, der menschliche Intellekt sei kraftlos im Vergleich zum menschlichen Triebleben, und Recht damit haben. Aber es ist doch etwas Besonderes um diese Schwäche; die Stimme des Intellekts ist leise, aber sie ruht nicht, ehe sie sich Gehör geschafft hat. Am Ende, nach unzählig oft wiederholten Abweisungen, findet sie es doch. Dies ist einer der wenigen Punkte, in denen man für die Zukunft der Menschheit optimistisch sein darf, aber er bedeutet an sich nicht wenig. An ihn kann man noch andere Hoffnungen anknüpfen. Der Primat des Intellekts liegt gewiß in weiter, weiter, aber wahrscheinlich doch nicht in unendlicher Ferne. Und da er sich voraussichtlich dieselben Ziele setzen wird, deren Verwirklichung Sie von Ihrem Gott erwarten — in menschlicher Ermäßigung natürlich, soweit die äußere Realität, die Ἀνάγκη, es gestattet —: die Menschenliebe und die Einschränkung des Leidens, dürfen wir uns sagen, daß unsere Gegnerschaft nur eine einstweilige ist, keine unversöhnliche. Wir erhoffen dasselbe, aber Sie sind ungeduldiger, anspruchsvoller und — warum soll ich es nicht sagen? — selbstsüchtiger als ich und die Meinigen. Sie wollen die Seligkeit gleich nach dem Tod beginnen lassen, verlangen von ihr das Unmögliche und wollen den Anspruch der Einzelpersonen nicht aufgeben. Unser Gott Λόγος[²](#freud-14-11-0121) wird von diesen Wünschen verwirklichen, was die Natur außer uns gestattet, aber sehr allmählich, erst in unabsehbarer Zukunft und für neue Menschenkinder. Eine Entschädigung für uns, die wir schwer am Leben leiden, verspricht er nicht. Auf dem Wege zu diesem fernen Ziel müssen Ihre religiösen Lehren fallen gelassen werden, gleichgiltig ob die ersten Versuche mißlingen, gleichgiltig ob sich die ersten Ersatzbildungen als haltlos erweisen. Sie wissen warum; auf die Dauer kann der Vernunft und der Erfahrung nichts widerstehen, und der Widerspruch der Religion gegen beide ist allzu greifbar. Auch die geläuterten religiösen Ideen können sich diesem Schicksal nicht entziehen, solange sie noch etwas vom Trostgehalt der Religion retten wollen. Freilich, wenn sie sich auf die Behauptung eines höheren geistigen Wesens einschränken, dessen Eigenschaften unbestimmbar, dessen Absichten unerkennbar sind, dann sind sie gegen den Einspruch der Wissenschaft gefeit, dann werden sie aber auch vom Interesse der Menschen verlassen.
+
+<!-- id: freud-14-11-0121 -->
+
+<a id="freud-14-11-0121"></a>
+
+<!-- gw-pages: 378 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 106 -->
+<!-- gw-note-anchor: freud-14-11-0104 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-14-11-0104) Das Götterpaar Aoyoc-’Avayxn des Holländers Multatuli..
 
 <!-- id: freud-14-11-0105 -->
 
@@ -1174,7 +1190,7 @@ Und bei zwei Punkten muß ich noch verweilen. Erstens, die Schwäche meiner Posi
 
 <!-- gw-pages: 378 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 106 -->
+<!-- gw-order: 107 -->
 <!-- gw-type: body -->
 
 Und zweitens: Beachten Sie die Verschiedenheit Ihres und meines Verhaltens gegen die Illusion. Sie müssen die religiöse Illusion mit allen Ihren Kräften verteidigen; wenn sie entwertet wird, — und sie ist wahrlich bedroht genug, — dann stürzt Ihre Welt zusammen, es bleibt Ihnen nichts übrig, als an allem zu verzweifeln, an der Kultur und an der Zukunft der Menschheit. Von dieser Leibeigenschaft bin ich, sind wir frei. Da wir bereit sind, auf ein gutes Stück unserer infantilen Wünsche zu verzichten, können wir es vertragen, wenn sich einige unserer Erwartungen als Illusionen herausstellen.
@@ -1185,22 +1201,10 @@ Und zweitens: Beachten Sie die Verschiedenheit Ihres und meines Verhaltens gegen
 
 <!-- gw-pages: 378,379,380 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 107 -->
+<!-- gw-order: 108 -->
 <!-- gw-type: body -->
 
 Die vom Druck der religiösen Lehren befreite Erziehung wird vielleicht nicht viel am psychologischen Wesen des Menschen ändern, unser Gott Λόγος ist vielleicht nicht sehr allmächtig, kann nur einen kleinen Teil von dem erfüllen, was seine Vorgänger versprochen haben. Wenn wir es einsehen müssen, werden wir es in Ergebung hinnehmen. Das Interesse an Welt und Leben werden wir darum nicht verlieren, denn wir haben an einer Stelle einen sicheren Anhalt, der Ihnen fehlt. Wir glauben daran, daß es der wissenschaftlichen Arbeit möglich ist, etwas über die Realität der Welt zu erfahren, wodurch wir unsere Macht steigern und wonach wir unser Leben einrichten können. Wenn dieser Glaube eine Illusion ist, dann sind wir in derselben Lage wie Sie, aber die Wissenschaft hat uns durch zahlreiche und bedeutsame Erfolge den Beweis erbracht, daß sie keine Illusion ist. Sie hat viele offene und noch mehr verkappte Feinde unter denen, die ihr nicht verzeihen können, daß sie den religiösen Glauben entkräftet hat und ihn zu stürzen droht. Man wirft ihr vor, wie wenig sie uns gelehrt und wie unvergleichlich mehr sie im Dunkel gelassen hat. Aber dabei vergißt man, wie jung sie ist, wie beschwerlich ihre Anfänge waren und wie verschwindend klein der Zeitraum, seitdem der menschliche Intellekt für ihre Aufgaben erstarkt ist. Fehlen wir nicht alle darin, daß wir unseren Urteilen zu kurze Zeiträume zugrunde legen? Wir sollten uns an den Geologen ein Beispiel nehmen. Man beklagt sich über die Unsicherheit der Wissenschaft, daß sie heute als Gesetz verkündet, was die nächste Generation als Irrtum erkennt und durch ein neues Gesetz von ebenso kurzer Geltungsdauer ablöst. Aber das ist ungerecht und zum Teil unwahr. Die Wandlungen der wissenschaftlichen Meinungen sind Entwicklung, Fortschritt und nicht Umsturz. Ein Gesetz, das man zunächst für unbedingt giltig gehalten hat, erweist sich als Spezialfall einer umfassenderen Gesetzmäßigkeit oder wird eingeschränkt durch ein anderes Gesetz, das man erst später kennen lernt; eine rohe Annäherung an die Wahrheit wird ersetzt durch eine sorgfältiger angepaßte, die ihrerseits wieder eine weitere Vervollkommnung erwartet. Auf verschiedenen Gebieten hat man eine Phase der Forschung noch nicht überwunden, in der man Annahmen versucht, die man bald als unzulänglich verwerfen muß; auf anderen gibt es aber bereits einen gesicherten und fast unveränderlichen Kern von Erkenntnis. Man hat endlich versucht, die wissenschaftliche Bemühung radikal zu entwerten durch die Erwägung, daß sie, an die Bedingungen unserer eigenen Organisation gebunden, nichts anderes als subjektive Ergebnisse liefern kann, während ihr die wirkliche Natur der Dinge außer uns unzugänglich bleibt. Dabei setzt man sich über einige Momente hinweg, die für die Auffassung der wissenschaftlichen Arbeit entscheidend sind, daß unsere Organisation, d. h. unser seelischer Apparat, eben im Bemühen um die Erkundung der Außenwelt entwickelt worden ist, also ein Stück Zweckmäßigkeit in seiner Struktur realisiert haben muß, daß er selbst ein Bestandteil jener Welt ist, die wir erforschen sollen, und daß er solche Erforschung sehr wohl zuläßt, daß die Aufgabe der Wissenschaft voll umschrieben ist, wenn wir sie darauf einschränken zu zeigen, wie uns die Welt infolge der Eigenart unserer Organisation erscheinen muß, daß die endlichen Resultate der Wissenschaft gerade wegen der Art ihrer Erwerbung nicht nur durch unsere Organisation bedingt sind, sondern auch durch das, was auf diese Organisation gewirkt hat, und endlich, daß das Problem einer Weltbeschaffenheit ohne Rücksicht auf unseren wahrnehmenden seelischen Apparat eine leere Abstraktion ist, ohne praktisches Interesse.
-
-<!-- id: freud-14-11-0121 -->
-
-<a id="freud-14-11-0121"></a>
-
-<!-- gw-pages: 378 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 108 -->
-<!-- gw-note-anchor: freud-14-11-0104 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-14-11-0104) Das Götterpaar Aoyoc-’Avayxn des Holländers Multatuli..
 
 <!-- id: freud-14-11-0107 -->
 

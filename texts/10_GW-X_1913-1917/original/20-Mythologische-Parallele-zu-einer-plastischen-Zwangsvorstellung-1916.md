@@ -56,25 +56,27 @@ Zur Erläuterung dieser mehr als gewöhnlich tollen Symptombildung ist zu bemerk
 
 Die Anbringung der Gesichtszüge auf dem Bauche der Spottfigur erschien mir zunächst sehr sonderbar. Ich erinnerte mich aber bald, ähnliches an französischen Karikaturen gesehen zu haben.[¹](#freud-10-20-0007) Der Zufall hat mich dann mit einer antiken Darstellung bekannt gemacht, die volle Übereinstimmung mit dem Zwangsbild meines Patienten zeigt.
 
-<!-- id: freud-10-20-0005 -->
-
-<a id="freud-10-20-0005"></a>
-
-<!-- gw-pages: 399,400 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 5 -->
-<!-- gw-type: body -->
-
-Nach der griechischen Sage war Demeter auf der Suche nach ihrer geraubten Tochter nach Eleusis gekommen, fand Aufnahme bei Dysaules und seiner Frau Baubo, verweigerte aber in ihrer tiefen Trauer, Speise und Trank zu berühren. Da brachte sie die Wirtin Baubo zum Lachen, indem sie plötzlich ihr Kleid aufhob und ihren Leib enthüllte. Die Diskussion dieser Anekdote, die wahrscheinlich ein nicht mehr verstandenes magisches Zeremoniell erklären soll, findet sich im vierten Bande des Werkes „Cultes, Mythes et Religions“, 1912, von Salomon Reinach. Ebendort wird auch erwähnt, daß sich bei den Ausgrabungen des kleinasiatischen Priene Terrakotten gefunden haben, welche diese Baubo darstellen. Sie zeigen einen Frauenleib ohne Kopf und Brust, auf dessen Bauch ein Gesicht gebildet ist; der aufgehobene Rock umrahmt dieses Gesicht wie eine Haarkrone. (S. Reinach, 1. c. p. 117.)
-
 <!-- id: freud-10-20-0007 -->
 
 <a id="freud-10-20-0007"></a>
 
 <!-- gw-pages: 399 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-10-20-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-20-0004) Vgl.: Das unanständige Albion, Karikatur von Jean Veber aus dem Jahre 1901 auf England in Eduard Fuchs: Das erotische Element in der Karikatur, 1904.
+
+<!-- id: freud-10-20-0005 -->
+
+<a id="freud-10-20-0005"></a>
+
+<!-- gw-pages: 399,400 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 6 -->
+<!-- gw-type: body -->
+
+Nach der griechischen Sage war Demeter auf der Suche nach ihrer geraubten Tochter nach Eleusis gekommen, fand Aufnahme bei Dysaules und seiner Frau Baubo, verweigerte aber in ihrer tiefen Trauer, Speise und Trank zu berühren. Da brachte sie die Wirtin Baubo zum Lachen, indem sie plötzlich ihr Kleid aufhob und ihren Leib enthüllte. Die Diskussion dieser Anekdote, die wahrscheinlich ein nicht mehr verstandenes magisches Zeremoniell erklären soll, findet sich im vierten Bande des Werkes „Cultes, Mythes et Religions“, 1912, von Salomon Reinach. Ebendort wird auch erwähnt, daß sich bei den Ausgrabungen des kleinasiatischen Priene Terrakotten gefunden haben, welche diese Baubo darstellen. Sie zeigen einen Frauenleib ohne Kopf und Brust, auf dessen Bauch ein Gesicht gebildet ist; der aufgehobene Rock umrahmt dieses Gesicht wie eine Haarkrone. (S. Reinach, 1. c. p. 117.)

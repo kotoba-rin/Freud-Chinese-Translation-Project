@@ -54,7 +54,7 @@ Für diesen Typus, an dem wohl die Mehrzahl der Menschen Anteil hat, beginnt die
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
-Wo diese in genügend starker Ausbildung vorhanden sind, besteht die Gefahr, daß die Libido introvertiert werde.[¹](#freud-08-14-0014) Sie wendet sich von der Realität ab, welche durch die hartnäckige Versagung an Wert für das Individuum verloren hat, wendet sich dem Phantasieleben zu, in welchem sie neue Wunschbildungen schafft und die Spuren früherer, vergessener Wunschbildungen wiederbelebt. Infolge des innigen Zusammenhanges der Phantasietätigkeit mit dem in jedem Individuum vorhandenen infantilen, verdrängten und unbewußt gewordenen Material und dank der Ausnahmsstellung gegen die Realitätsprüfung, die dem Phantasieleben eingeräumt ist,[¹](#freud-08-14-0015) kann die Libido nun weiter rückläufig werden, auf dem Wege der Regression infantile Bahnen auffinden und ihnen entsprechende Ziele anstreben. Wenn diese Strebungen, die mit dem aktuellen Zustand der Individualität unverträglich sind, genug Intensität erworben haben, muß es zum Konflikt zwischen ihnen und dem andern Anteil der Persönlichkeit kommen, welcher in Relation zur Realität geblieben ist. Dieser Konflikt wird durch Symptombildungen gelöst und geht in manifeste Erkrankung aus. Daß der ganze Prozeß von der realen Versagung ausgegangen ist, spiegelt sich in dem Ergebnis wider, daß die Symptome, mit denen der Boden der Realität wieder erreicht wird, Ersatzbefriedigungen darstellen.
+Wo diese in genügend starker Ausbildung vorhanden sind, besteht die Gefahr, daß die Libido introvertiert werde.[¹](#freud-08-14-0014) Sie wendet sich von der Realität ab, welche durch die hartnäckige Versagung an Wert für das Individuum verloren hat, wendet sich dem Phantasieleben zu, in welchem sie neue Wunschbildungen schafft und die Spuren früherer, vergessener Wunschbildungen wiederbelebt. Infolge des innigen Zusammenhanges der Phantasietätigkeit mit dem in jedem Individuum vorhandenen infantilen, verdrängten und unbewußt gewordenen Material und dank der Ausnahmsstellung gegen die Realitätsprüfung, die dem Phantasieleben eingeräumt ist,[²](#freud-08-14-0015) kann die Libido nun weiter rückläufig werden, auf dem Wege der Regression infantile Bahnen auffinden und ihnen entsprechende Ziele anstreben. Wenn diese Strebungen, die mit dem aktuellen Zustand der Individualität unverträglich sind, genug Intensität erworben haben, muß es zum Konflikt zwischen ihnen und dem andern Anteil der Persönlichkeit kommen, welcher in Relation zur Realität geblieben ist. Dieser Konflikt wird durch Symptombildungen gelöst und geht in manifeste Erkrankung aus. Daß der ganze Prozeß von der realen Versagung ausgegangen ist, spiegelt sich in dem Ergebnis wider, daß die Symptome, mit denen der Boden der Realität wieder erreicht wird, Ersatzbefriedigungen darstellen.
 
 <!-- id: freud-08-14-0014 -->
 
@@ -64,20 +64,11 @@ Wo diese in genügend starker Ausbildung vorhanden sind, besteht die Gefahr, da�
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-08-14-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-08-14-0004) Nach einem von C. G. Jung eingeführten Terminus.
-
-<!-- id: freud-08-14-0005 -->
-
-<a id="freud-08-14-0005"></a>
-
-<!-- gw-pages: 324 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 6 -->
-<!-- gw-type: body -->
-
-b) Der zweite Typus der Erkrankungsveranlassung ist keineswegs so augenfällig wie der erste und konnte wirklich erst durch eindringende analytische Studien im Anschluß an die Komplexlehre der Züricher Schule aufgedeckt werden.[²](#freud-08-14-0016) Das Individuum erkrankt hier nicht infolge einer Veränderung in der Außenwelt, welche an die Stelle der Befriedigung die Versagung gesetzt hat, sondern infolge einer inneren Bemühung, um sich die in der Realität zugängliche Befriedigung zu holen. Es erkrankt an dem Versuch, sich der Realität anzupassen und die Realforderung zu erfüllen, wobei es auf unüberwindliche innere Schwierigkeiten stößt.
 
 <!-- id: freud-08-14-0015 -->
 
@@ -85,11 +76,24 @@ b) Der zweite Typus der Erkrankungsveranlassung ist keineswegs so augenfällig w
 
 <!-- gw-pages: 324 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 6 -->
 <!-- gw-note-anchor: freud-08-14-0004 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-14-0004) Vgl. meine „Formulierungen über die zwei Prinzipien des psychischen Geschehens“. &#91;Dieser Band S. 229 ff.&#93;
+> [2)](#freud-08-14-0004) Vgl. meine „Formulierungen über die zwei Prinzipien des psychischen Geschehens“. &#91;Dieser Band S. 229 ff.&#93;
+
+<!-- id: freud-08-14-0005 -->
+
+<a id="freud-08-14-0005"></a>
+
+<!-- gw-pages: 324 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 7 -->
+<!-- gw-type: body -->
+
+b) Der zweite Typus der Erkrankungsveranlassung ist keineswegs so augenfällig wie der erste und konnte wirklich erst durch eindringende analytische Studien im Anschluß an die Komplexlehre der Züricher Schule aufgedeckt werden.[³](#freud-08-14-0016) Das Individuum erkrankt hier nicht infolge einer Veränderung in der Außenwelt, welche an die Stelle der Befriedigung die Versagung gesetzt hat, sondern infolge einer inneren Bemühung, um sich die in der Realität zugängliche Befriedigung zu holen. Es erkrankt an dem Versuch, sich der Realität anzupassen und die Realforderung zu erfüllen, wobei es auf unüberwindliche innere Schwierigkeiten stößt.
 
 <!-- id: freud-08-14-0016 -->
 
@@ -99,9 +103,11 @@ b) Der zweite Typus der Erkrankungsveranlassung ist keineswegs so augenfällig w
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
 <!-- gw-note-anchor: freud-08-14-0005 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-08-14-0005) Vgl. Jung, Die Bedeutung des Vaters für das Schicksal des Einzelnen. Jahrbuch für Psychoanalyse I, 1909.
+> [3)](#freud-08-14-0005) Vgl. Jung, Die Bedeutung des Vaters für das Schicksal des Einzelnen. Jahrbuch für Psychoanalyse I, 1909.
 
 <!-- id: freud-08-14-0006 -->
 

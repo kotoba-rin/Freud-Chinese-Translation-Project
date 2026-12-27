@@ -34,63 +34,57 @@ GW XIV, 543–550 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 
 Der Goethe-Preis der Stadt Frankfurt a. M. wurde dem Verfasser im Jahre 1930 verliehen. Der Sekretär des Kuratoriums des Goethe-Preises, Dr. Alfons Paquet, hat den Verfasser in einem vom 26. Juli 1930 datierten Schreiben von der Verleihung in Kenntnis gesetzt;[¹](#freud-14-19-0028) nachfolgend die Antwort des Verfassers vom 5. August 1930 sowie die Ansprache im Frankfurter Goethe-Haus, die am 28. August 1930 von Anna Freud verlesen wurde.
 
-<!-- id: freud-14-19-0002 -->
-
-<a id="freud-14-19-0002"></a>
-
-<!-- gw-pages: 545,546 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 3 -->
-<!-- gw-type: body -->
-
-Ich bin durch öffentliche Ehrungen nicht verwöhnt worden und habe mich darum so eingerichtet, daß ich solche entbehren konnte. Ich mag aber nicht bestreiten, daß mich die Verleihung des Goethe-Preises der Stadt Frankfurt sehr erfreut hat. Es ist etwas an ihm, was die Phantasie besonders erwärmt und eine seiner Bestimmungen räumt die Demütigung weg, die sonst durch solche Auszeichnungen mitbedingt wird.
-
 <!-- id: freud-14-19-0028 -->
 
 <a id="freud-14-19-0028"></a>
 
 <!-- gw-pages: 545 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 4 -->
+<!-- gw-order: 3 -->
 <!-- gw-note-anchor: freud-14-19-0027 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-19-0027) In diesem Schreiben heißt es unter anderm:
+>
+> <!-- id: freud-14-19-0029 -->
+> <!-- gw-pages: 545 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 4 -->
+> <!-- gw-note-anchor: freud-14-19-0027 -->
+> <!-- gw-note-head: freud-14-19-0028 -->
+> <!-- gw-type: note -->
+> <a id="freud-14-19-0029"></a>„. . . Nach der Ordnung für die Verleihung des Goethe-Preises soll der Preis einer mit ihrem Schaffen bereits zur Geltung gelangten Persönlichkeit zuerkannt werden, deren schöpferisches Wirken einer dem Andenken Goethes gewidmeten Ehrung würdig ist....
+>
+> <!-- id: freud-14-19-0030 -->
+> <!-- gw-pages: 545,546 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 5 -->
+> <!-- gw-note-anchor: freud-14-19-0027 -->
+> <!-- gw-note-head: freud-14-19-0028 -->
+> <!-- gw-type: note -->
+> <a id="freud-14-19-0030"></a>Indem das Kuratorium Ihnen, sehr verehrter Herr Professor, den Preis zuerkennt, wünscht es die hohe Wertung zum Ausdruck zu bringen, die es den umwälzenden Wirkungen der von Ihnen geschaffenen neuen Forschungsformen auf die gestaltenden Kräfte unserer Zeit beimißt. In streng naturwissenschaftlicher Methode, zugleich in kühner Deutung der von Dichtern geprägten Gleichnisse hat Ihre Forschung einen Zugang zu den Triebkräften der Seele gebahnt und dadurch die Möglichkeit geschaffen, Entstehen und Aufbau vieler Kulturformen in ihrer ‚Wurzel zu verstehen und Krankheiten zu heilen, zu denen die ärztliche Kunst bisher den Schlüssel nicht besaß. Ihre Psychologie hat aber nicht nur die ärztliche Wissenschaft, sondern auch die Vorstellungswelt der Künstler und Seelsorger, der Geschichtsschreiber und Erzieher aufgewühlt und bereichert. Über die Gefahren monomanischer Selbstzergliederung und über alle Unterschiede geistiger Richtungen hinweg lieferte Ihr Werk die Grundlage eines erneuerten, besseren Verständnisses der Völker. Wie nach Ihrer eigenen Mitteilung die frühesten Anfänge Ihrer wissenschaftlichen Studien auf einen Vortrag von Goethes Aufsatz „Die Natur“ zurückgehen, so ist im Letzten auch der durch ihre Forschungsweise geförderte, gleichsam mephistophelische Zug zum schonungslosen Zerreißen aller Schleier der unzertrennliche Begleiter der Faustischen Unersättlichkeit und Ehrfurcht vor den im Unbewußten schlummernden bildnerischschöpferischen Gewalten. Die Ihnen zugedachte Ehrung gilt im gleichen Maße dem Gelehrten wie auch dem Schriftsteller und dem Kämpfer, der in unserer, von brennenden Fragen bewegten Zeit dasteht als ein Hinweis auf eine der lebendigsten Seiten des Goetheschen Wesens.
+>
+> <!-- id: freud-14-19-0031 -->
+> <!-- gw-pages: 546 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 6 -->
+> <!-- gw-note-anchor: freud-14-19-0027 -->
+> <!-- gw-note-head: freud-14-19-0028 -->
+> <!-- gw-type: note -->
+> <a id="freud-14-19-0031"></a>Der Punkt 4 der vom Magistrat der Stadt Frankfurt errichteten Ordnung lautet: Die festliche Verleihung des Goethe-Preises geschieht jeweils am 28. August im Goethe-Haus, und zwar im Beisein der mit dem Preis ausgezeichneten Persönlichkeit ... .&#42;
 
-<!-- gw-navigation -->
-[↪](#freud-14-19-0029) [↪](#freud-14-19-0030) [↪](#freud-14-19-0031)
+<!-- id: freud-14-19-0002 -->
 
-<!-- id: freud-14-19-0029 -->
-
-<a id="freud-14-19-0029"></a>
-
-<!-- gw-pages: 545 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 5 -->
-<!-- gw-note-anchor: freud-14-19-0027 -->
-<!-- gw-note-head: freud-14-19-0028 -->
-<!-- gw-type: note -->
-
-> „. . . Nach der Ordnung für die Verleihung des Goethe-Preises soll der Preis einer mit ihrem Schaffen bereits zur Geltung gelangten Persönlichkeit zuerkannt werden, deren schöpferisches Wirken einer dem Andenken Goethes gewidmeten Ehrung würdig ist....
-
-<!-- gw-navigation -->
-[↩](#freud-14-19-0028)
-
-<!-- id: freud-14-19-0030 -->
-
-<a id="freud-14-19-0030"></a>
+<a id="freud-14-19-0002"></a>
 
 <!-- gw-pages: 545,546 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
-<!-- gw-note-anchor: freud-14-19-0027 -->
-<!-- gw-note-head: freud-14-19-0028 -->
-<!-- gw-type: note -->
+<!-- gw-order: 7 -->
+<!-- gw-type: body -->
 
-> Indem das Kuratorium Ihnen, sehr verehrter Herr Professor, den Preis zuerkennt, wünscht es die hohe Wertung zum Ausdruck zu bringen, die es den umwälzenden Wirkungen der von Ihnen geschaffenen neuen Forschungsformen auf die gestaltenden Kräfte unserer Zeit beimißt. In streng naturwissenschaftlicher Methode, zugleich in kühner Deutung der von Dichtern geprägten Gleichnisse hat Ihre Forschung einen Zugang zu den Triebkräften der Seele gebahnt und dadurch die Möglichkeit geschaffen, Entstehen und Aufbau vieler Kulturformen in ihrer ‚Wurzel zu verstehen und Krankheiten zu heilen, zu denen die ärztliche Kunst bisher den Schlüssel nicht besaß. Ihre Psychologie hat aber nicht nur die ärztliche Wissenschaft, sondern auch die Vorstellungswelt der Künstler und Seelsorger, der Geschichtsschreiber und Erzieher aufgewühlt und bereichert. Über die Gefahren monomanischer Selbstzergliederung und über alle Unterschiede geistiger Richtungen hinweg lieferte Ihr Werk die Grundlage eines erneuerten, besseren Verständnisses der Völker. Wie nach Ihrer eigenen Mitteilung die frühesten Anfänge Ihrer wissenschaftlichen Studien auf einen Vortrag von Goethes Aufsatz „Die Natur“ zurückgehen, so ist im Letzten auch der durch ihre Forschungsweise geförderte, gleichsam mephistophelische Zug zum schonungslosen Zerreißen aller Schleier der unzertrennliche Begleiter der Faustischen Unersättlichkeit und Ehrfurcht vor den im Unbewußten schlummernden bildnerischschöpferischen Gewalten. Die Ihnen zugedachte Ehrung gilt im gleichen Maße dem Gelehrten wie auch dem Schriftsteller und dem Kämpfer, der in unserer, von brennenden Fragen bewegten Zeit dasteht als ein Hinweis auf eine der lebendigsten Seiten des Goetheschen Wesens.
-
-<!-- gw-navigation -->
-[↩](#freud-14-19-0028)
+Ich bin durch öffentliche Ehrungen nicht verwöhnt worden und habe mich darum so eingerichtet, daß ich solche entbehren konnte. Ich mag aber nicht bestreiten, daß mich die Verleihung des Goethe-Preises der Stadt Frankfurt sehr erfreut hat. Es ist etwas an ihm, was die Phantasie besonders erwärmt und eine seiner Bestimmungen räumt die Demütigung weg, die sonst durch solche Auszeichnungen mitbedingt wird.
 
 <!-- id: freud-14-19-0003 -->
 
@@ -98,7 +92,7 @@ Ich bin durch öffentliche Ehrungen nicht verwöhnt worden und habe mich darum s
 
 <!-- gw-pages: 546 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 8 -->
 <!-- gw-type: body -->
 
 Für Ihren Brief habe ich Ihnen besonderen Dank zu sagen, er hat mich ergriffen und verwundert. Von der liebenswürdigen Vertiefung in den Charakter meiner Arbeit abzusehen, habe ich doch nie zuvor die geheimen persönlichen Absichten derselben mit solcher Klarheit erkannt gefunden wie von Ihnen und hätte Sie gern gefragt, woher Sie es wissen.
@@ -109,7 +103,7 @@ Für Ihren Brief habe ich Ihnen besonderen Dank zu sagen, er hat mich ergriffen 
 
 <!-- gw-pages: 546 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 8 -->
+<!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
 Leider erfahre ich aus Ihrem Brief an meine Tochter, daß ich Sie in nächster Zeit nicht sehen soll, und Aufschub ist in meinen Lebenszeiten immerhin bedenklich. Natürlich bin ich gern bereit, den von Ihnen angekündigten Herrn (Dr. Michel) zu empfangen.
@@ -120,26 +114,10 @@ Leider erfahre ich aus Ihrem Brief an meine Tochter, daß ich Sie in nächster Z
 
 <!-- gw-pages: 546 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 9 -->
+<!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
 Zur Feier nach Frankfurt kann ich leider nicht kommen, ich bin zu gebrechlich für diese Unternehmung. Die Festgesellschaft wird nichts dadurch verlieren, meine Tochter Anna ist gewiß angenehmer anzusehen und anzuhören als ich. Sie soll einige Sätze vorlesen, die Goethes Beziehungen zur Psychoanalyse behandeln und die Analytiker selbst gegen den Vorwurf in Schutz nehmen, daß sie durch analytische Versuche an ihm die dem Großen schuldige Ehrfurcht verletzt haben. Ich hoffe, daß es angeht, das mir gestellte Thema: „Die inneren Beziehungen des Menschen und Forschers zu Goethe“ in solcher Weise umzubeugen, oder Sie würden noch so liebenswürdig sein, mir davon abzuraten.
-
-<!-- id: freud-14-19-0031 -->
-
-<a id="freud-14-19-0031"></a>
-
-<!-- gw-pages: 546 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 10 -->
-<!-- gw-note-anchor: freud-14-19-0027 -->
-<!-- gw-note-head: freud-14-19-0028 -->
-<!-- gw-type: note -->
-
-> Der Punkt 4 der vom Magistrat der Stadt Frankfurt errichteten Ordnung lautet: Die festliche Verleihung des Goethe-Preises gesehieht jeweils am 28. August im Goethe-Haus, und zwar im Beisein der mit dem Preis ausgezeichneten Persönlichkeit ... .&#42;
-
-<!-- gw-navigation -->
-[↩](#freud-14-19-0028)
 
 <!-- id: freud-14-19-0006 -->
 

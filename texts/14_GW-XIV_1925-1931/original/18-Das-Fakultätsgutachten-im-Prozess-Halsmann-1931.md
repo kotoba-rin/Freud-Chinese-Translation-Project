@@ -1,7 +1,6 @@
 # Das Fakultätsgutachten im Prozess Halsmann
 
 <a id="freud-14-18-title"></a>
-[↪](#freud-14-18-0001)
 
 Sigmund Freud
 
@@ -26,9 +25,6 @@ GW XIV, 539–542 · [Imago](https://archive.org/details/freud-1948-gw-14/page/n
 <!-- gw-type: note -->
 
 > Der Professor der Rechte an der Universität Wien, Dr. Josef Hupka, hatte im Zuge seiner Bemühungen um die Rehabilitierung des Studenten Philipp Halsmann den Verfasser aufgefordert, sich zu dem Gutachten der Innsbrucker medizinischen Fakultät zu äußern. Die nachfolgende Äußerung, die der Verfasser Prof. Hupka zur Verfügung stellte, ist zuerst in „Psychoanalytische Bewegung“, Bd. III, 1931 erschienen.
-
-<!-- gw-navigation -->
-[↩](#freud-14-18-title)
 
 <!-- id: freud-14-18-0002 -->
 

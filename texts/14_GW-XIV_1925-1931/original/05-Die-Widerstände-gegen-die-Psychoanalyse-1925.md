@@ -221,28 +221,30 @@ Diese Situation hatte gleichzeitig etwas Schreckhaftes und etwas Tröstliches; d
 
 Überschaut man nochmals die beschriebenen Widerstände gegen die Psychoanalyse, so muß man sagen, nur ihr kleinerer Anteil ist von der Art, wie er sich gegen die meisten wissenschaftlichen Neuerungen von einigem Belang zu erheben pflegt. Der größere Anteil rührt davon her, daß durch den Inhalt der Lehre starke Gefühle der Menschheit verletzt worden sind. Dasselbe erfuhr ja auch die Darwinsche Deszendenztheorie, welche die vom Hochmut geschaffene Scheidewand zwischen Mensch und Tier niederriß. Ich habe auf diese Analogie in einem früheren kurzen Aufsatz („Eine Schwierigkeit der Psychoanalyse“, Imago 1917[¹](#freud-14-05-0021)) hingewiesen. Ich betonte dort, daß die psychoanalytische Auffassung vom Verhältnis des bewußten Ichs zum übermächtigen Unbewußten eine schwere Kränkung der menschlichen Eigenliebe bedeute, die ich die psychologische nannte und an die biologische Kränkung durch die Deszendenzlehre und die frühere kosmologische durch die Entdeckung des Kopernikus anreihte.
 
-<!-- id: freud-14-05-0020 -->
-
-<a id="freud-14-05-0020"></a>
-
-<!-- gw-pages: 109,110 -->
-<!-- gw-status: read -->
-<!-- gw-order: 20 -->
-<!-- gw-type: body -->
-
-Auch rein äußerliche Schwierigkeiten haben dazu beigetragen, den Widerstand gegen die Psychoanalyse zu verstärken. Es ist nicht leicht, ein selbständiges Urteil in Sachen der Analyse zu gewinnen, wenn man sie nicht an sich selbst erfahren oder an einem anderen ausgeübt hat. Letzteres kann man nicht, ohne eine bestimmte, recht heikle Technik erlernt zu haben, und bis vor kurzem gab es keine bequem zugängliche Gelegenheit, die Psychoanalyse und ihre Technik zu erlernen. Das hat sich jetzt durch die Gründung der Berliner Psychoanalytischen Poliklinik und Lehranstalt (1920) zum Besseren gewendet. Bald nachher (1922) ist in Wien ein ganz ähnliches Institut ins Leben gerufen worden.
-
 <!-- id: freud-14-05-0021 -->
 
 <a id="freud-14-05-0021"></a>
 
 <!-- gw-pages: 109 -->
 <!-- gw-status: read -->
-<!-- gw-order: 21 -->
+<!-- gw-order: 20 -->
 <!-- gw-note-anchor: freud-14-05-0019 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-05-0019) Bd. XII dieser Gesamtausgabe.
+
+<!-- id: freud-14-05-0020 -->
+
+<a id="freud-14-05-0020"></a>
+
+<!-- gw-pages: 109,110 -->
+<!-- gw-status: read -->
+<!-- gw-order: 21 -->
+<!-- gw-type: body -->
+
+Auch rein äußerliche Schwierigkeiten haben dazu beigetragen, den Widerstand gegen die Psychoanalyse zu verstärken. Es ist nicht leicht, ein selbständiges Urteil in Sachen der Analyse zu gewinnen, wenn man sie nicht an sich selbst erfahren oder an einem anderen ausgeübt hat. Letzteres kann man nicht, ohne eine bestimmte, recht heikle Technik erlernt zu haben, und bis vor kurzem gab es keine bequem zugängliche Gelegenheit, die Psychoanalyse und ihre Technik zu erlernen. Das hat sich jetzt durch die Gründung der Berliner Psychoanalytischen Poliklinik und Lehranstalt (1920) zum Besseren gewendet. Bald nachher (1922) ist in Wien ein ganz ähnliches Institut ins Leben gerufen worden.
 
 <!-- id: freud-14-05-0022 -->
 

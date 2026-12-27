@@ -56,25 +56,16 @@ Die heitere ist die Wahl der Freier zwischen drei Kästchen im „Kaufmann von V
 
 Shakespeare hat das Orakel der Kästchenwahl nicht selbst erfunden, er nahm es aus einer Erzählung der „Gesta Romanorum“, in welcher ein Mädchen dieselbe Wahl vornimmt, um den Sohn des Kaisers zu gewinnen.[¹](#freud-10-03-0039) Auch hier ist das dritte Metall, das Blei, das Glückbringende. Es ist nicht schwer zu erraten, daß hier ein altes Motiv vorliegt, welches nach Deutung, Ableitung und Zurückführung verlangt. Eine erste Vermutung, was wohl die Wahl zwischen Gold, Silber und Blei bedeuten möge, findet bald Bestätigung durch eine Äußerung von Ed. Stucken,[²](#freud-10-03-0040) der sich in weitausgreifendem Zusammenhang mit dem nämlichen Stoffe beschäftigt. Er sagt: „Wer die drei Freier Porzias sind, erhellt aus dem, was sie wählen: Der Prinz von Marokko wählt den goldenen Kasten: er ist die Sonne; der Prinz von Arragon wählt den silbernen Kasten: er ist der Mond; Bassanio wählt den bleiernen Kasten: er ist der Sternenknabe.“ Zur Unterstützung dieser Deutung zitiert er eine Episode aus dem estnischen Volksepos Kalewipoeg, in welcher die drei Freier unverkleidet als Sonnen-, Mond- und Sternenjüngling („des Polarsterns ältestes Söhnchen“) auftreten und die Braut wiederum dem Dritten zufällt.
 
-<!-- id: freud-10-03-0005 -->
-
-<a id="freud-10-03-0005"></a>
-
-<!-- gw-pages: 25 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 5 -->
-<!-- gw-type: body -->
-
-So führte also unser kleines Problem auf einen Astralmythus! Nur schade, daß wir mit dieser Aufklärung nicht zu Ende gekommen sind. Das Fragen setzt sich weiter fort, denn wir glauben nicht mit manchen Mythenforschern, daß die Mythen vom Himmel herabgelesen worden sind, vielmehr urteilen wir mit O. Rank,[³](#freud-10-03-0041) daß sie auf den Himmel projiziert wurden, nachdem sie anderswo unter rein menschlichen Bedingungen entstanden waren. Diesem menschlichen Inhalte gilt aber unser Interesse.
-
 <!-- id: freud-10-03-0039 -->
 
 <a id="freud-10-03-0039"></a>
 
 <!-- gw-pages: 25 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-10-03-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-03-0004) G. Brandes, William Shakespeare, 1896.
@@ -85,11 +76,24 @@ So führte also unser kleines Problem auf einen Astralmythus! Nur schade, daß w
 
 <!-- gw-pages: 25 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 6 -->
 <!-- gw-note-anchor: freud-10-03-0004 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-10-03-0004) Ed. Stucken, Astralmythen, p. 655, Leipzig 1907.
+
+<!-- id: freud-10-03-0005 -->
+
+<a id="freud-10-03-0005"></a>
+
+<!-- gw-pages: 25 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 7 -->
+<!-- gw-type: body -->
+
+So führte also unser kleines Problem auf einen Astralmythus! Nur schade, daß wir mit dieser Aufklärung nicht zu Ende gekommen sind. Das Fragen setzt sich weiter fort, denn wir glauben nicht mit manchen Mythenforschern, daß die Mythen vom Himmel herabgelesen worden sind, vielmehr urteilen wir mit O. Rank,[³](#freud-10-03-0041) daß sie auf den Himmel projiziert wurden, nachdem sie anderswo unter rein menschlichen Bedingungen entstanden waren. Diesem menschlichen Inhalte gilt aber unser Interesse.
 
 <!-- id: freud-10-03-0041 -->
 
@@ -99,6 +103,8 @@ So führte also unser kleines Problem auf einen Astralmythus! Nur schade, daß w
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
 <!-- gw-note-anchor: freud-10-03-0005 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
 > [3)](#freud-10-03-0005) O. Rank, Der Mythus von der Geburt des Helden, 1909, p. 8 ff.
@@ -134,7 +140,21 @@ Dasselbe ist aber der Inhalt einer anderen Szene Shakespeares in einem der ersch
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
 
-Sofort fallen uns nun aus Mythus, Märchen und Dichtung andere Szenen ein, welche die nämliche Situation zum Inhalt haben: Der Hirte Paris hat die Wahl zwischen drei Göttinnen, von denen er die dritte zur Schönsten erklärt. Aschenputtel ist eine ebensolche Jüngste, die der Königssohn den beiden Älteren vorzieht, Psyche im Märchen des Apulejus ist die jüngste und schönste von drei Schwestern, Psyche, die einerseits als menschlich gewordene Aphrodite verehrt wird, anderseits von dieser Göttin behandelt wird wie Aschenputtel von ihrer Stiefmutter, einen vermischten Haufen von Samenkörnern schlichten soll und es mit Hilfe von kleinen Tieren (Tauben bei Aschenputtel, Ameisen bei Psyche) zustandebringt.[¹](#freud-10-03-0042) Wer sich weiter im Materiale umsehen wollte, würde gewiß noch andere Gestaltungen desselben Motivs mit Erhaltung derselben wesentlichen Züge auffinden können.
+Sofort fallen uns nun aus Mythus, Märchen und Dichtung andere Szenen ein, welche die nämliche Situation zum Inhalt haben: Der Hirte Paris hat die Wahl zwischen drei Göttinnen, von denen er die dritte zur Schönsten erklärt. Aschenputtel ist eine ebensolche Jüngste, die der Königssohn den beiden Älteren vorzieht, Psyche im Märchen des Apulejus ist die jüngste und schönste von drei Schwestern, Psyche, die einerseits als menschlich gewordene Aphrodite verehrt wird, anderseits von dieser Göttin behandelt wird wie Aschenputtel von ihrer Stiefmutter, einen vermischten Haufen von Samenkörnern schlichten soll und es mit Hilfe von kleinen Tieren (Tauben bei Aschenputtel, Ameisen bei Psyche) zustandebringt.[⁴](#freud-10-03-0042) Wer sich weiter im Materiale umsehen wollte, würde gewiß noch andere Gestaltungen desselben Motivs mit Erhaltung derselben wesentlichen Züge auffinden können.
+
+<!-- id: freud-10-03-0042 -->
+
+<a id="freud-10-03-0042"></a>
+
+<!-- gw-pages: 27 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 12 -->
+<!-- gw-note-anchor: freud-10-03-0008 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [4)](#freud-10-03-0008) Den Hinweis auf diese Übereinstimmungen verdanke ich Dr. O. Rank.
 
 <!-- id: freud-10-03-0009 -->
 
@@ -142,7 +162,7 @@ Sofort fallen uns nun aus Mythus, Märchen und Dichtung andere Szenen ein, welch
 
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 12 -->
+<!-- gw-order: 13 -->
 <!-- gw-type: body -->
 
 Begnügen wir uns mit Cordelia, Aphrodite, Aschenputtel und Psyche! Die drei Frauen, von denen die dritte die vorzüglichste ist, sind wohl als irgendwie gleichartig aufzufassen, wenn sie als Schwestern vorgeführt werden. Es soll uns nicht irre machen, wenn es bei Lear die drei Töchter des Wählenden sind, das bedeutet vielleicht nichts anderes, als daß Lear als alter Mann dargestellt werden soll. Den alten Mann kann man nicht leicht anders zwischen drei Frauen wählen lassen; darum werden diese zu seinen Töchtern.
@@ -153,7 +173,7 @@ Begnügen wir uns mit Cordelia, Aphrodite, Aschenputtel und Psyche! Die drei Fra
 
 <!-- gw-pages: 27 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 13 -->
+<!-- gw-order: 14 -->
 <!-- gw-type: body -->
 
 Wer sind aber diese drei Schwestern und warum muß die Wahl auf die dritte fallen? Wenn wir diese Frage beantworten könnten, wären wir im Besitze der gesuchten Deutung. Nun haben wir uns bereits einmal der Anwendung psychoanalytischer Techniken bedient, als wir uns die drei Kästchen symbolisch als drei Frauen aufklärten. Haben wir den Mut, ein solches Verfahren fortzusetzen, so betreten wir einen Weg, der zunächst ins Unvorhergesehene, Unbegreifliche, auf Umwegen vielleicht zu einem Ziele führt.
@@ -164,22 +184,10 @@ Wer sind aber diese drei Schwestern und warum muß die Wahl auf die dritte falle
 
 <!-- gw-pages: 27,28 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 14 -->
+<!-- gw-order: 15 -->
 <!-- gw-type: body -->
 
 Es darf uns auffallen, daß jene vorzügliche Dritte in mehreren Fällen außer ihrer Schönheit noch gewisse Besonderheiten hat. Es sind Eigenschaften, die nach irgend einer Einheit zu streben scheinen; wir dürfen gewiß nicht erwarten, sie in allen Beispielen gleich gut ausgeprägt zu finden. Cordelia macht sich unkenntlich, unscheinbar wie das Blei, sie bleibt stumm, sie „liebt und schweigt“. Aschenputtel verbirgt sich, so daß sie nicht aufzufinden ist. Wir dürfen vielleicht das Sichverbergen dem Verstummen gleichsetzen. Dies wären allerdings nur zwei Fälle von den fünf, die wir herausgesucht haben. Aber eine Andeutung davon findet sich merkwürdigerweise auch noch bei zwei anderen. Wir haben uns ja entschlossen, die widerspenstig ablehnende Cordelia dem Blei zu vergleichen. Von diesem heißt es in der kurzen Rede des Bassanio während der Kästchenwahl, eigentlich so ganz unvermittelt:
-
-<!-- id: freud-10-03-0042 -->
-
-<a id="freud-10-03-0042"></a>
-
-<!-- gw-pages: 27 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 15 -->
-<!-- gw-note-anchor: freud-10-03-0008 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-03-0008) Den Hinweis auf diese Übereinstimmungen verdanke ich Dr. O. Rank.
 
 <!-- id: freud-10-03-0012 -->
 
@@ -212,7 +220,30 @@ Thy paleness moves me more than eloquence
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
-Also: Deine Schlichtheit geht mir näher als der beiden anderen schreiendes Wesen. Gold und Silber sind „laut“, das Blei ist stumm, wirklich wie Cordelia, die „liebt und schweigt“.[¹](#freud-10-03-0045)
+Also: Deine Schlichtheit geht mir näher als der beiden anderen schreiendes Wesen. Gold und Silber sind „laut“, das Blei ist stumm, wirklich wie Cordelia, die „liebt und schweigt“.[⁵](#freud-10-03-0045)
+
+<!-- id: freud-10-03-0045 -->
+
+<a id="freud-10-03-0045"></a>
+
+<!-- gw-pages: 28 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 19 -->
+<!-- gw-note-anchor: freud-10-03-0013 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [5)](#freud-10-03-0013) In der Schlegelschen Übersetzung geht diese. Anspielung ganz verloren, ja sie wird zur Gegenseite gewendet:
+>
+> <!-- id: freud-10-03-0046 -->
+> <!-- gw-pages: 28 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 20 -->
+> <!-- gw-note-anchor: freud-10-03-0013 -->
+> <!-- gw-note-head: freud-10-03-0045 -->
+> <!-- gw-type: note -->
+> <a id="freud-10-03-0046"></a>Dein schlichtes Wesen spricht beredt mich an.
 
 <!-- id: freud-10-03-0014 -->
 
@@ -220,7 +251,7 @@ Also: Deine Schlichtheit geht mir näher als der beiden anderen schreiendes Wese
 
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 19 -->
+<!-- gw-order: 21 -->
 <!-- gw-type: body -->
 
 In den altgriechischen Erzählungen des Parisurteils ist von einer solchen Zurückhaltung der Aphrodite nichts enthalten. Jede der drei Göttinnen spricht zu dem Jüngling und sucht ihn durch Verheißungen zu gewinnen. Aber in einer ganz modernen Bearbeitung derselben Szene kommt der uns auffällig gewordene Zug der Dritten sonderbarerweise wieder zum Vorschein.. Im Libretto der „Schönen Helena“ erzählt Paris, nachdem er von den Werbungen der beiden anderen Göttinnen berichtet, wie sich Aphrodite in diesem Wettkampfe um den Schönheitspreis benommen: Und die Dritte — ja die Dritte —
@@ -231,7 +262,7 @@ In den altgriechischen Erzählungen des Parisurteils ist von einer solchen Zurü
 
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 20 -->
+<!-- gw-order: 22 -->
 <!-- gw-type: body -->
 
 Stand daneben und blieb stumm.
@@ -242,41 +273,10 @@ Stand daneben und blieb stumm.
 
 <!-- gw-pages: 28 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 21 -->
+<!-- gw-order: 23 -->
 <!-- gw-type: body -->
 
 Ihr mußt’ ich den Apfel geben usw.
-
-<!-- id: freud-10-03-0045 -->
-
-<a id="freud-10-03-0045"></a>
-
-<!-- gw-pages: 28 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 22 -->
-<!-- gw-note-anchor: freud-10-03-0013 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-03-0013) In der Schlegelschen Übersetzung geht diese. Anspielung ganz verloren, ja sie wird zur Gegenseite gewendet:
-
-<!-- gw-navigation -->
-[↪](#freud-10-03-0046)
-
-<!-- id: freud-10-03-0046 -->
-
-<a id="freud-10-03-0046"></a>
-
-<!-- gw-pages: 28 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 23 -->
-<!-- gw-note-anchor: freud-10-03-0013 -->
-<!-- gw-note-head: freud-10-03-0045 -->
-<!-- gw-type: note -->
-
-> Dein schlichtes Wesen spricht beredt mich an.
-
-<!-- gw-navigation -->
-[↩](#freud-10-03-0045)
 
 <!-- id: freud-10-03-0016 -->
 
@@ -287,29 +287,7 @@ Ihr mußt’ ich den Apfel geben usw.
 <!-- gw-order: 24 -->
 <!-- gw-type: body -->
 
-Entschließen wir uns, die Eigentümlichkeiten unserer Dritten in der „Stummheit“ konzentriert zu sehen, so sagt uns die Psychoanalyse: Stummheit ist im Traume eine gebräuchliche Darstellung des Todes.[¹](#freud-10-03-0047)
-
-<!-- id: freud-10-03-0017 -->
-
-<a id="freud-10-03-0017"></a>
-
-<!-- gw-pages: 29 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 25 -->
-<!-- gw-type: body -->
-
-Vor mehr als zehn Jahren teilte mir ein hochintelligenter Mann einen Traum mit, den er als Beweis für die telepathische Natur der Träume verwerten wollte. Er sah einen abwesenden Freund, von dem er überlange keine Nachricht erhalten hatte, und machte ihm eindringliche Vorwürfe über sein Stillschweigen. Der Freund gab keine Antwort. Es stellte sich dann heraus, daß er ungefähr um die Zeit dieses Traumes durch Selbstmord geendet hatte. Lassen wir das Problem der Telepathie beiseite; daß die Stummheit im Traume zur Darstellung des Todes wird, scheint hier nicht zweifelhaft. Auch das Sichverbergen, Unauffindbarsein, wie es der Märchenprinz dreimal beim Aschenputtel erlebt, ist im Traume ein unverkennbares Todessymbol; nicht minder die auffällige Blässe, an welche die paleness des Bleis in der einen Leseart des Shakespeareschen Textes erinnert.[²](#freud-10-03-0048) Die Übertragung dieser Deutungen aus der Sprache des Traumes auf die Ausdrucksweise des uns beschäftigenden Mythus wird uns aber wesentlich erleichtert, wenn wir wahrscheinlich machen können, daß die Stummheit auch in anderen Produktionen, die nicht Träume sind, als Zeichen des Totseins gedeutet werden muß.
-
-<!-- id: freud-10-03-0018 -->
-
-<a id="freud-10-03-0018"></a>
-
-<!-- gw-pages: 29,30 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 26 -->
-<!-- gw-type: body -->
-
-Ich greife hier das neunte der Grimmschen Volksmärchen heraus, welches die Überschrift hat: „Die zwölf Brüder.“[³](#freud-10-03-0049) Ein König und eine Königin hatten zwölf Kinder, lauter Buben. Da sagte der König, wenn das dreizehnte Kind ein Mädchen ist, müssen die Buben sterben. In Erwartung dieser Geburt läßt er zwölf Särge machen. Die zwölf Söhne flüchten sich mit Hilfe der Mutter in einen versteckten Wald und schwören jedem Mädchen den Tod, das sie begegnen sollten.
+Entschließen wir uns, die Eigentümlichkeiten unserer Dritten in der „Stummheit“ konzentriert zu sehen, so sagt uns die Psychoanalyse: Stummheit ist im Traume eine gebräuchliche Darstellung des Todes.[⁶](#freud-10-03-0047)
 
 <!-- id: freud-10-03-0047 -->
 
@@ -317,11 +295,24 @@ Ich greife hier das neunte der Grimmschen Volksmärchen heraus, welches die Übe
 
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 27 -->
+<!-- gw-order: 25 -->
 <!-- gw-note-anchor: freud-10-03-0016 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-03-0016) Auch in Stekels „Sprache des Traumes“, 1911, unter den Todessymbolen angeführt (S. 351).
+> [6)](#freud-10-03-0016) Auch in Stekels „Sprache des Traumes“, 1911, unter den Todessymbolen angeführt (S. 351).
+
+<!-- id: freud-10-03-0017 -->
+
+<a id="freud-10-03-0017"></a>
+
+<!-- gw-pages: 29 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 26 -->
+<!-- gw-type: body -->
+
+Vor mehr als zehn Jahren teilte mir ein hochintelligenter Mann einen Traum mit, den er als Beweis für die telepathische Natur der Träume verwerten wollte. Er sah einen abwesenden Freund, von dem er überlange keine Nachricht erhalten hatte, und machte ihm eindringliche Vorwürfe über sein Stillschweigen. Der Freund gab keine Antwort. Es stellte sich dann heraus, daß er ungefähr um die Zeit dieses Traumes durch Selbstmord geendet hatte. Lassen wir das Problem der Telepathie beiseite; daß die Stummheit im Traume zur Darstellung des Todes wird, scheint hier nicht zweifelhaft. Auch das Sichverbergen, Unauffindbarsein, wie es der Märchenprinz dreimal beim Aschenputtel erlebt, ist im Traume ein unverkennbares Todessymbol; nicht minder die auffällige Blässe, an welche die paleness des Bleis in der einen Leseart des Shakespeareschen Textes erinnert.[⁷](#freud-10-03-0048) Die Übertragung dieser Deutungen aus der Sprache des Traumes auf die Ausdrucksweise des uns beschäftigenden Mythus wird uns aber wesentlich erleichtert, wenn wir wahrscheinlich machen können, daß die Stummheit auch in anderen Produktionen, die nicht Träume sind, als Zeichen des Totseins gedeutet werden muß.
 
 <!-- id: freud-10-03-0048 -->
 
@@ -329,11 +320,24 @@ Ich greife hier das neunte der Grimmschen Volksmärchen heraus, welches die Übe
 
 <!-- gw-pages: 29 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 28 -->
+<!-- gw-order: 27 -->
 <!-- gw-note-anchor: freud-10-03-0017 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-10-03-0017) Stekel, l. c.
+> [7)](#freud-10-03-0017) Stekel, l. c.
+
+<!-- id: freud-10-03-0018 -->
+
+<a id="freud-10-03-0018"></a>
+
+<!-- gw-pages: 29,30 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 28 -->
+<!-- gw-type: body -->
+
+Ich greife hier das neunte der Grimmschen Volksmärchen heraus, welches die Überschrift hat: „Die zwölf Brüder.“[⁸](#freud-10-03-0049) Ein König und eine Königin hatten zwölf Kinder, lauter Buben. Da sagte der König, wenn das dreizehnte Kind ein Mädchen ist, müssen die Buben sterben. In Erwartung dieser Geburt läßt er zwölf Särge machen. Die zwölf Söhne flüchten sich mit Hilfe der Mutter in einen versteckten Wald und schwören jedem Mädchen den Tod, das sie begegnen sollten.
 
 <!-- id: freud-10-03-0049 -->
 
@@ -343,9 +347,11 @@ Ich greife hier das neunte der Grimmschen Volksmärchen heraus, welches die Übe
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
 <!-- gw-note-anchor: freud-10-03-0018 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-10-03-0018) S. 50 der Reclamausgabe, I. Bd.
+> [8)](#freud-10-03-0018) S. 50 der Reclamausgabe, I. Bd.
 
 <!-- id: freud-10-03-0019 -->
 
@@ -422,7 +428,21 @@ Wenn aber die dritte der Schwestern die Todesgöttin ist, so kennen wir die Schw
 <!-- gw-order: 36 -->
 <!-- gw-type: body -->
 
-Stellen wir die Sorge, wie die gefundene Deutung in unseren Mythus einzufügen ist, einstweilen beiseite, und holen wir uns bei den Mythologen Belehrung über Rolle und Herkunft der Schicksalsgöttinnen.[¹](#freud-10-03-0050)
+Stellen wir die Sorge, wie die gefundene Deutung in unseren Mythus einzufügen ist, einstweilen beiseite, und holen wir uns bei den Mythologen Belehrung über Rolle und Herkunft der Schicksalsgöttinnen.[⁹](#freud-10-03-0050)
+
+<!-- id: freud-10-03-0050 -->
+
+<a id="freud-10-03-0050"></a>
+
+<!-- gw-pages: 31 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 37 -->
+<!-- gw-note-anchor: freud-10-03-0025 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [9)](#freud-10-03-0025) Das folgende nach Roschers Lexikon der griechischen und römischen Mythologie unter den entsprechenden Titeln.
 
 <!-- id: freud-10-03-0026 -->
 
@@ -430,7 +450,7 @@ Stellen wir die Sorge, wie die gefundene Deutung in unseren Mythus einzufügen i
 
 <!-- gw-pages: 31 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 37 -->
+<!-- gw-order: 38 -->
 <!-- gw-type: body -->
 
 Die älteste griechische Mythologie kennt nur eine Moica als Personifikation des unentrinnbaren Schicksals (bei Homer). Die Fortentwicklung dieser einen Moira zu einem Schwesterverein von drei (seltener zwei) Gottheiten erfolgte wahrscheinlich in Anlehnung an andere Göttergestalten, denen die Moiren nahestehen, die Chariten und die Horen.
@@ -441,22 +461,10 @@ Die älteste griechische Mythologie kennt nur eine Moica als Personifikation des
 
 <!-- gw-pages: 31,32 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 38 -->
+<!-- gw-order: 39 -->
 <!-- gw-type: body -->
 
 Die Horen sind ursprünglich Gottheiten der himmlischen Gewässer, die Regen und Tau spenden, der Wolken, aus denen der Regen niederfällt, und da diese Wolken als Gespinst erfaßt werden, ergibt sich für diese Göttinnen der Charakter der Spinnerinnen, der dann an den Moiren fixiert wird. In den von der Sonne verwöhnten Mittelmeerländern ist es der Regen, von dem die Fruchtbarkeit des Bodens abhängig wird, und darum wandeln sich die Horen zu Vegetationsgottheiten. Man dankt ihnen die Schönheit der Blumen und den Reichtum der Früchte, stattet sie mit einer Fülle von liebenswürdigen und anmutigen Zügen aus. Sie werden zu den göttlichen Vertreterinnen der Jahreszeiten und erwerben vielleicht durch diese Beziehung ihre Dreizahl, wenn die heilige Natur der Drei zu deren Aufklärung nicht genügen sollte. Denn diese alten Völker unterschieden zuerst nur drei Jahreszeiten: Winter, Frühling und Sommer. Der Herbst kam erst in späten griechisch-römischen Zeiten hinzu; dann bildete die Kunst häufig vier Horen ab.
-
-<!-- id: freud-10-03-0050 -->
-
-<a id="freud-10-03-0050"></a>
-
-<!-- gw-pages: 31 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 39 -->
-<!-- gw-note-anchor: freud-10-03-0025 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-03-0025) Das folgende nach Roschers Lexikon der griechischen und römischen Mythologie unter den entsprechenden Titeln.
 
 <!-- id: freud-10-03-0028 -->
 
@@ -489,7 +497,21 @@ Diese Erkenntnis der Natur wirkte zurück auf die Auffassung des menschlichen Le
 <!-- gw-order: 42 -->
 <!-- gw-type: body -->
 
-Die Namen der drei Spinnerinnen haben auch bei den Mythologen bedeutsames Verständnis gefunden. Die zweite, Lachesis scheint das „innerhalb der Gesetzmäßigkeit des Schicksals Zufällige“ zu bezeichnen[¹](#freud-10-03-0051) — wir würden sagen: das Erleben — wie Atropos das Unabwendbare, den Tod, und dann bliebe für Klotho die Bedeutung der verhängnisvollen, mitgebrachten Anlage.
+Die Namen der drei Spinnerinnen haben auch bei den Mythologen bedeutsames Verständnis gefunden. Die zweite, Lachesis scheint das „innerhalb der Gesetzmäßigkeit des Schicksals Zufällige“ zu bezeichnen[¹⁰](#freud-10-03-0051) — wir würden sagen: das Erleben — wie Atropos das Unabwendbare, den Tod, und dann bliebe für Klotho die Bedeutung der verhängnisvollen, mitgebrachten Anlage.
+
+<!-- id: freud-10-03-0051 -->
+
+<a id="freud-10-03-0051"></a>
+
+<!-- gw-pages: 33 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 43 -->
+<!-- gw-note-anchor: freud-10-03-0030 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [10)](#freud-10-03-0030) J. Roscher nach Preller-Robert, Griechische Mythologie.
 
 <!-- id: freud-10-03-0031 -->
 
@@ -497,7 +519,7 @@ Die Namen der drei Spinnerinnen haben auch bei den Mythologen bedeutsames Verst�
 
 <!-- gw-pages: 33 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 43 -->
+<!-- gw-order: 44 -->
 <!-- gw-type: body -->
 
 Und nun ist es Zeit, zu dem der Deutung unterliegenden Motive der Wahl zwischen drei Schwestern zurückzukehren. Mit tiefem Mißvergnügen werden wir bemerken, wie unverständlich die betrachteten Situationen werden, wenn wir in sie die gefundene Deutung einsetzen, und welche Widersprüche zum scheinbaren Inhalte derselben sich dann ergeben. Die dritte der Schwestern soll die Todesgöttin sein, der Tod selbst, und im Parisurteile ist es die Liebesgöttin, im Märchen des Apulejus eine dieser letzteren vergleichbare Schönheit, im „Kaufmann“ die schönste und klügste Frau, im Lear die einzige treue Tochter. Kann ein Widerspruch vollkommener gedacht werden? Doch vielleicht ist diese unwahrscheinliche Steigerung ganz in der Nähe. Sie liegt wirklich vor, wenn in unserem Motive jedesmal zwischen den Frauen frei gewählt wird, und wenn die Wahl dabei auf den Tod fallen soll, den doch niemand wählt, dem man durch ein Verhängnis zum Opfer fällt.
@@ -508,22 +530,10 @@ Und nun ist es Zeit, zu dem der Deutung unterliegenden Motive der Wahl zwischen 
 
 <!-- gw-pages: 33,34 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 44 -->
+<!-- gw-order: 45 -->
 <!-- gw-type: body -->
 
 Indes Widersprüche von einer gewissen Art, Ersetzungen durch das volle kontradiktorische Gegenteil bereiten der analytischen Deutungsarbeit keine ernste Schwierigkeit. Wir werden uns hier nicht darauf berufen, daß Gegensätze in den Ausdrucksweisen des Unbewußten wie im Traume so häufig durch eines und das nämliche Element dargestellt werden. Aber wir werden daran denken, daß es Motive im Seelenleben gibt, welche die Ersetzung durch das Gegenteil als sogenannte Reaktionsbildung herbeiführen, und können den Gewinn unserer Arbeit gerade in der Aufdeckung solcher verborgener Motive suchen. Die Schöpfung der Moiren ist der Erfolg einer Einsicht, welche den Menschen mahnt, auch er sei ein Stück der Natur und darum dem unabänderlichen Gesetze des Todes unterworfen. Gegen diese Unterwerfung mußte sich etwas im Menschen sträuben, der nur höchst ungern auf seine Ausnahmsstellung verzichtet. Wir wissen, daß der Mensch seine Phantasietätigkeit zur Befriedigung seiner von der Realität unbefriedigten Wünsche verwendet. So lehnte sich denn seine Phantasie gegen die im Moirenmythus verkörperte Einsicht auf und schuf den davon abgeleiteten Mythus, in dem die Todesgöttin durch die Liebesgöttin, und was ihr an menschlichen Gestaltungen gleichkommt, ersetzt ist. Die dritte der Schwestern ist nicht mehr der Tod, sie ist die schönste, beste, begehrenswerteste, liebenswerteste der Frauen. Und diese Ersetzung war technisch keineswegs schwer; sie war durch eine alte Ambivalenz vorbereitet, sie vollzog sich längs eines uralten Zusammenhanges, der noch nicht lange vergessen sein konnte. Die Liebesgöttin selbst, die jetzt an die Stelle der Todesgöttin trat, war einst mit ihr identisch gewesen. Noch die griechische Aphrodite entbehrte nicht völlig der Beziehungen zur Unterwelt, obwohl sie ihre chthonische Rolle längst an andere Göttergestalten, an die Persephone, die dreigestaltige Artemis-Hekate, abgegeben hatte. Die großen Muttergottheiten der orientalischen Völker scheinen aber alle ebensowohl Zeugerinnen wie Vernichterinnen, Göttinnen des Lebens und der Befruchtung wie Todesgöttinnen gewesen zu sein. So greift die Ersetzung durch ein. Wunschgegenteil bei unserem Motive auf eine uralte Identität zurück.
-
-<!-- id: freud-10-03-0051 -->
-
-<a id="freud-10-03-0051"></a>
-
-<!-- gw-pages: 33 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 45 -->
-<!-- gw-note-anchor: freud-10-03-0030 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-03-0030) J. Roscher nach Preller-Robert, Griechische Mythologie.
 
 <!-- id: freud-10-03-0033 -->
 
@@ -545,7 +555,39 @@ Dieselbe Erwägung beantwortet uns die Frage, woher der Zug der Wahl in den Myth
 <!-- gw-order: 47 -->
 <!-- gw-type: body -->
 
-Bei näherem Zusehen merken wir freilich, daß die Entstellungen des ursprünglichen Mythus nicht gründlich genug sind, um sich nicht durch Resterscheinungen zu verraten. Die freie Wahl zwischen den drei Schwestern ist eigentlich keine freie Wahl, denn sie muß notwendigerweise die dritte treffen, wenn nicht, wie im Lear, alles Unheil aus ihr entstehen soll. Die Schönste und Beste, welche an Stelle der Todesgöttin getreten ist, hat Züge behalten, die an das Unheimliche streifen, so daß wir aus ihnen das Verborgene erraten konnten.[¹](#freud-10-03-0052)
+Bei näherem Zusehen merken wir freilich, daß die Entstellungen des ursprünglichen Mythus nicht gründlich genug sind, um sich nicht durch Resterscheinungen zu verraten. Die freie Wahl zwischen den drei Schwestern ist eigentlich keine freie Wahl, denn sie muß notwendigerweise die dritte treffen, wenn nicht, wie im Lear, alles Unheil aus ihr entstehen soll. Die Schönste und Beste, welche an Stelle der Todesgöttin getreten ist, hat Züge behalten, die an das Unheimliche streifen, so daß wir aus ihnen das Verborgene erraten konnten.[¹¹](#freud-10-03-0052)
+
+<!-- id: freud-10-03-0052 -->
+
+<a id="freud-10-03-0052"></a>
+
+<!-- gw-pages: 35 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 48 -->
+<!-- gw-note-anchor: freud-10-03-0034 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [11)](#freud-10-03-0034) Auch die Psyche des Apulejus hat reichlich Züge bewahrt, welche an ihre Beziehung zum Tode mahnen. Ihre Hochzeit wird gerüstet wie eine Leichenfeier, sie muß in die Unterwelt hinabsteigen und versinkt nachher in einen totenähnlichen Schlaf (O. Rank).
+>
+> <!-- id: freud-10-03-0053 -->
+> <!-- gw-pages: 35 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 49 -->
+> <!-- gw-note-anchor: freud-10-03-0034 -->
+> <!-- gw-note-head: freud-10-03-0052 -->
+> <!-- gw-type: note -->
+> <a id="freud-10-03-0053"></a>Über die Bedeutung der Psyche als Frühlingsgottheit und als „Braut des Todes“ siehe A. Zinzow: „Psyche und Eros“ (Halle 1881).
+>
+> <!-- id: freud-10-03-0054 -->
+> <!-- gw-pages: 35 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 50 -->
+> <!-- gw-note-anchor: freud-10-03-0034 -->
+> <!-- gw-note-head: freud-10-03-0052 -->
+> <!-- gw-type: note -->
+> <a id="freud-10-03-0054"></a>In einem anderen Grimmschen Märchen (Nr. 179, Die Gänsehirtin am Brunnen) findet sich wie beim Aschenputtel die Abwechslung von schöner und häßlicher Gestalt der dritten Tochter, in der man wohl eine Andeutung von deren Doppelnatur — vor und nach der Ersetzung — erblicken darf. Diese dritte wird von ihrem Vater nach einer Probe verstoßen, welche mit der im König Lear fast zusammenfällt. Sie soll wie die anderen Schwestern angeben, wie lieb sie den Vater hat, findet aber keinen anderen Ausdruck ihrer Liebe als den Vergleich mit dem Salze. (Freundliche Mitteilung von Dr. Hanns Sachs.)
 
 <!-- id: freud-10-03-0035 -->
 
@@ -553,7 +595,7 @@ Bei näherem Zusehen merken wir freilich, daß die Entstellungen des ursprüngli
 
 <!-- gw-pages: 35 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 48 -->
+<!-- gw-order: 51 -->
 <!-- gw-type: body -->
 
 Wir haben bisher den Mythus und seine Wandlung verfolgt und hoffen die geheimen Gründe dieser Wandlung aufgezeigt zu haben. Nun darf uns wohl die Verwendung des Motivs beim Dichter interessieren. Wir bekommen den Eindruck, als ginge beim Dichter eine Reduktion des Motivs auf den ursprünglichen Mythus vor sich, so daß der ergreifende, durch die Entstellung abgeschwächte Sinn des letzteren von uns wieder verspürt wird. Durch diese Reduktion der Entstellung, die teilweise Rückkehr zum Ursprünglichen, erziele der Dichter die tiefere Wirkung, die er bei uns erzeugt.
@@ -564,57 +606,10 @@ Wir haben bisher den Mythus und seine Wandlung verfolgt und hoffen die geheimen 
 
 <!-- gw-pages: 35,36 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 49 -->
+<!-- gw-order: 52 -->
 <!-- gw-type: body -->
 
 Um Mißverständnissen vorzubeugen, will ich sagen, ich habe nicht die Absicht zu widersprechen, daß das Drama vom König Lear die beiden weisen Lehren einschärfen wolle, man solle auf sein Gut und seine Rechte nicht zu Lebzeiten verzichten, und man müsse sich hüten, Schmeichelei für bare Münze zu nehmen. Diese und ähnliche Mahnungen ergeben sich wirklich aus dem Stücke, aber es erscheint mir ganz unmöglich, die ungeheure Wirkung des Lear aus dem Eindrucke dieses Gedankeninhaltes zu erklären oder anzunehmen, daß die persönlichen Motive des Dichters mit der Absicht, diese Lehren vorzutragen, erschöpft seien. Auch die Auskunft, der Dichter habe uns die Tragödie der Undankbarkeit vorspielen wollen, deren Bisse er wohl am eigenen Leibe verspürt, und die Wirkung des Spieles beruhe auf dem rein formalen Momente der künstlerischen Einkleidung, scheint mir das Verständnis nicht zu ersetzen, welches uns durch die Würdigung des Motivs der Wahl zwischen den drei Schwestern eröffnet wird.
-
-<!-- id: freud-10-03-0052 -->
-
-<a id="freud-10-03-0052"></a>
-
-<!-- gw-pages: 35 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 50 -->
-<!-- gw-note-anchor: freud-10-03-0034 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-03-0034) Auch die Psyche des Apulejus hat reichlich Züge bewahrt, welche an ihre Beziehung zum Tode mahnen. Ihre Hochzeit wird gerüstet wie eine Leichenfeier, sie muß in die Unterwelt hinabsteigen und versinkt nachher in einen totenähnlichen Schlaf (O. Rank).
-
-<!-- gw-navigation -->
-[↪](#freud-10-03-0053) [↪](#freud-10-03-0054)
-
-<!-- id: freud-10-03-0053 -->
-
-<a id="freud-10-03-0053"></a>
-
-<!-- gw-pages: 35 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 51 -->
-<!-- gw-note-anchor: freud-10-03-0034 -->
-<!-- gw-note-head: freud-10-03-0052 -->
-<!-- gw-type: note -->
-
-> Über die Bedeutung der Psyche als Frühlingsgottheit und als „Braut des Todes“ siehe A. Zinzow: „Psyche und Eros“ (Halle 1881).
-
-<!-- gw-navigation -->
-[↩](#freud-10-03-0052)
-
-<!-- id: freud-10-03-0054 -->
-
-<a id="freud-10-03-0054"></a>
-
-<!-- gw-pages: 35 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 52 -->
-<!-- gw-note-anchor: freud-10-03-0034 -->
-<!-- gw-note-head: freud-10-03-0052 -->
-<!-- gw-type: note -->
-
-> In einem anderen Grimmschen Märchen (Nr. 179, Die Gänsehirtin am Brunnen) findet sich wie beim Aschenputtel die Abwechslung von schöner und häßlicher Gestalt der dritten Tochter, in der man wohl eine Andeutung von deren Doppelnatur — vor und nach der Ersetzung — erblicken darf. Diese dritte wird von ihrem Vater nach einer Probe verstoßen, welche mit der im König Lear fast zusammenfällt. Sie soll wie die anderen Schwestern angeben, wie lieb sie den Vater hat, findet aber keinen anderen Ausdruck ihrer Liebe als den Vergleich mit dem Salze. (Freundliche Mitteilung von Dr. Hanns Sachs.)
-
-<!-- gw-navigation -->
-[↩](#freud-10-03-0052)
 
 <!-- id: freud-10-03-0037 -->
 

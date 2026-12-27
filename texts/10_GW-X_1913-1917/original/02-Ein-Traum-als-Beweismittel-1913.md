@@ -141,6 +141,8 @@ Das Stückchen des Traumes, in dem die Pflegerin bei den Leuten auf der Straße 
 <!-- gw-status: read -->
 <!-- gw-order: 12 -->
 <!-- gw-note-anchor: freud-10-02-0011 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-02-0011) Ich habe mir an dieser Stelle eine Verdichtung des Materials zu Schulden kommen lassen, die ich bei einer Revision der Niederschrift von der referierenden Dame korrigieren konnte. Die als Erscheinung auf dem Steg auftretende Pflegerin hatte sich in der Pflege nichts zu Schulden kommen lassen. Sie wurde weggeschickt, weil die Mutter des Kindes, die zur Abreise genötigt war, erklärte, sie wolle in ihrer Abwesenheit eine ältere — also doch verläßlichere — Warteperson bei dem Kinde haben. Daran reihte sich eine zweite Erzählung von einer anderen Pflegerin, die wirklich wegen einer Nachlässigkeit entlassen worden war, sich darum aber nicht ertränkt hatte. Das für die Deutung des Traumelements nötige Material ist hier, wie sonst nicht selten, auf zwei Quellen verteilt. Mein Gedächtnis vollzog die zur Deutung führende Synthese. — Übrigens findet sich in der Geschichte der ertränkten Pflegerin das Moment des Abreisens der Mutter, welches von der Dame auf die Abreise ihres Mannes bezogen wird. Wie man sieht, eine Überdeterminierung, welche die Eleganz der Deutung beeinträchtigt.
@@ -209,7 +211,21 @@ Auch im Traume wird an zwei Stellen nach dem Kinde gefragt. — Daß die Frau ke
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
-Ich glaube, wir werden der Dame zugestehen müssen, daß sie den Traum ihrer Pflegerin richtig gedeutet und verwertet hat. Wie so oft bei der Traumdeutung in der Psychoanalyse, kommen für die Übersetzung des Traumes nicht allein die Ergebnisse der Assoziation in Betracht, sondern auch die Begleitumstände der Traumerzählung, das Benehmen des Träumers vor und nach der Traumanalyse sowie alles, was er ungefähr gleichzeitig mit dem Traume — in derselben Stunde der Behandlung — äußert und verrät. Nehmen wir die Reizbarkeit der Pflegerin, ihre Beziehung auf den unglückbringenden Freitag u. a. hinzu, so werden wir das Urteil bestätigen, der Traum enthalte das Geständnis, daß sie damals, als sie es ableugnete, wirklich eingenickt sei und darum fürchte, von ihrem Pflegekind weggeschickt zu werden.[¹](#freud-10-02-0022)
+Ich glaube, wir werden der Dame zugestehen müssen, daß sie den Traum ihrer Pflegerin richtig gedeutet und verwertet hat. Wie so oft bei der Traumdeutung in der Psychoanalyse, kommen für die Übersetzung des Traumes nicht allein die Ergebnisse der Assoziation in Betracht, sondern auch die Begleitumstände der Traumerzählung, das Benehmen des Träumers vor und nach der Traumanalyse sowie alles, was er ungefähr gleichzeitig mit dem Traume — in derselben Stunde der Behandlung — äußert und verrät. Nehmen wir die Reizbarkeit der Pflegerin, ihre Beziehung auf den unglückbringenden Freitag u. a. hinzu, so werden wir das Urteil bestätigen, der Traum enthalte das Geständnis, daß sie damals, als sie es ableugnete, wirklich eingenickt sei und darum fürchte, von ihrem Pflegekind weggeschickt zu werden.[²](#freud-10-02-0022)
+
+<!-- id: freud-10-02-0022 -->
+
+<a id="freud-10-02-0022"></a>
+
+<!-- gw-pages: 17 -->
+<!-- gw-status: read -->
+<!-- gw-order: 19 -->
+<!-- gw-note-anchor: freud-10-02-0018 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-10-02-0018) Die Pflegerin gestand übrigens einige Tage später einer dritten Person ihr Einschlafen an jenem Abend zu und rechtfertigte so die Deutung der Dame.
 
 <!-- id: freud-10-02-0019 -->
 
@@ -217,7 +233,7 @@ Ich glaube, wir werden der Dame zugestehen müssen, daß sie den Traum ihrer Pfl
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: read -->
-<!-- gw-order: 19 -->
+<!-- gw-order: 20 -->
 <!-- gw-type: body -->
 
 Aber der Traum, welcher für die Dame eine praktische Bedeutung hatte, regt bei uns das theoretische Interesse nach zwei Richtungen an. Der Traum läuft zwar in eine Tröstung aus, aber im wesentlichen bringt er ein für die Beziehung zu ihrer Dame wichtiges Geständnis. Wie kommt der Traum, der doch der Wunscherfüllung dienen soll, dazu, ein Geständnis zu ersetzen, welches der Träumerin nicht einmal vorteilhaft wird? Sollen wir uns wirklich veranlaßt finden, außer den Wunsch- (und Angst-) Träumen auch Geständnisträume zuzugeben sowie Warnungsträume, Reflexionsträume, Anpassungsträume u. dgl.?
@@ -228,33 +244,10 @@ Aber der Traum, welcher für die Dame eine praktische Bedeutung hatte, regt bei 
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: read -->
-<!-- gw-order: 20 -->
-<!-- gw-type: body -->
-
-Ich bekenne nun, daß ich noch nicht ganz verstehe, warum der Standpunkt, den meine Traumdeutung gegen solche Versuchungen einnimmt, bei so vielen und darunter namhaften Psychoanalytikern Bedenken findet. Die Unterscheidung von Wunsch-, Geständnis-, Warnungs- und Anpassungsträumen u. dgl. scheint mir nicht viel sinnreicher, als die notgedrungen zugelassene Differenzierung ärztlicher Spezialisten in Frauen-, Kinder- und Zahnärzte. Ich nehme mir die Freiheit, die Erörterungen der Traumdeutung über diesen Punkt hier in äußerster Kürze zu wiederholen.[²](#freud-10-02-0023)
-
-<!-- id: freud-10-02-0021 -->
-
-<a id="freud-10-02-0021"></a>
-
-<!-- gw-pages: 17,18 -->
-<!-- gw-status: read -->
 <!-- gw-order: 21 -->
 <!-- gw-type: body -->
 
-Als Schlafstörer und Traumbildner können die sogenannten „Tagesreste“ fungieren, affektbesetzte Denkvorgänge des Traumtages, welche der allgemeinen Schlaferniedrigung einigermaßen widerstanden haben. Diese Tagesreste deckt man auf, indem man den manifesten Traum auf die latenten Traumgedanken zurückführt; sie sind Stücke dieser letzteren, gehören also den — bewußt oder unbewußt gebliebenen — Tätigkeiten des Wachens an, die sich in die Zeit des Schlafens fortsetzen mögen. Entsprechend der Mannigfaltigkeit der Denkvorgänge im Bewußten und Vorbewußten haben diese Tagesreste die vielfachsten und verschiedenartigsten Bedeutungen, es können unerledigte Wünsche oder Befürchtungen sein, ebenso Vorsätze, Überlegungen, Warnungen, Anpassungsversuche an bevorstehende Aufgaben usw. Insofern muß ja die in Rede stehende Charakteristik der Träume nach ihrem durch Deutung erkannten Inhalt gerechtfertigt erscheinen. Aber diese Tagesreste sind noch nicht der Traum, vielmehr fehlt ihnen das Wesentliche, was den Traum ausmacht. Sie sind für sich allein nicht imstande, einen Traum zu bilden. Streng genommen sind sie nur psychisches Material für die Traumarbeit, wie die zufällig vorhandenen Sinnes- und Leibreize oder eingeführte experimentelle Bedingungen deren somatisches Material bilden. Ihnen die Hauptrolle bei der Traumbildung zuschreiben, heißt nichts anderes als den voranalytischen Irrtum an neuer Stelle wiederholen, Träume erklärten sich durch den Nachweis eines verdorbenen Magens oder einer gedrückten Hautstelle. So zählebig sind wissenschaftliche Irrtümer und so gern bereit, sich, wenn abgewiesen, unter neuen Masken wieder einzuschleichen.
-
-<!-- id: freud-10-02-0022 -->
-
-<a id="freud-10-02-0022"></a>
-
-<!-- gw-pages: 17 -->
-<!-- gw-status: read -->
-<!-- gw-order: 22 -->
-<!-- gw-note-anchor: freud-10-02-0018 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-02-0018) Die Pflegerin gestand übrigens einige Tage später einer dritten Person ihr Einschlafen an jenem Abend zu und rechtfertigte so die Deutung der Dame.
+Ich bekenne nun, daß ich noch nicht ganz verstehe, warum der Standpunkt, den meine Traumdeutung gegen solche Versuchungen einnimmt, bei so vielen und darunter namhaften Psychoanalytikern Bedenken findet. Die Unterscheidung von Wunsch-, Geständnis-, Warnungs- und Anpassungsträumen u. dgl. scheint mir nicht viel sinnreicher, als die notgedrungen zugelassene Differenzierung ärztlicher Spezialisten in Frauen-, Kinder- und Zahnärzte. Ich nehme mir die Freiheit, die Erörterungen der Traumdeutung über diesen Punkt hier in äußerster Kürze zu wiederholen.[³](#freud-10-02-0023)
 
 <!-- id: freud-10-02-0023 -->
 
@@ -262,11 +255,24 @@ Als Schlafstörer und Traumbildner können die sogenannten „Tagesreste“ fung
 
 <!-- gw-pages: 17 -->
 <!-- gw-status: read -->
-<!-- gw-order: 23 -->
+<!-- gw-order: 22 -->
 <!-- gw-note-anchor: freud-10-02-0020 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-10-02-0020) Ges. Werke, Bd. II/III, S. 599 ff.
+> [3)](#freud-10-02-0020) Ges. Werke, Bd. II/III, S. 599 ff.
+
+<!-- id: freud-10-02-0021 -->
+
+<a id="freud-10-02-0021"></a>
+
+<!-- gw-pages: 17,18 -->
+<!-- gw-status: read -->
+<!-- gw-order: 23 -->
+<!-- gw-type: body -->
+
+Als Schlafstörer und Traumbildner können die sogenannten „Tagesreste“ fungieren, affektbesetzte Denkvorgänge des Traumtages, welche der allgemeinen Schlaferniedrigung einigermaßen widerstanden haben. Diese Tagesreste deckt man auf, indem man den manifesten Traum auf die latenten Traumgedanken zurückführt; sie sind Stücke dieser letzteren, gehören also den — bewußt oder unbewußt gebliebenen — Tätigkeiten des Wachens an, die sich in die Zeit des Schlafens fortsetzen mögen. Entsprechend der Mannigfaltigkeit der Denkvorgänge im Bewußten und Vorbewußten haben diese Tagesreste die vielfachsten und verschiedenartigsten Bedeutungen, es können unerledigte Wünsche oder Befürchtungen sein, ebenso Vorsätze, Überlegungen, Warnungen, Anpassungsversuche an bevorstehende Aufgaben usw. Insofern muß ja die in Rede stehende Charakteristik der Träume nach ihrem durch Deutung erkannten Inhalt gerechtfertigt erscheinen. Aber diese Tagesreste sind noch nicht der Traum, vielmehr fehlt ihnen das Wesentliche, was den Traum ausmacht. Sie sind für sich allein nicht imstande, einen Traum zu bilden. Streng genommen sind sie nur psychisches Material für die Traumarbeit, wie die zufällig vorhandenen Sinnes- und Leibreize oder eingeführte experimentelle Bedingungen deren somatisches Material bilden. Ihnen die Hauptrolle bei der Traumbildung zuschreiben, heißt nichts anderes als den voranalytischen Irrtum an neuer Stelle wiederholen, Träume erklärten sich durch den Nachweis eines verdorbenen Magens oder einer gedrückten Hautstelle. So zählebig sind wissenschaftliche Irrtümer und so gern bereit, sich, wenn abgewiesen, unter neuen Masken wieder einzuschleichen.
 
 <!-- id: freud-10-02-0024 -->
 

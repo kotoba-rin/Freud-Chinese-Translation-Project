@@ -100,13 +100,27 @@ Aus diesem berechtigten Vergleich der ärztlichen psychoanalytischen Tätigkeit 
 
 Ich kann aber nicht glauben, meine Herren, daß uns in dieser Psychosynthese eine neue Aufgabe zuwächst. Wollte ich mir gestatten, aufrichtig und unhöflich zu sein, so würde ich sagen, es handelt sich da um eine gedankenlose Phrase. Ich bescheide mich zu bemerken, daß nur eine inhaltsleere Überdehnung eines Vergleiches, oder, wenn Sie wollen, eine unberechtigte Ausbeutung einer Namengebung vorliegt. Aber ein Name ist nur eine Etikette, zur Unterscheidung von anderem, ähnlichem, angebracht, kein Programm, keine Inhaltsangabe oder Definition. Und ein Vergleich braucht das Verglichene nur an einem Punkte zu tangieren und kann sich in allen anderen weit von ihm entfernen. Das Psychische ist etwas so einzig Besonderes, daß kein vereinzelter Vergleich seine Natur wiedergeben kann. Die psychoanalytische Arbeit bietet Analogien mit der chemischen Analyse, aber ebensolche mit dem Eingreifen des Chirurgen oder der Einwirkung des Orthopäden oder der Beeinflussung des Erziehers. Der Vergleich mit der chemischen Analyse findet seine Begrenzung darin, daß wir es im Seelenleben mit Strebungen zu tun haben, die einem Zwang zur Vereinheitlichung und Zusammenfassung unterliegen. Ist es uns gelungen, ein Symptom zu zersetzen, eine Triebregung aus einem Zusammenhange zu befreien, so bleibt sie nicht isoliert, sondern tritt sofort in einen neuen ein.[¹](#freud-12-05-0024)
 
+<!-- id: freud-12-05-0024 -->
+
+<a id="freud-12-05-0024"></a>
+
+<!-- gw-pages: 186 -->
+<!-- gw-status: read -->
+<!-- gw-order: 9 -->
+<!-- gw-note-anchor: freud-12-05-0008 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-12-05-0008) Ereignet sich doch während der chemischen Analyse etwas ganz Ähnliches. Gleichzeitig mit den Isolierungen, die der Chemiker erzwingt, vollziehen sich von ihm ungewollte Synthesen dank der freigewordenen Affinitäten und der Wahlverwandtschaft der Stoffe.
+
 <!-- id: freud-12-05-0009 -->
 
 <a id="freud-12-05-0009"></a>
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: read -->
-<!-- gw-order: 9 -->
+<!-- gw-order: 10 -->
 <!-- gw-type: body -->
 
 Ja, im Gegenteil! Der neurotisch Kranke bringt uns ein zerrissenes, durch Widerstände zerklüftetes Seelenleben entgegen, und während wir daran analysieren, die Widerstände beseitigen, wächst dieses Seelenleben zusammen, fügt die große Einheit, die wir sein Ich heißen, sich alle die Triebregungen ein, die bisher von ihm abgespalten und abseits gebunden waren. So vollzieht sich bei dem analytisch Behandelten die Psychosynthese ohne unser Eingreifen, automatisch und unausweichlich. Durch die Zersetzung der Symptome und die Aufhebung der Widerstände haben wir die Bedingungen für sie geschaffen. Es ist nicht wahr, daß etwas in dem Kranken in seine Bestandteile zerlegt ist, was nun ruhig darauf wartet, bis wir es irgendwie zusammensetzen.
@@ -117,22 +131,10 @@ Ja, im Gegenteil! Der neurotisch Kranke bringt uns ein zerrissenes, durch Widers
 
 <!-- gw-pages: 186 -->
 <!-- gw-status: read -->
-<!-- gw-order: 10 -->
+<!-- gw-order: 11 -->
 <!-- gw-type: body -->
 
 Die Entwicklung unserer Therapie wird also wohl andere Wege einschlagen, vor allem jenen, den kürzlich Ferenczi in seiner Arbeit über „Technische Schwierigkeiten einer Hysterieanalyse“ (Internat. Zschr. f. Psychoanalyse V, 1919) als die „Aktivität“ des Analytikers gekennzeichnet hat.
-
-<!-- id: freud-12-05-0024 -->
-
-<a id="freud-12-05-0024"></a>
-
-<!-- gw-pages: 186 -->
-<!-- gw-status: read -->
-<!-- gw-order: 11 -->
-<!-- gw-note-anchor: freud-12-05-0008 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-05-0008) Ereignet sich doch während der chemischen Analyse etwas ganz Ähnliches. Gleichzeitig mit den Isolierungen, die der Chemiker erzwingt, vollziehen sich von ihm ungewollte Synthesen dank der freigewordenen Affinitäten und der Wahlverwandtschaft der Stoffe.
 
 <!-- id: freud-12-05-0011 -->
 

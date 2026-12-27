@@ -23,25 +23,16 @@ GW XVI, 1–9 · [Imago](https://archive.org/details/freud-1950-gw-16/page/n10/m
 
 In einer Anmerkung meiner Schrift „Das Unbehagen in der Kultur“ (S. 449, Bd. XIV) habe ich — eher beiläufig — erwähnt, welche Vermutung über die Gewinnung des Feuers durch den Urmenschen man sich auf Grund des psychoanalytischen Materials bilden könnte. Der Widerspruch von Albrecht Schaeffer (‚Die Psychoanalytische Bewegung‘, Jahrgang II, 1950, S. 251) und der überraschende Hinweis in vorstehender Mitteilung von Erlenmeyer[¹](#freud-16-01-0012) über das mongolische Verbot, auf Asche zu pissen[²](#freud-16-01-0013), veranlassen mich, das Thema wieder aufzunehmen.[³](#freud-16-01-0014)
 
-<!-- id: freud-16-01-0002 -->
-
-<a id="freud-16-01-0002"></a>
-
-<!-- gw-pages: 3,4 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 2 -->
-<!-- gw-type: body -->
-
-Ich meine nämlich, daß meine Annahme, die Vorbedingung der Bemächtigung des Feuers sei der Verzicht auf die homosexuellbetonte Lust gewesen, es durch den Harnstrahl zu löschen, lasse sich durch die Deutung der griechischen Prometheussage bestätigen, wenn man die zu erwartenden Entstellungen von der Tatsache bis zum Inhalt des Mythus in Betracht zieht. Diese Entstellungen sind von derselben Art und nicht ärger als jene, die wir alltäglich anerkennen, wenn wir aus den Träumen von Patienten ihre verdrängten, doch so überaus bedeutsamen Kindheitserlebnisse rekonstruieren. Die dabei verwendeten Mechanismen sind die Darstellung durch Symbole und die Verwandlung ins Gegenteil. Ich kann es nicht wagen, alle Züge des Mythus in solcher Art zu erklären; außer dem ursprünglichen Sachverhalt mögen andere und spätere Vorgänge zu seinem Inhalt beigetragen haben. Aber die Elemente, die eine analytische Deutung zulassen, sind doch die auffälligsten und wichtigsten, nämlich die Art, wie Prometheus das Feuer transportiert, der Charakter der Tat (Frevel, Diebstahl, Betrug an den Göttern) und der Sinn seiner Bestrafung.
-
 <!-- id: freud-16-01-0012 -->
 
 <a id="freud-16-01-0012"></a>
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 3 -->
+<!-- gw-order: 2 -->
 <!-- gw-note-anchor: freud-16-01-0001 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-16-01-0001) E. H. Erlenmeyer, Notiz zur Freudschen Hypothese über die Zähmung des Feuers. Imago, XVIII, 1932.
@@ -52,8 +43,10 @@ Ich meine nämlich, daß meine Annahme, die Vorbedingung der Bemächtigung des F
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 4 -->
+<!-- gw-order: 3 -->
 <!-- gw-note-anchor: freud-16-01-0001 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-16-01-0001) Wohl auf heiße Asche, aus der man noch Feuer gewinnen kann, nicht auf erloschene.
@@ -64,11 +57,24 @@ Ich meine nämlich, daß meine Annahme, die Vorbedingung der Bemächtigung des F
 
 <!-- gw-pages: 3 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-16-01-0001 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
 > [3)](#freud-16-01-0001) Der Widerspruch von Lorenz in „Chaos und Ritus“ (Imago XVII, 1931, S. 433 ff.) geht von der Voraussetzung aus, daß die Zähmung des Feuers überhaupt erst mit der Entdeckung begonnen habe, man sei imstande, es durch irgendeine Manipulation willkürlich hervorzurufen. — Dagegen verweist mich Dr. J. Hárnik auf eine Äußerung von Dr. Richard Lasch (in Georg Buschans Sammelwerk „Illustrierte Völkerkunde“, Stuttgart 1922, Bd. I, S. 24): „Vermutlich ist die Kunst der Feuererhaltung der Feuererzeugung lange vorausgegangen; einen entsprechenden Beweis hiefür liefert die Tatsache, daß die heutigen pygmäenartigen Urbewohner der Andamanen wohl das Feuer besitzen und bewahren, eine autochthone Methode der Feuererzeugung aber nicht kennen.“
+
+<!-- id: freud-16-01-0002 -->
+
+<a id="freud-16-01-0002"></a>
+
+<!-- gw-pages: 3,4 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 5 -->
+<!-- gw-type: body -->
+
+Ich meine nämlich, daß meine Annahme, die Vorbedingung der Bemächtigung des Feuers sei der Verzicht auf die homosexuellbetonte Lust gewesen, es durch den Harnstrahl zu löschen, lasse sich durch die Deutung der griechischen Prometheussage bestätigen, wenn man die zu erwartenden Entstellungen von der Tatsache bis zum Inhalt des Mythus in Betracht zieht. Diese Entstellungen sind von derselben Art und nicht ärger als jene, die wir alltäglich anerkennen, wenn wir aus den Träumen von Patienten ihre verdrängten, doch so überaus bedeutsamen Kindheitserlebnisse rekonstruieren. Die dabei verwendeten Mechanismen sind die Darstellung durch Symbole und die Verwandlung ins Gegenteil. Ich kann es nicht wagen, alle Züge des Mythus in solcher Art zu erklären; außer dem ursprünglichen Sachverhalt mögen andere und spätere Vorgänge zu seinem Inhalt beigetragen haben. Aber die Elemente, die eine analytische Deutung zulassen, sind doch die auffälligsten und wichtigsten, nämlich die Art, wie Prometheus das Feuer transportiert, der Charakter der Tat (Frevel, Diebstahl, Betrug an den Göttern) und der Sinn seiner Bestrafung.
 
 <!-- id: freud-16-01-0003 -->
 
@@ -79,18 +85,7 @@ Ich meine nämlich, daß meine Annahme, die Vorbedingung der Bemächtigung des F
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
-Der Titane Prometheus, ein noch göttlicher Kulturheros,[¹](#freud-16-01-0015) vielleicht selbst ursprünglich ein Demiurg und Menschenschöpfer, bringt also den Menschen das Feuer, das er den Göttern entwendet hat, versteckt in einem hohlen Stock, Fenchelrohr. Einen solchen Gegenstand würden wir in einer Traumdeutung gern als Penissymbol verstehen wollen, wenngleich die nicht gewöhnliche Betonung der Höhlung uns dabei stört. Aber wie bringen wir dieses Penisrohr mit der Aufbewahrung des Feuers zusammen? Das scheint aussichtslos, bis wir uns an den im Traum so häufigen Vorgang der Verkehrung, Verwandlung ins Gegenteil, Umkehrung der Beziehungen erinnern, der uns so oft den Sinn des Traumes verbirgt. Nicht das Feuer beherbergt der Mensch in seinem Penisrohr, sondern im Gegenteil das Mittel, um das Feuer zu löschen, das Wasser seines Harnstrahls. An diese Beziehung zwischen Feuer und Wasser knüpft dann reiches, wohlbekanntes analytisches Material an.
-
-<!-- id: freud-16-01-0004 -->
-
-<a id="freud-16-01-0004"></a>
-
-<!-- gw-pages: 4,5 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 7 -->
-<!-- gw-type: body -->
-
-Zweitens, der Erwerb des Feuers ist ein Frevel, es wird durch Raub oder Diebstahl gewonnen. Dies ist ein konstanter Zug aller Sagen über die Gewinnung des Feuers, er findet sich bei den verschiedensten und entlegensten Völkern, nicht nur in der griechischen Sage vom Feuerbringer Prometheus. Hier muß also der wesentliche Inhalt der entstellten Menschheitsreminiszenz enthalten sein. Aber warum ist die Feuergewinnung untrennbar mit der Vorstellung eines Frevels verknüpft? Wer ist dabei der Geschädigte, Betrogene? Die Sage bei Hesiod gibt eine direkte Antwort, indem sie in einer anderen Erzählung, die nicht direkt mit dem Feuer zusammenhängt, Prometheus bei der Einrichtung der Opfer Zeus zugunsten der Menschen übervorteilen läßt. Also die Götter sind die Betrogenen! Den Göttern teilt der Mythus bekanntlich die Befriedigung aller Gelüste zu, auf die das Menschenkind verzichten muß, wie wir es vom Inzest her kennen. Wir würden in analytischer Ausdrucksweise sagen, das Triebleben, das Es, sei der durch die Feuerlöschentsagung betrogene Gott, ein menschliches Gelüste ist in der Sage in ein göttliches Vorrecht umgewandelt. Aber die Gottheit hat in der Sage nichts vom Charakter eines Über-Ichs, sie ist noch Repräsentant des übermächtigen Trieblebens.
+Der Titane Prometheus, ein noch göttlicher Kulturheros,[⁴](#freud-16-01-0015) vielleicht selbst ursprünglich ein Demiurg und Menschenschöpfer, bringt also den Menschen das Feuer, das er den Göttern entwendet hat, versteckt in einem hohlen Stock, Fenchelrohr. Einen solchen Gegenstand würden wir in einer Traumdeutung gern als Penissymbol verstehen wollen, wenngleich die nicht gewöhnliche Betonung der Höhlung uns dabei stört. Aber wie bringen wir dieses Penisrohr mit der Aufbewahrung des Feuers zusammen? Das scheint aussichtslos, bis wir uns an den im Traum so häufigen Vorgang der Verkehrung, Verwandlung ins Gegenteil, Umkehrung der Beziehungen erinnern, der uns so oft den Sinn des Traumes verbirgt. Nicht das Feuer beherbergt der Mensch in seinem Penisrohr, sondern im Gegenteil das Mittel, um das Feuer zu löschen, das Wasser seines Harnstrahls. An diese Beziehung zwischen Feuer und Wasser knüpft dann reiches, wohlbekanntes analytisches Material an.
 
 <!-- id: freud-16-01-0015 -->
 
@@ -98,11 +93,24 @@ Zweitens, der Erwerb des Feuers ist ein Frevel, es wird durch Raub oder Diebstah
 
 <!-- gw-pages: 4 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 8 -->
+<!-- gw-order: 7 -->
 <!-- gw-note-anchor: freud-16-01-0003 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-01-0003) Herakles ist dann halbgöttlich, Theseus ganz menschlich.
+> [4)](#freud-16-01-0003) Herakles ist dann halbgöttlich, Theseus ganz menschlich.
+
+<!-- id: freud-16-01-0004 -->
+
+<a id="freud-16-01-0004"></a>
+
+<!-- gw-pages: 4,5 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 8 -->
+<!-- gw-type: body -->
+
+Zweitens, der Erwerb des Feuers ist ein Frevel, es wird durch Raub oder Diebstahl gewonnen. Dies ist ein konstanter Zug aller Sagen über die Gewinnung des Feuers, er findet sich bei den verschiedensten und entlegensten Völkern, nicht nur in der griechischen Sage vom Feuerbringer Prometheus. Hier muß also der wesentliche Inhalt der entstellten Menschheitsreminiszenz enthalten sein. Aber warum ist die Feuergewinnung untrennbar mit der Vorstellung eines Frevels verknüpft? Wer ist dabei der Geschädigte, Betrogene? Die Sage bei Hesiod gibt eine direkte Antwort, indem sie in einer anderen Erzählung, die nicht direkt mit dem Feuer zusammenhängt, Prometheus bei der Einrichtung der Opfer Zeus zugunsten der Menschen übervorteilen läßt. Also die Götter sind die Betrogenen! Den Göttern teilt der Mythus bekanntlich die Befriedigung aller Gelüste zu, auf die das Menschenkind verzichten muß, wie wir es vom Inzest her kennen. Wir würden in analytischer Ausdrucksweise sagen, das Triebleben, das Es, sei der durch die Feuerlöschentsagung betrogene Gott, ein menschliches Gelüste ist in der Sage in ein göttliches Vorrecht umgewandelt. Aber die Gottheit hat in der Sage nichts vom Charakter eines Über-Ichs, sie ist noch Repräsentant des übermächtigen Trieblebens.
 
 <!-- id: freud-16-01-0005 -->
 

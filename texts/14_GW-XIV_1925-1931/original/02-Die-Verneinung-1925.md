@@ -45,28 +45,30 @@ Gelegentlich kann man sich eine gesuchte Aufklärung über das unbewußte Verdr�
 
 Ein verdrängter Vorstellungs- oder Gedankeninhalt kann also zum Bewußtsein durchdringen, unter der Bedingung, daß er sich verneinen läßt. Die Verneinung ist eine Art, das Verdrängte zur Kenntnis zu nehmen, eigentlich schon eine Aufhebung der Verdrängung, aber freilich keine Annahme des Verdrängten. Man sieht, wie sich hier die intellektuelle Funktion vom affektiven Vorgang scheidet. Mit Hilfe der Verneinung wird nur die eine Folge des Verdrängungsvorganges rückgängig gemacht, daß dessen Vorstellungsinhalt nicht zum Bewußtsein gelangt. Es resultiert daraus eine Art von intellektueller Annahme des Verdrängten bei Fortbestand des Wesentlichen an der Verdrängung.[¹](#freud-14-02-0010) Im Verlauf der analytischen Arbeit schaffen wir oft eine andere, sehr wichtige und ziemlich befremdende Abänderung derselben Situation. Es gelingt uns, auch die Verneinung zu besiegen und die volle intellektuelle Annahme des Verdrängten durchzusetzen, — der Verdrängungsvorgang selbst ist damit noch nicht aufgehoben.
 
-<!-- id: freud-14-02-0004 -->
-
-<a id="freud-14-02-0004"></a>
-
-<!-- gw-pages: 12,13 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 4 -->
-<!-- gw-type: body -->
-
-Da es die Aufgabe der intellektuellen Urteilsfunktion ist, Gedankeninhalte zu bejahen oder zu verneinen, haben uns die vorstehenden Bemerkungen zum psychologischen Ursprung dieser Funktion geführt. Etwas im Urteil verneinen, heißt im Grunde: das ist etwas, was ich am liebsten verdrängen möchte. Die Verurteilung ist der intellektuelle Ersatz der Verdrängung, ihr Nein ein Merkzeichen derselben, ein Ursprungszertifikat etwa wie das „made in Germany“. Vermittels des Verneinungssymbols macht sich das Denken von den Einschränkungen der Verdrängung frei und bereichert sich um Inhalte, deren es für seine Leistung nicht entbehren kann.
-
 <!-- id: freud-14-02-0010 -->
 
 <a id="freud-14-02-0010"></a>
 
 <!-- gw-pages: 12 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-14-02-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-02-0003) Derselbe Vorgang liegt dem bekannten Vorgang des „Berufens“ zugrunde, „Wie schön, daß ich meine Migräne so lange nicht gehabt habe!“ Das ist aber die erste Ankündigung des Anfalls, dessen Herannahen man bereits verspürt, aber noch nicht glauben will.
+
+<!-- id: freud-14-02-0004 -->
+
+<a id="freud-14-02-0004"></a>
+
+<!-- gw-pages: 12,13 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 5 -->
+<!-- gw-type: body -->
+
+Da es die Aufgabe der intellektuellen Urteilsfunktion ist, Gedankeninhalte zu bejahen oder zu verneinen, haben uns die vorstehenden Bemerkungen zum psychologischen Ursprung dieser Funktion geführt. Etwas im Urteil verneinen, heißt im Grunde: das ist etwas, was ich am liebsten verdrängen möchte. Die Verurteilung ist der intellektuelle Ersatz der Verdrängung, ihr Nein ein Merkzeichen derselben, ein Ursprungszertifikat etwa wie das „made in Germany“. Vermittels des Verneinungssymbols macht sich das Denken von den Einschränkungen der Verdrängung frei und bereichert sich um Inhalte, deren es für seine Leistung nicht entbehren kann.
 
 <!-- id: freud-14-02-0005 -->
 
@@ -77,18 +79,7 @@ Da es die Aufgabe der intellektuellen Urteilsfunktion ist, Gedankeninhalte zu be
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
-Die Urteilsfunktion hat im wesentlichen zwei Entscheidungen zu treffen. Sie soll einem Ding eine Eigenschaft zu- oder absprechen, und sie soll einer Vorstellung die Existenz in der Realität zugestehen oder bestreiten. Die Eigenschaft, über die entschieden werden soll, könnte ursprünglich gut oder schlecht, nützlich oder schädlich gewesen sein. In der Sprache der ältesten, oralen Triebregungen ausgedrückt: das will ich essen oder will es ausspucken, und in weitergehender Übertragung: das will ich in mich einführen und das aus mir ausschließen. Also: es soll in mir oder außer mir sein. Das ursprüngliche Lust-Ich will, wie ich an anderer Stelle ausgeführt habe, alles Gute sich introjizieren, alles Schlechte von sich werfen. Das Schlechte, das dem Ich Fremde, das Außenbefindliche, ist ihm zunächst identisch.[¹](#freud-14-02-0011)
-
-<!-- id: freud-14-02-0006 -->
-
-<a id="freud-14-02-0006"></a>
-
-<!-- gw-pages: 13,14 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 7 -->
-<!-- gw-type: body -->
-
-Die andere der Entscheidungen der Urteilsfunktion, die über die reale Existenz eines vorgestellten Dinges, ist ein Interesse des endgültigen Real-Ichs, das sich aus dem anfänglichen Lust-Ich entwickelt. (Realitätsprüfung.) Nun handelt es sich nicht mehr darum, ob etwas Wahrgenommenes (ein Ding) ins Ich aufgenommen werden soll oder nicht, sondern ob etwas im Ich als Vorstellung Vorhandenes auch in der Wahrnehmung (Realität) wiedergefunden werden kann. Es ist, wie man sieht, wieder eine Frage des Außen und Innen. Das Nichtreale, bloß Vorgestellte, Subjektive, ist nur innen; das andere, Reale, auch im Draußen vorhanden. In dieser Entwicklung ist die Rücksicht auf das Lustprinzip beiseite gesetzt worden. Die Erfahrung hat gelehrt, es ist nicht nur wichtig, ob ein Ding (Befriedigungsobjekt) die „gute“ Eigenschaft besitzt, also die Aufnahme ins Ich verdient, sondern auch, ob es in der Außenwelt da ist, so daß man sich seiner nach Bedürfnis bemächtigen kann. Um diesen Fortschritt zu verstehen, muß man sich daran erinnern, daß alle Vorstellungen von Wahrnehmungen stammen, Wiederholungen derselben sind. Ursprünglich ist also schon die Existenz der Vorstellung eine Bürgschaft für die Realität des Vorgestellten. Der Gegensatz zwischen Subjektivem und Objektivem besteht nicht von Anfang an. Er stellt sich erst dadurch her, daß das Denken die Fähigkeit besitzt, etwas einmal Wahrgenommenes durch Reproduktion in der Vorstellung wieder gegenwärtig zu machen, während das Objekt draußen nicht mehr vorhanden zu sein braucht. Der erste und nächste Zweck der Realitätsprüfung ist also nicht, ein dem Vorgestellten entsprechendes Objekt in der realen Wahrnehmung zu finden, sondern es wiederzufinden, sich zu überzeugen, daß es noch vorhanden ist. Ein weiterer Beitrag zur Entfremdung zwischen dem Subjektiven und dem Objektiven rührt von einer anderen Fähigkeit des Denkvermögens her. Die Reproduktion der Wahrnehmung in der Vorstellung ist nicht immer deren getreue Wiederholung; sie kann durch Weglassungen modifiziert, durch Verschmelzungen verschiedener Elemente verändert sein. Die Realitätsprüfung hat dann zu kontrollieren, wie weit diese Entstellungen reichen. Man erkennt aber als Bedingung für die Einsetzung der Realitätsprüfung, daß Objekte verloren gegangen sind, die einst reale Befriedigung gebracht hatten.
+Die Urteilsfunktion hat im wesentlichen zwei Entscheidungen zu treffen. Sie soll einem Ding eine Eigenschaft zu- oder absprechen, und sie soll einer Vorstellung die Existenz in der Realität zugestehen oder bestreiten. Die Eigenschaft, über die entschieden werden soll, könnte ursprünglich gut oder schlecht, nützlich oder schädlich gewesen sein. In der Sprache der ältesten, oralen Triebregungen ausgedrückt: das will ich essen oder will es ausspucken, und in weitergehender Übertragung: das will ich in mich einführen und das aus mir ausschließen. Also: es soll in mir oder außer mir sein. Das ursprüngliche Lust-Ich will, wie ich an anderer Stelle ausgeführt habe, alles Gute sich introjizieren, alles Schlechte von sich werfen. Das Schlechte, das dem Ich Fremde, das Außenbefindliche, ist ihm zunächst identisch.[²](#freud-14-02-0011)
 
 <!-- id: freud-14-02-0011 -->
 
@@ -96,11 +87,24 @@ Die andere der Entscheidungen der Urteilsfunktion, die über die reale Existenz 
 
 <!-- gw-pages: 13 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 8 -->
+<!-- gw-order: 7 -->
 <!-- gw-note-anchor: freud-14-02-0005 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-02-0005) Vgl. hiezu die Ausführungen in „Triebe und Triebschicksale“. &#91;Bd. X dieser Gesamtausgabe.)
+> [2)](#freud-14-02-0005) Vgl. hiezu die Ausführungen in „Triebe und Triebschicksale“. &#91;Bd. X dieser Gesamtausgabe.&#93;
+
+<!-- id: freud-14-02-0006 -->
+
+<a id="freud-14-02-0006"></a>
+
+<!-- gw-pages: 13,14 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 8 -->
+<!-- gw-type: body -->
+
+Die andere der Entscheidungen der Urteilsfunktion, die über die reale Existenz eines vorgestellten Dinges, ist ein Interesse des endgültigen Real-Ichs, das sich aus dem anfänglichen Lust-Ich entwickelt. (Realitätsprüfung.) Nun handelt es sich nicht mehr darum, ob etwas Wahrgenommenes (ein Ding) ins Ich aufgenommen werden soll oder nicht, sondern ob etwas im Ich als Vorstellung Vorhandenes auch in der Wahrnehmung (Realität) wiedergefunden werden kann. Es ist, wie man sieht, wieder eine Frage des Außen und Innen. Das Nichtreale, bloß Vorgestellte, Subjektive, ist nur innen; das andere, Reale, auch im Draußen vorhanden. In dieser Entwicklung ist die Rücksicht auf das Lustprinzip beiseite gesetzt worden. Die Erfahrung hat gelehrt, es ist nicht nur wichtig, ob ein Ding (Befriedigungsobjekt) die „gute“ Eigenschaft besitzt, also die Aufnahme ins Ich verdient, sondern auch, ob es in der Außenwelt da ist, so daß man sich seiner nach Bedürfnis bemächtigen kann. Um diesen Fortschritt zu verstehen, muß man sich daran erinnern, daß alle Vorstellungen von Wahrnehmungen stammen, Wiederholungen derselben sind. Ursprünglich ist also schon die Existenz der Vorstellung eine Bürgschaft für die Realität des Vorgestellten. Der Gegensatz zwischen Subjektivem und Objektivem besteht nicht von Anfang an. Er stellt sich erst dadurch her, daß das Denken die Fähigkeit besitzt, etwas einmal Wahrgenommenes durch Reproduktion in der Vorstellung wieder gegenwärtig zu machen, während das Objekt draußen nicht mehr vorhanden zu sein braucht. Der erste und nächste Zweck der Realitätsprüfung ist also nicht, ein dem Vorgestellten entsprechendes Objekt in der realen Wahrnehmung zu finden, sondern es wiederzufinden, sich zu überzeugen, daß es noch vorhanden ist. Ein weiterer Beitrag zur Entfremdung zwischen dem Subjektiven und dem Objektiven rührt von einer anderen Fähigkeit des Denkvermögens her. Die Reproduktion der Wahrnehmung in der Vorstellung ist nicht immer deren getreue Wiederholung; sie kann durch Weglassungen modifiziert, durch Verschmelzungen verschiedener Elemente verändert sein. Die Realitätsprüfung hat dann zu kontrollieren, wie weit diese Entstellungen reichen. Man erkennt aber als Bedingung für die Einsetzung der Realitätsprüfung, daß Objekte verloren gegangen sind, die einst reale Befriedigung gebracht hatten.
 
 <!-- id: freud-14-02-0007 -->
 

@@ -1,7 +1,6 @@
 # Brief an Josef Breuer
 
 <a id="freud-17-01-title"></a>
-[↪](#freud-17-01-0001)
 
 Sigmund Freud
 
@@ -26,9 +25,6 @@ GW XVII, 3–6 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n20/
 <!-- gw-type: note -->
 
 > Brief an Josef Breuer, vom 29.6.1892 datiert. Die in eckigen Klammern eingefassten Sätze und Worte sind im Manuskript durchgestrichen.
-
-<!-- gw-navigation -->
-[↩](#freud-17-01-title)
 
 <!-- id: freud-17-01-0002 -->
 

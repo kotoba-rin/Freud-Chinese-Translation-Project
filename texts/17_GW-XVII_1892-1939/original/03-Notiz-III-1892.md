@@ -1,7 +1,6 @@
 # Notiz „III“
 
 <a id="freud-17-03-title"></a>
-[↪](#freud-17-03-0001)
 
 Sigmund Freud
 
@@ -27,9 +26,6 @@ GW XVII, 15–18 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n3
 
 > Das Manuskript ist ein undatierter Entwurf, es stammt offenbar aus dem Jahre 1892 und ist „III“ überschrieben.
 
-<!-- gw-navigation -->
-[↩](#freud-17-03-title)
-
 <!-- id: freud-17-03-0002 -->
 
 <a id="freud-17-03-0002"></a>
@@ -50,18 +46,7 @@ Wir haben im Vorstehenden als eine Tatsache der Beobachtung anführen müssen, d
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-Wir heissen diese Zustände hypnoide und heben als wesentlich für sie hervor, dass ihr Inhalt mehr minder vom übrigen Bewusstseinsinhalt abgesperrt, also der assoziativen Erledigung beraubt ist, wie wir im Traum und Wachen, Vorbild verschiedener Zustände, nicht zu assoziieren sondern nur unter einander[···](#freud-17-03-0005) geneigt sind. Bei disponierten Personen könnte jeder Affekt zu einer solchen Abspaltung Anlass geben, und der im Affekt empfangene Eindruck würde so zum Trauma, auch wenn er dazu an sich nicht geeignet ist. Der Eindruck könnte auch selbst diesen Affekt machen. In ihrer voll entwickelten Form bildeten diese hypnoiden Zustände, die miteinander assoziierbar sind, die condition seconde etc. der bekannten Fälle. Rudimente dieser Anlage wären überall anzuerkennen und sind durch geeignete Traumen auch bei nicht disponierten Personen zu entwickeln. Insbesondere eignet sich das Sexualleben dazu, Inhalt (solcher Traumen[²](#freud-17-03-0006)) zu bilden, mit dem mächtigen Gegensatz, den es zur sonstigen Person bildet und der Unreagierbarkeit seiner Vorstellungen.
-
-<!-- id: freud-17-03-0004 -->
-
-<a id="freud-17-03-0004"></a>
-
-<!-- gw-pages: 18 -->
-<!-- gw-status: read -->
-<!-- gw-order: 4 -->
-<!-- gw-type: body -->
-
-Man versteht, dass unsere Therapie darin besteht, die Wirkungen der nicht abreagierten Vorstellungen dadurch aufzuheben, dass wir entweder im Somnambulismus das Trauma wiederaufleben lassen, abreagieren und korrigieren oder in leichterer Hypnose es ins normale Bewusstsein ziehen.
+Wir heissen diese Zustände hypnoide und heben als wesentlich für sie hervor, dass ihr Inhalt mehr minder vom übrigen Bewusstseinsinhalt abgesperrt, also der assoziativen Erledigung beraubt ist, wie wir im Traum und Wachen, Vorbild verschiedener Zustände, nicht zu assoziieren sondern nur unter einander···[¹](#freud-17-03-0005) geneigt sind. Bei disponierten Personen könnte jeder Affekt zu einer solchen Abspaltung Anlass geben, und der im Affekt empfangene Eindruck würde so zum Trauma, auch wenn er dazu an sich nicht geeignet ist. Der Eindruck könnte auch selbst diesen Affekt machen. In ihrer voll entwickelten Form bildeten diese hypnoiden Zustände, die miteinander assoziierbar sind, die condition seconde etc. der bekannten Fälle. Rudimente dieser Anlage wären überall anzuerkennen und sind durch geeignete Traumen auch bei nicht disponierten Personen zu entwickeln. Insbesondere eignet sich das Sexualleben dazu, Inhalt (solcher Traumen[²](#freud-17-03-0006)) zu bilden, mit dem mächtigen Gegensatz, den es zur sonstigen Person bildet und der Unreagierbarkeit seiner Vorstellungen.
 
 <!-- id: freud-17-03-0005 -->
 
@@ -69,8 +54,10 @@ Man versteht, dass unsere Therapie darin besteht, die Wirkungen der nicht abreag
 
 <!-- gw-pages: 18 -->
 <!-- gw-status: read -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-17-03-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: – / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-17-03-0003) Hier fehlt offenbar ein Wort.
@@ -81,8 +68,21 @@ Man versteht, dass unsere Therapie darin besteht, die Wirkungen der nicht abreag
 
 <!-- gw-pages: 18 -->
 <!-- gw-status: read -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-17-03-0003 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-17-03-0003) Ergänzung der Herausgeber.
+
+<!-- id: freud-17-03-0004 -->
+
+<a id="freud-17-03-0004"></a>
+
+<!-- gw-pages: 18 -->
+<!-- gw-status: read -->
+<!-- gw-order: 6 -->
+<!-- gw-type: body -->
+
+Man versteht, dass unsere Therapie darin besteht, die Wirkungen der nicht abreagierten Vorstellungen dadurch aufzuheben, dass wir entweder im Somnambulismus das Trauma wiederaufleben lassen, abreagieren und korrigieren oder in leichterer Hypnose es ins normale Bewusstsein ziehen.

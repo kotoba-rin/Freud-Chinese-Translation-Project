@@ -53,6 +53,8 @@ Der Krankheitsfall, über welchen ich hier — wiederum nur in fragmentarischer 
 <!-- gw-status: read -->
 <!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-12-03-0002 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-12-03-0002) Diese Krankengeschichte ist kurz nach Abschluß der Behandlung im Winter 1914/1915 niedergeschrieben worden unter dem damals frischen Eindruck der Umdeutungen, welche C. G. Jung und Alf. Adler an den psychoanalytischen Ergebnissen vornehmen wollten. Sie knüpft also an den im „Jahrbuch der Psychoanalyse“ VI, 1914 veröffentlichten Aufsatz: „Zur Geschichte der psychoanalytischen Bewegung“ &#91;Bd. X. dieser Gesamtausgabe.&#93; an und ergänzt die dort enthaltene, im wesentlichen persönliche Polemik durch objektive Würdigung des analytischen Materials. Sie war ursprünglich für den nächsten Band des Jahrbuches bestimmt, aber da sich das Erscheinen desselben durch die Hemmungen des großen Krieges ins Unbestimmbare verzögerte, entschloß ich mich, sie dieser von einem neuen Verleger veranstalteten Sammlung anzuschließen. Manches, was in ihr zum erstenmal hätte ausgesprochen werden sollen, hatte ich unterdes in meinen 1916/1917 gehaltenen „Vorlesungen zur Einführung in die Psychoanalyse“ behandeln müssen. Der Text der ersten Niederschrift hat keine Abänderungen von irgend welchem Belang erfahren; Zusätze sind durch eckige Klammern kenntlich gemacht.
@@ -209,18 +211,7 @@ Jung verheiratete Eltern, die noch eine glückliche Ehe führen, auf welche bald
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
-Eine Kinderfrau betreut ihn, soweit er sich zurückerinnert, ein ungebildetes altes Weib aus dem Volke, von unermüdlicher Zärtlichkeit für ihn. Er ist ihr der Ersatz für einen eigenen früh verstorbenen Sohn. Die Familie lebt auf einem Landgut, welches im Sommer mit einem anderen vertauscht wird. Die große Stadt ist von beiden Gütern nicht weit. Es ist ein Abschnitt in seiner Kindheit, als die Eltern die Güter verkaufen und in die Stadt ziehen. Nahe Verwandte halten sich oft für lange Zeiten auf diesem oder jenem Gut auf, Brüder des Vaters, Schwestern der Mutter und deren Kinder, die Großeltern von Mutterseite. Im Sommer pflegen die Eltern auf einige Wochen zu verreisen. Eine Deckerinnerung zeigt ihm, wie er mit seiner Kinderfrau dem Wagen nachschaut, der Vater, Mutter und Schwester entführt, und darauf friedlich ins Haus zurückgeht. Er muß damals sehr klein gewesen sein.[¹](#freud-12-03-0268) Im nächsten Sommer wurde die Schwester zu Hause gelassen und eine englische Gouvernante aufgenommen, der die Oberaufsicht über die Kinder zufiel.
-
-<!-- id: freud-12-03-0016 -->
-
-<a id="freud-12-03-0016"></a>
-
-<!-- gw-pages: 37,38 -->
-<!-- gw-status: read -->
-<!-- gw-order: 19 -->
-<!-- gw-type: body -->
-
-In späteren Jahren war ihm viel von seiner Kindheit erzählt worden.[²](#freud-12-03-0269) Vieles wußte er selbst, aber natürlich ohne zeitlichen oder inhaltlichen Zusammenhang. Eine dieser Überlieferungen, die aus Anlaß seiner späteren Erkrankung ungezählte Male vor ihm wiederholt worden war, macht uns mit dem Problem bekannt, dessen Lösung uns beschäftigen wird. Er soll zuerst ein sehr sanftes, gefügiges und eher ruhiges Kind gewesen sein, so daß man zu sagen pflegte, er hätte das Mädchen werden sollen und die ältere Schwester der Bub. Aber einmal, als die Eltern von der Sommerreise zurückkamen, fanden sie ihn verwandelt. Er war unzufrieden, reizbar, heftig geworden, fand sich durch jeden Anlaß gekränkt, tobte dann und schrie wie ein Wilder, so daß die Eltern, als der Zustand andauerte, die Besorgnis äußerten, es werde nicht möglich sein, ihn später einmal in die Schule zu schicken. Es war der Sommer, in dem die englische Gouvernante anwesend war, die sich als eine närrische, unverträgliche, übrigens dem Trunke ergebene Person erwies. Die Mutter war darum geneigt, die Charakterveränderung des Knaben mit der Einwirkung dieser Engländerin zusammenzubringen, und nahm an, sie habe ihn durch ihre Behandlung gereizt. Die scharfsichtige Großmutter, die den Sommer mit den Kindern geteilt hatte, vertrat die Ansicht, daß die Reizbarkeit des Knaben durch die Zwistigkeiten zwischen der Engländerin und der Kinderfrau hervorgerufen sei. Die Engländerin hatte die Kinderfrau wiederholt eine Hexe geheißen, sie gezwungen, das Zimmer zu verlassen; der Kleine hatte offen die Partei seiner geliebten „Nanja“ genommen und der Gouvernante seinen Haß bezeigt. Wie dem sein mochte, die Engländerin wurde bald nach der Rückkehr der Eltern weggeschickt, ohne daß sich am unleidlichen Wesen des Kindes etwas änderte.
+Eine Kinderfrau betreut ihn, soweit er sich zurückerinnert, ein ungebildetes altes Weib aus dem Volke, von unermüdlicher Zärtlichkeit für ihn. Er ist ihr der Ersatz für einen eigenen früh verstorbenen Sohn. Die Familie lebt auf einem Landgut, welches im Sommer mit einem anderen vertauscht wird. Die große Stadt ist von beiden Gütern nicht weit. Es ist ein Abschnitt in seiner Kindheit, als die Eltern die Güter verkaufen und in die Stadt ziehen. Nahe Verwandte halten sich oft für lange Zeiten auf diesem oder jenem Gut auf, Brüder des Vaters, Schwestern der Mutter und deren Kinder, die Großeltern von Mutterseite. Im Sommer pflegen die Eltern auf einige Wochen zu verreisen. Eine Deckerinnerung zeigt ihm, wie er mit seiner Kinderfrau dem Wagen nachschaut, der Vater, Mutter und Schwester entführt, und darauf friedlich ins Haus zurückgeht. Er muß damals sehr klein gewesen sein.[²](#freud-12-03-0268) Im nächsten Sommer wurde die Schwester zu Hause gelassen und eine englische Gouvernante aufgenommen, der die Oberaufsicht über die Kinder zufiel.
 
 <!-- id: freud-12-03-0268 -->
 
@@ -228,11 +219,24 @@ In späteren Jahren war ihm viel von seiner Kindheit erzählt worden.[²](#freud
 
 <!-- gw-pages: 37 -->
 <!-- gw-status: read -->
-<!-- gw-order: 20 -->
+<!-- gw-order: 19 -->
 <!-- gw-note-anchor: freud-12-03-0015 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0015) $2\frac{1}{2}$ Jahre. Fast alle Zeiten ließen sich später mit Sicherheit bestimmen.
+> [2)](#freud-12-03-0015) $2\frac{1}{2}$ Jahre. Fast alle Zeiten ließen sich später mit Sicherheit bestimmen.
+
+<!-- id: freud-12-03-0016 -->
+
+<a id="freud-12-03-0016"></a>
+
+<!-- gw-pages: 37,38 -->
+<!-- gw-status: read -->
+<!-- gw-order: 20 -->
+<!-- gw-type: body -->
+
+In späteren Jahren war ihm viel von seiner Kindheit erzählt worden.[³](#freud-12-03-0269) Vieles wußte er selbst, aber natürlich ohne zeitlichen oder inhaltlichen Zusammenhang. Eine dieser Überlieferungen, die aus Anlaß seiner späteren Erkrankung ungezählte Male vor ihm wiederholt worden war, macht uns mit dem Problem bekannt, dessen Lösung uns beschäftigen wird. Er soll zuerst ein sehr sanftes, gefügiges und eher ruhiges Kind gewesen sein, so daß man zu sagen pflegte, er hätte das Mädchen werden sollen und die ältere Schwester der Bub. Aber einmal, als die Eltern von der Sommerreise zurückkamen, fanden sie ihn verwandelt. Er war unzufrieden, reizbar, heftig geworden, fand sich durch jeden Anlaß gekränkt, tobte dann und schrie wie ein Wilder, so daß die Eltern, als der Zustand andauerte, die Besorgnis äußerten, es werde nicht möglich sein, ihn später einmal in die Schule zu schicken. Es war der Sommer, in dem die englische Gouvernante anwesend war, die sich als eine närrische, unverträgliche, übrigens dem Trunke ergebene Person erwies. Die Mutter war darum geneigt, die Charakterveränderung des Knaben mit der Einwirkung dieser Engländerin zusammenzubringen, und nahm an, sie habe ihn durch ihre Behandlung gereizt. Die scharfsichtige Großmutter, die den Sommer mit den Kindern geteilt hatte, vertrat die Ansicht, daß die Reizbarkeit des Knaben durch die Zwistigkeiten zwischen der Engländerin und der Kinderfrau hervorgerufen sei. Die Engländerin hatte die Kinderfrau wiederholt eine Hexe geheißen, sie gezwungen, das Zimmer zu verlassen; der Kleine hatte offen die Partei seiner geliebten „Nanja“ genommen und der Gouvernante seinen Haß bezeigt. Wie dem sein mochte, die Engländerin wurde bald nach der Rückkehr der Eltern weggeschickt, ohne daß sich am unleidlichen Wesen des Kindes etwas änderte.
 
 <!-- id: freud-12-03-0269 -->
 
@@ -242,9 +246,11 @@ In späteren Jahren war ihm viel von seiner Kindheit erzählt worden.[²](#freud
 <!-- gw-status: read -->
 <!-- gw-order: 21 -->
 <!-- gw-note-anchor: freud-12-03-0016 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-03-0016) Mitteilungen solcher Art darf man in der Regel als Material von uneingeschränkter Glaubwürdigkeit verwerten. Es läge darum nahe, die Lücken in der Erinnerung des Patienten durch Erkundigungen bei den älteren Familienmitgliedern mühelos auszufüllen, allein ich kann nicht entschieden genug von solcher Technik abraten. Was die Angehörigen über Befragen und Aufforderung erzählen, unterliegt allen kritischen Bedenken, die in Betracht kommen können. Man bedauert es regelmäßig, sich von diesen Auskünften abhängig gemacht zu haben, hat dabei das Vertrauen in die Analyse gestört und eine andere Instanz über sie gesetzt. Was überhaupt erinnert werden kann, kommt im weiteren Verlauf der Analyse zum Vorschein.
+> [3)](#freud-12-03-0016) Mitteilungen solcher Art darf man in der Regel als Material von uneingeschränkter Glaubwürdigkeit verwerten. Es läge darum nahe, die Lücken in der Erinnerung des Patienten durch Erkundigungen bei den älteren Familienmitgliedern mühelos auszufüllen, allein ich kann nicht entschieden genug von solcher Technik abraten. Was die Angehörigen über Befragen und Aufforderung erzählen, unterliegt allen kritischen Bedenken, die in Betracht kommen können. Man bedauert es regelmäßig, sich von diesen Auskünften abhängig gemacht zu haben, hat dabei das Vertrauen in die Analyse gestört und eine andere Instanz über sie gesetzt. Was überhaupt erinnert werden kann, kommt im weiteren Verlauf der Analyse zum Vorschein.
 
 <!-- id: freud-12-03-0017 -->
 
@@ -387,18 +393,7 @@ Für unseren Patienten war die Schwester in der Kindheit — von der Verführung
 <!-- gw-order: 34 -->
 <!-- gw-type: body -->
 
-Motiven dieser Art, die dem Willen zur Macht, dem Behauptungstrieb des Individuums entstammen, hat Alf. Adler wie alles andere so auch das sexuelle Verhalten der Menschen untergeordnet. Ich bin, ohne die Geltung solcher Macht- und Vorrechtsmotive je zu leugnen, nie davon überzeugt gewesen, daß sie die ihnen zugeschriebene dominierende und ausschließliche Rolle spielen können. Hätte ich die Analyse meines Patienten nicht bis zu Ende geführt, so hätte ich die Beobachtung dieses Falles zum Anlaß nehmen müssen, um eine Korrektur meines Vorurteils im Sinne von Adler vorzunehmen. Unerwarteterweise brachte der Schluß dieser Analyse neues Material, aus dem sich wiederum ergab, daß diese Machtmotive (in unserem Falle die Erniedrigungstendenz) die Objektwahl nur im Sinne eines Beitrags und einer Rationalisierung bestimmt hatten, während die eigentliche, tiefere Determinierung mir gestattete, an meinen früheren Überzeugungen festzuhalten.[¹](#freud-12-03-0271)
-
-<!-- id: freud-12-03-0029 -->
-
-<a id="freud-12-03-0029"></a>
-
-<!-- gw-pages: 46,47 -->
-<!-- gw-status: read -->
-<!-- gw-order: 35 -->
-<!-- gw-type: body -->
-
-Als die Nachricht vom Tode der Schwester anlangte, erzählte der Patient, empfand er kaum eine Andeutung von Schmerz. Er zwang sich zu Zeichen von Trauer und konnte sich in aller Kühle darüber freuen, daß er jetzt der alleinige Erbe des Vermögens geworden sei. Er befand sich schon seit mehreren Jahren in seiner rezenten Krankheit, als sich dies zutrug. Ich gestehe aber, daß diese eine Mitteilung mich in der diagnostischen Beurteilung des Falles für eine ganze Weile unsicher machte. Es war zwar anzunehmen, daß der Schmerz über den Verlust des geliebtesten Mitglieds seiner Familie eine Ausdruckshemmung durch die fortwirkende Eifersucht gegen sie und durch die Einmengung der unbewußt gewordenen inzestuösen Verliebtheit erfahren würde, aber auf einen Ersatz für den unterbliebenen Schmerzausbruch vermochte ich nicht zu verzichten. Ein solcher fand sich endlich in einer anderen, ihm unverständlich gebliebenen Gefühlsäußerung. Wenige Monate nach dem Tode der Schwester machte er selbst eine Reise in die Gegend, wo sie gestorben war, suchte dort das Grab eines großen Dichters auf, der damals sein Ideal war, und vergoß heiße Tränen auf diesem Grabe. Dies war eine auch ihn befremdende Reaktion, denn er wußte, daß mehr als zwei Menschenalter seit dem Tode des verehrten Dichters dahingegangen waren. Er verstand sie erst, als er sich erinnerte, daß der Vater die Gedichte der verstorbenen Schwester mit denen des großen Poeten in Vergleich zu bringen pflegte. Einen anderen Hinweis auf die richtige Auffassung dieser scheinbar an den Dichter gerichteten Huldigung hatte er mir durch einen Irrtum in seiner Erzählung gegeben, den ich an dieser Stelle hervorziehen konnte. Er hatte vorher wiederholt angegeben, daß sich die Schwester erschossen habe, und mußte dann berichtigen, daß sie Gift genommen hatte. Der Poet aber war in einem Pistolenduell erschossen worden.
+Motiven dieser Art, die dem Willen zur Macht, dem Behauptungstrieb des Individuums entstammen, hat Alf. Adler wie alles andere so auch das sexuelle Verhalten der Menschen untergeordnet. Ich bin, ohne die Geltung solcher Macht- und Vorrechtsmotive je zu leugnen, nie davon überzeugt gewesen, daß sie die ihnen zugeschriebene dominierende und ausschließliche Rolle spielen können. Hätte ich die Analyse meines Patienten nicht bis zu Ende geführt, so hätte ich die Beobachtung dieses Falles zum Anlaß nehmen müssen, um eine Korrektur meines Vorurteils im Sinne von Adler vorzunehmen. Unerwarteterweise brachte der Schluß dieser Analyse neues Material, aus dem sich wiederum ergab, daß diese Machtmotive (in unserem Falle die Erniedrigungstendenz) die Objektwahl nur im Sinne eines Beitrags und einer Rationalisierung bestimmt hatten, während die eigentliche, tiefere Determinierung mir gestattete, an meinen früheren Überzeugungen festzuhalten.[⁴](#freud-12-03-0271)
 
 <!-- id: freud-12-03-0271 -->
 
@@ -406,11 +401,24 @@ Als die Nachricht vom Tode der Schwester anlangte, erzählte der Patient, empfan
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: read -->
-<!-- gw-order: 36 -->
+<!-- gw-order: 35 -->
 <!-- gw-note-anchor: freud-12-03-0028 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0028) S. unten S. 127.
+> [4)](#freud-12-03-0028) S. unten S. 127.
+
+<!-- id: freud-12-03-0029 -->
+
+<a id="freud-12-03-0029"></a>
+
+<!-- gw-pages: 46,47 -->
+<!-- gw-status: read -->
+<!-- gw-order: 36 -->
+<!-- gw-type: body -->
+
+Als die Nachricht vom Tode der Schwester anlangte, erzählte der Patient, empfand er kaum eine Andeutung von Schmerz. Er zwang sich zu Zeichen von Trauer und konnte sich in aller Kühle darüber freuen, daß er jetzt der alleinige Erbe des Vermögens geworden sei. Er befand sich schon seit mehreren Jahren in seiner rezenten Krankheit, als sich dies zutrug. Ich gestehe aber, daß diese eine Mitteilung mich in der diagnostischen Beurteilung des Falles für eine ganze Weile unsicher machte. Es war zwar anzunehmen, daß der Schmerz über den Verlust des geliebtesten Mitglieds seiner Familie eine Ausdruckshemmung durch die fortwirkende Eifersucht gegen sie und durch die Einmengung der unbewußt gewordenen inzestuösen Verliebtheit erfahren würde, aber auf einen Ersatz für den unterbliebenen Schmerzausbruch vermochte ich nicht zu verzichten. Ein solcher fand sich endlich in einer anderen, ihm unverständlich gebliebenen Gefühlsäußerung. Wenige Monate nach dem Tode der Schwester machte er selbst eine Reise in die Gegend, wo sie gestorben war, suchte dort das Grab eines großen Dichters auf, der damals sein Ideal war, und vergoß heiße Tränen auf diesem Grabe. Dies war eine auch ihn befremdende Reaktion, denn er wußte, daß mehr als zwei Menschenalter seit dem Tode des verehrten Dichters dahingegangen waren. Er verstand sie erst, als er sich erinnerte, daß der Vater die Gedichte der verstorbenen Schwester mit denen des großen Poeten in Vergleich zu bringen pflegte. Einen anderen Hinweis auf die richtige Auffassung dieser scheinbar an den Dichter gerichteten Huldigung hatte er mir durch einen Irrtum in seiner Erzählung gegeben, den ich an dieser Stelle hervorziehen konnte. Er hatte vorher wiederholt angegeben, daß sich die Schwester erschossen habe, und mußte dann berichtigen, daß sie Gift genommen hatte. Der Poet aber war in einem Pistolenduell erschossen worden.
 
 <!-- id: freud-12-03-0030 -->
 
@@ -487,18 +495,7 @@ Es ist sehr wertvoll, daß in der Erinnerung des Patienten auch gleichzeitige Ph
 <!-- gw-order: 43 -->
 <!-- gw-type: body -->
 
-Es blieb in der Analyse kein Zweifel, daß diese passiven Strebungen gleichzeitig oder sehr bald nach den aktiv -sadistischen aufgetreten waren.[¹](#freud-12-03-0272) Dies entspricht der ungewöhnlich deutlichen, intensiven und anhaltenden Ambivalenz des Kranken, die sich hier zum erstenmal in der gleichmäßigen Ausbildung der gegensätzlichen Partialtriebpaare äußerte. Dieses Verhalten blieb für ihn auch in der Folge ebenso charakteristisch wie der weitere Zug, daß eigentlich keine der jemals geschaffenen Libidopositionen durch eine spätere völlig aufgehoben wurde. Sie blieb vielmehr neben allen anderen bestehen und gestattete ihm ein unausgesetztes Schwanken, welches sich mit dem Erwerb eines fixierten Charakters unvereinbar erwies.
-
-<!-- id: freud-12-03-0037 -->
-
-<a id="freud-12-03-0037"></a>
-
-<!-- gw-pages: 51,52 -->
-<!-- gw-status: read -->
-<!-- gw-order: 44 -->
-<!-- gw-type: body -->
-
-Die masochistischen Strebungen des Knaben leiten zu einem anderen Punkt über, dessen Erwähnung ich mir aufgespart habe, weil er erst durch die Analyse der nächstfolgenden Phase seiner Entwicklung sichergestellt werden kann. Ich erwähnte schon, daß er nach der Abweisung durch die Nanja seine libidinöse Erwartung von ihr löste und eine andere Person als Sexualobjekt in Aussicht nahm. Diese Person war der damals abwesende Vater. Zu dieser Wahl wurde er gewiß durch ein Zusammentreffen von Momenten geführt, auch durch zufällige wie die Erinnerung an die Zerstückelung der Schlange; vor allem aber erneuerte er damit seine erste und ursprünglichste Objektwahl, die sich dem Narzißmus des kleinen Kindes entsprechend auf dem Wege der Identifizierung vollzogen hatte. Wir haben schon gehört, daß der Vater sein bewundertes Vorbild gewesen war, daß er, gefragt, was er werden wollte, zu antworten pflegte: ein Herr wie der Vater. Dies Identifizierungsobjekt seiner aktiven Strömung wurde nun das Sexualobjekt einer passiven Strömung in der sadistisch-analen Phase. Es macht den Eindruck, als hätte ihn die Verführung durch die Schwester in die passive Rolle gedrängt und ihm ein passives Sexualziel gegeben. Unter dem fortwirkenden Einfluß dieses Erlebnisses beschrieb er nun den Weg von der Schwester über die Nanja zum Vater, von der passiven Einstellung zum Weib bis zu der zum Manne und hatte dabei doch die Anknüpfung an seine frühere spontane Entwicklungsphase gefunden. Der Vater war jetzt wieder sein Objekt, die Identifizierung war der höheren Entwicklung entsprechend durch Objektwahl abgelöst, die Verwandlung der aktiven in eine passive Einstellung war der Erfolg und das Zeichen der dazwischen vorgefallenen Verführung. Eine aktive Einstellung gegen den übermächtigen Vater in der sadistischen Phase wäre natürlich nicht so leicht durchführbar gewesen. Als der Vater im Spätsommer oder Herbst zurückkam, bekamen seine Wutanfälle und Tobszenen eine neue Verwendung. Gegen die Nanja hatten sie aktiv-sadistischen Zwecken gedient; gegen den Vater verfolgten sie masochistische Absichten. Er wollte durch die Vorführung seiner Schlimmheit Züchtigung und Schläge von seiten des Vaters erzwingen, sich so bei ihm die erwünschte masochistische Sexualbefriedigung holen. Seine Schreianfälle waren also geradezu Verführungsversuche. Der Motivierung des Masochismus entsprechend hätte er bei solcher Züchtigung auch die Befriedigung seines Schuldgefühls gefunden. Eine Erinnerung hat ihm aufbewahrt, wie er während einer solchen Szene von Schlimmheit sein Schreien verstärkt, sobald der Vater zu ihm kommt. Der Vater schlägt ihn aber nicht, sondern sucht ihn zu beschwichtigen, indem er mit den Polstern des Bettchens vor ihm Ball spielt.
+Es blieb in der Analyse kein Zweifel, daß diese passiven Strebungen gleichzeitig oder sehr bald nach den aktiv -sadistischen aufgetreten waren.[⁵](#freud-12-03-0272) Dies entspricht der ungewöhnlich deutlichen, intensiven und anhaltenden Ambivalenz des Kranken, die sich hier zum erstenmal in der gleichmäßigen Ausbildung der gegensätzlichen Partialtriebpaare äußerte. Dieses Verhalten blieb für ihn auch in der Folge ebenso charakteristisch wie der weitere Zug, daß eigentlich keine der jemals geschaffenen Libidopositionen durch eine spätere völlig aufgehoben wurde. Sie blieb vielmehr neben allen anderen bestehen und gestattete ihm ein unausgesetztes Schwanken, welches sich mit dem Erwerb eines fixierten Charakters unvereinbar erwies.
 
 <!-- id: freud-12-03-0272 -->
 
@@ -506,11 +503,24 @@ Die masochistischen Strebungen des Knaben leiten zu einem anderen Punkt über, d
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: read -->
-<!-- gw-order: 45 -->
+<!-- gw-order: 44 -->
 <!-- gw-note-anchor: freud-12-03-0036 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0036) Unter passiven Strebungen verstehe ich solche mit passivem Sexualziel, habe aber dabei nicht etwa eine Triebverwandlung, sondern nur eine Zielverwandlung im Auge.
+> [5)](#freud-12-03-0036) Unter passiven Strebungen verstehe ich solche mit passivem Sexualziel, habe aber dabei nicht etwa eine Triebverwandlung, sondern nur eine Zielverwandlung im Auge.
+
+<!-- id: freud-12-03-0037 -->
+
+<a id="freud-12-03-0037"></a>
+
+<!-- gw-pages: 51,52 -->
+<!-- gw-status: read -->
+<!-- gw-order: 45 -->
+<!-- gw-type: body -->
+
+Die masochistischen Strebungen des Knaben leiten zu einem anderen Punkt über, dessen Erwähnung ich mir aufgespart habe, weil er erst durch die Analyse der nächstfolgenden Phase seiner Entwicklung sichergestellt werden kann. Ich erwähnte schon, daß er nach der Abweisung durch die Nanja seine libidinöse Erwartung von ihr löste und eine andere Person als Sexualobjekt in Aussicht nahm. Diese Person war der damals abwesende Vater. Zu dieser Wahl wurde er gewiß durch ein Zusammentreffen von Momenten geführt, auch durch zufällige wie die Erinnerung an die Zerstückelung der Schlange; vor allem aber erneuerte er damit seine erste und ursprünglichste Objektwahl, die sich dem Narzißmus des kleinen Kindes entsprechend auf dem Wege der Identifizierung vollzogen hatte. Wir haben schon gehört, daß der Vater sein bewundertes Vorbild gewesen war, daß er, gefragt, was er werden wollte, zu antworten pflegte: ein Herr wie der Vater. Dies Identifizierungsobjekt seiner aktiven Strömung wurde nun das Sexualobjekt einer passiven Strömung in der sadistisch-analen Phase. Es macht den Eindruck, als hätte ihn die Verführung durch die Schwester in die passive Rolle gedrängt und ihm ein passives Sexualziel gegeben. Unter dem fortwirkenden Einfluß dieses Erlebnisses beschrieb er nun den Weg von der Schwester über die Nanja zum Vater, von der passiven Einstellung zum Weib bis zu der zum Manne und hatte dabei doch die Anknüpfung an seine frühere spontane Entwicklungsphase gefunden. Der Vater war jetzt wieder sein Objekt, die Identifizierung war der höheren Entwicklung entsprechend durch Objektwahl abgelöst, die Verwandlung der aktiven in eine passive Einstellung war der Erfolg und das Zeichen der dazwischen vorgefallenen Verführung. Eine aktive Einstellung gegen den übermächtigen Vater in der sadistischen Phase wäre natürlich nicht so leicht durchführbar gewesen. Als der Vater im Spätsommer oder Herbst zurückkam, bekamen seine Wutanfälle und Tobszenen eine neue Verwendung. Gegen die Nanja hatten sie aktiv-sadistischen Zwecken gedient; gegen den Vater verfolgten sie masochistische Absichten. Er wollte durch die Vorführung seiner Schlimmheit Züchtigung und Schläge von seiten des Vaters erzwingen, sich so bei ihm die erwünschte masochistische Sexualbefriedigung holen. Seine Schreianfälle waren also geradezu Verführungsversuche. Der Motivierung des Masochismus entsprechend hätte er bei solcher Züchtigung auch die Befriedigung seines Schuldgefühls gefunden. Eine Erinnerung hat ihm aufbewahrt, wie er während einer solchen Szene von Schlimmheit sein Schreien verstärkt, sobald der Vater zu ihm kommt. Der Vater schlägt ihn aber nicht, sondern sucht ihn zu beschwichtigen, indem er mit den Polstern des Bettchens vor ihm Ball spielt.
 
 <!-- id: freud-12-03-0038 -->
 
@@ -565,18 +575,7 @@ Die weitere Klärung unseres Krankheitsfalles verdanken wir nun der mit großer 
 <!-- gw-order: 50 -->
 <!-- gw-type: body -->
 
-Ich habe diesen Traum wegen seines Gehaltes an Märchenstoffen bereits an anderer Stelle publiziert[¹](#freud-12-03-0274) und werde zunächst das dort Mitgeteilte wiederholen:
-
-<!-- id: freud-12-03-0042 -->
-
-<a id="freud-12-03-0042"></a>
-
-<!-- gw-pages: 54 -->
-<!-- gw-status: read -->
-<!-- gw-order: 51 -->
-<!-- gw-type: body -->
-
-„Ich habe geträumt, daß es Nacht ist und ich in meinem Bett liege, (mein Bett stand mit dem Fußende gegen das Fenster, vor dem Fenster befand sich eine Reihe alter Nußbäume. Ich weiß, es war Winter, als ich träumte, und Nachtzeit). Plötzlich geht das Fenster von selbst auf, und ich sehe mit großem Schrecken, daß auf dem großen Nußbaum vor dem Fenster ein paar weiße Wölfe sitzen. Es waren sechs oder sieben Stück. Die Wölfe waren ganz weiß und sahen eher aus wie Füchse oder Schäferhunde, denn sie hatten große Schwänze wie Füchse und ihre Ohren waren aufgestellt wie bei den Hunden, wenn sie auf etwas passen. Unter großer Angst, offenbar, von den Wölfen aufgefressen zu werden, schrie ich auf und erwachte. Meine Kinderfrau eilte zu meinem Bett, um nachzusehen, was mit mir geschehen war. Es dauerte eine ganze Weile, bis ich überzeugt war, es sei nur ein Traum gewesen, so natürlich und deutlich war mir das Bild vorgekommen, wie das Fenster aufgeht und die Wölfe auf dem Baume sitzen. Endlich beruhigte ich mich, fühlte mich wie von einer Gefahr befreit und schlief wieder ein.“
+Ich habe diesen Traum wegen seines Gehaltes an Märchenstoffen bereits an anderer Stelle publiziert[⁶](#freud-12-03-0274) und werde zunächst das dort Mitgeteilte wiederholen:
 
 <!-- id: freud-12-03-0274 -->
 
@@ -584,11 +583,24 @@ Ich habe diesen Traum wegen seines Gehaltes an Märchenstoffen bereits an andere
 
 <!-- gw-pages: 54 -->
 <!-- gw-status: read -->
-<!-- gw-order: 52 -->
+<!-- gw-order: 51 -->
 <!-- gw-note-anchor: freud-12-03-0041 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0041) Märchenstoffe in Träumen. Int. Zeitschr. f. ärztl. Psychoanalyse, Bd. I. 1913. &#91;Bd. X. dieser Gesamtausgabe.&#93;
+> [6)](#freud-12-03-0041) Märchenstoffe in Träumen. Int. Zeitschr. f. ärztl. Psychoanalyse, Bd. I. 1913. &#91;Bd. X. dieser Gesamtausgabe.&#93;
+
+<!-- id: freud-12-03-0042 -->
+
+<a id="freud-12-03-0042"></a>
+
+<!-- gw-pages: 54 -->
+<!-- gw-status: read -->
+<!-- gw-order: 52 -->
+<!-- gw-type: body -->
+
+„Ich habe geträumt, daß es Nacht ist und ich in meinem Bett liege, (mein Bett stand mit dem Fußende gegen das Fenster, vor dem Fenster befand sich eine Reihe alter Nußbäume. Ich weiß, es war Winter, als ich träumte, und Nachtzeit). Plötzlich geht das Fenster von selbst auf, und ich sehe mit großem Schrecken, daß auf dem großen Nußbaum vor dem Fenster ein paar weiße Wölfe sitzen. Es waren sechs oder sieben Stück. Die Wölfe waren ganz weiß und sahen eher aus wie Füchse oder Schäferhunde, denn sie hatten große Schwänze wie Füchse und ihre Ohren waren aufgestellt wie bei den Hunden, wenn sie auf etwas passen. Unter großer Angst, offenbar, von den Wölfen aufgefressen zu werden, schrie ich auf und erwachte. Meine Kinderfrau eilte zu meinem Bett, um nachzusehen, was mit mir geschehen war. Es dauerte eine ganze Weile, bis ich überzeugt war, es sei nur ein Traum gewesen, so natürlich und deutlich war mir das Bild vorgekommen, wie das Fenster aufgeht und die Wölfe auf dem Baume sitzen. Endlich beruhigte ich mich, fühlte mich wie von einer Gefahr befreit und schlief wieder ein.“
 
 <!-- id: freud-12-03-0043 -->
 
@@ -703,7 +715,7 @@ Ich werde ein andermal auseinandersetzen, welche Erklärung diese Tierphobien ha
 <!-- gw-order: 62 -->
 <!-- gw-type: body -->
 
-Wenn der Wolf bei meinem Patienten nur der erste Vaterersatz war, so fragt es sich, ob die Märchen vom Wolf, der die Geißlein auffrißt, und vom Rotkäppchen etwas anderes als die infantile Angst vor dem Vater zum geheimen Inhalt haben.[¹](#freud-12-03-0275) Der Vater meines Patienten hatte übrigens die Eigentümlichkeit des „zärtlichen Schimpfens“, die so viele Personen im Umgang mit ihren Kindern zeigen, und die scherzhafte Drohung „ich fress’ dich auf“ mag in den ersten Jahren, als der später strenge Vater mit dem Söhnlein zu spielen und zu kosen pflegte, mehr als einmal geäußert worden sein. Eine meiner Patientinnen erzählte mir, daß ihre beiden Kinder den Großvater nie lieb gewinnen konnten, weil er sie in seinem zärtlichen Spiel zu schrecken pflegte, er werde ihnen den Bauch aufschneiden.
+Wenn der Wolf bei meinem Patienten nur der erste Vaterersatz war, so fragt es sich, ob die Märchen vom Wolf, der die Geißlein auffrißt, und vom Rotkäppchen etwas anderes als die infantile Angst vor dem Vater zum geheimen Inhalt haben.[⁷](#freud-12-03-0275) Der Vater meines Patienten hatte übrigens die Eigentümlichkeit des „zärtlichen Schimpfens“, die so viele Personen im Umgang mit ihren Kindern zeigen, und die scherzhafte Drohung „ich fress’ dich auf“ mag in den ersten Jahren, als der später strenge Vater mit dem Söhnlein zu spielen und zu kosen pflegte, mehr als einmal geäußert worden sein. Eine meiner Patientinnen erzählte mir, daß ihre beiden Kinder den Großvater nie lieb gewinnen konnten, weil er sie in seinem zärtlichen Spiel zu schrecken pflegte, er werde ihnen den Bauch aufschneiden.
 
 <!-- id: freud-12-03-0275 -->
 
@@ -713,9 +725,11 @@ Wenn der Wolf bei meinem Patienten nur der erste Vaterersatz war, so fragt es si
 <!-- gw-status: read -->
 <!-- gw-order: 63 -->
 <!-- gw-note-anchor: freud-12-03-0052 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0052) Vgl. die von O. Rank hervorgehobene Ähnlichkeit dieser beiden Märchen mit dem Mythus von Kronos (Völkerpsychologische Parallelen zu den infantilen Sexualtheorien. Zentralblatt f. Psychoanalyse, II, 8.)
+> [7)](#freud-12-03-0052) Vgl. die von O. Rank hervorgehobene Ähnlichkeit dieser beiden Märchen mit dem Mythus von Kronos (Völkerpsychologische Parallelen zu den infantilen Sexualtheorien. Zentralblatt f. Psychoanalyse, II, 8.)
 
 <!-- id: freud-12-03-0053 -->
 
@@ -869,7 +883,7 @@ Hier kommt nun die Stelle, an der ich die Anlehnung an den Verlauf der Analyse v
 <!-- gw-order: 77 -->
 <!-- gw-type: body -->
 
-Was in jener Nacht aus dem Chaos der unbewußten Eindrucksspuren aktiviert wurde, war das Bild eines Koitus zwischen den Eltern unter nicht ganz gewöhnlichen und für die Beobachtung besonders günstigen Umständen. Es gelang allmählich, für alle Fragen, die sich an diese Szene knüpfen konnten, befriedigende Antworten zu erhalten, indem jener erste Traum im Verlauf der Kur in ungezählten Abänderungen und Neuauflagen wiederkehrte, zu denen die Analyse die gewünschten Aufklärungen lieferte. So stellte sich zunächst das Alter des Kindes bei der Beobachtung heraus, etwa $1\frac{1}{2}$ Jahre.[¹](#freud-12-03-0276) Er litt damals an einer Malaria, deren Anfall täglich zu bestimmter Stunde wiederkehrte.[²](#freud-12-03-0277) Von seinem zehnten Jahr an war er zeitweise Stimmungen von Depression unterworfen, die am Nachmittag einsetzten und um die fünfte Stunde ihre Höhe erreichten. Dieses Symptom bestand noch zur Zeit der analytischen Behandlung. Die wiederkehrende Depression ersetzte den damaligen Fieber- oder Mattigkeitsanfall; die fünfte Stunde war entweder die Zeit der Fieberhöhe oder die der Koitusbeobachtung, wenn nicht beide Zeiten zusammenfallen.[¹](#freud-12-03-0278) Er befand sich wahrscheinlich gerade dieses Krankseins wegen im Zimmer der Eltern. Diese auch durch direkte Tradition erhärtete Erkrankung legt uns nahe, den Vorfall in den Sommer zu verlegen und damit für den am Weihnachtstag Geborenen ein Alter von $n + 1\frac{1}{2}$ Jahren anzunehmen. Er hatte also im Zimmer der Eltern in seinem Bettchen geschlafen und erwachte, etwa infolge des steigenden Fiebers, am Nachmittag, vielleicht um die später durch Depression ausgezeichnete fünfte Stunde. Es stimmt zur Annahme eines heißen Sommertages, wenn sich die Eltern halb entkleidet[²](#freud-12-03-0279) zu einem Nachmittagsschläfchen zurückgezogen hätten. Als er erwachte, wurde er Zeuge eines dreimal wiederholten[³](#freud-12-03-0280) coitus a tergo, konnte das Genitale der Mutter wie das Glied des Vaters sehen und verstand den Vorgang wie dessen Bedeutung.[⁴](#freud-12-03-0281) Endlich störte er den Verkehr der Eltern auf eine Weise, von der späterhin die Rede sein wird.
+Was in jener Nacht aus dem Chaos der unbewußten Eindrucksspuren aktiviert wurde, war das Bild eines Koitus zwischen den Eltern unter nicht ganz gewöhnlichen und für die Beobachtung besonders günstigen Umständen. Es gelang allmählich, für alle Fragen, die sich an diese Szene knüpfen konnten, befriedigende Antworten zu erhalten, indem jener erste Traum im Verlauf der Kur in ungezählten Abänderungen und Neuauflagen wiederkehrte, zu denen die Analyse die gewünschten Aufklärungen lieferte. So stellte sich zunächst das Alter des Kindes bei der Beobachtung heraus, etwa $1\frac{1}{2}$ Jahre.[⁸](#freud-12-03-0276) Er litt damals an einer Malaria, deren Anfall täglich zu bestimmter Stunde wiederkehrte.[⁹](#freud-12-03-0277) Von seinem zehnten Jahr an war er zeitweise Stimmungen von Depression unterworfen, die am Nachmittag einsetzten und um die fünfte Stunde ihre Höhe erreichten. Dieses Symptom bestand noch zur Zeit der analytischen Behandlung. Die wiederkehrende Depression ersetzte den damaligen Fieber- oder Mattigkeitsanfall; die fünfte Stunde war entweder die Zeit der Fieberhöhe oder die der Koitusbeobachtung, wenn nicht beide Zeiten zusammenfallen.[¹⁰](#freud-12-03-0278) Er befand sich wahrscheinlich gerade dieses Krankseins wegen im Zimmer der Eltern. Diese auch durch direkte Tradition erhärtete Erkrankung legt uns nahe, den Vorfall in den Sommer zu verlegen und damit für den am Weihnachtstag Geborenen ein Alter von $n + 1\frac{1}{2}$ Jahren anzunehmen. Er hatte also im Zimmer der Eltern in seinem Bettchen geschlafen und erwachte, etwa infolge des steigenden Fiebers, am Nachmittag, vielleicht um die später durch Depression ausgezeichnete fünfte Stunde. Es stimmt zur Annahme eines heißen Sommertages, wenn sich die Eltern halb entkleidet[¹¹](#freud-12-03-0279) zu einem Nachmittagsschläfchen zurückgezogen hätten. Als er erwachte, wurde er Zeuge eines dreimal wiederholten[¹²](#freud-12-03-0280) coitus a tergo, konnte das Genitale der Mutter wie das Glied des Vaters sehen und verstand den Vorgang wie dessen Bedeutung.[¹³](#freud-12-03-0281) Endlich störte er den Verkehr der Eltern auf eine Weise, von der späterhin die Rede sein wird.
 
 <!-- id: freud-12-03-0276 -->
 
@@ -879,9 +893,11 @@ Was in jener Nacht aus dem Chaos der unbewußten Eindrucksspuren aktiviert wurde
 <!-- gw-status: read -->
 <!-- gw-order: 78 -->
 <!-- gw-note-anchor: freud-12-03-0066 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0066) Daneben käme mit weit geringerer Wahrscheinlichkeit, eigentlich kaum haltbar, das Alter von $\frac{1}{2}$ Jahr in Betracht.
+> [8)](#freud-12-03-0066) Daneben käme mit weit geringerer Wahrscheinlichkeit, eigentlich kaum haltbar, das Alter von $\frac{1}{2}$ Jahr in Betracht.
 
 <!-- id: freud-12-03-0277 -->
 
@@ -891,20 +907,11 @@ Was in jener Nacht aus dem Chaos der unbewußten Eindrucksspuren aktiviert wurde
 <!-- gw-status: read -->
 <!-- gw-order: 79 -->
 <!-- gw-note-anchor: freud-12-03-0066 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-03-0066) Vgl. die späteren Umbildungen dieses Moments in der Zwangsneurose. In den Träumen während der Kur Ersetzung durch einen heftigen Wind (aria = Luft).
-
-<!-- id: freud-12-03-0067 -->
-
-<a id="freud-12-03-0067"></a>
-
-<!-- gw-pages: 64,65 -->
-<!-- gw-status: read -->
-<!-- gw-order: 80 -->
-<!-- gw-type: body -->
-
-Im Grunde ist es nichts Außerordentliches, macht nicht den Eindruck des Produkts einer ausschweifenden Phantasie, daß ein junges, erst wenige Jahre verheiratetes Ehepaar an einen Nachmittagsschlaf zu heißer Sommerszeit einen zärtlichen Verkehr anschließt und sich dabei über die Gegenwart des $1\frac{1}{2}$ Jahre alten, in seinem Bettchen schlafenden Knäbleins hinaussetzt. Ich meine vielmehr, es wäre etwas durchaus Banales, Alltägliches, und auch die erschlossene Stellung beim Koitus kann an diesem Urteil nichts ändern. Besonders da aus dem Beweismaterial nicht hervorgeht, daß der Koitus jedesmal in der Stellung von rückwärts vollzogen wurde. Ein einziges Mal hätte ja hingereicht, um dem Zuschauer die Gelegenheit zu Beobachtungen zu geben, die durch eine andere Lage der Liebenden erschwert oder ausgeschlossen wären. Der Inhalt dieser Szene selbst kann also kein Argument gegen ihre Glaubwürdigkeit sein. Das Bedenken der Unwahrscheinlichkeit wird sich gegen drei andere Punkte richten: dagegen, daß ein Kind in dem zarten Alter von $1\frac{1}{2}$ Jahren imstande sein sollte, die Wahrnehmungen eines so komplizierten Vorganges aufzunehmen und sie so getreu in seinem Unbewußten zu bewahren, zweitens dagegen, daß eine nachträgliche zum Verständnis vordringende Bearbeitung der so empfangenen Eindrücke zu 4 Jahren möglich ist, und endlich, daß es durch irgend ein Verfahren gelingen sollte, die Einzelheiten einer solchen Szene, unter solchen Umständen erlebt und verstanden, in zusammenhängender und überzeugender Weise bewußt zu machen.[¹](#freud-12-03-0282)
+> [9)](#freud-12-03-0066) Vgl. die späteren Umbildungen dieses Moments in der Zwangsneurose. In den Träumen während der Kur Ersetzung durch einen heftigen Wind (aria = Luft).
 
 <!-- id: freud-12-03-0278 -->
 
@@ -912,11 +919,13 @@ Im Grunde ist es nichts Außerordentliches, macht nicht den Eindruck des Produkt
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
-<!-- gw-order: 81 -->
+<!-- gw-order: 80 -->
 <!-- gw-note-anchor: freud-12-03-0066 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0066) Man bringe damit zusammen, daß der Patient zu seinem Traum nur fünf Wölfe gezeichnet hat, obwohl der Text des Traumes von 6 oder 7 spricht.
+> [10)](#freud-12-03-0066) Man bringe damit zusammen, daß der Patient zu seinem Traum nur fünf Wölfe gezeichnet hat, obwohl der Text des Traumes von 6 oder 7 spricht.
 
 <!-- id: freud-12-03-0279 -->
 
@@ -924,11 +933,13 @@ Im Grunde ist es nichts Außerordentliches, macht nicht den Eindruck des Produkt
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
-<!-- gw-order: 82 -->
+<!-- gw-order: 81 -->
 <!-- gw-note-anchor: freud-12-03-0066 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-03-0066) In weißer Wäsche, die weißen Wölfe.
+> [11)](#freud-12-03-0066) In weißer Wäsche, die weißen Wölfe.
 
 <!-- id: freud-12-03-0280 -->
 
@@ -936,12 +947,14 @@ Im Grunde ist es nichts Außerordentliches, macht nicht den Eindruck des Produkt
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
-<!-- gw-order: 83 -->
+<!-- gw-order: 82 -->
 <!-- gw-review10: 疑字右肩下垂，Imago 字宽 31 像素。同行 den、nach、seiner 的 n 宽 31–34 像素，r 仅 27–28 像素。分卷右脚有残墨，1924 年本与合订本均作 Einfall。 -->
 <!-- gw-note-anchor: freud-12-03-0066 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-12-03-0066) Woher dreimal? Er stellte plötzlich einmal die Behauptung auf, daß ich dieses Detail durch Deutung eruiert hätte. Das traf nicht zu. Es war ein spontaner, weiterer Kritik entzogener Einfall, den er nach seiner Gewohnheit mir zuschob und ihn durch diese Projektion vertrauenswürdig machte.
+> [12)](#freud-12-03-0066) Woher dreimal? Er stellte plötzlich einmal die Behauptung auf, daß ich dieses Detail durch Deutung eruiert hätte. Das traf nicht zu. Es war ein spontaner, weiterer Kritik entzogener Einfall, den er nach seiner Gewohnheit mir zuschob und ihn durch diese Projektion vertrauenswürdig machte.
 
 <!-- id: freud-12-03-0281 -->
 
@@ -949,22 +962,24 @@ Im Grunde ist es nichts Außerordentliches, macht nicht den Eindruck des Produkt
 
 <!-- gw-pages: 64 -->
 <!-- gw-status: read -->
-<!-- gw-order: 84 -->
+<!-- gw-order: 83 -->
 <!-- gw-note-anchor: freud-12-03-0066 -->
+<!-- gw-note-number: 13 -->
+<!-- gw-note-print: ⁴ / 4) -->
 <!-- gw-type: note -->
 
-> [4)](#freud-12-03-0066) Ich meine, er verstand ihn zur Zeit des Traumes mit 4 Jahren, nicht zur Zeit der Beobachtung. Mit $1\frac{1}{2}$ Jahren holte er sich die Eindrücke, deren nachträgliches Verständnis ihm zur Zeit des Traumes durch seine Entwicklung, seine sexuelle Erregung und seine Sexualforschung ermöglicht wurde.
+> [13)](#freud-12-03-0066) Ich meine, er verstand ihn zur Zeit des Traumes mit 4 Jahren, nicht zur Zeit der Beobachtung. Mit $1\frac{1}{2}$ Jahren holte er sich die Eindrücke, deren nachträgliches Verständnis ihm zur Zeit des Traumes durch seine Entwicklung, seine sexuelle Erregung und seine Sexualforschung ermöglicht wurde.
 
-<!-- id: freud-12-03-0068 -->
+<!-- id: freud-12-03-0067 -->
 
-<a id="freud-12-03-0068"></a>
+<a id="freud-12-03-0067"></a>
 
-<!-- gw-pages: 65,66 -->
+<!-- gw-pages: 64,65 -->
 <!-- gw-status: read -->
-<!-- gw-order: 85 -->
+<!-- gw-order: 84 -->
 <!-- gw-type: body -->
 
-Ich werde diese und andere Bedenken später sorgfältig prüfen, versichere dem Leser, daß ich nicht weniger kritisch als er gegen die Annahme einer solchen Beobachtung des Kindes eingestellt bin, und bitte ihn, sich mit mir zum vorläufigen Glauben an die Realität dieser Szene zu entschließen. Zunächst wollen wir das Studium der Beziehungen dieser „Urszene“ zum Traum, zu den Symptomen und zur Lebensgeschichte des Patienten fortsetzen. Wir werden gesondert verfolgen, welche Wirkungen vom wesentlichen Inhalt der Szene und von einem ihrer visuellen Eindrücke ausgegangen sind.
+Im Grunde ist es nichts Außerordentliches, macht nicht den Eindruck des Produkts einer ausschweifenden Phantasie, daß ein junges, erst wenige Jahre verheiratetes Ehepaar an einen Nachmittagsschlaf zu heißer Sommerszeit einen zärtlichen Verkehr anschließt und sich dabei über die Gegenwart des $1\frac{1}{2}$ Jahre alten, in seinem Bettchen schlafenden Knäbleins hinaussetzt. Ich meine vielmehr, es wäre etwas durchaus Banales, Alltägliches, und auch die erschlossene Stellung beim Koitus kann an diesem Urteil nichts ändern. Besonders da aus dem Beweismaterial nicht hervorgeht, daß der Koitus jedesmal in der Stellung von rückwärts vollzogen wurde. Ein einziges Mal hätte ja hingereicht, um dem Zuschauer die Gelegenheit zu Beobachtungen zu geben, die durch eine andere Lage der Liebenden erschwert oder ausgeschlossen wären. Der Inhalt dieser Szene selbst kann also kein Argument gegen ihre Glaubwürdigkeit sein. Das Bedenken der Unwahrscheinlichkeit wird sich gegen drei andere Punkte richten: dagegen, daß ein Kind in dem zarten Alter von $1\frac{1}{2}$ Jahren imstande sein sollte, die Wahrnehmungen eines so komplizierten Vorganges aufzunehmen und sie so getreu in seinem Unbewußten zu bewahren, zweitens dagegen, daß eine nachträgliche zum Verständnis vordringende Bearbeitung der so empfangenen Eindrücke zu 4 Jahren möglich ist, und endlich, daß es durch irgend ein Verfahren gelingen sollte, die Einzelheiten einer solchen Szene, unter solchen Umständen erlebt und verstanden, in zusammenhängender und überzeugender Weise bewußt zu machen.[¹⁴](#freud-12-03-0282)
 
 <!-- id: freud-12-03-0282 -->
 
@@ -972,11 +987,24 @@ Ich werde diese und andere Bedenken später sorgfältig prüfen, versichere dem 
 
 <!-- gw-pages: 65 -->
 <!-- gw-status: read -->
-<!-- gw-order: 86 -->
+<!-- gw-order: 85 -->
 <!-- gw-note-anchor: freud-12-03-0067 -->
+<!-- gw-note-number: 14 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0067) Man kann sich die erste dieser Schwierigkeiten nicht durch die Annahme erleichtern, das Kind sei zur Zeit der Beobachtung doch wahrscheinlich um ein Jahr älter gewesen, also $2\frac{1}{2}$ Jahre alt, zu welcher Zeit es eventuell vollkommen sprachfähig sein mag. Für meinen Patienten war eine solche Zeitverschiebung durch alle Nebenumstände seines Falles fast ausgeschlossen. Übrigens wolle man in Betracht ziehen, daß solche Szenen von Beobachtung des elterlichen Koitus in der Analyse keineswegs selten aufgedeckt werden. Ihre Bedingung ist aber gerade, daß sie in die früheste Kinderzeit fallen. Je älter das Kind ist, desto sorgfältiger werden auf einem gewissen sozialen Niveau die Eltern dem Kinde die Gelegenheit zu solcher Beobachtung versagen.
+> [14)](#freud-12-03-0067) Man kann sich die erste dieser Schwierigkeiten nicht durch die Annahme erleichtern, das Kind sei zur Zeit der Beobachtung doch wahrscheinlich um ein Jahr älter gewesen, also $2\frac{1}{2}$ Jahre alt, zu welcher Zeit es eventuell vollkommen sprachfähig sein mag. Für meinen Patienten war eine solche Zeitverschiebung durch alle Nebenumstände seines Falles fast ausgeschlossen. Übrigens wolle man in Betracht ziehen, daß solche Szenen von Beobachtung des elterlichen Koitus in der Analyse keineswegs selten aufgedeckt werden. Ihre Bedingung ist aber gerade, daß sie in die früheste Kinderzeit fallen. Je älter das Kind ist, desto sorgfältiger werden auf einem gewissen sozialen Niveau die Eltern dem Kinde die Gelegenheit zu solcher Beobachtung versagen.
+
+<!-- id: freud-12-03-0068 -->
+
+<a id="freud-12-03-0068"></a>
+
+<!-- gw-pages: 65,66 -->
+<!-- gw-status: read -->
+<!-- gw-order: 86 -->
+<!-- gw-type: body -->
+
+Ich werde diese und andere Bedenken später sorgfältig prüfen, versichere dem Leser, daß ich nicht weniger kritisch als er gegen die Annahme einer solchen Beobachtung des Kindes eingestellt bin, und bitte ihn, sich mit mir zum vorläufigen Glauben an die Realität dieser Szene zu entschließen. Zunächst wollen wir das Studium der Beziehungen dieser „Urszene“ zum Traum, zu den Symptomen und zur Lebensgeschichte des Patienten fortsetzen. Wir werden gesondert verfolgen, welche Wirkungen vom wesentlichen Inhalt der Szene und von einem ihrer visuellen Eindrücke ausgegangen sind.
 
 <!-- id: freud-12-03-0069 -->
 
@@ -998,18 +1026,7 @@ Unter letzterem meine ich die Stellungen, welche er die Eltern einnehmen sah, di
 <!-- gw-order: 88 -->
 <!-- gw-type: body -->
 
-Das Schicksal schenkte ihm einen sonderbaren Anlaß, seine Wolfsphobie in der Gymnasialzeit aufzufrischen und die Relation, die ihr zu Grunde lag, zum Ausgang schwerer Hemmungen zu machen. Der Lehrer, der den lateinischen Unterricht seiner Klasse leitete, hieß Wolf. Er war von Anfang an vor ihm eingeschüchtert, zog sich einmal eine schwere Beschimpfung von ihm zu, weil er in einer lateinischen Übersetzung einen dummen Fehler begangen hatte, und wurde von da an eine lähmende Angst vor diesem Lehrer nicht mehr los, die sich bald auf andere Lehrer übertrug. Aber die Gelegenheit, bei der er in der Übersetzung strauchelte, war auch nicht beziehungslos. Er hatte das lateinische Wort filius zu übersetzen und tat es mit dem französischen fils anstatt mit dem entsprechenden Wort der Muttersprache. Der Wolf war eben noch immer der Vater.[¹](#freud-12-03-0283)
-
-<!-- id: freud-12-03-0071 -->
-
-<a id="freud-12-03-0071"></a>
-
-<!-- gw-pages: 67,68 -->
-<!-- gw-status: read -->
-<!-- gw-order: 89 -->
-<!-- gw-type: body -->
-
-Das erste der „passageren Symptome“,[²](#freud-12-03-0284) welches der Patient in der Behandlung produzierte, ging noch auf die Wolfsphobie und auf das Märchen von den sieben Geißlein zurück. In dem Zimmer, wo die ersten Sitzungen abgehalten wurden, befand sich eine große Wandkastenuhr gegenüber vom Patienten, der abgewandt von mir auf einem Divan lag. Es fiel mir auf, daß er von Zeit zu Zeit das Gesicht zu mir kehrte, mich sehr freundlich, wie begütigend ansah und dann den Blick von mir zur Uhr wendete. Ich meinte damals, er gebe so ein Zeichen seiner Sehnsucht nach Beendigung der Stunde. Lange Zeit später erinnnerte mich der Patient an dieses Gebärdenspiel und gab mir dessen Erklärung, indem er daran erinnerte, daß das jüngste der sieben Geißlein ein Versteck im Kasten der Wanduhr fände, während die sechs Geschwister vom Wolf gefressen würden. Er wollte also damals sagen: Sei gut mit mir. Muß ich mich vor dir fürchten? Wirst du mich auffressen? Soll ich mich wie das jüngste Geißlein im Wandkasten vor dir verstecken?
+Das Schicksal schenkte ihm einen sonderbaren Anlaß, seine Wolfsphobie in der Gymnasialzeit aufzufrischen und die Relation, die ihr zu Grunde lag, zum Ausgang schwerer Hemmungen zu machen. Der Lehrer, der den lateinischen Unterricht seiner Klasse leitete, hieß Wolf. Er war von Anfang an vor ihm eingeschüchtert, zog sich einmal eine schwere Beschimpfung von ihm zu, weil er in einer lateinischen Übersetzung einen dummen Fehler begangen hatte, und wurde von da an eine lähmende Angst vor diesem Lehrer nicht mehr los, die sich bald auf andere Lehrer übertrug. Aber die Gelegenheit, bei der er in der Übersetzung strauchelte, war auch nicht beziehungslos. Er hatte das lateinische Wort filius zu übersetzen und tat es mit dem französischen fils anstatt mit dem entsprechenden Wort der Muttersprache. Der Wolf war eben noch immer der Vater.[¹⁵](#freud-12-03-0283)
 
 <!-- id: freud-12-03-0283 -->
 
@@ -1017,11 +1034,24 @@ Das erste der „passageren Symptome“,[²](#freud-12-03-0284) welches der Pati
 
 <!-- gw-pages: 67 -->
 <!-- gw-status: read -->
-<!-- gw-order: 90 -->
+<!-- gw-order: 89 -->
 <!-- gw-note-anchor: freud-12-03-0070 -->
+<!-- gw-note-number: 15 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0070) Nach dieser Beschimpfung durch den Lehrer-Wolf erfuhr er als die allgemeine Meinung der Kollegen, daß der Lehrer zur Beschwichtigung — Geld von ihm erwarte. Darauf werden wir später zurückkommen. — Ich kann mir vorstellen, welche Erleichterung es für eine rationalistische Betrachtung einer solchen Kindergeschichte bedeuten würde, wenn sich annehmen ließe, die ganze Angst vor dem Wolf sei in Wirklichkeit von dem Lateinlehrer gleichen Namens ausgegangen, in die Kindheit zurückprojiziert worden und hätte in Anlehnung an die Märchenillustration die Phantasie der Urszene verursacht. Allein das ist unhaltbar; die zeitliche Priorität der Wolfsphobie und deren Verlegung in die Kindheitsjahre auf dem ersten Gut ist allzusicher bezeugt. Und der Traum mit 4 Jahren?
+> [15)](#freud-12-03-0070) Nach dieser Beschimpfung durch den Lehrer-Wolf erfuhr er als die allgemeine Meinung der Kollegen, daß der Lehrer zur Beschwichtigung — Geld von ihm erwarte. Darauf werden wir später zurückkommen. — Ich kann mir vorstellen, welche Erleichterung es für eine rationalistische Betrachtung einer solchen Kindergeschichte bedeuten würde, wenn sich annehmen ließe, die ganze Angst vor dem Wolf sei in Wirklichkeit von dem Lateinlehrer gleichen Namens ausgegangen, in die Kindheit zurückprojiziert worden und hätte in Anlehnung an die Märchenillustration die Phantasie der Urszene verursacht. Allein das ist unhaltbar; die zeitliche Priorität der Wolfsphobie und deren Verlegung in die Kindheitsjahre auf dem ersten Gut ist allzusicher bezeugt. Und der Traum mit 4 Jahren?
+
+<!-- id: freud-12-03-0071 -->
+
+<a id="freud-12-03-0071"></a>
+
+<!-- gw-pages: 67,68 -->
+<!-- gw-status: read -->
+<!-- gw-order: 90 -->
+<!-- gw-type: body -->
+
+Das erste der „passageren Symptome“,[¹⁶](#freud-12-03-0284) welches der Patient in der Behandlung produzierte, ging noch auf die Wolfsphobie und auf das Märchen von den sieben Geißlein zurück. In dem Zimmer, wo die ersten Sitzungen abgehalten wurden, befand sich eine große Wandkastenuhr gegenüber vom Patienten, der abgewandt von mir auf einem Divan lag. Es fiel mir auf, daß er von Zeit zu Zeit das Gesicht zu mir kehrte, mich sehr freundlich, wie begütigend ansah und dann den Blick von mir zur Uhr wendete. Ich meinte damals, er gebe so ein Zeichen seiner Sehnsucht nach Beendigung der Stunde. Lange Zeit später erinnnerte mich der Patient an dieses Gebärdenspiel und gab mir dessen Erklärung, indem er daran erinnerte, daß das jüngste der sieben Geißlein ein Versteck im Kasten der Wanduhr fände, während die sechs Geschwister vom Wolf gefressen würden. Er wollte also damals sagen: Sei gut mit mir. Muß ich mich vor dir fürchten? Wirst du mich auffressen? Soll ich mich wie das jüngste Geißlein im Wandkasten vor dir verstecken?
 
 <!-- id: freud-12-03-0284 -->
 
@@ -1031,9 +1061,11 @@ Das erste der „passageren Symptome“,[²](#freud-12-03-0284) welches der Pati
 <!-- gw-status: read -->
 <!-- gw-order: 91 -->
 <!-- gw-note-anchor: freud-12-03-0071 -->
+<!-- gw-note-number: 16 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-03-0071) Ferenczi, Über passagere Symtombildungen während der Analyse. Zentralbl. f. Psychoanalyse, II. 1912 S. 588 ff.
+> [16)](#freud-12-03-0071) Ferenczi, Über passagere Symtombildungen während der Analyse. Zentralbl. f. Psychoanalyse, II. 1912 S. 588 ff.
 
 <!-- id: freud-12-03-0072 -->
 
@@ -1055,18 +1087,7 @@ Der Wolf, vor dem er sich fürchtete, war unzweifelhaft der Vater, aber die Wolf
 <!-- gw-order: 93 -->
 <!-- gw-type: body -->
 
-Setzen wir nun in der Erörterung der Beziehungen zwischen Traum und Urszene fort. Nach unseren bisherigen Erwartungen sollte der Traum dem Kind, das sich auf die Erfüllung seiner Wünsche zu Weihnachten freut, das Bild der Sexualbefriedigung durch den Vater vorführen, wie er es in jener Urszene gesehen hatte, als Vorbild der eigenen Befriedigung, die er vom Vater ersehnt. Anstatt dieses Bildes tritt aber das Material der Geschichte auf, die der Großvater kurz vorher erzählt hatte: Der Baum, die Wölfe, die Schwanzlosigkeit in der Form der Überkompensation in den buschigen Schwänzen der angeblichen Wölfe. Hier fehlt uns ein Zusammenhang, eine Assoziationsbrücke, die von dem Inhalt der Urgeschichte zu dem der Wolfgeschichte hinüberleitet. Diese Verbindung wird wiederum durch die Stellung und nur durch diese gegeben. Der schwanzlose Wolf fordert in der Erzählung des Großvaters die andern auf, auf ihn zu steigen. Durch dieses Detail wurde die Erinnerung an das Bild der Urszene geweckt, auf diesem Weg konnte das Material der Urszene durch das der Wolfsgeschichte vertreten werden, dabei gleichzeitig die Zweizahl der Eltern in erwünschter Weise durch die Mehrzahl der Wölfe ersetzt. Eine nächste Wandlung erfuhr der Trauminhalt, indem das Material der Wolfsgeschichte sich dem Inhalt des Märchens von den sieben Geißlein anpaßte, die Siebenzahl von ihm entlehnte.[¹](#freud-12-03-0285)
-
-<!-- id: freud-12-03-0074 -->
-
-<a id="freud-12-03-0074"></a>
-
-<!-- gw-pages: 69,70 -->
-<!-- gw-status: read -->
-<!-- gw-order: 94 -->
-<!-- gw-type: body -->
-
-Die Materialwandlung: Urszene — Wolfsgeschichte — Märchen von den sieben Geißlein — ist die Spiegelung des Gedankenfortschritts während der Traumbildung: Sehnsucht nach sexueller Befriedigung durch den Vater — Einsicht in die daran geknüpfte Bedingung der Kastration — Angst vor dem Vater. Ich meine, der Angsttraum des vierjährigen Knaben ist erst jetzt restlos aufgeklärt.[¹](#freud-12-03-0286)
+Setzen wir nun in der Erörterung der Beziehungen zwischen Traum und Urszene fort. Nach unseren bisherigen Erwartungen sollte der Traum dem Kind, das sich auf die Erfüllung seiner Wünsche zu Weihnachten freut, das Bild der Sexualbefriedigung durch den Vater vorführen, wie er es in jener Urszene gesehen hatte, als Vorbild der eigenen Befriedigung, die er vom Vater ersehnt. Anstatt dieses Bildes tritt aber das Material der Geschichte auf, die der Großvater kurz vorher erzählt hatte: Der Baum, die Wölfe, die Schwanzlosigkeit in der Form der Überkompensation in den buschigen Schwänzen der angeblichen Wölfe. Hier fehlt uns ein Zusammenhang, eine Assoziationsbrücke, die von dem Inhalt der Urgeschichte zu dem der Wolfgeschichte hinüberleitet. Diese Verbindung wird wiederum durch die Stellung und nur durch diese gegeben. Der schwanzlose Wolf fordert in der Erzählung des Großvaters die andern auf, auf ihn zu steigen. Durch dieses Detail wurde die Erinnerung an das Bild der Urszene geweckt, auf diesem Weg konnte das Material der Urszene durch das der Wolfsgeschichte vertreten werden, dabei gleichzeitig die Zweizahl der Eltern in erwünschter Weise durch die Mehrzahl der Wölfe ersetzt. Eine nächste Wandlung erfuhr der Trauminhalt, indem das Material der Wolfsgeschichte sich dem Inhalt des Märchens von den sieben Geißlein anpaßte, die Siebenzahl von ihm entlehnte.[¹⁷](#freud-12-03-0285)
 
 <!-- id: freud-12-03-0285 -->
 
@@ -1074,22 +1095,24 @@ Die Materialwandlung: Urszene — Wolfsgeschichte — Märchen von den sieben Ge
 
 <!-- gw-pages: 69 -->
 <!-- gw-status: read -->
-<!-- gw-order: 95 -->
+<!-- gw-order: 94 -->
 <!-- gw-note-anchor: freud-12-03-0073 -->
+<!-- gw-note-number: 17 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0073) 6 oder 7 heißt es im Traum. 6 ist die Anzahl der gefressenen Kinder, das siebente rettet sich in den Uhrkasten. Es bleibt strenges Gesetz der Traumdeutung, daß jede Einzelheit ihre Aufklärung finde.
+> [17)](#freud-12-03-0073) 6 oder 7 heißt es im Traum. 6 ist die Anzahl der gefressenen Kinder, das siebente rettet sich in den Uhrkasten. Es bleibt strenges Gesetz der Traumdeutung, daß jede Einzelheit ihre Aufklärung finde.
 
-<!-- id: freud-12-03-0085 -->
+<!-- id: freud-12-03-0074 -->
 
-<a id="freud-12-03-0085"></a>
+<a id="freud-12-03-0074"></a>
 
-<!-- gw-pages: 70,71,72 -->
+<!-- gw-pages: 69,70 -->
 <!-- gw-status: read -->
-<!-- gw-order: 96 -->
+<!-- gw-order: 95 -->
 <!-- gw-type: body -->
 
-Über die pathogene Wirkung der Urszene und die Veränderung, welche deren Erweckung in seiner Sexualentwicklung hervorruft, kann ich mich nach allem, was bisher schon berührt wurde, kurz fassen. Wir werden nur diejenige Wirkung verfolgen, welcher der Traum Ausdruck gibt. Später werden wir uns klar machen müssen, daß nicht etwa eine einzige Sexualströmung von der Urszene ausgegangen ist, sondern eine ganze Reihe von solchen, geradezu eine Aufsplitterung der Libido. Ferner werden wir uns vorhalten, daß die Aktivierung dieser Szene (ich vermeide absichtlich das Wort: Erinnerung) dieselbe Wirkung hat, als ob sie ein rezentes Erlebnis wäre. Die Szene wirkt nachträglich und hat unterdes, in dem Intervall zwischen $1\frac{1}{2}$ und 4 Jahren, nichts von ihrer Frische eingebüßt. Vielleicht finden wir im weiteren noch einen Anhaltspunkt dafür, daß sie bestimmte Wirkungen bereits zur Zeit ihrer Wahrnehmung, also von $1\frac{1}{2}$ Jahren an, geübt hat.
+Die Materialwandlung: Urszene — Wolfsgeschichte — Märchen von den sieben Geißlein — ist die Spiegelung des Gedankenfortschritts während der Traumbildung: Sehnsucht nach sexueller Befriedigung durch den Vater — Einsicht in die daran geknüpfte Bedingung der Kastration — Angst vor dem Vater. Ich meine, der Angsttraum des vierjährigen Knaben ist erst jetzt restlos aufgeklärt.[¹⁸](#freud-12-03-0286)
 
 <!-- id: freud-12-03-0286 -->
 
@@ -1097,206 +1120,132 @@ Die Materialwandlung: Urszene — Wolfsgeschichte — Märchen von den sieben Ge
 
 <!-- gw-pages: 70 -->
 <!-- gw-status: read -->
-<!-- gw-order: 97 -->
+<!-- gw-order: 96 -->
 <!-- gw-note-anchor: freud-12-03-0074 -->
+<!-- gw-note-number: 18 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0074) Nachdem uns die Synthese dieses Traumes gelungen ist, will ich versuchen, die Beziehungen des manifesten Trauminhaltes zu den latenten Traumgedanken übersichtlich darzustellen.
+> [18)](#freud-12-03-0074) Nachdem uns die Synthese dieses Traumes gelungen ist, will ich versuchen, die Beziehungen des manifesten Trauminhaltes zu den latenten Traumgedanken übersichtlich darzustellen.
+>
+> <!-- id: freud-12-03-0287 -->
+> <!-- gw-pages: 70 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 97 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0287"></a>Es ist Nacht, ich liege in meinem Bette. Das letztere ist der Beginn der Reproduktion der Urszene. „Es ist Nacht“ ist Entstellung für: ich hatte geschlafen. Die Bemerkung: Ich weiß, es war Winter, als ich träumte, und Nachtzeit, bezieht sich auf die Erinnerung an den Traum, gehört nicht zu seinem Inhalt. Sie ist richtig, es war eine der Nächte vor dem Geburtstag resp. Weihnachtstag.
+>
+> <!-- id: freud-12-03-0288 -->
+> <!-- gw-pages: 70 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 98 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0288"></a>Plötzlich geht das Fenster von selbst auf. Zu übersetzen: Plötzlich erwache ich von selbst, Erinnerung der Urszene. Der Einfluß der Wolfsgeschichte, in der der Wolf durchs Fenster hereinspringt, macht sich modifizierend geltend und verwandelt den direkten in einen bildlichen Ausdruck. Gleichzeitig dient die Einführung des Fensters dazu, um den folgenden Trauminhalt in der Gegenwart unterzubringen. Am Weihnachtsabend geht die Türe plötzlich auf, und man sieht den Baum mit den Geschenken vor sich. Hier macht sich also der Einfluß der aktuellen Weihnachtserwartung geltend, welche die sexuelle Befriedigung miteinschließt.
+>
+> <!-- id: freud-12-03-0289 -->
+> <!-- gw-pages: 70 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 99 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0289"></a>Der große Nußbaum. Vertreter des Christbaumes, also aktuell; überdies der Baum aus der Wolfsgeschichte, auf den sich der verfolgte Schneider flüchtet, unter dem die Wölfe lauern. Der hohe Baum ist auch, wie ich mich oft überzeugen konnte, ein Symbol der Beobachtung, des Voyeurtums. Wenn man auf dem Baume sitzt, kann man alles sehen, was unten vorgeht, und wird selbst nicht gesehen. Vgl. die bekannte Geschichte des Boccaccio und ähnliche Schnurren.
+>
+> <!-- id: freud-12-03-0290 -->
+> <!-- gw-pages: 70 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 100 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0290"></a>Die Wölfe. Ihre Zahl: sechs oder sieben. In der Wolfsgeschichte ist es ein Rudel ohne angegebene Zahl. Die Zahlbestimmung zeigt den Einfluß des Märchens von den sieben Geißlein, von denen sechs gefressen werden. Die Ersetzung der Zweizahl in der Urszene durch eine Mehrzahl, welche in der Urszene absurd wäre, ist dem Widerstand als Entstellungsmittel willkommen. In der zum Traum gefertigten Zeichnung hat der Träumer die 5 zum Ausdruck gebracht, die wahrscheinlich die Angabe: es war Nacht, korrigiert.
+>
+> <!-- id: freud-12-03-0291 -->
+> <!-- gw-pages: 70 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 101 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0291"></a>Sie sitzen auf dem Baum. Sie ersetzen zunächst die am Baum hängenden Weihnachtsgeschenke. Sie sind aber auch auf den Baum versetzt, weil das heißen kann, sie schauen. In der Geschichte des Großvaters lagern sie unten um den Baum. Ihr Verhältnis zum Baum ist also im Traum umgekehrt worden, woraus zu schließen ist, daß im Trauminhalt noch andere Umkehrungen des latenten Materials vorkommen.
+>
+> <!-- id: freud-12-03-0292 -->
+> <!-- gw-pages: 70 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 102 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0292"></a>Sie schauen ihn mit gespannter Aufmerksamkeit an. Dieser Zug ist ganz aus der Urszene, auf Kosten einer totalen Verkehrung in den Traum gekommen.
+>
+> <!-- id: freud-12-03-0293 -->
+> <!-- gw-pages: 70,71 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 103 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0293"></a>Sie sind ganz weiß. Dieser an sich unwesentliche, in der Erzählung des Träumers stark betonte Zug verdankt seine Intensität einer ausgiebigen Verschmelzung von Elementen aus allen Schichten des Materials, und vereinigt dann nebensächliche Details der anderen Traumquellen mit einem bedeutsameren Stück der Urszene. Diese letztere Determinierung entstammt wohl der Weiße der Bett- und Leibwäsche der Eltern, dazu das Weiß der Schafherden, der Schäferhunde als Anspielung auf seine Sexualforschungen an Tieren, das Weiß in den Märchen von den sieben Geißlein, in dem die Mutter an der Weiße ihrer Hand erkannt wird. Wir werden später die weiße Wäsche auch als Todesandeutung verstehen.
+>
+> <!-- id: freud-12-03-0294 -->
+> <!-- gw-pages: 71 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 104 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0294"></a>Sie sitzen regungslos da. Hiemit wird dem auffälligsten Inhalt der beobachteten Szene widersprochen; der Bewegtheit, welche durch die Stellung, zu der sie führt, die Verbindung zwischen Urszene und Wolfsgeschichte herstellt.
+>
+> <!-- id: freud-12-03-0295 -->
+> <!-- gw-pages: 71 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 105 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0295"></a>Sie haben Schwänze wie Füchse. Dies soll einem Ergebnis widersprechen, welches aus der Einwirkung der Urszene auf die Wolfsgeschichte gewonnen wurde und als der wichtigste Schluß der Sexualforschung anzuerkennen ist: Es gibt also wirklich eine Kastration. Der Schreck, mit dem dies Denkergebnis aufgenommen wird, bricht sich endlich im Traume Bahn und erzeugt dessen Schluß.
+>
+> <!-- id: freud-12-03-0296 -->
+> <!-- gw-pages: 71 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 106 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0296"></a>Die Angst, von den Wölfen aufgefressen zu werden. Sie erschien dem Träumer als nicht durch den Trauminhalt motiviert. Er sagte, ich hätte mich nicht fürchten müssen, denn die Wölfe sahen eher aus wie Füchse oder Hunde, sie fuhren auch nicht auf mich los, wie um mich zu beißen, sondern waren sehr ruhig und gar nicht schrecklich. Wir erkennen, daß die Traumarbeit sich eine Weile bemüht hat, die peinlichen Inhalte durch Verwandlung ins Gegenteil unschädlich zu machen. (Sie bewegen sich nicht, sie haben ja die schönsten Schwänze.) Bis endlich dieses Mittel versagt und die Angst losbricht. Sie findet ihren Ausdruck mit Hilfe des Märchens, in dem die Geißlein-Kinder vom Wolf-Vater gefressen werden. Möglicherweise hat dieser Märcheninhalt selbst an scherzhafte Drohungen des Vaters, wenn er mit dem Kinde spielte, erinnert, so daß die Angst, vom Wolf gefressen zu werden, ebensowohl Reminiszenz wie Verschiebungsersatz sein könnte.
+>
+> <!-- id: freud-12-03-0297 -->
+> <!-- gw-pages: 71 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 107 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0297"></a>Die Wunschmotive dieses Traumes sind handgreifliche; zu den oberflächlichen Tageswünschen, Weihnachten mit seinen Geschenken möge schon da sein (Ungeduldstraum), gesellt sich der tiefere, um diese Zeit permanente Wunsch nach der Sexualbefriedigung durch den Vater, der sich zunächst durch den Wunsch, das wiederzusehen, was damals so fesselnd war, ersetzt. Dann verläuft der psychische Vorgang von der Erfüllung dieses Wunsches in der heraufbeschworenen Urszene bis zu der jetzt unvermeidlich gewordenen Ablehnung des Wunsches und der Verdrängung.
+>
+> <!-- id: freud-12-03-0298 -->
+> <!-- gw-pages: 71 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 108 -->
+> <!-- gw-note-anchor: freud-12-03-0074 -->
+> <!-- gw-note-head: freud-12-03-0286 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0298"></a>Die Breite und Ausführlichkeit der Darstellung, zu der ich durch das Bemühen genötigt bin, dem Leser irgend ein Äquivalent für die Beweiskraft einer selbstdurchgeführten Analyse zu bieten, mag ihn gleichzeitig davon abbringen, die Publikation von Analysen zu verlangen, die sich über mehrere Jahre erstreckt haben.
 
-<!-- gw-navigation -->
-[↪](#freud-12-03-0287) [↪](#freud-12-03-0288) [↪](#freud-12-03-0289) [↪](#freud-12-03-0290) [↪](#freud-12-03-0291) [↪](#freud-12-03-0292) [↪](#freud-12-03-0293) [↪](#freud-12-03-0294) [↪](#freud-12-03-0295) [↪](#freud-12-03-0296) [↪](#freud-12-03-0297) [↪](#freud-12-03-0298)
+<!-- id: freud-12-03-0085 -->
 
-<!-- id: freud-12-03-0287 -->
+<a id="freud-12-03-0085"></a>
 
-<a id="freud-12-03-0287"></a>
-
-<!-- gw-pages: 70 -->
-<!-- gw-status: read -->
-<!-- gw-order: 98 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
-
-> Es ist Nacht, ich liege in meinem Bette. Das letztere ist der Beginn der Reproduktion der Urszene. „Es ist Nacht“ ist Entstellung für: ich hatte geschlafen. Die Bemerkung: Ich weiß, es war Winter, als ich träumte, und Nachtzeit, bezieht sich auf die Erinnerung an den Traum, gehört nicht zu seinem Inhalt. Sie ist richtig, es war eine der Nächte vor dem Geburtstag resp. Weihnachtstag.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
-
-<!-- id: freud-12-03-0288 -->
-
-<a id="freud-12-03-0288"></a>
-
-<!-- gw-pages: 70 -->
-<!-- gw-status: read -->
-<!-- gw-order: 99 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
-
-> Plötzlich geht das Fenster von selbst auf. Zu übersetzen: Plötzlich erwache ich von selbst, Erinnerung der Urszene. Der Einfluß der Wolfsgeschichte, in der der Wolf durchs Fenster hereinspringt, macht sich modifizierend geltend und verwandelt den direkten in einen bildlichen Ausdruck. Gleichzeitig dient die Einführung des Fensters dazu, um den folgenden Trauminhalt in der Gegenwart unterzubringen. Am Weihnachtsabend geht die Türe plötzlich auf, und man sieht den Baum mit den Geschenken vor sich. Hier macht sich also der Einfluß der aktuellen Weihnachtserwartung geltend, welche die sexuelle Befriedigung miteinschließt.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
-
-<!-- id: freud-12-03-0289 -->
-
-<a id="freud-12-03-0289"></a>
-
-<!-- gw-pages: 70 -->
-<!-- gw-status: read -->
-<!-- gw-order: 100 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
-
-> Der große Nußbaum. Vertreter des Christbaumes, also aktuell; überdies der Baum aus der Wolfsgeschichte, auf den sich der verfolgte Schneider flüchtet, unter dem die Wölfe lauern. Der hohe Baum ist auch, wie ich mich oft überzeugen konnte, ein Symbol der Beobachtung, des Voyeurtums. Wenn man auf dem Baume sitzt, kann man alles sehen, was unten vorgeht, und wird selbst nicht gesehen. Vgl. die bekannte Geschichte des Boccaccio und ähnliche Schnurren.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
-
-<!-- id: freud-12-03-0290 -->
-
-<a id="freud-12-03-0290"></a>
-
-<!-- gw-pages: 70 -->
-<!-- gw-status: read -->
-<!-- gw-order: 101 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
-
-> Die Wölfe. Ihre Zahl: sechs oder sieben. In der Wolfsgeschichte ist es ein Rudel ohne angegebene Zahl. Die Zahlbestimmung zeigt den Einfluß des Märchens von den sieben Geißlein, von denen sechs gefressen werden. Die Ersetzung der Zweizahl in der Urszene durch eine Mehrzahl, welche in der Urszene absurd wäre, ist dem Widerstand als Entstellungsmittel willkommen. In der zum Traum gefertigten Zeichnung hat der Träumer die 5 zum Ausdruck gebracht, die wahrscheinlich die Angabe: es war Nacht, korrigiert.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
-
-<!-- id: freud-12-03-0291 -->
-
-<a id="freud-12-03-0291"></a>
-
-<!-- gw-pages: 70 -->
-<!-- gw-status: read -->
-<!-- gw-order: 102 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
-
-> Sie sitzen auf dem Baum. Sie ersetzen zunächst die am Baum hängenden Weihnachtsgeschenke. Sie sind aber auch auf den Baum versetzt, weil das heißen kann, sie schauen. In der Geschichte des Großvaters lagern sie unten um den Baum. Ihr Verhältnis zum Baum ist also im Traum umgekehrt worden, woraus zu schließen ist, daß im Trauminhalt noch andere Umkehrungen des latenten Materials vorkommen.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
-
-<!-- id: freud-12-03-0292 -->
-
-<a id="freud-12-03-0292"></a>
-
-<!-- gw-pages: 70 -->
-<!-- gw-status: read -->
-<!-- gw-order: 103 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
-
-> Sie schauen ihn mit gespannter Aufmerksamkeit an. Dieser Zug ist ganz aus der Urszene, auf Kosten einer totalen Verkehrung in den Traum gekommen.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
-
-<!-- id: freud-12-03-0293 -->
-
-<a id="freud-12-03-0293"></a>
-
-<!-- gw-pages: 70,71 -->
-<!-- gw-status: read -->
-<!-- gw-order: 104 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
-
-> Sie sind ganz weiß. Dieser an sich unwesentliche, in der Erzählung des Träumers stark betonte Zug verdankt seine Intensität einer ausgiebigen Verschmelzung von Elementen aus allen Schichten des Materials, und vereinigt dann nebensächliche Details der anderen Traumquellen mit einem bedeutsameren Stück der Urszene. Diese letztere Determinierung entstammt wohl der Weiße der Bett- und Leibwäsche der Eltern, dazu das Weiß der Schafherden, der Schäferhunde als Anspielung auf seine Sexualforschungen an Tieren, das Weiß in den Märchen von den sieben Geißlein, in dem die Mutter an der Weiße ihrer Hand erkannt wird. Wir werden später die weiße Wäsche auch als Todesandeutung verstehen.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
-
-<!-- id: freud-12-03-0294 -->
-
-<a id="freud-12-03-0294"></a>
-
-<!-- gw-pages: 71 -->
-<!-- gw-status: read -->
-<!-- gw-order: 105 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
-
-> Sie sitzen regungslos da. Hiemit wird dem auffälligsten Inhalt der beobachteten Szene widersprochen; der Bewegtheit, welche durch die Stellung, zu der sie führt, die Verbindung zwischen Urszene und Wolfsgeschichte herstellt.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
-
-<!-- id: freud-12-03-0295 -->
-
-<a id="freud-12-03-0295"></a>
-
-<!-- gw-pages: 71 -->
-<!-- gw-status: read -->
-<!-- gw-order: 106 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
-
-> Sie haben Schwänze wie Füchse. Dies soll einem Ergebnis widersprechen, welches aus der Einwirkung der Urszene auf die Wolfsgeschichte gewonnen wurde und als der wichtigste Schluß der Sexualforschung anzuerkennen ist: Es gibt also wirklich eine Kastration. Der Schreck, mit dem dies Denkergebnis aufgenommen wird, bricht sich endlich im Traume Bahn und erzeugt dessen Schluß.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
-
-<!-- id: freud-12-03-0296 -->
-
-<a id="freud-12-03-0296"></a>
-
-<!-- gw-pages: 71 -->
-<!-- gw-status: read -->
-<!-- gw-order: 107 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
-
-> Die Angst, von den Wölfen aufgefressen zu werden. Sie erschien dem Träumer als nicht durch den Trauminhalt motiviert. Er sagte, ich hätte mich nicht fürchten müssen, denn die Wölfe sahen eher aus wie Füchse oder Hunde, sie fuhren auch nicht auf mich los, wie um mich zu beißen, sondern waren sehr ruhig und gar nicht schrecklich. Wir erkennen, daß die Traumarbeit sich eine Weile bemüht hat, die peinlichen Inhalte durch Verwandlung ins Gegenteil unschädlich zu machen. (Sie bewegen sich nicht, sie haben ja die schönsten Schwänze.) Bis endlich dieses Mittel versagt und die Angst losbricht. Sie findet ihren Ausdruck mit Hilfe des Märchens, in dem die Geißlein-Kinder vom Wolf-Vater gefressen werden. Möglicherweise hat dieser Märcheninhalt selbst an scherzhafte Drohungen des Vaters, wenn er mit dem Kinde spielte, erinnert, so daß die Angst, vom Wolf gefressen zu werden, ebensowohl Reminiszenz wie Verschiebungsersatz sein könnte.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
-
-<!-- id: freud-12-03-0297 -->
-
-<a id="freud-12-03-0297"></a>
-
-<!-- gw-pages: 71 -->
-<!-- gw-status: read -->
-<!-- gw-order: 108 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
-
-> Die Wunschmotive dieses Traumes sind handgreifliche; zu den oberflächlichen Tageswünschen, Weihnachten mit seinen Geschenken möge schon da sein (Ungeduldstraum), gesellt sich der tiefere, um diese Zeit permanente Wunsch nach der Sexualbefriedigung durch den Vater, der sich zunächst durch den Wunsch, das wiederzusehen, was damals so fesselnd war, ersetzt. Dann verläuft der psychische Vorgang von der Erfüllung dieses Wunsches in der heraufbeschworenen Urszene bis zu der jetzt unvermeidlich gewordenen Ablehnung des Wunsches und der Verdrängung.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
-
-<!-- id: freud-12-03-0298 -->
-
-<a id="freud-12-03-0298"></a>
-
-<!-- gw-pages: 71 -->
+<!-- gw-pages: 70,71,72 -->
 <!-- gw-status: read -->
 <!-- gw-order: 109 -->
-<!-- gw-note-anchor: freud-12-03-0074 -->
-<!-- gw-note-head: freud-12-03-0286 -->
-<!-- gw-type: note -->
+<!-- gw-type: body -->
 
-> Die Breite und Ausführlichkeit der Darstellung, zu der ich durch das Bemühen genötigt bin, dem Leser irgend ein Äquivalent für die Beweiskraft einer selbstdurchgeführten Analyse zu bieten, mag ihn gleichzeitig davon abbringen, die Publikation von Analysen zu verlangen, die sich über mehrere Jahre erstreckt haben.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0286)
+Über die pathogene Wirkung der Urszene und die Veränderung, welche deren Erweckung in seiner Sexualentwicklung hervorruft, kann ich mich nach allem, was bisher schon berührt wurde, kurz fassen. Wir werden nur diejenige Wirkung verfolgen, welcher der Traum Ausdruck gibt. Später werden wir uns klar machen müssen, daß nicht etwa eine einzige Sexualströmung von der Urszene ausgegangen ist, sondern eine ganze Reihe von solchen, geradezu eine Aufsplitterung der Libido. Ferner werden wir uns vorhalten, daß die Aktivierung dieser Szene (ich vermeide absichtlich das Wort: Erinnerung) dieselbe Wirkung hat, als ob sie ein rezentes Erlebnis wäre. Die Szene wirkt nachträglich und hat unterdes, in dem Intervall zwischen $1\frac{1}{2}$ und 4 Jahren, nichts von ihrer Frische eingebüßt. Vielleicht finden wir im weiteren noch einen Anhaltspunkt dafür, daß sie bestimmte Wirkungen bereits zur Zeit ihrer Wahrnehmung, also von $1\frac{1}{2}$ Jahren an, geübt hat.
 
 <!-- id: freud-12-03-0086 -->
 
@@ -1307,7 +1256,7 @@ Die Materialwandlung: Urszene — Wolfsgeschichte — Märchen von den sieben Ge
 <!-- gw-order: 110 -->
 <!-- gw-type: body -->
 
-Wenn sich der Patient in die Situation der Urszene vertiefte, förderte er folgende Selbstwahrnehmungen zu Tage: Er habe vorher angenommen, der beobachtete Vorgang sei ein gewalttätiger Akt, allein dazu stimmte das vergnügte Gesicht nicht, das er die Mutter machen sah; er mußte erkennen, daß es sich um eine Befriedigung handle.[¹](#freud-12-03-0299) Das wesentliche Neue, das ihm die Beobachtung des Verkehrs der Eltern brachte, war die Überzeugung von der Wirklichkeit der Kastration, deren Möglichkeit seine Gedanken schon vorher beschäftigt hatte. (Der Anblick der beiden urinierenden Mädchen, die Drohung der Nanja, die Deutung der Gouvernante von den Zuckerstangen, die Erinnerung, daß der Vater eine Schlange in Stücke geschlagen.) Denn jetzt sah er mit eigenen Augen die Wunde, von der die Nanja gesprochen hatte, und verstand, daß ihr Vorhandensein eine Bedingung des Verkehrs mit dem Vater war. Er konnte sie nicht mehr wie bei der Beobachtung der kleinen Mädchen mit dem Popo verwechseln.[¹](#freud-12-03-0300)
+Wenn sich der Patient in die Situation der Urszene vertiefte, förderte er folgende Selbstwahrnehmungen zu Tage: Er habe vorher angenommen, der beobachtete Vorgang sei ein gewalttätiger Akt, allein dazu stimmte das vergnügte Gesicht nicht, das er die Mutter machen sah; er mußte erkennen, daß es sich um eine Befriedigung handle.[¹⁹](#freud-12-03-0299) Das wesentliche Neue, das ihm die Beobachtung des Verkehrs der Eltern brachte, war die Überzeugung von der Wirklichkeit der Kastration, deren Möglichkeit seine Gedanken schon vorher beschäftigt hatte. (Der Anblick der beiden urinierenden Mädchen, die Drohung der Nanja, die Deutung der Gouvernante von den Zuckerstangen, die Erinnerung, daß der Vater eine Schlange in Stücke geschlagen.) Denn jetzt sah er mit eigenen Augen die Wunde, von der die Nanja gesprochen hatte, und verstand, daß ihr Vorhandensein eine Bedingung des Verkehrs mit dem Vater war. Er konnte sie nicht mehr wie bei der Beobachtung der kleinen Mädchen mit dem Popo verwechseln.[²⁰](#freud-12-03-0300)
 
 <!-- id: freud-12-03-0299 -->
 
@@ -1317,9 +1266,25 @@ Wenn sich der Patient in die Situation der Urszene vertiefte, förderte er folge
 <!-- gw-status: read -->
 <!-- gw-order: 111 -->
 <!-- gw-note-anchor: freud-12-03-0086 -->
+<!-- gw-note-number: 19 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0086) Der Aussage des Patienten tragen wir vielleicht am ehesten Rechnung, wenn wir annehmen, daß der Gegenstand seiner Beobachtung zuerst ein Koitus in normaler Stellung gewesen ist, der den Eindruck eines sadistischen Aktes erwecken muß. Erst nach diesem sei die Stellung gewechselt worden, so daß er Gelegenheit zu anderen Beobachtungen und Urteilen gewann. Allein diese Annahme ist nicht gesichert worden, scheint mir auch nicht unentbehrlich. Wir wollen über die abkürzende Darstellung des Textes die wirkliche Situation nicht außer Auge lassen, daß der Analysierte im Alter nach 25 Jahren Eindrücken und Regungen aus seinem vierten Jahr Worte verleiht, die er damals nicht gefunden hätte. Vernachlässigt man diese Bemerkung, so kann man es leicht komisch und unglaubwürdig finden, daß ein vierjähriges Kind solcher fachlicher Urteile und gelehrter Gedanken fähig sein sollte. Es ist dies einfach ein zweiter Fall von Nachträglichkeit. Das Kind empfängt mit $1\frac{1}{2}$ Jahren einen Eindruck, auf den es nicht genügend reagieren kann, versteht ihn erst, wird von ihm ergriffen bei der Wiederbelebung des Eindrucks mit vier Jahren, und kann erst zwei Dezennien später in der Analyse mit bewußter Denktätigkeit erfassen, was damals in ihm vorgegangen. Der Analysierte setzt sich dann mit Recht über die drei Zeitphasen hinweg und setzt sein gegenwärtiges Ich in die längstvergangene Situation ein. Wir folgen ihm darin, denn bei korrekter Selbstbeobachtung und Deutung muß der Effekt so ausfallen, als ob man die Distanz zwischen der zweiten und der dritten Zeitphase vernachlässigen könnte. Auch haben wir kein anderes Mittel, die Vorgänge in der zweiten Phase zu beschreiben.
+> [19)](#freud-12-03-0086) Der Aussage des Patienten tragen wir vielleicht am ehesten Rechnung, wenn wir annehmen, daß der Gegenstand seiner Beobachtung zuerst ein Koitus in normaler Stellung gewesen ist, der den Eindruck eines sadistischen Aktes erwecken muß. Erst nach diesem sei die Stellung gewechselt worden, so daß er Gelegenheit zu anderen Beobachtungen und Urteilen gewann. Allein diese Annahme ist nicht gesichert worden, scheint mir auch nicht unentbehrlich. Wir wollen über die abkürzende Darstellung des Textes die wirkliche Situation nicht außer Auge lassen, daß der Analysierte im Alter nach 25 Jahren Eindrücken und Regungen aus seinem vierten Jahr Worte verleiht, die er damals nicht gefunden hätte. Vernachlässigt man diese Bemerkung, so kann man es leicht komisch und unglaubwürdig finden, daß ein vierjähriges Kind solcher fachlicher Urteile und gelehrter Gedanken fähig sein sollte. Es ist dies einfach ein zweiter Fall von Nachträglichkeit. Das Kind empfängt mit $1\frac{1}{2}$ Jahren einen Eindruck, auf den es nicht genügend reagieren kann, versteht ihn erst, wird von ihm ergriffen bei der Wiederbelebung des Eindrucks mit vier Jahren, und kann erst zwei Dezennien später in der Analyse mit bewußter Denktätigkeit erfassen, was damals in ihm vorgegangen. Der Analysierte setzt sich dann mit Recht über die drei Zeitphasen hinweg und setzt sein gegenwärtiges Ich in die längstvergangene Situation ein. Wir folgen ihm darin, denn bei korrekter Selbstbeobachtung und Deutung muß der Effekt so ausfallen, als ob man die Distanz zwischen der zweiten und der dritten Zeitphase vernachlässigen könnte. Auch haben wir kein anderes Mittel, die Vorgänge in der zweiten Phase zu beschreiben.
+
+<!-- id: freud-12-03-0300 -->
+
+<a id="freud-12-03-0300"></a>
+
+<!-- gw-pages: 73 -->
+<!-- gw-status: read -->
+<!-- gw-order: 112 -->
+<!-- gw-note-anchor: freud-12-03-0086 -->
+<!-- gw-note-number: 20 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [20)](#freud-12-03-0086) Wie er sich mit diesem Anteil des Problems weiter auseinandersetzte, werden wir später bei der Verfolgung seiner Analerotik erfahren.
 
 <!-- id: freud-12-03-0087 -->
 
@@ -1327,7 +1292,7 @@ Wenn sich der Patient in die Situation der Urszene vertiefte, förderte er folge
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: read -->
-<!-- gw-order: 112 -->
+<!-- gw-order: 113 -->
 <!-- gw-type: body -->
 
 Der Ausgang des Traumes war Angst, von der er sich nicht eher beruhigte, als bis er seine Nanja bei sich hatte. Er flüchtete sich also zu ihr vom Vater weg. Die Angst war eine Ablehnung des Wunsches nach Sexualbefriedigung durch den Vater, welches Streben ihm den Traum eingegeben hatte. Ihr Ausdruck: vom Wolf gefressen zu werden, war nur eine — wie wir hören werden: regressive — Umsetzung des Wunsches, vom Vater koitiert, d. h. so befriedigt zu werden wie die Mutter. Sein letztes Sexualziel, die passive Einstellung zum Vater, war einer Verdrängung erlegen, die Angst vor dem Vater in Gestalt der Wolfsphobie an ihre Stelle getreten.
@@ -1338,7 +1303,7 @@ Der Ausgang des Traumes war Angst, von der er sich nicht eher beruhigte, als bis
 
 <!-- gw-pages: 73 -->
 <!-- gw-status: read -->
-<!-- gw-order: 113 -->
+<!-- gw-order: 114 -->
 <!-- gw-type: body -->
 
 Und die treibende Kraft dieser Verdrängung? Dem ganzen Sachverhalt nach konnte es nur die narzißtische Genitallibido sein, die sich als Sorge um sein männliches Glied gegen eine Befriedigung sträubte, für die der Verzicht auf dieses Glied Bedingung schien. Aus dem bedrohten Narzißmus schöpfte er die Männlichkeit, mit der er sich gegen die passive Einstellung zum Vater wehrte.
@@ -1349,22 +1314,10 @@ Und die treibende Kraft dieser Verdrängung? Dem ganzen Sachverhalt nach konnte 
 
 <!-- gw-pages: 73,74 -->
 <!-- gw-status: read -->
-<!-- gw-order: 114 -->
+<!-- gw-order: 115 -->
 <!-- gw-type: body -->
 
 Wir werden jetzt darauf aufmerksam, daß wir an diesem Punkte der Darstellung unsere Terminologie ändern müssen. Er hatte während des Traumes eine neue Phase seiner Sexualorganisation erreicht. Die sexuellen Gegensätze waren ihm bisher aktiv und passiv gewesen. Sein Sexualziel war seit der Verführung ein passives, am Genitale berührt zu werden, dann wandelte es sich durch Regression auf die frühere Stufe der sadistisch-analen Organisation in das masochistische, gezüchtigt, gestraft zu werden. Es war ihm gleichgültig, ob er dieses Ziel beim Mann oder Weib erreichen sollte. Er war ohne Rücksicht auf den Geschlechtsunterschied von der Nanja zum Vater gewandert, hatte von der Nanja verlangt, am Glied berührt zu werden, vom Vater die Züchtigung provozieren wollen. Das Genitale kam dabei außer Betracht; in der Phantasie, auf den Penis geschlagen zu werden, äußerte sich noch der durch die Regression verdeckte Zusammenhang. Nun führte ihn die Aktivierung der Urszene im Traum zur genitalen Organisation zurück. Er entdeckte die Vagina und die biologische Bedeutung von männlich und weiblich. Er verstand jetzt, aktiv sei gleich männlich, passiv aber weiblich. Sein passives Sexualziel hätte sich jetzt in ein weibliches verwandeln, den Ausdruck annehmen müssen: vom Vater koitiert zu werden, anstatt: von ihm auf das Genitale oder auf den Popo geschlagen zu werden. Dieses feminine Ziel verfiel nun der Verdrängung und mußte sich durch die Angst vor dem Wolf ersetzen lassen
-
-<!-- id: freud-12-03-0300 -->
-
-<a id="freud-12-03-0300"></a>
-
-<!-- gw-pages: 73 -->
-<!-- gw-status: read -->
-<!-- gw-order: 115 -->
-<!-- gw-note-anchor: freud-12-03-0086 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-03-0086) Wie er sich mit diesem Anteil des Problems weiter auseinandersetzte, werden wir später bei der Verfolgung seiner Analerotik erfahren.
 
 <!-- id: freud-12-03-0090 -->
 
@@ -1518,18 +1471,7 @@ Ich möchte nicht mißverstanden werden. Jeder Analytiker weiß und hat es unzä
 <!-- gw-order: 129 -->
 <!-- gw-type: body -->
 
-Ich bin nun nicht der Meinung, daß diese Szenen notwendigerweise Phantasien sein müßten, weil sie nicht als Erinnerungen wiederkommen. Es scheint mir durchaus der Erinnerung gleichwertig, daß sie sich — wie in unserem Falle — durch Träume ersetzen, deren Analyse regelmäßig zu derselben Szene zurückführt, die in unermüdlicher Umarbeitung jedes Stück ihres Inhalts reproduzieren. Träumen ist ja auch ein Erinnern, wenn auch unter den Bedingungen der Nachtzeit und der Traumbildung. Durch diese Wiederkehr in Träumen erkläre ich mir, daß sich bei den Patienten selbst allmählich eine sichere Überzeugung von der Realität dieser Urszenen bildet, eine Überzeugung, die der auf Erinnerung gegründeten in nichts nachsteht.[¹](#freud-12-03-0303)
-
-<!-- id: freud-12-03-0103 -->
-
-<a id="freud-12-03-0103"></a>
-
-<!-- gw-pages: 80,81 -->
-<!-- gw-status: read -->
-<!-- gw-order: 130 -->
-<!-- gw-type: body -->
-
-Die Gegner brauchen freilich den Kampf gegen diese Argumente nicht als aussichtslos aufzugeben. Träume sind bekanntlich lenkbar.[²](#freud-12-03-0304) Und die Überzeugung des Analysierten kann ein Erfolg der Suggestion sein, für die immer noch eine Rolle im Kräftespiel der analytischen Behandlung gesucht wird. Der Psychotherapeut alten Schlages würde seinem Patienten suggerieren, daß er gesund ist, seine Hemmungen überwunden hat u. dgl.; der Psychoanalytiker aber, daß er als Kind dies oder jenes Erlebnis gehabt hat, das er jetzt erinnern müsse, um gesund zu werden. Das wäre der Unterschied zwischen beiden.
+Ich bin nun nicht der Meinung, daß diese Szenen notwendigerweise Phantasien sein müßten, weil sie nicht als Erinnerungen wiederkommen. Es scheint mir durchaus der Erinnerung gleichwertig, daß sie sich — wie in unserem Falle — durch Träume ersetzen, deren Analyse regelmäßig zu derselben Szene zurückführt, die in unermüdlicher Umarbeitung jedes Stück ihres Inhalts reproduzieren. Träumen ist ja auch ein Erinnern, wenn auch unter den Bedingungen der Nachtzeit und der Traumbildung. Durch diese Wiederkehr in Träumen erkläre ich mir, daß sich bei den Patienten selbst allmählich eine sichere Überzeugung von der Realität dieser Urszenen bildet, eine Überzeugung, die der auf Erinnerung gegründeten in nichts nachsteht.[²¹](#freud-12-03-0303)
 
 <!-- id: freud-12-03-0303 -->
 
@@ -1537,11 +1479,24 @@ Die Gegner brauchen freilich den Kampf gegen diese Argumente nicht als aussichts
 
 <!-- gw-pages: 80 -->
 <!-- gw-status: read -->
-<!-- gw-order: 131 -->
+<!-- gw-order: 130 -->
 <!-- gw-note-anchor: freud-12-03-0102 -->
+<!-- gw-note-number: 21 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0102) Wie frühzeitig ich mich mit diesem Problem beschäftigt habe, mag eine Stelle aus der ersten Auflage meiner Traumdeutung (1900) beweisen. Dort heißt es S. 126 zur Analyse der in einem Traum vorkommenden Rede: Das ist nicht mehr zu haben, diese Rede stammt von mir selbst; ich hatte ihr einige Tage vorher erklärt, „daß die ältesten Kindererlebnisse nicht mehr als solche zu haben sind, sondern durch „Übertragungen“ und Träume in der Analyse ersetzt werden.“ &#91;Ges. Werke, Bd. II/III, S.190.&#93;
+> [21)](#freud-12-03-0102) Wie frühzeitig ich mich mit diesem Problem beschäftigt habe, mag eine Stelle aus der ersten Auflage meiner Traumdeutung (1900) beweisen. Dort heißt es S. 126 zur Analyse der in einem Traum vorkommenden Rede: Das ist nicht mehr zu haben, diese Rede stammt von mir selbst; ich hatte ihr einige Tage vorher erklärt, „daß die ältesten Kindererlebnisse nicht mehr als solche zu haben sind, sondern durch „Übertragungen“ und Träume in der Analyse ersetzt werden.“ &#91;Ges. Werke, Bd. II/III, S.190.&#93;
+
+<!-- id: freud-12-03-0103 -->
+
+<a id="freud-12-03-0103"></a>
+
+<!-- gw-pages: 80,81 -->
+<!-- gw-status: read -->
+<!-- gw-order: 131 -->
+<!-- gw-type: body -->
+
+Die Gegner brauchen freilich den Kampf gegen diese Argumente nicht als aussichtslos aufzugeben. Träume sind bekanntlich lenkbar.[²²](#freud-12-03-0304) Und die Überzeugung des Analysierten kann ein Erfolg der Suggestion sein, für die immer noch eine Rolle im Kräftespiel der analytischen Behandlung gesucht wird. Der Psychotherapeut alten Schlages würde seinem Patienten suggerieren, daß er gesund ist, seine Hemmungen überwunden hat u. dgl.; der Psychoanalytiker aber, daß er als Kind dies oder jenes Erlebnis gehabt hat, das er jetzt erinnern müsse, um gesund zu werden. Das wäre der Unterschied zwischen beiden.
 
 <!-- id: freud-12-03-0304 -->
 
@@ -1551,9 +1506,11 @@ Die Gegner brauchen freilich den Kampf gegen diese Argumente nicht als aussichts
 <!-- gw-status: read -->
 <!-- gw-order: 132 -->
 <!-- gw-note-anchor: freud-12-03-0103 -->
+<!-- gw-note-number: 22 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-03-0103) Der Mechanismus des Traumes kann nicht beeinflußt werden, aber das Traummaterial läßt sich partiell kommandieren.
+> [22)](#freud-12-03-0103) Der Mechanismus des Traumes kann nicht beeinflußt werden, aber das Traummaterial läßt sich partiell kommandieren.
 
 <!-- id: freud-12-03-0104 -->
 
@@ -1575,7 +1532,21 @@ Machen wir uns klar, daß dieser letzte Erklärungsversuch der Gegner auf eine w
 <!-- gw-order: 134 -->
 <!-- gw-type: body -->
 
-Wenden wir uns zu einem anderen Moment, welches die gegnerische Auffassung der konstruierten Infantilszenen unterstützt. Es ist folgendes: Alle die Prozesse, welche zur Aufklärung dieser fraglichen Bildungen als Phantasien herangezogen worden sind, bestehen wirklich und sind als bedeutungsvoll anzuerkennen. Die Abwendung des Interesses von den Aufgaben des realen Lebens,[¹](#freud-12-03-0305) die Existenz von Phantasien als Ersatzbildungen für die unterlassenen Aktionen, die regressive Tendenz, die sich in diesen Schöpfungen ausspricht, — regressiv in mehr als einem Sinne, insofern gleichzeitig ein Zurückweichen vor dem Leben und ein Zurückgreifen auf die Vergangenheit eintritt, — all das trifft zu und läßt sich regelmäßig durch die Analyse bestätigen. Man sollte meinen, es würde auch hinreichen, die in Rede stehenden angeblichen frühinfantilen Reminiszenzen aufzuklären, und diese Erklärung hätte nach den ökonomischen Prinzipien der Wissenschaft das Vorrecht vor einer anderen, die ohne neue und befremdliche Annahmen nicht ausreichen kann.
+Wenden wir uns zu einem anderen Moment, welches die gegnerische Auffassung der konstruierten Infantilszenen unterstützt. Es ist folgendes: Alle die Prozesse, welche zur Aufklärung dieser fraglichen Bildungen als Phantasien herangezogen worden sind, bestehen wirklich und sind als bedeutungsvoll anzuerkennen. Die Abwendung des Interesses von den Aufgaben des realen Lebens,[²³](#freud-12-03-0305) die Existenz von Phantasien als Ersatzbildungen für die unterlassenen Aktionen, die regressive Tendenz, die sich in diesen Schöpfungen ausspricht, — regressiv in mehr als einem Sinne, insofern gleichzeitig ein Zurückweichen vor dem Leben und ein Zurückgreifen auf die Vergangenheit eintritt, — all das trifft zu und läßt sich regelmäßig durch die Analyse bestätigen. Man sollte meinen, es würde auch hinreichen, die in Rede stehenden angeblichen frühinfantilen Reminiszenzen aufzuklären, und diese Erklärung hätte nach den ökonomischen Prinzipien der Wissenschaft das Vorrecht vor einer anderen, die ohne neue und befremdliche Annahmen nicht ausreichen kann.
+
+<!-- id: freud-12-03-0305 -->
+
+<a id="freud-12-03-0305"></a>
+
+<!-- gw-pages: 82 -->
+<!-- gw-status: read -->
+<!-- gw-order: 135 -->
+<!-- gw-note-anchor: freud-12-03-0105 -->
+<!-- gw-note-number: 23 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [23)](#freud-12-03-0105) Ich ziehe aus guten Gründen vor zu sagen: Die Abwendung der Libido von den aktuellen Konflikten.
 
 <!-- id: freud-12-03-0106 -->
 
@@ -1583,7 +1554,7 @@ Wenden wir uns zu einem anderen Moment, welches die gegnerische Auffassung der k
 
 <!-- gw-pages: 82 -->
 <!-- gw-status: read -->
-<!-- gw-order: 135 -->
+<!-- gw-order: 136 -->
 <!-- gw-type: body -->
 
 Ich gestatte mir, an dieser Stelle darauf aufmerksam zu machen, daß die Widersprüche in der heutigen psychoanalytischen Literatur gewöhnlich nach dem Prinzip des pars pro toto angefertigt werden. Man greift aus einem hoch zusammengesetzten Ensemble einen Anteil der wirksamen Faktoren heraus, proklamiert diesen als die Wahrheit und widerspricht nun zu dessen Gunsten dem anderen Anteil und dem Ganzen. Sieht man etwa näher zu, welcher Gruppe dieser Vorzug zugefallen ist, so findet man, es ist die, welche das bereits anderswoher Bekannte enthält oder sich am ehesten ihm anschließt. So bei Jung die Aktualität und die Regression, bei Adler die egoistischen Motive. Zurückgelassen, als Irrtum verworfen, wird aber gerade das, was an der Psychoanalyse neu ist und ihr eigentümlich zukommt. Auf diesem Wege lassen sich die revolutionären Vorstöße der unbequemen Psychoanalyse am leichtesten zurückweisen.
@@ -1594,22 +1565,10 @@ Ich gestatte mir, an dieser Stelle darauf aufmerksam zu machen, daß die Widersp
 
 <!-- gw-pages: 82,83 -->
 <!-- gw-status: read -->
-<!-- gw-order: 136 -->
+<!-- gw-order: 137 -->
 <!-- gw-type: body -->
 
 Es ist nicht überflüssig hervorzuheben, daß keines der Momente, welche die gegnerische Auffassung zum Verständnis der Kindheitsszenen heranzieht, von Jung als Neuheit gelehrt zu werden brauchte. Der aktuelle Konflikt, die Abwendung von der Realität, die Ersatzbefriedigung in der Phantasie, die Regression auf Material der Vergangenheit, dies alles hat, und zwar in der nämlichen Zusammenfügung, vielleicht mit geringer Abänderung der Terminologie, von jeher einen integrierenden Bestandteil meiner eigenen Lehre gebildet. Es war nicht das Ganze derselben, nur der Anteil der Verursachung, der von der Realität her zur Neurosenbildung in regressiver Richtung einwirkt. Ich habe daneben noch Raum gelassen für einen zweiten progredienten Einfluß, der von den Kindheitseindrücken her wirkt, der vom Leben zurückweichenden Libido den Weg weist und die sonst unerklärliche Regression auf die Kindheit verstehen läßt. So wirken die beiden Momente nach meiner Auffassung bei der Symptombildung zusammen, aber ein früheres Zusammenwirken scheint mir ebenso bedeutungsvoll. Ich behaupte, daß der Kindheitseinfluß sich bereits in der Anfangssituation der Neurosenbildung fühlbar macht, indem er in entscheidender Weise mitbestimmt, ob und an welcher Stelle das Individuum in der Bewältigung der realen Probleme des Lebens versagt.
-
-<!-- id: freud-12-03-0305 -->
-
-<a id="freud-12-03-0305"></a>
-
-<!-- gw-pages: 82 -->
-<!-- gw-status: read -->
-<!-- gw-order: 137 -->
-<!-- gw-note-anchor: freud-12-03-0105 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-03-0105) Ich ziehe aus guten Gründen vor zu sagen: Die Abwendung der Libido von den aktuellen Konflikten.
 
 <!-- id: freud-12-03-0108 -->
 
@@ -1686,18 +1645,7 @@ Wir haben an einer früheren Stelle auch an der Zweideutigkeit Anstoß genommen,
 <!-- gw-order: 144 -->
 <!-- gw-type: body -->
 
-Wir erinnern uns in diesem Zusammenhange, daß die Schwester bei der Verführung des $3\frac{1}{4}$jährigen Knaben gegen die brave alte Kinderfrau die sonderbare Verleumdung ausgesprochen, sie stelle alle Leute auf den Kopf und greife ihnen dann an die Genitalien.[¹](#freud-12-03-0306) Es mußte sich uns da die Idee aufdrängen, daß vielleicht auch die Schwester in ähnlich zartem Alter dieselbe Szene mitangesehen wie später der Bruder und sich daher die Anregung für das Auf-den-Kopf-stellen beim sexuellen Akt geholt hätte. Diese Annahme brächte auch einen Hinweis auf eine Quelle ihrer eigenen sexuellen Voreiligkeit.
-
-<!-- id: freud-12-03-0115 -->
-
-<a id="freud-12-03-0115"></a>
-
-<!-- gw-pages: 86,87 -->
-<!-- gw-status: read -->
-<!-- gw-order: 145 -->
-<!-- gw-type: body -->
-
-&#91;Ich hatte ursprünglich nicht die Absicht, die Diskussion über den Realwert der „Urszenen“ an dieser Stelle weiter zu führen, aber da ich unterdes veranlaßt worden bin, dieses Thema in meinen „Vorlesungen zur Einführung in die Psychoanalyse“ in breiterem Zusammenhange und nicht mehr in polemischer Absicht zu behandeln, so wäre es irreführend, wollte ich die Anwendung der dort bestimmenden Gesichtspunkte auf den uns hier vorliegenden Fall unterlassen. Ich setze also ergänzend und berichtigend fort: Es ist doch noch eine andere Auffassung der dem Traume zu Grunde liegenden Urszene möglich, welche die vorhin getroffene Entscheidung um ein gutes Stück ablenkt und uns mancher Schwierigkeiten überhebt. Die Lehre, welche die Infantilszenen zu regressiven Symbolen herabdrücken will, wird zwar auch bei dieser Modifikation nichts gewinnen; sie scheint mir überhaupt durch diese — wie durch jede andere — Analyse einer Kinderneurose endgültig erledigt.
+Wir erinnern uns in diesem Zusammenhange, daß die Schwester bei der Verführung des $3\frac{1}{4}$jährigen Knaben gegen die brave alte Kinderfrau die sonderbare Verleumdung ausgesprochen, sie stelle alle Leute auf den Kopf und greife ihnen dann an die Genitalien.[²⁴](#freud-12-03-0306) Es mußte sich uns da die Idee aufdrängen, daß vielleicht auch die Schwester in ähnlich zartem Alter dieselbe Szene mitangesehen wie später der Bruder und sich daher die Anregung für das Auf-den-Kopf-stellen beim sexuellen Akt geholt hätte. Diese Annahme brächte auch einen Hinweis auf eine Quelle ihrer eigenen sexuellen Voreiligkeit.
 
 <!-- id: freud-12-03-0306 -->
 
@@ -1705,11 +1653,24 @@ Wir erinnern uns in diesem Zusammenhange, daß die Schwester bei der Verführung
 
 <!-- gw-pages: 86 -->
 <!-- gw-status: read -->
-<!-- gw-order: 146 -->
+<!-- gw-order: 145 -->
 <!-- gw-note-anchor: freud-12-03-0114 -->
+<!-- gw-note-number: 24 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0114) Vgl. S. 43.
+> [24)](#freud-12-03-0114) Vgl. S. 43.
+
+<!-- id: freud-12-03-0115 -->
+
+<a id="freud-12-03-0115"></a>
+
+<!-- gw-pages: 86,87 -->
+<!-- gw-status: read -->
+<!-- gw-order: 146 -->
+<!-- gw-type: body -->
+
+&#91;Ich hatte ursprünglich nicht die Absicht, die Diskussion über den Realwert der „Urszenen“ an dieser Stelle weiter zu führen, aber da ich unterdes veranlaßt worden bin, dieses Thema in meinen „Vorlesungen zur Einführung in die Psychoanalyse“ in breiterem Zusammenhange und nicht mehr in polemischer Absicht zu behandeln, so wäre es irreführend, wollte ich die Anwendung der dort bestimmenden Gesichtspunkte auf den uns hier vorliegenden Fall unterlassen. Ich setze also ergänzend und berichtigend fort: Es ist doch noch eine andere Auffassung der dem Traume zu Grunde liegenden Urszene möglich, welche die vorhin getroffene Entscheidung um ein gutes Stück ablenkt und uns mancher Schwierigkeiten überhebt. Die Lehre, welche die Infantilszenen zu regressiven Symbolen herabdrücken will, wird zwar auch bei dieser Modifikation nichts gewinnen; sie scheint mir überhaupt durch diese — wie durch jede andere — Analyse einer Kinderneurose endgültig erledigt.
 
 <!-- id: freud-12-03-0116 -->
 
@@ -1819,7 +1780,7 @@ Seine Kindheit gliedert sich uns nun übersichtlich in folgende Epochen: erstens
 <!-- gw-order: 156 -->
 <!-- gw-type: body -->
 
-Was er mir als Erinnerung von seinen Reaktionen auf die Einführung in die Religion mitteilte, traf zunächst auf meinen entschiedenen Unglauben. Das konnten, meinte ich, nicht die Gedanken eines $4\frac{1}{2}$—5jährigen Kindes sein; wahrscheinlich schob er in diese frühe Vergangenheit zurück, was aus dem Nachdenken des bald 30jährigen Erwachsenen entsprang.[¹](#freud-12-03-0309) Allein der Patient wollte von dieser Korrektur nichts wissen; es gelang nicht, ihn wie bei so vielen anderen Urteilsverschiedenheiten zwischen uns zu überführen; der Zusammenhang seiner erinnerten Gedanken mit seinen berichteten Symptomen sowie deren Einfügung in seine sexuelle Entwicklung nötigten mich schließlich, vielmehr ihm Glauben zu schenken. Ich sagte mir dann auch, daß gerade die Kritik gegen die Lehren der Religion, die ich dem Kinde nicht zutrauen wollte, nur von einer verschwindenden Minderzahl der Erwachsenen zu stande gebracht wird.
+Was er mir als Erinnerung von seinen Reaktionen auf die Einführung in die Religion mitteilte, traf zunächst auf meinen entschiedenen Unglauben. Das konnten, meinte ich, nicht die Gedanken eines $4\frac{1}{2}$—5jährigen Kindes sein; wahrscheinlich schob er in diese frühe Vergangenheit zurück, was aus dem Nachdenken des bald 30jährigen Erwachsenen entsprang.[²⁵](#freud-12-03-0309) Allein der Patient wollte von dieser Korrektur nichts wissen; es gelang nicht, ihn wie bei so vielen anderen Urteilsverschiedenheiten zwischen uns zu überführen; der Zusammenhang seiner erinnerten Gedanken mit seinen berichteten Symptomen sowie deren Einfügung in seine sexuelle Entwicklung nötigten mich schließlich, vielmehr ihm Glauben zu schenken. Ich sagte mir dann auch, daß gerade die Kritik gegen die Lehren der Religion, die ich dem Kinde nicht zutrauen wollte, nur von einer verschwindenden Minderzahl der Erwachsenen zu stande gebracht wird.
 
 <!-- id: freud-12-03-0309 -->
 
@@ -1829,9 +1790,11 @@ Was er mir als Erinnerung von seinen Reaktionen auf die Einführung in die Relig
 <!-- gw-status: read -->
 <!-- gw-order: 157 -->
 <!-- gw-note-anchor: freud-12-03-0124 -->
+<!-- gw-note-number: 25 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0124) Ich machte auch wiederholt den Versuch, die Geschichte des Kranken wenigstens um ein Jahr vorzuschieben, also die Verführung auf $4\frac{1}{4}$ Jahre, den Traum auf den fünften Geburtstag usw. zu verlegen. An den Intervallen war ja nichts zu gewinnen, allein der Patient blieb auch hierin unbeugsam, ohne mich übrigens vom letzten Zweifel daran befreien zu können. Für den Eindruck, den seine Geschichte macht, und alle daran geknüpften Erörterungen und Folgerungen wäre ein solcher Aufschub um ein Jahr offenbar gleichgültig.
+> [25)](#freud-12-03-0124) Ich machte auch wiederholt den Versuch, die Geschichte des Kranken wenigstens um ein Jahr vorzuschieben, also die Verführung auf $4\frac{1}{4}$ Jahre, den Traum auf den fünften Geburtstag usw. zu verlegen. An den Intervallen war ja nichts zu gewinnen, allein der Patient blieb auch hierin unbeugsam, ohne mich übrigens vom letzten Zweifel daran befreien zu können. Für den Eindruck, den seine Geschichte macht, und alle daran geknüpften Erörterungen und Folgerungen wäre ein solcher Aufschub um ein Jahr offenbar gleichgültig.
 
 <!-- id: freud-12-03-0125 -->
 
@@ -1875,7 +1838,7 @@ Zu dieser rationalistischen Kritik gesellten sich aber sehr bald Grübeleien und
 <!-- gw-order: 161 -->
 <!-- gw-type: body -->
 
-Wir werden uns dem Verständnis dieser Grübeleien nähern, wenn wir an ein vorhin besprochenes Stück seiner Sexualentwicklung anknüpfen. Wir wissen, daß sich sein Sexualleben seit der Zurückweisung durch die Nanja und die damit verbundene Unterdrückung der beginnenden Genitalbetätigung nach den Richtungen des Sadismus und Masochismus entwickelt hatte. Er quälte, mißhandelte kleine Tiere, phantasierte vom Schlagen der Pferde, anderseits vom Geschlagenwerden des Thronfolgers.[¹](#freud-12-03-0310) Im Sadismus hielt er die uralte Identifizierung mit dem Vater aufrecht, im Masochismus hatte er sich diesen zum Sexualobjekt erkoren. Er befand sich voll in einer Phase der prägenitalen Organisation, in welcher ich die Disposition zur Zwangsneurose erblicke. Durch die Einwirkung jenes Traumes, der ihn unter den Einfluß der Urszene brachte, hätte er den Fortschritt zur genitalen Organisation machen und seinen Masochismus gegen den Vater in feminine Einstellung gegen ihn, in Homosexualität, verwandeln können. Allein dieser Traum brachte den Fortschritt nicht, er ging in Angst aus. Das Verhältnis zum Vater, das von dem Sexualziel, von ihm gezüchtigt zu werden, zum nächsten Ziel hätte führen sollen, vom Vater koitiert zu werden wie ein Weib, wurde durch den Einspruch seiner narzißtischen Männlichkeit auf eine noch primitivere Stufe zurückgeworfen und unter Verschiebung auf einen Vaterersatz als Angst, vom Wolf gefressen zu werden, abgespalten, aber keineswegs auf diese Weise erledigt. Vielmehr können wir dem kompliziert erscheinenden Sachverhalt nur gerecht werden, wenn wir an der Koexistenz der drei auf den Vater zielenden Sexualstrebungen festhalten. Er war vom Traume an im Unbewußten homosexuell, in der Neurose auf dem Niveau des Kannibalismus; herrschend blieb die frühere masochistische Einstellung. Alle drei Strömungen hatten passive Sexualziele; es war dasselbe Objekt, die nämliche Sexualregung, aber es hatte sich eine Spaltung derselben nach drei verschiedenen Niveaus herausgebildet.
+Wir werden uns dem Verständnis dieser Grübeleien nähern, wenn wir an ein vorhin besprochenes Stück seiner Sexualentwicklung anknüpfen. Wir wissen, daß sich sein Sexualleben seit der Zurückweisung durch die Nanja und die damit verbundene Unterdrückung der beginnenden Genitalbetätigung nach den Richtungen des Sadismus und Masochismus entwickelt hatte. Er quälte, mißhandelte kleine Tiere, phantasierte vom Schlagen der Pferde, anderseits vom Geschlagenwerden des Thronfolgers.[²⁶](#freud-12-03-0310) Im Sadismus hielt er die uralte Identifizierung mit dem Vater aufrecht, im Masochismus hatte er sich diesen zum Sexualobjekt erkoren. Er befand sich voll in einer Phase der prägenitalen Organisation, in welcher ich die Disposition zur Zwangsneurose erblicke. Durch die Einwirkung jenes Traumes, der ihn unter den Einfluß der Urszene brachte, hätte er den Fortschritt zur genitalen Organisation machen und seinen Masochismus gegen den Vater in feminine Einstellung gegen ihn, in Homosexualität, verwandeln können. Allein dieser Traum brachte den Fortschritt nicht, er ging in Angst aus. Das Verhältnis zum Vater, das von dem Sexualziel, von ihm gezüchtigt zu werden, zum nächsten Ziel hätte führen sollen, vom Vater koitiert zu werden wie ein Weib, wurde durch den Einspruch seiner narzißtischen Männlichkeit auf eine noch primitivere Stufe zurückgeworfen und unter Verschiebung auf einen Vaterersatz als Angst, vom Wolf gefressen zu werden, abgespalten, aber keineswegs auf diese Weise erledigt. Vielmehr können wir dem kompliziert erscheinenden Sachverhalt nur gerecht werden, wenn wir an der Koexistenz der drei auf den Vater zielenden Sexualstrebungen festhalten. Er war vom Traume an im Unbewußten homosexuell, in der Neurose auf dem Niveau des Kannibalismus; herrschend blieb die frühere masochistische Einstellung. Alle drei Strömungen hatten passive Sexualziele; es war dasselbe Objekt, die nämliche Sexualregung, aber es hatte sich eine Spaltung derselben nach drei verschiedenen Niveaus herausgebildet.
 
 <!-- id: freud-12-03-0310 -->
 
@@ -1885,9 +1848,11 @@ Wir werden uns dem Verständnis dieser Grübeleien nähern, wenn wir an ein vorh
 <!-- gw-status: read -->
 <!-- gw-order: 162 -->
 <!-- gw-note-anchor: freud-12-03-0128 -->
+<!-- gw-note-number: 26 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0128) Besonders von Schlägen auf den Penis. S. 50.
+> [26)](#freud-12-03-0128) Besonders von Schlägen auf den Penis. S. 50.
 
 <!-- id: freud-12-03-0129 -->
 
@@ -1975,7 +1940,7 @@ Einige andere Zwangssymptome von minder typischer Art führen ebenso sicher auf 
 <!-- gw-order: 170 -->
 <!-- gw-type: body -->
 
-Zu dem Frömmigkeitszeremoniell, mit dem er am Ende seine Gotteslästerungen sühnte, gehörte auch das Gebot, unter gewissen Bedingungen in feierlicher Weise zu atmen. Beim Kreuzeschlagen mußte er jedesmal tief einatmen oder stark aushauchen. Hauch ist in seiner Sprache gleich Geist. Das war also die Rolle des Heiligen Geistes. Er mußte den Heiligen Geist einatmen oder die bösen Geister, von denen er gehört und gelesen hatte,[¹](#freud-12-03-0311) ausatmen. Diesen bösen Geistern schrieb er auch die blasphemischen Gedanken zu, für die er sich soviel Buße auferlegen mußte. Er war aber genötigt auszuhauchen, wenn er Bettler, Krüppel, häßliche, alte, erbarmenswerte Leute sah, und diesen Zwang verstand er nicht, mit den Geistern zusammenzubringen. Er gab sich selbst nur die Rechenschaft, er tue es um nicht zu werden wie diese.
+Zu dem Frömmigkeitszeremoniell, mit dem er am Ende seine Gotteslästerungen sühnte, gehörte auch das Gebot, unter gewissen Bedingungen in feierlicher Weise zu atmen. Beim Kreuzeschlagen mußte er jedesmal tief einatmen oder stark aushauchen. Hauch ist in seiner Sprache gleich Geist. Das war also die Rolle des Heiligen Geistes. Er mußte den Heiligen Geist einatmen oder die bösen Geister, von denen er gehört und gelesen hatte,[²⁷](#freud-12-03-0311) ausatmen. Diesen bösen Geistern schrieb er auch die blasphemischen Gedanken zu, für die er sich soviel Buße auferlegen mußte. Er war aber genötigt auszuhauchen, wenn er Bettler, Krüppel, häßliche, alte, erbarmenswerte Leute sah, und diesen Zwang verstand er nicht, mit den Geistern zusammenzubringen. Er gab sich selbst nur die Rechenschaft, er tue es um nicht zu werden wie diese.
 
 <!-- id: freud-12-03-0311 -->
 
@@ -1985,9 +1950,11 @@ Zu dem Frömmigkeitszeremoniell, mit dem er am Ende seine Gotteslästerungen sü
 <!-- gw-status: read -->
 <!-- gw-order: 171 -->
 <!-- gw-note-anchor: freud-12-03-0136 -->
+<!-- gw-note-number: 27 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0136) Dies Symptom hatte sich, wie wir hören werden, mit dem sechsten Jahr, als er lesen konnte, entwickelt.
+> [27)](#freud-12-03-0136) Dies Symptom hatte sich, wie wir hören werden, mit dem sechsten Jahr, als er lesen konnte, entwickelt.
 
 <!-- id: freud-12-03-0137 -->
 
@@ -2009,7 +1976,7 @@ Dann brachte die Analyse im Anschluß an einen Traum die Aufklärung, daß das A
 <!-- gw-order: 173 -->
 <!-- gw-type: body -->
 
-Der Vorsatz, nicht zu werden wie diese, der sein Ausatmen vor den Krüppeln motivierte, war also die alte Vateridentifizierung, ins Negativ gewandelt. Doch kopierte er dabei den Vater auch im positiven Sinne, denn das starke Atmen war eine Nachahmung des Geräusches, das er beim Koitus vom Vater ausgehend gehört hatte.[¹](#freud-12-03-0312) Der Heilige Geist dankte seinen Ursprung diesem Zeichen der sinnlichen Erregung des Mannes. Durch die Verdrängung wurde dies Atmen zum bösen Geist, für den noch eine andere Genealogie bestand, die Malaria nämlich, an der er zur Zeit der Urszene gelitten hatte.
+Der Vorsatz, nicht zu werden wie diese, der sein Ausatmen vor den Krüppeln motivierte, war also die alte Vateridentifizierung, ins Negativ gewandelt. Doch kopierte er dabei den Vater auch im positiven Sinne, denn das starke Atmen war eine Nachahmung des Geräusches, das er beim Koitus vom Vater ausgehend gehört hatte.[²⁸](#freud-12-03-0312) Der Heilige Geist dankte seinen Ursprung diesem Zeichen der sinnlichen Erregung des Mannes. Durch die Verdrängung wurde dies Atmen zum bösen Geist, für den noch eine andere Genealogie bestand, die Malaria nämlich, an der er zur Zeit der Urszene gelitten hatte.
 
 <!-- id: freud-12-03-0312 -->
 
@@ -2019,9 +1986,11 @@ Der Vorsatz, nicht zu werden wie diese, der sein Ausatmen vor den Krüppeln moti
 <!-- gw-status: read -->
 <!-- gw-order: 174 -->
 <!-- gw-note-anchor: freud-12-03-0138 -->
+<!-- gw-note-number: 28 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0138) Die reale Natur der Urszene vorausgesetzt!
+> [28)](#freud-12-03-0138) Die reale Natur der Urszene vorausgesetzt!
 
 <!-- id: freud-12-03-0139 -->
 
@@ -2175,7 +2144,7 @@ Sein Benehmen in einem anderen Falle erschien ihm selbst rätselhaft. Nach dem T
 <!-- gw-order: 188 -->
 <!-- gw-type: body -->
 
-Daß der Kot für ihn lange Zeit vor der Analyse Geldbedeutung gehabt hat, geht aus vielen Zufällen hervor, von denen ich zwei mitteilen will. In einer Zeit, da der Darm noch unbeteiligt an seinem Leiden war, besuchte er einmal in einer großen Stadt einen armen Vetter. Als er wegging, machte er sich Vorwürfe, daß er diesen Verwandten nicht mit Geld unterstütze, und bekam unmittelbar darauf den „vielleicht stärksten Stuhldrang seines Lebens“. Zwei Jahre später setzte er wirklich diesem Vetter eine Rente aus. Der andere Fall: Mit 18 Jahren während der Vorbereitung zur Maturitätsprüfung besuchte er einen Kollegen und verabredete mit ihm, was die gemeinsame Angst, bei der Prüfung durchzufallen, ratsam erscheinen ließ.[¹](#freud-12-03-0315) Man hatte beschlossen, den Schuldiener zu bestechen, und sein Anteil an der aufzubringenden Summe war natürlicherweise der größte. Auf dem Heimwege dachte er, er wolle gern noch mehr geben, wenn er nur durchkomme, wenn ihm bei der Prüfung nur nichts passiere, und wirklich passierte ihm ein anderes Malheur, ehe er noch bei seiner Haustüre war.[¹](#freud-12-03-0316)
+Daß der Kot für ihn lange Zeit vor der Analyse Geldbedeutung gehabt hat, geht aus vielen Zufällen hervor, von denen ich zwei mitteilen will. In einer Zeit, da der Darm noch unbeteiligt an seinem Leiden war, besuchte er einmal in einer großen Stadt einen armen Vetter. Als er wegging, machte er sich Vorwürfe, daß er diesen Verwandten nicht mit Geld unterstütze, und bekam unmittelbar darauf den „vielleicht stärksten Stuhldrang seines Lebens“. Zwei Jahre später setzte er wirklich diesem Vetter eine Rente aus. Der andere Fall: Mit 18 Jahren während der Vorbereitung zur Maturitätsprüfung besuchte er einen Kollegen und verabredete mit ihm, was die gemeinsame Angst, bei der Prüfung durchzufallen, ratsam erscheinen ließ.[²⁹](#freud-12-03-0315) Man hatte beschlossen, den Schuldiener zu bestechen, und sein Anteil an der aufzubringenden Summe war natürlicherweise der größte. Auf dem Heimwege dachte er, er wolle gern noch mehr geben, wenn er nur durchkomme, wenn ihm bei der Prüfung nur nichts passiere, und wirklich passierte ihm ein anderes Malheur, ehe er noch bei seiner Haustüre war.[³⁰](#freud-12-03-0316)
 
 <!-- id: freud-12-03-0315 -->
 
@@ -2185,9 +2154,25 @@ Daß der Kot für ihn lange Zeit vor der Analyse Geldbedeutung gehabt hat, geht 
 <!-- gw-status: read -->
 <!-- gw-order: 189 -->
 <!-- gw-note-anchor: freud-12-03-0151 -->
+<!-- gw-note-number: 29 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0151) Der Patient teilte mit, daß seine Muttersprache die im Deutschen bekannte Verwendung des Wortes „Durchfall“ zur Bezeichnung von Darmstörungen nicht kennt.
+> [29)](#freud-12-03-0151) Der Patient teilte mit, daß seine Muttersprache die im Deutschen bekannte Verwendung des Wortes „Durchfall“ zur Bezeichnung von Darmstörungen nicht kennt.
+
+<!-- id: freud-12-03-0316 -->
+
+<a id="freud-12-03-0316"></a>
+
+<!-- gw-pages: 106 -->
+<!-- gw-status: read -->
+<!-- gw-order: 190 -->
+<!-- gw-note-anchor: freud-12-03-0151 -->
+<!-- gw-note-number: 30 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [30)](#freud-12-03-0151) Diese Redensart ist in der Muttersprache des Patienten gleichsinnig wie im Deutschen.
 
 <!-- id: freud-12-03-0152 -->
 
@@ -2195,10 +2180,24 @@ Daß der Kot für ihn lange Zeit vor der Analyse Geldbedeutung gehabt hat, geht 
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: read -->
-<!-- gw-order: 190 -->
+<!-- gw-order: 191 -->
 <!-- gw-type: body -->
 
-Wir sind darauf vorbereitet zu hören, daß er in seiner späteren Erkrankung an sehr hartnäckigen, wenn auch mit verschiedenen Anlässen schwankenden Störungen der Darmfunktion litt. Als er in meine Behandlung trat, hatte er sich an Lavements gewöhnt, die ihm ein Begleiter machte; spontane Entleerungen kamen Monate hindurch nicht vor, wenn nicht eine plötzliche Erregung von einer bestimmten Seite her dazukam, in deren Folge sich normale Darmtätigkeit für einige Tage herstellen konnte. Seine Hauptklage war, daß die Welt für ihn in einen Schleier gehüllt sei, oder er durch einen Schleier von der Welt getrennt sei. Dieser Schleier zerriß nur in dem einen Moment, wenn beim Lavement der Darminhalt den Darm verließ, und dann fühlte er sich auch wieder gesund und normal.[²](#freud-12-03-0317)
+Wir sind darauf vorbereitet zu hören, daß er in seiner späteren Erkrankung an sehr hartnäckigen, wenn auch mit verschiedenen Anlässen schwankenden Störungen der Darmfunktion litt. Als er in meine Behandlung trat, hatte er sich an Lavements gewöhnt, die ihm ein Begleiter machte; spontane Entleerungen kamen Monate hindurch nicht vor, wenn nicht eine plötzliche Erregung von einer bestimmten Seite her dazukam, in deren Folge sich normale Darmtätigkeit für einige Tage herstellen konnte. Seine Hauptklage war, daß die Welt für ihn in einen Schleier gehüllt sei, oder er durch einen Schleier von der Welt getrennt sei. Dieser Schleier zerriß nur in dem einen Moment, wenn beim Lavement der Darminhalt den Darm verließ, und dann fühlte er sich auch wieder gesund und normal.[³¹](#freud-12-03-0317)
+
+<!-- id: freud-12-03-0317 -->
+
+<a id="freud-12-03-0317"></a>
+
+<!-- gw-pages: 106 -->
+<!-- gw-status: read -->
+<!-- gw-order: 192 -->
+<!-- gw-note-anchor: freud-12-03-0152 -->
+<!-- gw-note-number: 31 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [31)](#freud-12-03-0152) Dieselbe Wirkung, ob er das Lavement von einem anderen machen ließ oder es selbst besorgte.
 
 <!-- id: freud-12-03-0153 -->
 
@@ -2206,7 +2205,7 @@ Wir sind darauf vorbereitet zu hören, daß er in seiner späteren Erkrankung an
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: read -->
-<!-- gw-order: 191 -->
+<!-- gw-order: 193 -->
 <!-- gw-type: body -->
 
 Der Kollege, an den ich den Patienten zur Begutachtung seines Darmzustandes wies, war einsichtsvoll genug, denselben für einen funktionellen oder selbst psychisch bedingten zu erklären, und sich eingreifender Medikation zu enthalten. Übrigens nützte weder diese noch die angeordnete Diät. In den Jahren der analytischen Behandlung gab es keinen spontanen Stuhlgang (von jenen plötzlichen Beeinflussungen abgesehen). Der Kranke ließ sich überzeugen, daß jede intensivere Bearbeitung des störrischen Organs den Zustand noch verschlimmern würde, und gab sich damit zufrieden, ein- oder zweimal in der Woche durch ein Lavement oder ein Abführmittel eine Darmentleerung zu erzwingen.
@@ -2217,34 +2216,10 @@ Der Kollege, an den ich den Patienten zur Begutachtung seines Darmzustandes wies
 
 <!-- gw-pages: 106,107 -->
 <!-- gw-status: read -->
-<!-- gw-order: 192 -->
+<!-- gw-order: 194 -->
 <!-- gw-type: body -->
 
 Ich habe bei der Besprechung der Darmstörungen dem späteren Krankheitszustand des Patienten einen breiteren Raum gelassen, als es sonst im Plane dieser mit seiner Kindheitsneurose beschäftigten Arbeit liegt. Dafür waren zwei Gründe maßgebend, erstens, daß die Darmsymptomatik sich eigentlich wenig verändert aus der Kinderneurose in die spätere fortgesetzt hatte, und zweitens, daß ihr bei der Beendigung der Behandlung eine Hauptrolle zufiel.
-
-<!-- id: freud-12-03-0316 -->
-
-<a id="freud-12-03-0316"></a>
-
-<!-- gw-pages: 106 -->
-<!-- gw-status: read -->
-<!-- gw-order: 193 -->
-<!-- gw-note-anchor: freud-12-03-0151 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-03-0151) Diese Redensart ist in der Muttersprache des Patienten gleichsinnig wie im Deutschen.
-
-<!-- id: freud-12-03-0317 -->
-
-<a id="freud-12-03-0317"></a>
-
-<!-- gw-pages: 106 -->
-<!-- gw-status: read -->
-<!-- gw-order: 194 -->
-<!-- gw-note-anchor: freud-12-03-0152 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-12-03-0152) Dieselbe Wirkung, ob er das Lavement von einem anderen machen ließ oder es selbst besorgte.
 
 <!-- id: freud-12-03-0155 -->
 
@@ -2299,18 +2274,7 @@ Zur Zeit der englischen Gouvernante traf es sich wiederholt, daß er und die Nan
 <!-- gw-order: 199 -->
 <!-- gw-type: body -->
 
-Ein Jahr später (zu $4\frac{1}{2}$ Jahren), in der Angstzeit, passierte es ihm, daß er bei Tage die Hose schmutzig machte. Er schämte sich entsetzlich, und jammerte, als er gereinigt wurde: er könne so nicht mehr leben. Dazwischen hatte sich also etwas verändert, auf dessen Spur wir durch die Verfolgung seiner Klage geführt wurden. Es stellte sich heraus, daß er die Worte: so könne er nicht mehr leben, jemand anderem nachgeredet hatte. Irgend einmal[¹](#freud-12-03-0318) hatte ihn die Mutter mitgenommen, während sie den Arzt, der sie besucht hatte, zur Bahnstation begleitete. Sie klagte während dieses Weges über ihre Schmerzen und Blutungen und brach in die nämlichen Worte aus: So kann ich nicht mehr leben, ohne zu erwarten, daß das an der Hand geführte Kind sie im Gedächtnis behalten werde. Die Klage, die er übrigens in seiner späteren Krankheit ungezählte Male wiederholen sollte, bedeutete also eine — Identifizierung mit der Mutter.
-
-<!-- id: freud-12-03-0160 -->
-
-<a id="freud-12-03-0160"></a>
-
-<!-- gw-pages: 108,109 -->
-<!-- gw-status: read -->
-<!-- gw-order: 200 -->
-<!-- gw-type: body -->
-
-Ein der Zeit und dem Inhalt nach fehlendes Mittelglied zwischen beiden Vorfällen stellte sich bald in der Erinnerung ein. Es geschah einmal zu Beginn seiner Angstzeit, daß die besorgte Mutter Warnungen ausgehen ließ, die Kinder vor der Dysenterie zu behüten, die in der Nähe des Gutes aufgetreten war. Er erkundigte sich, was das sei, und als er gehört hatte, bei der Dysenterie finde man Blut im Stuhl, wurde er sehr ängstlich und behauptete, daß auch in seinem Stuhlgang Blut sei; er fürchtete, an der Dysenterie zu sterben, ließ sich aber durch die Untersuchung überzeugen, daß er sich geirrt habe und nichts zu fürchten brauche. Wir verstehen, daß sich in dieser Angst die Identifizierung mit der Mutter durchsetzen wollte, von deren Blutungen er im Gespräch mit dem Arzt gehört hatte. Bei seinem späteren Identifizierungsversuch (mit $4\frac{1}{2}$ Jahren) hatte er das Blut fallen gelassen; er verstand sich nicht mehr, vermeinte sich zu schämen und wußte nicht, daß er von Todesangst geschüttelt wurde, die sich in seiner Klage aber unzweideutig verriet.
+Ein Jahr später (zu $4\frac{1}{2}$ Jahren), in der Angstzeit, passierte es ihm, daß er bei Tage die Hose schmutzig machte. Er schämte sich entsetzlich, und jammerte, als er gereinigt wurde: er könne so nicht mehr leben. Dazwischen hatte sich also etwas verändert, auf dessen Spur wir durch die Verfolgung seiner Klage geführt wurden. Es stellte sich heraus, daß er die Worte: so könne er nicht mehr leben, jemand anderem nachgeredet hatte. Irgend einmal[³²](#freud-12-03-0318) hatte ihn die Mutter mitgenommen, während sie den Arzt, der sie besucht hatte, zur Bahnstation begleitete. Sie klagte während dieses Weges über ihre Schmerzen und Blutungen und brach in die nämlichen Worte aus: So kann ich nicht mehr leben, ohne zu erwarten, daß das an der Hand geführte Kind sie im Gedächtnis behalten werde. Die Klage, die er übrigens in seiner späteren Krankheit ungezählte Male wiederholen sollte, bedeutete also eine — Identifizierung mit der Mutter.
 
 <!-- id: freud-12-03-0318 -->
 
@@ -2318,11 +2282,24 @@ Ein der Zeit und dem Inhalt nach fehlendes Mittelglied zwischen beiden Vorfälle
 
 <!-- gw-pages: 108 -->
 <!-- gw-status: read -->
-<!-- gw-order: 201 -->
+<!-- gw-order: 200 -->
 <!-- gw-note-anchor: freud-12-03-0159 -->
+<!-- gw-note-number: 32 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0159) Es ist nicht näher bestimmt worden, wann es war, aber jedenfalls vor dem Angsttraum mit vier Jahren, wahrscheinlich vor der Reise der Eltern.
+> [32)](#freud-12-03-0159) Es ist nicht näher bestimmt worden, wann es war, aber jedenfalls vor dem Angsttraum mit vier Jahren, wahrscheinlich vor der Reise der Eltern.
+
+<!-- id: freud-12-03-0160 -->
+
+<a id="freud-12-03-0160"></a>
+
+<!-- gw-pages: 108,109 -->
+<!-- gw-status: read -->
+<!-- gw-order: 201 -->
+<!-- gw-type: body -->
+
+Ein der Zeit und dem Inhalt nach fehlendes Mittelglied zwischen beiden Vorfällen stellte sich bald in der Erinnerung ein. Es geschah einmal zu Beginn seiner Angstzeit, daß die besorgte Mutter Warnungen ausgehen ließ, die Kinder vor der Dysenterie zu behüten, die in der Nähe des Gutes aufgetreten war. Er erkundigte sich, was das sei, und als er gehört hatte, bei der Dysenterie finde man Blut im Stuhl, wurde er sehr ängstlich und behauptete, daß auch in seinem Stuhlgang Blut sei; er fürchtete, an der Dysenterie zu sterben, ließ sich aber durch die Untersuchung überzeugen, daß er sich geirrt habe und nichts zu fürchten brauche. Wir verstehen, daß sich in dieser Angst die Identifizierung mit der Mutter durchsetzen wollte, von deren Blutungen er im Gespräch mit dem Arzt gehört hatte. Bei seinem späteren Identifizierungsversuch (mit $4\frac{1}{2}$ Jahren) hatte er das Blut fallen gelassen; er verstand sich nicht mehr, vermeinte sich zu schämen und wußte nicht, daß er von Todesangst geschüttelt wurde, die sich in seiner Klage aber unzweideutig verriet.
 
 <!-- id: freud-12-03-0161 -->
 
@@ -2344,7 +2321,7 @@ Die unterleibsleidende Mutter war damals überhaupt ängstlich für sich und die
 <!-- gw-order: 203 -->
 <!-- gw-type: body -->
 
-Was sollte nun die Identifizierung mit der Mutter bedeuten? Zwischen der kecken Verwendung der Inkontinenz mit $3\frac{1}{2}$ Jahren und dem Entsetzen vor ihr mit $4\frac{1}{2}$ Jahren liegt der Traum, mit dem seine Angstzeit begann, der ihm nachträgliches Verständnis der mit $1\frac{1}{2}$ Jahren erlebten Szene[¹](#freud-12-03-0319) und Aufklärung über die Rolle der Frau beim Geschlechtsakt brachte. Es liegt nahe, auch die Wandlung in seinem Verhalten gegen die Defäkation mit dieser großen Umwälzung zusammenzubringen. Dysenterie war ihm offenbar der Name der Krankheit, über die er die Mutter klagen gehört hatte, mit der man nicht leben könne; die Mutter galt ihm nicht als Unterleibs-, sondern als darmkrank. Unter dem Einfluß der Urszene erschloß sich ihm der Zusammenhang, daß die Mutter durch das, was der Vater mit ihr vorgenommen,[²](#freud-12-03-0320) krank geworden sei, und seine Angst, Blut ihm Stuhle zu haben, ebenso krank zu sein wie die Mutter, war die Ablehnung der Identifizierung mit der Mutter in jener sexuellen Szene, dieselbe Ablehnung, mit der er aus dem Traum erwacht war. Die Angst war aber auch der Beweis, daß er in der späteren Bearbeitung der Urszene sich an die Stelle der Mutter gesetzt, ihr diese Beziehung zum Vater geneidet hatte. Das Organ, an dem sich die Identifizierung mit dem Weibe, die passiv homosexuelle Einstellung zum Manne äußern konnte, war die Analzone. Die Störungen in der Funktion dieser Zone hatten nun die Bedeutung von femininen Zärtlichkeitsregungen bekommen und behielten sie auch während der späteren Erkrankung bei.
+Was sollte nun die Identifizierung mit der Mutter bedeuten? Zwischen der kecken Verwendung der Inkontinenz mit $3\frac{1}{2}$ Jahren und dem Entsetzen vor ihr mit $4\frac{1}{2}$ Jahren liegt der Traum, mit dem seine Angstzeit begann, der ihm nachträgliches Verständnis der mit $1\frac{1}{2}$ Jahren erlebten Szene[³³](#freud-12-03-0319) und Aufklärung über die Rolle der Frau beim Geschlechtsakt brachte. Es liegt nahe, auch die Wandlung in seinem Verhalten gegen die Defäkation mit dieser großen Umwälzung zusammenzubringen. Dysenterie war ihm offenbar der Name der Krankheit, über die er die Mutter klagen gehört hatte, mit der man nicht leben könne; die Mutter galt ihm nicht als Unterleibs-, sondern als darmkrank. Unter dem Einfluß der Urszene erschloß sich ihm der Zusammenhang, daß die Mutter durch das, was der Vater mit ihr vorgenommen,[³⁴](#freud-12-03-0320) krank geworden sei, und seine Angst, Blut ihm Stuhle zu haben, ebenso krank zu sein wie die Mutter, war die Ablehnung der Identifizierung mit der Mutter in jener sexuellen Szene, dieselbe Ablehnung, mit der er aus dem Traum erwacht war. Die Angst war aber auch der Beweis, daß er in der späteren Bearbeitung der Urszene sich an die Stelle der Mutter gesetzt, ihr diese Beziehung zum Vater geneidet hatte. Das Organ, an dem sich die Identifizierung mit dem Weibe, die passiv homosexuelle Einstellung zum Manne äußern konnte, war die Analzone. Die Störungen in der Funktion dieser Zone hatten nun die Bedeutung von femininen Zärtlichkeitsregungen bekommen und behielten sie auch während der späteren Erkrankung bei.
 
 <!-- id: freud-12-03-0319 -->
 
@@ -2354,9 +2331,11 @@ Was sollte nun die Identifizierung mit der Mutter bedeuten? Zwischen der kecken 
 <!-- gw-status: read -->
 <!-- gw-order: 204 -->
 <!-- gw-note-anchor: freud-12-03-0163 -->
+<!-- gw-note-number: 33 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0163) Siehe vorhin Seite 72.
+> [33)](#freud-12-03-0163) Siehe vorhin Seite 72.
 
 <!-- id: freud-12-03-0320 -->
 
@@ -2366,9 +2345,11 @@ Was sollte nun die Identifizierung mit der Mutter bedeuten? Zwischen der kecken 
 <!-- gw-status: read -->
 <!-- gw-order: 205 -->
 <!-- gw-note-anchor: freud-12-03-0163 -->
+<!-- gw-note-number: 34 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-03-0163) Wobei er ja wahrscheinlich nicht irre ging.
+> [34)](#freud-12-03-0163) Wobei er ja wahrscheinlich nicht irre ging.
 
 <!-- id: freud-12-03-0164 -->
 
@@ -2401,7 +2382,7 @@ Gewiß, dieser Widerspruch besteht, und die beiden Auffassungen vertragen sich g
 <!-- gw-order: 208 -->
 <!-- gw-type: body -->
 
-Als die erregte Erwartung des Weihnachtstraumes ihm das Bild des einst beobachteten (oder konstruierten) Geschlechtsverkehres der Eltern vorzauberte, trat gewiß zuerst die alte Auffassung desselben auf, derzufolge die das Glied aufnehmende Körperstelle des Weibes der Darmausgang war. Was konnte er auch anderes geglaubt haben, als er mit $1\frac{1}{2}$ Jahren Zuschauer dieser Szene war?[¹](#freud-12-03-0321) Aber nun kam das, was sich mit vier Jahren neu ereignete. Seine seitherigen Erfahrungen, die vernommenen Andeutungen der Kastration, wachten auf und warfen einen Zweifel auf die „Kloakentheorie“, legten ihm die Erkenntnis des Geschlechtsunterschiedes und der sexuellen Rolle des Weibes nahe. Er benahm sich dabei, wie sich überhaupt Kinder benehmen, denen man eine unerwünschte Aufklärung — eine sexuelle oder andersartige — gibt. Er verwarf das Neue — in unserem Falle aus Motiven der Kastrationsangst — und hielt am Alten fest. Er entschied sich für den Darm gegen die Vagina in derselben Weise und aus ähnlichen Motiven, wie er später gegen Gott für den Vater Partei nahm. Die neue Aufklärung wurde abgewiesen, die alte Theorie festgehalten; die letztere durfte das Material für die Identifizierung mit dem Weib abgeben, die später als Angst vor dem Darmtod auftrat, und für die ersten religiösen Skrupel, ob Christus einen Hintern gehabt habe u. dgl. Nicht als ob die neue Einsicht wirkungslos geblieben wäre; ganz im Gegenteile, sie entfaltete eine außerordentlich starke Wirkung, indem sie zum Motiv wurde, den ganzen Traumvorgang in der Verdrängung zu erhalten und von späterer bewußter Verarbeitung auszuschließen. Aber damit war ihre Wirkung erschöpft; auf die Entscheidung des sexuellen Problems nahm sie keinen Einfluß. Es war freilich ein Widerspruch, daß von da an Kastrationsangst bestehen konnte neben der Identifizierung mit dem Weib mittels des Darmes, aber doch nur ein logischer Widerspruch, was nicht viel besagt. Der ganze Vorgang ist vielmehr jetzt charakteristisch dafür, wie das Unbewußte arbeitet. Eine Verdrängung ist etwas anderes als eine Verwerfung.
+Als die erregte Erwartung des Weihnachtstraumes ihm das Bild des einst beobachteten (oder konstruierten) Geschlechtsverkehres der Eltern vorzauberte, trat gewiß zuerst die alte Auffassung desselben auf, derzufolge die das Glied aufnehmende Körperstelle des Weibes der Darmausgang war. Was konnte er auch anderes geglaubt haben, als er mit $1\frac{1}{2}$ Jahren Zuschauer dieser Szene war?[³⁵](#freud-12-03-0321) Aber nun kam das, was sich mit vier Jahren neu ereignete. Seine seitherigen Erfahrungen, die vernommenen Andeutungen der Kastration, wachten auf und warfen einen Zweifel auf die „Kloakentheorie“, legten ihm die Erkenntnis des Geschlechtsunterschiedes und der sexuellen Rolle des Weibes nahe. Er benahm sich dabei, wie sich überhaupt Kinder benehmen, denen man eine unerwünschte Aufklärung — eine sexuelle oder andersartige — gibt. Er verwarf das Neue — in unserem Falle aus Motiven der Kastrationsangst — und hielt am Alten fest. Er entschied sich für den Darm gegen die Vagina in derselben Weise und aus ähnlichen Motiven, wie er später gegen Gott für den Vater Partei nahm. Die neue Aufklärung wurde abgewiesen, die alte Theorie festgehalten; die letztere durfte das Material für die Identifizierung mit dem Weib abgeben, die später als Angst vor dem Darmtod auftrat, und für die ersten religiösen Skrupel, ob Christus einen Hintern gehabt habe u. dgl. Nicht als ob die neue Einsicht wirkungslos geblieben wäre; ganz im Gegenteile, sie entfaltete eine außerordentlich starke Wirkung, indem sie zum Motiv wurde, den ganzen Traumvorgang in der Verdrängung zu erhalten und von späterer bewußter Verarbeitung auszuschließen. Aber damit war ihre Wirkung erschöpft; auf die Entscheidung des sexuellen Problems nahm sie keinen Einfluß. Es war freilich ein Widerspruch, daß von da an Kastrationsangst bestehen konnte neben der Identifizierung mit dem Weib mittels des Darmes, aber doch nur ein logischer Widerspruch, was nicht viel besagt. Der ganze Vorgang ist vielmehr jetzt charakteristisch dafür, wie das Unbewußte arbeitet. Eine Verdrängung ist etwas anderes als eine Verwerfung.
 
 <!-- id: freud-12-03-0321 -->
 
@@ -2411,9 +2392,11 @@ Als die erregte Erwartung des Weihnachtstraumes ihm das Bild des einst beobachte
 <!-- gw-status: read -->
 <!-- gw-order: 209 -->
 <!-- gw-note-anchor: freud-12-03-0166 -->
+<!-- gw-note-number: 35 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0166) Oder solange er den Koitus der Hunde nicht verstand.
+> [35)](#freud-12-03-0166) Oder solange er den Koitus der Hunde nicht verstand.
 
 <!-- id: freud-12-03-0167 -->
 
@@ -2424,7 +2407,21 @@ Als die erregte Erwartung des Weihnachtstraumes ihm das Bild des einst beobachte
 <!-- gw-order: 210 -->
 <!-- gw-type: body -->
 
-Als wir die Genese der Wolfsphobie studierten, verfolgten wir die Wirkung der neuen Einsicht in den geschlechtlichen Akt; jetzt, wo wir die Störungen der Darmtätigkeit untersuchen, befinden wir uns auf dem Boden der alten Kloakentheorie. Die beiden Standpunkte bleiben durch eine Verdrängungsstufe voneinander getrennt. Die durch den Verdrängungsakt abgewiesene weibliche Einstellung zum Manne zieht sich gleichsam in die Darmsymptomatik zurück und äußert sich in den häufig auftretenden Diarrhöen, Obstipationen und Darmschmerzen der Kinderjahre. Die späteren sexuellen Phantasien, die auf der Grundlage richtiger Sexualerkenntnis aufgebaut sind, können sich nun in regressiver Weise als Darmstörungen äußern. Wir verstehen dieselben aber nicht, ehe wir den Bedeutungswandel des Kotes seit den ersten Kindheitstagen aufgedeckt haben.[¹](#freud-12-03-0322)
+Als wir die Genese der Wolfsphobie studierten, verfolgten wir die Wirkung der neuen Einsicht in den geschlechtlichen Akt; jetzt, wo wir die Störungen der Darmtätigkeit untersuchen, befinden wir uns auf dem Boden der alten Kloakentheorie. Die beiden Standpunkte bleiben durch eine Verdrängungsstufe voneinander getrennt. Die durch den Verdrängungsakt abgewiesene weibliche Einstellung zum Manne zieht sich gleichsam in die Darmsymptomatik zurück und äußert sich in den häufig auftretenden Diarrhöen, Obstipationen und Darmschmerzen der Kinderjahre. Die späteren sexuellen Phantasien, die auf der Grundlage richtiger Sexualerkenntnis aufgebaut sind, können sich nun in regressiver Weise als Darmstörungen äußern. Wir verstehen dieselben aber nicht, ehe wir den Bedeutungswandel des Kotes seit den ersten Kindheitstagen aufgedeckt haben.[³⁶](#freud-12-03-0322)
+
+<!-- id: freud-12-03-0322 -->
+
+<a id="freud-12-03-0322"></a>
+
+<!-- gw-pages: 112 -->
+<!-- gw-status: read -->
+<!-- gw-order: 211 -->
+<!-- gw-note-anchor: freud-12-03-0167 -->
+<!-- gw-note-number: 36 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [36)](#freud-12-03-0167) Vgl.: Über Triebumsetzungen usw. &#91;Bd. X. der Gesamtausgabe.&#93;
 
 <!-- id: freud-12-03-0168 -->
 
@@ -2432,7 +2429,7 @@ Als wir die Genese der Wolfsphobie studierten, verfolgten wir die Wirkung der ne
 
 <!-- gw-pages: 112 -->
 <!-- gw-status: read -->
-<!-- gw-order: 211 -->
+<!-- gw-order: 212 -->
 <!-- gw-type: body -->
 
 Ich habe an einer früheren Stelle erraten lassen, daß vom Inhalt der Urszene ein Stück zurückgehalten ist, das ich nun nachtragen kann. Das Kind unterbrach endlich das Beisammensein der Eltern durch eine Stuhlentleerung, die sein Geschrei motivieren konnte. Für die Kritik dieses Zusatzes gilt alles das, was ich vorhin von dem anderen Inhalt derselben Szene in Diskussion gezogen habe. Der Patient akzeptierte diesen von mir konstruierten Schlußakt und schien ihn durch „passagere Symptombildung“ zu bestätigen. Ein weiterer Zusatz, den ich vorgeschlagen hatte, daß der Vater über die Störung unzufrieden seinem Unmut durch Schimpfen Luft gemacht hatte, mußte wegfallen. Das Material der Analyse reagierte nicht darauf.
@@ -2443,22 +2440,10 @@ Ich habe an einer früheren Stelle erraten lassen, daß vom Inhalt der Urszene e
 
 <!-- gw-pages: 112,113 -->
 <!-- gw-status: read -->
-<!-- gw-order: 212 -->
+<!-- gw-order: 213 -->
 <!-- gw-type: body -->
 
 Das Detail, das ich jetzt hinzugefügt habe, darf natürlich mit dem anderen Inhalt der Szene nicht in eine Linie gestellt werden. Es handelt sich bei ihm nicht um einen Eindruck von außen, dessen Wiederkehr man in soviel späteren Zeichen zu erwarten hat, sondern um eine eigene Reaktion des Kindes. Es würde sich an der ganzen Geschichte nichts ändern, wenn diese Äußerung damals unterblieben oder wenn sie von später her in den Vorgang der Szene eingesetzt wäre. Ihre Auffassung ist aber nicht zweifelhaft. Sie bedeutet eine Erregtheit der Analzone (im weitesten Sinne). In anderen Fällen ähnlicher Art hat eine solche Beobachtung des Sexualverkehrs mit einer Harnentleerung geendigt; ein erwachsener Mann würde unter den gleichen Verhältnissen eine Erektion verspüren. Daß unser Knäblein als Zeichen seiner sexuellen Erregung eine Darmentleerung produziert, ist als Charakter seiner mitgebrachten Sexualkonstitution zu beurteilen. Er stellt sich sofort passiv ein, zeigt mehr Neigung zur späteren Identifizierung mit dem Weibe als mit dem Manne.
-
-<!-- id: freud-12-03-0322 -->
-
-<a id="freud-12-03-0322"></a>
-
-<!-- gw-pages: 112 -->
-<!-- gw-status: read -->
-<!-- gw-order: 213 -->
-<!-- gw-note-anchor: freud-12-03-0167 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-03-0167) Vgl.: Über Triebumsetzungen usw. &#91;Bd. X. der Gesamtausgabe.&#93;
 
 <!-- id: freud-12-03-0170 -->
 
@@ -2469,18 +2454,7 @@ Das Detail, das ich jetzt hinzugefügt habe, darf natürlich mit dem anderen Inh
 <!-- gw-order: 214 -->
 <!-- gw-type: body -->
 
-Er verwendet dabei den Darminhalt wie jedes andere Kind in einer seiner ersten und ursprünglichsten Bedeutungen. Der Kot ist das erste Geschenk, das erste Zärtlichkeitsopfer des Kindes, ein Teil des eigenen Leibes, dessen man sich entäußert, aber auch nur zu Gunsten einer geliebten Person.[¹](#freud-12-03-0323) Die Verwendung zum Trotz wie in unserem Falle mit $3\frac{1}{2}$ Jahren gegen die Gouvernante ist nur die negative Wendung dieser früheren Geschenkbedeutung. Der grumus merdae, den die Einbrecher am Tatorte hinterlassen, scheint beides zu bedeuten: den Hohn und die regressiv ausgedrückte Entschädigung. Immer, wenn eine höhere Stufe erreicht ist, kann die frühere noch im negativ erniedrigten Sinne Verwendung finden. Die Verdrängung findet ihren Ausdruck in der Gegensätzlichkeit.[²](#freud-12-03-0324)
-
-<!-- id: freud-12-03-0171 -->
-
-<a id="freud-12-03-0171"></a>
-
-<!-- gw-pages: 113,114 -->
-<!-- gw-status: read -->
-<!-- gw-order: 215 -->
-<!-- gw-type: body -->
-
-Auf einer späteren Stufe der Sexualentwicklung nimmt der Kot die Bedeutung des Kindes an. Das Kind wird ja durch den After geboren wie der Stuhlgang. Die Geschenkbedeutung des Kotes läßt diese Wandlung leicht zu. Das Kind wird im Sprachgebrauch als ein „Geschenk“ bezeichnet; es wird häufiger vom Weibe ausgesagt, daß sie dem Manne „ein Kind geschenkt“ hat, aber im Gebrauch des Unbewußten wird mit Recht die andere Seite des Verhältnisses, daß das Weib das Kind vom Manne als Geschenk „empfangen“ hat, ebenso berücksichtigt.
+Er verwendet dabei den Darminhalt wie jedes andere Kind in einer seiner ersten und ursprünglichsten Bedeutungen. Der Kot ist das erste Geschenk, das erste Zärtlichkeitsopfer des Kindes, ein Teil des eigenen Leibes, dessen man sich entäußert, aber auch nur zu Gunsten einer geliebten Person.[³⁷](#freud-12-03-0323) Die Verwendung zum Trotz wie in unserem Falle mit $3\frac{1}{2}$ Jahren gegen die Gouvernante ist nur die negative Wendung dieser früheren Geschenkbedeutung. Der grumus merdae, den die Einbrecher am Tatorte hinterlassen, scheint beides zu bedeuten: den Hohn und die regressiv ausgedrückte Entschädigung. Immer, wenn eine höhere Stufe erreicht ist, kann die frühere noch im negativ erniedrigten Sinne Verwendung finden. Die Verdrängung findet ihren Ausdruck in der Gegensätzlichkeit.[³⁸](#freud-12-03-0324)
 
 <!-- id: freud-12-03-0323 -->
 
@@ -2488,11 +2462,13 @@ Auf einer späteren Stufe der Sexualentwicklung nimmt der Kot die Bedeutung des 
 
 <!-- gw-pages: 113 -->
 <!-- gw-status: read -->
-<!-- gw-order: 216 -->
+<!-- gw-order: 215 -->
 <!-- gw-note-anchor: freud-12-03-0170 -->
+<!-- gw-note-number: 37 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0170) Ich glaube, es läßt sich leicht bestätigen, daß Säuglinge nur die Personen, die von ihnen gekannt und geliebt werden, mit ihren Exkrementen beschmutzen; Fremde würdigen sie dieser Auszeichnung nicht. In den „Drei Abhandlungen zur Sexualtheorie“ habe ich die allererste Verwendung des Kotes zur autoerotischen Reizung der Darmschleimhaut erwähnt; als Fortschritt schließt sich nun an, daß die Rücksicht auf ein Objekt für die Defäkation maßgebend wird, dem das Kind dabei gehorsam oder gefällig ist. Diese Relation setzt sich dann fort, indem sich auch das ältere Kind nur von gewissen bevorzugten Personen auf den Topf setzen, beim Urinieren helfen läßt, wobei aber auch andere Befriedigungsabsichten in Betracht kommen.
+> [37)](#freud-12-03-0170) Ich glaube, es läßt sich leicht bestätigen, daß Säuglinge nur die Personen, die von ihnen gekannt und geliebt werden, mit ihren Exkrementen beschmutzen; Fremde würdigen sie dieser Auszeichnung nicht. In den „Drei Abhandlungen zur Sexualtheorie“ habe ich die allererste Verwendung des Kotes zur autoerotischen Reizung der Darmschleimhaut erwähnt; als Fortschritt schließt sich nun an, daß die Rücksicht auf ein Objekt für die Defäkation maßgebend wird, dem das Kind dabei gehorsam oder gefällig ist. Diese Relation setzt sich dann fort, indem sich auch das ältere Kind nur von gewissen bevorzugten Personen auf den Topf setzen, beim Urinieren helfen läßt, wobei aber auch andere Befriedigungsabsichten in Betracht kommen.
 
 <!-- id: freud-12-03-0324 -->
 
@@ -2500,11 +2476,24 @@ Auf einer späteren Stufe der Sexualentwicklung nimmt der Kot die Bedeutung des 
 
 <!-- gw-pages: 113 -->
 <!-- gw-status: read -->
-<!-- gw-order: 217 -->
+<!-- gw-order: 216 -->
 <!-- gw-note-anchor: freud-12-03-0170 -->
+<!-- gw-note-number: 38 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-03-0170) Es gibt im Unbewußten bekanntlich kein „Nein“; Gegensätze fallen zusammen. Die Negation wird erst durch den Vorgang der Verdrängung eingeführt.
+> [38)](#freud-12-03-0170) Es gibt im Unbewußten bekanntlich kein „Nein“; Gegensätze fallen zusammen. Die Negation wird erst durch den Vorgang der Verdrängung eingeführt.
+
+<!-- id: freud-12-03-0171 -->
+
+<a id="freud-12-03-0171"></a>
+
+<!-- gw-pages: 113,114 -->
+<!-- gw-status: read -->
+<!-- gw-order: 217 -->
+<!-- gw-type: body -->
+
+Auf einer späteren Stufe der Sexualentwicklung nimmt der Kot die Bedeutung des Kindes an. Das Kind wird ja durch den After geboren wie der Stuhlgang. Die Geschenkbedeutung des Kotes läßt diese Wandlung leicht zu. Das Kind wird im Sprachgebrauch als ein „Geschenk“ bezeichnet; es wird häufiger vom Weibe ausgesagt, daß sie dem Manne „ein Kind geschenkt“ hat, aber im Gebrauch des Unbewußten wird mit Recht die andere Seite des Verhältnisses, daß das Weib das Kind vom Manne als Geschenk „empfangen“ hat, ebenso berücksichtigt.
 
 <!-- id: freud-12-03-0172 -->
 
@@ -2526,18 +2515,7 @@ Die Geldbedeutung des Kotes zweigt nach einer anderen Richtung von der Geschenkb
 <!-- gw-order: 219 -->
 <!-- gw-type: body -->
 
-Die frühe Deckerinnerung unseres Kranken, daß er einen ersten Wutanfall produziert, weil er zu Weihnachten nicht genug Geschenke bekommen habe, enthüllt nun ihren tieferen Sinn. Was er vermißte, war die Sexualbefriedigung, die er anal gefaßt hatte. Seine Sexualforschung war vor dem Traum darauf vorbereitet und hatte es während des Traumvorganges begriffen, daß der Sexualakt das Rätsel der Herkunft der kleinen Kinder löse. Er hatte die kleinen Kinder schon vor dem Traum nicht gemocht. Einmal fand er einen kleinen, noch nackten Vogel, der aus dem Nest gefallen war, hielt ihn für einen kleinen Menschen und grauste sich vor ihm. Die Analyse wies nach, daß all die kleinen Tiere, Raupen, Insekten, gegen die er wütete, ihm kleine Kinder bedeutet hatten.[¹](#freud-12-03-0325) Sein Verhältnis zur älteren Schwester hatte ihm Anlaß gegeben, viel über die Beziehung der älteren Kinder zu den jüngeren nachzudenken; als ihm die Nanja einmal gesagt hatte, die Mutter habe ihn so lieb, weil er der jüngste sei, hatte er ein begreifliches Motiv bekommen zu wünschen, daß ihm kein jüngeres Kind nachfolgen möge. Die Angst vor diesem jüngsten wurde dann unter dem Einfluß des Traumes, der ihm den Verkehr der Eltern vorführte, neu belebt.
-
-<!-- id: freud-12-03-0174 -->
-
-<a id="freud-12-03-0174"></a>
-
-<!-- gw-pages: 114 -->
-<!-- gw-status: read -->
-<!-- gw-order: 220 -->
-<!-- gw-type: body -->
-
-Wir sollen also zu den uns bereits bekannten eine neue Sexualströmung hinzufügen, die wie die anderen von der im Traum reproduzierten Urszene ausgeht. In der Identifizierung mit dem Weibe (der Mutter) ist er bereit, dem Vater ein Kind zu schenken, und eifersüchtig auf die Mutter, die das schon getan hat und vielleicht wieder tun wird.
+Die frühe Deckerinnerung unseres Kranken, daß er einen ersten Wutanfall produziert, weil er zu Weihnachten nicht genug Geschenke bekommen habe, enthüllt nun ihren tieferen Sinn. Was er vermißte, war die Sexualbefriedigung, die er anal gefaßt hatte. Seine Sexualforschung war vor dem Traum darauf vorbereitet und hatte es während des Traumvorganges begriffen, daß der Sexualakt das Rätsel der Herkunft der kleinen Kinder löse. Er hatte die kleinen Kinder schon vor dem Traum nicht gemocht. Einmal fand er einen kleinen, noch nackten Vogel, der aus dem Nest gefallen war, hielt ihn für einen kleinen Menschen und grauste sich vor ihm. Die Analyse wies nach, daß all die kleinen Tiere, Raupen, Insekten, gegen die er wütete, ihm kleine Kinder bedeutet hatten.[³⁹](#freud-12-03-0325) Sein Verhältnis zur älteren Schwester hatte ihm Anlaß gegeben, viel über die Beziehung der älteren Kinder zu den jüngeren nachzudenken; als ihm die Nanja einmal gesagt hatte, die Mutter habe ihn so lieb, weil er der jüngste sei, hatte er ein begreifliches Motiv bekommen zu wünschen, daß ihm kein jüngeres Kind nachfolgen möge. Die Angst vor diesem jüngsten wurde dann unter dem Einfluß des Traumes, der ihm den Verkehr der Eltern vorführte, neu belebt.
 
 <!-- id: freud-12-03-0325 -->
 
@@ -2545,11 +2523,24 @@ Wir sollen also zu den uns bereits bekannten eine neue Sexualströmung hinzufüg
 
 <!-- gw-pages: 114 -->
 <!-- gw-status: read -->
-<!-- gw-order: 221 -->
+<!-- gw-order: 220 -->
 <!-- gw-note-anchor: freud-12-03-0173 -->
+<!-- gw-note-number: 39 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0173) Ebenso das Ungeziefer, das in Träumen und Phobien häufig für die kleinen Kinder steht.
+> [39)](#freud-12-03-0173) Ebenso das Ungeziefer, das in Träumen und Phobien häufig für die kleinen Kinder steht.
+
+<!-- id: freud-12-03-0174 -->
+
+<a id="freud-12-03-0174"></a>
+
+<!-- gw-pages: 114 -->
+<!-- gw-status: read -->
+<!-- gw-order: 221 -->
+<!-- gw-type: body -->
+
+Wir sollen also zu den uns bereits bekannten eine neue Sexualströmung hinzufügen, die wie die anderen von der im Traum reproduzierten Urszene ausgeht. In der Identifizierung mit dem Weibe (der Mutter) ist er bereit, dem Vater ein Kind zu schenken, und eifersüchtig auf die Mutter, die das schon getan hat und vielleicht wieder tun wird.
 
 <!-- id: freud-12-03-0175 -->
 
@@ -2582,7 +2573,21 @@ Auf dem Umweg über den gemeinsamen Ausgang der Geschenkbedeutung kann nun das G
 <!-- gw-order: 224 -->
 <!-- gw-type: body -->
 
-Durch diese Analyse der Kotbedeutung wird uns nun klargelegt, daß die Zwangsgedanken, die Gott in Verbindung mit Kot bringen mußten, noch etwas anderes bedeuteten als die Schmähung, für die er sie erkannte. Sie waren vielmehr echte Kompromißergebnisse, an denen eine zärtliche, hingebende Strömung ebenso Anteil hatte wie eine feindselig beschimpfende. „Gott—Kot“ war wahrscheinlich eine Abkürzung für ein Anerbieten, wie man es im Leben auch in ungekürzter Form zu hören bekommt. „Auf Gott scheißen“, „Gott etwas scheißen“ heißt auch, ihm ein Kind schenken, sich von ihm ein Kind schenken lassen. Die alte negativ erniedrigte Geschenkbedeutung und die später aus ihr entwickelte Kindbedeutung sind in den Zwangsworten miteinander vereinigt. In der letzteren kommt eine feminine Zärtlichkeit zum Ausdruck, die Bereitwilligkeit, auf seine Männlichkeit zu verzichten, wenn man dafür als Weib geliebt werden kann. Also gerade jene Regung gegen Gott, die in dem Wahnsystem des paranoischen Senatspräsidenten Schreber[¹](#freud-12-03-0327) in unzweideutigen Worten ausgesprochen wird.
+Durch diese Analyse der Kotbedeutung wird uns nun klargelegt, daß die Zwangsgedanken, die Gott in Verbindung mit Kot bringen mußten, noch etwas anderes bedeuteten als die Schmähung, für die er sie erkannte. Sie waren vielmehr echte Kompromißergebnisse, an denen eine zärtliche, hingebende Strömung ebenso Anteil hatte wie eine feindselig beschimpfende. „Gott—Kot“ war wahrscheinlich eine Abkürzung für ein Anerbieten, wie man es im Leben auch in ungekürzter Form zu hören bekommt. „Auf Gott scheißen“, „Gott etwas scheißen“ heißt auch, ihm ein Kind schenken, sich von ihm ein Kind schenken lassen. Die alte negativ erniedrigte Geschenkbedeutung und die später aus ihr entwickelte Kindbedeutung sind in den Zwangsworten miteinander vereinigt. In der letzteren kommt eine feminine Zärtlichkeit zum Ausdruck, die Bereitwilligkeit, auf seine Männlichkeit zu verzichten, wenn man dafür als Weib geliebt werden kann. Also gerade jene Regung gegen Gott, die in dem Wahnsystem des paranoischen Senatspräsidenten Schreber[⁴⁰](#freud-12-03-0327) in unzweideutigen Worten ausgesprochen wird.
+
+<!-- id: freud-12-03-0327 -->
+
+<a id="freud-12-03-0327"></a>
+
+<!-- gw-pages: 116 -->
+<!-- gw-status: read -->
+<!-- gw-order: 225 -->
+<!-- gw-note-anchor: freud-12-03-0176 -->
+<!-- gw-note-number: 40 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [40)](#freud-12-03-0176) S. Bd. VIII. S. 239 ff.
 
 <!-- id: freud-12-03-0177 -->
 
@@ -2590,7 +2595,7 @@ Durch diese Analyse der Kotbedeutung wird uns nun klargelegt, daß die Zwangsged
 
 <!-- gw-pages: 116 -->
 <!-- gw-status: read -->
-<!-- gw-order: 225 -->
+<!-- gw-order: 226 -->
 <!-- gw-type: body -->
 
 Wenn ich später von der letzten Symptomlösung bei meinem Patienten berichten werde, wird sich noch einmal zeigen lassen, wie die Darmstörung sich in den Dienst der homosexuellen Strömung gestellt und die feminine Einstellung zum Vater ausgedrückt hatte. Eine neue Bedeutung des Kotes soll uns jetzt den Weg zur Besprechung des Kastrationskomplexes bahnen.
@@ -2601,22 +2606,10 @@ Wenn ich später von der letzten Symptomlösung bei meinem Patienten berichten w
 
 <!-- gw-pages: 116,117 -->
 <!-- gw-status: read -->
-<!-- gw-order: 226 -->
+<!-- gw-order: 227 -->
 <!-- gw-type: body -->
 
-Indem die Kotsäule die erogene Darmschleimhaut reizt, spielt sie die Rolle eines aktiven Organs für dieselbe, benimmt sie sich wie der Penis gegen die Vaginalschleimhaut und wird gleichsam zum Vorläufer desselben in der Epoche der Kloake. Das Hergeben des Kotes zu Gunsten (aus Liebe zu) einer anderen Person wird seinerseits zum Vorbild der Kastration, es ist der erste Fall des Verzichts auf ein Stück des eigenen Körpers,[²](#freud-12-03-0328) um die Gunst eines geliebten Anderen zu gewinnen. Die sonst narzißtische Liebe zu seinem Penis entbehrt also nicht eines Beitrages von seiten der Analerotik. Der Kot, das Kind, der Penis ergeben also eine Einheit, einen unbewußten Begriff — sit venia verbo —, den des vom Körper abtrennbaren Kleinen. Auf diesen Verbindungswegen können sich Verschiebungen und Verstärkungen der Libidobesetzung vollziehen, die für die Pathologie von Bedeutung sind und von der Analyse aufgedeckt werden.
-
-<!-- id: freud-12-03-0327 -->
-
-<a id="freud-12-03-0327"></a>
-
-<!-- gw-pages: 116 -->
-<!-- gw-status: read -->
-<!-- gw-order: 227 -->
-<!-- gw-note-anchor: freud-12-03-0176 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-03-0176) S. Bd. VIII. S. 239 ff.
+Indem die Kotsäule die erogene Darmschleimhaut reizt, spielt sie die Rolle eines aktiven Organs für dieselbe, benimmt sie sich wie der Penis gegen die Vaginalschleimhaut und wird gleichsam zum Vorläufer desselben in der Epoche der Kloake. Das Hergeben des Kotes zu Gunsten (aus Liebe zu) einer anderen Person wird seinerseits zum Vorbild der Kastration, es ist der erste Fall des Verzichts auf ein Stück des eigenen Körpers,[⁴¹](#freud-12-03-0328) um die Gunst eines geliebten Anderen zu gewinnen. Die sonst narzißtische Liebe zu seinem Penis entbehrt also nicht eines Beitrages von seiten der Analerotik. Der Kot, das Kind, der Penis ergeben also eine Einheit, einen unbewußten Begriff — sit venia verbo —, den des vom Körper abtrennbaren Kleinen. Auf diesen Verbindungswegen können sich Verschiebungen und Verstärkungen der Libidobesetzung vollziehen, die für die Pathologie von Bedeutung sind und von der Analyse aufgedeckt werden.
 
 <!-- id: freud-12-03-0328 -->
 
@@ -2626,9 +2619,11 @@ Indem die Kotsäule die erogene Darmschleimhaut reizt, spielt sie die Rolle eine
 <!-- gw-status: read -->
 <!-- gw-order: 228 -->
 <!-- gw-note-anchor: freud-12-03-0178 -->
+<!-- gw-note-number: 41 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-03-0178) Als welches der Kot durchaus vom Kinde behandelt wird.
+> [41)](#freud-12-03-0178) Als welches der Kot durchaus vom Kinde behandelt wird.
 
 <!-- id: freud-12-03-0179 -->
 
@@ -2639,18 +2634,7 @@ Indem die Kotsäule die erogene Darmschleimhaut reizt, spielt sie die Rolle eine
 <!-- gw-order: 229 -->
 <!-- gw-type: body -->
 
-Die anfängliche Stellungnahme unseres Patienten gegen das Problem der Kastration ist uns bekannt geworden. Er verwarf sie und blieb auf dem Standpunkt des Verkehrs im After. Wenn ich gesagt habe, daß er sie verwarf, so ist die nächste Bedeutung dieses Ausdrucks, daß er von ihr nichts wissen wollte im Sinne der Verdrängung. Damit war eigentlich kein Urteil über ihre Existenz gefällt, aber es war so gut, als ob sie nicht existierte. Diese Einstellung kann aber nicht die definitive, nicht einmal für die Jahre seiner Kindheitsneurose geblieben sein. Späterhin finden sich gute Beweise dafür, daß er die Kastration als Tatsache anerkannt hatte. Er hatte sich auch in diesem Punkte benommen, wie es für sein Wesen kennzeichnend war, was uns allerdings die Darstellung wie die Einfühlung so außerordentlich erschwert. Er hatte sich zuerst gesträubt und dann nachgegeben, aber die eine Reaktion hatte die andere nicht aufgehoben. Am Ende bestanden bei ihm zwei gegensätzliche Strömungen nebeneinander, von denen die eine die Kastration verabscheute, die andere bereit war, sie anzunehmen und sich mit der Weiblichkeit als Ersatz zu trösten. Die dritte, älteste und tiefste, welche die Kastration einfach verworfen hatte, wobei das Urteil über ihre Realität noch nicht in Frage kam, war gewiß auch noch aktivierbar. Ich habe von eben diesem Patienten an anderer Stelle[¹](#freud-12-03-0329) eine Halluzination aus seinem fünften Jahr erzählt, zu der ich hier nur einen kurzen Kommentar hinzuzufügen habe:
-
-<!-- id: freud-12-03-0180 -->
-
-<a id="freud-12-03-0180"></a>
-
-<!-- gw-pages: 117,118 -->
-<!-- gw-status: read -->
-<!-- gw-order: 230 -->
-<!-- gw-type: body -->
-
-„Als ich fünf Jahre alt war, spielte ich im Garten neben meiner Kinderfrau und schnitzelte mit meinem Taschenmesser an der Rinde eines jener Nußbäume, die auch in meinem Traum[²](#freud-12-03-0330) eine Rolle spielen.[¹](#freud-12-03-0331) Plötzlich bemerkte ich mit unaussprechlichem Schrecken, daß ich mir den kleinen Finger der (rechten oder linken?) Hand so durchgeschnitten hatte, daß er nur noch an der Haut hing. Schmerz spürte ich keinen, aber eine große Angst. Ich getraute mich nicht, der wenige Schritte entfernten Kinderfrau etwas zu sagen, sank auf die nächste Bank und blieb da sitzen, unfähig, noch einen Blick auf den Finger zu werfen. Endlich wurde ich ruhig, faßte den Finger ins Auge, und siehe da, er war ganz unverletzt.“
+Die anfängliche Stellungnahme unseres Patienten gegen das Problem der Kastration ist uns bekannt geworden. Er verwarf sie und blieb auf dem Standpunkt des Verkehrs im After. Wenn ich gesagt habe, daß er sie verwarf, so ist die nächste Bedeutung dieses Ausdrucks, daß er von ihr nichts wissen wollte im Sinne der Verdrängung. Damit war eigentlich kein Urteil über ihre Existenz gefällt, aber es war so gut, als ob sie nicht existierte. Diese Einstellung kann aber nicht die definitive, nicht einmal für die Jahre seiner Kindheitsneurose geblieben sein. Späterhin finden sich gute Beweise dafür, daß er die Kastration als Tatsache anerkannt hatte. Er hatte sich auch in diesem Punkte benommen, wie es für sein Wesen kennzeichnend war, was uns allerdings die Darstellung wie die Einfühlung so außerordentlich erschwert. Er hatte sich zuerst gesträubt und dann nachgegeben, aber die eine Reaktion hatte die andere nicht aufgehoben. Am Ende bestanden bei ihm zwei gegensätzliche Strömungen nebeneinander, von denen die eine die Kastration verabscheute, die andere bereit war, sie anzunehmen und sich mit der Weiblichkeit als Ersatz zu trösten. Die dritte, älteste und tiefste, welche die Kastration einfach verworfen hatte, wobei das Urteil über ihre Realität noch nicht in Frage kam, war gewiß auch noch aktivierbar. Ich habe von eben diesem Patienten an anderer Stelle[⁴²](#freud-12-03-0329) eine Halluzination aus seinem fünften Jahr erzählt, zu der ich hier nur einen kurzen Kommentar hinzuzufügen habe:
 
 <!-- id: freud-12-03-0329 -->
 
@@ -2658,11 +2642,24 @@ Die anfängliche Stellungnahme unseres Patienten gegen das Problem der Kastratio
 
 <!-- gw-pages: 117 -->
 <!-- gw-status: read -->
-<!-- gw-order: 231 -->
+<!-- gw-order: 230 -->
 <!-- gw-note-anchor: freud-12-03-0179 -->
+<!-- gw-note-number: 42 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0179) Über fausse reconnaissance („déjà raconté“) während der psychoanalytischen Arbeit. Intern. Zschr. f. ärztliche Psychoanalyse. I, 1913. &#91;Bd. X. dieser Gesamtausgabe.&#93;
+> [42)](#freud-12-03-0179) Über fausse reconnaissance („déjà raconté“) während der psychoanalytischen Arbeit. Intern. Zschr. f. ärztliche Psychoanalyse. I, 1913. &#91;Bd. X. dieser Gesamtausgabe.&#93;
+
+<!-- id: freud-12-03-0180 -->
+
+<a id="freud-12-03-0180"></a>
+
+<!-- gw-pages: 117,118 -->
+<!-- gw-status: read -->
+<!-- gw-order: 231 -->
+<!-- gw-type: body -->
+
+„Als ich fünf Jahre alt war, spielte ich im Garten neben meiner Kinderfrau und schnitzelte mit meinem Taschenmesser an der Rinde eines jener Nußbäume, die auch in meinem Traum[⁴³](#freud-12-03-0330) eine Rolle spielen.[⁴⁴](#freud-12-03-0331) Plötzlich bemerkte ich mit unaussprechlichem Schrecken, daß ich mir den kleinen Finger der (rechten oder linken?) Hand so durchgeschnitten hatte, daß er nur noch an der Haut hing. Schmerz spürte ich keinen, aber eine große Angst. Ich getraute mich nicht, der wenige Schritte entfernten Kinderfrau etwas zu sagen, sank auf die nächste Bank und blieb da sitzen, unfähig, noch einen Blick auf den Finger zu werfen. Endlich wurde ich ruhig, faßte den Finger ins Auge, und siehe da, er war ganz unverletzt.“
 
 <!-- id: freud-12-03-0330 -->
 
@@ -2672,9 +2669,25 @@ Die anfängliche Stellungnahme unseres Patienten gegen das Problem der Kastratio
 <!-- gw-status: read -->
 <!-- gw-order: 232 -->
 <!-- gw-note-anchor: freud-12-03-0180 -->
+<!-- gw-note-number: 43 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-03-0180) Vgl. Märchenstoffe in Träumen. Intern. Zeitschrift für ärztliche Psychoanalyse. I, 2. Heft. &#91;Bd. X. dieser Gesamtausgabe.&#93;
+> [43)](#freud-12-03-0180) Vgl. Märchenstoffe in Träumen. Intern. Zeitschrift für ärztliche Psychoanalyse. I, 2. Heft. &#91;Bd. X. dieser Gesamtausgabe.&#93;
+
+<!-- id: freud-12-03-0331 -->
+
+<a id="freud-12-03-0331"></a>
+
+<!-- gw-pages: 118 -->
+<!-- gw-status: read -->
+<!-- gw-order: 233 -->
+<!-- gw-note-anchor: freud-12-03-0180 -->
+<!-- gw-note-number: 44 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [44)](#freud-12-03-0180) Korrektur bei späterer Erzählung: „Ich glaube, ich schnitt nicht in den Baum. Das ist eine Verschmelzung mit einer anderen Erinnerung, die auch halluzinatorisch gefälscht sein muß, daß ich in einen Baum einen Schnitt mit dem Messer machte, und daß dabei Blut aus dem Baume kam.“
 
 <!-- id: freud-12-03-0181 -->
 
@@ -2682,7 +2695,7 @@ Die anfängliche Stellungnahme unseres Patienten gegen das Problem der Kastratio
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: read -->
-<!-- gw-order: 233 -->
+<!-- gw-order: 234 -->
 <!-- gw-type: body -->
 
 Wir wissen, daß mit $4\frac{1}{2}$ Jahren nach der Mitteilung der heiligen Geschichte bei ihm jene intensive Denkarbeit einsetzte, die in die Zwangsfrömmigkeit auslief. Wir dürfen also annehmen, daß diese Halluzination in die Zeit fällt, in der er sich zur Anerkennung der Realität der Kastration entschloß, und daß sie vielleicht gerade diesen Schritt markieren sollte. Auch die kleine Korrektur des Patienten ist nicht ohne Interesse. Wenn er dasselbe schaurige Erlebnis halluzinierte, das Tasso im „Befreiten Jerusalem“ von seinem Helden Tancred berichtet, so ist wohl die Deutung gerechtfertigt, daß auch für meinen kleinen Patienten der Baum ein Weib bedeutete. Er spielte also dabei den Vater und brachte die ihm bekannten Blutungen der Mutter mit der von ihm erkannten Kastration der Frauen, „der Wunde“, in Beziehung.
@@ -2693,22 +2706,10 @@ Wir wissen, daß mit $4\frac{1}{2}$ Jahren nach der Mitteilung der heiligen Gesc
 
 <!-- gw-pages: 118,119 -->
 <!-- gw-status: read -->
-<!-- gw-order: 234 -->
+<!-- gw-order: 235 -->
 <!-- gw-type: body -->
 
 Die Anregung zur Halluzination vom abgeschnittenen Finger gab ihm, wie er später berichtete, die Erzählung, daß einer Verwandten, die mit sechs Zehen geboren wurde, dieses überzählige Glied gleich nachher mit einem Beil abgehackt wurde. Die Frauen hatten also keinen Penis, weil er ihnen bei der Geburt abgenommen worden war. Auf diesem Wege akzeptierte er zur Zeit der Zwangsneurose, was er schon während des Traumvorganges erfahren und damals durch Verdrängung von sich gewiesen hatte. Auch die rituelle Beschneidung Christi, wie der Juden überhaupt, konnte ihm während der Lektüre der heiligen Geschichte und der Gespräche über sie nicht unbekannt bleiben.
-
-<!-- id: freud-12-03-0331 -->
-
-<a id="freud-12-03-0331"></a>
-
-<!-- gw-pages: 118 -->
-<!-- gw-status: read -->
-<!-- gw-order: 235 -->
-<!-- gw-note-anchor: freud-12-03-0180 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-03-0180) Korrektur bei späterer Erzählung: „Ich glaube, ich schnitt nicht in den Baum. Das ist eine Verschmelzung mit einer anderen Erinnerung, die auch halluzinatorisch gefälscht sein muß, daß ich in einen Baum einen Schnitt mit dem Messer machte, und daß dabei Blut aus dem Baume kam.“
 
 <!-- id: freud-12-03-0183 -->
 
@@ -2719,18 +2720,7 @@ Die Anregung zur Halluzination vom abgeschnittenen Finger gab ihm, wie er späte
 <!-- gw-order: 236 -->
 <!-- gw-type: body -->
 
-Es ist ganz unzweifelhaft, daß ihm um diese Zeit der Vater zu jener Schreckensperson wurde, von der die Kastration droht. Der grausame Gott, mit dem er damals rang, der die Menschen schuldig werden läßt, um sie dann zu bestrafen, der seinen Sohn und die Söhne der Menschen opfert, warf seinen Charakter auf den Vater zurück, den er anderseits gegen diesen Gott zu verteidigen suchte. Der Knabe hat hier ein phylogenetisches Schema zu erfüllen und bringt es zu stande, wenngleich seine persönlichen Erlebnisse nicht dazu stimmen mögen. Die Kastrationsdrohungen oder Andeutungen, die er erfahren hatte, waren vielmehr von Frauen ausgegangen,[¹](#freud-12-03-0332) aber das konnte das Endergebnis nicht für lange aufhalten. Am Ende wurde es doch der Vater, von dem er die Kastration befürchtete. In diesem Punkte siegte die Heredität über das akzidentelle Erleben; in der Vorgeschichte der Menschheit ist es gewiß der Vater gewesen, der die Kastration als Strafe übte und sie dann zur Beschneidung ermäßigte. Je weiter er auch im Verlauf des Prozesses der Zwangsneurose in der Verdrängung der Sinnlichkeit kam,[²](#freud-12-03-0333) desto natürlicher mußte es ihm werden, den Vater, den eigentlichen Vertreter der sinnlichen Betätigung, mit solchen bösen Absichten auszustatten.
-
-<!-- id: freud-12-03-0184 -->
-
-<a id="freud-12-03-0184"></a>
-
-<!-- gw-pages: 119,120 -->
-<!-- gw-status: read -->
-<!-- gw-order: 237 -->
-<!-- gw-type: body -->
-
-Die Identifizierung des Vaters mit dem Kastrator[³](#freud-12-03-0334) wurde bedeutungsvoll als die Quelle einer intensiven, bis zum Todeswunsch gesteigerten, unbewußten Feindseligkeit gegen ihn und der darauf reagierenden Schuldgefühle. Soweit benahm er sich aber normal, d. h. wie jeder Neurotiker, der von einem positiven Ödipuskomplex besessen ist. Das Merkwürdige war dann, daß auch hiefür bei ihm eine Gegenströmung existierte, bei der der Vater vielmehr der Kastrierte war und als solcher sein Mitleid herausforderte.
+Es ist ganz unzweifelhaft, daß ihm um diese Zeit der Vater zu jener Schreckensperson wurde, von der die Kastration droht. Der grausame Gott, mit dem er damals rang, der die Menschen schuldig werden läßt, um sie dann zu bestrafen, der seinen Sohn und die Söhne der Menschen opfert, warf seinen Charakter auf den Vater zurück, den er anderseits gegen diesen Gott zu verteidigen suchte. Der Knabe hat hier ein phylogenetisches Schema zu erfüllen und bringt es zu stande, wenngleich seine persönlichen Erlebnisse nicht dazu stimmen mögen. Die Kastrationsdrohungen oder Andeutungen, die er erfahren hatte, waren vielmehr von Frauen ausgegangen,[⁴⁵](#freud-12-03-0332) aber das konnte das Endergebnis nicht für lange aufhalten. Am Ende wurde es doch der Vater, von dem er die Kastration befürchtete. In diesem Punkte siegte die Heredität über das akzidentelle Erleben; in der Vorgeschichte der Menschheit ist es gewiß der Vater gewesen, der die Kastration als Strafe übte und sie dann zur Beschneidung ermäßigte. Je weiter er auch im Verlauf des Prozesses der Zwangsneurose in der Verdrängung der Sinnlichkeit kam,[⁴⁶](#freud-12-03-0333) desto natürlicher mußte es ihm werden, den Vater, den eigentlichen Vertreter der sinnlichen Betätigung, mit solchen bösen Absichten auszustatten.
 
 <!-- id: freud-12-03-0332 -->
 
@@ -2738,11 +2728,13 @@ Die Identifizierung des Vaters mit dem Kastrator[³](#freud-12-03-0334) wurde be
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: read -->
-<!-- gw-order: 238 -->
+<!-- gw-order: 237 -->
 <!-- gw-note-anchor: freud-12-03-0183 -->
+<!-- gw-note-number: 45 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0183) Wir wissen es von der Nanja und werden es von einer anderen Frau noch erfahren.
+> [45)](#freud-12-03-0183) Wir wissen es von der Nanja und werden es von einer anderen Frau noch erfahren.
 
 <!-- id: freud-12-03-0333 -->
 
@@ -2750,11 +2742,24 @@ Die Identifizierung des Vaters mit dem Kastrator[³](#freud-12-03-0334) wurde be
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: read -->
-<!-- gw-order: 239 -->
+<!-- gw-order: 238 -->
 <!-- gw-note-anchor: freud-12-03-0183 -->
+<!-- gw-note-number: 46 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-03-0183) Siehe die Belege dafür S. 99.
+> [46)](#freud-12-03-0183) Siehe die Belege dafür S. 99.
+
+<!-- id: freud-12-03-0184 -->
+
+<a id="freud-12-03-0184"></a>
+
+<!-- gw-pages: 119,120 -->
+<!-- gw-status: read -->
+<!-- gw-order: 239 -->
+<!-- gw-type: body -->
+
+Die Identifizierung des Vaters mit dem Kastrator[⁴⁷](#freud-12-03-0334) wurde bedeutungsvoll als die Quelle einer intensiven, bis zum Todeswunsch gesteigerten, unbewußten Feindseligkeit gegen ihn und der darauf reagierenden Schuldgefühle. Soweit benahm er sich aber normal, d. h. wie jeder Neurotiker, der von einem positiven Ödipuskomplex besessen ist. Das Merkwürdige war dann, daß auch hiefür bei ihm eine Gegenströmung existierte, bei der der Vater vielmehr der Kastrierte war und als solcher sein Mitleid herausforderte.
 
 <!-- id: freud-12-03-0334 -->
 
@@ -2764,9 +2769,11 @@ Die Identifizierung des Vaters mit dem Kastrator[³](#freud-12-03-0334) wurde be
 <!-- gw-status: read -->
 <!-- gw-order: 240 -->
 <!-- gw-note-anchor: freud-12-03-0184 -->
+<!-- gw-note-number: 47 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-12-03-0184) Zu den quälendsten, aber auch groteskesten Symptomen seines späteren Leidens gehörte sein Verhältnis zu jedem — Schneider, bei dem er ein Kleidungsstück bestellt hatte, sein Respekt und seine Schüchternheit vor dieser hohen Person, seine Versuche, sie durch unmäßige Trinkgelder für sich einzunehmen, und seine Verzweiflung über den Erfolg der Arbeit, wie immer sie ausgefallen sein mochte.
+> [47)](#freud-12-03-0184) Zu den quälendsten, aber auch groteskesten Symptomen seines späteren Leidens gehörte sein Verhältnis zu jedem — Schneider, bei dem er ein Kleidungsstück bestellt hatte, sein Respekt und seine Schüchternheit vor dieser hohen Person, seine Versuche, sie durch unmäßige Trinkgelder für sich einzunehmen, und seine Verzweiflung über den Erfolg der Arbeit, wie immer sie ausgefallen sein mochte.
 
 <!-- id: freud-12-03-0185 -->
 
@@ -2777,18 +2784,7 @@ Die Identifizierung des Vaters mit dem Kastrator[³](#freud-12-03-0334) wurde be
 <!-- gw-order: 241 -->
 <!-- gw-type: body -->
 
-Ich habe bei der Analyse des Atemzeremoniells beim Anblick von Krüppeln, Bettlern usw. zeigen können, daß auch dieses Symptom auf den Vater zurückging, der ihm als Kranker bei dem Besuch in der Anstalt leid getan hatte. Die Analyse gestattete, diesen Faden noch weiter zurückzuverfolgen. Es gab in sehr früher Zeit, wahrscheinlich noch vor der Verführung ($3\frac{1}{4}$ Jahre) auf dem Gute einen armen Taglöhner, der das Wasser ins Haus zu tragen hatte. Er konnte nicht sprechen, angeblich weil man ihm die Zunge abgeschnitten hatte. Wahrscheinlich war es ein Taubstummer. Der Kleine liebte ihn sehr und bedauerte ihn von Herzen. Als er gestorben war, suchte er ihn am Himmel.[¹](#freud-12-03-0335) Das war also der erste von ihm bemitleidete Krüppel; nach dem Zusammenhang und der Anreihung in der Analyse unzweifelhaft ein Vaterersatz.
-
-<!-- id: freud-12-03-0186 -->
-
-<a id="freud-12-03-0186"></a>
-
-<!-- gw-pages: 120,121 -->
-<!-- gw-status: read -->
-<!-- gw-order: 242 -->
-<!-- gw-type: body -->
-
-Die Analyse schloß an ihn die Erinnerung an andere ihm sympathische Diener an, von denen er hervorhob, daß sie kränklich oder Juden (Beschneidung!) gewesen waren. Auch der Lakai, der ihn bei seinem Malheur mit $4\frac{1}{2}$ Jahren reinigen half, war ein Jude und schwindsüchtig und genoß sein Mitleid. Alle diese Personen fallen in die Zeit vor dem Besuch des Vaters im Sanatorium, also vor die Symptombildung, die vielmehr durch das Ausatmen eine Identifizierung mit den Bedauerten fernhalten sollte. Dann wandte sich die Analyse plötzlich im Anschluß an einen Traum in die Vorzeit zurück und ließ ihn die Behauptung aufstellen, daß er bei dem Koitus der Urszene das Verschwinden des Penis beobachtet, den Vater darum bemitleidet und sich über das Wiedererscheinen des verloren Geglaubten gefreut habe. Also eine neue Gefühlsregung, die wiederum von dieser Szene ausgeht. Der narzißtische Ursprung des Mitleids, für den das Wort selbst spricht, ist hier übrigens ganz unverkennbar.
+Ich habe bei der Analyse des Atemzeremoniells beim Anblick von Krüppeln, Bettlern usw. zeigen können, daß auch dieses Symptom auf den Vater zurückging, der ihm als Kranker bei dem Besuch in der Anstalt leid getan hatte. Die Analyse gestattete, diesen Faden noch weiter zurückzuverfolgen. Es gab in sehr früher Zeit, wahrscheinlich noch vor der Verführung ($3\frac{1}{4}$ Jahre) auf dem Gute einen armen Taglöhner, der das Wasser ins Haus zu tragen hatte. Er konnte nicht sprechen, angeblich weil man ihm die Zunge abgeschnitten hatte. Wahrscheinlich war es ein Taubstummer. Der Kleine liebte ihn sehr und bedauerte ihn von Herzen. Als er gestorben war, suchte er ihn am Himmel.[⁴⁸](#freud-12-03-0335) Das war also der erste von ihm bemitleidete Krüppel; nach dem Zusammenhang und der Anreihung in der Analyse unzweifelhaft ein Vaterersatz.
 
 <!-- id: freud-12-03-0335 -->
 
@@ -2796,11 +2792,24 @@ Die Analyse schloß an ihn die Erinnerung an andere ihm sympathische Diener an, 
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: read -->
-<!-- gw-order: 243 -->
+<!-- gw-order: 242 -->
 <!-- gw-note-anchor: freud-12-03-0185 -->
+<!-- gw-note-number: 48 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0185) Ich erwähne in diesem Zusammenhange Träume, die später als der Angsttraum, aber noch auf dem ersten Gut vorfielen und die Koitusszene als Vorgang zwischen Himmelskörpern darstellten.
+> [48)](#freud-12-03-0185) Ich erwähne in diesem Zusammenhange Träume, die später als der Angsttraum, aber noch auf dem ersten Gut vorfielen und die Koitusszene als Vorgang zwischen Himmelskörpern darstellten.
+
+<!-- id: freud-12-03-0186 -->
+
+<a id="freud-12-03-0186"></a>
+
+<!-- gw-pages: 120,121 -->
+<!-- gw-status: read -->
+<!-- gw-order: 243 -->
+<!-- gw-type: body -->
+
+Die Analyse schloß an ihn die Erinnerung an andere ihm sympathische Diener an, von denen er hervorhob, daß sie kränklich oder Juden (Beschneidung!) gewesen waren. Auch der Lakai, der ihn bei seinem Malheur mit $4\frac{1}{2}$ Jahren reinigen half, war ein Jude und schwindsüchtig und genoß sein Mitleid. Alle diese Personen fallen in die Zeit vor dem Besuch des Vaters im Sanatorium, also vor die Symptombildung, die vielmehr durch das Ausatmen eine Identifizierung mit den Bedauerten fernhalten sollte. Dann wandte sich die Analyse plötzlich im Anschluß an einen Traum in die Vorzeit zurück und ließ ihn die Behauptung aufstellen, daß er bei dem Koitus der Urszene das Verschwinden des Penis beobachtet, den Vater darum bemitleidet und sich über das Wiedererscheinen des verloren Geglaubten gefreut habe. Also eine neue Gefühlsregung, die wiederum von dieser Szene ausgeht. Der narzißtische Ursprung des Mitleids, für den das Wort selbst spricht, ist hier übrigens ganz unverkennbar.
 
 <!-- id: freud-12-03-0336 -->
 
@@ -2965,40 +2974,7 @@ Er hatte ein anderes Mal erzählt, als er die Geschichte von Johannes Huß erfuh
 <!-- gw-order: 258 -->
 <!-- gw-type: body -->
 
-Dieses Material fügte sich zwanglos zusammen, um die Lücke in der Erinnerung der Szene mit der Gruscha auszufüllen. Er hatte, als er dem Mädchen beim Aufwaschen des Bodens zusah, ins Zimmer uriniert und sie darauf eine gewiß scherzhafte Kastrationsdrohung ausgesprochen.[¹](#freud-12-03-0337)
-
-<!-- id: freud-12-03-0201 -->
-
-<a id="freud-12-03-0201"></a>
-
-<!-- gw-pages: 126 -->
-<!-- gw-status: read -->
-<!-- gw-order: 259 -->
-<!-- gw-type: body -->
-
-Ich weiß nicht, ob die Leser schon erraten können, warum ich diese frühinfantile Episode so ausführlich mitgeteilt habe.[²](#freud-12-03-0338) Sie stellt eine wichtige Verbindung her zwischen der Urszene und dem späteren Liebeszwang, der so entscheidend für sein Schicksal geworden ist und führt überdies eine Liebesbedingung ein, welche diesen Zwang aufklärt.
-
-<!-- id: freud-12-03-0202 -->
-
-<a id="freud-12-03-0202"></a>
-
-<!-- gw-pages: 126 -->
-<!-- gw-status: read -->
-<!-- gw-order: 260 -->
-<!-- gw-type: body -->
-
-Als er das Mädchen auf dem Boden liegen sah, mit dem Aufwaschen desselben beschäftigt, kniend, die Nates vorgestreckt, den Rücken horizontal gehalten, fand er an ihr die Stellung wieder, welche die Mutter in der Koitusszene eingenommen hatte. Sie wurde ihm zur Mutter, die sexuelle Erregung infolge der Aktivierung jenes Bildes[³](#freud-12-03-0339) ergriff ihn, und er benahm sich männlich gegen sie wie der Vater, dessen Aktion er damals ja nur als ein Urinieren verstanden haben konnte. Sein auf den Boden Urinieren war eigentlich ein Verführungsversuch und das Mädchen antwortete darauf mit einer Kastrationsdrohung, als ob sie ihn verstanden hätte.
-
-<!-- id: freud-12-03-0203 -->
-
-<a id="freud-12-03-0203"></a>
-
-<!-- gw-pages: 126,127 -->
-<!-- gw-status: read -->
-<!-- gw-order: 261 -->
-<!-- gw-type: body -->
-
-Der von der Urszene ausgehende Zwang übertrug sich auf diese Szene mit der Gruscha und wirkte durch sie fort. Die Liebesbedingung erfuhr aber eine Abänderung, welche den Einfluß der zweiten Szene bezeugt; sie übertrug sich von der Position des Weibes auf dessen Tätigkeit in solcher Position. Dies wurde z. B. in dem Erlebnis mit der Matrona evident. Er machte einen Spaziergang durch das Dorf, welches zu dem (späteren) Gut gehörte, und sah am Rand des Teiches ein kniendes Bauernmädchen, damit beschäftigt, Wäsche im Teich zu waschen. Er verliebte sich in die Wäscherin augenblicklich und mit unwiderstehlicher Heftigkeit, obwohl er ihr Gesicht noch gar nicht sehen konnte. Sie war ihm durch Lage und Tätigkeit an die Stelle der Gruscha getreten. Wir verstehen nun, wie sich das Schämen, das dem Inhalt der Szene mit der Gruscha galt, an den Namen der Matrona knüpfen konnte.
+Dieses Material fügte sich zwanglos zusammen, um die Lücke in der Erinnerung der Szene mit der Gruscha auszufüllen. Er hatte, als er dem Mädchen beim Aufwaschen des Bodens zusah, ins Zimmer uriniert und sie darauf eine gewiß scherzhafte Kastrationsdrohung ausgesprochen.[⁴⁹](#freud-12-03-0337)
 
 <!-- id: freud-12-03-0337 -->
 
@@ -3006,11 +2982,24 @@ Der von der Urszene ausgehende Zwang übertrug sich auf diese Szene mit der Grus
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: read -->
-<!-- gw-order: 262 -->
+<!-- gw-order: 259 -->
 <!-- gw-note-anchor: freud-12-03-0200 -->
+<!-- gw-note-number: 49 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0200) Es ist sehr merkwürdig, daß die Reaktion der Beschämung so innig mit der unfreiwilligen (täglichen wie nächtlichen) Harnentleerung verbunden ist und nicht, wie man erwarten sollte, ebenso mit der Stuhlinkontinenz. Die Erfahrung läßt hierüber gar keinen Zweifel bestehen. Auch die regelmäßige Beziehung der Harninkontinenz zum Feuer gibt zu denken. Es ist möglich, daß in diesen Reaktionen und Zusammenhängen Niederschläge aus der Kulturgeschichte der Menschheit vorliegen, die tiefer hinab reichen als alles, was uns durch seine Spuren im Mythus und im Folklore erhalten ist.
+> [49)](#freud-12-03-0200) Es ist sehr merkwürdig, daß die Reaktion der Beschämung so innig mit der unfreiwilligen (täglichen wie nächtlichen) Harnentleerung verbunden ist und nicht, wie man erwarten sollte, ebenso mit der Stuhlinkontinenz. Die Erfahrung läßt hierüber gar keinen Zweifel bestehen. Auch die regelmäßige Beziehung der Harninkontinenz zum Feuer gibt zu denken. Es ist möglich, daß in diesen Reaktionen und Zusammenhängen Niederschläge aus der Kulturgeschichte der Menschheit vorliegen, die tiefer hinab reichen als alles, was uns durch seine Spuren im Mythus und im Folklore erhalten ist.
+
+<!-- id: freud-12-03-0201 -->
+
+<a id="freud-12-03-0201"></a>
+
+<!-- gw-pages: 126 -->
+<!-- gw-status: read -->
+<!-- gw-order: 260 -->
+<!-- gw-type: body -->
+
+Ich weiß nicht, ob die Leser schon erraten können, warum ich diese frühinfantile Episode so ausführlich mitgeteilt habe.[⁵⁰](#freud-12-03-0338) Sie stellt eine wichtige Verbindung her zwischen der Urszene und dem späteren Liebeszwang, der so entscheidend für sein Schicksal geworden ist und führt überdies eine Liebesbedingung ein, welche diesen Zwang aufklärt.
 
 <!-- id: freud-12-03-0338 -->
 
@@ -3018,11 +3007,24 @@ Der von der Urszene ausgehende Zwang übertrug sich auf diese Szene mit der Grus
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: read -->
-<!-- gw-order: 263 -->
+<!-- gw-order: 261 -->
 <!-- gw-note-anchor: freud-12-03-0201 -->
+<!-- gw-note-number: 50 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-03-0201) Sie fällt etwa in die Zeit um $2\frac{1}{2}$ Jahre, zwischen der angeblichen Koitusbeobachtung und der Verführung.
+> [50)](#freud-12-03-0201) Sie fällt etwa in die Zeit um $2\frac{1}{2}$ Jahre, zwischen der angeblichen Koitusbeobachtung und der Verführung.
+
+<!-- id: freud-12-03-0202 -->
+
+<a id="freud-12-03-0202"></a>
+
+<!-- gw-pages: 126 -->
+<!-- gw-status: read -->
+<!-- gw-order: 262 -->
+<!-- gw-type: body -->
+
+Als er das Mädchen auf dem Boden liegen sah, mit dem Aufwaschen desselben beschäftigt, kniend, die Nates vorgestreckt, den Rücken horizontal gehalten, fand er an ihr die Stellung wieder, welche die Mutter in der Koitusszene eingenommen hatte. Sie wurde ihm zur Mutter, die sexuelle Erregung infolge der Aktivierung jenes Bildes[⁵¹](#freud-12-03-0339) ergriff ihn, und er benahm sich männlich gegen sie wie der Vater, dessen Aktion er damals ja nur als ein Urinieren verstanden haben konnte. Sein auf den Boden Urinieren war eigentlich ein Verführungsversuch und das Mädchen antwortete darauf mit einer Kastrationsdrohung, als ob sie ihn verstanden hätte.
 
 <!-- id: freud-12-03-0339 -->
 
@@ -3030,11 +3032,24 @@ Der von der Urszene ausgehende Zwang übertrug sich auf diese Szene mit der Grus
 
 <!-- gw-pages: 126 -->
 <!-- gw-status: read -->
-<!-- gw-order: 264 -->
+<!-- gw-order: 263 -->
 <!-- gw-note-anchor: freud-12-03-0202 -->
+<!-- gw-note-number: 51 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-12-03-0202) Vor dem Traume!
+> [51)](#freud-12-03-0202) Vor dem Traume!
+
+<!-- id: freud-12-03-0203 -->
+
+<a id="freud-12-03-0203"></a>
+
+<!-- gw-pages: 126,127 -->
+<!-- gw-status: read -->
+<!-- gw-order: 264 -->
+<!-- gw-type: body -->
+
+Der von der Urszene ausgehende Zwang übertrug sich auf diese Szene mit der Gruscha und wirkte durch sie fort. Die Liebesbedingung erfuhr aber eine Abänderung, welche den Einfluß der zweiten Szene bezeugt; sie übertrug sich von der Position des Weibes auf dessen Tätigkeit in solcher Position. Dies wurde z. B. in dem Erlebnis mit der Matrona evident. Er machte einen Spaziergang durch das Dorf, welches zu dem (späteren) Gut gehörte, und sah am Rand des Teiches ein kniendes Bauernmädchen, damit beschäftigt, Wäsche im Teich zu waschen. Er verliebte sich in die Wäscherin augenblicklich und mit unwiderstehlicher Heftigkeit, obwohl er ihr Gesicht noch gar nicht sehen konnte. Sie war ihm durch Lage und Tätigkeit an die Stelle der Gruscha getreten. Wir verstehen nun, wie sich das Schämen, das dem Inhalt der Szene mit der Gruscha galt, an den Namen der Matrona knüpfen konnte.
 
 <!-- id: freud-12-03-0204 -->
 
@@ -3254,7 +3269,7 @@ Das, was durch die Klage, und was durch die Ausnahme dargestellt ist, kann man l
 <!-- gw-order: 284 -->
 <!-- gw-type: body -->
 
-Vom Vater geboren worden zu sein, wie er anfänglich gemeint hatte, von ihm sexuell befriedigt zu werden, ihm ein Kind zu schenken, dies unter Preisgebung seiner Männlichkeit, und in der Sprache der Analerotik ausgedrückt: mit diesen Wünschen ist der Kreis der Fixierung an den Vater geschlossen, hiemit hat die Homosexualität ihren höchsten und intimsten Ausdruck gefunden.[¹](#freud-12-03-0340)
+Vom Vater geboren worden zu sein, wie er anfänglich gemeint hatte, von ihm sexuell befriedigt zu werden, ihm ein Kind zu schenken, dies unter Preisgebung seiner Männlichkeit, und in der Sprache der Analerotik ausgedrückt: mit diesen Wünschen ist der Kreis der Fixierung an den Vater geschlossen, hiemit hat die Homosexualität ihren höchsten und intimsten Ausdruck gefunden.[⁵²](#freud-12-03-0340)
 
 <!-- id: freud-12-03-0340 -->
 
@@ -3264,9 +3279,11 @@ Vom Vater geboren worden zu sein, wie er anfänglich gemeint hatte, von ihm sexu
 <!-- gw-status: read -->
 <!-- gw-order: 285 -->
 <!-- gw-note-anchor: freud-12-03-0223 -->
+<!-- gw-note-number: 52 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0223) Der mögliche Nebensinn, daß der Schleier das Hymen darstellt, welches beim Verkehr mit dem Manne zerreißt, trifft nicht genau mit der Heilbedingung zusammen und hat keine Beziehung zum Leben des Patienten, für den die Virginität keine Bedeutung hatte.
+> [52)](#freud-12-03-0223) Der mögliche Nebensinn, daß der Schleier das Hymen darstellt, welches beim Verkehr mit dem Manne zerreißt, trifft nicht genau mit der Heilbedingung zusammen und hat keine Beziehung zum Leben des Patienten, für den die Virginität keine Bedeutung hatte.
 
 <!-- id: freud-12-03-0224 -->
 
@@ -3299,7 +3316,7 @@ Ich will noch einmal den Versuch machen, die letzten Ergebnisse der Analyse nach
 <!-- gw-order: 288 -->
 <!-- gw-type: body -->
 
-Das wäre alles gut und schön, wenn der Unglückliche nur nicht schon mit vier Jahren einen Traum gehabt hätte, mit dem seine Neurose begann, der durch die Erzählung des Großvaters vom Schneider und vom Wolf angeregt wurde, und dessen Deutung die Annahme einer solchen Urszene notwendig macht. An diesen kleinlichen, aber unantastbaren Tatsachen scheitern leider die Erleichterungen, die uns die Theorien von Jung und Adler verschaffen wollen. Wie die Sachen liegen, scheint mir die Wiedergeburtsphantasie eher ein Abkömmling der Urszene, als umgekehrt die Urszene eine Spiegelung der Wiedergeburtsphantasie zu sein. Vielleicht darf man auch annehmen, der Patient sei damals, vier Jahre nach seiner Geburt, doch zu jung gewesen, um sich bereits eine Wiedergeburt zu wünschen. Aber dieses letztere Argument muß ich doch zurückziehen; meine eigenen Beobachtungen beweisen, daß man die Kinder unterschätzt hat, und daß man nicht mehr weiß, was man ihnen zutrauen darf.[¹](#freud-12-03-0341)
+Das wäre alles gut und schön, wenn der Unglückliche nur nicht schon mit vier Jahren einen Traum gehabt hätte, mit dem seine Neurose begann, der durch die Erzählung des Großvaters vom Schneider und vom Wolf angeregt wurde, und dessen Deutung die Annahme einer solchen Urszene notwendig macht. An diesen kleinlichen, aber unantastbaren Tatsachen scheitern leider die Erleichterungen, die uns die Theorien von Jung und Adler verschaffen wollen. Wie die Sachen liegen, scheint mir die Wiedergeburtsphantasie eher ein Abkömmling der Urszene, als umgekehrt die Urszene eine Spiegelung der Wiedergeburtsphantasie zu sein. Vielleicht darf man auch annehmen, der Patient sei damals, vier Jahre nach seiner Geburt, doch zu jung gewesen, um sich bereits eine Wiedergeburt zu wünschen. Aber dieses letztere Argument muß ich doch zurückziehen; meine eigenen Beobachtungen beweisen, daß man die Kinder unterschätzt hat, und daß man nicht mehr weiß, was man ihnen zutrauen darf.[⁵³](#freud-12-03-0341)
 
 <!-- id: freud-12-03-0341 -->
 
@@ -3309,9 +3326,11 @@ Das wäre alles gut und schön, wenn der Unglückliche nur nicht schon mit vier 
 <!-- gw-status: read -->
 <!-- gw-order: 289 -->
 <!-- gw-note-anchor: freud-12-03-0226 -->
+<!-- gw-note-number: 53 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0226) Ich gebe zu, daß diese Frage die heikelste der ganzen analytischen Lehre ist. Ich habe nicht der Mitteilungen von Adler oder Jung bedurft, um mich mit der Möglichkeit kritisch zu beschäftigen, daß die von der Analyse behaupteten, vergessenen Kindheitserlebnisse — in unwahrscheinlich früher Kindheit erlebt! — vielmehr auf Phantasien beruhen, die bei späten Anlässen geschaffen werden, und daß man überall dort die Äußerung eines konstitutionellen Moments oder einer phylogenetisch erhaltenen Disposition anzunehmen habe, wo man die Nachwirkung eines solchen infantilen Eindrucks in den Analysen zu finden glaubt. Im Gegenteile, kein Zweifel hat mich mehr in Anspruch genommen, keine andere Unsicherheit entschiedener von Publikationen zurückgehalten. Sowohl die Rolle der Phantasien für die Symptombildung als auch das „Zurückphantasieren“ von späten Anregungen her in die Kindheit und das nachträgliche Sexualisieren derselben habe ich als erster kennen gelehrt, worauf keiner der Gegner hingewiesen hat. (Siehe Traumdeutung, I. Auflage, S. 49, &#91;Bd. II/III dieser Gesamtausgabe&#93; und Bemerkungen über einen Fall von Zwangsneurose‘ 1908 &#91;Bd. VII, S. 381&#93;). Wenn ich dennoch die schwierigere und unwahrscheinlichere Auffassung als die meinige festgehalten habe, so geschah es mit Argumenten, wie sie der hier beschriebene Fall oder jede andere infantile Neurose dem Untersucher aufdrängen und die ich jetzt neuerdings den Lesern zur Entscheidung vorlege.
+> [53)](#freud-12-03-0226) Ich gebe zu, daß diese Frage die heikelste der ganzen analytischen Lehre ist. Ich habe nicht der Mitteilungen von Adler oder Jung bedurft, um mich mit der Möglichkeit kritisch zu beschäftigen, daß die von der Analyse behaupteten, vergessenen Kindheitserlebnisse — in unwahrscheinlich früher Kindheit erlebt! — vielmehr auf Phantasien beruhen, die bei späten Anlässen geschaffen werden, und daß man überall dort die Äußerung eines konstitutionellen Moments oder einer phylogenetisch erhaltenen Disposition anzunehmen habe, wo man die Nachwirkung eines solchen infantilen Eindrucks in den Analysen zu finden glaubt. Im Gegenteile, kein Zweifel hat mich mehr in Anspruch genommen, keine andere Unsicherheit entschiedener von Publikationen zurückgehalten. Sowohl die Rolle der Phantasien für die Symptombildung als auch das „Zurückphantasieren“ von späten Anregungen her in die Kindheit und das nachträgliche Sexualisieren derselben habe ich als erster kennen gelehrt, worauf keiner der Gegner hingewiesen hat. (Siehe Traumdeutung, I. Auflage, S. 49, &#91;Bd. II/III dieser Gesamtausgabe&#93; und Bemerkungen über einen Fall von Zwangsneurose‘ 1908 &#91;Bd. VII, S. 381&#93;). Wenn ich dennoch die schwierigere und unwahrscheinlichere Auffassung als die meinige festgehalten habe, so geschah es mit Argumenten, wie sie der hier beschriebene Fall oder jede andere infantile Neurose dem Untersucher aufdrängen und die ich jetzt neuerdings den Lesern zur Entscheidung vorlege.
 
 <!-- id: freud-12-03-0342 -->
 
@@ -3564,7 +3583,7 @@ Ich kann mir vorstellen, welche Schwierigkeiten die ungewohnte, aber unerläßli
 <!-- gw-order: 312 -->
 <!-- gw-type: body -->
 
-Fassen wir nun die Phobie ins Auge. Sie ist auf dem Niveau der genitalen Organisation entstanden, zeigt uns den relativ einfachen Mechanismus einer Angsthysterie. Das Ich schützt sich durch Angstentwicklung vor dem, was es als übermächtige Gefahr wertet, vor der homosexuellen Befriedigung. Doch hinterläßt der Verdrängungsvorgang eine nicht zu übersehende Spur. Das Objekt, an das sich das gefürchtete Sexualziel geknüpft hat, muß sich vor dem Bewußtsein durch ein anderes vertreten lassen. Nicht die Angst vor dem Vater, sondern die vor dem Wolf wird bewußt. Es bleibt auch nicht bei der Bildung der Phobie mit dem einen Inhalt. Der Wolf ersetzt sich eine ganze Weile später durch den Löwen. Mit den sadistischen Regungen gegen die kleinen Tiere konkurriert eine Phobie vor ihnen als Vertreter der Nebenbuhler, der möglichen kleinen Kinder. Besonders interessant ist die Entstehung der Schmetterlingsphobie. Es ist wie eine Wiederholung des Mechanismus, der im Traum die Wolfsphobie erzeugt hat. Durch eine zufällige Anregung wird ein altes Erlebnis aktiviert, die Szene mit Gruscha, deren Kastrationsdrohung nachträglich zur Wirkung kommt, während sie. als sie vorfiel, ohne Eindruck geblieben war.[¹](#freud-12-03-0344)
+Fassen wir nun die Phobie ins Auge. Sie ist auf dem Niveau der genitalen Organisation entstanden, zeigt uns den relativ einfachen Mechanismus einer Angsthysterie. Das Ich schützt sich durch Angstentwicklung vor dem, was es als übermächtige Gefahr wertet, vor der homosexuellen Befriedigung. Doch hinterläßt der Verdrängungsvorgang eine nicht zu übersehende Spur. Das Objekt, an das sich das gefürchtete Sexualziel geknüpft hat, muß sich vor dem Bewußtsein durch ein anderes vertreten lassen. Nicht die Angst vor dem Vater, sondern die vor dem Wolf wird bewußt. Es bleibt auch nicht bei der Bildung der Phobie mit dem einen Inhalt. Der Wolf ersetzt sich eine ganze Weile später durch den Löwen. Mit den sadistischen Regungen gegen die kleinen Tiere konkurriert eine Phobie vor ihnen als Vertreter der Nebenbuhler, der möglichen kleinen Kinder. Besonders interessant ist die Entstehung der Schmetterlingsphobie. Es ist wie eine Wiederholung des Mechanismus, der im Traum die Wolfsphobie erzeugt hat. Durch eine zufällige Anregung wird ein altes Erlebnis aktiviert, die Szene mit Gruscha, deren Kastrationsdrohung nachträglich zur Wirkung kommt, während sie. als sie vorfiel, ohne Eindruck geblieben war.[⁵⁴](#freud-12-03-0344)
 
 <!-- id: freud-12-03-0344 -->
 
@@ -3574,9 +3593,11 @@ Fassen wir nun die Phobie ins Auge. Sie ist auf dem Niveau der genitalen Organis
 <!-- gw-status: read -->
 <!-- gw-order: 313 -->
 <!-- gw-note-anchor: freud-12-03-0248 -->
+<!-- gw-note-number: 54 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0248) Die Gruschaszene war, wie erwähnt, eine spontane Erinnerungsleistung des Patienten, an welcher eine Konstruktion oder Anregung des Arztes keinen Anteil hatte; die Lücke in ihr wurde von der Analyse in einer Weise ausgefüllt, die tadellos genannt werden muß, wenn man auf die Arbeitsweise der Analyse überhaupt Wert legt. Eine rationalistische Aufklärung dieser Phobie könnte nur sagen: Es sei nichts Ungewöhnliches, daß ein zur Ängstlichkeit disponiertes Kind auch einmal vor einem gelbstreifigen Schmetterling einen Angstanfall bekomme, wahrscheinlich infolge einer ererbten Angstneigung. (Vgl. Stanley Hall, A synthetic genetic study of fear. Amer. J. of Psychology XXV, 1914). In Unwissenheit dieser Ursache suche es nun nach einer Kindheitsanküpfung für diese Angst und benütze den Zufall der Namensgleichheit und der Wiederkehr der Streifen, um sich die Phantasie eines Abenteuers mit dem noch erinnerten Kindermädchen zu konstruieren. Wenn aber die Nebensachen der an sich harmlosen Begebenheit, Aufwaschen, Kübel, Besen im späteren Leben die Macht zeigen, dauernd und zwanghaft die Objektwahl des Menschen zu bestimmen, so fällt der Schmetterlingsphobie eine unbegreifliche Bedeutung zu. Der Sachverhalt wird mindestens ebenso merkwürdig wie der von mir behauptete, und der Gewinn aus der rationalistischen Auffassung dieser Szenen ist zerronnen. Die Gruschaszene wird uns also besonders wertvoll, da wir an ihr unser Urteil über die minder gesicherte Urszene vorbereiten können.
+> [54)](#freud-12-03-0248) Die Gruschaszene war, wie erwähnt, eine spontane Erinnerungsleistung des Patienten, an welcher eine Konstruktion oder Anregung des Arztes keinen Anteil hatte; die Lücke in ihr wurde von der Analyse in einer Weise ausgefüllt, die tadellos genannt werden muß, wenn man auf die Arbeitsweise der Analyse überhaupt Wert legt. Eine rationalistische Aufklärung dieser Phobie könnte nur sagen: Es sei nichts Ungewöhnliches, daß ein zur Ängstlichkeit disponiertes Kind auch einmal vor einem gelbstreifigen Schmetterling einen Angstanfall bekomme, wahrscheinlich infolge einer ererbten Angstneigung. (Vgl. Stanley Hall, A synthetic genetic study of fear. Amer. J. of Psychology XXV, 1914). In Unwissenheit dieser Ursache suche es nun nach einer Kindheitsanküpfung für diese Angst und benütze den Zufall der Namensgleichheit und der Wiederkehr der Streifen, um sich die Phantasie eines Abenteuers mit dem noch erinnerten Kindermädchen zu konstruieren. Wenn aber die Nebensachen der an sich harmlosen Begebenheit, Aufwaschen, Kübel, Besen im späteren Leben die Macht zeigen, dauernd und zwanghaft die Objektwahl des Menschen zu bestimmen, so fällt der Schmetterlingsphobie eine unbegreifliche Bedeutung zu. Der Sachverhalt wird mindestens ebenso merkwürdig wie der von mir behauptete, und der Gewinn aus der rationalistischen Auffassung dieser Szenen ist zerronnen. Die Gruschaszene wird uns also besonders wertvoll, da wir an ihr unser Urteil über die minder gesicherte Urszene vorbereiten können.
 
 <!-- id: freud-12-03-0249 -->
 
@@ -3620,18 +3641,7 @@ Nun soll es uns auch nicht am Mute mangeln, die noch komplizierteren Verhältnis
 <!-- gw-order: 317 -->
 <!-- gw-type: body -->
 
-Die Verwandlung geschieht nicht spontan, durch innere Fortentwicklung, sondern durch fremden Einfluß von außen. Ihr sichtbarer Erfolg ist, daß das im Vordergrund stehende Verhältnis zum Vater, welches bisher in der Wolfsphobie Ausdruck gefunden hatte, sich nun in Zwangsfrömmigkeit äußert. Ich kann es nicht unterlassen, darauf hinzuweisen, daß der Vorgang bei diesem Patienten eine unzweideutige Bestätigung einer Behauptung liefert, die ich in „Totem und Tabu“ über das Verhältnis des Totemtieres zur Gottheit aufgestellt habe.[¹](#freud-12-03-0345) Ich entschied mich dort dafür, daß die Gottesvorstellung nicht eine Fortentwicklung des Totem sei, sondern sich unabhängig von ihm aus der gemeinsamen Wurzel beider zu seiner Ablösung erhebe. Der Totem sei der erste Vaterersatz, der Gott aber ein späterer, in dem der Vater seine menschliche Gestalt wiedergewinne. So finden wir es auch bei unserem Patienten. Er macht in der Wolfsphobie das Stadium des totemistischen Vaterersatzes durch, welches nun abbricht und infolge neuer Relationen zwischen ihm und dem Vater durch eine Phase von religiöser Frömmigkeit ersetzt wird.
-
-<!-- id: freud-12-03-0253 -->
-
-<a id="freud-12-03-0253"></a>
-
-<!-- gw-pages: 149,150 -->
-<!-- gw-status: read -->
-<!-- gw-order: 318 -->
-<!-- gw-type: body -->
-
-Der Einfluß, welcher diese Wandlung hervorruft, ist die durch die Mutter vermittelte Bekanntschaft mit den Lehren der Religion und mit der heiligen Geschichte. Das Ergebnis wird das von der Erziehung gewünschte. Der sadistisch-masochistischen Sexualorganisation wird ein langsames Ende bereitet, die Wolfsphobie verschwindet rasch, an Stelle der Angstablehnung der Sexualität tritt eine höhere Form der Unterdrückung derselben. Die Frömmigkeit wird zur herrschenden Macht im Leben des Kindes. Allein diese Überwindungen gehen nicht ohne Kämpfe vor sich, als deren Zeichen die blasphemischen Gedanken erscheinen, und als deren Folge eine zwanghafte Übertreibung des religiösen Zeremoniells sich festsetzt.
+Die Verwandlung geschieht nicht spontan, durch innere Fortentwicklung, sondern durch fremden Einfluß von außen. Ihr sichtbarer Erfolg ist, daß das im Vordergrund stehende Verhältnis zum Vater, welches bisher in der Wolfsphobie Ausdruck gefunden hatte, sich nun in Zwangsfrömmigkeit äußert. Ich kann es nicht unterlassen, darauf hinzuweisen, daß der Vorgang bei diesem Patienten eine unzweideutige Bestätigung einer Behauptung liefert, die ich in „Totem und Tabu“ über das Verhältnis des Totemtieres zur Gottheit aufgestellt habe.[⁵⁵](#freud-12-03-0345) Ich entschied mich dort dafür, daß die Gottesvorstellung nicht eine Fortentwicklung des Totem sei, sondern sich unabhängig von ihm aus der gemeinsamen Wurzel beider zu seiner Ablösung erhebe. Der Totem sei der erste Vaterersatz, der Gott aber ein späterer, in dem der Vater seine menschliche Gestalt wiedergewinne. So finden wir es auch bei unserem Patienten. Er macht in der Wolfsphobie das Stadium des totemistischen Vaterersatzes durch, welches nun abbricht und infolge neuer Relationen zwischen ihm und dem Vater durch eine Phase von religiöser Frömmigkeit ersetzt wird.
 
 <!-- id: freud-12-03-0345 -->
 
@@ -3639,11 +3649,24 @@ Der Einfluß, welcher diese Wandlung hervorruft, ist die durch die Mutter vermit
 
 <!-- gw-pages: 149 -->
 <!-- gw-status: read -->
-<!-- gw-order: 319 -->
+<!-- gw-order: 318 -->
 <!-- gw-note-anchor: freud-12-03-0252 -->
+<!-- gw-note-number: 55 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0252) Totem und Tabu, p. 137, 1913. &#91;Enthalten in Bd. IX. der Gesamtausgabe.&#93;
+> [55)](#freud-12-03-0252) Totem und Tabu, p. 137, 1913. &#91;Enthalten in Bd. IX. der Gesamtausgabe.&#93;
+
+<!-- id: freud-12-03-0253 -->
+
+<a id="freud-12-03-0253"></a>
+
+<!-- gw-pages: 149,150 -->
+<!-- gw-status: read -->
+<!-- gw-order: 319 -->
+<!-- gw-type: body -->
+
+Der Einfluß, welcher diese Wandlung hervorruft, ist die durch die Mutter vermittelte Bekanntschaft mit den Lehren der Religion und mit der heiligen Geschichte. Das Ergebnis wird das von der Erziehung gewünschte. Der sadistisch-masochistischen Sexualorganisation wird ein langsames Ende bereitet, die Wolfsphobie verschwindet rasch, an Stelle der Angstablehnung der Sexualität tritt eine höhere Form der Unterdrückung derselben. Die Frömmigkeit wird zur herrschenden Macht im Leben des Kindes. Allein diese Überwindungen gehen nicht ohne Kämpfe vor sich, als deren Zeichen die blasphemischen Gedanken erscheinen, und als deren Folge eine zwanghafte Übertreibung des religiösen Zeremoniells sich festsetzt.
 
 <!-- id: freud-12-03-0254 -->
 
@@ -3698,7 +3721,7 @@ Einen zweiten Angriffspunkt bot ihm die Tatsache, daß die Religionslehre selbst
 <!-- gw-order: 324 -->
 <!-- gw-type: body -->
 
-Die Entstehung der Zwangsneurose auf dem Boden der sadistisch-analen Sexualorganisation bestätigt im ganzen, was ich an anderer Stelle „über die Disposition zur Zwangsneurose“[¹](#freud-12-03-0346) ausgeführt habe. Aber der vorherige Bestand einer starken Hysterie macht unseren Fall in dieser Hinsicht undurchsichtiger. Ich will die Übersicht über die Sexualentwicklung unseres Kranken beschließen, indem ich ein kurzes Streiflicht auf deren spätere Wandlungen werfe. Mit den Pubertätsjahren trat bei ihm die normal zu nennende, stark sinnliche, männliche Strömung mit dem Sexualziel der Genitalorganisation auf, deren Schicksale die Zeit bis zu seiner Späterkrankung füllen. Sie knüpfte direkt an die Gruschaszene an, entlehnte von ihr den Charakter zwanghafter, anfallsweise kommender und schwindender Verliebtheit und hatte mit den Hemmungen zu kämpfen, die von den Resten der infantilen Neurosen ausgingen. Mit einem gewaltsamen Durchbruch zum Weib hatte er sich endlich die volle Männlichkeit erkämpft; dies Sexualobjekt wurde von nun an festgehalten, aber er wurde des Besitzes nicht froh, denn eine starke, nun völlig unbewußte Hinneigung zum Manne, die alle Kräfte der früheren Phasen in sich vereinigte, zog ihn immer wieder vom weiblichen Objekt ab und nötigte ihn, in den Zwischenzeiten die Abhängigkeit vom Weib zu übertreiben. Er legte der Kur die Klage vor, daß er es beim Weibe nicht aushalten könne, und alle Arbeit richtete sich darauf, sein ihm unbewußtes Verhältnis zum Manne aufzudecken. Seine Kindheit war, um es formelhaft zusammenzufassen, durch das Schwanken zwischen Aktivität und Passivität ausgezeichnet gewesen, seine Pubertätszeit durch das Ringen um die Männlichkeit, und die Zeit von seiner Erkrankung an durch den Kampf um das Objekt der männlichen Strebung. Der Anlaß seiner Erkrankung fällt nicht unter die „neurotischen Erkrankungstypen“, die ich als Spezialfälle der „Versagung“ zusammenfassen konnte,[¹](#freud-12-03-0347) und macht so auf eine Lücke in dieser Reihenbildung aufmerksam. Er brach zusammen, als eine organische Affektion des Genitales seine Kastrationsangst aufleben machte, seinem Narzißmus Abbruch tat und ihn zwang, die Erwartung einer persönlichen Bevorzugung durch das Schicksal aufzugeben. Er erkrankte also an einer narzißtischen „Versagung“. Diese Überstärke seines Narzißmus stand in vollem Einklang mit den anderen Anzeichen einer gehemmten Sexualentwicklung, daß seine heterosexuelle Liebeswahl bei aller Energie so wenig psychische Strebungen in sich konzentrierte, und daß die homosexuelle Einstellung, die dem Narzißmus um so vieles näher liegt, sich als unbewußte Macht bei ihm mit solcher Zähigkeit behauptet hatte. Natürlich kann die psychoanalytische Kur bei solchen Störungen nicht einen momentanen Umschwung und eine Gleichstellung mit einer normalen Entwicklung herbeiführen, sondern nur die Hindernisse beseitigen und die Wege gangbar machen, damit die Einflüsse des Lebens die Entwicklung nach den besseren Richtungen durchsetzen können.
+Die Entstehung der Zwangsneurose auf dem Boden der sadistisch-analen Sexualorganisation bestätigt im ganzen, was ich an anderer Stelle „über die Disposition zur Zwangsneurose“[⁵⁶](#freud-12-03-0346) ausgeführt habe. Aber der vorherige Bestand einer starken Hysterie macht unseren Fall in dieser Hinsicht undurchsichtiger. Ich will die Übersicht über die Sexualentwicklung unseres Kranken beschließen, indem ich ein kurzes Streiflicht auf deren spätere Wandlungen werfe. Mit den Pubertätsjahren trat bei ihm die normal zu nennende, stark sinnliche, männliche Strömung mit dem Sexualziel der Genitalorganisation auf, deren Schicksale die Zeit bis zu seiner Späterkrankung füllen. Sie knüpfte direkt an die Gruschaszene an, entlehnte von ihr den Charakter zwanghafter, anfallsweise kommender und schwindender Verliebtheit und hatte mit den Hemmungen zu kämpfen, die von den Resten der infantilen Neurosen ausgingen. Mit einem gewaltsamen Durchbruch zum Weib hatte er sich endlich die volle Männlichkeit erkämpft; dies Sexualobjekt wurde von nun an festgehalten, aber er wurde des Besitzes nicht froh, denn eine starke, nun völlig unbewußte Hinneigung zum Manne, die alle Kräfte der früheren Phasen in sich vereinigte, zog ihn immer wieder vom weiblichen Objekt ab und nötigte ihn, in den Zwischenzeiten die Abhängigkeit vom Weib zu übertreiben. Er legte der Kur die Klage vor, daß er es beim Weibe nicht aushalten könne, und alle Arbeit richtete sich darauf, sein ihm unbewußtes Verhältnis zum Manne aufzudecken. Seine Kindheit war, um es formelhaft zusammenzufassen, durch das Schwanken zwischen Aktivität und Passivität ausgezeichnet gewesen, seine Pubertätszeit durch das Ringen um die Männlichkeit, und die Zeit von seiner Erkrankung an durch den Kampf um das Objekt der männlichen Strebung. Der Anlaß seiner Erkrankung fällt nicht unter die „neurotischen Erkrankungstypen“, die ich als Spezialfälle der „Versagung“ zusammenfassen konnte,[⁵⁷](#freud-12-03-0347) und macht so auf eine Lücke in dieser Reihenbildung aufmerksam. Er brach zusammen, als eine organische Affektion des Genitales seine Kastrationsangst aufleben machte, seinem Narzißmus Abbruch tat und ihn zwang, die Erwartung einer persönlichen Bevorzugung durch das Schicksal aufzugeben. Er erkrankte also an einer narzißtischen „Versagung“. Diese Überstärke seines Narzißmus stand in vollem Einklang mit den anderen Anzeichen einer gehemmten Sexualentwicklung, daß seine heterosexuelle Liebeswahl bei aller Energie so wenig psychische Strebungen in sich konzentrierte, und daß die homosexuelle Einstellung, die dem Narzißmus um so vieles näher liegt, sich als unbewußte Macht bei ihm mit solcher Zähigkeit behauptet hatte. Natürlich kann die psychoanalytische Kur bei solchen Störungen nicht einen momentanen Umschwung und eine Gleichstellung mit einer normalen Entwicklung herbeiführen, sondern nur die Hindernisse beseitigen und die Wege gangbar machen, damit die Einflüsse des Lebens die Entwicklung nach den besseren Richtungen durchsetzen können.
 
 <!-- id: freud-12-03-0346 -->
 
@@ -3708,20 +3731,11 @@ Die Entstehung der Zwangsneurose auf dem Boden der sadistisch-analen Sexualorgan
 <!-- gw-status: read -->
 <!-- gw-order: 325 -->
 <!-- gw-note-anchor: freud-12-03-0258 -->
+<!-- gw-note-number: 56 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0258) Internat. Zeitschrift für ärztliche Psychoanalyse, I. Band, 1913, S. 525 ff. &#91;Enthalten im Bd. VIII. dieser Gesamtausgabe.&#93;
-
-<!-- id: freud-12-03-0259 -->
-
-<a id="freud-12-03-0259"></a>
-
-<!-- gw-pages: 154,155 -->
-<!-- gw-status: read -->
-<!-- gw-order: 326 -->
-<!-- gw-type: body -->
-
-Als Besonderheiten seines psychischen Wesens, die von der psychoanalytischen Kur aufgedeckt, aber nicht weiter aufgeklärt und dementsprechend auch nicht unmittelbar beeinflußt werden konnten, stelle ich zusammen: die bereits besprochene Zähigkeit der Fixierung, die außerordentliche Ausbildung der Ambivalenzneigung, und als dritten Zug einer archaisch zu nennenden Konstitution die Fähigkeit, die verschiedenartigsten und widersprechendsten libidinösen Besetzungen alle nebeneinander funktionsfähig zu erhalten. Das beständige Schwanken zwischen denselben, durch welches Erledigung und Fortschritt lange Zeit ausgeschlossen erschienen, beherrschten das Krankheitsbild der Spätzeit, das ich ja hier nur streifen konnte. Ohne allen Zweifel war dies ein Zug aus der Charakteristik des Unbewußten, der sich bei ihm in die bewußt gewordenen Vorgänge fortgesetzt hatte; aber er zeigte sich nur an den Ergebnissen affektiver Regungen, auf rein logischen Gebieten bewies er vielmehr ein besonderes Geschick in der Aufspürung von Widersprüchen und Unverträglichkeiten. So empfing man von seinem Seelenleben einen Eindruck, wie ihn die altägyptische Religion macht, die dadurch für uns so unvorstellbar wird, daß sie die Entwicklungsstufen neben den Endprodukten konserviert, die ältesten Götter und Gottesbedeutungen wie die jüngsten fortsetzt, in eine Fläche ausbreitet, was in anderen Entwicklungen zu einem Tiefengebilde wird.
+> [56)](#freud-12-03-0258) Internat. Zeitschrift für ärztliche Psychoanalyse, I. Band, 1913, S. 525 ff. &#91;Enthalten im Bd. VIII. dieser Gesamtausgabe.&#93;
 
 <!-- id: freud-12-03-0347 -->
 
@@ -3729,11 +3743,24 @@ Als Besonderheiten seines psychischen Wesens, die von der psychoanalytischen Kur
 
 <!-- gw-pages: 154 -->
 <!-- gw-status: read -->
-<!-- gw-order: 327 -->
+<!-- gw-order: 326 -->
 <!-- gw-note-anchor: freud-12-03-0258 -->
+<!-- gw-note-number: 57 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0258) Zentralblatt für Psychoanalyse, II, 6, 1912. &#91;Über neurotische Erkrankungstypen. Enthalten in Bd. VIII. dieser Gesamtausgabe.&#93;
+> [57)](#freud-12-03-0258) Zentralblatt für Psychoanalyse, II, 6, 1912. &#91;Über neurotische Erkrankungstypen. Enthalten in Bd. VIII. dieser Gesamtausgabe.&#93;
+
+<!-- id: freud-12-03-0259 -->
+
+<a id="freud-12-03-0259"></a>
+
+<!-- gw-pages: 154,155 -->
+<!-- gw-status: read -->
+<!-- gw-order: 327 -->
+<!-- gw-type: body -->
+
+Als Besonderheiten seines psychischen Wesens, die von der psychoanalytischen Kur aufgedeckt, aber nicht weiter aufgeklärt und dementsprechend auch nicht unmittelbar beeinflußt werden konnten, stelle ich zusammen: die bereits besprochene Zähigkeit der Fixierung, die außerordentliche Ausbildung der Ambivalenzneigung, und als dritten Zug einer archaisch zu nennenden Konstitution die Fähigkeit, die verschiedenartigsten und widersprechendsten libidinösen Besetzungen alle nebeneinander funktionsfähig zu erhalten. Das beständige Schwanken zwischen denselben, durch welches Erledigung und Fortschritt lange Zeit ausgeschlossen erschienen, beherrschten das Krankheitsbild der Spätzeit, das ich ja hier nur streifen konnte. Ohne allen Zweifel war dies ein Zug aus der Charakteristik des Unbewußten, der sich bei ihm in die bewußt gewordenen Vorgänge fortgesetzt hatte; aber er zeigte sich nur an den Ergebnissen affektiver Regungen, auf rein logischen Gebieten bewies er vielmehr ein besonderes Geschick in der Aufspürung von Widersprüchen und Unverträglichkeiten. So empfing man von seinem Seelenleben einen Eindruck, wie ihn die altägyptische Religion macht, die dadurch für uns so unvorstellbar wird, daß sie die Entwicklungsstufen neben den Endprodukten konserviert, die ältesten Götter und Gottesbedeutungen wie die jüngsten fortsetzt, in eine Fläche ausbreitet, was in anderen Entwicklungen zu einem Tiefengebilde wird.
 
 <!-- id: freud-12-03-0260 -->
 
@@ -3755,7 +3782,35 @@ Ich habe nun zu Ende gebracht, was ich über diesen Krankheitsfall mitteilen wol
 <!-- gw-order: 329 -->
 <!-- gw-type: body -->
 
-Das zweite Problem liegt von diesem nicht fernab, es ist aber ungleich bedeutsamer. Wenn man das Verhalten des vierjährigen Kindes gegen die reaktivierte Urszene in Betracht zieht,[¹](#freud-12-03-0348) ja wenn man nur an die weit einfacheren Reaktionen des $1\frac{1}{2}$jährigen Kindes beim Erleben dieser Szene denkt, kann man die Auffassung schwer von sich weisen, daß eine Art von schwer bestimmbarem Wissen, etwas wie eine Vorbereitung zum Verständnis, beim Kinde dabei mitwirkt.[²](#freud-12-03-0349) Worin dies bestehen mag, entzieht sich jeder Vorstellung; wir haben nur die eine ausgezeichnete Analogie mit dem weitgehenden instinktiven Wissen der Tiere zur Verfügung.
+Das zweite Problem liegt von diesem nicht fernab, es ist aber ungleich bedeutsamer. Wenn man das Verhalten des vierjährigen Kindes gegen die reaktivierte Urszene in Betracht zieht,[⁵⁸](#freud-12-03-0348) ja wenn man nur an die weit einfacheren Reaktionen des $1\frac{1}{2}$jährigen Kindes beim Erleben dieser Szene denkt, kann man die Auffassung schwer von sich weisen, daß eine Art von schwer bestimmbarem Wissen, etwas wie eine Vorbereitung zum Verständnis, beim Kinde dabei mitwirkt.[⁵⁹](#freud-12-03-0349) Worin dies bestehen mag, entzieht sich jeder Vorstellung; wir haben nur die eine ausgezeichnete Analogie mit dem weitgehenden instinktiven Wissen der Tiere zur Verfügung.
+
+<!-- id: freud-12-03-0348 -->
+
+<a id="freud-12-03-0348"></a>
+
+<!-- gw-pages: 156 -->
+<!-- gw-status: read -->
+<!-- gw-order: 330 -->
+<!-- gw-note-anchor: freud-12-03-0261 -->
+<!-- gw-note-number: 58 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [58)](#freud-12-03-0261) Ich darf davon absehen, daß dies Verhalten erst zwei Dezennien später in Worte gefaßt werden konnte, denn alle Wirkungen, die wir von der Szene ableiten, haben sich ja in Form von Symptomen, Zwängen usw. bereits in der Kindheit und lange vor der Analyse geäußert. Dabei ist es gleichgültig, ob man sie als Urszene oder als Urphantasie gelten lassen will.
+
+<!-- id: freud-12-03-0349 -->
+
+<a id="freud-12-03-0349"></a>
+
+<!-- gw-pages: 156 -->
+<!-- gw-status: read -->
+<!-- gw-order: 331 -->
+<!-- gw-note-anchor: freud-12-03-0261 -->
+<!-- gw-note-number: 59 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [59)](#freud-12-03-0261) Von neuem muß ich betonen, daß diese Überlegungen müßig wären, wenn Traum und Neurose nicht der Kindheitszeit selbst angehörten.
 
 <!-- id: freud-12-03-0262 -->
 
@@ -3763,7 +3818,7 @@ Das zweite Problem liegt von diesem nicht fernab, es ist aber ungleich bedeutsam
 
 <!-- gw-pages: 156 -->
 <!-- gw-status: read -->
-<!-- gw-order: 330 -->
+<!-- gw-order: 332 -->
 <!-- gw-type: body -->
 
 Gäbe es einen solchen instinktiven Besitz auch beim Menschen, so wäre es nicht zu verwundern, wenn er die Vorgänge des Sexuallebens ganz besonders beträfe, wenngleich er auf sie keineswegs beschränkt sein kann. Dieses Instinktive wäre der Kern des Unbewußten, eine primitive Geistestätigkeit, die später durch die zu erwerbende Menschheitsvernunft entthront und überlagert wird, aber so oft, vielleicht bei allen, die Kraft behält, höhere seelische Vorgänge zu sich herabzuziehen. Die Verdrängung wäre die Rückkehr zu dieser instinktiven Stufe, und der Mensch würde so mit seiner Fähigkeit zur Neurose seine große Neuerwerbung bezahlen und durch die Möglichkeit der Neurosen die Existenz der früheren instinktartigen Vorstufe bezeugen. Die Bedeutung der frühen Kindheitstraumen läge aber darin, daß sie diesem Unbewußten einen Stoff zuführen, der es gegen die Aufzehrung durch die nachfolgende Entwicklung schützt.
@@ -3774,34 +3829,10 @@ Gäbe es einen solchen instinktiven Besitz auch beim Menschen, so wäre es nicht
 
 <!-- gw-pages: 156,157 -->
 <!-- gw-status: read -->
-<!-- gw-order: 331 -->
+<!-- gw-order: 333 -->
 <!-- gw-type: body -->
 
-Ich weiß, daß ähnliche Gedanken, die das hereditäre, phylogenetisch erworbene Moment im Seelenleben betonen, von verschiedenen Seiten ausgesprochen worden sind, ja ich meine, daß man allzu bereit war, ihnen einen Platz in der psychoanalytischen Würdigung einzuräumen. Sie erscheinen mir erst zulässig, wenn die Psychoanalyse in Einhaltung des korrekten Instanzenzuges auf die Spuren des Ererbten gerät, nachdem sie durch die Schichtung des individuell Erworbenen hindurchgedrungen ist.[¹](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0348 -->
-
-<a id="freud-12-03-0348"></a>
-
-<!-- gw-pages: 156 -->
-<!-- gw-status: read -->
-<!-- gw-order: 332 -->
-<!-- gw-note-anchor: freud-12-03-0261 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-03-0261) Ich darf davon absehen, daß dies Verhalten erst zwei Dezennien später in Worte gefaßt werden konnte, denn alle Wirkungen, die wir von der Szene ableiten, haben sich ja in Form von Symptomen, Zwängen usw. bereits in der Kindheit und lange vor der Analyse geäußert. Dabei ist es gleichgültig, ob man sie als Urszene oder als Urphantasie gelten lassen will.
-
-<!-- id: freud-12-03-0349 -->
-
-<a id="freud-12-03-0349"></a>
-
-<!-- gw-pages: 156 -->
-<!-- gw-status: read -->
-<!-- gw-order: 333 -->
-<!-- gw-note-anchor: freud-12-03-0261 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-12-03-0261) Von neuem muß ich betonen, daß diese Überlegungen müßig wären, wenn Traum und Neurose nicht der Kindheitszeit selbst angehörten.
+Ich weiß, daß ähnliche Gedanken, die das hereditäre, phylogenetisch erworbene Moment im Seelenleben betonen, von verschiedenen Seiten ausgesprochen worden sind, ja ich meine, daß man allzu bereit war, ihnen einen Platz in der psychoanalytischen Würdigung einzuräumen. Sie erscheinen mir erst zulässig, wenn die Psychoanalyse in Einhaltung des korrekten Instanzenzuges auf die Spuren des Ererbten gerät, nachdem sie durch die Schichtung des individuell Erworbenen hindurchgedrungen ist.[⁶⁰](#freud-12-03-0350)
 
 <!-- id: freud-12-03-0350 -->
 
@@ -3811,233 +3842,134 @@ Ich weiß, daß ähnliche Gedanken, die das hereditäre, phylogenetisch erworben
 <!-- gw-status: read -->
 <!-- gw-order: 334 -->
 <!-- gw-note-anchor: freud-12-03-0263 -->
+<!-- gw-note-number: 60 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-03-0263) &#91;Zusatz 1923:&#93; Ich stelle hier nochmals die Chronologie der in dieser Geschichte erwähnten Begebenheiten zusammen:
-
-<!-- gw-navigation -->
-[↪](#freud-12-03-0351) [↪](#freud-12-03-0352) [↪](#freud-12-03-0353) [↪](#freud-12-03-0354) [↪](#freud-12-03-0355) [↪](#freud-12-03-0356) [↪](#freud-12-03-0357) [↪](#freud-12-03-0358) [↪](#freud-12-03-0359) [↪](#freud-12-03-0360) [↪](#freud-12-03-0361) [↪](#freud-12-03-0362) [↪](#freud-12-03-0363) [↪](#freud-12-03-0364)
-
-<!-- id: freud-12-03-0351 -->
-
-<a id="freud-12-03-0351"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 335 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> Geboren am Weihnachtstag.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0352 -->
-
-<a id="freud-12-03-0352"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 336 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> $1\frac{1}{2}$ Jahre: Malaria. Beobachtung des Koitus der Eltern oder jenes Beisammenseins derselben, in das er später die Koitusphantasie eintrug.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0353 -->
-
-<a id="freud-12-03-0353"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 337 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> Kurz vor $2\frac{1}{2}$ Jahren: Szene mit Gruscha.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0354 -->
-
-<a id="freud-12-03-0354"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 338 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> $2\frac{1}{2}$ Jahre: Deckerinnerung an Abreise der Eltern mit Schwester. Sie zeigt ihn allein mit der Nanja und verleugnet so Gruscha und Schwester.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0355 -->
-
-<a id="freud-12-03-0355"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 339 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> Vor $3\frac{1}{4}$ Jahren: Klage der Mutter vor dem Arzt.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0356 -->
-
-<a id="freud-12-03-0356"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 340 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> $3\frac{1}{4}$ Jahre: Beginn der Verführung durch die Schwester, bald darauf Kastrationsdrohung der Nanja.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0357 -->
-
-<a id="freud-12-03-0357"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 341 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> $3\frac{1}{2}$ Jahre: Die englische Gouvernante, Beginn der Charakterveränderung.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0358 -->
-
-<a id="freud-12-03-0358"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 342 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> 4 Jahre: Wolfstraum, Entstehung der Phobie.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0359 -->
-
-<a id="freud-12-03-0359"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 343 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> $4\frac{1}{2}$ Jahre: Einfluß der biblischen Geschichte. Auftreten der Zwangssymptome.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0360 -->
-
-<a id="freud-12-03-0360"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 344 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> Kurz vor 5 Jahren: Halluzination des Fingerverlustes.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0361 -->
-
-<a id="freud-12-03-0361"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 345 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> 5 Jahre: Verlassen des ersten Gutes.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0362 -->
-
-<a id="freud-12-03-0362"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 346 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> Nach 6 Jahren: Besuch beim kranken Vater.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0363 -->
-
-<a id="freud-12-03-0363"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 347 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> $\left.\begin{array}{l}8\ \text{Jahre:}\\10\ \text{Jahre:}\end{array}\right\}$ Letzte Ausbrüche der Zwangsneurose.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
-
-<!-- id: freud-12-03-0364 -->
-
-<a id="freud-12-03-0364"></a>
-
-<!-- gw-pages: 157 -->
-<!-- gw-status: read -->
-<!-- gw-order: 348 -->
-<!-- gw-note-anchor: freud-12-03-0263 -->
-<!-- gw-note-head: freud-12-03-0350 -->
-<!-- gw-type: note -->
-
-> Meine Darstellung hat es leicht gemacht zu erraten, daß der Patient Russe war. Ich entließ ihn nach meiner Schätzung als geheilt wenige Wochen vor dem unerwarteten Ausbruch des Weltkrieges und sah ihn erst wieder, als die Wechselfälle des Krieges den Zentralmächten den Zugang nach Südrußland eröffnet hatten. Dann kam er nach Wien und berichtete von einem unmittelbar nach Beendigung der Kur aufgetretenen Bestreben, sich vom Einfluß des Arztes loszureißen. In einigen Monaten Arbeit wurde nun ein noch nicht überwundenes Stück der Übertragung bewältigt; seither hat Patient, dem der Krieg Heimat, Vermögen und alle Familienbeziehungen geraubt hatte, sich normal gefühlt und tadellos benommen. Vielleicht hat gerade sein Elend durch die Befriedigung seines Schuldgefühls zur Befestigung seiner Herstellung beigetragen.
-
-<!-- gw-navigation -->
-[↩](#freud-12-03-0350)
+> [60)](#freud-12-03-0263) &#91;Zusatz 1923:&#93; Ich stelle hier nochmals die Chronologie der in dieser Geschichte erwähnten Begebenheiten zusammen:
+>
+> <!-- id: freud-12-03-0351 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 335 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0351"></a>Geboren am Weihnachtstag.
+>
+> <!-- id: freud-12-03-0352 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 336 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0352"></a>$1\frac{1}{2}$ Jahre: Malaria. Beobachtung des Koitus der Eltern oder jenes Beisammenseins derselben, in das er später die Koitusphantasie eintrug.
+>
+> <!-- id: freud-12-03-0353 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 337 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0353"></a>Kurz vor $2\frac{1}{2}$ Jahren: Szene mit Gruscha.
+>
+> <!-- id: freud-12-03-0354 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 338 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0354"></a>$2\frac{1}{2}$ Jahre: Deckerinnerung an Abreise der Eltern mit Schwester. Sie zeigt ihn allein mit der Nanja und verleugnet so Gruscha und Schwester.
+>
+> <!-- id: freud-12-03-0355 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 339 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0355"></a>Vor $3\frac{1}{4}$ Jahren: Klage der Mutter vor dem Arzt.
+>
+> <!-- id: freud-12-03-0356 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 340 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0356"></a>$3\frac{1}{4}$ Jahre: Beginn der Verführung durch die Schwester, bald darauf Kastrationsdrohung der Nanja.
+>
+> <!-- id: freud-12-03-0357 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 341 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0357"></a>$3\frac{1}{2}$ Jahre: Die englische Gouvernante, Beginn der Charakterveränderung.
+>
+> <!-- id: freud-12-03-0358 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 342 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0358"></a>4 Jahre: Wolfstraum, Entstehung der Phobie.
+>
+> <!-- id: freud-12-03-0359 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 343 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0359"></a>$4\frac{1}{2}$ Jahre: Einfluß der biblischen Geschichte. Auftreten der Zwangssymptome.
+>
+> <!-- id: freud-12-03-0360 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 344 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0360"></a>Kurz vor 5 Jahren: Halluzination des Fingerverlustes.
+>
+> <!-- id: freud-12-03-0361 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 345 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0361"></a>5 Jahre: Verlassen des ersten Gutes.
+>
+> <!-- id: freud-12-03-0362 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 346 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0362"></a>Nach 6 Jahren: Besuch beim kranken Vater.
+>
+> <!-- id: freud-12-03-0363 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 347 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0363"></a>$\left.\begin{array}{l}8\ \text{Jahre:}\\10\ \text{Jahre:}\end{array}\right\}$ Letzte Ausbrüche der Zwangsneurose.
+>
+> <!-- id: freud-12-03-0364 -->
+> <!-- gw-pages: 157 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 348 -->
+> <!-- gw-note-anchor: freud-12-03-0263 -->
+> <!-- gw-note-head: freud-12-03-0350 -->
+> <!-- gw-type: note -->
+> <a id="freud-12-03-0364"></a>Meine Darstellung hat es leicht gemacht zu erraten, daß der Patient Russe war. Ich entließ ihn nach meiner Schätzung als geheilt wenige Wochen vor dem unerwarteten Ausbruch des Weltkrieges und sah ihn erst wieder, als die Wechselfälle des Krieges den Zentralmächten den Zugang nach Südrußland eröffnet hatten. Dann kam er nach Wien und berichtete von einem unmittelbar nach Beendigung der Kur aufgetretenen Bestreben, sich vom Einfluß des Arztes loszureißen. In einigen Monaten Arbeit wurde nun ein noch nicht überwundenes Stück der Übertragung bewältigt; seither hat Patient, dem der Krieg Heimat, Vermögen und alle Familienbeziehungen geraubt hatte, sich normal gefühlt und tadellos benommen. Vielleicht hat gerade sein Elend durch die Befriedigung seines Schuldgefühls zur Befestigung seiner Herstellung beigetragen.

@@ -177,28 +177,30 @@ Es gibt Vorstellungen, mit denen ein Erwartungsaffekt verbunden ist, und zwar si
 
 Diese Kräftigung der Kontrastvorstellungen zeigt sich nun beim einfachen Status nervosus auf die Erwartung bezogen als allgemein pessimistische Neigung, bei der Neurasthenie gibt sie durch Assoziation mit den zufälligsten Empfindungen Anlaß zu den mannigfachen Phobien der Neurastheniker. Auf die Vorsätze übertragen, erzeugt dieser Faktor jene Störungen, die als folie de doute zusammengefaßt werden, und die das Mißtrauen des Individuums in die eigene Leistung zum Inhalt haben. Gerade hier verhalten sich die beiden großen Neurosen, Neurasthenie und Hysterie, in einer für jede charakteristischen Weise verschieden. Bei der Neurasthenie wird die krankhaft gesteigerte Kontrastvorstellung mit der Willensvorstellung zu einem Bewußtseinsakt verknüpft, sie zieht sich von letzterer ab und erzeugt die auffällige Willensschwäche der Neurastheniker, die ihnen selbst bewußt ist. Der Vorgang bei der Hysterie hingegen weicht in zwei Punkten ab, oder vielleicht nur in einem einzigen. Wie es der Neigung der Hysterie zur Dissoziation des Bewußtseins entspricht, wird die peinliche Kontrastvorstellung, die anscheinend gehemmt ist, außer Assoziation mit dem Vorsatz gebracht und besteht, oft dem Kranken selbst unbewußt, als abgesonderte Vorstellung weiter. Exquisit hysterisch ist es nun, daß sich diese gehemmte Kontrastvorstellung, wenn es zur Ausführung des Vorsatzes kommen soll, mit derselben Leichtigkeit durch Innervation des Körpers objektiviert wie im normalen Zustande die Willensvorstellung. Die Kontrastvorstellung etabliert sich sozusagen als „Gegenwille“, während sich der Kranke mit Erstaunen eines entschiedenen aber machtlosen Willens bewußt ist. Vielleicht sind, wie gesagt, die beiden Momente im Grunde nur eines, etwa so, daß die Kontrastvorstellung nur darum den Weg zur Objektivierung findet, weil sie nicht durch die Verknüpfung mit dem Vorsatz selbst gehemmt ist, wie sie diesen hemmt.[¹](#freud-01-01-0017)
 
-<!-- id: freud-01-01-0016 -->
-
-<a id="freud-01-01-0016"></a>
-
-<!-- gw-pages: 10,11 -->
-<!-- gw-status: read -->
-<!-- gw-order: 16 -->
-<!-- gw-type: body -->
-
-In unserem Falle einer Mutter, die durch nervöse Schwierigkeit am Säuggeschäft verhindert wird, hätte sich eine Neurasthenica etwa so benommen: Sie hätte sich mit Bewußtsein vor der ihr gestellten Aufgabe gefürchtet, sich viel mit den möglichen Zwischenfällen und Gefahren beschäftigt und nach vielem Zaudern unter Bangen und Zweifeln doch das Säugen ohne Schwierigkeit durchgeführt, oder wenn die Kontrastvorstellung die Oberhand behalten hätte, es unterlassen, weil sie sich dessen nicht getraut. Die Hysterica benimmt sich dabei anders, sie ist sich ihrer Furcht vielleicht nicht bewußt, hat den festen Vorsatz es durchzuführen und geht ohne Zögern daran. Dann aber benimmt sie sich so, als ob sie den Willen hätte, das Kind auf keinen Fall zu säugen, und dieser Wille ruft bei ihr alle jene subjektiven Symptome hervor, welche eine Simulantin angeben würde, um sich dem Säuggeschäft zu entziehen: Die Appetitlosigkeit, den Abscheu vor der Speise, die Schmerzen beim Anlegen des Kindes und außerdem, da der Gegenwille der bewußten Simulation in der Beherrschung des Körpers überlegen ist, eine Reihe von objektiven Zeichen am Verdauungstrakt, welche die Simulation nicht herzustellen vermag. Im Gegensatz zur Willensschwäche der Neurasthenie besteht hier Willensperversion, und im Gegensatz zur resignierten Unentschlossenheit dort, hier Staunen und Erbitterung über den der Kranken unverständlichen Zwiespalt.
-
 <!-- id: freud-01-01-0017 -->
 
 <a id="freud-01-01-0017"></a>
 
 <!-- gw-pages: 10 -->
 <!-- gw-status: read -->
-<!-- gw-order: 17 -->
+<!-- gw-order: 16 -->
 <!-- gw-note-anchor: freud-01-01-0015 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-01-01-0015) Zwischen Abfassung und Korrektur dieser Zeilen ist mir eine Schrift von H. Kaan zugekommen (Der neurasthenische Angstaffekt bei Zwangsvorstellungen etc., Wien 1893), welche analoge Ausführungen enthält.
+
+<!-- id: freud-01-01-0016 -->
+
+<a id="freud-01-01-0016"></a>
+
+<!-- gw-pages: 10,11 -->
+<!-- gw-status: read -->
+<!-- gw-order: 17 -->
+<!-- gw-type: body -->
+
+In unserem Falle einer Mutter, die durch nervöse Schwierigkeit am Säuggeschäft verhindert wird, hätte sich eine Neurasthenica etwa so benommen: Sie hätte sich mit Bewußtsein vor der ihr gestellten Aufgabe gefürchtet, sich viel mit den möglichen Zwischenfällen und Gefahren beschäftigt und nach vielem Zaudern unter Bangen und Zweifeln doch das Säugen ohne Schwierigkeit durchgeführt, oder wenn die Kontrastvorstellung die Oberhand behalten hätte, es unterlassen, weil sie sich dessen nicht getraut. Die Hysterica benimmt sich dabei anders, sie ist sich ihrer Furcht vielleicht nicht bewußt, hat den festen Vorsatz es durchzuführen und geht ohne Zögern daran. Dann aber benimmt sie sich so, als ob sie den Willen hätte, das Kind auf keinen Fall zu säugen, und dieser Wille ruft bei ihr alle jene subjektiven Symptome hervor, welche eine Simulantin angeben würde, um sich dem Säuggeschäft zu entziehen: Die Appetitlosigkeit, den Abscheu vor der Speise, die Schmerzen beim Anlegen des Kindes und außerdem, da der Gegenwille der bewußten Simulation in der Beherrschung des Körpers überlegen ist, eine Reihe von objektiven Zeichen am Verdauungstrakt, welche die Simulation nicht herzustellen vermag. Im Gegensatz zur Willensschwäche der Neurasthenie besteht hier Willensperversion, und im Gegensatz zur resignierten Unentschlossenheit dort, hier Staunen und Erbitterung über den der Kranken unverständlichen Zwiespalt.
 
 <!-- id: freud-01-01-0018 -->
 
@@ -220,18 +222,7 @@ Ich halte mich also für berechtigt, meine Kranke als eine hystérique d’occas
 <!-- gw-order: 19 -->
 <!-- gw-type: body -->
 
-Wahrscheinlich ist der Fall meiner Patientin vorbildlich und aufklärend für eine große Reihe anderer Fälle, in denen das Säuggeschäft oder ähnliche Verrichtungen durch nervöse Einflüsse verhindert werden. Da ich aber den psychischen Mechanismus des von mir beschriebenen Falles bloß erschlossen habe, beeile ich mich mit der Versicherung fortzusetzen, daß es mir durch Ausforschung der Kranken in der Hypnose wiederholt gelungen ist, einen derartigen psychischen Mechanismus für hysterische Symptome direkt nachzuweisen.[¹](#freud-01-01-0021)
-
-<!-- id: freud-01-01-0020 -->
-
-<a id="freud-01-01-0020"></a>
-
-<!-- gw-pages: 12,13 -->
-<!-- gw-status: read -->
-<!-- gw-order: 20 -->
-<!-- gw-type: body -->
-
-Ich führe nur eines der auffälligsten Beispiele hier an: Vor Jahren behandelte ich eine hysterische Dame, die ebenso willensstark in all den Stücken war, in welche sich ihre Krankheit nicht eingemengt hatte, wie anderseits schwer belastet mit mannigfaltigen und drückenden hysterischen Verhinderungen und Unfähigkeiten. Unter anderem fiel sie durch ein eigentümliches Geräusch auf, welches sie ticartig in ihre Konversation einschob, und das ich als ein besonderes Zungenschnalzen mit plötzlichem Durchbruch des krampfhaften Lippenverschlusses beschreiben möchte. Nachdem ich es wochenlang mitangehört hatte, erkundigte ich mich einmal, wann und bei welcher Gelegenheit es entstanden sei. Die Antwort war: „Ich weiß nicht wann, o schon seit langer Zeit.“ Ich hielt es darum auch für einen echten Tic, bis es mir einmal einfiel, der Kranken in tiefer Hypnose dieselbe Frage zu stellen. In der Hypnose verfügte diese Kranke — ohne daß man sie dazu suggerieren mußte — sofort über ihr ganzes Erinnerungsvermögen; ich möchte sagen über den ganzen, im Wachen eingeengten Umfang ihres Bewußtseins. Sie antwortete prompt: „Wie mein kleineres Kind so krank war, den ganzen Tag Krämpfe gehabt hatte und endlich am Abend eingeschlafen war, und wie ich dann am Bette saß und mir dachte: Jetzt mußt du aber recht ruhig sein, um sie nicht aufzuwecken, da . . . bekam ich das Schnalzen zum erstenmal. Es verging dann wieder; wie wir aber viele Jahre später einmal nachts durch den Wald bei &#42; &#42; fuhren, und ein großes Gewitter losbrach und der Blitz gerade in einen Baumstamm vor uns am Wege einschlug, so daß der Kutscher die Pferde zurückreißen mußte, und ich mir dachte: Jetzt darfst du nur ja nicht schreien, sonst werden die Pferde scheu, da — kam es wieder und ist seitdem geblieben.“ Ich konnte mich überzeugen, daß jenes Schnalzen kein echter Tic war, denn es war von dieser Zurückführung auf seinen Grund an beseitigt und blieb so durch Jahre, so lange ich die Kranke verfolgen konnte. Ich hatte aber damals zum erstenmal Gelegenheit, die Entstehung hysterischer Symptome durch die Objektivierung der peinlichen Kontrastvorstellung, durch den Gegenwillen zu erfassen. Die durch Angst und Krankenpflege erschöpfte Mutter nimmt sich vor, ja keinen Laut über ihre Lippen zu bringen, um das Kind nicht in dem so spät eingetretenen Schlaf zu stören. In ihrer Erschöpfung erweist sich die begleitende Kontrastvorstellung, sie werde es doch tun, als die stärkere, gelangt zur Innervation der Zunge, welche zu hemmen der Vorsatz lautlos zu bleiben, vielleicht vergessen hatte, durchbricht den Verschluß der Lippen und erzeugt ein Geräusch, welches sich von nun an, zumal seit einer Wiederholung desselben Vorganges, für viele Jahre fixiert.
+Wahrscheinlich ist der Fall meiner Patientin vorbildlich und aufklärend für eine große Reihe anderer Fälle, in denen das Säuggeschäft oder ähnliche Verrichtungen durch nervöse Einflüsse verhindert werden. Da ich aber den psychischen Mechanismus des von mir beschriebenen Falles bloß erschlossen habe, beeile ich mich mit der Versicherung fortzusetzen, daß es mir durch Ausforschung der Kranken in der Hypnose wiederholt gelungen ist, einen derartigen psychischen Mechanismus für hysterische Symptome direkt nachzuweisen.[²](#freud-01-01-0021)
 
 <!-- id: freud-01-01-0021 -->
 
@@ -239,11 +230,24 @@ Ich führe nur eines der auffälligsten Beispiele hier an: Vor Jahren behandelte
 
 <!-- gw-pages: 12 -->
 <!-- gw-status: read -->
-<!-- gw-order: 21 -->
+<!-- gw-order: 20 -->
 <!-- gw-note-anchor: freud-01-01-0019 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-01-01-0019) Vgl. die gleichzeitig erscheinende vorläufige Mitteilung von J. Breuer und S. Freud über den psychischen Mechanismus hysterischer Phänomene in Mendels Zentralblatt Nr. 1 und 2, 1893. &#91;Als einleitender Teil der „Studien über Hysterie“ enthalten in diesem Bande der Ges. Werke.&#93;
+> [2)](#freud-01-01-0019) Vgl. die gleichzeitig erscheinende vorläufige Mitteilung von J. Breuer und S. Freud über den psychischen Mechanismus hysterischer Phänomene in Mendels Zentralblatt Nr. 1 und 2, 1893. &#91;Als einleitender Teil der „Studien über Hysterie“ enthalten in diesem Bande der Ges. Werke.&#93;
+
+<!-- id: freud-01-01-0020 -->
+
+<a id="freud-01-01-0020"></a>
+
+<!-- gw-pages: 12,13 -->
+<!-- gw-status: read -->
+<!-- gw-order: 21 -->
+<!-- gw-type: body -->
+
+Ich führe nur eines der auffälligsten Beispiele hier an: Vor Jahren behandelte ich eine hysterische Dame, die ebenso willensstark in all den Stücken war, in welche sich ihre Krankheit nicht eingemengt hatte, wie anderseits schwer belastet mit mannigfaltigen und drückenden hysterischen Verhinderungen und Unfähigkeiten. Unter anderem fiel sie durch ein eigentümliches Geräusch auf, welches sie ticartig in ihre Konversation einschob, und das ich als ein besonderes Zungenschnalzen mit plötzlichem Durchbruch des krampfhaften Lippenverschlusses beschreiben möchte. Nachdem ich es wochenlang mitangehört hatte, erkundigte ich mich einmal, wann und bei welcher Gelegenheit es entstanden sei. Die Antwort war: „Ich weiß nicht wann, o schon seit langer Zeit.“ Ich hielt es darum auch für einen echten Tic, bis es mir einmal einfiel, der Kranken in tiefer Hypnose dieselbe Frage zu stellen. In der Hypnose verfügte diese Kranke — ohne daß man sie dazu suggerieren mußte — sofort über ihr ganzes Erinnerungsvermögen; ich möchte sagen über den ganzen, im Wachen eingeengten Umfang ihres Bewußtseins. Sie antwortete prompt: „Wie mein kleineres Kind so krank war, den ganzen Tag Krämpfe gehabt hatte und endlich am Abend eingeschlafen war, und wie ich dann am Bette saß und mir dachte: Jetzt mußt du aber recht ruhig sein, um sie nicht aufzuwecken, da . . . bekam ich das Schnalzen zum erstenmal. Es verging dann wieder; wie wir aber viele Jahre später einmal nachts durch den Wald bei &#42; &#42; fuhren, und ein großes Gewitter losbrach und der Blitz gerade in einen Baumstamm vor uns am Wege einschlug, so daß der Kutscher die Pferde zurückreißen mußte, und ich mir dachte: Jetzt darfst du nur ja nicht schreien, sonst werden die Pferde scheu, da — kam es wieder und ist seitdem geblieben.“ Ich konnte mich überzeugen, daß jenes Schnalzen kein echter Tic war, denn es war von dieser Zurückführung auf seinen Grund an beseitigt und blieb so durch Jahre, so lange ich die Kranke verfolgen konnte. Ich hatte aber damals zum erstenmal Gelegenheit, die Entstehung hysterischer Symptome durch die Objektivierung der peinlichen Kontrastvorstellung, durch den Gegenwillen zu erfassen. Die durch Angst und Krankenpflege erschöpfte Mutter nimmt sich vor, ja keinen Laut über ihre Lippen zu bringen, um das Kind nicht in dem so spät eingetretenen Schlaf zu stören. In ihrer Erschöpfung erweist sich die begleitende Kontrastvorstellung, sie werde es doch tun, als die stärkere, gelangt zur Innervation der Zunge, welche zu hemmen der Vorsatz lautlos zu bleiben, vielleicht vergessen hatte, durchbricht den Verschluß der Lippen und erzeugt ein Geräusch, welches sich von nun an, zumal seit einer Wiederholung desselben Vorganges, für viele Jahre fixiert.
 
 <!-- id: freud-01-01-0022 -->
 
@@ -309,7 +313,7 @@ Ich habe vorhin gesagt, daß dieser Mechanismus ein exquisit hysterischer ist; i
 <!-- gw-order: 27 -->
 <!-- gw-type: body -->
 
-Ist die Erklärung dieses Beispiels richtig, so liegt die Versuchung nahe, den eigentlich koprolalischen Tic auf denselben Mechanismus zurückzuführen, denn die unflätigen Worte sind Geheimnisse, die wir alle kennen, und deren Kenntnis wir stets voreinander zu verbergen streben.[¹](#freud-01-01-0028)
+Ist die Erklärung dieses Beispiels richtig, so liegt die Versuchung nahe, den eigentlich koprolalischen Tic auf denselben Mechanismus zurückzuführen, denn die unflätigen Worte sind Geheimnisse, die wir alle kennen, und deren Kenntnis wir stets voreinander zu verbergen streben.[³](#freud-01-01-0028)
 
 <!-- id: freud-01-01-0028 -->
 
@@ -319,6 +323,8 @@ Ist die Erklärung dieses Beispiels richtig, so liegt die Versuchung nahe, den e
 <!-- gw-status: read -->
 <!-- gw-order: 28 -->
 <!-- gw-note-anchor: freud-01-01-0027 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-01-01-0027) Ich deute hier nur an, daß es lohnend sein dürfte, der Objektivierung des Gegenwillens auch außerhalb der Hysterie und des Tic nachzuspüren, wo sie im Rahmen der Norm so häufig vorkommt.
+> [3)](#freud-01-01-0027) Ich deute hier nur an, daß es lohnend sein dürfte, der Objektivierung des Gegenwillens auch außerhalb der Hysterie und des Tic nachzuspüren, wo sie im Rahmen der Norm so häufig vorkommt.

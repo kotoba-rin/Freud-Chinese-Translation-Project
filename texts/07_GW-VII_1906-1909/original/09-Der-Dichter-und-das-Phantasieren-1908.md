@@ -174,6 +174,8 @@ Nicht übergehen kann ich aber die Beziehung der Phantasien zum Traume. Auch uns
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
 <!-- gw-note-anchor: freud-07-09-0014 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-07-09-0014) Vgl. des Verfassers „Traumdeutung“, 1900. &#91;Ges Werke, Bd. II/III&#93;.

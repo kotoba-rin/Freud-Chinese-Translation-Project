@@ -507,39 +507,30 @@ Der Urmensch hat sich in sehr merkwürdiger Weise zum Tode eingestellt. Gar nich
 
 Die Urgeschichte der Menschheit ist denn auch vom Morde erfüllt. Noch heute ist das, was unsere Kinder in der Schule als Weltgeschichte lernen, im wesentlichen eine Reihenfolge von Völkermorden. Das dunkle Schuldgefühl, unter dem die Menschheit seit Urzeiten steht, das sich in manchen Religionen zur Annahme einer Urschuld, einer Erbsünde, verdichtet hat, ist wahrscheinlich der Ausdruck einer Blutschuld, mit welcher sich die urzeitliche Menschheit beladen hat. Ich habe in meinem Buche „Totem und Tabu“ (1913), den Winken von W. Robertson Smith, Atkinson und Ch. Darwin folgend, die Natur dieser alten Schuld erraten wollen, und meine, daß noch die heutige christliche Lehre uns den Rückschluß auf sie ermöglicht. Wenn Gottes Sohn sein Leben opfern mußte, um die Menschheit von der Erbsünde zu erlösen, so muß nach der Regel der Talion, der Vergeltung durch Gleiches, diese Sünde eine Tötung, ein Mord gewesen sein. Nur dies konnte zu seiner Sühne das Opfer eines Lebens erfordern. Und wenn die Erbsünde ein Verschulden gegen Gott-Vater war, so muß das älteste Verbrechen der Menschheit ein Vatermord gewesen sein, die Tötung des Urvaters der primitiven Menschenhorde, dessen Erinnerungsbild später zur Gottheit verklärt wurde.[¹](#freud-10-16-0072)
 
-<!-- id: freud-10-16-0041 -->
-
-<a id="freud-10-16-0041"></a>
-
-<!-- gw-pages: 346,347 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 46 -->
-<!-- gw-type: body -->
-
-Der eigene Tod war dem Urmenschen gewiß ebenso unvorstellbar und unwirklich, wie heute noch jedem von uns. Es ergab sich aber für ihn ein Fall, in dem die beiden gegensätzlichen Einstellungen zum Tode zusammenstießen und in Konflikt miteinander gerieten, und dieser Fall wurde sehr bedeutsam und reich an fernwirkenden Folgen. Er ereignete sich, wenn der Urmensch einen seiner Angehörigen sterben sah, sein Weib, sein Kind, seinen Freund, die er sicherlich ähnlich liebte wie wir die unseren, denn die Liebe kann nicht um vieles jünger sein als die Mordlust. Da mußte er in seinem Schmerz die Erfahrung machen, daß man auch selbst sterben könne, und sein ganzes Wesen empörte sich gegen dieses Zugeständnis; jeder dieser Lieben war ja doch ein Stück seines eigenen geliebten Ichs. Anderseits war ihm ein solcher Tod doch auch recht, denn in jeder der geliebten Personen stak auch ein Stück Fremdheit. Das Gesetz der Gefühlsambivalenz, das heute noch unsere Gefühlsbeziehungen zu den von uns geliebtesten Personen beherrscht, galt in Urzeiten gewiß noch uneingeschränkter. Somit waren diese geliebten Verstorbenen doch auch Fremde und Feinde gewesen, die einen Anteil von feindseligen Gefühlen bei ihm hervorgerufen hatten.[¹](#freud-10-16-0073)
-
 <!-- id: freud-10-16-0072 -->
 
 <a id="freud-10-16-0072"></a>
 
 <!-- gw-pages: 346 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 47 -->
+<!-- gw-order: 46 -->
 <!-- gw-note-anchor: freud-10-16-0040 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-16-0040) Vgl. „Die infantile' Wiederkehr des Totemismus“ (die letzte Abhandlung in „Totem und Tabu“).
 
-<!-- id: freud-10-16-0042 -->
+<!-- id: freud-10-16-0041 -->
 
-<a id="freud-10-16-0042"></a>
+<a id="freud-10-16-0041"></a>
 
-<!-- gw-pages: 347,348 -->
+<!-- gw-pages: 346,347 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 48 -->
+<!-- gw-order: 47 -->
 <!-- gw-type: body -->
 
-Die Philosophen haben behauptet, das intellektuelle Rätsel, welches das Bild des Todes dem Urmenschen aufgab, habe sein Nachdenken erzwungen und sei der Ausgang jeder Spekulation geworden. Ich glaube, die Philosophen denken da zu — philosophisch, nehmen zu wenig Rücksicht auf die primär wirksamen Motive. Ich möchte darum die obige Behauptung einschränken und korrigieren: an der Leiche des erschlagenen Feindes wird der Urmensch triumphiert haben, ohne einen Anlaß zu finden, sich den Kopf über die Rätsel des Lebens und Todes zu zerbrechen. Nicht das intellektuelle Rätsel und nicht jeder Todesfall, sondern der Gefühlskonflikt beim Tode geliebter und dabei doch auch fremder und gehaßter Personen hat die Forschung der Menschen entbunden. Aus diesem Gefühlskonflikt wurde zunächst die Psychologie geboren. Der Mensch konnte den Tod nicht mehr von sich ferne halten, da er ihn in dem Schmerz um den Verstorbenen verkostet hatte, aber er wollte ihn doch nicht zugestehen, da er sich selbst nicht tot vorstellen konnte. So ließ er sich auf Kompromisse ein, gab den Tod auch für sich zu, bestritt ihm aber die Bedeutung der Lebensvernichtung, wofür ihm beim Tode des Feindes jedes Motiv gefehlt hatte. An der Leiche der geliebten Person ersann er die Geister, und sein Schuldbewußtsein ob der Befriedigung, die der Trauer beigemengt war, bewirkte, daß diese erstgeschaffenen Geister böse Dämonen wurden, vor denen man sich ängstigen mußte. Die Veränderungen des Todes legten ihm die Zerlegung des Individuums in einen Leib und in eine — ursprünglich mehrere — Seelen nahe; in solcher Weise ging sein Gedankengang dem Zersetzungsprozeß, den der Tod einleitet, parallel. Die fortdauernde Erinnerung an den Verstorbenen wurde die Grundlage der Annahme anderer Existenzformen, gab ihm die Idee eines Fortlebens nach dem anscheinenden Tode.
+Der eigene Tod war dem Urmenschen gewiß ebenso unvorstellbar und unwirklich, wie heute noch jedem von uns. Es ergab sich aber für ihn ein Fall, in dem die beiden gegensätzlichen Einstellungen zum Tode zusammenstießen und in Konflikt miteinander gerieten, und dieser Fall wurde sehr bedeutsam und reich an fernwirkenden Folgen. Er ereignete sich, wenn der Urmensch einen seiner Angehörigen sterben sah, sein Weib, sein Kind, seinen Freund, die er sicherlich ähnlich liebte wie wir die unseren, denn die Liebe kann nicht um vieles jünger sein als die Mordlust. Da mußte er in seinem Schmerz die Erfahrung machen, daß man auch selbst sterben könne, und sein ganzes Wesen empörte sich gegen dieses Zugeständnis; jeder dieser Lieben war ja doch ein Stück seines eigenen geliebten Ichs. Anderseits war ihm ein solcher Tod doch auch recht, denn in jeder der geliebten Personen stak auch ein Stück Fremdheit. Das Gesetz der Gefühlsambivalenz, das heute noch unsere Gefühlsbeziehungen zu den von uns geliebtesten Personen beherrscht, galt in Urzeiten gewiß noch uneingeschränkter. Somit waren diese geliebten Verstorbenen doch auch Fremde und Feinde gewesen, die einen Anteil von feindseligen Gefühlen bei ihm hervorgerufen hatten.[²](#freud-10-16-0073)
 
 <!-- id: freud-10-16-0073 -->
 
@@ -547,11 +538,24 @@ Die Philosophen haben behauptet, das intellektuelle Rätsel, welches das Bild de
 
 <!-- gw-pages: 347 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 49 -->
+<!-- gw-order: 48 -->
 <!-- gw-note-anchor: freud-10-16-0041 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-16-0041) Siehe „Tabu und Ambivalenz“ (die zweite Abhandlung in „Totem und Tabu“).
+> [2)](#freud-10-16-0041) Siehe „Tabu und Ambivalenz“ (die zweite Abhandlung in „Totem und Tabu“).
+
+<!-- id: freud-10-16-0042 -->
+
+<a id="freud-10-16-0042"></a>
+
+<!-- gw-pages: 347,348 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 49 -->
+<!-- gw-type: body -->
+
+Die Philosophen haben behauptet, das intellektuelle Rätsel, welches das Bild des Todes dem Urmenschen aufgab, habe sein Nachdenken erzwungen und sei der Ausgang jeder Spekulation geworden. Ich glaube, die Philosophen denken da zu — philosophisch, nehmen zu wenig Rücksicht auf die primär wirksamen Motive. Ich möchte darum die obige Behauptung einschränken und korrigieren: an der Leiche des erschlagenen Feindes wird der Urmensch triumphiert haben, ohne einen Anlaß zu finden, sich den Kopf über die Rätsel des Lebens und Todes zu zerbrechen. Nicht das intellektuelle Rätsel und nicht jeder Todesfall, sondern der Gefühlskonflikt beim Tode geliebter und dabei doch auch fremder und gehaßter Personen hat die Forschung der Menschen entbunden. Aus diesem Gefühlskonflikt wurde zunächst die Psychologie geboren. Der Mensch konnte den Tod nicht mehr von sich ferne halten, da er ihn in dem Schmerz um den Verstorbenen verkostet hatte, aber er wollte ihn doch nicht zugestehen, da er sich selbst nicht tot vorstellen konnte. So ließ er sich auf Kompromisse ein, gab den Tod auch für sich zu, bestritt ihm aber die Bedeutung der Lebensvernichtung, wofür ihm beim Tode des Feindes jedes Motiv gefehlt hatte. An der Leiche der geliebten Person ersann er die Geister, und sein Schuldbewußtsein ob der Befriedigung, die der Trauer beigemengt war, bewirkte, daß diese erstgeschaffenen Geister böse Dämonen wurden, vor denen man sich ängstigen mußte. Die Veränderungen des Todes legten ihm die Zerlegung des Individuums in einen Leib und in eine — ursprünglich mehrere — Seelen nahe; in solcher Weise ging sein Gedankengang dem Zersetzungsprozeß, den der Tod einleitet, parallel. Die fortdauernde Erinnerung an den Verstorbenen wurde die Grundlage der Annahme anderer Existenzformen, gab ihm die Idee eines Fortlebens nach dem anscheinenden Tode.
 
 <!-- id: freud-10-16-0043 -->
 
@@ -760,18 +764,7 @@ An der Leiche der geliebten Person entstanden nicht nur die Seelenlehre, der Uns
 <!-- gw-order: 68 -->
 <!-- gw-type: body -->
 
-An letzterer Stelle wird es vom Kulturmenschen nicht mehr verspürt. Wenn das wilde Ringen dieses Krieges seine Entscheidung gefunden hat, wird jeder der siegreichen Kämpfer froh in sein Heim zurückkehren, zu seinem Weibe und Kindern, unverweilt und ungestört durch Gedanken an die Feinde, die er im Nahkampfe oder durch die fernwirkende Waffe getötet hat. Es ist bemerkenswert, daß sich die primitiven Völker, die noch auf der Erde leben und dem Urmenschen gewiß näher stehen als wir, in diesem Punkte anders verhalten — oder verhalten haben, solange sie noch nicht den Einfluß unserer Kultur erfahren hatten. Der Wilde — Australier, Buschmann, Feuerländer — ist keineswegs ein reueloser Mörder; wenn er als Sieger vom Kriegspfade heimkehrt, darf. er sein Dorf nicht betreten und sein Weib nicht berühren, ehe er seine kriegerischen Mordtaten durch oft langwierige und mühselige Bußen gesühnt hat. Natürlich liegt die Erklärung aus seinem Aberglauben nahe; der Wilde fürchtet noch die Geisterrache der Erschlagenen. Aber die Geister der erschlagenen Feinde sind nichts anderes als der Ausdruck seines bösen Gewissens ob seiner Blutschuld; hinter diesem Aberglauben verbirgt sich ein Stück ethischer Feinfühligkeit, welches uns Kulturmenschen verloren gegangen ist.[¹](#freud-10-16-0085)
-
-<!-- id: freud-10-16-0050 -->
-
-<a id="freud-10-16-0050"></a>
-
-<!-- gw-pages: 349,350 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 69 -->
-<!-- gw-type: body -->
-
-Fromme Seelen, welche unser Wesen gerne von der Berührung mit Bösem und Gemeinem ferne wissen möchten, werden gewiß nicht versäumen, aus der Frühzeitigkeit und Eindringlichkeit des Mordverbotes befriedigende Schlüsse zu ziehen auf die Stärke ethischer Regungen, welche uns eingepflanzt sein müssen. Leider beweist dieses Argument noch mehr für das Gegenteil. Ein so starkes Verbot kann sich nur gegen einen ebenso starken Impuls richten. Was keines Menschen Seele begehrt, braucht man nicht zu verbieten,[¹](#freud-10-16-0086) es schließt sich von selbst aus. Gerade die Betonung des Gebotes: Du sollst nicht töten, macht uns sicher, daß wir von einer unendlich langen Generationsreihe von Mördern abstammen, denen die Mordlust, wie vielleicht noch uns selbst, im Blute lag. Die ethischen Strebungen der Menschheit, an deren Stärke und Bedeutsamkeit man nicht zu nörgeln braucht, sind ein Erwerb der Menschengeschichte; in leider sehr wechselndem Ausmaße sind sie dann zum ererbten Besitze der heute lebenden Menschheit geworden.
+An letzterer Stelle wird es vom Kulturmenschen nicht mehr verspürt. Wenn das wilde Ringen dieses Krieges seine Entscheidung gefunden hat, wird jeder der siegreichen Kämpfer froh in sein Heim zurückkehren, zu seinem Weibe und Kindern, unverweilt und ungestört durch Gedanken an die Feinde, die er im Nahkampfe oder durch die fernwirkende Waffe getötet hat. Es ist bemerkenswert, daß sich die primitiven Völker, die noch auf der Erde leben und dem Urmenschen gewiß näher stehen als wir, in diesem Punkte anders verhalten — oder verhalten haben, solange sie noch nicht den Einfluß unserer Kultur erfahren hatten. Der Wilde — Australier, Buschmann, Feuerländer — ist keineswegs ein reueloser Mörder; wenn er als Sieger vom Kriegspfade heimkehrt, darf. er sein Dorf nicht betreten und sein Weib nicht berühren, ehe er seine kriegerischen Mordtaten durch oft langwierige und mühselige Bußen gesühnt hat. Natürlich liegt die Erklärung aus seinem Aberglauben nahe; der Wilde fürchtet noch die Geisterrache der Erschlagenen. Aber die Geister der erschlagenen Feinde sind nichts anderes als der Ausdruck seines bösen Gewissens ob seiner Blutschuld; hinter diesem Aberglauben verbirgt sich ein Stück ethischer Feinfühligkeit, welches uns Kulturmenschen verloren gegangen ist.[³](#freud-10-16-0085)
 
 <!-- id: freud-10-16-0085 -->
 
@@ -779,22 +772,24 @@ Fromme Seelen, welche unser Wesen gerne von der Berührung mit Bösem und Gemein
 
 <!-- gw-pages: 349 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 70 -->
+<!-- gw-order: 69 -->
 <!-- gw-note-anchor: freud-10-16-0049 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-16-0049) Siehe „Totem und Tabu“.
+> [3)](#freud-10-16-0049) Siehe „Totem und Tabu“.
 
-<!-- id: freud-10-16-0051 -->
+<!-- id: freud-10-16-0050 -->
 
-<a id="freud-10-16-0051"></a>
+<a id="freud-10-16-0050"></a>
 
-<!-- gw-pages: 350,351 -->
+<!-- gw-pages: 349,350 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 71 -->
+<!-- gw-order: 70 -->
 <!-- gw-type: body -->
 
-Verlassen wir nun den Urmenschen und wenden wir uns dem Unbewußten im eigenen Seelenleben zu. Wir fußen hier ganz auf der Untersuchungsmethode der Psychoanalyse, der einzigen, die in solche Tiefen reicht. Wir fragen: wie verhält sich unser Unbewußtes zum Problem des Todes? Die Antwort muß lauten: fast genau so wie der Urmensch. In dieser wie in vielen anderen Hinsichten lebt der Mensch der Vorzeit ungeändert in unserem Unbewußten fort. Also unser Unbewußtes glaubt nicht an den eigenen Tod, es gebärdet sich wie unsterblich. Was wir unser „Unbewußtes“ heißen, die tiefsten, aus Triebregungen bestehenden Schichten unserer Seele, kennt überhaupt nichts Negatives, keine Verneinung -— Gegensätze fallen in ihm zusammen — und kennt darum auch nicht den eigenen Tod, dem wir nur einen negativen Inhalt geben können. Dem Todesglauben kommt also nichts Triebhaftes in uns entgegen. Vielleicht ist dies sogar das Geheimnis des Heldentums. Die rationelle Begründung des Heldentums ruht auf dem Urteile, daß das eigene Leben nicht so wertvoll sein kann wie gewisse abstrakte und allgemeine Güter. Aber ich meine, häufiger dürfte das instinktive und impulsive Heldentum sein, welches von solcher Motivierung absieht und einfach nach der Zusicherung des Anzengruberschen Steinklopferhanns: Es kann dir nix g’scheh’n, den Gefahren trotzt. Oder jene Motivierung dient nur dazu, die Bedenken wegzuräumen, welche die dem Unbewußten entsprechende heldenhafte Reaktion hintanhalten können. Die Todesangst, unter deren Herrschaft wir häufiger stehen, als wir selbst wissen, ist dagegen etwas Sekundäres, und meist aus Schuldbewußtsein hervorgegangen.
+Fromme Seelen, welche unser Wesen gerne von der Berührung mit Bösem und Gemeinem ferne wissen möchten, werden gewiß nicht versäumen, aus der Frühzeitigkeit und Eindringlichkeit des Mordverbotes befriedigende Schlüsse zu ziehen auf die Stärke ethischer Regungen, welche uns eingepflanzt sein müssen. Leider beweist dieses Argument noch mehr für das Gegenteil. Ein so starkes Verbot kann sich nur gegen einen ebenso starken Impuls richten. Was keines Menschen Seele begehrt, braucht man nicht zu verbieten,[⁴](#freud-10-16-0086) es schließt sich von selbst aus. Gerade die Betonung des Gebotes: Du sollst nicht töten, macht uns sicher, daß wir von einer unendlich langen Generationsreihe von Mördern abstammen, denen die Mordlust, wie vielleicht noch uns selbst, im Blute lag. Die ethischen Strebungen der Menschheit, an deren Stärke und Bedeutsamkeit man nicht zu nörgeln braucht, sind ein Erwerb der Menschengeschichte; in leider sehr wechselndem Ausmaße sind sie dann zum ererbten Besitze der heute lebenden Menschheit geworden.
 
 <!-- id: freud-10-16-0086 -->
 
@@ -802,11 +797,24 @@ Verlassen wir nun den Urmenschen und wenden wir uns dem Unbewußten im eigenen S
 
 <!-- gw-pages: 350 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 72 -->
+<!-- gw-order: 71 -->
 <!-- gw-note-anchor: freud-10-16-0050 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-16-0050) Vgl. die glänzende Argumentation von Frazer (Freud „Totem und Tabu“).
+> [4)](#freud-10-16-0050) Vgl. die glänzende Argumentation von Frazer (Freud „Totem und Tabu“).
+
+<!-- id: freud-10-16-0051 -->
+
+<a id="freud-10-16-0051"></a>
+
+<!-- gw-pages: 350,351 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 72 -->
+<!-- gw-type: body -->
+
+Verlassen wir nun den Urmenschen und wenden wir uns dem Unbewußten im eigenen Seelenleben zu. Wir fußen hier ganz auf der Untersuchungsmethode der Psychoanalyse, der einzigen, die in solche Tiefen reicht. Wir fragen: wie verhält sich unser Unbewußtes zum Problem des Todes? Die Antwort muß lauten: fast genau so wie der Urmensch. In dieser wie in vielen anderen Hinsichten lebt der Mensch der Vorzeit ungeändert in unserem Unbewußten fort. Also unser Unbewußtes glaubt nicht an den eigenen Tod, es gebärdet sich wie unsterblich. Was wir unser „Unbewußtes“ heißen, die tiefsten, aus Triebregungen bestehenden Schichten unserer Seele, kennt überhaupt nichts Negatives, keine Verneinung -— Gegensätze fallen in ihm zusammen — und kennt darum auch nicht den eigenen Tod, dem wir nur einen negativen Inhalt geben können. Dem Todesglauben kommt also nichts Triebhaftes in uns entgegen. Vielleicht ist dies sogar das Geheimnis des Heldentums. Die rationelle Begründung des Heldentums ruht auf dem Urteile, daß das eigene Leben nicht so wertvoll sein kann wie gewisse abstrakte und allgemeine Güter. Aber ich meine, häufiger dürfte das instinktive und impulsive Heldentum sein, welches von solcher Motivierung absieht und einfach nach der Zusicherung des Anzengruberschen Steinklopferhanns: Es kann dir nix g’scheh’n, den Gefahren trotzt. Oder jene Motivierung dient nur dazu, die Bedenken wegzuräumen, welche die dem Unbewußten entsprechende heldenhafte Reaktion hintanhalten können. Die Todesangst, unter deren Herrschaft wir häufiger stehen, als wir selbst wissen, ist dagegen etwas Sekundäres, und meist aus Schuldbewußtsein hervorgegangen.
 
 <!-- id: freud-10-16-0052 -->
 
@@ -828,7 +836,21 @@ Anderseits anerkennen wir den Tod für Fremde und Feinde und verhängen ihn übe
 <!-- gw-order: 74 -->
 <!-- gw-type: body -->
 
-So sind wir auch selbst, wenn man uns nach unseren unbewußten Wunschregungen beurteilt, wie die Urmenschen eine Rotte von Mördern. Es ist ein Glück, daß alle diese Wünsche nicht die Kraft besitzen, die ihnen die Menschen in Urzeiten noch zutrauten;[¹](#freud-10-16-0087) in dem Kreuzfeuer der gegenseitigen Verwünschungen wäre die Menschheit längst zugrunde gegangen, die besten und weisesten der Männer darunter wie die schönsten und holdesten der Frauen.
+So sind wir auch selbst, wenn man uns nach unseren unbewußten Wunschregungen beurteilt, wie die Urmenschen eine Rotte von Mördern. Es ist ein Glück, daß alle diese Wünsche nicht die Kraft besitzen, die ihnen die Menschen in Urzeiten noch zutrauten;[⁵](#freud-10-16-0087) in dem Kreuzfeuer der gegenseitigen Verwünschungen wäre die Menschheit längst zugrunde gegangen, die besten und weisesten der Männer darunter wie die schönsten und holdesten der Frauen.
+
+<!-- id: freud-10-16-0087 -->
+
+<a id="freud-10-16-0087"></a>
+
+<!-- gw-pages: 352 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 75 -->
+<!-- gw-note-anchor: freud-10-16-0053 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [5)](#freud-10-16-0053) Vgl. über „Allmacht der Gedanken“ in „Totem und Tabu“.
 
 <!-- id: freud-10-16-0054 -->
 
@@ -836,7 +858,7 @@ So sind wir auch selbst, wenn man uns nach unseren unbewußten Wunschregungen be
 
 <!-- gw-pages: 352 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 75 -->
+<!-- gw-order: 76 -->
 <!-- gw-type: body -->
 
 Mit Aufstellungen wie diesen findet die Psychoanalyse bei den Laien meist keinen Glauben. Man weist sie als Verleumdungen zurück, welche gegen die Versicherungen des Bewußtseins nicht in Betracht kommen, und übersieht geschickt die geringen Anzeichen, durch welche sich auch das Unbewußte dem Bewußtsein zu verraten pflegt. Es ist darum am Platze darauf hinzuweisen, daß viele Denker, die nicht von der Psychoanalyse beeinflußt sein konnten, die Bereitschaft unserer stillen Gedanken, mit Hinwegsetzung über das Mordverbot zu beseitigen, was uns im Wege steht, deutlich genug angeklagt haben. Ich wähle hiefür ein einziges berühmt gewordenes Beispiel an Stelle vieler anderer:
@@ -847,7 +869,7 @@ Mit Aufstellungen wie diesen findet die Psychoanalyse bei den Laien meist keinen
 
 <!-- gw-pages: 352 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 76 -->
+<!-- gw-order: 77 -->
 <!-- gw-type: body -->
 
 Im „Père Goriot“ spielt Balzac auf eine Stelle in den Werken J. J. Rousseaus an, in welcher dieser Autor den Leser fragt, was er wohl tun würde, wenn er — ohne Paris zu verlassen und natürlich ohne entdeckt zu werden — einen alten Mandarin in Peking durch einen bloßen Willensakt töten könnte, dessen Ableben ihm einen großen Vorteil einbringen müßte. Er läßt erraten, daß er das Leben dieses Würdenträgers für nicht sehr gesichert hält. „Tuer son mandarin“ ist dann sprichwörtlich geworden für diese geheime Bereitschaft auch der heutigen Menschen.
@@ -858,22 +880,10 @@ Im „Père Goriot“ spielt Balzac auf eine Stelle in den Werken J. J. Rousseau
 
 <!-- gw-pages: 352,353 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 77 -->
+<!-- gw-order: 78 -->
 <!-- gw-type: body -->
 
 Es gibt auch eine ganze Anzahl von zynischen Witzen und Anekdoten, welche nach derselben Richtung Zeugnis ablegen, wie z. B. die dem Ehemanne zugeschriebene Äußerung: Wenn einer von uns beiden stirbt, übersiedle ich nach Paris. Solche zynische Witze wären nicht möglich, wenn sie nicht eine verleugnete Wahrheit mitzuteilen hätten, zu der man sich nicht bekennen darf, wenn sie ernsthaft und unverhüllt ausgesprochen wird. Im Scherz darf man bekanntlich sogar die Wahrheit sagen.
-
-<!-- id: freud-10-16-0087 -->
-
-<a id="freud-10-16-0087"></a>
-
-<!-- gw-pages: 352 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 78 -->
-<!-- gw-note-anchor: freud-10-16-0053 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-16-0053) Vgl. über „Allmacht der Gedanken“ in „Totem und Tabu“.
 
 <!-- id: freud-10-16-0057 -->
 

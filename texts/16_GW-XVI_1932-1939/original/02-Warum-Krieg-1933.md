@@ -174,6 +174,8 @@ Wenn Sie mit mir ein Stück weitergehen wollen, so hören Sie, daß die menschli
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
 <!-- gw-note-anchor: freud-16-02-0012 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-16-02-0012) Wir sagen heute: Beweggründe.

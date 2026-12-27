@@ -130,6 +130,8 @@ Unter den vielen möglichen Fällen von Ersetzung eines psychischen Inhalts durc
 <!-- gw-status: read -->
 <!-- gw-order: 11 -->
 <!-- gw-note-anchor: freud-01-15-0010 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-01-15-0010) Weitere Bemerkungen über die Abwehr-Neuropsychosen. Neurologisches Zentralblatt, 1896, Nr. 10. &#91;Enthalten in diesem Band der Gesamtausgabe.&#93;

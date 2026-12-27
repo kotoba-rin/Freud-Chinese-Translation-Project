@@ -12,7 +12,7 @@
 
 **原书**　Sigmund Freud, *Gesammelte Werke. Chronologisch geordnet*（GW），第 I–XVII 卷，伦敦 Imago Publishing Co., Ltd.，1940–1952 年陆续出版。Anna Freud、E. Bibring、W. Hoffer、E. Kris、O. Isakower 编，Marie Bonaparte 参与编订。原书的编选经过见[第 I 卷和第 XVII 卷编者序](appendices/README.md)。
 
-**分卷底本**　现行正文据 [Lacan con Freud 提供的 16 份分卷扫描](https://www.lacan-con-freud.it/gesammelte-werke/)校录。其中 7 册为伦敦 Imago 版，9 册为法兰克福 S. Fischer 版，印次逐卷列于下表。篇目顺序依各卷目录，文字、段界、脚注和页码依印刷页。[文件制作说明](https://www.lacan-con-freud.it/note-tecniche-sui-file-delle-gw/)记载，Titus Stahl 通过 Freud Online 提供原始 PDF，Lacan con Freud 添加德文 OCR 文字层、书签和检索索引，制成 PDF/A。
+**分卷底本**　现行正文据 [Lacan con Freud 提供的 16 份分卷扫描](https://www.lacan-con-freud.it/gesammelte-werke/)校录。其中 7 册为伦敦 Imago 版，9 册为法兰克福 S. Fischer 版，印次逐卷列于下表。篇目顺序依各卷目录，文字、段界、注号和页码依印刷页。[文件制作说明](https://www.lacan-con-freud.it/note-tecniche-sui-file-delle-gw/)记载，Titus Stahl 通过 Freud Online 提供原始 PDF，Lacan con Freud 添加德文 OCR 文字层、书签和检索索引，制成 PDF/A。
 
 **影印对照与补页**　各篇的 Imago 链接指向 Internet Archive 所藏伦敦版，读者可据此核对异文、脚注和图版。第 VII 卷分卷扫描缺页，弗洛伊德为 Stekel 和 Ferenczi 所写的两篇前言据 [Imago 1941 年本第 467–468 页](https://archive.org/details/freud-1941-gw-7/page/n476/mode/1up)和[第 469 页](https://archive.org/details/freud-1941-gw-7/page/n478/mode/1up)补录，已计入 194 篇。编者序和书目另见[卷首与附录](appendices/README.md)及[分卷书目](appendices/bibliography/README.md)。
 
@@ -56,7 +56,7 @@
 
 **保留异文**　[GW XI，第 79 页注 1](texts/11_GW-XI_1916-1917/original/01-Vorlesungen-zur-Einf%C3%BChrung-in-die-Psychoanalyse-1916-1917.md#freud-11-01-0922)在 S. Fischer 1969 年第 5 版中指向第 VIII 和 X 卷，[Imago 1940 年本](https://archive.org/details/freud-1940-gw-11/page/n94/mode/1up)则把两篇都指向第 IV 卷。项目沿用分卷底本的 `Band VIII und X`。
 
-**补回缺损的括号**　[GW XIII，第 13 页注 1](texts/13_GW-XIII_1920-1924/original/01-Jenseits-des-Lustprinzips-1920.md#freud-13-01-0141)在 S. Fischer 1967 年第 5 版的扫描中只看得清数字 `1`。[Imago 1940 年本](https://archive.org/details/freud-1940-gw-13/page/n22/mode/1up)可见右括号的弧线，[GS VI，1925 年，第 201 页](https://www.freudedition.net/werke/jenseits-des-lustprinzips/druckschrift#node-125291)清楚印作 `1)`。据此补回右括号，保留 GW 的页内编号。Staferla 合订本在这里连续编号为 `2)`。
+**补回缺损的括号**　[GW XIII，第 13 页注 1](texts/13_GW-XIII_1920-1924/original/01-Jenseits-des-Lustprinzips-1920.md#freud-13-01-0141)在 S. Fischer 1967 年第 5 版的扫描中只看得清数字 `1`。[Imago 1940 年本](https://archive.org/details/freud-1940-gw-13/page/n22/mode/1up)可见右括号的弧线，[GS VI，1925 年，第 201 页](https://www.freudedition.net/werke/jenseits-des-lustprinzips/druckschrift#node-125291)清楚印作 `1)`。据此补回右括号，原页的标法保存在校勘记录中。Staferla 合订本在这里连续编号为 `2)`。
 
 <a id="gw-review"></a>
 
@@ -113,7 +113,9 @@
 以 [*Das Unheimliche* 中的一个跨页段落](texts/12_GW-XII_1917-1920/original/07-Das-Unheimliche-1919.md#freud-12-07-0003)为例。它以 *Ein solches ist das „Unheimliche“.* 开始，跨第 229、230 页，可引用为 **GW XII, 229–230**。如需定位到项目中的这一段，可同时给出 `freud-12-07-0003`。
 
 - 在 Markdown 源码中查找段号。篇首的 `gw-scan` 标明所据文件。`gw-pages` 只记录 GW 原书的印刷页码。一个自然段跨页时沿用同一段号。
-- 点击正文上标可读原注，点击注号可返回引注处。↪ 和 ↩ 用于续注及无编号说明。
+- 原文与译文按篇从 1 连续编号，顺序取决于原注第一次被引用的位置。换页或换小节时接着编号。同一条注多次引用沿用同号，完整注释排在首次引用的段落下方。一条注释只用一个引用块，跨页仍保留原有自然段，注号只标一次。
+- 点击原文上标或译文的 `[注1]` 等引标可读原注，点击原注开头的注号可返回正文。引书时按 GW 印刷页码及原页注号定位，原书引标和注首的写法保存在 `gw-note-print`。
+- 译者补充用 `[注]`，个人笔记用 `> <!-- 笔记 -->` 另起一组。具体写法见[注释和笔记](CONTRIBUTING.md#注释和笔记)。
 - 37 张图版随文显示，两张卷首肖像见[卷首与附录](appendices/README.md#gw-plates)。篇首的 Imago 链接可打开影印对照页。不同印次的页序和图题可能有差异，引用时以标明的 GW 卷页为准。
 
 ## 参与项目

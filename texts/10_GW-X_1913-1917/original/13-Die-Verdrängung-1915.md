@@ -218,6 +218,8 @@ Gern würden wir über beiderlei Schicksale etwas allgemeines aussagen wollen. D
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
 <!-- gw-note-anchor: freud-10-13-0018 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-13-0018) Dieses für den Verdrängungsvorgang brauchbare Gleichnis kann auch über einen früher erwähnten Charakter der Verdrängung ausgedehnt werden. Ich brauche nur hinzuzufügen, daß ich die dem Gast verbotene Tür durch einen ständigen Wächter bewachen lassen muß, weil der Abgewiesene sie sonst aufsprengen würde. (S. o.)

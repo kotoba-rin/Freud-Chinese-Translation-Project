@@ -375,28 +375,30 @@ In dieser vorzeitigen Objektwahl der inzestuösen Liebe erreicht das Sexualleben
 
 Allein es kommt die Zeit, zu der diese frühe Blüte vom Frost geschädigt wird; keine dieser inzestuösen Verliebtheiten kann dem Verhängnis der Verdrängung entgehen. Sie verfallen ihr entweder bei nachweisbaren äußeren Anlässen, die eine Enttäuschung hervorrufen, bei unerwarteten Kränkungen, bei der unerwünschten Geburt eines neuen Geschwisterchens, die als Treulosigkeit empfunden wird usw., oder ohne solche Veranlassungen, von innen heraus, vielleicht nur infolge des Ausbleibens der zu lange ersehnten Erfüllung. Es ist unverkennbar, daß die Veranlassungen nicht die wirkenden Ursachen sind, sondern daß es diesen Liebesbeziehungen bestimmt ist, irgend einmal unterzugehen, wir können nicht sagen, woran. Am wahrscheinlichsten ist es, daß sie vergehen, weil ihre Zeit um ist, weil die Kinder in eine neue Entwicklungsphase eintreten, in welcher sie genötigt sind, die Verdrängung der inzestuösen Objektwahl aus der Menschheitsgeschichte zu wiederholen, wie sie vorher gedrängt waren, solche Objektwahl vorzunehmen. (Siehe das Schicksal in der Ödipusmythe.) Was als psychisches Ergebnis der inzestuösen Liebesregungen unbewußt vorhanden ist, wird vom Bewußtsein der neuen Phase nicht mehr übernommen, was davon bereits bewußt geworden war, wieder herausgedrängt. Gleichzeitig mit diesem Verdrängungsvorgang erscheint ein Schuldbewußtsein, auch dieses unbekannter Herkunft, aber ganz unzweifelhaft an jene Inzestwünsche geknüpft und durch deren Fortdauer im Unbewußten gerechtfertigt.[¹](#freud-12-06-0065)
 
-<!-- id: freud-12-06-0034 -->
-
-<a id="freud-12-06-0034"></a>
-
-<!-- gw-pages: 208,209 -->
-<!-- gw-status: read -->
-<!-- gw-order: 34 -->
-<!-- gw-type: body -->
-
-Die Phantasie der inzestuösen Liebeszeit hatte gesagt: Er (der Vater) liebt nur mich, nicht das andere Kind, denn dieses schlägt er ja. Das Schuldbewußtsein weiß keine härtere Strafe zu finden als die Umkehrung dieses Triumphes: „Nein, er liebt dich nicht, denn er schlägt dich.“ So würde die Phantasie der zweiten Phase, selbst vom Vater geschlagen zu werden, zum direkten Ausdruck des Schuldbewußtseins, dem nun die Liebe zum Vater unterliegt. Sie ist also masochistisch geworden; meines Wissens ist es immer so, jedesmal ist das Schuldbewußtsein das Moment, welches den Sadismus zum Masochismus umwandelt. Dies ist aber gewiß nicht der ganze Inhalt des Masochismus. Das Schuldbewußtsein kann nicht allein das Feld behauptet haben; der Liebesregung muß auch ihr Anteil werden. Erinnern wir uns daran, daß es sich um Kinder handelt, bei denen die sadistische Komponente aus konstitutionellen Gründen vorzeitig und isoliert hervortreten konnte. Wir brauchen diesen Gesichtspunkt nicht aufzugeben. Bei eben diesen Kindern ist ein Rückgreifen auf die prägenitale, sadistisch-anale Organisation des Sexuallebens besonders erleichtert. Wenn die kaum erreichte genitale Organisation von der Verdrängung betroffen wird, so tritt nicht nur die eine Folge auf, daß jegliche psychische Vertretung der inzestuösen Liebe unbewußt wird oder bleibt, sondern es kommt noch als andere Folge hinzu, daß die Genitalorganisation selbst eine regressive Erniedrigung erfährt. Das: Der Vater liebt mich, war im genitalen Sinne gemeint; durch die Regression verwandelt es sich in: Der Vater schlägt mich (ich werde vom Vater geschlagen). Dies Geschlagenwerden ist nun ein Zusammentreffen von Schuldbewußtsein und Erotik; es ist nicht nur die Strafe für die verpönte genitale Beziehung, sondern auch der regressive Ersatz für sie, und aus dieser letzteren Quelle bezieht es die libidinöse Erregung, die ihm von nun anhaften und in onanistischen Akten Abfuhr finden wird. Dies ist aber erst das Wesen des Masochismus.
-
 <!-- id: freud-12-06-0065 -->
 
 <a id="freud-12-06-0065"></a>
 
 <!-- gw-pages: 208 -->
 <!-- gw-status: read -->
-<!-- gw-order: 35 -->
+<!-- gw-order: 34 -->
 <!-- gw-note-anchor: freud-12-06-0033 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-12-06-0033) Siehe die Fortführung in „Der Untergang des Ödipuskomplexes“ 1924. &#91;S. 393 Band XIII. der Ges. Werke.&#93;
+
+<!-- id: freud-12-06-0034 -->
+
+<a id="freud-12-06-0034"></a>
+
+<!-- gw-pages: 208,209 -->
+<!-- gw-status: read -->
+<!-- gw-order: 35 -->
+<!-- gw-type: body -->
+
+Die Phantasie der inzestuösen Liebeszeit hatte gesagt: Er (der Vater) liebt nur mich, nicht das andere Kind, denn dieses schlägt er ja. Das Schuldbewußtsein weiß keine härtere Strafe zu finden als die Umkehrung dieses Triumphes: „Nein, er liebt dich nicht, denn er schlägt dich.“ So würde die Phantasie der zweiten Phase, selbst vom Vater geschlagen zu werden, zum direkten Ausdruck des Schuldbewußtseins, dem nun die Liebe zum Vater unterliegt. Sie ist also masochistisch geworden; meines Wissens ist es immer so, jedesmal ist das Schuldbewußtsein das Moment, welches den Sadismus zum Masochismus umwandelt. Dies ist aber gewiß nicht der ganze Inhalt des Masochismus. Das Schuldbewußtsein kann nicht allein das Feld behauptet haben; der Liebesregung muß auch ihr Anteil werden. Erinnern wir uns daran, daß es sich um Kinder handelt, bei denen die sadistische Komponente aus konstitutionellen Gründen vorzeitig und isoliert hervortreten konnte. Wir brauchen diesen Gesichtspunkt nicht aufzugeben. Bei eben diesen Kindern ist ein Rückgreifen auf die prägenitale, sadistisch-anale Organisation des Sexuallebens besonders erleichtert. Wenn die kaum erreichte genitale Organisation von der Verdrängung betroffen wird, so tritt nicht nur die eine Folge auf, daß jegliche psychische Vertretung der inzestuösen Liebe unbewußt wird oder bleibt, sondern es kommt noch als andere Folge hinzu, daß die Genitalorganisation selbst eine regressive Erniedrigung erfährt. Das: Der Vater liebt mich, war im genitalen Sinne gemeint; durch die Regression verwandelt es sich in: Der Vater schlägt mich (ich werde vom Vater geschlagen). Dies Geschlagenwerden ist nun ein Zusammentreffen von Schuldbewußtsein und Erotik; es ist nicht nur die Strafe für die verpönte genitale Beziehung, sondern auch der regressive Ersatz für sie, und aus dieser letzteren Quelle bezieht es die libidinöse Erregung, die ihm von nun anhaften und in onanistischen Akten Abfuhr finden wird. Dies ist aber erst das Wesen des Masochismus.
 
 <!-- id: freud-12-06-0035 -->
 
@@ -605,7 +607,21 @@ Mein männliches Material umfaßte nur wenige Fälle mit infantiler Schlagephant
 <!-- gw-order: 54 -->
 <!-- gw-type: body -->
 
-Bei diesen masochistischen Männern macht man nun eine Entdeckung, welche uns mahnt, die Analogie mit den Verhältnissen beim Weibe vorerst nicht weiter zu verfolgen, sondern den Sachverhalt selbständig zu beurteilen. Es stellt sich nämlich heraus, daß sie in den masochistischen Phantasien wie bei den Veranstaltungen zur Realisierung derselben sich regelmäßig in die Rolle von Weibern versetzen, daß also ihr Masochismus mit einer femininen Einstellung zusammenfällt. Dies ist aus den Einzelheiten der Phantasien leicht nachzuweisen; viele Patienten wissen es aber auch und äußern es als eine subjektive Gewißheit. Daran wird nichts geändert, wenn der spielerische Aufputz der masochistischen Szene an der Fiktion eines unartigen Knaben, Pagen oder Lehrlings, der gestraft werden soll, festhält. Die züchtigenden Personen sind aber in den Phantasien wie in den Veranstaltungen jedesmal Frauen. Das ist verwirrend genug; man möchte auch wissen, ob schon der Masochismus der infantilen Schlagephantasie auf solcher femininen Einstellung beruht[¹](#freud-12-06-0066)
+Bei diesen masochistischen Männern macht man nun eine Entdeckung, welche uns mahnt, die Analogie mit den Verhältnissen beim Weibe vorerst nicht weiter zu verfolgen, sondern den Sachverhalt selbständig zu beurteilen. Es stellt sich nämlich heraus, daß sie in den masochistischen Phantasien wie bei den Veranstaltungen zur Realisierung derselben sich regelmäßig in die Rolle von Weibern versetzen, daß also ihr Masochismus mit einer femininen Einstellung zusammenfällt. Dies ist aus den Einzelheiten der Phantasien leicht nachzuweisen; viele Patienten wissen es aber auch und äußern es als eine subjektive Gewißheit. Daran wird nichts geändert, wenn der spielerische Aufputz der masochistischen Szene an der Fiktion eines unartigen Knaben, Pagen oder Lehrlings, der gestraft werden soll, festhält. Die züchtigenden Personen sind aber in den Phantasien wie in den Veranstaltungen jedesmal Frauen. Das ist verwirrend genug; man möchte auch wissen, ob schon der Masochismus der infantilen Schlagephantasie auf solcher femininen Einstellung beruht[²](#freud-12-06-0066)
+
+<!-- id: freud-12-06-0066 -->
+
+<a id="freud-12-06-0066"></a>
+
+<!-- gw-pages: 219 -->
+<!-- gw-status: read -->
+<!-- gw-order: 55 -->
+<!-- gw-note-anchor: freud-12-06-0053 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-12-06-0053) Weiteres darüber in „Das ökonomische Problem des Masochismus“ 1924. &#91;Band XIII d. Ges. Werke.&#93;
 
 <!-- id: freud-12-06-0054 -->
 
@@ -613,7 +629,7 @@ Bei diesen masochistischen Männern macht man nun eine Entdeckung, welche uns ma
 
 <!-- gw-pages: 219 -->
 <!-- gw-status: read -->
-<!-- gw-order: 55 -->
+<!-- gw-order: 56 -->
 <!-- gw-type: body -->
 
 Lassen wir darum die schwer aufzuklärenden Verhältnisse des Masochismus der Erwachsenen beiseite und wenden uns zu den infantilen Schlagephantasien beim männlichen Geschlecht. Hier gestattet uns die Analyse der frühesten Kinderzeit wiederum, einen überraschenden Fund zu machen: Die bewußte oder bewußtseinsfähige Phantasie des Inhalts, von der Mutter geschlagen zu werden, ist nicht primär. Sie hat ein Vorstadium, das regelmäßig unbewußt ist und das den Inhalt hat: Ich werde vom Vater geschlagen. Dieses Vorstadium entspricht also wirklich der zweiten Phase der Phantasie beim Mädchen. Die bekannte und bewußte Phantasie: Ich werde von der Mutter geschlagen, steht an der Stelle der dritten Phase beim Mädchen, in der, wie erwähnt, unbekannte Knaben die geschlagenen Objekte sind. Ein der ersten Phase beim Mädchen vergleichbares Vorstadium sadistischer Natur konnte ich beim Knaben nicht nachweisen, aber ich will hier keine endgültige Ablehnung aussprechen, denn ich sehe die Möglichkeit komplizierterer Typen wohl ein.
@@ -624,22 +640,10 @@ Lassen wir darum die schwer aufzuklärenden Verhältnisse des Masochismus der Er
 
 <!-- gw-pages: 219,220 -->
 <!-- gw-status: read -->
-<!-- gw-order: 56 -->
+<!-- gw-order: 57 -->
 <!-- gw-type: body -->
 
 Das Geschlagenwerden der männlichen Phantasie, wie ich sie kurz und hoffentlich nicht mißverständlich nennen werde, ist gleichfalls ein durch Regression erniedrigtes Geliebtwerden im genitalen Sinne. Die unbewußte männliche Phantasie hat also ursprünglich nicht gelautet: Ich werde vom Vater geschlagen, wie wir es vorhin vorläufig hinstellten, sondern vielmehr: Ich werde vom Vater geliebt. Sie ist durch die bekannten Prozesse umgewandelt worden in die bewußte Phantasie: Ich werde von der Mutter geschlagen. Die Schlagephantasie des Knaben ist also von Anfang an eine passive, wirklich aus der femininen Einstellung zum Vater hervorgegangen. Sie entspricht auch ebenso wie die weibliche (die des Mädchens) dem Ödipuskomplex, nur ist der von uns erwartete Parallelismus zwischen beiden gegen eine Gemeinsamkeit anderer Art aufzugeben: In beiden Fällen leitet sich die Schlagephantasie von der inzestuösen Bindung an den Vater ab.
-
-<!-- id: freud-12-06-0066 -->
-
-<a id="freud-12-06-0066"></a>
-
-<!-- gw-pages: 219 -->
-<!-- gw-status: read -->
-<!-- gw-order: 57 -->
-<!-- gw-note-anchor: freud-12-06-0053 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-06-0053) Weiteres darüber in „Das ökonomische Problem des Masochismus“ 1924. &#91;Band XIII d. Ges. Werke.&#93;
 
 <!-- id: freud-12-06-0056 -->
 

@@ -1,7 +1,6 @@
 # Some Elementary Lessons in Psycho-Analysis
 
 <a id="freud-17-10-title"></a>
-[↪](#freud-17-10-0001)
 
 Sigmund Freud
 
@@ -26,9 +25,6 @@ GW XVII, 139–147 · [Imago](https://archive.org/details/freud-1941-gw-17/page/
 <!-- gw-type: note -->
 
 > Dieses Bruchstück ist in der zweiten Hälfte 1938 in London geschrieben; es ist der Beginn einer zweiten Fassung des „Abriss der Psychoanalyse“. Ein Teil dieses Manuskripts ist als Anmerkung zum Abriss in der Internationalen Zeitschrift für Psychoanalyse und Imago, Band XXV, 1940, Heft 1, S. 21, abgedruckt.
-
-<!-- gw-navigation -->
-[↩](#freud-17-10-title)
 
 <!-- id: freud-17-10-0002 -->
 
@@ -159,6 +155,8 @@ Zweitens: Aus einer unübersehbar grossen Gruppe von Erscheinungen hebe ich ein 
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
 <!-- gw-note-anchor: freud-17-10-0012 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-17-10-0012) Zur Psychopathologie des Alltagslebens. 1904.
@@ -172,18 +170,7 @@ Zweitens: Aus einer unübersehbar grossen Gruppe von Erscheinungen hebe ich ein 
 <!-- gw-order: 14 -->
 <!-- gw-type: body -->
 
-Endlich drittens: Man kann an hypnotisierten Personen experimentell nachweisen, dass es unbewusste psychische Akte gibt und dass die Bewusstheit keine unentbehrliche Bedingung der Aktivität ist. Wer einen solchen Versuch mitangesehen, hat von ihm einen unvergesslichen Eindruck empfangen und eine unerschütterliche Überzeugung gewonnen. Es geht ungefähr vor sich: Der Arzt betritt das Krankenzimmer im Spital, stellt seinen Regenschirm in eine Zimmerecke, versetzt einen der Patienten in Hypnose und sagt ihm: Ich gehe jetzt fort, wenn ich wiederkomme, werden Sie mir mit aufgespanntem Schirm entgegengehen und ihn über meinen Kopf halten. Arzt und Begleiter verlassen darauf den Raum. Sobald sie wiedergekommen sind, vollzieht der jetzt wache Kranke genau das, was ihm in der Hypnose aufgetragen wurde. Der Arzt stellt ihn zur Rede: Ja was machen Sie denn da? Was hat das für einen Sinn? Der Patient ist offenbar verlegen, er stammelt etwas wie: Ich dachte nur, Herr Doktor, da es draussen regnet, würden Sie den Schirm schon im Zimmer aufspannen. — Eine offenbar unzulängliche Auskunft, im Augenblick erfunden, um sein unsinniges Benehmen irgendwie zu motivieren. Aber uns Zuschauern ist es klar, dass er sein wirkliches Motiv nicht kennt. Wir kennen es, denn wir waren zugegen, als er die Suggestion erhielt, die er jetzt befolgt hat, während er von ihrem Vorhandensein in ihm nichts weiss.[¹](#freud-17-10-0016)
-
-<!-- id: freud-17-10-0015 -->
-
-<a id="freud-17-10-0015"></a>
-
-<!-- gw-pages: 146 -->
-<!-- gw-status: read -->
-<!-- gw-order: 15 -->
-<!-- gw-type: body -->
-
-Wir halten jetzt die Frage nach dem Verhältnis des Bewussten zum Psychischen für erledigt: Das Bewusstsein ist nur eine — überdies inkonstante — Qualität (Eigenschaft) des Psychischen. Wir haben uns noch gegen eine Einwendung zu verwahren, die uns sagt, es sei ungeachtet der erwähnten Tatsachen nicht notwendig, die Identität des Bewussten mit dem Psychischen aufzugeben. Die sogenannten unbewussten psychischen Vorgänge seien eben die längst zugestandenen organischen Parallelvorgänge des Seelischen. Dies würde unser Problem allerdings zu einer scheinbar gleichgültigen Frage der Definition herabsetzen. Unsere Antwort lautet, es wäre unberechtigt und sehr unzweckmässig, die Einheit des Seelenlebens zu Gunsten einer Definition zu zerbrechen, wenn wir doch sehen, dass das Bewusstsein uns nur unvollständige und lückenhafte Erscheinungsreihen liefern kann. Auch ist es kaum zufällig, dass es erst nach der Wandlung in der Definition des Psychischen möglich wurde, eine umfassende und zusammenhängende Theorie des seelischen Lebens zu schaffen.
+Endlich drittens: Man kann an hypnotisierten Personen experimentell nachweisen, dass es unbewusste psychische Akte gibt und dass die Bewusstheit keine unentbehrliche Bedingung der Aktivität ist. Wer einen solchen Versuch mitangesehen, hat von ihm einen unvergesslichen Eindruck empfangen und eine unerschütterliche Überzeugung gewonnen. Es geht ungefähr vor sich: Der Arzt betritt das Krankenzimmer im Spital, stellt seinen Regenschirm in eine Zimmerecke, versetzt einen der Patienten in Hypnose und sagt ihm: Ich gehe jetzt fort, wenn ich wiederkomme, werden Sie mir mit aufgespanntem Schirm entgegengehen und ihn über meinen Kopf halten. Arzt und Begleiter verlassen darauf den Raum. Sobald sie wiedergekommen sind, vollzieht der jetzt wache Kranke genau das, was ihm in der Hypnose aufgetragen wurde. Der Arzt stellt ihn zur Rede: Ja was machen Sie denn da? Was hat das für einen Sinn? Der Patient ist offenbar verlegen, er stammelt etwas wie: Ich dachte nur, Herr Doktor, da es draussen regnet, würden Sie den Schirm schon im Zimmer aufspannen. — Eine offenbar unzulängliche Auskunft, im Augenblick erfunden, um sein unsinniges Benehmen irgendwie zu motivieren. Aber uns Zuschauern ist es klar, dass er sein wirkliches Motiv nicht kennt. Wir kennen es, denn wir waren zugegen, als er die Suggestion erhielt, die er jetzt befolgt hat, während er von ihrem Vorhandensein in ihm nichts weiss.[²](#freud-17-10-0016)
 
 <!-- id: freud-17-10-0016 -->
 
@@ -191,11 +178,24 @@ Wir halten jetzt die Frage nach dem Verhältnis des Bewussten zum Psychischen f�
 
 <!-- gw-pages: 146 -->
 <!-- gw-status: read -->
-<!-- gw-order: 16 -->
+<!-- gw-order: 15 -->
 <!-- gw-note-anchor: freud-17-10-0014 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-17-10-0014) Versuche von Bernheim, die ich 1889 in Nancy mitangesehen. Über den Zweifel an der Echtheit solcher hypnotischen Phänomene darf ich mich heute hinaussetzen.
+> [2)](#freud-17-10-0014) Versuche von Bernheim, die ich 1889 in Nancy mitangesehen. Über den Zweifel an der Echtheit solcher hypnotischen Phänomene darf ich mich heute hinaussetzen.
+
+<!-- id: freud-17-10-0015 -->
+
+<a id="freud-17-10-0015"></a>
+
+<!-- gw-pages: 146 -->
+<!-- gw-status: read -->
+<!-- gw-order: 16 -->
+<!-- gw-type: body -->
+
+Wir halten jetzt die Frage nach dem Verhältnis des Bewussten zum Psychischen für erledigt: Das Bewusstsein ist nur eine — überdies inkonstante — Qualität (Eigenschaft) des Psychischen. Wir haben uns noch gegen eine Einwendung zu verwahren, die uns sagt, es sei ungeachtet der erwähnten Tatsachen nicht notwendig, die Identität des Bewussten mit dem Psychischen aufzugeben. Die sogenannten unbewussten psychischen Vorgänge seien eben die längst zugestandenen organischen Parallelvorgänge des Seelischen. Dies würde unser Problem allerdings zu einer scheinbar gleichgültigen Frage der Definition herabsetzen. Unsere Antwort lautet, es wäre unberechtigt und sehr unzweckmässig, die Einheit des Seelenlebens zu Gunsten einer Definition zu zerbrechen, wenn wir doch sehen, dass das Bewusstsein uns nur unvollständige und lückenhafte Erscheinungsreihen liefern kann. Auch ist es kaum zufällig, dass es erst nach der Wandlung in der Definition des Psychischen möglich wurde, eine umfassende und zusammenhängende Theorie des seelischen Lebens zu schaffen.
 
 <!-- id: freud-17-10-0017 -->
 

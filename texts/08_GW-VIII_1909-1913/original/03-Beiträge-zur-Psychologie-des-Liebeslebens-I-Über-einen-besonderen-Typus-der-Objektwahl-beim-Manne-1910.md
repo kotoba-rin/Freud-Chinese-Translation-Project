@@ -177,28 +177,30 @@ Dagegen scheint die zweite Liebesbedingung, die der Dirnenhaftigkeit des gewähl
 
 Als selten fehlendes Korollar zur „sexuellen Aufklärung“ gewinnt der Knabe auch gleichzeitig die Kenntnis von der Existenz gewisser Frauen, die den geschlechtlichen Akt erwerbsmäßig ausüben und darum allgemein verachtet werden. Ihm selbst muß diese Verachtung ferne sein; er bringt für diese Unglücklichen nur eine Mischung von Sehnsucht und Grausen auf, sobald er weiß, daß auch er von ihnen in das Geschlechtsleben eingeführt werden kann, welches ihm bisher als der ausschließliche Vorbehalt der „Großen“ galt. Wenn er dann den Zweifel nicht mehr festhalten kann, der für seine Eltern eine Ausnahme von den häßlichen Normen der Geschlechtsbetätigung fordert, so sagt er sich mit zynischer Korrektheit, daß der Unterschied zwischen der Mutter und der Hure doch nicht so groß sei, daß sie im Grunde das nämliche tun. Die aufklärenden Mitteilungen haben nämlich die Erinnerungsspuren seiner frühinfantilen Eindrücke und Wünsche in ihm geweckt und von diesen aus gewisse seelische Regungen bei ihm wieder zur Aktivität gebracht. Er beginnt die Mutter selbst in dem neugewonnenen Sinne zu begehren und den Vater als Nebenbuhler, der diesem Wunsche im Wege steht, von neuem zu hassen; er gerät, wie wir sagen, unter die Herrschaft des Ödipuskomplexes. Er vergißt es der Mutter nicht und betrachtet es im Lichte einer Untreue, daß sie die Gunst des sexuellen Verkehres nicht ihm, sondern dem Vater geschenkt hat. Diese Regungen haben, wenn sie nicht rasch vorüberziehen, keinen anderen Ausweg, als sich in Phantasien auszuleben, welche die Sexualbetätigung der Mutter unter den mannigfachsten Verhältnissen zum Inhalte haben, deren Spannung auch besonders leicht zur Lösung im onanistischen Akte führt. Infolge des beständigen Zusammenwirkens der beiden treibenden Motive, der Begehrlichkeit und der Rachsucht, sind Phantasien von der Untreue der Mutter die bei weitem bevorzugten; der Liebhaber, mit dem die Mutter die Untreue begeht, trägt fast immer die Züge des eigenen Ichs, richtiger gesagt, der eigenen, idealisierten, durch Altersreifung auf das Niveau des Vaters gehobenen Persönlichkeit. Was ich an anderer Stelle[¹](#freud-08-03-0019) als „Familienroman“ geschildert habe, umfaßt die vielfältigen Ausbildungen dieser Phantasietätigkeit und deren Verwebung mit verschiedenen egoistischen Interessen dieser Lebenszeit. Nach Einsicht in dieses Stück seelischer Entwicklung können wir es aber nicht mehr widerspruchsvoll und unbegreiflich finden, daß die Bedingung der Dirnenhaftigkeit der Geliebten sich direkt aus dem Mutterkomplex ableitet. Der von uns beschriebene Typus des männlichen Liebeslebens trägt die Spuren dieser Entwicklungsgeschichte an sich und läßt sich einfach verstehen als Fixierung an die Pubertätsphantasien des Knaben, die späterhin den Ausweg in die Realität des Lebens doch noch gefunden haben. Es macht keine Schwierigkeiten anzunehmen, daß die eifrig geübte Onanie der Pubertätsjahre ihren Beitrag zur Fixierung jener Phantasien geleistet hat.
 
-<!-- id: freud-08-03-0014 -->
-
-<a id="freud-08-03-0014"></a>
-
-<!-- gw-pages: 74,75,76 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 16 -->
-<!-- gw-type: body -->
-
-Mit diesen Phantasien, welche sich zur Beherrschung des realen Liebeslebens aufgeschwungen haben, scheint die Tendenz, die Geliebte zu retten, nur in lockerer, oberflächlicher und durch bewußte Begründung erschöpfbarer Verbindung zu stehen. Die Geliebte bringt sich durch ihre Neigung zur Unbeständigkeit und Untreue in Gefahren, also ist es begreiflich, daß der Liebende sich bemüht, sie vor diesen Gefahren zu behüten, indem er ihre Tugend überwacht und ihren schlechten Neigungen entgegenarbeitet. Indes zeigt das Studium der Deckerinnerungen, Phantasien und nächtlichen Träume der Menschen, daß hier eine vortrefflich gelungene „Rationalisierung“ eines unbewußten Motivs vorliegt, die einer gut geratenen sekundären Bearbeitung im Traume gleichzusetzen ist. In Wirklichkeit hat das Rettungsmotiv seine eigene Bedeutung und Geschichte und ist ein selbständiger Abkömmling des Mutter- oder, richtiger gesagt, des Elternkomplexes. Wenn das Kind hört, daß es sein Leben den Eltern verdankt, daß ihm die Mutter „das Leben geschenkt“ hat, so vereinen sich bei ihm zärtliche mit großmannssüchtigen, nach Selbständigkeit ringenden Regungen, um den Wunsch entstehen zu lassen, den Eltern dieses Geschenk zurückzuerstatten, es ihnen durch ein gleichwertiges zu vergelten. Es ist, wie wenn der Trotz des Knaben sagen wollte: Ich brauche nichts vom Vater, ich will ihm alles zurückgeben, was ich ihn gekostet habe. Er bildet dann die Phantasie, den Vater aus einer Lebensgefahr zu retten, wodurch er mit ihm quitt wird, und diese Phantasie verschiebt sich häufig genug auf den Kaiser, König oder sonst einen großen Herrn und wird nach dieser Entstellung bewußtseinsfähig und selbst für den Dichter verwertbar. In der Anwendung auf den Vater überwiegt bei weitem der trotzige Sinn der Rettungsphantasie, der Mutter wendet sie meist ihre zärtliche Bedeutung zu. Die Mutter hat dem Kinde das Leben geschenkt, und es ist nicht leicht, dies eigenartige Geschenk durch etwas Gleichwertiges zu ersetzen. Bei geringem Bedeutungswandel, wie er im Unbewußten erleichtert ist — was man etwa dem bewußten Ineinanderfließen der Begriffe gleichstellen kann — gewinnt das Retten der Mutter die Bedeutung von: ihr ein Kind schenken oder machen, natürlich ein Kind, wie man selbst ist. Die Entfernung vom ursprünglichen Sinne der Rettung ist keine allzu große, der Bedeutungswandel kein willkürlicher. Die Mutter hat einem ein Leben geschenkt, das eigene, und man schenkt ihr dafür ein anderes Leben, das eines Kindes, das mit dem eigenen Selbst die größte Ähnlichkeit hat. Der Sohn erweist sich dankbar, indem er sich wünscht, von der Mutter einen Sohn zu haben, der ihm selbst gleich ist, das heißt, in der Rettungsphantasie identifiziert er sich völlig mit dem Vater. Alle Triebe, die zärtlichen, dankbaren, lüsternen, trotzigen, selbstherrlichen, sind durch den einen Wunsch befriedigt, sein eigener Vater zu sein. Auch das Moment der Gefahr ist bei dem Bedeutungswandel nicht verloren gegangen; der Geburtsakt selbst ist nämlich die Gefahr, aus der man durch die Anstrengung der Mutter gerettet wurde. Die Geburt ist ebenso die allererste Lebensgefahr wie das Vorbild aller späteren, vor denen wir Angst empfinden, und das Erleben der Geburt hat uns wahrscheinlich den Affektausdruck, den wir Angst heißen, hinterlassen. Der Macduff der schottischen Sage, den seine Mutter nicht geboren hatte, der aus seiner Mutter Leib geschnitten wurde, hat darum auch die Angst nicht gekannt.
-
 <!-- id: freud-08-03-0019 -->
 
 <a id="freud-08-03-0019"></a>
 
 <!-- gw-pages: 74 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 17 -->
+<!-- gw-order: 16 -->
 <!-- gw-note-anchor: freud-08-03-0013 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-08-03-0013) O. Rank, Der Mythus von der Geburt des Helden, 1909. (Schriften zur angewandten Seelenkunde, Heft 5.) 2. Auflage 1922.
+
+<!-- id: freud-08-03-0014 -->
+
+<a id="freud-08-03-0014"></a>
+
+<!-- gw-pages: 74,75,76 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 17 -->
+<!-- gw-type: body -->
+
+Mit diesen Phantasien, welche sich zur Beherrschung des realen Liebeslebens aufgeschwungen haben, scheint die Tendenz, die Geliebte zu retten, nur in lockerer, oberflächlicher und durch bewußte Begründung erschöpfbarer Verbindung zu stehen. Die Geliebte bringt sich durch ihre Neigung zur Unbeständigkeit und Untreue in Gefahren, also ist es begreiflich, daß der Liebende sich bemüht, sie vor diesen Gefahren zu behüten, indem er ihre Tugend überwacht und ihren schlechten Neigungen entgegenarbeitet. Indes zeigt das Studium der Deckerinnerungen, Phantasien und nächtlichen Träume der Menschen, daß hier eine vortrefflich gelungene „Rationalisierung“ eines unbewußten Motivs vorliegt, die einer gut geratenen sekundären Bearbeitung im Traume gleichzusetzen ist. In Wirklichkeit hat das Rettungsmotiv seine eigene Bedeutung und Geschichte und ist ein selbständiger Abkömmling des Mutter- oder, richtiger gesagt, des Elternkomplexes. Wenn das Kind hört, daß es sein Leben den Eltern verdankt, daß ihm die Mutter „das Leben geschenkt“ hat, so vereinen sich bei ihm zärtliche mit großmannssüchtigen, nach Selbständigkeit ringenden Regungen, um den Wunsch entstehen zu lassen, den Eltern dieses Geschenk zurückzuerstatten, es ihnen durch ein gleichwertiges zu vergelten. Es ist, wie wenn der Trotz des Knaben sagen wollte: Ich brauche nichts vom Vater, ich will ihm alles zurückgeben, was ich ihn gekostet habe. Er bildet dann die Phantasie, den Vater aus einer Lebensgefahr zu retten, wodurch er mit ihm quitt wird, und diese Phantasie verschiebt sich häufig genug auf den Kaiser, König oder sonst einen großen Herrn und wird nach dieser Entstellung bewußtseinsfähig und selbst für den Dichter verwertbar. In der Anwendung auf den Vater überwiegt bei weitem der trotzige Sinn der Rettungsphantasie, der Mutter wendet sie meist ihre zärtliche Bedeutung zu. Die Mutter hat dem Kinde das Leben geschenkt, und es ist nicht leicht, dies eigenartige Geschenk durch etwas Gleichwertiges zu ersetzen. Bei geringem Bedeutungswandel, wie er im Unbewußten erleichtert ist — was man etwa dem bewußten Ineinanderfließen der Begriffe gleichstellen kann — gewinnt das Retten der Mutter die Bedeutung von: ihr ein Kind schenken oder machen, natürlich ein Kind, wie man selbst ist. Die Entfernung vom ursprünglichen Sinne der Rettung ist keine allzu große, der Bedeutungswandel kein willkürlicher. Die Mutter hat einem ein Leben geschenkt, das eigene, und man schenkt ihr dafür ein anderes Leben, das eines Kindes, das mit dem eigenen Selbst die größte Ähnlichkeit hat. Der Sohn erweist sich dankbar, indem er sich wünscht, von der Mutter einen Sohn zu haben, der ihm selbst gleich ist, das heißt, in der Rettungsphantasie identifiziert er sich völlig mit dem Vater. Alle Triebe, die zärtlichen, dankbaren, lüsternen, trotzigen, selbstherrlichen, sind durch den einen Wunsch befriedigt, sein eigener Vater zu sein. Auch das Moment der Gefahr ist bei dem Bedeutungswandel nicht verloren gegangen; der Geburtsakt selbst ist nämlich die Gefahr, aus der man durch die Anstrengung der Mutter gerettet wurde. Die Geburt ist ebenso die allererste Lebensgefahr wie das Vorbild aller späteren, vor denen wir Angst empfinden, und das Erleben der Geburt hat uns wahrscheinlich den Affektausdruck, den wir Angst heißen, hinterlassen. Der Macduff der schottischen Sage, den seine Mutter nicht geboren hatte, der aus seiner Mutter Leib geschnitten wurde, hat darum auch die Angst nicht gekannt.
 
 <!-- id: freud-08-03-0015 -->
 
@@ -220,18 +222,7 @@ Der alte Traumdeuter Artemidoros hatte sicherlich Recht mit der Behauptung, der 
 <!-- gw-order: 19 -->
 <!-- gw-type: body -->
 
-Insbesondere in der Zusammensetzung mit dem Wasser lassen sich diese verschiedenen Bedeutungen des Rettens in Träumen und Phantasien deutlich erkennen. Wenn ein Mann im Traume eine Frau aus dem Wasser rettet, so heißt das: er macht sie zur Mutter, was nach den vorstehenden Erörterungen gleichsinnig ist dem Inhalte: er macht sie zu seiner Mutter. Wenn eine Frau einen anderen (ein Kind) aus dem Wasser rettet, so bekennt sie sich damit wie die Königstochter in der Mosessage[¹](#freud-08-03-0020) als seine Mutter, die ihn geboren hat.
-
-<!-- id: freud-08-03-0017 -->
-
-<a id="freud-08-03-0017"></a>
-
-<!-- gw-pages: 76,77 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 20 -->
-<!-- gw-type: body -->
-
-Gelegentlich enthält auch die auf den Vater gerichtete Rettungsphantasie einen zärtlichen Sinn. Sie will dann den Wunsch ausdrücken, den Vater zum Sohne zu haben, das heißt einen Sohn zu haben, der so ist wie der Vater. Wegen all dieser Beziehungen des Rettungsmotivs zum Elternkomplex bildet die Tendenz, die Geliebte zu retten, einen wesentlichen Zug des hier beschriebenen Liebestypus.
+Insbesondere in der Zusammensetzung mit dem Wasser lassen sich diese verschiedenen Bedeutungen des Rettens in Träumen und Phantasien deutlich erkennen. Wenn ein Mann im Traume eine Frau aus dem Wasser rettet, so heißt das: er macht sie zur Mutter, was nach den vorstehenden Erörterungen gleichsinnig ist dem Inhalte: er macht sie zu seiner Mutter. Wenn eine Frau einen anderen (ein Kind) aus dem Wasser rettet, so bekennt sie sich damit wie die Königstochter in der Mosessage[²](#freud-08-03-0020) als seine Mutter, die ihn geboren hat.
 
 <!-- id: freud-08-03-0020 -->
 
@@ -239,11 +230,24 @@ Gelegentlich enthält auch die auf den Vater gerichtete Rettungsphantasie einen 
 
 <!-- gw-pages: 76 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 21 -->
+<!-- gw-order: 20 -->
 <!-- gw-note-anchor: freud-08-03-0016 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-03-0016)  Rank, l. c.
+> [2)](#freud-08-03-0016)  Rank, l. c.
+
+<!-- id: freud-08-03-0017 -->
+
+<a id="freud-08-03-0017"></a>
+
+<!-- gw-pages: 76,77 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 21 -->
+<!-- gw-type: body -->
+
+Gelegentlich enthält auch die auf den Vater gerichtete Rettungsphantasie einen zärtlichen Sinn. Sie will dann den Wunsch ausdrücken, den Vater zum Sohne zu haben, das heißt einen Sohn zu haben, der so ist wie der Vater. Wegen all dieser Beziehungen des Rettungsmotivs zum Elternkomplex bildet die Tendenz, die Geliebte zu retten, einen wesentlichen Zug des hier beschriebenen Liebestypus.
 
 <!-- id: freud-08-03-0018 -->
 

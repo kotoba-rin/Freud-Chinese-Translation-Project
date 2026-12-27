@@ -1,0 +1,47 @@
+# 编者征询童年梦
+
+西格蒙德·弗洛伊德
+
+<!-- source-original: supplement/19_GW-Nachtragsband_1885-1938/original/48-Nachfrage-des-Herausgebers-über-Kindheitsträume-1912.md -->
+<!-- source-language: de -->
+<!-- target-language: zh -->
+<!-- gw-volume: Nachtragsband -->
+
+<!-- id: freud-nb-48-0001 -->
+
+<a id="freud-nb-48-0001"></a>
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 1 -->
+<!-- gw-type: heading -->
+
+## 公开讨论栏
+
+<!-- gw-navigation -->
+[↗](../../../sources/nb/48-Nachfrage-des-Herausgebers-%C3%BCber-Kindheitstr%C3%A4ume-1912.pdf#page=1)
+
+<!-- id: freud-nb-48-0002 -->
+
+<a id="freud-nb-48-0002"></a>
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 2 -->
+<!-- gw-type: body -->
+
+我请从事分析工作的同行们，从自己的病人那里收集一类梦，仔细加以分析。这一类梦，解释起来有理由断定，**做梦的人在幼年早期曾目睹过性交**。这些梦在不止一个方面有极为特殊的价值，想来只须略一点明，大家就懂得了。当然，能够用作证据的，只限于童年时亲自做过、如今还能从童年记忆中想起来的梦。
+
+<!-- gw-navigation -->
+[↗](../../../sources/nb/48-Nachfrage-des-Herausgebers-%C3%BCber-Kindheitstr%C3%A4ume-1912.pdf#page=1)
+
+<!-- id: freud-nb-48-0003 -->
+
+<a id="freud-nb-48-0003"></a>
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 3 -->
+<!-- gw-type: body -->
+
+弗洛伊德。
+
+<!-- gw-navigation -->
+[↗](../../../sources/nb/48-Nachfrage-des-Herausgebers-%C3%BCber-Kindheitstr%C3%A4ume-1912.pdf#page=1)

@@ -1,7 +1,6 @@
 # Psychoanalyse und Telepathie
 
 <a id="freud-17-05-title"></a>
-[↪](#freud-17-05-0001)
 
 Sigmund Freud
 
@@ -26,25 +25,15 @@ GW XVII, 25–44 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n4
 <!-- gw-type: note -->
 
 > Das Manuskript ist unbetitelt, trägt das Datum 2. August 1921 und ist für die Zusammenkunft des Zentralvorstandes der Internationalen Psychoanalytischen Vereinigung im Harz Anfang September 1921 geschrieben. Ein grosser Teil des Materials dieser Arbeit ist in der „Neuen Folge der Vorlesungen zur Einführung in die Psychoanalyse“ (XXX. Vorlesung, Traum und Okkultismus) verwertet worden.
-
-<!-- gw-navigation -->
-[↩](#freud-17-05-title) [↪](#freud-17-05-0002)
-
-<!-- id: freud-17-05-0002 -->
-
-<a id="freud-17-05-0002"></a>
-
-<!-- gw-pages: 26 -->
-<!-- gw-status: read -->
-<!-- gw-order: 2 -->
-<!-- gw-note-anchor: freud-17-05-title -->
-<!-- gw-note-head: freud-17-05-0001 -->
-<!-- gw-type: note -->
-
-> Der „dritte Fall“, der in der Einleitung dieser Arbeit erwähnt wird, ist vom übrigen Manuskript als Nachtrag abgesondert. Er wurde in die „Vorlesungen“ aufgenommen und ist deshalb hier nicht abgedruckt.
-
-<!-- gw-navigation -->
-[↩](#freud-17-05-0001)
+>
+> <!-- id: freud-17-05-0002 -->
+> <!-- gw-pages: 26 -->
+> <!-- gw-status: read -->
+> <!-- gw-order: 2 -->
+> <!-- gw-note-anchor: freud-17-05-title -->
+> <!-- gw-note-head: freud-17-05-0001 -->
+> <!-- gw-type: note -->
+> <a id="freud-17-05-0002"></a>Der „dritte Fall“, der in der Einleitung dieser Arbeit erwähnt wird, ist vom übrigen Manuskript als Nachtrag abgesondert. Er wurde in die „Vorlesungen“ aufgenommen und ist deshalb hier nicht abgedruckt.
 
 <!-- id: freud-17-05-0003 -->
 

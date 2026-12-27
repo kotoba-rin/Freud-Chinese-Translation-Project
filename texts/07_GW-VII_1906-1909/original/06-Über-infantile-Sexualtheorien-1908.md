@@ -185,6 +185,8 @@ Wenn das Kind den Andeutungen folgen könnte, die von der Erregung des Penis aus
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
 <!-- gw-note-anchor: freud-07-06-0015 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-07-06-0015) Vgl. hiezu die Analyse des fünfjährigen Knaben im Jahrbuch für psychoanalytische und psychopathologische Forschungen. 1. Halbbd. 1909. &#91;Bd. VII dieser Gesanitausgabe.&#93;
@@ -231,18 +233,7 @@ Wenn sich die Kloakentheorie der Geburt im Bewußtsein späterer Kinderjahre erh
 <!-- gw-order: 20 -->
 <!-- gw-type: body -->
 
-Die dritte der typischen Sexualtheorien ergibt sich den Kindern, wenn sie durch irgendeine der häuslichen Zufälligkeiten zu Zeugen des elterlichen Sexualverkehrs werden, über den sie dann doch nur sehr unvollständige Wahrnehmungen machen können. Welches Stück desselben dann immer in ihre Beobachtung fällt, ob die gegenseitige Lage der beiden Personen oder die Geräusche oder gewisse Nebenumstände, sie gelangen in allen Fällen zur nämlichen, wir können sagen sadistischen Auffassung des Koitus, sehen in ihm etwas, was der stärkere Teil dem schwächeren mit Gewalt antut, und vergleichen ihn, zumal die Knaben, mit einer Rauferei, wie sie sie aus ihrem Kinderverkehr kennen, und die ja auch der Beimengung sexueller Erregung nicht ermangelt. Ich habe nicht feststellen können, daß die Kinder diesen von ihnen beobachteten Vorgang zwischen den Eltern als das zur Lösung des Kinderproblems erforderliche Stück agnoszieren würden; öfter hatte es den Anschein, als würde diese Beziehung von den Kindern gerade darum verkannt, weil sie dem Liebesakte solche Deutung ins Gewalttätige gegeben haben. Aber diese Auffassung macht selbst den Eindruck einer Wiederkehr jenes dunkeln Impulses zur grausamen Betätigung, der sich beim ersten Nachdenken über das Rätsel, woher die Kinder kommen, an die Peniserregung knüpfte. Es ist auch die Möglichkeit nicht abzuleugnen, daß jener frühzeitige sadistische Impuls, der den Koitus beinahe hätte erraten lassen, selbst unter dem Einflusse dunkelster Erinnerungen an den Verkehr der Eltern aufgetreten ist, für die das Kind, als es noch in den ersten Lebensjahren das Schlafzimmer der Eltern teilte, das Material aufgenommen hatte, ohne es damals zu verwerten.[¹](#freud-07-06-0029)
-
-<!-- id: freud-07-06-0020 -->
-
-<a id="freud-07-06-0020"></a>
-
-<!-- gw-pages: 183 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 21 -->
-<!-- gw-type: body -->
-
-Die sadistische Theorie des Koitus, die in ihrer Isoliertheit zur Irreführung wird, wo sie hätte Bestätigung bringen können, ist wiederum der Ausdruck einer der angeborenen sexuellen Komponenten, die bei dem einzelnen Kinde mehr oder minder stark ausgeprägt sein mag, und sie hat daher ein Stück weit recht, errät zum Teil das Wesen des Geschlechtsaktes und den „Kampf der Geschlechter“, der ihm vorhergeht. Nicht selten ist das Kind auch in der Lage, diese seine Auffassung durch akzidentelle Wahrnehmungen zu stützen, die es zum Teil richtig, zum anderen wieder falsch, ja gegensätzlich erfaßt. In vielen Ehen sträubt sich die Frau wirklich regelmäßig gegen die eheliche Umarmung, die ihr keine Lust und die Gefahr neuer Schwangerschaft bringt, und so mag die Mutter dem für schlafend gehaltenen (oder sich schlafend stellenden) Kinde einen Eindruck bieten, der gar nicht anders denn als ein Wehren gegen eine Gewalttat gedeutet werden kann. Andere Male noch gibt die ganze Ehe dem aufmerksamen Kinde das Schauspiel eines unausgesetzten, in lauten Worten und unfreundlichen Gebärden sich äußernden Streites, wo dann das Kind sich nicht zu wundern braucht, daß dieser Streit sich auch in die Nacht fortsetzt und endlich durch dieselben Methoden ausgetragen wird, die das Kind im Verkehre mit seinen Geschwistern oder Spielgenossen zu gebrauchen gewöhnt ist.
+Die dritte der typischen Sexualtheorien ergibt sich den Kindern, wenn sie durch irgendeine der häuslichen Zufälligkeiten zu Zeugen des elterlichen Sexualverkehrs werden, über den sie dann doch nur sehr unvollständige Wahrnehmungen machen können. Welches Stück desselben dann immer in ihre Beobachtung fällt, ob die gegenseitige Lage der beiden Personen oder die Geräusche oder gewisse Nebenumstände, sie gelangen in allen Fällen zur nämlichen, wir können sagen sadistischen Auffassung des Koitus, sehen in ihm etwas, was der stärkere Teil dem schwächeren mit Gewalt antut, und vergleichen ihn, zumal die Knaben, mit einer Rauferei, wie sie sie aus ihrem Kinderverkehr kennen, und die ja auch der Beimengung sexueller Erregung nicht ermangelt. Ich habe nicht feststellen können, daß die Kinder diesen von ihnen beobachteten Vorgang zwischen den Eltern als das zur Lösung des Kinderproblems erforderliche Stück agnoszieren würden; öfter hatte es den Anschein, als würde diese Beziehung von den Kindern gerade darum verkannt, weil sie dem Liebesakte solche Deutung ins Gewalttätige gegeben haben. Aber diese Auffassung macht selbst den Eindruck einer Wiederkehr jenes dunkeln Impulses zur grausamen Betätigung, der sich beim ersten Nachdenken über das Rätsel, woher die Kinder kommen, an die Peniserregung knüpfte. Es ist auch die Möglichkeit nicht abzuleugnen, daß jener frühzeitige sadistische Impuls, der den Koitus beinahe hätte erraten lassen, selbst unter dem Einflusse dunkelster Erinnerungen an den Verkehr der Eltern aufgetreten ist, für die das Kind, als es noch in den ersten Lebensjahren das Schlafzimmer der Eltern teilte, das Material aufgenommen hatte, ohne es damals zu verwerten.[²](#freud-07-06-0029)
 
 <!-- id: freud-07-06-0029 -->
 
@@ -250,11 +241,24 @@ Die sadistische Theorie des Koitus, die in ihrer Isoliertheit zur Irreführung w
 
 <!-- gw-pages: 183 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 22 -->
+<!-- gw-order: 21 -->
 <!-- gw-note-anchor: freud-07-06-0019 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-06-0019) In dem 1794 veröffentlichten, autobiographischen Buche „Monsieur Nicolas“ bestätigt Restif de la Brétonne dieses sadistische Mißverständnis des Koitus in der Erzählung eines Eindruckes aus seinem vierten Lebensjahre.
+> [2)](#freud-07-06-0019) In dem 1794 veröffentlichten, autobiographischen Buche „Monsieur Nicolas“ bestätigt Restif de la Brétonne dieses sadistische Mißverständnis des Koitus in der Erzählung eines Eindruckes aus seinem vierten Lebensjahre.
+
+<!-- id: freud-07-06-0020 -->
+
+<a id="freud-07-06-0020"></a>
+
+<!-- gw-pages: 183 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 22 -->
+<!-- gw-type: body -->
+
+Die sadistische Theorie des Koitus, die in ihrer Isoliertheit zur Irreführung wird, wo sie hätte Bestätigung bringen können, ist wiederum der Ausdruck einer der angeborenen sexuellen Komponenten, die bei dem einzelnen Kinde mehr oder minder stark ausgeprägt sein mag, und sie hat daher ein Stück weit recht, errät zum Teil das Wesen des Geschlechtsaktes und den „Kampf der Geschlechter“, der ihm vorhergeht. Nicht selten ist das Kind auch in der Lage, diese seine Auffassung durch akzidentelle Wahrnehmungen zu stützen, die es zum Teil richtig, zum anderen wieder falsch, ja gegensätzlich erfaßt. In vielen Ehen sträubt sich die Frau wirklich regelmäßig gegen die eheliche Umarmung, die ihr keine Lust und die Gefahr neuer Schwangerschaft bringt, und so mag die Mutter dem für schlafend gehaltenen (oder sich schlafend stellenden) Kinde einen Eindruck bieten, der gar nicht anders denn als ein Wehren gegen eine Gewalttat gedeutet werden kann. Andere Male noch gibt die ganze Ehe dem aufmerksamen Kinde das Schauspiel eines unausgesetzten, in lauten Worten und unfreundlichen Gebärden sich äußernden Streites, wo dann das Kind sich nicht zu wundern braucht, daß dieser Streit sich auch in die Nacht fortsetzt und endlich durch dieselben Methoden ausgetragen wird, die das Kind im Verkehre mit seinen Geschwistern oder Spielgenossen zu gebrauchen gewöhnt ist.
 
 <!-- id: freud-07-06-0021 -->
 
@@ -287,7 +291,21 @@ In loserem Zusammenhange mit dem unlösbaren Problem, woher die Kinder kommen, b
 <!-- gw-order: 25 -->
 <!-- gw-type: body -->
 
-Die infantilen Meinungen über das Wesen der Ehe, die nicht selten von der bewußten Erinnerung festgehalten werden, ‚haben für die Symptomatik späterer neurotischer Erkrankung große Bedeutung. Sie schaffen sich zunächst Ausdruck in Kinderspielen, in denen man das miteinander tut, was das Verheiratetsein ausmacht, und dann später einmal kann sich der Wunsch verheiratet zu sein die infantile Ausdrucksform wählen, um in einer zunächst unkenntlichen Phobie oder einem entsprechenden Symptom aufzutreten.[¹](#freud-07-06-0030)
+Die infantilen Meinungen über das Wesen der Ehe, die nicht selten von der bewußten Erinnerung festgehalten werden, ‚haben für die Symptomatik späterer neurotischer Erkrankung große Bedeutung. Sie schaffen sich zunächst Ausdruck in Kinderspielen, in denen man das miteinander tut, was das Verheiratetsein ausmacht, und dann später einmal kann sich der Wunsch verheiratet zu sein die infantile Ausdrucksform wählen, um in einer zunächst unkenntlichen Phobie oder einem entsprechenden Symptom aufzutreten.[³](#freud-07-06-0030)
+
+<!-- id: freud-07-06-0030 -->
+
+<a id="freud-07-06-0030"></a>
+
+<!-- gw-pages: 185 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 26 -->
+<!-- gw-note-anchor: freud-07-06-0023 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-07-06-0023) Die für die spätere Neurose bedeutsamsten Kinderspiele sind das „Doktorspiel“ und „Papa- und Mama“-Spielen.
 
 <!-- id: freud-07-06-0024 -->
 
@@ -295,7 +313,7 @@ Die infantilen Meinungen über das Wesen der Ehe, die nicht selten von der bewu�
 
 <!-- gw-pages: 185 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 26 -->
+<!-- gw-order: 27 -->
 <!-- gw-type: body -->
 
 Es wären dies die wichtigsten der typischen, in frühen Kindheitsjahren und spontan, nur unter dem Einflusse der sexuellen Triebkomponenten produzierten Sexualtheorien des Kindes. Ich weiß, daß ich weder die Vollständigkeit des Materials noch die Herstellung des lückenlosen Zusammenhanges mit dem sonstigen Kinderleben erreicht habe. Einzelne Nachträge kann ich hier noch anfügen, die sonst jeder Kundige vermißt hätte. So zum Beispiel die bedeutsame Theorie, daß man ein Kind durch einen Kuß bekommt, die wie selbstverständlich die Vorherrschaft der erogenen Mundzone verrät. Nach meiner Erfahrung ist diese Theorie ausschließlich feminin und wird als pathogen manchmal bei Mädchen angetroffen, bei denen die Sexualforschung in der Kindheit die stärksten Hemmungen erfahren hat. Eine meiner Patientinnen gelangte durch eine zufällige Wahrnehmung zur Theorie der „Couvade“, die bekanntlich bei manchen Völkern allgemeine Sitte ist und wahrscheinlich die Absicht hat, dem nie völlig zu besiegenden Zweifel an der Paternität zu widersprechen. Da ein etwas sonderbarer Onkel nach der Geburt seines Kindes tagelang zu Hause blieb und die Besucher im Schlafrock empfing, schloß sie, daß bei einer Geburt beide Eltern beteiligt seien und zu Bette gehen müßten.
@@ -306,22 +324,10 @@ Es wären dies die wichtigsten der typischen, in frühen Kindheitsjahren und spo
 
 <!-- gw-pages: 185,186 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 27 -->
+<!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
 Um das zehnte oder elfte Lebensjahr tritt die sexuelle Mitteilung an die Kinder heran. Ein Kind, welches in ungehemmteren sozialen Verhältnissen aufgewachsen ist oder sonst glücklichere Gelegenheit zur Beobachtung gefunden hat, teilt anderen mit, was es weiß, weil es sich dabei reif und überlegen empfinden kann. Was die Kinder so erfahren, ist meist das Richtige, das heißt es wird ihnen die Existenz der Vagina und deren Bestimmung verraten, aber sonst sind diese Aufklärungen, die sie voneinander entlehnen, nicht selten mit Falschem vermengt, mit Überresten der älteren infantilen Sexualtheorien behaftet. Vollständig und zur Lösung des uralten Problems ausreichend sind sie fast nie. Wie früher die Unkenntnis der Vagina, so hindert jetzt die des Samens die Einsicht in den Zusammenhang. Das Kind kann nicht erraten, daß aus dem männlichen Geschlechtsglied noch eine andere Substanz entleert wird als der Harn, und gelegentlich zeigt sich ein „unschuldiges Mädchen“ noch in der Brautnacht entrüstet darüber, daß der Mann „in sie hineinuriniere“. An diese Mitteilungen in den Jahren der Vorpubertät schließt sich nun ein neuer Aufschwung der kindlichen Sexualforschung; aber die Theorien, welche die Kinder jetzt schaffen, haben nicht mehr das typische und ursprüngliche Gepräge, das für die frühkindlichen, primären, charakteristisch war, solange die infantilen Sexualkomponenten ungehemmt und unverwandelt ihren Ausdruck in Theorien durchsetzen konnten. Die späteren Denkbemühungen zur Lösung der sexuellen Rätsel schienen mir die Sammlung nicht zu verlohnen, sie können auch auf pathogene Bedeutung wenig Anspruch mehr erheben. Ihre Mannigfaltigkeit ist natürlich in erster Linie von der Natur der erhaltenen Aufklärung abhängig; ihre Bedeutung liegt vielmehr darin, daß sie die unbewußt gewordenen Spuren jener ersten Periode des sexuellen Interesses wieder erwecken, so daß nicht selten masturbatorische Sexualbetätigung und ein Stück der Gefühlsablösung von den Eltern an sie anknüpft. Daher das verdammende Urteil der Erzieher, daß solche Aufklärung in diesen Jahren die Kinder „verderbe“.
-
-<!-- id: freud-07-06-0030 -->
-
-<a id="freud-07-06-0030"></a>
-
-<!-- gw-pages: 185 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 28 -->
-<!-- gw-note-anchor: freud-07-06-0023 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-07-06-0023) Die für die spätere Neurose bedeutsamsten Kinderspiele sind das „Doktorspiel“ und „Papa- und Mama“-Spielen.
 
 <!-- id: freud-07-06-0026 -->
 

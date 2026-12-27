@@ -1,7 +1,6 @@
 # Das Medusenhaupt
 
 <a id="freud-17-06-title"></a>
-[↪](#freud-17-06-0001)
 
 Sigmund Freud
 
@@ -26,9 +25,6 @@ GW XVII, 45–48 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n6
 <!-- gw-type: note -->
 
 > Das Manuskript ist vom 14.V.1922 datiert. Es wurde in der Internationalen Zeitschrift für Psychoanalyse und Imago, Bd. XXV, 1940, Heft 2, abgedruckt. Den gleichen Gegenstand hat S. Ferenczi in einer Notiz „Zur Symbolik des Medusenhauptes“ (Internationale Zeitschrift für Psychoanalyse, Band IX, 1923) behandelt. Freud streift das Thema in seinem Aufsatz: Die infantile Genitalorganisation, Ges. Schriften, Bd. V, S.235.
-
-<!-- gw-navigation -->
-[↩](#freud-17-06-title)
 
 <!-- id: freud-17-06-0002 -->
 

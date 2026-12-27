@@ -45,28 +45,30 @@ Ihnen allen ist das Gesellschafts- und Kinderspiel bekannt, in dem der eine dem 
 
 Man hat sich gewöhnt, einen solchen Vorstellungsinhalt, der imstande ist, die Reaktion auf das Reizwort zu beeinflussen, einen „Komplex“ zu heißen. Die Beeinflussung geht entweder so vor sich, indem das Reizwort den Komplex direkt streift, oder indem es letzterem gelingt, sich durch Mittelglieder mit dem Reizwort in Verbindung zu setzen. Diese Determinierung der Reaktion ist eine sehr merkwürdige Tatsache; Sie können die Verwunderung darüber in der Literatur des Gegenstandes unverhohlen ausgedrückt finden. Aber an ihrer Richtigkeit ist nicht zu zweifeln, denn Sie können in der Regel den beeinflussenden Komplex nachweisen und die sonst unverständlichen Reaktionen aus ihm verstehen, wenn Sie die reagierende Person selbst nach den Gründen ihrer Reaktion befragen. Beispiele wie die auf Seite 6 und 8 bis 9 der Jungschen Abhandlung[¹](#freud-07-01-0005) sind sehr geeignet, uns am Zufalle und an der angeblichen Willkür im seelischen Geschehen zweifeln zu machen.
 
-<!-- id: freud-07-01-0004 -->
-
-<a id="freud-07-01-0004"></a>
-
-<!-- gw-pages: 5,6 -->
-<!-- gw-status: read -->
-<!-- gw-order: 4 -->
-<!-- gw-type: body -->
-
-Nun werfen Sie mit mir einen Blick auf die Vorgeschichte des Bleuler-Jungschen Gedankens von der Determinierung der Reaktion durch den Komplex bei der examinierten Person. Im Jahre 1901 habe ich in einer Abhandlung[²](#freud-07-01-0006) dargetan, daß eine ganze Reihe von Aktionen, die man für unmotiviert hielt, vielmehr strenge determiniert sind und um soviel die psychische Willkür einschränken geholfen. Ich habe die kleinen Fehlleistungen des Vergessens, Versprechens, Verschreibens, Verlegens zum Gegenstande genommen und gezeigt, daß, wenn ein Mensch sich verspricht, nicht der Zufall, auch nicht allein Artikulationsschwierigkeiten und Lautähnlichkeiten dafür verantwortlich zu machen sind, sondern daß jedesmal ein störender Vorstellungsinhalt — Komplex — nachweisbar ist, welcher die intendierte Rede in seinem Sinne, anscheinend zum Fehler, abändert. Ich habe ferner die kleinen, anscheinend absichtslosen und zufälligen Handlungen der Menschen, ihr Tändeln, Spielen usw. in Betracht gezogen und sie als „Symptomhandlungen“ entlarvt, die mit einem verborgenen Sinn in Beziehung stehen und diesem einen unauffälligen Ausdruck verschaffen sollen. Es hat sich mir ferner ergeben, daß man sich nicht einmal einen Vornamen willkürlich einfallen lassen kann, der sich nicht als durch einen mächtigen Vorstellungskomplex bestimmt erwiese; ja, daß Zahlen, die man anscheinend willkürlich wählt, sich auf einen solchen verborgenen Komplex zurückführen lassen. Ein Kollege, Dr. Alfred Adler, hat einige Jahre später diese befremdendste meiner Aufstellungen durch einige schöne Beispiele belegen können.[¹](#freud-07-01-0008) Hat man sich nun an solche Auffassung der Bedingtheit im psychischen Leben gewöhnt, so ergibt sich als eine berechtigte Ableitung aus den Resultaten der Psychopathologie des Alltagslebens, daß auch die Einfälle der Person beim Assoziationsexperimente nicht willkürlich, sondern durch einen in ihr wirksamen Vorstellungsinhalt bedingt sein mögen.
-
 <!-- id: freud-07-01-0005 -->
 
 <a id="freud-07-01-0005"></a>
 
 <!-- gw-pages: 5 -->
 <!-- gw-status: read -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-07-01-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-07-01-0003) Jung: Die psychologische Diagnose des Tatbestandes, 1906. (Juristisch-psychiatrische Grenzfragen, IV, 2.)
+
+<!-- id: freud-07-01-0004 -->
+
+<a id="freud-07-01-0004"></a>
+
+<!-- gw-pages: 5,6 -->
+<!-- gw-status: read -->
+<!-- gw-order: 5 -->
+<!-- gw-type: body -->
+
+Nun werfen Sie mit mir einen Blick auf die Vorgeschichte des Bleuler-Jungschen Gedankens von der Determinierung der Reaktion durch den Komplex bei der examinierten Person. Im Jahre 1901 habe ich in einer Abhandlung[²](#freud-07-01-0006) dargetan, daß eine ganze Reihe von Aktionen, die man für unmotiviert hielt, vielmehr strenge determiniert sind und um soviel die psychische Willkür einschränken geholfen. Ich habe die kleinen Fehlleistungen des Vergessens, Versprechens, Verschreibens, Verlegens zum Gegenstande genommen und gezeigt, daß, wenn ein Mensch sich verspricht, nicht der Zufall, auch nicht allein Artikulationsschwierigkeiten und Lautähnlichkeiten dafür verantwortlich zu machen sind, sondern daß jedesmal ein störender Vorstellungsinhalt — Komplex — nachweisbar ist, welcher die intendierte Rede in seinem Sinne, anscheinend zum Fehler, abändert. Ich habe ferner die kleinen, anscheinend absichtslosen und zufälligen Handlungen der Menschen, ihr Tändeln, Spielen usw. in Betracht gezogen und sie als „Symptomhandlungen“ entlarvt, die mit einem verborgenen Sinn in Beziehung stehen und diesem einen unauffälligen Ausdruck verschaffen sollen. Es hat sich mir ferner ergeben, daß man sich nicht einmal einen Vornamen willkürlich einfallen lassen kann, der sich nicht als durch einen mächtigen Vorstellungskomplex bestimmt erwiese; ja, daß Zahlen, die man anscheinend willkürlich wählt, sich auf einen solchen verborgenen Komplex zurückführen lassen. Ein Kollege, Dr. Alfred Adler, hat einige Jahre später diese befremdendste meiner Aufstellungen durch einige schöne Beispiele belegen können.[³](#freud-07-01-0008) Hat man sich nun an solche Auffassung der Bedingtheit im psychischen Leben gewöhnt, so ergibt sich als eine berechtigte Ableitung aus den Resultaten der Psychopathologie des Alltagslebens, daß auch die Einfälle der Person beim Assoziationsexperimente nicht willkürlich, sondern durch einen in ihr wirksamen Vorstellungsinhalt bedingt sein mögen.
 
 <!-- id: freud-07-01-0006 -->
 
@@ -76,20 +78,11 @@ Nun werfen Sie mit mir einen Blick auf die Vorgeschichte des Bleuler-Jungschen G
 <!-- gw-status: read -->
 <!-- gw-order: 6 -->
 <!-- gw-note-anchor: freud-07-01-0004 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-07-01-0004) Zur Psychopathologie des Alltagslebens. Monatsschrift für Psychiatrie und Neurologie, Bd. X. &#91;1904 als Buch erschienen, 10. Aufl. 1924; Gesammelte Werke, Bd. IV.&#93;
-
-<!-- id: freud-07-01-0007 -->
-
-<a id="freud-07-01-0007"></a>
-
-<!-- gw-pages: 6 -->
-<!-- gw-status: read -->
-<!-- gw-order: 7 -->
-<!-- gw-type: body -->
-
-Nun, meine Herren, kehren wir zum Assoziationsexperimente zurück! In den bisher betrachteten Fällen war es die examinierte Person, die uns über die Herkunft der Reaktionen aufklärte, und diese Bedingung macht den Versuch eigentlich für die Rechtspflege uninteressant. Wie aber, wenn wir die Versuchsanordnungen abändern, etwa wie man eine Gleichung mit mehreren Größen nach der einen oder der anderen auflösen, das a oder das b in ihr zum gesuchten x machen kann? Bisher war uns Prüfern der Komplex unbekannt, wir prüften mit beliebig gewählten Reizworten, und die Versuchsperson denunzierte uns den Komplex, der durch die Reizworte zur Äußerung gebracht worden war. Machen wir es nun anders, nehmen wir einen uns bekannten Komplex her, reagieren auf ihn mit absichtlich gewählten Reizworten, wälzen das x auf die Seite der reagierenden Person, ist es dann möglich, aus dem Ausfalle der Reaktionen zu entscheiden, ob die examinierte Person den gewählten Komplex gleichfalls in sich trägt? Sie sehen ein, diese Versuchsanordnung entspricht genau dem Falle des Untersuchungsrichters, der erfahren möchte, ob ein gewisser ihm bekannter Tatbestand auch dem Angeklagten als Täter bekannt ist. Es scheint, daß Wertheimer und Klein, zwei Schüler des Strafrechtslehrers Hans Groß in Prag, zuerst diese für Sie bedeutsame Abänderung der Versuchsanordnung vorgenommen haben.[²](#freud-07-01-0009)
 
 <!-- id: freud-07-01-0008 -->
 
@@ -97,11 +90,24 @@ Nun, meine Herren, kehren wir zum Assoziationsexperimente zurück! In den bisher
 
 <!-- gw-pages: 6 -->
 <!-- gw-status: read -->
-<!-- gw-order: 8 -->
+<!-- gw-order: 7 -->
 <!-- gw-note-anchor: freud-07-01-0004 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-01-0004) Adler: Drei Psychoanalysen von Zahleneinfällen und obsedierenden Zahlen. Psychiatrisch-neurologische Wochenschrift von Bresler, 1905, Nr. 28.
+> [3)](#freud-07-01-0004) Adler: Drei Psychoanalysen von Zahleneinfällen und obsedierenden Zahlen. Psychiatrisch-neurologische Wochenschrift von Bresler, 1905, Nr. 28.
+
+<!-- id: freud-07-01-0007 -->
+
+<a id="freud-07-01-0007"></a>
+
+<!-- gw-pages: 6 -->
+<!-- gw-status: read -->
+<!-- gw-order: 8 -->
+<!-- gw-type: body -->
+
+Nun, meine Herren, kehren wir zum Assoziationsexperimente zurück! In den bisher betrachteten Fällen war es die examinierte Person, die uns über die Herkunft der Reaktionen aufklärte, und diese Bedingung macht den Versuch eigentlich für die Rechtspflege uninteressant. Wie aber, wenn wir die Versuchsanordnungen abändern, etwa wie man eine Gleichung mit mehreren Größen nach der einen oder der anderen auflösen, das a oder das b in ihr zum gesuchten x machen kann? Bisher war uns Prüfern der Komplex unbekannt, wir prüften mit beliebig gewählten Reizworten, und die Versuchsperson denunzierte uns den Komplex, der durch die Reizworte zur Äußerung gebracht worden war. Machen wir es nun anders, nehmen wir einen uns bekannten Komplex her, reagieren auf ihn mit absichtlich gewählten Reizworten, wälzen das x auf die Seite der reagierenden Person, ist es dann möglich, aus dem Ausfalle der Reaktionen zu entscheiden, ob die examinierte Person den gewählten Komplex gleichfalls in sich trägt? Sie sehen ein, diese Versuchsanordnung entspricht genau dem Falle des Untersuchungsrichters, der erfahren möchte, ob ein gewisser ihm bekannter Tatbestand auch dem Angeklagten als Täter bekannt ist. Es scheint, daß Wertheimer und Klein, zwei Schüler des Strafrechtslehrers Hans Groß in Prag, zuerst diese für Sie bedeutsame Abänderung der Versuchsanordnung vorgenommen haben.[⁴](#freud-07-01-0009)
 
 <!-- id: freud-07-01-0009 -->
 
@@ -111,9 +117,11 @@ Nun, meine Herren, kehren wir zum Assoziationsexperimente zurück! In den bisher
 <!-- gw-status: read -->
 <!-- gw-order: 9 -->
 <!-- gw-note-anchor: freud-07-01-0007 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-01-0007) Nach Jung, l. c.
+> [4)](#freud-07-01-0007) Nach Jung, l. c.
 
 <!-- id: freud-07-01-0010 -->
 
@@ -146,7 +154,7 @@ Ich weiß, daß Sie gegenwärtig mit den Chancen und Schwierigkeiten dieses Verf
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
-Dies Gebiet ist ein von dem Ihrigen wohl recht verschiedenes. Ich meine nämlich die Therapie gewisser „Nervenkrankheiten“, der sogenannten Psychoneurosen, für welche Sie Hysterie und Zwangsvorstellen als Muster nehmen können. Das Verfahren heißt dort Psychoanalyse und ist von mir aus dem zuerst von J. Breuer[¹](#freud-07-01-0013) in Wien geübten „kathartischen“ Heilverfahren entwickelt worden. Um Ihrer Verwunderung zu begegnen, muß ich eine Analogie zwischen dem Verbrecher und dem Hysteriker durchführen. Bei beiden handelt es sich um ein Geheimnis, um etwas Verborgenes. Aber, um nicht paradox zu werden, muß ich auch gleich den Unterschied hervorheben. Beim Verbrecher handelt es sich um ein Geheimnis, das er weiß und vor Ihnen verbirgt, beim Hysteriker um ein Geheimnis, das auch er selbst nicht weiß, das sich vor ihm selbst verbirgt. Wie ist das möglich? Nun, wir wissen durch mühevolle Erforschungen, daß alle diese Erkrankungen darauf beruhen, daß solche Personen es zustande gebracht haben, gewisse stark affektbesetzte Vorstellungen und Erinnerungen und die auf sie gebauten Wünsche so zu verdrängen, daß sie in ihrem Denken keine Rolle spielen, in ihrem Bewußtsein nicht auftreten und somit ihnen selbst geheim bleiben. Aus diesem verdrängten psychischen Material, aus diesen „Komplexen“, rühren aber die somatischen und psychischen Symptome her, welche ganz nach Art eines bösen Gewissens die Kranken quälen. Der Unterschied zwischen dem Verbrecher und dem Hysteriker ist also in diesem einen Punkte fundamental.
+Dies Gebiet ist ein von dem Ihrigen wohl recht verschiedenes. Ich meine nämlich die Therapie gewisser „Nervenkrankheiten“, der sogenannten Psychoneurosen, für welche Sie Hysterie und Zwangsvorstellen als Muster nehmen können. Das Verfahren heißt dort Psychoanalyse und ist von mir aus dem zuerst von J. Breuer[⁵](#freud-07-01-0013) in Wien geübten „kathartischen“ Heilverfahren entwickelt worden. Um Ihrer Verwunderung zu begegnen, muß ich eine Analogie zwischen dem Verbrecher und dem Hysteriker durchführen. Bei beiden handelt es sich um ein Geheimnis, um etwas Verborgenes. Aber, um nicht paradox zu werden, muß ich auch gleich den Unterschied hervorheben. Beim Verbrecher handelt es sich um ein Geheimnis, das er weiß und vor Ihnen verbirgt, beim Hysteriker um ein Geheimnis, das auch er selbst nicht weiß, das sich vor ihm selbst verbirgt. Wie ist das möglich? Nun, wir wissen durch mühevolle Erforschungen, daß alle diese Erkrankungen darauf beruhen, daß solche Personen es zustande gebracht haben, gewisse stark affektbesetzte Vorstellungen und Erinnerungen und die auf sie gebauten Wünsche so zu verdrängen, daß sie in ihrem Denken keine Rolle spielen, in ihrem Bewußtsein nicht auftreten und somit ihnen selbst geheim bleiben. Aus diesem verdrängten psychischen Material, aus diesen „Komplexen“, rühren aber die somatischen und psychischen Symptome her, welche ganz nach Art eines bösen Gewissens die Kranken quälen. Der Unterschied zwischen dem Verbrecher und dem Hysteriker ist also in diesem einen Punkte fundamental.
 
 <!-- id: freud-07-01-0013 -->
 
@@ -156,9 +164,11 @@ Dies Gebiet ist ein von dem Ihrigen wohl recht verschiedenes. Ich meine nämlich
 <!-- gw-status: read -->
 <!-- gw-order: 13 -->
 <!-- gw-note-anchor: freud-07-01-0012 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-01-0012) J. Breuer und Sigm. Freud: Studien über Hysterie. 1895. &#91;Gesammelte Werke, Bd. I.&#93;
+> [5)](#freud-07-01-0012) J. Breuer und Sigm. Freud: Studien über Hysterie. 1895. &#91;Gesammelte Werke, Bd. I.&#93;
 
 <!-- id: freud-07-01-0014 -->
 
@@ -213,18 +223,7 @@ Auch das andere Ihrer Komplexanzeichen, die inhaltliche Veränderung der Reaktio
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
-Auf einem beschränkteren Gebiet verwerten wir in der Technik der Psychoanalyse das dritte Ihrer Komplexanzeichen, den Irrtum, d. h. die Abänderung bei der Reproduktion. Eine Aufgabe, die uns häufig gestellt wird, ist die Deutung von Träumen, das ist die Übersetzung des erinnerten Trauminhaltes in dessen verborgenen Sinn. Es kommt dabei vor, daß wir unschlüssig sind, an welcher Stelle wir die Aufgabe anfassen sollen, und in diesem Falle können wir uns einer empirisch gefundenen Regel bedienen, welche uns rät, die Traumerzählung wiederholen zu lassen. Der Träumer verändert dabei gewöhnlich seine Ausdrucksweise an manchen Stellen, während er sich an anderen getreulich wiederholt. Wir aber klammern uns an die Stellen, in denen die Reproduktion durch Abänderung, oft auch durch Auslassung, fehlerhaft ist, weil uns diese Untreue die Zugehörigkeit zum Komplex verbürgt und den besten Zugang zum geheimen Sinn des Traumes verspricht.[¹](#freud-07-01-0020)
-
-<!-- id: freud-07-01-0019 -->
-
-<a id="freud-07-01-0019"></a>
-
-<!-- gw-pages: 11 -->
-<!-- gw-status: read -->
-<!-- gw-order: 19 -->
-<!-- gw-type: body -->
-
-Sie sollen nun nicht den Eindruck empfangen, als hätte die von mir verfolgte Übereinstimmung ein Ende gefunden, wenn ich Ihnen gestehe, daß ein der „Perseveration“ ähnliches Phänomen in der Psychoanalyse nicht zum Vorschein kommt. Dieser scheinbare Unterschied rührt nur von den besonderen Bedingungen Ihrer Experimente her. Sie lassen ja der Komplexwirkung eigentlich keine Zeit sich zu entwickeln; kaum daß sie begonnen hat, rufen Sie die Aufmerksamkeit des Examinierten durch ein neues, wahrscheinlich harmloses Reizwort wieder ab und dann können Sie beobachten, daß die Versuchsperson manchmal trotz Ihrer Störungen bei der Beschäftigung mit dem Komplex verharrt. Wir aber vermeiden solche Störungen in der Psychoanalyse, wir erhalten den Kranken bei seiner Beschäftigung mit dem Komplex, und weil bei uns sozusagen alles Perseveration ist, können wir dies Phänomen nicht als vereinzeltes Vorkommnis beobachten.
+Auf einem beschränkteren Gebiet verwerten wir in der Technik der Psychoanalyse das dritte Ihrer Komplexanzeichen, den Irrtum, d. h. die Abänderung bei der Reproduktion. Eine Aufgabe, die uns häufig gestellt wird, ist die Deutung von Träumen, das ist die Übersetzung des erinnerten Trauminhaltes in dessen verborgenen Sinn. Es kommt dabei vor, daß wir unschlüssig sind, an welcher Stelle wir die Aufgabe anfassen sollen, und in diesem Falle können wir uns einer empirisch gefundenen Regel bedienen, welche uns rät, die Traumerzählung wiederholen zu lassen. Der Träumer verändert dabei gewöhnlich seine Ausdrucksweise an manchen Stellen, während er sich an anderen getreulich wiederholt. Wir aber klammern uns an die Stellen, in denen die Reproduktion durch Abänderung, oft auch durch Auslassung, fehlerhaft ist, weil uns diese Untreue die Zugehörigkeit zum Komplex verbürgt und den besten Zugang zum geheimen Sinn des Traumes verspricht.[⁶](#freud-07-01-0020)
 
 <!-- id: freud-07-01-0020 -->
 
@@ -232,11 +231,24 @@ Sie sollen nun nicht den Eindruck empfangen, als hätte die von mir verfolgte Ü
 
 <!-- gw-pages: 11 -->
 <!-- gw-status: read -->
-<!-- gw-order: 20 -->
+<!-- gw-order: 19 -->
 <!-- gw-note-anchor: freud-07-01-0018 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-01-0018) Vgl. meine „Traumdeutung“, 1900. &#91;Gesammelte Werke, Bd. II und III.&#93;
+> [6)](#freud-07-01-0018) Vgl. meine „Traumdeutung“, 1900. &#91;Gesammelte Werke, Bd. II und III.&#93;
+
+<!-- id: freud-07-01-0019 -->
+
+<a id="freud-07-01-0019"></a>
+
+<!-- gw-pages: 11 -->
+<!-- gw-status: read -->
+<!-- gw-order: 20 -->
+<!-- gw-type: body -->
+
+Sie sollen nun nicht den Eindruck empfangen, als hätte die von mir verfolgte Übereinstimmung ein Ende gefunden, wenn ich Ihnen gestehe, daß ein der „Perseveration“ ähnliches Phänomen in der Psychoanalyse nicht zum Vorschein kommt. Dieser scheinbare Unterschied rührt nur von den besonderen Bedingungen Ihrer Experimente her. Sie lassen ja der Komplexwirkung eigentlich keine Zeit sich zu entwickeln; kaum daß sie begonnen hat, rufen Sie die Aufmerksamkeit des Examinierten durch ein neues, wahrscheinlich harmloses Reizwort wieder ab und dann können Sie beobachten, daß die Versuchsperson manchmal trotz Ihrer Störungen bei der Beschäftigung mit dem Komplex verharrt. Wir aber vermeiden solche Störungen in der Psychoanalyse, wir erhalten den Kranken bei seiner Beschäftigung mit dem Komplex, und weil bei uns sozusagen alles Perseveration ist, können wir dies Phänomen nicht als vereinzeltes Vorkommnis beobachten.
 
 <!-- id: freud-07-01-0021 -->
 

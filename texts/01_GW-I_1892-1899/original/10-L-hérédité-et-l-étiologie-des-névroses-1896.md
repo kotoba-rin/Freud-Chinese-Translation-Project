@@ -374,6 +374,8 @@ La névrose d’angoisse, de laquelle le tableau clinique est beaucoup plus rich
 <!-- gw-status: read -->
 <!-- gw-order: 33 -->
 <!-- gw-note-anchor: freud-01-10-0032 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-01-10-0032) Voir pour la symptomatologie comme l’étiologie de la névrose d’angoisse, mon mémoire cité plus haut. Neurologisches Zentralblatt, 1895, n° 10—11.
@@ -409,7 +411,7 @@ Je finis par dire que la pathogénèse de la neurasthénie et de la névrose d�
 <!-- gw-order: 36 -->
 <!-- gw-type: body -->
 
-Pour la deuxième classe des grandes névroses, hystérie et névrose d’obsessions, la solution de la question étiologique est d’une simplicité et uniformité surprenante. Je dois mes résultats à l’emploi d’une nouvelle méthode de psychoanalyse, au procédé explorateur de J. Breuer, un peu subtil, mais qu’on ne saurait remplacer, tant il s’est montré fertile pour éclaircir les voies obscures de l’idéation inconsciente. Au moyen de ce procédé — qu’il ne faut pas décrire à cet endroit[¹](#freud-01-10-0037) — on poursuit les symptômes hystériques jusqu’à leur origine qu’on trouve toutes les fois dans un événement de la vie sexuelle du sujet bien propre à produire une émotion pénible. Remontant en arrière dans le passé du malade, de pas en pas et toujours dirigé par l’enchaînement organique des symptômes, des souvenirs et des pensées éveillés, je suis arrivé enfin au point de départ du processus pathologique et il m’a fallu voir qu’il y avait au fond la même chose dans tous les cas soumis à l’analyse, l’action d’un agent, qu’il faut accepter comme cause spécifique de l’hystérie.
+Pour la deuxième classe des grandes névroses, hystérie et névrose d’obsessions, la solution de la question étiologique est d’une simplicité et uniformité surprenante. Je dois mes résultats à l’emploi d’une nouvelle méthode de psychoanalyse, au procédé explorateur de J. Breuer, un peu subtil, mais qu’on ne saurait remplacer, tant il s’est montré fertile pour éclaircir les voies obscures de l’idéation inconsciente. Au moyen de ce procédé — qu’il ne faut pas décrire à cet endroit[²](#freud-01-10-0037) — on poursuit les symptômes hystériques jusqu’à leur origine qu’on trouve toutes les fois dans un événement de la vie sexuelle du sujet bien propre à produire une émotion pénible. Remontant en arrière dans le passé du malade, de pas en pas et toujours dirigé par l’enchaînement organique des symptômes, des souvenirs et des pensées éveillés, je suis arrivé enfin au point de départ du processus pathologique et il m’a fallu voir qu’il y avait au fond la même chose dans tous les cas soumis à l’analyse, l’action d’un agent, qu’il faut accepter comme cause spécifique de l’hystérie.
 
 <!-- id: freud-01-10-0037 -->
 
@@ -419,9 +421,11 @@ Pour la deuxième classe des grandes névroses, hystérie et névrose d’obsess
 <!-- gw-status: read -->
 <!-- gw-order: 37 -->
 <!-- gw-note-anchor: freud-01-10-0036 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-01-10-0036) Voir: J. Breuer und Sigm. Freud. Studien über Hysterie. Wien, 1895.
+> [2)](#freud-01-10-0036) Voir: J. Breuer und Sigm. Freud. Studien über Hysterie. Wien, 1895.
 
 <!-- id: freud-01-10-0038 -->
 

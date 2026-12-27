@@ -1,7 +1,6 @@
 # Eine erfüllte Traumahnung
 
 <a id="freud-17-04-title"></a>
-[↪](#freud-17-04-0001)
 
 Sigmund Freud
 
@@ -26,9 +25,6 @@ GW XVII, 19–23 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n3
 <!-- gw-type: note -->
 
 > Das Manuskript trägt das Datum 10. November 1899.
-
-<!-- gw-navigation -->
-[↩](#freud-17-04-title)
 
 <!-- id: freud-17-04-0002 -->
 

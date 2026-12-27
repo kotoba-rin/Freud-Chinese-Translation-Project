@@ -100,28 +100,30 @@ Der erste Fall einer solchen Hemmung des Lustprinzips ist uns als ein gesetzmä�
 
 Es ist indes unzweifelhaft, daß die Ablösung des Lustprinzips durch das Realitätsprinzip nur für einen geringen und nicht für den intensivsten Teil der Unlusterfahrungen verantwortlich gemacht werden kann. Eine andere, nicht weniger gesetzmäßige Quelle der Unlustentbindung ergibt sich aus den Konflikten und Spaltungen im seelischen Apparat, während das Ich seine Entwicklung zu höher zusammengesetzten Organisationen durchmacht. Fast alle Energie, die den Apparat erfüllt, stammt aus den mitgebrachten Triebregungen, aber diese werden nicht alle zu den gleichen Entwicklungsphasen zugelassen. Unterwegs geschieht es immer wieder, daß einzelne Triebe oder Triebanteile sich in ihren Zielen oder Ansprüchen als unverträglich mit den übrigen erweisen, die sich zu der umfassenden Einheit des Ichs zusammenschließen können. Sie werden dann von dieser Einheit durch den Prozeß der Verdrängung abgespalten, auf niedrigeren Stufen der psychischen Entwicklung zurückgehalten und zunächst von der Möglichkeit einer Befriedigung abgeschnitten. Gelingt es ihnen dann, was bei den verdrängten Sexualtrieben so leicht geschieht, sich auf Umwegen zu einer direkten oder Ersatzbefriedigung durchzuringen, so wird dieser Erfolg, der sonst eine Lustmöglichkeit gewesen wäre, vom Ich als Unlust empfunden. Infolge des alten, in die Verdrängung auslaufenden Konfliktes hat das Lustprinzip einen neuerlichen Durchbruch erfahren, gerade während gewisse Triebe am Werke waren, in Befolgung des Prinzips neue Lust zu gewinnen. Die Einzelheiten des Vorganges, durch welchen die Verdrängung eine Lustmöglichkeit in eine Unlustquelle verwandelt, sind noch nicht gut verstanden oder nicht klar darstellbar, aber sicherlich ist alle neurotische Unlust von solcher Art, ist Lust, die nicht als solche empfunden werden kann.[¹](#freud-13-01-0138)
 
-<!-- id: freud-13-01-0009 -->
-
-<a id="freud-13-01-0009"></a>
-
-<!-- gw-pages: 7,8 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 9 -->
-<!-- gw-type: body -->
-
-Die beiden hier angezeigten Quellen der Unlust decken noch lange nicht die Mehrzahl unserer Unlusterlebnisse, aber vom Rest wird man mit einem Anschein von gutem Recht behaupten, daß sein Vorhandensein der Herrschaft des Lustprinzips nicht widerspricht. Die meiste Unlust, die wir verspüren, ist ja Wahrnehmungsunlust, entweder Wahrnehmung des Drängens unbefriedigter Triebe oder äußere Wahrnehmung, sei es, daß diese an sich peinlich ist, oder daß sie unlustvolle Erwartungen im seelischen Apparat erregt, von ihm als „Gefahr“ erkannt wird. Die Reaktion auf diese Triebansprüche und Gefahrdrohungen, in der sich die eigentliche Tätigkeit des seelischen Apparates äußert, kann dann in korrekter Weise vom Lustprinzip oder dem es modifizierenden Realitätsprinzip geleitet werden. Somit scheint es nicht notwendig, eine weitergehende Einschränkung des Lustprinzips anzuerkennen, und doch kann gerade die Untersuchung der seelischen Reaktion auf die äußerliche Gefahr neuen Stoff und neue Fragestellungen zu dem hier behandelten Problem liefern.
-
 <!-- id: freud-13-01-0138 -->
 
 <a id="freud-13-01-0138"></a>
 
 <!-- gw-pages: 7 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 10 -->
+<!-- gw-order: 9 -->
 <!-- gw-note-anchor: freud-13-01-0008 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-13-01-0008) Das wesentliche ist wohl, daß Lust und Unlust als bewußte Empfindungen an das Ich gebunden sind.
+
+<!-- id: freud-13-01-0009 -->
+
+<a id="freud-13-01-0009"></a>
+
+<!-- gw-pages: 7,8 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 10 -->
+<!-- gw-type: body -->
+
+Die beiden hier angezeigten Quellen der Unlust decken noch lange nicht die Mehrzahl unserer Unlusterlebnisse, aber vom Rest wird man mit einem Anschein von gutem Recht behaupten, daß sein Vorhandensein der Herrschaft des Lustprinzips nicht widerspricht. Die meiste Unlust, die wir verspüren, ist ja Wahrnehmungsunlust, entweder Wahrnehmung des Drängens unbefriedigter Triebe oder äußere Wahrnehmung, sei es, daß diese an sich peinlich ist, oder daß sie unlustvolle Erwartungen im seelischen Apparat erregt, von ihm als „Gefahr“ erkannt wird. Die Reaktion auf diese Triebansprüche und Gefahrdrohungen, in der sich die eigentliche Tätigkeit des seelischen Apparates äußert, kann dann in korrekter Weise vom Lustprinzip oder dem es modifizierenden Realitätsprinzip geleitet werden. Somit scheint es nicht notwendig, eine weitergehende Einschränkung des Lustprinzips anzuerkennen, und doch kann gerade die Untersuchung der seelischen Reaktion auf die äußerliche Gefahr neuen Stoff und neue Fragestellungen zu dem hier behandelten Problem liefern.
 
 <!-- id: freud-13-01-0139 -->
 
@@ -143,7 +145,7 @@ Die beiden hier angezeigten Quellen der Unlust decken noch lange nicht die Mehrz
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
-Nach schweren mechanischen Erschütterungen, Eisenbahnzusammenstößen und anderen, mit Lebensgefahr verbundenen Unfällen ist seit langem ein Zustand beschrieben worden, dem dann der Name „traumatische Neurose“ verblieben ist. Der schreckliche, eben jetzt abgelaufene Krieg hat eine große Anzahl solcher Erkrankungen entstehen lassen und wenigstens der Versuchung ein Ende gesetzt, sie auf organische Schädigung des Nervensystems durch Einwirkung mechanischer Gewalt zurückzuführen.[¹](#freud-13-01-0140) Das Zustandsbild der traumatischen Neurose nähert sich der Hysterie durch seinen Reichtum an ähnlichen motorischen Symptomen, übertrifft diese aber in der Regel durch die stark ausgebildeten Anzeichen subjektiven Leidens, etwa wie bei einer Hypochondrie oder Melancholie, und durch die Beweise einer weit umfassenderen allgemeinen Schwächung und Zerrüttung der seelischen Leistungen. Ein volles Verständnis ist bisher weder für die Kriegsneurosen noch für die traumatischen Neurosen des Friedens erzielt worden. Bei den Kriegsneurosen wirkte es einerseits aufklärend, aber doch wiederum verwirrend, daß dasselbe Krankheitsbild gelegentlich ohne Mithilfe einer groben mechanischen Gewalt zustande kam; an der gemeinen traumatischen Neurose heben sich zwei Züge hervor, an welche die Überlegung anknüpfen konnte, erstens, daß das Hauptgewicht der Verursachung auf das Moment der Überraschung, auf den Schreck, zu fallen schien, und zweitens, daß eine gleichzeitig erlittene Verletzung oder Wunde zumeist der Entstehung der Neurose entgegenwirkte. Schreck, Furcht, Angst werden mit Unrecht wie synonyme Ausdrücke gebraucht; sie lassen sich in ihrer Beziehung zur Gefahr gut auseinanderhalten. Angst bezeichnet einen gewissen Zustand wie Erwartung der Gefahr und Vorbereitung auf dieselbe, mag sie auch eine unbekannte sein; Furcht verlangt ein bestimmtes Objekt, vor dem man sich fürchtet; Schreck aber benennt den Zustand, in den man gerät, wenn man in Gefahr kommt, ohne auf sie vorbereitet zu sein, betont das Moment der Überraschung. Ich glaube nicht, daß die Angst eine traumatische Neurose erzeugen kann; an der Angst ist etwas, was gegen den Schreck und also auch gegen die Schreckneurose schützt. Wir werden auf diesen Satz später zurückkommen.
+Nach schweren mechanischen Erschütterungen, Eisenbahnzusammenstößen und anderen, mit Lebensgefahr verbundenen Unfällen ist seit langem ein Zustand beschrieben worden, dem dann der Name „traumatische Neurose“ verblieben ist. Der schreckliche, eben jetzt abgelaufene Krieg hat eine große Anzahl solcher Erkrankungen entstehen lassen und wenigstens der Versuchung ein Ende gesetzt, sie auf organische Schädigung des Nervensystems durch Einwirkung mechanischer Gewalt zurückzuführen.[²](#freud-13-01-0140) Das Zustandsbild der traumatischen Neurose nähert sich der Hysterie durch seinen Reichtum an ähnlichen motorischen Symptomen, übertrifft diese aber in der Regel durch die stark ausgebildeten Anzeichen subjektiven Leidens, etwa wie bei einer Hypochondrie oder Melancholie, und durch die Beweise einer weit umfassenderen allgemeinen Schwächung und Zerrüttung der seelischen Leistungen. Ein volles Verständnis ist bisher weder für die Kriegsneurosen noch für die traumatischen Neurosen des Friedens erzielt worden. Bei den Kriegsneurosen wirkte es einerseits aufklärend, aber doch wiederum verwirrend, daß dasselbe Krankheitsbild gelegentlich ohne Mithilfe einer groben mechanischen Gewalt zustande kam; an der gemeinen traumatischen Neurose heben sich zwei Züge hervor, an welche die Überlegung anknüpfen konnte, erstens, daß das Hauptgewicht der Verursachung auf das Moment der Überraschung, auf den Schreck, zu fallen schien, und zweitens, daß eine gleichzeitig erlittene Verletzung oder Wunde zumeist der Entstehung der Neurose entgegenwirkte. Schreck, Furcht, Angst werden mit Unrecht wie synonyme Ausdrücke gebraucht; sie lassen sich in ihrer Beziehung zur Gefahr gut auseinanderhalten. Angst bezeichnet einen gewissen Zustand wie Erwartung der Gefahr und Vorbereitung auf dieselbe, mag sie auch eine unbekannte sein; Furcht verlangt ein bestimmtes Objekt, vor dem man sich fürchtet; Schreck aber benennt den Zustand, in den man gerät, wenn man in Gefahr kommt, ohne auf sie vorbereitet zu sein, betont das Moment der Überraschung. Ich glaube nicht, daß die Angst eine traumatische Neurose erzeugen kann; an der Angst ist etwas, was gegen den Schreck und also auch gegen die Schreckneurose schützt. Wir werden auf diesen Satz später zurückkommen.
 
 <!-- id: freud-13-01-0140 -->
 
@@ -154,9 +156,11 @@ Nach schweren mechanischen Erschütterungen, Eisenbahnzusammenstößen und ander
 <!-- gw-order: 13 -->
 <!-- gw-review10: 本地 1967 年第五版扫描仅显 1。Imago 1940 年本在数字右方可见弧线，1925 年 GS VI 同行清楚印作 1)。据此补右括号。合订本作 1)，正文上标 ¹ 不变。 -->
 <!-- gw-note-anchor: freud-13-01-0012 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0012) Vgl. Zur Psychoanalyse der Kriegsneurosen. Mit Beiträgen von Ferenczi, Abraham, Simmel und E. Jones. Band I der Internationalen Psychoanalytischen Bibliothek, 1919.
+> [2)](#freud-13-01-0012) Vgl. Zur Psychoanalyse der Kriegsneurosen. Mit Beiträgen von Ferenczi, Abraham, Simmel und E. Jones. Band I der Internationalen Psychoanalytischen Bibliothek, 1919.
 
 <!-- id: freud-13-01-0013 -->
 
@@ -211,7 +215,22 @@ Die verschiedenen Theorien des Kinderspieles sind erst kürzlich von S. Pfeifer 
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
-Das Kind war in seiner intellektuellen Entwicklung keineswegs voreilig, es sprach mit $1\frac{1}{2}$ Jahren erst wenige verständliche Worte und verfügte außerdem über mehrere bedeutungsvolle Laute, die von der Umgebung verstanden wurden. Aber es war in gutem Rapport mit den Eltern und dem einzigen Dienstmädchen und wurde wegen seines „anständigen“ Charakters gelobt. Es störte die Eltern nicht zur Nachtzeit, befolgte gewissenhaft die Verbote, manche Gegenstände zu berühren und in gewisse Räume zu gehen, und vor allem anderen, es weinte nie, wenn die Mutter es für Stunden verließ, obwohl es dieser Mutter zärtlich anhing, die das Kind nicht nur selbst genährt, sondern auch ohne jede fremde Beihilfe gepflegt und betreut hatte. Dieses brave Kind zeigte nun die gelegentlich störende Gewohnheit, alle kleinen Gegenstände, deren es habhaft wurde, weit weg von sich in eine Zimmerecke, unter ein Bett usw. zu schleudern, so daß das Zusammensuchen seines Spielzeuges oft keine leichte Arbeit war. Dabei brachte es mit dem Ausdruck von Interesse und Befriedigung ein lautes, langgezogenes o—o—o—o hervor, das nach dem übereinstimmenden Urteil der Mutter und des Beobachters keine Interjektion war, sondern „Fort“ bedeutete. Ich merkte endlich, daß das ein Spiel sei, und daß das Kind alle seine Spielsachen nur dazu benütze, mit ihnen „fortsein“ zu spielen. Eines Tages machte ich dann die Beobachtung, die meine Auffassung bestätigte. Das Kind hatte eine Holzspule, die mit einem Bindfaden umwickelt war. Es fiel ihm nie ein, sie zum Beispiel am Boden hinter sich herzuziehen, also Wagen mit ihr zu spielen, sondern es warf die am Faden gehaltene Spule mit großem Geschick über den Rand seines verhängten Bettchens, so daß sie darin verschwand, sagte dazu sein bedeutungsvolles o—o—o—o und zog dann die Spule am Faden wieder aus dem Bett heraus, begrüßte aber deren Erscheinen jetzt mit einem freudigen „Da“. Das war also das komplette Spiel, Verschwinden und Wiederkommen, wovon man zumeist nur den ersten Akt zu sehen bekam, und dieser wurde für sich allein unermüdlich als Spiel wiederholt, obwohl die größere Lust unzweifelhaft dem zweiten Akt anhing.[¹](#freud-13-01-0141)
+Das Kind war in seiner intellektuellen Entwicklung keineswegs voreilig, es sprach mit $1\frac{1}{2}$ Jahren erst wenige verständliche Worte und verfügte außerdem über mehrere bedeutungsvolle Laute, die von der Umgebung verstanden wurden. Aber es war in gutem Rapport mit den Eltern und dem einzigen Dienstmädchen und wurde wegen seines „anständigen“ Charakters gelobt. Es störte die Eltern nicht zur Nachtzeit, befolgte gewissenhaft die Verbote, manche Gegenstände zu berühren und in gewisse Räume zu gehen, und vor allem anderen, es weinte nie, wenn die Mutter es für Stunden verließ, obwohl es dieser Mutter zärtlich anhing, die das Kind nicht nur selbst genährt, sondern auch ohne jede fremde Beihilfe gepflegt und betreut hatte. Dieses brave Kind zeigte nun die gelegentlich störende Gewohnheit, alle kleinen Gegenstände, deren es habhaft wurde, weit weg von sich in eine Zimmerecke, unter ein Bett usw. zu schleudern, so daß das Zusammensuchen seines Spielzeuges oft keine leichte Arbeit war. Dabei brachte es mit dem Ausdruck von Interesse und Befriedigung ein lautes, langgezogenes o—o—o—o hervor, das nach dem übereinstimmenden Urteil der Mutter und des Beobachters keine Interjektion war, sondern „Fort“ bedeutete. Ich merkte endlich, daß das ein Spiel sei, und daß das Kind alle seine Spielsachen nur dazu benütze, mit ihnen „fortsein“ zu spielen. Eines Tages machte ich dann die Beobachtung, die meine Auffassung bestätigte. Das Kind hatte eine Holzspule, die mit einem Bindfaden umwickelt war. Es fiel ihm nie ein, sie zum Beispiel am Boden hinter sich herzuziehen, also Wagen mit ihr zu spielen, sondern es warf die am Faden gehaltene Spule mit großem Geschick über den Rand seines verhängten Bettchens, so daß sie darin verschwand, sagte dazu sein bedeutungsvolles o—o—o—o und zog dann die Spule am Faden wieder aus dem Bett heraus, begrüßte aber deren Erscheinen jetzt mit einem freudigen „Da“. Das war also das komplette Spiel, Verschwinden und Wiederkommen, wovon man zumeist nur den ersten Akt zu sehen bekam, und dieser wurde für sich allein unermüdlich als Spiel wiederholt, obwohl die größere Lust unzweifelhaft dem zweiten Akt anhing.[³](#freud-13-01-0141)
+
+<!-- id: freud-13-01-0141 -->
+
+<a id="freud-13-01-0141"></a>
+
+<!-- gw-pages: 13 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 19 -->
+<!-- gw-review10: 本地 1967 年第五版扫描仅显 1。Imago 1940 年本存上弧和中段，1925 年 GS VI 同行印作 1)。据此补右括号。合订本连续编号为 2)，GW 本页仍为 1)，正文上标 ¹ 不变。 -->
+<!-- gw-note-anchor: freud-13-01-0017 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-13-01-0017) Diese Deutung wurde dann durch eine weitere Beobachtung völlig gesichert. Als eines Tages die Mutter über viele Stunden abwesend gewesen war, wurde sie beim Wiederkommen mit der Mitteilung begrüßt: Bebi o—o—o—o!, die zunächst unverständlich blieb. Es ergab sich aber bald, daß das Kind während dieses langen Alleinseins ein Mittel gefunden hatte, sich selbst verschwinden zu lassen. Es hatte sein Bild in dem fast bis zum Boden reichenden Standspiegel entdeckt und sich dann niedergekauert, so daß das Spiegelbild „fort“ war.
 
 <!-- id: freud-13-01-0018 -->
 
@@ -219,7 +238,7 @@ Das Kind war in seiner intellektuellen Entwicklung keineswegs voreilig, es sprac
 
 <!-- gw-pages: 13 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 19 -->
+<!-- gw-order: 20 -->
 <!-- gw-type: body -->
 
 Die Deutung des Spieles lag dann nahe. Es war im Zusammenhang mit der großen kulturellen Leistung des Kindes, mit dem von ihm zustande gebrachten Triebverzicht (Verzicht auf Triebbefriedigung), das Fortgehen der Mutter ohne Sträuben zu gestatten. Es entschädigte sich gleichsam dafür, indem es dasselbe Verschwinden und Wiederkommen mit den ihm erreichbaren Gegenständen selbst in Szene setzte. Für die affektive Einschätzung dieses Spieles ist es natürlich gleichgültig, ob das Kind es selbst erfunden oder sich infolge einer Anregung zu eigen gemacht hatte. Unser Interesse wird sich einem anderen Punkte zuwenden. Das Fortgehen der Mutter kann dem Kinde unmöglich angenehm oder auch nur gleichgültig gewesen sein. Wie stimmt es also zum Lustprinzip, daß es dieses ihm peinliche Erlebnis als Spiel wiederholt? Man wird vielleicht antworten wollen, das Fortgehen müßte als Vorbedingung des erfreulichen Wiedererscheinens gespielt werden, im letzteren sei die eigentliche Spielabsicht gelegen. Dem würde die Beobachtung widersprechen, daß der erste Akt, das Fortgehen, für sich allein als Spiel inszeniert wurde, und zwar ungleich häufiger als das zum lustvollen Ende fortgeführte Ganze.
@@ -230,34 +249,10 @@ Die Deutung des Spieles lag dann nahe. Es war im Zusammenhang mit der großen ku
 
 <!-- gw-pages: 13,14 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 20 -->
-<!-- gw-type: body -->
-
-Die Analyse eines solchen einzelnen Falles ergibt keine sichere Entscheidung; bei unbefangener Betrachtung gewinnt man den Eindruck, daß das Kind das Erlebnis aus einem anderen Motiv zum Spiel gemacht hat. Es war dabei passiv, wurde vom Erlebnis betroffen und bringt sich nun in eine aktive Rolle, indem es dasselbe, trotzdem es unlustvoll war, als Spiel wiederholt. Dieses Bestreben könnte man einem Bemächtigungstrieb zurechnen, der sich davon unabhängig macht, ob die Erinnerung an sich lustvoll war oder nicht. Man kann aber auch eine andere Deutung versuchen. Das Wegwerfen des Gegenstandes, so daß er fort ist, könnte die Befriedigung eines im Leben unterdrückten Racheimpulses gegen die Mutter sein, weil sie vom Kinde fortgegangen ist, und dann die trotzige Bedeutung haben: Ja, geh’ nur fort, ich brauch’ dich nicht, ich schick’ dich selber weg. Dasselbe Kind, das ich mit $1\frac{1}{2}$ Jahren bei seinem ersten Spiel beobachtete, pflegte ein Jahr später ein Spielzeug, über das es sich geärgert hatte, auf den Boden zu werfen und dabei zu sagen: Geh’ in K(r)ieg! Man hatte ihm damals erzählt, der abwesende Vater befinde sich im Krieg, und es vermißte den Vater gar nicht, sondern gab die deutlichsten Anzeichen von sich, daß es im Alleinbesitz der Mutter nicht gestört werden wolle.[¹](#freud-13-01-0142) Wir wissen auch von anderen Kindern, daß sie ähnliche feindselige Regungen durch das Wegschleudern von Gegenständen an Stelle der Personen auszudrücken vermögen.[²](#freud-13-01-0143) Man gerät so in Zweifel, ob der Drang, etwas Eindrucksvolles psychisch zu verarbeiten, sich seiner voll zu bemächtigen, sich primär und unabhängig vom Lustprinzip äußern kann. Im hier diskutierten Falle könnte er einen unangenehmen Eindruck doch nur darum im Spiel wiederholen, weil mit dieser Wiederholung ein andersartiger, aber direkter Lustgewinn verbunden ist.
-
-<!-- id: freud-13-01-0141 -->
-
-<a id="freud-13-01-0141"></a>
-
-<!-- gw-pages: 13 -->
-<!-- gw-status: collated -->
 <!-- gw-order: 21 -->
-<!-- gw-review10: 本地 1967 年第五版扫描仅显 1。Imago 1940 年本存上弧和中段，1925 年 GS VI 同行印作 1)。据此补右括号。合订本连续编号为 2)，GW 本页仍为 1)，正文上标 ¹ 不变。 -->
-<!-- gw-note-anchor: freud-13-01-0017 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-01-0017) Diese Deutung wurde dann durch eine weitere Beobachtung völlig gesichert. Als eines Tages die Mutter über viele Stunden abwesend gewesen war, wurde sie beim Wiederkommen mit der Mitteilung begrüßt: Bebi o—o—o—o!, die zunächst unverständlich blieb. Es ergab sich aber bald, daß das Kind während dieses langen Alleinseins ein Mittel gefunden hatte, sich selbst verschwinden zu lassen. Es hatte sein Bild in dem fast bis zum Boden reichenden Standspiegel entdeckt und sich dann niedergekauert, so daß das Spiegelbild „fort“ war.
-
-<!-- id: freud-13-01-0020 -->
-
-<a id="freud-13-01-0020"></a>
-
-<!-- gw-pages: 14,15 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 22 -->
 <!-- gw-type: body -->
 
-Auch die weitere Verfolgung des Kinderspieles hilft diesem unserem Schwanken zwischen zwei Auffassungen nicht ab. Man sieht, daß die Kinder alles im Spiele wiederholen, was ihnen im Leben großen Eindruck gemacht hat, daß sie dabei die Stärke des Eindruckes abreagieren und sich sozusagen zu Herren der Situation machen. Aber anderseits ist es klar genug, daß all ihr Spielen unter dem Einflusse des Wunsches steht, der diese ihre Zeit dominiert, des Wunsches: groß zu sein und so tun zu können wie die Großen. Man macht auch die Beobachtung, daß der Unlustcharakter des Erlebnisses es nicht immer für das Spiel unbrauchbar macht. Wenn der Doktor dem Kinde in den Hals geschaut oder eine kleine Operation an ihm ausgeführt hat, so wird dies erschreckende Erlebnis ganz gewiß zum Inhalt des nächsten Spieles werden, aber der Lustgewinn aus anderer Quelle ist dabei nicht zu übersehen. Indem das Kind aus der Passivität des Erlebens in die Aktivität des Spielens übergeht, fügt es einem Spielgefährten das Unangenehme zu, das ihm selbst widerfahren war, und rächt sich so an der Person dieses Stellvertreters.
+Die Analyse eines solchen einzelnen Falles ergibt keine sichere Entscheidung; bei unbefangener Betrachtung gewinnt man den Eindruck, daß das Kind das Erlebnis aus einem anderen Motiv zum Spiel gemacht hat. Es war dabei passiv, wurde vom Erlebnis betroffen und bringt sich nun in eine aktive Rolle, indem es dasselbe, trotzdem es unlustvoll war, als Spiel wiederholt. Dieses Bestreben könnte man einem Bemächtigungstrieb zurechnen, der sich davon unabhängig macht, ob die Erinnerung an sich lustvoll war oder nicht. Man kann aber auch eine andere Deutung versuchen. Das Wegwerfen des Gegenstandes, so daß er fort ist, könnte die Befriedigung eines im Leben unterdrückten Racheimpulses gegen die Mutter sein, weil sie vom Kinde fortgegangen ist, und dann die trotzige Bedeutung haben: Ja, geh’ nur fort, ich brauch’ dich nicht, ich schick’ dich selber weg. Dasselbe Kind, das ich mit $1\frac{1}{2}$ Jahren bei seinem ersten Spiel beobachtete, pflegte ein Jahr später ein Spielzeug, über das es sich geärgert hatte, auf den Boden zu werfen und dabei zu sagen: Geh’ in K(r)ieg! Man hatte ihm damals erzählt, der abwesende Vater befinde sich im Krieg, und es vermißte den Vater gar nicht, sondern gab die deutlichsten Anzeichen von sich, daß es im Alleinbesitz der Mutter nicht gestört werden wolle.[⁴](#freud-13-01-0142) Wir wissen auch von anderen Kindern, daß sie ähnliche feindselige Regungen durch das Wegschleudern von Gegenständen an Stelle der Personen auszudrücken vermögen.[⁵](#freud-13-01-0143) Man gerät so in Zweifel, ob der Drang, etwas Eindrucksvolles psychisch zu verarbeiten, sich seiner voll zu bemächtigen, sich primär und unabhängig vom Lustprinzip äußern kann. Im hier diskutierten Falle könnte er einen unangenehmen Eindruck doch nur darum im Spiel wiederholen, weil mit dieser Wiederholung ein andersartiger, aber direkter Lustgewinn verbunden ist.
 
 <!-- id: freud-13-01-0142 -->
 
@@ -265,11 +260,13 @@ Auch die weitere Verfolgung des Kinderspieles hilft diesem unserem Schwanken zwi
 
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 23 -->
+<!-- gw-order: 22 -->
 <!-- gw-note-anchor: freud-13-01-0019 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0019) Als das Kind fünfdreiviertel Jahre alt war, starb die Mutter. Jetzt, da sie wirklich „fort“ (o-o-o) war, zeigte der Knabe keine Trauer um sie. Allerdings war inzwischen ein zweites Kind geboren worden, das seine stärkste Eifersucht erweckt hatte.
+> [4)](#freud-13-01-0019) Als das Kind fünfdreiviertel Jahre alt war, starb die Mutter. Jetzt, da sie wirklich „fort“ (o-o-o) war, zeigte der Knabe keine Trauer um sie. Allerdings war inzwischen ein zweites Kind geboren worden, das seine stärkste Eifersucht erweckt hatte.
 
 <!-- id: freud-13-01-0143 -->
 
@@ -277,11 +274,24 @@ Auch die weitere Verfolgung des Kinderspieles hilft diesem unserem Schwanken zwi
 
 <!-- gw-pages: 14 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 24 -->
+<!-- gw-order: 23 -->
 <!-- gw-note-anchor: freud-13-01-0019 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-13-01-0019) Vgl. Eine Kindheitserinnerung aus „Dichtung und Wahrheit“. Imago. V. 1917. &#91;Ges. Werke, Bd. XII.)
+> [5)](#freud-13-01-0019) Vgl. Eine Kindheitserinnerung aus „Dichtung und Wahrheit“. Imago. V. 1917. &#91;Ges. Werke, Bd. XII.&#93;
+
+<!-- id: freud-13-01-0020 -->
+
+<a id="freud-13-01-0020"></a>
+
+<!-- gw-pages: 14,15 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 24 -->
+<!-- gw-type: body -->
+
+Auch die weitere Verfolgung des Kinderspieles hilft diesem unserem Schwanken zwischen zwei Auffassungen nicht ab. Man sieht, daß die Kinder alles im Spiele wiederholen, was ihnen im Leben großen Eindruck gemacht hat, daß sie dabei die Stärke des Eindruckes abreagieren und sich sozusagen zu Herren der Situation machen. Aber anderseits ist es klar genug, daß all ihr Spielen unter dem Einflusse des Wunsches steht, der diese ihre Zeit dominiert, des Wunsches: groß zu sein und so tun zu können wie die Großen. Man macht auch die Beobachtung, daß der Unlustcharakter des Erlebnisses es nicht immer für das Spiel unbrauchbar macht. Wenn der Doktor dem Kinde in den Hals geschaut oder eine kleine Operation an ihm ausgeführt hat, so wird dies erschreckende Erlebnis ganz gewiß zum Inhalt des nächsten Spieles werden, aber der Lustgewinn aus anderer Quelle ist dabei nicht zu übersehen. Indem das Kind aus der Passivität des Erlebens in die Aktivität des Spielens übergeht, fügt es einem Spielgefährten das Unangenehme zu, das ihm selbst widerfahren war, und rächt sich so an der Person dieses Stellvertreters.
 
 <!-- id: freud-13-01-0021 -->
 
@@ -325,7 +335,7 @@ Fünfundzwanzig Jahre intensiver Arbeit haben es mit sich gebracht, daß die nä
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
-Dann aber wurde es immer deutlicher, daß das gesteckte Ziel, die Bewußtwerdung des Unbewußten, auch auf diesem Wege nicht voll erreichbar ist. Der Kranke kann von dem in ihm Verdrängten nicht alles erinnern, vielleicht gerade das Wesentliche nicht, und erwirbt so keine Überzeugung von der Richtigkeit der ihm mitgeteilten Konstruktion. Er ist vielmehr genötigt, das Verdrängte als gegenwärtiges Erlebnis zu wiederholen, anstatt es, wie der Arzt es lieber sähe, als ein Stück der Vergangenheit zu erinnern.[¹](#freud-13-01-0145) Diese mit unerwünschter Treue auftretende Reproduktion hat immer ein Stück des infantilen Sexuallebens, also des Ödipuskomplexes und seiner Ausläufer, zum Inhalt und spielt sich regelmäßig auf dem Gebiete der Übertragung, das heißt der Beziehung zum Arzt ab. Hat man es in der Behandlung so weit gebracht, so kann man sagen, die frühere Neurose sei nun durch eine frische Übertragungsneurose ersetzt. Der Arzt hat sich bemüht, den Bereich dieser Übertragungsneurose möglichst einzuschränken, möglichst viel in die Erinnerung zu drängen und möglichst wenig zur Wiederholung zuzulassen. Das Verhältnis, das sich zwischen Erinnerung und Reproduktion herstellt, ist für jeden Fall ein anderes. In der Regel kann der Arzt dem Analysierten diese Phase der Kur nicht ersparen; er muß ihn ein gewisses Stück seines vergessenen Lebens wiedererleben lassen und hat dafür zu sorgen, daß ein Maß von Überlegenheit erhalten bleibt, kraft dessen die anscheinende Realität doch immer wieder als Spiegelung einer vergessenen Vergangenheit erkannt wird. Gelingt dies, so ist die Überzeugung des Kranken und der von ihr abhängige therapeutische Erfolg gewonnen.
+Dann aber wurde es immer deutlicher, daß das gesteckte Ziel, die Bewußtwerdung des Unbewußten, auch auf diesem Wege nicht voll erreichbar ist. Der Kranke kann von dem in ihm Verdrängten nicht alles erinnern, vielleicht gerade das Wesentliche nicht, und erwirbt so keine Überzeugung von der Richtigkeit der ihm mitgeteilten Konstruktion. Er ist vielmehr genötigt, das Verdrängte als gegenwärtiges Erlebnis zu wiederholen, anstatt es, wie der Arzt es lieber sähe, als ein Stück der Vergangenheit zu erinnern.[⁶](#freud-13-01-0145) Diese mit unerwünschter Treue auftretende Reproduktion hat immer ein Stück des infantilen Sexuallebens, also des Ödipuskomplexes und seiner Ausläufer, zum Inhalt und spielt sich regelmäßig auf dem Gebiete der Übertragung, das heißt der Beziehung zum Arzt ab. Hat man es in der Behandlung so weit gebracht, so kann man sagen, die frühere Neurose sei nun durch eine frische Übertragungsneurose ersetzt. Der Arzt hat sich bemüht, den Bereich dieser Übertragungsneurose möglichst einzuschränken, möglichst viel in die Erinnerung zu drängen und möglichst wenig zur Wiederholung zuzulassen. Das Verhältnis, das sich zwischen Erinnerung und Reproduktion herstellt, ist für jeden Fall ein anderes. In der Regel kann der Arzt dem Analysierten diese Phase der Kur nicht ersparen; er muß ihn ein gewisses Stück seines vergessenen Lebens wiedererleben lassen und hat dafür zu sorgen, daß ein Maß von Überlegenheit erhalten bleibt, kraft dessen die anscheinende Realität doch immer wieder als Spiegelung einer vergessenen Vergangenheit erkannt wird. Gelingt dies, so ist die Überzeugung des Kranken und der von ihr abhängige therapeutische Erfolg gewonnen.
 
 <!-- id: freud-13-01-0145 -->
 
@@ -335,9 +345,11 @@ Dann aber wurde es immer deutlicher, daß das gesteckte Ziel, die Bewußtwerdung
 <!-- gw-status: collated -->
 <!-- gw-order: 29 -->
 <!-- gw-note-anchor: freud-13-01-0028 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0028) S. Weitere Ratschläge zur Technik der Psychoanalyse. II. Erinnern, Wiederholen und Durcharbeiten. &#91;Ges. Werke, Bd. X.&#93;
+> [6)](#freud-13-01-0028) S. Weitere Ratschläge zur Technik der Psychoanalyse. II. Erinnern, Wiederholen und Durcharbeiten. &#91;Ges. Werke, Bd. X.&#93;
 
 <!-- id: freud-13-01-0029 -->
 
@@ -348,18 +360,7 @@ Dann aber wurde es immer deutlicher, daß das gesteckte Ziel, die Bewußtwerdung
 <!-- gw-order: 30 -->
 <!-- gw-type: body -->
 
-Um diesen „Wiederholungszwang“, der sich während der psychoanalytischen Behandlung der Neurotiker äußert, begreiflicher zu finden, muß man sich vor allem von dem Irrtum frei machen, man habe es bei der Bekämpfung der Widerstände mit dem Widerstand des „Unbewußten“ zu tun. Das Unbewußte, das heißt das „Verdrängte“, leistet den Bemühungen der Kur überhaupt keinen Widerstand, es strebt ja selbst nichts anderes an, als gegen den auf ihm lastenden Druck zum Bewußtsein oder zur Abfuhr durch die reale Tat durchzudringen. Der Widerstand in der Kur geht von denselben höheren Schichten und Systemen des Seelenlebens aus, die seinerzeit die Verdrängung durchgeführt haben. Da aber die Motive der Widerstände, ja diese selbst erfahrungsgemäß in der Kur zunächst unbewußt sind, werden wir gemahnt, eine Unzweckmäßigkeit unserer Ausdrucksweise zu verbessern. Wir entgehen der Unklarheit, wenn wir nicht das Bewußte und das Unbewußte, sondern das zusammenhängende Ich und das Verdrängte in Gegensatz zueinander bringen. Vieles am Ich ist sicherlich selbst unbewußt, gerade das, was man den Kern des Ichs nennen darf; nur einen geringen Teil davon decken wir mit dem Namen des Vorbewußten. Nach dieser Ersetzung einer bloß deskriptiven Ausdrucksweise durch eine systematische oder dynamische können wir sagen, der Widerstand der Analysierten gehe von ihrem Ich aus, und dann erfassen wir sofort, der Wiederholungszwang ist dem unbewußten Verdrängten zuzuschreiben. Er konnte sich wahrscheinlich nicht eher äußern, als bis die entgegenkommende Arbeit der Kur die Verdrängung gelockert hatte.[¹](#freud-13-01-0146)
-
-<!-- id: freud-13-01-0030 -->
-
-<a id="freud-13-01-0030"></a>
-
-<!-- gw-pages: 18 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 31 -->
-<!-- gw-type: body -->
-
-Es ist kein Zweifel, daß der Widerstand des bewußten und vorbewußten Ichs im Dienste des Lustprinzips steht, er will ja die Unlust ersparen, die durch das Freiwerden des Verdrängten erregt würde, und unsere Bemühung geht dahin, solcher Unlust unter Berufung auf das Realitätsprinzip Zulassung zu erwirken. In welcher Beziehung zum Lustprinzip steht aber der Wiederholungszwang, die Kraftäußerung des Verdrängten? Es ist klar, daß das meiste, was der Wiederholungszwang wiedererleben läßt, dem Ich Unlust bringen muß, denn er fördert ja Leistungen verdrängter Triebregungen zutage, aber das ist Unlust, die wir schon gewürdigt haben, die dem Lustprinzip nicht widerspricht, Unlust für das eine System und gleichzeitig Befriedigung für das andere. Die neue und merkwürdige Tatsache aber, die wir jetzt zu beschreiben haben, ist, daß der Wiederholungszwang auch solche Erlebnisse der Vergangenheit wiederbringt, die keine Lustmöglichkeit enthalten, die auch damals nicht Befriedigungen, selbst nicht von seither verdrängten Triebregungen, gewesen sein können.
+Um diesen „Wiederholungszwang“, der sich während der psychoanalytischen Behandlung der Neurotiker äußert, begreiflicher zu finden, muß man sich vor allem von dem Irrtum frei machen, man habe es bei der Bekämpfung der Widerstände mit dem Widerstand des „Unbewußten“ zu tun. Das Unbewußte, das heißt das „Verdrängte“, leistet den Bemühungen der Kur überhaupt keinen Widerstand, es strebt ja selbst nichts anderes an, als gegen den auf ihm lastenden Druck zum Bewußtsein oder zur Abfuhr durch die reale Tat durchzudringen. Der Widerstand in der Kur geht von denselben höheren Schichten und Systemen des Seelenlebens aus, die seinerzeit die Verdrängung durchgeführt haben. Da aber die Motive der Widerstände, ja diese selbst erfahrungsgemäß in der Kur zunächst unbewußt sind, werden wir gemahnt, eine Unzweckmäßigkeit unserer Ausdrucksweise zu verbessern. Wir entgehen der Unklarheit, wenn wir nicht das Bewußte und das Unbewußte, sondern das zusammenhängende Ich und das Verdrängte in Gegensatz zueinander bringen. Vieles am Ich ist sicherlich selbst unbewußt, gerade das, was man den Kern des Ichs nennen darf; nur einen geringen Teil davon decken wir mit dem Namen des Vorbewußten. Nach dieser Ersetzung einer bloß deskriptiven Ausdrucksweise durch eine systematische oder dynamische können wir sagen, der Widerstand der Analysierten gehe von ihrem Ich aus, und dann erfassen wir sofort, der Wiederholungszwang ist dem unbewußten Verdrängten zuzuschreiben. Er konnte sich wahrscheinlich nicht eher äußern, als bis die entgegenkommende Arbeit der Kur die Verdrängung gelockert hatte.[⁷](#freud-13-01-0146)
 
 <!-- id: freud-13-01-0146 -->
 
@@ -367,11 +368,24 @@ Es ist kein Zweifel, daß der Widerstand des bewußten und vorbewußten Ichs im 
 
 <!-- gw-pages: 18 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 32 -->
+<!-- gw-order: 31 -->
 <!-- gw-note-anchor: freud-13-01-0029 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0029) Ich setze an anderer Stelle auseinander, daß es die „Suggestionswirkung“ der Kur ist, welche hier dem Wiederholungszwang zu Hilfe kommt, also die tief im unbewußten Elternkomplex begründete Gefügigkeit gegen den Arzt.
+> [7)](#freud-13-01-0029) Ich setze an anderer Stelle auseinander, daß es die „Suggestionswirkung“ der Kur ist, welche hier dem Wiederholungszwang zu Hilfe kommt, also die tief im unbewußten Elternkomplex begründete Gefügigkeit gegen den Arzt.
+
+<!-- id: freud-13-01-0030 -->
+
+<a id="freud-13-01-0030"></a>
+
+<!-- gw-pages: 18 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 32 -->
+<!-- gw-type: body -->
+
+Es ist kein Zweifel, daß der Widerstand des bewußten und vorbewußten Ichs im Dienste des Lustprinzips steht, er will ja die Unlust ersparen, die durch das Freiwerden des Verdrängten erregt würde, und unsere Bemühung geht dahin, solcher Unlust unter Berufung auf das Realitätsprinzip Zulassung zu erwirken. In welcher Beziehung zum Lustprinzip steht aber der Wiederholungszwang, die Kraftäußerung des Verdrängten? Es ist klar, daß das meiste, was der Wiederholungszwang wiedererleben läßt, dem Ich Unlust bringen muß, denn er fördert ja Leistungen verdrängter Triebregungen zutage, aber das ist Unlust, die wir schon gewürdigt haben, die dem Lustprinzip nicht widerspricht, Unlust für das eine System und gleichzeitig Befriedigung für das andere. Die neue und merkwürdige Tatsache aber, die wir jetzt zu beschreiben haben, ist, daß der Wiederholungszwang auch solche Erlebnisse der Vergangenheit wiederbringt, die keine Lustmöglichkeit enthalten, die auch damals nicht Befriedigungen, selbst nicht von seither verdrängten Triebregungen, gewesen sein können.
 
 <!-- id: freud-13-01-0031 -->
 
@@ -382,18 +396,7 @@ Es ist kein Zweifel, daß der Widerstand des bewußten und vorbewußten Ichs im 
 <!-- gw-order: 33 -->
 <!-- gw-type: body -->
 
-Die Frühblüte des infantilen Sexuallebens war infolge der Unverträglichkeit ihrer Wünsche mit der Realität und der Unzulänglichkeit der kindlichen Entwicklungsstufe zum Untergang bestimmt. Sie ging bei den peinlichsten Anlässen unter tief schmerzlichen Empfindungen zugrunde. Der Liebesverlust und das Mißlingen hinterließen eine dauernde Beeinträchtigung des Selbstgefühls als narzißtische Narbe, nach meinen Erfahrungen wie nach den Ausführungen Marcinowskis[¹](#freud-13-01-0147) den stärksten Beitrag zu dem häufigen „Minderwertigkeitsgefühl'' der Neurotiker. Die Sexualforschung, der durch die körperliche Entwicklung des Kindes Schranken gesetzt werden, brachte es zu keinem befriedigenden Abschluß; daher die spätere Klage: Ich kann nichts fertig bringen, mir kann nichts gelingen. Die zärtliche Bindung, meist an den gegengeschlechtlichen Elternteil, erlag der Enttäuschung, dem vergeblichen Warten auf Befriedigung, der Eifersucht bei der Geburt eines neuen Kindes, die unzweideutig die Untreue des oder der Geliebten erwies; der eigene mit tragischem Ernst unternommene Versuch, selbst ein solches Kind zu schaffen, mißlang in beschämender Weise; die Abnahme der dem Kleinen gespendeten Zärtlichkeit, der gesteigerte Anspruch der Erziehung, ernste Worte und eine gelegentliche Bestrafung hatten endlich den ganzen Umfang der ihm zugefallenen Verschmähung enthüllt. Es gibt hier einige wenige Typen, die regelmäßig wiederkehren, wie der typischen Liebe dieser Kinderzeit ein Ende gesetzt wird.
-
-<!-- id: freud-13-01-0032 -->
-
-<a id="freud-13-01-0032"></a>
-
-<!-- gw-pages: 19,20 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 34 -->
-<!-- gw-type: body -->
-
-Alle diese unerwünschten Anlässe und schmerzlichen Affektlagen werden nun vom Neurotiker in der Übertragung wiederholt und mit großem Geschick neu belebt. Sie streben den Abbruch der unvollendeten Kur an, sie wissen sich den Eindruck der Verschmähung wieder zu verschaffen, den Arzt zu harten Worten und kühlem Benehmen gegen sie zu nötigen, sie finden die geeigneten Objekte für ihre Eifersucht, sie ersetzen das heiß begehrte Kind der Urzeit durch den Vorsatz oder das Versprechen eines großen Geschenkes, das meist ebensowenig real wird wie jenes. Nichts von alledem konnte damals lustbringend sein; man sollte meinen, es müßte heute die geringere Unlust bringen, wenn es als Erinnerung oder in Träumen auftauchte, als wenn es sich zu neuem Erlebnis gestaltete. Es handelt sich natürlich um die Aktion von Trieben, die zur Befriedigung führen sollten, allein die Erfahrung, daß sie anstatt dessen auch damals nur Unlust brachten, hat nichts gefruchtet. Sie wird trotzdem wiederholt; ein Zwang drängt dazu.
+Die Frühblüte des infantilen Sexuallebens war infolge der Unverträglichkeit ihrer Wünsche mit der Realität und der Unzulänglichkeit der kindlichen Entwicklungsstufe zum Untergang bestimmt. Sie ging bei den peinlichsten Anlässen unter tief schmerzlichen Empfindungen zugrunde. Der Liebesverlust und das Mißlingen hinterließen eine dauernde Beeinträchtigung des Selbstgefühls als narzißtische Narbe, nach meinen Erfahrungen wie nach den Ausführungen Marcinowskis[⁸](#freud-13-01-0147) den stärksten Beitrag zu dem häufigen „Minderwertigkeitsgefühl'' der Neurotiker. Die Sexualforschung, der durch die körperliche Entwicklung des Kindes Schranken gesetzt werden, brachte es zu keinem befriedigenden Abschluß; daher die spätere Klage: Ich kann nichts fertig bringen, mir kann nichts gelingen. Die zärtliche Bindung, meist an den gegengeschlechtlichen Elternteil, erlag der Enttäuschung, dem vergeblichen Warten auf Befriedigung, der Eifersucht bei der Geburt eines neuen Kindes, die unzweideutig die Untreue des oder der Geliebten erwies; der eigene mit tragischem Ernst unternommene Versuch, selbst ein solches Kind zu schaffen, mißlang in beschämender Weise; die Abnahme der dem Kleinen gespendeten Zärtlichkeit, der gesteigerte Anspruch der Erziehung, ernste Worte und eine gelegentliche Bestrafung hatten endlich den ganzen Umfang der ihm zugefallenen Verschmähung enthüllt. Es gibt hier einige wenige Typen, die regelmäßig wiederkehren, wie der typischen Liebe dieser Kinderzeit ein Ende gesetzt wird.
 
 <!-- id: freud-13-01-0147 -->
 
@@ -401,11 +404,24 @@ Alle diese unerwünschten Anlässe und schmerzlichen Affektlagen werden nun vom 
 
 <!-- gw-pages: 19 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 35 -->
+<!-- gw-order: 34 -->
 <!-- gw-note-anchor: freud-13-01-0031 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0031) Marcinowski, Die erotischen Quellen der Minderwertigkeitsgefühle. Zeitschrift für Sexualwissenschaft, IV. 1918.
+> [8)](#freud-13-01-0031) Marcinowski, Die erotischen Quellen der Minderwertigkeitsgefühle. Zeitschrift für Sexualwissenschaft, IV. 1918.
+
+<!-- id: freud-13-01-0032 -->
+
+<a id="freud-13-01-0032"></a>
+
+<!-- gw-pages: 19,20 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 35 -->
+<!-- gw-type: body -->
+
+Alle diese unerwünschten Anlässe und schmerzlichen Affektlagen werden nun vom Neurotiker in der Übertragung wiederholt und mit großem Geschick neu belebt. Sie streben den Abbruch der unvollendeten Kur an, sie wissen sich den Eindruck der Verschmähung wieder zu verschaffen, den Arzt zu harten Worten und kühlem Benehmen gegen sie zu nötigen, sie finden die geeigneten Objekte für ihre Eifersucht, sie ersetzen das heiß begehrte Kind der Urzeit durch den Vorsatz oder das Versprechen eines großen Geschenkes, das meist ebensowenig real wird wie jenes. Nichts von alledem konnte damals lustbringend sein; man sollte meinen, es müßte heute die geringere Unlust bringen, wenn es als Erinnerung oder in Träumen auftauchte, als wenn es sich zu neuem Erlebnis gestaltete. Es handelt sich natürlich um die Aktion von Trieben, die zur Befriedigung führen sollten, allein die Erfahrung, daß sie anstatt dessen auch damals nur Unlust brachten, hat nichts gefruchtet. Sie wird trotzdem wiederholt; ein Zwang drängt dazu.
 
 <!-- id: freud-13-01-0033 -->
 
@@ -416,18 +432,7 @@ Alle diese unerwünschten Anlässe und schmerzlichen Affektlagen werden nun vom 
 <!-- gw-order: 36 -->
 <!-- gw-type: body -->
 
-Dasselbe, was die Psychoanalyse an den Übertragungsphänomenen der Neurotiker aufzeigt, kann man auch im Leben nicht neurotischer Personen wiederfinden. Es macht bei diesen den Eindruck eines sie verfolgenden Schicksals, eines dämonischen Zuges in ihrem Erleben, und die Psychoanalyse hat vom Anfang an solches Schicksal für zum großen Teil selbstbereitet und durch frühinfantile Einflüsse determiniert gehalten. Der Zwang, der sich dabei äußert, ist vom Wiederholungszwang der Neurotiker nicht verschieden, wenngleich diese Personen niemals die Zeichen eines durch Symptombildung erledigten neurotischen Konflikts geboten haben. So kennt man Personen, bei denen jede menschliche Beziehung den gleichen Ausgang nimmt: Wohltäter, die von jedem ihrer Schützlinge nach einiger Zeit im Groll verlassen werden, so verschieden diese sonst auch sein mögen, denen also bestimmt scheint, alle Bitterkeit des Undankes auszukosten; Männer, bei denen jede Freundschaft den Ausgang nimmt, daß der Freund sie verrät; andere, die es unbestimmt oft in ihrem Leben wiederholen, eine andere Person zur großen Autorität für sich oder auch für die Öffentlichkeit zu erheben, und diese Autorität dann nach abgemessener Zeit selbst stürzen, um sie durch eine neue zu ersetzen; Liebende, bei denen jedes zärtliche Verhältnis zum Weibe dieselben Phasen durchmacht und zum gleichen Ende führt usw. Wir verwundern uns über diese „ewige Wiederkehr des Gleichen“ nur wenig, wenn es sich um ein aktives Verhalten des Betreffenden handelt, und wenn wir den sich gleichbleibenden Charakterzug seines Wesens auffinden, der sich in der Wiederholung der nämlichen Erlebnisse äußern muß. Weit stärker wirken jene Fälle auf uns, bei denen die Person etwas passiv zu erleben scheint, worauf ihr ein Einfluß nicht zusteht, während sie doch immer nur die Wiederholung desselben Schicksals erlebt. Man denke zum Beispiel an die Geschichte jener Frau, die dreimal nacheinander Männer heiratete, die nach kurzer Zeit erkrankten und von ihr zu Tode gepflegt werden mußten.[¹](#freud-13-01-0148) Die ergreifendste poetische Darstellung eines solchen Schicksalszuges hat Tasso im romantischen Epos „Gerusalemme liberata“ gegeben. Held Tankred hat unwissentlich die von ihm geliebte Clorinda getötet, als sie in der Rüstung eines feindlichen Ritters mit ihm kämpfte. Nach ihrem Begräbnis dringt er in den unheimlichen Zauberwald ein, der das Heer der Kreuzfahrer schreckt. Dort zerhaut er einen hohen Baum mit seinem Schwerte, aber aus der Wunde des Baumes strömt Blut und die Stimme Clorindas, deren Seele in diesen Baum gebannt war, klagt ihn an, daß er wiederum die Geliebte geschädigt habe.
-
-<!-- id: freud-13-01-0034 -->
-
-<a id="freud-13-01-0034"></a>
-
-<!-- gw-pages: 21,22 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 37 -->
-<!-- gw-type: body -->
-
-Angesichts solcher Beobachtungen aus dem Verhalten in der Übertragung und aus dem Schicksal der Menschen werden wir den Mut zur Annahme finden, daß es im Seelenleben wirklich einen Wiederholungszwang gibt, der sich über das Lustprinzip hinaussetzt. Wir werden auch jetzt geneigt sein, die Träume der Unfallsneurotiker und den Antrieb zum Spiel des Kindes auf diesen Zwang zu beziehen. Allerdings müssen wir uns sagen, daß wir die Wirkungen des Wiederholungszwanges nur in seltenen Fällen rein, ohne Mithilfe anderer Motive, erfassen können. Beim Kinderspiel haben wir bereits hervorgehoben, welche andere Deutungen seine Entstehung zuläßt. Wiederholungszwang und direkte lustvolle Triebbefriedigung scheinen sich dabei zu intimer Gemeinsamkeit zu verschränken. Die Phänomene der Übertragung stehen offenkundig im Dienste des Widerstandes von seiten des auf der Verdrängung beharrenden Ichs; der Wiederholungszwang, den sich die Kur dienstbar machen wollte, wird gleichsam vom Ich, das am Lustprinzip festhalten will, auf seine Seite gezogen. An dem, was man den Schicksalszwang nennen könnte, scheint uns vieles durch die rationelle Erwägung verständlich, so daß man ein Bedürfnis nach der Aufstellung eines neuen geheimnisvollen Motivs nicht verspürt. Am unverdächtigsten ist vielleicht der Fall der Unfallsträume, aber bei näherer Überlegung muß man doch zugestehen, daß auch in den anderen Beispielen der Sachverhalt durch die Leistung der uns bekannten Motive nicht gedeckt wird. Es bleibt genug übrig, was die Annahme des Wiederholungszwanges rechtfertigt, und dieser erscheint uns ursprünglicher, elementarer, triebhafter als das von ihm zur Seite geschobene Lustprinzip. Wenn es aber einen solchen Wiederholungszwang im Seelischen gibt, so möchten wir gerne etwas darüber wissen, welcher Funktion er entspricht, unter welchen Bedingungen er hervortreten kann, und in welcher Beziehung er zum Lustprinzip steht, dem wir doch bisher die Herrschaft über den Ablauf der Erregungsvorgänge im Seelenleben zugetraut haben.
+Dasselbe, was die Psychoanalyse an den Übertragungsphänomenen der Neurotiker aufzeigt, kann man auch im Leben nicht neurotischer Personen wiederfinden. Es macht bei diesen den Eindruck eines sie verfolgenden Schicksals, eines dämonischen Zuges in ihrem Erleben, und die Psychoanalyse hat vom Anfang an solches Schicksal für zum großen Teil selbstbereitet und durch frühinfantile Einflüsse determiniert gehalten. Der Zwang, der sich dabei äußert, ist vom Wiederholungszwang der Neurotiker nicht verschieden, wenngleich diese Personen niemals die Zeichen eines durch Symptombildung erledigten neurotischen Konflikts geboten haben. So kennt man Personen, bei denen jede menschliche Beziehung den gleichen Ausgang nimmt: Wohltäter, die von jedem ihrer Schützlinge nach einiger Zeit im Groll verlassen werden, so verschieden diese sonst auch sein mögen, denen also bestimmt scheint, alle Bitterkeit des Undankes auszukosten; Männer, bei denen jede Freundschaft den Ausgang nimmt, daß der Freund sie verrät; andere, die es unbestimmt oft in ihrem Leben wiederholen, eine andere Person zur großen Autorität für sich oder auch für die Öffentlichkeit zu erheben, und diese Autorität dann nach abgemessener Zeit selbst stürzen, um sie durch eine neue zu ersetzen; Liebende, bei denen jedes zärtliche Verhältnis zum Weibe dieselben Phasen durchmacht und zum gleichen Ende führt usw. Wir verwundern uns über diese „ewige Wiederkehr des Gleichen“ nur wenig, wenn es sich um ein aktives Verhalten des Betreffenden handelt, und wenn wir den sich gleichbleibenden Charakterzug seines Wesens auffinden, der sich in der Wiederholung der nämlichen Erlebnisse äußern muß. Weit stärker wirken jene Fälle auf uns, bei denen die Person etwas passiv zu erleben scheint, worauf ihr ein Einfluß nicht zusteht, während sie doch immer nur die Wiederholung desselben Schicksals erlebt. Man denke zum Beispiel an die Geschichte jener Frau, die dreimal nacheinander Männer heiratete, die nach kurzer Zeit erkrankten und von ihr zu Tode gepflegt werden mußten.[⁹](#freud-13-01-0148) Die ergreifendste poetische Darstellung eines solchen Schicksalszuges hat Tasso im romantischen Epos „Gerusalemme liberata“ gegeben. Held Tankred hat unwissentlich die von ihm geliebte Clorinda getötet, als sie in der Rüstung eines feindlichen Ritters mit ihm kämpfte. Nach ihrem Begräbnis dringt er in den unheimlichen Zauberwald ein, der das Heer der Kreuzfahrer schreckt. Dort zerhaut er einen hohen Baum mit seinem Schwerte, aber aus der Wunde des Baumes strömt Blut und die Stimme Clorindas, deren Seele in diesen Baum gebannt war, klagt ihn an, daß er wiederum die Geliebte geschädigt habe.
 
 <!-- id: freud-13-01-0148 -->
 
@@ -435,11 +440,24 @@ Angesichts solcher Beobachtungen aus dem Verhalten in der Übertragung und aus d
 
 <!-- gw-pages: 21 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 38 -->
+<!-- gw-order: 37 -->
 <!-- gw-note-anchor: freud-13-01-0033 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0033) Vgl. hiezu die treffenden Bemerkungen in dem Aufsatz von C. G. Jung, Die Bedeutung des Vaters für das Schicksal des Einzelnen. Jahrbuch für Psychoanalyse, I. 1909.
+> [9)](#freud-13-01-0033) Vgl. hiezu die treffenden Bemerkungen in dem Aufsatz von C. G. Jung, Die Bedeutung des Vaters für das Schicksal des Einzelnen. Jahrbuch für Psychoanalyse, I. 1909.
+
+<!-- id: freud-13-01-0034 -->
+
+<a id="freud-13-01-0034"></a>
+
+<!-- gw-pages: 21,22 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 38 -->
+<!-- gw-type: body -->
+
+Angesichts solcher Beobachtungen aus dem Verhalten in der Übertragung und aus dem Schicksal der Menschen werden wir den Mut zur Annahme finden, daß es im Seelenleben wirklich einen Wiederholungszwang gibt, der sich über das Lustprinzip hinaussetzt. Wir werden auch jetzt geneigt sein, die Träume der Unfallsneurotiker und den Antrieb zum Spiel des Kindes auf diesen Zwang zu beziehen. Allerdings müssen wir uns sagen, daß wir die Wirkungen des Wiederholungszwanges nur in seltenen Fällen rein, ohne Mithilfe anderer Motive, erfassen können. Beim Kinderspiel haben wir bereits hervorgehoben, welche andere Deutungen seine Entstehung zuläßt. Wiederholungszwang und direkte lustvolle Triebbefriedigung scheinen sich dabei zu intimer Gemeinsamkeit zu verschränken. Die Phänomene der Übertragung stehen offenkundig im Dienste des Widerstandes von seiten des auf der Verdrängung beharrenden Ichs; der Wiederholungszwang, den sich die Kur dienstbar machen wollte, wird gleichsam vom Ich, das am Lustprinzip festhalten will, auf seine Seite gezogen. An dem, was man den Schicksalszwang nennen könnte, scheint uns vieles durch die rationelle Erwägung verständlich, so daß man ein Bedürfnis nach der Aufstellung eines neuen geheimnisvollen Motivs nicht verspürt. Am unverdächtigsten ist vielleicht der Fall der Unfallsträume, aber bei näherer Überlegung muß man doch zugestehen, daß auch in den anderen Beispielen der Sachverhalt durch die Leistung der uns bekannten Motive nicht gedeckt wird. Es bleibt genug übrig, was die Annahme des Wiederholungszwanges rechtfertigt, und dieser erscheint uns ursprünglicher, elementarer, triebhafter als das von ihm zur Seite geschobene Lustprinzip. Wenn es aber einen solchen Wiederholungszwang im Seelischen gibt, so möchten wir gerne etwas darüber wissen, welcher Funktion er entspricht, unter welchen Bedingungen er hervortreten kann, und in welcher Beziehung er zum Lustprinzip steht, dem wir doch bisher die Herrschaft über den Ablauf der Erregungsvorgänge im Seelenleben zugetraut haben.
 
 <!-- id: freud-13-01-0149 -->
 
@@ -483,7 +501,7 @@ Die psychoanalytische Spekulation knüpft an den bei der Untersuchung unbewußte
 <!-- gw-order: 42 -->
 <!-- gw-type: body -->
 
-Das Bewußtsein ist nicht die einzige Eigentümlichkeit, die wir den Vorgängen in diesem System zuschreiben. Wir stützen uns auf die Eindrücke unserer psychoanalytischen Erfahrung, wenn wir annehmen, daß alle Erregungsvorgänge in den anderen Systemen Dauerspuren als Grundlage des Gedächtnisses in diesen hinterlassen, Erinnerungsreste also, die nichts mit dem Bewußtwerden zu tun haben. Sie sind oft am stärksten und haltbarsten, wenn der sie zurücklassende Vorgang niemals zum Bewußstein gekommen ist. Wir finden es aber beschwerlich zu glauben, daß solche Dauerspuren der Erregung auch im System W-Bw zustande kommen. Sie würden die Eignung des Systems zur Aufnahme neuer Erregungen sehr bald einschränken,[¹](#freud-13-01-0150) wenn sie immer bewußt blieben; im anderen Falle, wenn sie unbewußt würden, stellten sie uns vor die Aufgabe, die Existenz unbewußter Vorgänge in einem System zu erklären, dessen Funktionieren sonst vom Phänomen des Bewußtseins begleitet wird. Wir hätten sozusagen durch unsere Annahme, welche das Bewußtwerden in ein besonderes System verweist, nichts verändert und nichts gewonnen. Wenn dies auch keine absolut verbindliche Erwägung sein mag, so kann sie uns doch zur Vermutung bewegen, daß Bewußtwerden und Hinterlassung einer Gedächtnisspur für dasselbe System miteinander unverträglich sind. Wir würden so sagen können, im System Bw. werde der Erregungsvorgang bewußt, hinterlasse aber keine Dauerspur; alle die Spuren desselben, auf welche sich die Erinnerung stützt, kämen bei der Fortpflanzung der Erregung auf die nächsten inneren Systeme in diesen zustande. In diesem Sinne ist auch das Schema entworfen, welches ich dem spekulativen Abschnitt meiner „Traumdeutung“ 1900 eingefügt habe. Wenn man bedenkt, wie wenig wir aus anderen Quellen über die Entstehung des Bewußtseins wissen, wird man dem Satze, das Bewußtsein entstehe an Stelle der Erinnerungsspur, wenigstens die Bedeutung einer irgendwie bestimmten Behauptung einräumen müssen.
+Das Bewußtsein ist nicht die einzige Eigentümlichkeit, die wir den Vorgängen in diesem System zuschreiben. Wir stützen uns auf die Eindrücke unserer psychoanalytischen Erfahrung, wenn wir annehmen, daß alle Erregungsvorgänge in den anderen Systemen Dauerspuren als Grundlage des Gedächtnisses in diesen hinterlassen, Erinnerungsreste also, die nichts mit dem Bewußtwerden zu tun haben. Sie sind oft am stärksten und haltbarsten, wenn der sie zurücklassende Vorgang niemals zum Bewußstein gekommen ist. Wir finden es aber beschwerlich zu glauben, daß solche Dauerspuren der Erregung auch im System W-Bw zustande kommen. Sie würden die Eignung des Systems zur Aufnahme neuer Erregungen sehr bald einschränken,[¹⁰](#freud-13-01-0150) wenn sie immer bewußt blieben; im anderen Falle, wenn sie unbewußt würden, stellten sie uns vor die Aufgabe, die Existenz unbewußter Vorgänge in einem System zu erklären, dessen Funktionieren sonst vom Phänomen des Bewußtseins begleitet wird. Wir hätten sozusagen durch unsere Annahme, welche das Bewußtwerden in ein besonderes System verweist, nichts verändert und nichts gewonnen. Wenn dies auch keine absolut verbindliche Erwägung sein mag, so kann sie uns doch zur Vermutung bewegen, daß Bewußtwerden und Hinterlassung einer Gedächtnisspur für dasselbe System miteinander unverträglich sind. Wir würden so sagen können, im System Bw. werde der Erregungsvorgang bewußt, hinterlasse aber keine Dauerspur; alle die Spuren desselben, auf welche sich die Erinnerung stützt, kämen bei der Fortpflanzung der Erregung auf die nächsten inneren Systeme in diesen zustande. In diesem Sinne ist auch das Schema entworfen, welches ich dem spekulativen Abschnitt meiner „Traumdeutung“ 1900 eingefügt habe. Wenn man bedenkt, wie wenig wir aus anderen Quellen über die Entstehung des Bewußtseins wissen, wird man dem Satze, das Bewußtsein entstehe an Stelle der Erinnerungsspur, wenigstens die Bedeutung einer irgendwie bestimmten Behauptung einräumen müssen.
 
 <!-- id: freud-13-01-0150 -->
 
@@ -493,9 +511,11 @@ Das Bewußtsein ist nicht die einzige Eigentümlichkeit, die wir den Vorgängen 
 <!-- gw-status: collated -->
 <!-- gw-order: 43 -->
 <!-- gw-note-anchor: freud-13-01-0041 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0041) Dies durchaus nach J. Breuers Auseinandersetzung im theoretischen Abschnitt der „Studien über Hysterie“, 1895.
+> [10)](#freud-13-01-0041) Dies durchaus nach J. Breuers Auseinandersetzung im theoretischen Abschnitt der „Studien über Hysterie“, 1895.
 
 <!-- id: freud-13-01-0042 -->
 
@@ -517,18 +537,7 @@ Das System Bw wäre also durch die Besonderheit ausgezeichnet, daß der Erregung
 <!-- gw-order: 45 -->
 <!-- gw-type: body -->
 
-Stellen wir uns den lebenden Organismus in seiner größtmöglichen Vereinfachung als undifferenziertes Bläschen reizbarer Substanz vor; dann ist seine der Außenwelt zugekehrte Oberfläche durch ihre Lage selbst differenziert und dient als reizaufnehmendes Organ. Die Embryologie als Wiederholung der Entwicklungsgeschichte zeigt auch wirklich, daß das Zentralnervensystem aus dem Ektoderm hervorgeht, und die graue Hirnrinde ist noch immer ein Abkömmling der primitiven Oberfläche und könnte wesentliche Eigenschaften derselben durch Erbschaft übernommen haben. Es wäre dann leicht denkbar, daß durch unausgesetzten Anprall der äußeren Reize an die Oberfläche des Bläschens dessen Substanz bis in eine gewisse Tiefe dauernd verändert wird, so daß ihr Erregungsvorgang anders abläuft als in tieferen Schichten. Es bildete sich so eine Rinde, die endlich durch die Reizwirkung so durchgebrannt ist, daß sie der Reizaufnahme die günstigsten Verhältnisse entgegenbringt und einer weiteren Modifikation nicht fähig ist. Auf das System Bw übertragen, würde dies meinen, daß dessen Elemente keine Dauerveränderung beim Durchgang der Erregung mehr annehmen können, weil sie bereits aufs äußerste im Sinne dieser Wirkung modifiziert sind. Dann sind sie aber befähigt, das Bewußtsein entstehen zu lassen. Worin diese Modifikation der Substanz und des Erregungsvorganges in ihr besteht, darüber kann man sich mancherlei Vorstellungen machen, die sich derzeit der Prüfung entziehen. Man kann annehmen, die Erregung habe bei ihrem Fortgang von einem Element zum anderen einen Widerstand zu überwinden und diese Verringerung des Widerstandes setze eben die Dauerspur der Erregung (Bahnung); im System Bw bestünde also ein solcher Übergangswiderstand von einem Element zum anderen nicht mehr. Man kann mit dieser Vorstellung die Breuersche Unterscheidung von ruhender (gebundener) und frei beweglicher Besetzungsenergie in den Elementen der psychischen Systeme zusammenbringen;[¹](#freud-13-01-0151) die Elemente des Systems Bw würden dann keine gebundene und nur frei abfuhrfähige Energie führen. Aber ich meine, vorläufig ist es besser, wenn man sich über diese Verhältnisse möglichst unbestimmt äußert. Immerhin hätten wir durch diese Spekulation die Entstehung des Bewußtseins in einen gewissen Zusammenhang mit der Lage des Systems Bw und den ihm zuzuschreibenden Besonderheiten des Erregungsvorganges verflochten.
-
-<!-- id: freud-13-01-0044 -->
-
-<a id="freud-13-01-0044"></a>
-
-<!-- gw-pages: 26,27 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 46 -->
-<!-- gw-type: body -->
-
-An dem lebenden Bläschen mit seiner reizaufnehmenden Rindenschichte haben wir noch anderes zu erörtern. Dieses Stückchen lebender Substanz schwebt inmitten einer mit den stärksten Energien geladenen Außenwelt und würde von den Reizwirkungen derselben erschlagen werden, wenn es nicht mit einem Reizschutz versehen wäre. Es bekommt ihn dadurch, daß seine äußerste Oberfläche die dem Lebenden zukommende Struktur aufgibt, gewissermaßen anorganisch wird und nun als eine besondere Hülle oder Membran reizabhaltend wirkt, das heißt, veranlaßt, daß die Energien der Außenwelt sich nun mit einem Bruchteil ihrer Intensität auf die nächsten lebend gebliebenen Schichten fortsetzen können. Diese können nun hinter dem Reizschutz sich der Aufnahme der durchgelassenen Reizmengen widmen. Die Außenschicht hat aber durch ihr Absterben alle tieferen vor dem gleichen Schicksal bewahrt, wenigstens so lange, bis nicht Reize von solcher Stärke herankommen, daß sie den Reizschutz durchbrechen. Für den lebenden Organismus ist der Reizschutz eine beinahe wichtigere Aufgabe als die Reizaufnahme; er ist mit einem eigenen Energievorrat ausgestattet und muß vor allem bestrebt sein, die besonderen Formen der Energieumsetzung, die in ihm spielen, vor dem gleichmachenden, also zerstörenden Einfluß der übergroßen, draußen arbeitenden Energien zu bewahren. Die Reizaufnahme dient vor allem der Absicht, Richtung und Art der äußeren Reize zu erfahren und dazu muß es genügen, der Außenwelt kleine Proben zu entnehmen, sie in geringen Quantitäten zu verkosten. Bei den hochentwickelten Organismen hat sich die reizaufnehmende Rindenschicht des einstigen Bläschens längst in die Tiefe des Körperinnern zurückgezogen, aber Anteile von ihr sind an der Oberfläche unmittelbar unter dem allgemeinen Reizschutz zurückgelassen. Dies sind die Sinnesorgane, die im wesentlichen Einrichtungen zur Aufnahme spezifischer Reizeinwirkungen enthalten, aber außerdem besondere Vorrichtungen zu neuerlichem Schutz gegen übergroße Reizmengen und zur Abhaltung unangemessener Reizarten. Es ist für sie charakteristisch, daß sie nur sehr geringe Quantitäten des äußeren Reizes verarbeiten, sie nehmen nur Stichproben der Außenwelt vor; vielleicht darf man sie Fühlern vergleichen, die sich an die Außenwelt herantasten und dann immer wieder von ihr zurückziehen.
+Stellen wir uns den lebenden Organismus in seiner größtmöglichen Vereinfachung als undifferenziertes Bläschen reizbarer Substanz vor; dann ist seine der Außenwelt zugekehrte Oberfläche durch ihre Lage selbst differenziert und dient als reizaufnehmendes Organ. Die Embryologie als Wiederholung der Entwicklungsgeschichte zeigt auch wirklich, daß das Zentralnervensystem aus dem Ektoderm hervorgeht, und die graue Hirnrinde ist noch immer ein Abkömmling der primitiven Oberfläche und könnte wesentliche Eigenschaften derselben durch Erbschaft übernommen haben. Es wäre dann leicht denkbar, daß durch unausgesetzten Anprall der äußeren Reize an die Oberfläche des Bläschens dessen Substanz bis in eine gewisse Tiefe dauernd verändert wird, so daß ihr Erregungsvorgang anders abläuft als in tieferen Schichten. Es bildete sich so eine Rinde, die endlich durch die Reizwirkung so durchgebrannt ist, daß sie der Reizaufnahme die günstigsten Verhältnisse entgegenbringt und einer weiteren Modifikation nicht fähig ist. Auf das System Bw übertragen, würde dies meinen, daß dessen Elemente keine Dauerveränderung beim Durchgang der Erregung mehr annehmen können, weil sie bereits aufs äußerste im Sinne dieser Wirkung modifiziert sind. Dann sind sie aber befähigt, das Bewußtsein entstehen zu lassen. Worin diese Modifikation der Substanz und des Erregungsvorganges in ihr besteht, darüber kann man sich mancherlei Vorstellungen machen, die sich derzeit der Prüfung entziehen. Man kann annehmen, die Erregung habe bei ihrem Fortgang von einem Element zum anderen einen Widerstand zu überwinden und diese Verringerung des Widerstandes setze eben die Dauerspur der Erregung (Bahnung); im System Bw bestünde also ein solcher Übergangswiderstand von einem Element zum anderen nicht mehr. Man kann mit dieser Vorstellung die Breuersche Unterscheidung von ruhender (gebundener) und frei beweglicher Besetzungsenergie in den Elementen der psychischen Systeme zusammenbringen;[¹¹](#freud-13-01-0151) die Elemente des Systems Bw würden dann keine gebundene und nur frei abfuhrfähige Energie führen. Aber ich meine, vorläufig ist es besser, wenn man sich über diese Verhältnisse möglichst unbestimmt äußert. Immerhin hätten wir durch diese Spekulation die Entstehung des Bewußtseins in einen gewissen Zusammenhang mit der Lage des Systems Bw und den ihm zuzuschreibenden Besonderheiten des Erregungsvorganges verflochten.
 
 <!-- id: freud-13-01-0151 -->
 
@@ -536,11 +545,24 @@ An dem lebenden Bläschen mit seiner reizaufnehmenden Rindenschichte haben wir n
 
 <!-- gw-pages: 26 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 47 -->
+<!-- gw-order: 46 -->
 <!-- gw-note-anchor: freud-13-01-0043 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0043) Studien über Hysterie von J. Breuer und Freud, 4. unveränderte Auflage, 1922. &#91;Ges. Werke, Bd. I.&#93;
+> [11)](#freud-13-01-0043) Studien über Hysterie von J. Breuer und Freud, 4. unveränderte Auflage, 1922. &#91;Ges. Werke, Bd. I.&#93;
+
+<!-- id: freud-13-01-0044 -->
+
+<a id="freud-13-01-0044"></a>
+
+<!-- gw-pages: 26,27 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 47 -->
+<!-- gw-type: body -->
+
+An dem lebenden Bläschen mit seiner reizaufnehmenden Rindenschichte haben wir noch anderes zu erörtern. Dieses Stückchen lebender Substanz schwebt inmitten einer mit den stärksten Energien geladenen Außenwelt und würde von den Reizwirkungen derselben erschlagen werden, wenn es nicht mit einem Reizschutz versehen wäre. Es bekommt ihn dadurch, daß seine äußerste Oberfläche die dem Lebenden zukommende Struktur aufgibt, gewissermaßen anorganisch wird und nun als eine besondere Hülle oder Membran reizabhaltend wirkt, das heißt, veranlaßt, daß die Energien der Außenwelt sich nun mit einem Bruchteil ihrer Intensität auf die nächsten lebend gebliebenen Schichten fortsetzen können. Diese können nun hinter dem Reizschutz sich der Aufnahme der durchgelassenen Reizmengen widmen. Die Außenschicht hat aber durch ihr Absterben alle tieferen vor dem gleichen Schicksal bewahrt, wenigstens so lange, bis nicht Reize von solcher Stärke herankommen, daß sie den Reizschutz durchbrechen. Für den lebenden Organismus ist der Reizschutz eine beinahe wichtigere Aufgabe als die Reizaufnahme; er ist mit einem eigenen Energievorrat ausgestattet und muß vor allem bestrebt sein, die besonderen Formen der Energieumsetzung, die in ihm spielen, vor dem gleichmachenden, also zerstörenden Einfluß der übergroßen, draußen arbeitenden Energien zu bewahren. Die Reizaufnahme dient vor allem der Absicht, Richtung und Art der äußeren Reize zu erfahren und dazu muß es genügen, der Außenwelt kleine Proben zu entnehmen, sie in geringen Quantitäten zu verkosten. Bei den hochentwickelten Organismen hat sich die reizaufnehmende Rindenschicht des einstigen Bläschens längst in die Tiefe des Körperinnern zurückgezogen, aber Anteile von ihr sind an der Oberfläche unmittelbar unter dem allgemeinen Reizschutz zurückgelassen. Dies sind die Sinnesorgane, die im wesentlichen Einrichtungen zur Aufnahme spezifischer Reizeinwirkungen enthalten, aber außerdem besondere Vorrichtungen zu neuerlichem Schutz gegen übergroße Reizmengen und zur Abhaltung unangemessener Reizarten. Es ist für sie charakteristisch, daß sie nur sehr geringe Quantitäten des äußeren Reizes verarbeiten, sie nehmen nur Stichproben der Außenwelt vor; vielleicht darf man sie Fühlern vergleichen, die sich an die Außenwelt herantasten und dann immer wieder von ihr zurückziehen.
 
 <!-- id: freud-13-01-0045 -->
 
@@ -584,7 +606,7 @@ Ich habe den Eindruck, daß wir durch die letzten Überlegungen die Herrschaft d
 <!-- gw-order: 51 -->
 <!-- gw-type: body -->
 
-Wahrscheinlich ist die spezifische Unlust des körperlichen Schmerzes der Erfolg davon, daß der Reizschutz in beschränktem Umfange durchbrochen wurde. Von dieser Stelle der Peripherie strömen dann dem seelischen Zentralapparat kontinuierliche Erregungen zu, wie sie sonst nur aus dem Innern des Apparates kommen konnten.[¹](#freud-13-01-0152) Und was können wir als die Reaktion des Seelenlebens auf diesen Einbruch erwarten? Von allen Seiten her wird die Besetzungsenergie aufgeboten, um in der Umgebung der Einbruchstelle entsprechend hohe Energiebesetzungen zu schaffen. Es wird eine großartige „Gegenbesetzung“ hergestellt, zu deren Gunsten alle anderen psychischen Systeme verarmen, so daß eine ausgedehnte Lähmung oder Herabsetzung der sonstigen psychischen Leistung erfolgt. Wir suchen aus solchen Beispielen zu lernen, unsere metapsychologischen Vermutungen an solche Vorbilder anzulehnen. Wir ziehen also aus diesem Verhalten den Schluß, daß ein selbst hochbesetztes System imstande ist, neu hinzukommende strömende Energie aufzunehmen, sie in ruhende Besetzung umzuwandeln, also sie psychisch zu „binden“. Je höher die eigene ruhende Besetzung ist, desto größer wäre auch ihre bindende Kraft; umgekehrt also, je niedriger seine Besetzung ist, desto weniger wird das System für die Aufnahme zuströmender Energie befähigt sein, desto gewaltsamer müssen dann die Folgen eines solchen Durchbruches des Reizschutzes sein. Man wird gegen diese Auffassung nicht mit Recht einwenden, daß die Erhöhung der Besetzung um die Einbruchsstelle sich weit einfacher aus der direkten Fortleitung der ankommenden Erregungsmengen erkläre. Wenn dem so wäre, so würde der seelische Apparat ja nur eine Vermehrung seiner Energiebesetzungen erfahren, und der lähmende Charakter des Schmerzes, die Verarmung aller anderen Systeme bliebe unaufgeklärt. Auch die sehr heftigen Abfuhrwirkungen des Schmerzes stören unsere Erklärung nicht, denn sie gehen reflektorisch vor sich, das heißt, sie erfolgen ohne Vermittlung des seelischen Apparats. Die Unbestimmtheit all unserer Erörterungen, die wir metapsychologische heißen, rührt natürlich daher, daß wir nichts über die Natur des Erregungsvorganges in den Elementen der psychischen Systeme wissen und uns zu keiner Annahme darüber berechtigt fühlen. So operieren wir also stets mit einem großen X, welches wir in jede neue Formel mit hinübernehmen. Daß dieser Vorgang sich mit quantitativ verschiedenen Energien vollzieht, ist eine leicht zulässige Forderung, daß er auch mehr als eine Qualität (zum Beispiel in der Art einer Amplitude) hat, mag uns wahrscheinlich sein; als neu haben wir die Aufstellung Breuers in Betracht gezogen, daß es sich um zweierlei Formen der Energieerfüllung handelt, so daß eine freiströmende, nach Abfuhr drängende, und eine ruhende Besetzung der psychischen Systeme (oder ihrer Elemente) zu unterscheiden ist. Vielleicht geben wir der Vermutung Raum, daß die „Bindung“ der in den seelischen Apparat einströmenden Energie in einer Überführung aus dem frei strömenden in den ruhenden Zustand besteht.
+Wahrscheinlich ist die spezifische Unlust des körperlichen Schmerzes der Erfolg davon, daß der Reizschutz in beschränktem Umfange durchbrochen wurde. Von dieser Stelle der Peripherie strömen dann dem seelischen Zentralapparat kontinuierliche Erregungen zu, wie sie sonst nur aus dem Innern des Apparates kommen konnten.[¹²](#freud-13-01-0152) Und was können wir als die Reaktion des Seelenlebens auf diesen Einbruch erwarten? Von allen Seiten her wird die Besetzungsenergie aufgeboten, um in der Umgebung der Einbruchstelle entsprechend hohe Energiebesetzungen zu schaffen. Es wird eine großartige „Gegenbesetzung“ hergestellt, zu deren Gunsten alle anderen psychischen Systeme verarmen, so daß eine ausgedehnte Lähmung oder Herabsetzung der sonstigen psychischen Leistung erfolgt. Wir suchen aus solchen Beispielen zu lernen, unsere metapsychologischen Vermutungen an solche Vorbilder anzulehnen. Wir ziehen also aus diesem Verhalten den Schluß, daß ein selbst hochbesetztes System imstande ist, neu hinzukommende strömende Energie aufzunehmen, sie in ruhende Besetzung umzuwandeln, also sie psychisch zu „binden“. Je höher die eigene ruhende Besetzung ist, desto größer wäre auch ihre bindende Kraft; umgekehrt also, je niedriger seine Besetzung ist, desto weniger wird das System für die Aufnahme zuströmender Energie befähigt sein, desto gewaltsamer müssen dann die Folgen eines solchen Durchbruches des Reizschutzes sein. Man wird gegen diese Auffassung nicht mit Recht einwenden, daß die Erhöhung der Besetzung um die Einbruchsstelle sich weit einfacher aus der direkten Fortleitung der ankommenden Erregungsmengen erkläre. Wenn dem so wäre, so würde der seelische Apparat ja nur eine Vermehrung seiner Energiebesetzungen erfahren, und der lähmende Charakter des Schmerzes, die Verarmung aller anderen Systeme bliebe unaufgeklärt. Auch die sehr heftigen Abfuhrwirkungen des Schmerzes stören unsere Erklärung nicht, denn sie gehen reflektorisch vor sich, das heißt, sie erfolgen ohne Vermittlung des seelischen Apparats. Die Unbestimmtheit all unserer Erörterungen, die wir metapsychologische heißen, rührt natürlich daher, daß wir nichts über die Natur des Erregungsvorganges in den Elementen der psychischen Systeme wissen und uns zu keiner Annahme darüber berechtigt fühlen. So operieren wir also stets mit einem großen X, welches wir in jede neue Formel mit hinübernehmen. Daß dieser Vorgang sich mit quantitativ verschiedenen Energien vollzieht, ist eine leicht zulässige Forderung, daß er auch mehr als eine Qualität (zum Beispiel in der Art einer Amplitude) hat, mag uns wahrscheinlich sein; als neu haben wir die Aufstellung Breuers in Betracht gezogen, daß es sich um zweierlei Formen der Energieerfüllung handelt, so daß eine freiströmende, nach Abfuhr drängende, und eine ruhende Besetzung der psychischen Systeme (oder ihrer Elemente) zu unterscheiden ist. Vielleicht geben wir der Vermutung Raum, daß die „Bindung“ der in den seelischen Apparat einströmenden Energie in einer Überführung aus dem frei strömenden in den ruhenden Zustand besteht.
 
 <!-- id: freud-13-01-0152 -->
 
@@ -594,9 +616,11 @@ Wahrscheinlich ist die spezifische Unlust des körperlichen Schmerzes der Erfolg
 <!-- gw-status: collated -->
 <!-- gw-order: 52 -->
 <!-- gw-note-anchor: freud-13-01-0048 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0048) Vgl. Triebe und Triebschicksale. &#91;Ges. Werke, Bd. X.&#93;
+> [12)](#freud-13-01-0048) Vgl. Triebe und Triebschicksale. &#91;Ges. Werke, Bd. X.&#93;
 
 <!-- id: freud-13-01-0049 -->
 
@@ -629,7 +653,7 @@ Hier wäre also die Stelle, zuerst eine Ausnahme von dem Satze, der Traum ist ei
 <!-- gw-order: 55 -->
 <!-- gw-type: body -->
 
-Von den „Kriegsneurosen“, soweit diese Bezeichnung mehr als die Beziehung zur Veranlassung des Leidens bedeutet, habe ich an anderer Stelle ausgeführt, daß sie sehr wohl traumatische Neurosen sein könnten, die durch einen Ichkonflikt erleichtert worden sind.[¹](#freud-13-01-0153) Die auf Seite .... erwähnte Tatsache, daß eine gleichzeitige grobe Verletzung durch das Trauma die Chance für die Entstehung einer Neurose verringert, ist nicht mehr unverständlich, wenn man zweier von der psychoanalytischen Forschung betonter Verhältnisse gedenkt. Erstens, daß mechanische Erschütterung als eine der Quellen der Sexualerregung anerkannt werden muß (vgl. die Bemerkungen über die Wirkung des Schaukelns und Eisenbahnfahrens in „Drei Abhandlungen zur Sexualtheorie“ Ges. Werke, Bd. V), und zweitens, daß dem schmerzhaften und fieberhaften Kranksein während seiner Dauer ein mächtiger Einfluß auf die Verteilung der Libido zukommt. So würde also die mechanische Gewalt des Traumas das Quantum Sexualerregung frei machen, welches infolge der mangelnden Angstvorbereitung traumatisch wirkt, die gleichzeitige Körperverletzung würde aber durch die Anspruchnahme einer narzißtischen Überbesetzung des leidenden Organs den Überschuß an Erregung binden (s. „Zur Einführung des Narzißmus“, Ges. Werke, Bd X). Es ist auch bekannt, aber für die Libidotheorie nicht genügend verwertet worden, daß so schwere Störungen in der Libidoverteilung wie die einer Melancholie durch eine interkurrente organische Erkrankung zeitweilig aufgehoben werden, ja, daß sogar der Zustand einer voll entwickelten Dementia praecox unter der nämlichen Bedingung einer vorübergehenden Rückbildung fähig ist.
+Von den „Kriegsneurosen“, soweit diese Bezeichnung mehr als die Beziehung zur Veranlassung des Leidens bedeutet, habe ich an anderer Stelle ausgeführt, daß sie sehr wohl traumatische Neurosen sein könnten, die durch einen Ichkonflikt erleichtert worden sind.[¹³](#freud-13-01-0153) Die auf Seite .... erwähnte Tatsache, daß eine gleichzeitige grobe Verletzung durch das Trauma die Chance für die Entstehung einer Neurose verringert, ist nicht mehr unverständlich, wenn man zweier von der psychoanalytischen Forschung betonter Verhältnisse gedenkt. Erstens, daß mechanische Erschütterung als eine der Quellen der Sexualerregung anerkannt werden muß (vgl. die Bemerkungen über die Wirkung des Schaukelns und Eisenbahnfahrens in „Drei Abhandlungen zur Sexualtheorie“ Ges. Werke, Bd. V), und zweitens, daß dem schmerzhaften und fieberhaften Kranksein während seiner Dauer ein mächtiger Einfluß auf die Verteilung der Libido zukommt. So würde also die mechanische Gewalt des Traumas das Quantum Sexualerregung frei machen, welches infolge der mangelnden Angstvorbereitung traumatisch wirkt, die gleichzeitige Körperverletzung würde aber durch die Anspruchnahme einer narzißtischen Überbesetzung des leidenden Organs den Überschuß an Erregung binden (s. „Zur Einführung des Narzißmus“, Ges. Werke, Bd X). Es ist auch bekannt, aber für die Libidotheorie nicht genügend verwertet worden, daß so schwere Störungen in der Libidoverteilung wie die einer Melancholie durch eine interkurrente organische Erkrankung zeitweilig aufgehoben werden, ja, daß sogar der Zustand einer voll entwickelten Dementia praecox unter der nämlichen Bedingung einer vorübergehenden Rückbildung fähig ist.
 
 <!-- id: freud-13-01-0153 -->
 
@@ -639,9 +663,11 @@ Von den „Kriegsneurosen“, soweit diese Bezeichnung mehr als die Beziehung zu
 <!-- gw-status: collated -->
 <!-- gw-order: 56 -->
 <!-- gw-note-anchor: freud-13-01-0051 -->
+<!-- gw-note-number: 13 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0051) Zur Psychoanalyse der Kriegsneurosen. Einleitung. Internationale Psychoanalytische Bibliothek, Nr. 1, 1919. &#91;Ges. Werke, Bd. XII.&#93;
+> [13)](#freud-13-01-0051) Zur Psychoanalyse der Kriegsneurosen. Einleitung. Internationale Psychoanalytische Bibliothek, Nr. 1, 1919. &#91;Ges. Werke, Bd. XII.&#93;
 
 <!-- id: freud-13-01-0154 -->
 
@@ -674,18 +700,7 @@ Der Mangel eines Reizschutzes für die reizaufnehmende Rindenschicht gegen Erreg
 <!-- gw-order: 59 -->
 <!-- gw-type: body -->
 
-Vielleicht finden wir die Annahme nicht zu gewagt, daß die von den Trieben ausgehenden Regungen nicht den Typus des gebundenen, sondern den des frei beweglichen, nach Abfuhr drängenden Nervenvorganges einhalten. Das Beste, was wir über diese Vorgänge wissen, rührt aus dem Studium der Traumarbeit her. Dabei fanden wir, daß die Prozesse in den unbewußten Systemen von denen in den (vor-)bewußten gründlich verschieden sind, daß im Unbewußten Besetzungen leicht vollständig übertragen, verschoben, verdichtet werden können, was nur fehlerhafte Resultate ergeben könnte, wenn es an vorbewußtem Material geschähe, und was darum auch die bekannten Sonderbarkeiten des manifesten Traums ergibt, nachdem die vorbewußten Tagesreste die Bearbeitung nach den Gesetzen des Unbewußten erfahren haben. Ich nannte die Art dieser Prozesse im Unbewußten den psychischen „Primärvorgang“ zum Unterschied von dem für unser normales Wachleben gültigen Sekundärvorgang. Da die Triebregungen alle an den unbewußten Systemen angreifen, ist es kaum eine Neuerung, zu sagen, daß sie dem Primärvorgang folgen, und anderseits gehört wenig dazu, um den psychischen Primärvorgang mit der frei beweglichen Besetzung, den Sekundärvorgang mit den Veränderungen an der gebundenen oder tonischen Besetzung Breuers zu identifizieren.[¹](#freud-13-01-0155) Es wäre dann die Aufgabe der höheren Schichten des seelischen Apparates, die im Primärvorgang anlangende Erregung der Triebe zu binden. Das Mißglücken dieser Bindung würde eine der traumatischen Neurose analoge Störung hervorrufen; erst nach erfolgter Bindung könnte sich die Herrschaft des Lustprinzips (und seiner Modifikation zum Realitätsprinzip) ungehemmt durchsetzen. Bis dahin aber würde die andere Aufgabe des Seelenapparates, die Erregung zu bewältigen oder zu binden, voranstehen, zwar nicht im Gegensatz zum Lustprinzip, aber unabhängig von ihm und zum Teil ohne Rücksicht auf dieses.
-
-<!-- id: freud-13-01-0059 -->
-
-<a id="freud-13-01-0059"></a>
-
-<!-- gw-pages: 36,37 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 60 -->
-<!-- gw-type: body -->
-
-Die Äußerungen eines Wiederholungszwanges, die wir an den frühen Tätigkeiten des kindlichen Seelenlebens wie an den Erlebnissen der psychoanalytischen Kur beschrieben haben, zeigen im hohen Grade den triebhaften, und wo sie sich im Gegensatz zum Lustprinzip befinden, den dämonischen Charakter. Beim Kinderspiel glauben wir es zu begreifen, daß das Kind auch das unlustvolle Erlebnis darum wiederholt, weil es sich durch seine Aktivität eine weit gründlichere Bewältigung des starken Eindruckes erwirbt, als beim bloß passiven Erleben möglich war. Jede neuerliche Wiederholung scheint diese angestrebte Beherrschung zu verbessern, und auch bei lustvollen Erlebnissen kann sich das Kind an Wiederholungen nicht genug tun und wird unerbittlich auf der Identität des Eindruckes bestehen. Dieser Charakterzug ist dazu bestimmt, späterhin zu verschwinden. Ein zum zweitenmal angehörter Witz wird fast wirkungslos bleiben, eine Theateraufführung wird nie mehr zum zweitenmal den Eindruck erreichen, denn sie das erstemal hinterließ; ja, der Erwachsene wird schwer zu bewegen sein, ein Buch, das ihm sehr gefallen hat, sobald nochmals durchzulesen. Immer wird die Neuheit die Bedingung des Genusses sein. Das Kind aber wird nicht müde werden, vom Erwachsenen die Wiederholung eines ihm gezeigten oder mit ihm angestellten Spieles zu verlangen, bis dieser erschöpft es verweigert, und wenn man ihm eine schöne Geschichte erzählt hat, will es immer wieder die nämliche Geschichte, anstatt einer neuen hören, besteht unerbittlich auf der Identität der Wiederholung und verbessert jede Abänderung, die sich der Erzähler zuschulden kommen läßt, mit der er sich vielleicht sogar ein neues Verdienst erwerben wollte. Dem Lustprinzip wird dabei nicht widersprochen; es ist sinnfällig, daß die Wiederholung, das Wiederfinden der Identität, selbst eine Lustquelle bedeutet. Beim Analysierten hingegen wird es klar, daß der Zwang, die Begebenheiten seiner infantilen Lebensperiode in der Übertragung zu wiederholen, sich in jeder Weise über das Lustprinzip hinaussetzt. Der Kranke benimmt sich dabei völlig wie infantil und zeigt uns so, daß die verdrängten Erinnerungsspuren seiner urzeitlichen Erlebnisse nicht im gebundenen Zustande in ihm vorhanden, ja gewissermaßen des Sekundärvorganges nicht fähig sind. Dieser Ungebundenheit verdanken sie auch ihr Vermögen, durch Anheftung an die Tagesreste eine im Traum darzustellende Wunschphantasie zu bilden. Derselbe Wiederholungszwang tritt uns so oft als therapeutisches Hindernis entgegen, wenn wir zu Ende der Kur die völlige Ablösung vom Arzte durchsetzen wollen, und es ist anzunehmen, daß die dunkle Angst der mit der Analyse nicht Vertrauten, die sich scheuen irgend etwas aufzuwecken, was man nach ihrer Meinung besser schlafen ließe, im Grunde das Auftreten dieses dämonischen Zwanges fürchtet.
+Vielleicht finden wir die Annahme nicht zu gewagt, daß die von den Trieben ausgehenden Regungen nicht den Typus des gebundenen, sondern den des frei beweglichen, nach Abfuhr drängenden Nervenvorganges einhalten. Das Beste, was wir über diese Vorgänge wissen, rührt aus dem Studium der Traumarbeit her. Dabei fanden wir, daß die Prozesse in den unbewußten Systemen von denen in den (vor-)bewußten gründlich verschieden sind, daß im Unbewußten Besetzungen leicht vollständig übertragen, verschoben, verdichtet werden können, was nur fehlerhafte Resultate ergeben könnte, wenn es an vorbewußtem Material geschähe, und was darum auch die bekannten Sonderbarkeiten des manifesten Traums ergibt, nachdem die vorbewußten Tagesreste die Bearbeitung nach den Gesetzen des Unbewußten erfahren haben. Ich nannte die Art dieser Prozesse im Unbewußten den psychischen „Primärvorgang“ zum Unterschied von dem für unser normales Wachleben gültigen Sekundärvorgang. Da die Triebregungen alle an den unbewußten Systemen angreifen, ist es kaum eine Neuerung, zu sagen, daß sie dem Primärvorgang folgen, und anderseits gehört wenig dazu, um den psychischen Primärvorgang mit der frei beweglichen Besetzung, den Sekundärvorgang mit den Veränderungen an der gebundenen oder tonischen Besetzung Breuers zu identifizieren.[¹⁴](#freud-13-01-0155) Es wäre dann die Aufgabe der höheren Schichten des seelischen Apparates, die im Primärvorgang anlangende Erregung der Triebe zu binden. Das Mißglücken dieser Bindung würde eine der traumatischen Neurose analoge Störung hervorrufen; erst nach erfolgter Bindung könnte sich die Herrschaft des Lustprinzips (und seiner Modifikation zum Realitätsprinzip) ungehemmt durchsetzen. Bis dahin aber würde die andere Aufgabe des Seelenapparates, die Erregung zu bewältigen oder zu binden, voranstehen, zwar nicht im Gegensatz zum Lustprinzip, aber unabhängig von ihm und zum Teil ohne Rücksicht auf dieses.
 
 <!-- id: freud-13-01-0155 -->
 
@@ -693,11 +708,24 @@ Die Äußerungen eines Wiederholungszwanges, die wir an den frühen Tätigkeiten
 
 <!-- gw-pages: 36 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 61 -->
+<!-- gw-order: 60 -->
 <!-- gw-note-anchor: freud-13-01-0058 -->
+<!-- gw-note-number: 14 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0058) Vgl. den Abschnitt VII, Psychologie der Traumvorgänge in meiner „Traumdeutung“. &#91;Ges. Werke, Bd. III/IV.&#93;
+> [14)](#freud-13-01-0058) Vgl. den Abschnitt VII, Psychologie der Traumvorgänge in meiner „Traumdeutung“. &#91;Ges. Werke, Bd. III/IV.&#93;
+
+<!-- id: freud-13-01-0059 -->
+
+<a id="freud-13-01-0059"></a>
+
+<!-- gw-pages: 36,37 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 61 -->
+<!-- gw-type: body -->
+
+Die Äußerungen eines Wiederholungszwanges, die wir an den frühen Tätigkeiten des kindlichen Seelenlebens wie an den Erlebnissen der psychoanalytischen Kur beschrieben haben, zeigen im hohen Grade den triebhaften, und wo sie sich im Gegensatz zum Lustprinzip befinden, den dämonischen Charakter. Beim Kinderspiel glauben wir es zu begreifen, daß das Kind auch das unlustvolle Erlebnis darum wiederholt, weil es sich durch seine Aktivität eine weit gründlichere Bewältigung des starken Eindruckes erwirbt, als beim bloß passiven Erleben möglich war. Jede neuerliche Wiederholung scheint diese angestrebte Beherrschung zu verbessern, und auch bei lustvollen Erlebnissen kann sich das Kind an Wiederholungen nicht genug tun und wird unerbittlich auf der Identität des Eindruckes bestehen. Dieser Charakterzug ist dazu bestimmt, späterhin zu verschwinden. Ein zum zweitenmal angehörter Witz wird fast wirkungslos bleiben, eine Theateraufführung wird nie mehr zum zweitenmal den Eindruck erreichen, denn sie das erstemal hinterließ; ja, der Erwachsene wird schwer zu bewegen sein, ein Buch, das ihm sehr gefallen hat, sobald nochmals durchzulesen. Immer wird die Neuheit die Bedingung des Genusses sein. Das Kind aber wird nicht müde werden, vom Erwachsenen die Wiederholung eines ihm gezeigten oder mit ihm angestellten Spieles zu verlangen, bis dieser erschöpft es verweigert, und wenn man ihm eine schöne Geschichte erzählt hat, will es immer wieder die nämliche Geschichte, anstatt einer neuen hören, besteht unerbittlich auf der Identität der Wiederholung und verbessert jede Abänderung, die sich der Erzähler zuschulden kommen läßt, mit der er sich vielleicht sogar ein neues Verdienst erwerben wollte. Dem Lustprinzip wird dabei nicht widersprochen; es ist sinnfällig, daß die Wiederholung, das Wiederfinden der Identität, selbst eine Lustquelle bedeutet. Beim Analysierten hingegen wird es klar, daß der Zwang, die Begebenheiten seiner infantilen Lebensperiode in der Übertragung zu wiederholen, sich in jeder Weise über das Lustprinzip hinaussetzt. Der Kranke benimmt sich dabei völlig wie infantil und zeigt uns so, daß die verdrängten Erinnerungsspuren seiner urzeitlichen Erlebnisse nicht im gebundenen Zustande in ihm vorhanden, ja gewissermaßen des Sekundärvorganges nicht fähig sind. Dieser Ungebundenheit verdanken sie auch ihr Vermögen, durch Anheftung an die Tagesreste eine im Traum darzustellende Wunschphantasie zu bilden. Derselbe Wiederholungszwang tritt uns so oft als therapeutisches Hindernis entgegen, wenn wir zu Ende der Kur die völlige Ablösung vom Arzte durchsetzen wollen, und es ist anzunehmen, daß die dunkle Angst der mit der Analyse nicht Vertrauten, die sich scheuen irgend etwas aufzuwecken, was man nach ihrer Meinung besser schlafen ließe, im Grunde das Auftreten dieses dämonischen Zwanges fürchtet.
 
 <!-- id: freud-13-01-0060 -->
 
@@ -708,18 +736,7 @@ Die Äußerungen eines Wiederholungszwanges, die wir an den frühen Tätigkeiten
 <!-- gw-order: 62 -->
 <!-- gw-type: body -->
 
-Auf welche Art hängt aber das Triebhafte mit dem Zwang zur Wiederholung zusammen? Hier muß sich uns die Idee aufdrängen, daß wir einem allgemeinen, bisher nicht klar erkannten — oder wenigstens nicht ausdrücklich betonten — Charakter der Triebe, vielleicht alles organischen Lebens überhaupt, auf die Spur gekommen sind. Ein Trieb wäre also ein dem belebten Organischen innewohnender Drang zur Wiederherstellung eines früheren Zustandes, welchen dies Belebte unter dem Einflusse äußerer Störungskräfte aufgeben mußte, eine Art von organischer Elastizität, oder wenn man will, die Äußerung der Trägheit im organischen Leben.[¹](#freud-13-01-0156)
-
-<!-- id: freud-13-01-0061 -->
-
-<a id="freud-13-01-0061"></a>
-
-<!-- gw-pages: 38,39 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 63 -->
-<!-- gw-type: body -->
-
-Diese Auffassung des Triebes klingt befremdlich, denn wir haben uns daran gewöhnt, im Triebe das zur Veränderung und Entwicklung drängende Moment zu sehen, und sollen nun das gerade Gegenteil in ihm erkennen, den Ausdruck der konservativen Natur des Lebenden. Anderseits fallen uns sehr bald jene Beispiele aus dem Tierleben ein, welche die historische Bedingtheit der Triebe zu bestätigen scheinen. Wenn gewisse Fische um die Laichzeit beschwerliche Wanderungen unternehmen, um den Laich in bestimmten Gewässern, weit entfernt von ihren sonstigen Aufenthalten, abzulegen, so haben sie nach der Deutung vieler Biologen nur die früheren Wohnstätten ihrer Art aufgesucht, die sie im Laufe der Zeit gegen andere vertauscht hatten. Dasselbe soll für die Wanderflüge der Zugvögel gelten, aber der Suche nach weiteren Beispielen enthebt uns bald die Mahnung, daß wir in den Phänomenen der Erblichkeit und in den Tatsachen der Embryologie die großartigsten Beweise für den organischen Wiederholungszwang haben. Wir sehen, der Keim eines lebenden Tieres ist genötigt, in seiner Entwicklung die Strukturen all der Formen, von denen das Tier abstammt — wenn auch in flüchtiger Abkürzung — zu wiederholen, anstatt auf dem kürzesten Wege zu seiner definitiven Gestaltung zu eilen, und können dies Verhalten nur zum geringsten Teile mechanisch erklären, dürfen die historische Erklärung nicht beiseite lassen. Und ebenso erstreckt sich weit in die Tierreihe hinauf ein Reproduktionsvermögen, welches ein verlorenes Organ durch die Neubildung eines ihm durchaus gleichen ersetzt.
+Auf welche Art hängt aber das Triebhafte mit dem Zwang zur Wiederholung zusammen? Hier muß sich uns die Idee aufdrängen, daß wir einem allgemeinen, bisher nicht klar erkannten — oder wenigstens nicht ausdrücklich betonten — Charakter der Triebe, vielleicht alles organischen Lebens überhaupt, auf die Spur gekommen sind. Ein Trieb wäre also ein dem belebten Organischen innewohnender Drang zur Wiederherstellung eines früheren Zustandes, welchen dies Belebte unter dem Einflusse äußerer Störungskräfte aufgeben mußte, eine Art von organischer Elastizität, oder wenn man will, die Äußerung der Trägheit im organischen Leben.[¹⁵](#freud-13-01-0156)
 
 <!-- id: freud-13-01-0156 -->
 
@@ -727,11 +744,24 @@ Diese Auffassung des Triebes klingt befremdlich, denn wir haben uns daran gewöh
 
 <!-- gw-pages: 38 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 64 -->
+<!-- gw-order: 63 -->
 <!-- gw-note-anchor: freud-13-01-0060 -->
+<!-- gw-note-number: 15 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0060) Ich bezweifle nicht, daß ähnliche Vermutungen über die Natur der „Triebe“ bereits wiederholt geäußert worden sind.
+> [15)](#freud-13-01-0060) Ich bezweifle nicht, daß ähnliche Vermutungen über die Natur der „Triebe“ bereits wiederholt geäußert worden sind.
+
+<!-- id: freud-13-01-0061 -->
+
+<a id="freud-13-01-0061"></a>
+
+<!-- gw-pages: 38,39 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 64 -->
+<!-- gw-type: body -->
+
+Diese Auffassung des Triebes klingt befremdlich, denn wir haben uns daran gewöhnt, im Triebe das zur Veränderung und Entwicklung drängende Moment zu sehen, und sollen nun das gerade Gegenteil in ihm erkennen, den Ausdruck der konservativen Natur des Lebenden. Anderseits fallen uns sehr bald jene Beispiele aus dem Tierleben ein, welche die historische Bedingtheit der Triebe zu bestätigen scheinen. Wenn gewisse Fische um die Laichzeit beschwerliche Wanderungen unternehmen, um den Laich in bestimmten Gewässern, weit entfernt von ihren sonstigen Aufenthalten, abzulegen, so haben sie nach der Deutung vieler Biologen nur die früheren Wohnstätten ihrer Art aufgesucht, die sie im Laufe der Zeit gegen andere vertauscht hatten. Dasselbe soll für die Wanderflüge der Zugvögel gelten, aber der Suche nach weiteren Beispielen enthebt uns bald die Mahnung, daß wir in den Phänomenen der Erblichkeit und in den Tatsachen der Embryologie die großartigsten Beweise für den organischen Wiederholungszwang haben. Wir sehen, der Keim eines lebenden Tieres ist genötigt, in seiner Entwicklung die Strukturen all der Formen, von denen das Tier abstammt — wenn auch in flüchtiger Abkürzung — zu wiederholen, anstatt auf dem kürzesten Wege zu seiner definitiven Gestaltung zu eilen, und können dies Verhalten nur zum geringsten Teile mechanisch erklären, dürfen die historische Erklärung nicht beiseite lassen. Und ebenso erstreckt sich weit in die Tierreihe hinauf ein Reproduktionsvermögen, welches ein verlorenes Organ durch die Neubildung eines ihm durchaus gleichen ersetzt.
 
 <!-- id: freud-13-01-0062 -->
 
@@ -742,18 +772,7 @@ Diese Auffassung des Triebes klingt befremdlich, denn wir haben uns daran gewöh
 <!-- gw-order: 65 -->
 <!-- gw-type: body -->
 
-Der naheliegende Einwand, es verhalte sich wohl so, daß es außer den konservativen Trieben, die zur Wiederholung nötigen, auch andere gibt, die zur Neugestaltung und zum Fortschritt drängen, darf gewiß nicht unberücksichtigt bleiben; er soll auch späterhin in unsere Erwägungen einbezogen werden. Aber vorher mag es uns verlocken, die Annahme, daß alle Triebe Früheres wiederherstellen wollen, in ihre letzten Konsequenzen zu verfolgen. Mag, was dabei herauskommt, den Anschein des „Tiefsinnigen“ erwecken oder an Mystisches anklingen, so wissen wir uns doch von dem Vorwurf frei, etwas Derartiges angestrebt zu haben. Wir suchen nüchterne Resultate der Forschung oder der auf sie gegründeten Überlegung, und unser Wunsch möchte diesen keinen anderen Charakter als den der Sicherheit verleihen.[¹](#freud-13-01-0157)
-
-<!-- id: freud-13-01-0063 -->
-
-<a id="freud-13-01-0063"></a>
-
-<!-- gw-pages: 39,40 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 66 -->
-<!-- gw-type: body -->
-
-Wenn also alle organischen Triebe konservativ, historisch erworben und auf Regression, Wiederherstellung von Früherem, gerichtet sind, so müssen wir die Erfolge der organischen Entwicklung auf die Rechnung äußerer, störender und ablenkender Einflüsse setzen. Das elementare Lebewesen würde sich von seinem Anfang an nicht haben ändern wollen, hätte unter sich gleichbleibenden Verhältnissen stets nur den nämlichen Lebenslauf wiederholt. Aber im letzten Grunde müßte es die Entwicklungsgeschichte unserer Erde und ihres Verhältnisses zur Sonne sein, die uns in der Entwicklung der Organismen ihren Abdruck hinterlassen hat. Die konservativen organischen Triebe haben jede dieser aufgezwungenen Abänderungen des Lebenslaufes aufgenommen und zur Wiederholung aufbewahrt und müssen so den täuschenden Eindruck von Kräften machen, die nach Veränderung und Fortschritt streben, während sie bloß ein altes Ziel auf alten und neuen Wegen zu erreichen trachten. Auch dieses Endziel alles organischen Strebens ließe sich angeben. Der konservativen Natur der Triebe widerspräche es, wenn das Ziel des Lebens ein noch nie zuvor erreichter Zustand wäre. Es muß vielmehr ein alter, ein Ausgangszustand sein, den das Lebende einmal verlassen hat, und zu dem es über alle Umwege der Entwicklung zurückstrebt. Wenn wir es als ausnahmslose Erfahrung annehmen dürfen, daß alles Lebende aus inneren Gründen stirbt, ins Anorganische zurückkehrt, so können wir nur sagen: Das Ziel alles Lebens ist der Tod, und zurückgreifend: Das Leblose war früher da als das Lebende.
+Der naheliegende Einwand, es verhalte sich wohl so, daß es außer den konservativen Trieben, die zur Wiederholung nötigen, auch andere gibt, die zur Neugestaltung und zum Fortschritt drängen, darf gewiß nicht unberücksichtigt bleiben; er soll auch späterhin in unsere Erwägungen einbezogen werden. Aber vorher mag es uns verlocken, die Annahme, daß alle Triebe Früheres wiederherstellen wollen, in ihre letzten Konsequenzen zu verfolgen. Mag, was dabei herauskommt, den Anschein des „Tiefsinnigen“ erwecken oder an Mystisches anklingen, so wissen wir uns doch von dem Vorwurf frei, etwas Derartiges angestrebt zu haben. Wir suchen nüchterne Resultate der Forschung oder der auf sie gegründeten Überlegung, und unser Wunsch möchte diesen keinen anderen Charakter als den der Sicherheit verleihen.[¹⁶](#freud-13-01-0157)
 
 <!-- id: freud-13-01-0157 -->
 
@@ -761,11 +780,24 @@ Wenn also alle organischen Triebe konservativ, historisch erworben und auf Regre
 
 <!-- gw-pages: 39 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 67 -->
+<!-- gw-order: 66 -->
 <!-- gw-note-anchor: freud-13-01-0062 -->
+<!-- gw-note-number: 16 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0062) Man möge nicht übersehen, daß das folgende die Entwicklung eines extremen Gedankenganges ist, der späterhin, wenn die Sexualtriebe in Betracht gezogen werden, Einschränkung und Berichtigung findet.
+> [16)](#freud-13-01-0062) Man möge nicht übersehen, daß das folgende die Entwicklung eines extremen Gedankenganges ist, der späterhin, wenn die Sexualtriebe in Betracht gezogen werden, Einschränkung und Berichtigung findet.
+
+<!-- id: freud-13-01-0063 -->
+
+<a id="freud-13-01-0063"></a>
+
+<!-- gw-pages: 39,40 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 67 -->
+<!-- gw-type: body -->
+
+Wenn also alle organischen Triebe konservativ, historisch erworben und auf Regression, Wiederherstellung von Früherem, gerichtet sind, so müssen wir die Erfolge der organischen Entwicklung auf die Rechnung äußerer, störender und ablenkender Einflüsse setzen. Das elementare Lebewesen würde sich von seinem Anfang an nicht haben ändern wollen, hätte unter sich gleichbleibenden Verhältnissen stets nur den nämlichen Lebenslauf wiederholt. Aber im letzten Grunde müßte es die Entwicklungsgeschichte unserer Erde und ihres Verhältnisses zur Sonne sein, die uns in der Entwicklung der Organismen ihren Abdruck hinterlassen hat. Die konservativen organischen Triebe haben jede dieser aufgezwungenen Abänderungen des Lebenslaufes aufgenommen und zur Wiederholung aufbewahrt und müssen so den täuschenden Eindruck von Kräften machen, die nach Veränderung und Fortschritt streben, während sie bloß ein altes Ziel auf alten und neuen Wegen zu erreichen trachten. Auch dieses Endziel alles organischen Strebens ließe sich angeben. Der konservativen Natur der Triebe widerspräche es, wenn das Ziel des Lebens ein noch nie zuvor erreichter Zustand wäre. Es muß vielmehr ein alter, ein Ausgangszustand sein, den das Lebende einmal verlassen hat, und zu dem es über alle Umwege der Entwicklung zurückstrebt. Wenn wir es als ausnahmslose Erfahrung annehmen dürfen, daß alles Lebende aus inneren Gründen stirbt, ins Anorganische zurückkehrt, so können wir nur sagen: Das Ziel alles Lebens ist der Tod, und zurückgreifend: Das Leblose war früher da als das Lebende.
 
 <!-- id: freud-13-01-0064 -->
 
@@ -809,18 +841,7 @@ Aber besinnen wir uns, dem kann nicht so sein! In ein ganz anderes Licht rücken
 <!-- gw-order: 71 -->
 <!-- gw-type: body -->
 
-Die Triebe, welche die Schicksale dieser das Einzelwesen überlebenden Elementarorganismen in acht nehmen, für ihre sichere Unterbringung sorgen, solange sie wehrlos gegen die Reize der Außenwelt sind, ihr Zusammentreffen mit den anderen Keimzellen herbeiführen usw., bilden die Gruppe der Sexualtriebe. Sie sind in demselben Sinne konservativ wie die anderen, indem sie frühere Zustände der lebenden Substanz wiederbringen, aber sie sind es in stärkerem Maße, indem sie sich als besonders resistent gegen äußere Einwirkungen erweisen, und dann noch in einem weiteren Sinne, da sie das Leben selbst für längere Zeiten erhalten.[¹](#freud-13-01-0158) Sie sind die eigentlichen Lebenstriebe; dadurch, daß sie der Absicht der anderen Triebe, welche durch die Funktion zum Tode führt, entgegenwirken, deutet sich ein Gegensatz zwischen ihnen und den übrigen an, den die Neurosenlehre frühzeitig als bedeutungsvoll erkannt hat. Es ist wie ein Zauderrhythmus im Leben der Organismen; die eine Triebgruppe stürmt nach vorwärts, um das Endziel des Lebens möglichst bald zu erreichen, die andere schnellt an einer gewissen Stelle dieses Weges zurück, um ihn von einem bestimmten Punkt an nochmals zu machen und so die Dauer des Weges zu verlängern. Aber wenn auch Sexualität und Unterschied der Geschlechter zu Beginn des Lebens gewiß nicht vorhanden waren, so bleibt es doch möglich, daß die später als sexuell zu bezeichnenden Triebe von allem Anfang an in Tätigkeit getreten sind und ihre Gegenarbeit gegen das Spiel der „Ichtriebe“ nicht erst zu einem späteren Zeitpunkte aufgenommen haben.[²](#freud-13-01-0159)
-
-<!-- id: freud-13-01-0068 -->
-
-<a id="freud-13-01-0068"></a>
-
-<!-- gw-pages: 43,44 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 72 -->
-<!-- gw-type: body -->
-
-Greifen wir nun selbst ein erstes Mal zurück, um zu fragen, ob nicht alle diese Spekulationen der Begründung entbehren. Gibt es wirklich, abgesehen von den Sexualtrieben, keine anderen Triebe als solche, die einen früheren Zustand wiederherstellen wollen, nicht auch andere, die nach einem noch nie erreichten streben? Ich weiß in der organischen Welt kein sicheres Beispiel, das unserer vorgeschlagenen Charakteristik widerspräche. Ein allgemeiner Trieb zur Höherentwicklung in der Tier- und Pflanzenwelt läßt sich gewiß nicht feststellen, wenn auch eine solche Entwicklungsrichtung tatsächlich unbestritten bleibt. Aber einerseits ist es vielfach nur Sache unserer Einschätzung, wenn wir eine Entwicklungsstufe für höher als eine andere erklären, und anderseits zeigt uns die Wissenschaft des Lebenden, daß Höherentwicklung in einem Punkte sehr häufig durch Rückbildung in einem anderen erkauft oder wettgemacht wird. Auch gibt es Tierformen genug, deren Jugendzustände uns erkennen lassen, daß ihre Entwicklung vielmehr einen rückschreitenden Charakter genommen hat. Höherentwicklung wie Rückbildung könnten beide Folgen der zur Anpassung drängenden äußeren Kräfte sein und die Rolle der Triebe könnte sich für beide Fälle darauf beschränken, die aufgezwungene Veränderung als innere Lustquelle festzuhalten.[¹](#freud-13-01-0160)
+Die Triebe, welche die Schicksale dieser das Einzelwesen überlebenden Elementarorganismen in acht nehmen, für ihre sichere Unterbringung sorgen, solange sie wehrlos gegen die Reize der Außenwelt sind, ihr Zusammentreffen mit den anderen Keimzellen herbeiführen usw., bilden die Gruppe der Sexualtriebe. Sie sind in demselben Sinne konservativ wie die anderen, indem sie frühere Zustände der lebenden Substanz wiederbringen, aber sie sind es in stärkerem Maße, indem sie sich als besonders resistent gegen äußere Einwirkungen erweisen, und dann noch in einem weiteren Sinne, da sie das Leben selbst für längere Zeiten erhalten.[¹⁷](#freud-13-01-0158) Sie sind die eigentlichen Lebenstriebe; dadurch, daß sie der Absicht der anderen Triebe, welche durch die Funktion zum Tode führt, entgegenwirken, deutet sich ein Gegensatz zwischen ihnen und den übrigen an, den die Neurosenlehre frühzeitig als bedeutungsvoll erkannt hat. Es ist wie ein Zauderrhythmus im Leben der Organismen; die eine Triebgruppe stürmt nach vorwärts, um das Endziel des Lebens möglichst bald zu erreichen, die andere schnellt an einer gewissen Stelle dieses Weges zurück, um ihn von einem bestimmten Punkt an nochmals zu machen und so die Dauer des Weges zu verlängern. Aber wenn auch Sexualität und Unterschied der Geschlechter zu Beginn des Lebens gewiß nicht vorhanden waren, so bleibt es doch möglich, daß die später als sexuell zu bezeichnenden Triebe von allem Anfang an in Tätigkeit getreten sind und ihre Gegenarbeit gegen das Spiel der „Ichtriebe“ nicht erst zu einem späteren Zeitpunkte aufgenommen haben.[¹⁸](#freud-13-01-0159)
 
 <!-- id: freud-13-01-0158 -->
 
@@ -828,11 +849,13 @@ Greifen wir nun selbst ein erstes Mal zurück, um zu fragen, ob nicht alle diese
 
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 73 -->
+<!-- gw-order: 72 -->
 <!-- gw-note-anchor: freud-13-01-0067 -->
+<!-- gw-note-number: 17 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0067) Und doch sind sie es, die wir allein für eine innere Tendenz zum „Fortschritt“ und zur Höherentwicklung in Anspruch nehmen können! (S. u.)
+> [17)](#freud-13-01-0067) Und doch sind sie es, die wir allein für eine innere Tendenz zum „Fortschritt“ und zur Höherentwicklung in Anspruch nehmen können! (S. u.)
 
 <!-- id: freud-13-01-0159 -->
 
@@ -840,22 +863,24 @@ Greifen wir nun selbst ein erstes Mal zurück, um zu fragen, ob nicht alle diese
 
 <!-- gw-pages: 43 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 74 -->
+<!-- gw-order: 73 -->
 <!-- gw-note-anchor: freud-13-01-0067 -->
+<!-- gw-note-number: 18 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-13-01-0067) Es sollte aus dem Zusammenhange verstanden werden, daß „Ichtriebe“ hier als eine vorläufige Bezeichnung gemeint sind, welche an die erste Namengebung der Psychoanalyse anknüpft.
+> [18)](#freud-13-01-0067) Es sollte aus dem Zusammenhange verstanden werden, daß „Ichtriebe“ hier als eine vorläufige Bezeichnung gemeint sind, welche an die erste Namengebung der Psychoanalyse anknüpft.
 
-<!-- id: freud-13-01-0069 -->
+<!-- id: freud-13-01-0068 -->
 
-<a id="freud-13-01-0069"></a>
+<a id="freud-13-01-0068"></a>
 
-<!-- gw-pages: 44,45 -->
+<!-- gw-pages: 43,44 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 75 -->
+<!-- gw-order: 74 -->
 <!-- gw-type: body -->
 
-Vielen von uns mag es auch schwer werden, auf den Glauben zu verzichten, daß im Menschen selbst ein Trieb zur Vervollkommnung wohnt, der ihn auf seine gegenwärtige Höhe geistiger Leistung und ethischer Sublimierung gebracht hat, und von dem man erwarten darf, daß er seine Entwicklung zum Übermenschen besorgen wird. Allein ich glaube nicht an einen solchen inneren Trieb und sehe keinen Weg, diese wohltuende Illusion zu schonen. Die bisherige Entwicklung des Menschen scheint mir keiner anderen Erklärung zu bedürfen als die der Tiere, und was man an einer Minderzahl von menschlichen Individuen als rastlosen Drang zu weiterer Vervollkommnung beobachtet, läßt sich ungezwungen als Folge der Triebverdrängung verstehen, auf welche das Wertvollste an der menschlichen Kultur aufgebaut ist. Der verdrängte Trieb gibt es nie auf, nach seiner vollen Befriedigung zu streben, die in der Wiederholung eines primären Befriedigungserlebnisses bestünde; alle Ersatz-, Reaktionsbildungen und Sublimierungen sind ungenügend, um seine anhaltende Spannung aufzuheben, und aus der Differenz zwischen der gefundenen und der geforderten Befriedigungslust ergibt sich das treibende Moment, welches bei keiner der hergestellten Situationen zu verharren gestattet, sondern nach des Dichters Worten „ungebändigt immer vorwärts dringt“ (Mephisto im „Faust“, I, Studierzimmer). Der Weg nach rückwärts, zur vollen Befriedigung, ist in der Regel durch die Widerstände, welche die Verdrängungen aufrecht halten, verlegt, und somit bleibt nichts anderes übrig, als in der anderen, noch freien Entwicklungsrichtung fortzuschreiten, allerdings ohne Aussicht, den Prozeß abschließen und das Ziel erreichen zu können. Die Vorgänge bei der Ausbildung einer neurotischen Phobie, die ja nichts anderes als ein Fluchtversuch vor einer Triebbefriedigung ist, geben uns das Vorbild für die Entstehung dieses anscheinenden „Vervollkommnungstriebes“, den wir aber unmöglich allen menschlichen Individuen zuschreiben können. Die dynamischen Bedingungen dafür sind zwar ganz allgemein vorhanden, aber die ökonomischen Verhältnisse scheinen das Phänomen nur in seltenen Fällen zu begünstigen.
+Greifen wir nun selbst ein erstes Mal zurück, um zu fragen, ob nicht alle diese Spekulationen der Begründung entbehren. Gibt es wirklich, abgesehen von den Sexualtrieben, keine anderen Triebe als solche, die einen früheren Zustand wiederherstellen wollen, nicht auch andere, die nach einem noch nie erreichten streben? Ich weiß in der organischen Welt kein sicheres Beispiel, das unserer vorgeschlagenen Charakteristik widerspräche. Ein allgemeiner Trieb zur Höherentwicklung in der Tier- und Pflanzenwelt läßt sich gewiß nicht feststellen, wenn auch eine solche Entwicklungsrichtung tatsächlich unbestritten bleibt. Aber einerseits ist es vielfach nur Sache unserer Einschätzung, wenn wir eine Entwicklungsstufe für höher als eine andere erklären, und anderseits zeigt uns die Wissenschaft des Lebenden, daß Höherentwicklung in einem Punkte sehr häufig durch Rückbildung in einem anderen erkauft oder wettgemacht wird. Auch gibt es Tierformen genug, deren Jugendzustände uns erkennen lassen, daß ihre Entwicklung vielmehr einen rückschreitenden Charakter genommen hat. Höherentwicklung wie Rückbildung könnten beide Folgen der zur Anpassung drängenden äußeren Kräfte sein und die Rolle der Triebe könnte sich für beide Fälle darauf beschränken, die aufgezwungene Veränderung als innere Lustquelle festzuhalten.[¹⁹](#freud-13-01-0160)
 
 <!-- id: freud-13-01-0160 -->
 
@@ -863,11 +888,24 @@ Vielen von uns mag es auch schwer werden, auf den Glauben zu verzichten, daß im
 
 <!-- gw-pages: 44 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 76 -->
+<!-- gw-order: 75 -->
 <!-- gw-note-anchor: freud-13-01-0068 -->
+<!-- gw-note-number: 19 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0068) Auf anderem Wege ist Ferenczi zur Möglichkeit derselben Auffassung gelangt (Entwicklungsstufen des Wirklichkeitssinnes, Internationale Zeitschrift für Psychoanalyse, I, 1913): „Bei konsequenter Durchführung dieses Gedankenganges muß man sich mit der Idee einer auch das organische Leben beherrschenden Beharrungs-, respektive Regressionstendenz vertraut machen, während die Tendenz nach Fortentwicklung, Anpassung usw. nur auf äußere Reize hin lebendig wird.“ (S. 137.)
+> [19)](#freud-13-01-0068) Auf anderem Wege ist Ferenczi zur Möglichkeit derselben Auffassung gelangt (Entwicklungsstufen des Wirklichkeitssinnes, Internationale Zeitschrift für Psychoanalyse, I, 1913): „Bei konsequenter Durchführung dieses Gedankenganges muß man sich mit der Idee einer auch das organische Leben beherrschenden Beharrungs-, respektive Regressionstendenz vertraut machen, während die Tendenz nach Fortentwicklung, Anpassung usw. nur auf äußere Reize hin lebendig wird.“ (S. 137.)
+
+<!-- id: freud-13-01-0069 -->
+
+<a id="freud-13-01-0069"></a>
+
+<!-- gw-pages: 44,45 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 76 -->
+<!-- gw-type: body -->
+
+Vielen von uns mag es auch schwer werden, auf den Glauben zu verzichten, daß im Menschen selbst ein Trieb zur Vervollkommnung wohnt, der ihn auf seine gegenwärtige Höhe geistiger Leistung und ethischer Sublimierung gebracht hat, und von dem man erwarten darf, daß er seine Entwicklung zum Übermenschen besorgen wird. Allein ich glaube nicht an einen solchen inneren Trieb und sehe keinen Weg, diese wohltuende Illusion zu schonen. Die bisherige Entwicklung des Menschen scheint mir keiner anderen Erklärung zu bedürfen als die der Tiere, und was man an einer Minderzahl von menschlichen Individuen als rastlosen Drang zu weiterer Vervollkommnung beobachtet, läßt sich ungezwungen als Folge der Triebverdrängung verstehen, auf welche das Wertvollste an der menschlichen Kultur aufgebaut ist. Der verdrängte Trieb gibt es nie auf, nach seiner vollen Befriedigung zu streben, die in der Wiederholung eines primären Befriedigungserlebnisses bestünde; alle Ersatz-, Reaktionsbildungen und Sublimierungen sind ungenügend, um seine anhaltende Spannung aufzuheben, und aus der Differenz zwischen der gefundenen und der geforderten Befriedigungslust ergibt sich das treibende Moment, welches bei keiner der hergestellten Situationen zu verharren gestattet, sondern nach des Dichters Worten „ungebändigt immer vorwärts dringt“ (Mephisto im „Faust“, I, Studierzimmer). Der Weg nach rückwärts, zur vollen Befriedigung, ist in der Regel durch die Widerstände, welche die Verdrängungen aufrecht halten, verlegt, und somit bleibt nichts anderes übrig, als in der anderen, noch freien Entwicklungsrichtung fortzuschreiten, allerdings ohne Aussicht, den Prozeß abschließen und das Ziel erreichen zu können. Die Vorgänge bei der Ausbildung einer neurotischen Phobie, die ja nichts anderes als ein Fluchtversuch vor einer Triebbefriedigung ist, geben uns das Vorbild für die Entstehung dieses anscheinenden „Vervollkommnungstriebes“, den wir aber unmöglich allen menschlichen Individuen zuschreiben können. Die dynamischen Bedingungen dafür sind zwar ganz allgemein vorhanden, aber die ökonomischen Verhältnisse scheinen das Phänomen nur in seltenen Fällen zu begünstigen.
 
 <!-- id: freud-13-01-0070 -->
 
@@ -933,18 +971,7 @@ Wenn wir so tun, dürfen wir erstaunt sein, wie wenig die Biologen in der Frage 
 <!-- gw-order: 82 -->
 <!-- gw-type: body -->
 
-Das größte Interesse knüpft sich für uns an die Behandlung, welche das Thema von der Lebensdauer und vom Tode der Organismen in den Arbeiten von A. Weismann gefunden hat.[¹](#freud-13-01-0162) Von diesem Forscher rührt die Unterscheidung der lebenden Substanz in eine sterbliche und unsterbliche Hälfte her; die sterbliche ist der Körper im engeren Sinne, das Soma, sie allein ist dem natürlichen Tode unterworfen, die Keimzellen aber sind potentia unsterblich, insofern sie imstande sind, unter gewissen günstigen Bedingungen sich zu einem neuen Individuum zu entwickeln, oder anders ausgedrückt, sich mit einem neuen Soma zu umgeben.[²](#freud-13-01-0163)
-
-<!-- id: freud-13-01-0082 -->
-
-<a id="freud-13-01-0082"></a>
-
-<!-- gw-pages: 48,49 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 83 -->
-<!-- gw-type: body -->
-
-Was uns hieran fesselt, ist die unerwartete Analogie mit unserer eigenen, auf so verschiedenem Wege entwickelten Auffassung. Weismann, der die lebende Substanz morphologisch betrachtet, erkennt in ihr einen Bestandteil, der dem Tode verfallen ist, das Soma, den Körper abgesehen vom Geschlechts- und Vererbungsstoff, und einen unsterblichen, eben dieses Keimplasma, welches der Erhaltung der Art, der Fortpflanzung, dient. Wir haben nicht den lebenden Stoff, sondern die in ihm tätigen Kräfte eingestellt, und sind dazu geführt worden, zwei Arten von Trieben zu unterscheiden, jene, welche das Leben zum Tod führen wollen, die anderen, die Sexualtriebe, welche immer wieder die Erneuerung des Lebens anstreben und durchsetzen. Das klingt wie ein dynamisches Korollar zu Weismanns morphologischer Theorie.
+Das größte Interesse knüpft sich für uns an die Behandlung, welche das Thema von der Lebensdauer und vom Tode der Organismen in den Arbeiten von A. Weismann gefunden hat.[²⁰](#freud-13-01-0162) Von diesem Forscher rührt die Unterscheidung der lebenden Substanz in eine sterbliche und unsterbliche Hälfte her; die sterbliche ist der Körper im engeren Sinne, das Soma, sie allein ist dem natürlichen Tode unterworfen, die Keimzellen aber sind potentia unsterblich, insofern sie imstande sind, unter gewissen günstigen Bedingungen sich zu einem neuen Individuum zu entwickeln, oder anders ausgedrückt, sich mit einem neuen Soma zu umgeben.[²¹](#freud-13-01-0163)
 
 <!-- id: freud-13-01-0162 -->
 
@@ -952,11 +979,13 @@ Was uns hieran fesselt, ist die unerwartete Analogie mit unserer eigenen, auf so
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 84 -->
+<!-- gw-order: 83 -->
 <!-- gw-note-anchor: freud-13-01-0081 -->
+<!-- gw-note-number: 20 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0081) Über die Dauer des Lebens. 1882; Über Leben und Tod, 1892; Das Keimplasma, 1892, u. a.
+> [20)](#freud-13-01-0081) Über die Dauer des Lebens. 1882; Über Leben und Tod, 1892; Das Keimplasma, 1892, u. a.
 
 <!-- id: freud-13-01-0163 -->
 
@@ -964,11 +993,24 @@ Was uns hieran fesselt, ist die unerwartete Analogie mit unserer eigenen, auf so
 
 <!-- gw-pages: 48 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 85 -->
+<!-- gw-order: 84 -->
 <!-- gw-note-anchor: freud-13-01-0081 -->
+<!-- gw-note-number: 21 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-13-01-0081) Über Leben und Tod,
+> [21)](#freud-13-01-0081) Über Leben und Tod,
+
+<!-- id: freud-13-01-0082 -->
+
+<a id="freud-13-01-0082"></a>
+
+<!-- gw-pages: 48,49 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 85 -->
+<!-- gw-type: body -->
+
+Was uns hieran fesselt, ist die unerwartete Analogie mit unserer eigenen, auf so verschiedenem Wege entwickelten Auffassung. Weismann, der die lebende Substanz morphologisch betrachtet, erkennt in ihr einen Bestandteil, der dem Tode verfallen ist, das Soma, den Körper abgesehen vom Geschlechts- und Vererbungsstoff, und einen unsterblichen, eben dieses Keimplasma, welches der Erhaltung der Art, der Fortpflanzung, dient. Wir haben nicht den lebenden Stoff, sondern die in ihm tätigen Kräfte eingestellt, und sind dazu geführt worden, zwei Arten von Trieben zu unterscheiden, jene, welche das Leben zum Tod führen wollen, die anderen, die Sexualtriebe, welche immer wieder die Erneuerung des Lebens anstreben und durchsetzen. Das klingt wie ein dynamisches Korollar zu Weismanns morphologischer Theorie.
 
 <!-- id: freud-13-01-0083 -->
 
@@ -979,18 +1021,7 @@ Was uns hieran fesselt, ist die unerwartete Analogie mit unserer eigenen, auf so
 <!-- gw-order: 86 -->
 <!-- gw-type: body -->
 
-Der Anschein einer bedeutsamen Übereinstimmung verflüchtigt sich alsbald, wenn wir Weismanns Entscheidung über das Problem des Todes vernehmen. Denn Weismann läßt die Sonderung von sterblichem Soma und unsterblichem Keimplasma erst bei den vielzelligen Organismen gelten, bei den einzelligen Tieren sind Individuum und Fortpflanzungszelle noch ein- und dasselbe.[¹](#freud-13-01-0164) Die Einzelligen erklärt er also für potentiell unsterblich, der Tod tritt erst bei den Metazoen, den Vielzelligen, auf. Dieser Tod der höheren Lebewesen ist allerdings ein natürlicher, ein Tod aus inneren Ursachen, aber er beruht nicht auf einer Ureigenschaft der lebenden Substanz,[²](#freud-13-01-0165) kann nicht als eine absolute, im Wesen des Lebens begründete Notwendigkeit aufgefaßt werden.[³](#freud-13-01-0166) Der Tod ist vielmehr eine Zweckmäßigkeitseinrichtung, eine Erscheinung der Anpassung an die äußeren Lebensbedingungen, weil von der Sonderung der Körperzellen in Soma und Keimplasma an die unbegrenzte Lebensdauer des Individuums ein ganz unzweckmäßiger Luxus geworden wäre. Mit dem Eintritt dieser Differenzierung bei den Vielzelligen wurde der Tod möglich und zweckmäßig. Seither stirbt das Soma der höheren Lebewesen aus inneren Gründen zu bestimmten Zeiten ab, die Protisten aber sind unsterblich geblieben. Die Fortpflanzung hingegen ist nicht erst mit dem Tode eingeführt worden, sie ist vielmehr eine Ureigenschaft der lebenden Materie wie das Wachstum, aus welchem sie hervorging, und das Leben ist von seinem Beginn auf Erden an kontinuierlich geblieben.[⁴](#freud-13-01-0167)
-
-<!-- id: freud-13-01-0084 -->
-
-<a id="freud-13-01-0084"></a>
-
-<!-- gw-pages: 49,50 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 87 -->
-<!-- gw-type: body -->
-
-Es ist leicht einzusehen, daß das Zugeständnis eines natürlichen Todes für die höheren Organismen unserer Sache wenig hilft. Wenn der Tod eine späte Erwerbung der Lebewesen ist, dann kommen Todestriebe, die sich vom Beginn des Lebens auf Erden ableiten, weiter nicht in Betracht. Die Vielzelligen mögen dann immerhin aus inneren Gründen sterben, an den Mängeln ihrer Differenzierung oder an den Unvollkommenheiten ihres Stoffwechsels; es hat für die Frage, die uns beschäftigt, kein Interesse. Eine solche Auffassung und Ableitung des Todes liegt dem gewohnten Denken der Menschen auch sicherlich viel näher als die befremdende Annahme von „Todestrieben“.
+Der Anschein einer bedeutsamen Übereinstimmung verflüchtigt sich alsbald, wenn wir Weismanns Entscheidung über das Problem des Todes vernehmen. Denn Weismann läßt die Sonderung von sterblichem Soma und unsterblichem Keimplasma erst bei den vielzelligen Organismen gelten, bei den einzelligen Tieren sind Individuum und Fortpflanzungszelle noch ein- und dasselbe.[²²](#freud-13-01-0164) Die Einzelligen erklärt er also für potentiell unsterblich, der Tod tritt erst bei den Metazoen, den Vielzelligen, auf. Dieser Tod der höheren Lebewesen ist allerdings ein natürlicher, ein Tod aus inneren Ursachen, aber er beruht nicht auf einer Ureigenschaft der lebenden Substanz,[²³](#freud-13-01-0165) kann nicht als eine absolute, im Wesen des Lebens begründete Notwendigkeit aufgefaßt werden.[²⁴](#freud-13-01-0166) Der Tod ist vielmehr eine Zweckmäßigkeitseinrichtung, eine Erscheinung der Anpassung an die äußeren Lebensbedingungen, weil von der Sonderung der Körperzellen in Soma und Keimplasma an die unbegrenzte Lebensdauer des Individuums ein ganz unzweckmäßiger Luxus geworden wäre. Mit dem Eintritt dieser Differenzierung bei den Vielzelligen wurde der Tod möglich und zweckmäßig. Seither stirbt das Soma der höheren Lebewesen aus inneren Gründen zu bestimmten Zeiten ab, die Protisten aber sind unsterblich geblieben. Die Fortpflanzung hingegen ist nicht erst mit dem Tode eingeführt worden, sie ist vielmehr eine Ureigenschaft der lebenden Materie wie das Wachstum, aus welchem sie hervorging, und das Leben ist von seinem Beginn auf Erden an kontinuierlich geblieben.[²⁵](#freud-13-01-0167)
 
 <!-- id: freud-13-01-0164 -->
 
@@ -998,11 +1029,13 @@ Es ist leicht einzusehen, daß das Zugeständnis eines natürlichen Todes für d
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 88 -->
+<!-- gw-order: 87 -->
 <!-- gw-note-anchor: freud-13-01-0083 -->
+<!-- gw-note-number: 22 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0083) Dauer des Lebens, S. 38.
+> [22)](#freud-13-01-0083) Dauer des Lebens, S. 38.
 
 <!-- id: freud-13-01-0165 -->
 
@@ -1010,11 +1043,13 @@ Es ist leicht einzusehen, daß das Zugeständnis eines natürlichen Todes für d
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 89 -->
+<!-- gw-order: 88 -->
 <!-- gw-note-anchor: freud-13-01-0083 -->
+<!-- gw-note-number: 23 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-13-01-0083) Leben und Tod, 2. Aufl., S. 67.
+> [23)](#freud-13-01-0083) Leben und Tod, 2. Aufl., S. 67.
 
 <!-- id: freud-13-01-0166 -->
 
@@ -1022,11 +1057,13 @@ Es ist leicht einzusehen, daß das Zugeständnis eines natürlichen Todes für d
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 90 -->
+<!-- gw-order: 89 -->
 <!-- gw-note-anchor: freud-13-01-0083 -->
+<!-- gw-note-number: 24 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-13-01-0083) Dauer des Lebens, S. 33.
+> [24)](#freud-13-01-0083) Dauer des Lebens, S. 33.
 
 <!-- id: freud-13-01-0167 -->
 
@@ -1034,11 +1071,24 @@ Es ist leicht einzusehen, daß das Zugeständnis eines natürlichen Todes für d
 
 <!-- gw-pages: 49 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 91 -->
+<!-- gw-order: 90 -->
 <!-- gw-note-anchor: freud-13-01-0083 -->
+<!-- gw-note-number: 25 -->
+<!-- gw-note-print: ⁴ / 4) -->
 <!-- gw-type: note -->
 
-> [4)](#freud-13-01-0083) Über Leben und Tod, Schluß.
+> [25)](#freud-13-01-0083) Über Leben und Tod, Schluß.
+
+<!-- id: freud-13-01-0084 -->
+
+<a id="freud-13-01-0084"></a>
+
+<!-- gw-pages: 49,50 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 91 -->
+<!-- gw-type: body -->
+
+Es ist leicht einzusehen, daß das Zugeständnis eines natürlichen Todes für die höheren Organismen unserer Sache wenig hilft. Wenn der Tod eine späte Erwerbung der Lebewesen ist, dann kommen Todestriebe, die sich vom Beginn des Lebens auf Erden ableiten, weiter nicht in Betracht. Die Vielzelligen mögen dann immerhin aus inneren Gründen sterben, an den Mängeln ihrer Differenzierung oder an den Unvollkommenheiten ihres Stoffwechsels; es hat für die Frage, die uns beschäftigt, kein Interesse. Eine solche Auffassung und Ableitung des Todes liegt dem gewohnten Denken der Menschen auch sicherlich viel näher als die befremdende Annahme von „Todestrieben“.
 
 <!-- id: freud-13-01-0085 -->
 
@@ -1049,18 +1099,7 @@ Es ist leicht einzusehen, daß das Zugeständnis eines natürlichen Todes für d
 <!-- gw-order: 92 -->
 <!-- gw-type: body -->
 
-Die Diskussion, die sich an die Aufstellungen von Weismann angeschlossen, hat nach meinem Urteil in keiner Richtung Entscheidendes ergeben.[¹](#freud-13-01-0169) Manche Autoren sind zum Standpunkt von Goette zurückgekehrt (1883), der in dem Tod die direkte Folge der Fortpflanzung sah. Hartmann charakterisiert den Tod nicht durch Auftreten einer „Leiche“, eines abgestorbenen Anteiles der lebenden Substanz, sondern definiert ihn als den „Abschluß der individuellen Entwicklung“. In diesem Sinne sind auch die Protozoen sterblich, der Tod fällt bei ihnen immer mit der Fortpflanzung zusammen, aber er wird durch diese gewissermaßen verschleiert, indem die ganze Substanz des Elterntieres direkt in die jungen Kinderindividuen übergeführt werden kann (l. c., s. 29).
-
-<!-- id: freud-13-01-0086 -->
-
-<a id="freud-13-01-0086"></a>
-
-<!-- gw-pages: 50,51 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 93 -->
-<!-- gw-type: body -->
-
-Das Interesse der Forschung hat sich bald darauf gerichtet, die behauptete Unsterblichkeit der lebenden Substanz an den Einzelligen experimentell zu erproben. Ein Amerikaner, Woodruff, hat ein bewimpertes Infusorium, ein „Pantoffeltierchen“, das sich durch Teilung in zwei Individuen fortpflanzt, in Zucht genommen und es bis zur 3029sten Generation, wo er den Versuch abbrach, verfolgt, indem er jedesmal das eine der Teilprodukte isolierte und in frisches Wasser brachte. Dieser späte Abkömmling des ersten Pantoffeltierchens war ebenso frisch wie der Urahn, ohne alle Zeichen des Alterns oder der Degeneration; somit schien, wenn solchen Zahlen bereits Beweiskraft zukommt, die Unsterblichkeit der Protisten experimentell erweisbar.[¹](#freud-13-01-0170)
+Die Diskussion, die sich an die Aufstellungen von Weismann angeschlossen, hat nach meinem Urteil in keiner Richtung Entscheidendes ergeben.[²⁶](#freud-13-01-0169) Manche Autoren sind zum Standpunkt von Goette zurückgekehrt (1883), der in dem Tod die direkte Folge der Fortpflanzung sah. Hartmann charakterisiert den Tod nicht durch Auftreten einer „Leiche“, eines abgestorbenen Anteiles der lebenden Substanz, sondern definiert ihn als den „Abschluß der individuellen Entwicklung“. In diesem Sinne sind auch die Protozoen sterblich, der Tod fällt bei ihnen immer mit der Fortpflanzung zusammen, aber er wird durch diese gewissermaßen verschleiert, indem die ganze Substanz des Elterntieres direkt in die jungen Kinderindividuen übergeführt werden kann (l. c., s. 29).
 
 <!-- id: freud-13-01-0169 -->
 
@@ -1068,11 +1107,38 @@ Das Interesse der Forschung hat sich bald darauf gerichtet, die behauptete Unste
 
 <!-- gw-pages: 50 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 94 -->
+<!-- gw-order: 93 -->
 <!-- gw-note-anchor: freud-13-01-0085 -->
+<!-- gw-note-number: 26 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0085) Vgl. Max Hartmann, Tod und Fortpflanzung, 1906. Alex. Lipschütz, Warum wir sterben, Kosmosbücher, 1914. Franz Doflein, Das Problem des Todes und der Unsterblichkeit bei den Pflanzen und Tieren, 1909.
+> [26)](#freud-13-01-0085) Vgl. Max Hartmann, Tod und Fortpflanzung, 1906. Alex. Lipschütz, Warum wir sterben, Kosmosbücher, 1914. Franz Doflein, Das Problem des Todes und der Unsterblichkeit bei den Pflanzen und Tieren, 1909.
+
+<!-- id: freud-13-01-0086 -->
+
+<a id="freud-13-01-0086"></a>
+
+<!-- gw-pages: 50,51 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 94 -->
+<!-- gw-type: body -->
+
+Das Interesse der Forschung hat sich bald darauf gerichtet, die behauptete Unsterblichkeit der lebenden Substanz an den Einzelligen experimentell zu erproben. Ein Amerikaner, Woodruff, hat ein bewimpertes Infusorium, ein „Pantoffeltierchen“, das sich durch Teilung in zwei Individuen fortpflanzt, in Zucht genommen und es bis zur 3029sten Generation, wo er den Versuch abbrach, verfolgt, indem er jedesmal das eine der Teilprodukte isolierte und in frisches Wasser brachte. Dieser späte Abkömmling des ersten Pantoffeltierchens war ebenso frisch wie der Urahn, ohne alle Zeichen des Alterns oder der Degeneration; somit schien, wenn solchen Zahlen bereits Beweiskraft zukommt, die Unsterblichkeit der Protisten experimentell erweisbar.[²⁷](#freud-13-01-0170)
+
+<!-- id: freud-13-01-0170 -->
+
+<a id="freud-13-01-0170"></a>
+
+<!-- gw-pages: 51 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 95 -->
+<!-- gw-note-anchor: freud-13-01-0086 -->
+<!-- gw-note-number: 27 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [27)](#freud-13-01-0086) Für dies und das Folgende vgl. Lipschütz l. c., S. 26 und 52 ff.
 
 <!-- id: freud-13-01-0087 -->
 
@@ -1080,7 +1146,7 @@ Das Interesse der Forschung hat sich bald darauf gerichtet, die behauptete Unste
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 95 -->
+<!-- gw-order: 96 -->
 <!-- gw-type: body -->
 
 Andere Forscher sind zu anderen Resultaten gekommen. Maupas, Calkins und andere haben im Gegensatz zu Woodruff gefunden, daß auch diese Infusorien nach einer gewissen Anzahl von Teilungen schwächer werden, an Größe abnehmen, einen Teil ihrer Organisation einbüßen und endlich sterben, wenn sie nicht gewisse auffrischende Einflüsse erfahren. Demnach stürben die Protozoen nach einer Phase des Altersverfalles ganz wie die höheren Tiere, so recht im Widerspruch zu den Behauptungen Weismanns, der den Tod als eine späte Erwerbung der lebenden Organismen anerkennt.
@@ -1091,7 +1157,7 @@ Andere Forscher sind zu anderen Resultaten gekommen. Maupas, Calkins und andere 
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 96 -->
+<!-- gw-order: 97 -->
 <!-- gw-type: body -->
 
 Aus dem Zusammenhang dieser Untersuchungen heben wir zwei Tatsachen heraus, die uns einen festen Anhalt zu bieten scheinen. Erstens: Wenn die Tierchen zu einem Zeitpunkt, da sie noch keine Altersveränderung zeigen, miteinander zu zweit verschmelzen, „kopulieren“ können — worauf sie nach einiger Zeit wieder auseinandergehen, — so bleiben sie vom Alter verschont, sie sind „verjüngt“ worden. Diese Kopulation ist doch wohl der Vorläufer der geschlechtlichen Fortpflanzung höherer Wesen; sie hat mit der Vermehrung noch nichts zu tun, beschränkt sich auf die Vermischung der Substanzen beider Individuen (Weismanns Amphimixis)., Der auffrischende Einfluß der Kopulation kann aber auch ersetzt werden durch bestimmte Reizmittel, Veränderungen in der Zusammensetzung der Nährflüssigkeit, Temperatursteigerung oder Schütteln. Man erinnert sich an das berühmte Experiment von J. Loeb, der Seeigeleier durch gewisse chemische Reize zu Teilungsvorgängen zwang, die sonst nur nach der Befruchtung auftreten.
@@ -1102,22 +1168,10 @@ Aus dem Zusammenhang dieser Untersuchungen heben wir zwei Tatsachen heraus, die 
 
 <!-- gw-pages: 51,52 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 97 -->
+<!-- gw-order: 98 -->
 <!-- gw-type: body -->
 
 Zweitens: Es ist doch wahrscheinlich, daß die Infusorien durch ihren eigenen Lebensprozeß zu einem natürlichen Tod geführt werden, denn der Widerspruch zwischen den Ergebnissen von Woodruff und von anderen rührt daher, daß Woodruff jede neue Generation in frische Nährflüssigkeit brachte. Unterließ er dies, so beobachtete er dieselben Altersveränderungen der Generationen wie die anderen Forscher. Er schloß, daß die Tierchen durch die Produkte des Stoffwechsels, die sie an die umgebende Flüssigkeit abgeben, geschädigt werden, und konnte dann überzeugend nachweisen, daß nur die Produkte des eigenen Stoffwechsels diese zum Tod der Generation führende Wirkung haben. Denn in einer Lösung, die mit den Abfallsprodukten einer entfernter verwandten Art übersättigt war, gediehen dieselben Tierchen ausgezeichnet, die, in ihrer eigenen Nährflüssigkeit angehäuft, sicher zugrunde gingen. Das Infusor stirbt also, sich selbst überlassen, eines natürlichen Todes an der Unvollkommenheit der Beseitigung seiner eigenen Stoffwechselprodukte; aber vielleicht sterben auch alle höheren Tiere im Grunde an dem gleichen Unvermögen.
-
-<!-- id: freud-13-01-0170 -->
-
-<a id="freud-13-01-0170"></a>
-
-<!-- gw-pages: 51 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 98 -->
-<!-- gw-note-anchor: freud-13-01-0086 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-01-0086) Für dies und das Folgende vgl. Lipschütz l. c., S. 26 und 52 ff.
 
 <!-- id: freud-13-01-0090 -->
 
@@ -1139,18 +1193,7 @@ Es mag uns da der Zweifel anwandeln, ob es überhaupt zweckdienlich war, die Ent
 <!-- gw-order: 100 -->
 <!-- gw-type: body -->
 
-Verweilen wir kurz bei dieser exquisit dualistischen Auffassung des Trieblebens. Nach der Theorie E. Herings von den Vorgängen in der lebenden Substanz laufen in ihr unausgesetzt zweierlei Prozesse entgegengesetzter Richtung ab, die einen aufbauend — assimilatorisch, die anderen abbauend --- dissimilatorisch. Sollen wir es wagen, in diesen‘ beiden Richtungen der Lebensprozesse die Betätigung unserer beiden Triebregungen, der Lebenstriebe und der Todestriebe, zu erkennen? Aber etwas anderes können wir uns nicht verhehlen: daß wir unversehens in den Hafen der Philosophie Schopenhauers eingelaufen sind, für den ja der Tod „das eigentliche Resultat“ und insofern der Zweck des Lebens ist,[¹](#freud-13-01-0171) der Sexualtrieb aber die Verkörperung des Willens zum Leben.
-
-<!-- id: freud-13-01-0092 -->
-
-<a id="freud-13-01-0092"></a>
-
-<!-- gw-pages: 53,54 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 101 -->
-<!-- gw-type: body -->
-
-Versuchen wir kühn, einen Schritt weiter zu gehen. Nach allgemeiner Einsicht ist die Vereinigung zahlreicher Zellen zu einem Lebensverband, die Vielzelligkeit der Organismen, ein Mittel zur Verlängerung ihrer Lebensdauer geworden. Eine Zelle hilft dazu, das Leben der anderen zu erhalten, und der Zellenstaat kann weiter leben, auch wenn einzelne Zellen absterben müssen. Wir haben bereits gehört, daß auch die Kopulation, die zeitweilige Verschmelzung zweier Einzelliger, lebenserhaltend und verjüngend auf beide wirkt. Somit könnte man den Versuch machen, die in der Psychoanalyse gewonnene Libidotheorie auf das Verhältnis der Zellen zu einander zu übertragen und sich vorzustellen, daß es die in jeder Zelle tätigen Lebens- oder Sexualtriebe sind, welche die anderen Zellen zum Objekt nehmen, deren Todestriebe, das ist die von diesen angeregten Prozesse, teilweise neutralisieren und sie so am Leben erhalten, während andere Zellen dasselbe für sie besorgen und noch andere in der Ausübung dieser libidinösen Funktion sich selbst aufopfern. Die Keimzellen selbst würden sich absolut „narzißtisch“ benehmen, wie wir es in der Neurosenlehre zu bezeichnen gewohnt sind, wenn ein ganzes Individuum seine Libido im Ich behält und nichts von ihr für Objektbesetzungen verausgabt. Die Keimzellen brauchen ihre Libido, die Tätigkeit ihrer Lebenstriebe, für sich selbst als Vorrat für ihre spätere, großartig aufbauende Tätigkeit. Vielleicht darf man auch die Zellen der bösartigen Neugebilde, die den Organismus zerstören, für narzißtisch in demselben Sinne erklären. Die Pathologie ist ja bereit, ihre Keime für mitgeboren zu halten und ihnen embryonale Eigenschaften zuzugestehen. So würde also die Libido unserer Sexualtriebe mit dem Eros der Dichter und Philosophen zusammenfallen, der alles Lebende zusammenhält.
+Verweilen wir kurz bei dieser exquisit dualistischen Auffassung des Trieblebens. Nach der Theorie E. Herings von den Vorgängen in der lebenden Substanz laufen in ihr unausgesetzt zweierlei Prozesse entgegengesetzter Richtung ab, die einen aufbauend — assimilatorisch, die anderen abbauend --- dissimilatorisch. Sollen wir es wagen, in diesen‘ beiden Richtungen der Lebensprozesse die Betätigung unserer beiden Triebregungen, der Lebenstriebe und der Todestriebe, zu erkennen? Aber etwas anderes können wir uns nicht verhehlen: daß wir unversehens in den Hafen der Philosophie Schopenhauers eingelaufen sind, für den ja der Tod „das eigentliche Resultat“ und insofern der Zweck des Lebens ist,[²⁸](#freud-13-01-0171) der Sexualtrieb aber die Verkörperung des Willens zum Leben.
 
 <!-- id: freud-13-01-0171 -->
 
@@ -1158,11 +1201,24 @@ Versuchen wir kühn, einen Schritt weiter zu gehen. Nach allgemeiner Einsicht is
 
 <!-- gw-pages: 53 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 102 -->
+<!-- gw-order: 101 -->
 <!-- gw-note-anchor: freud-13-01-0091 -->
+<!-- gw-note-number: 28 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0091) „Über die anscheinende Absichtlichkeit im Schicksale des Einzelnen“, Großherzog Wilhelm Ernst-Ausgabe, IV. Bd., S. 268.
+> [28)](#freud-13-01-0091) „Über die anscheinende Absichtlichkeit im Schicksale des Einzelnen“, Großherzog Wilhelm Ernst-Ausgabe, IV. Bd., S. 268.
+
+<!-- id: freud-13-01-0092 -->
+
+<a id="freud-13-01-0092"></a>
+
+<!-- gw-pages: 53,54 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 102 -->
+<!-- gw-type: body -->
+
+Versuchen wir kühn, einen Schritt weiter zu gehen. Nach allgemeiner Einsicht ist die Vereinigung zahlreicher Zellen zu einem Lebensverband, die Vielzelligkeit der Organismen, ein Mittel zur Verlängerung ihrer Lebensdauer geworden. Eine Zelle hilft dazu, das Leben der anderen zu erhalten, und der Zellenstaat kann weiter leben, auch wenn einzelne Zellen absterben müssen. Wir haben bereits gehört, daß auch die Kopulation, die zeitweilige Verschmelzung zweier Einzelliger, lebenserhaltend und verjüngend auf beide wirkt. Somit könnte man den Versuch machen, die in der Psychoanalyse gewonnene Libidotheorie auf das Verhältnis der Zellen zu einander zu übertragen und sich vorzustellen, daß es die in jeder Zelle tätigen Lebens- oder Sexualtriebe sind, welche die anderen Zellen zum Objekt nehmen, deren Todestriebe, das ist die von diesen angeregten Prozesse, teilweise neutralisieren und sie so am Leben erhalten, während andere Zellen dasselbe für sie besorgen und noch andere in der Ausübung dieser libidinösen Funktion sich selbst aufopfern. Die Keimzellen selbst würden sich absolut „narzißtisch“ benehmen, wie wir es in der Neurosenlehre zu bezeichnen gewohnt sind, wenn ein ganzes Individuum seine Libido im Ich behält und nichts von ihr für Objektbesetzungen verausgabt. Die Keimzellen brauchen ihre Libido, die Tätigkeit ihrer Lebenstriebe, für sich selbst als Vorrat für ihre spätere, großartig aufbauende Tätigkeit. Vielleicht darf man auch die Zellen der bösartigen Neugebilde, die den Organismus zerstören, für narzißtisch in demselben Sinne erklären. Die Pathologie ist ja bereit, ihre Keime für mitgeboren zu halten und ihnen embryonale Eigenschaften zuzugestehen. So würde also die Libido unserer Sexualtriebe mit dem Eros der Dichter und Philosophen zusammenfallen, der alles Lebende zusammenhält.
 
 <!-- id: freud-13-01-0103 -->
 
@@ -1184,18 +1240,7 @@ An dieser Stelle finden wir den Anlaß, die langsame Entwicklung unserer Libidot
 <!-- gw-order: 104 -->
 <!-- gw-type: body -->
 
-Der nächste Schritt erfolgte, als sich die Psychoanalyse näher an das psychologische Ich herantasten konnte, das ihr zunächst nur als verdrängende, zensurierende und zu Schutzbauten, Reaktionsbildungen befähigte Instanz bekannt geworden war. Kritische und andere weitblickende Geister hatten zwar längst gegen die Einschränkung des Libidobegriffes auf die Energie der dem Objekt zugewendeten Sexualtriebe Einspruch erhoben. Aber sie versäumten es mitzuteilen, woher ihnen die bessere Einsicht gekommen war, und verstanden nicht, etwas für die Analyse Brauchbares aus ihr abzuleiten. In bedächtigerem Fortschreiten fiel es nun der psychoanalytischen Beobachtung auf, wie regelmäßig Libido vom Objekt abgezogen und aufs Ich gerichtet wird (Introversion), und indem sie die Libidoentwicklung des Kindes in ihren frühesten Phasen studierte, kam sie zur Einsicht, daß das Ich das eigentliche und ursprüngliche Reservoir der Libido sei, die erst von da aus auf das Objekt erstreckt werde. Das Ich trat unter die Sexualobjekte und wurde gleich als das vornehmste unter ihnen erkannt. Wenn die Libido so im Ich verweilte, wurde sie narzißtisch genannt.[¹](#freud-13-01-0172) Diese narzißtische Libido war natürlich auch die Kraftäußerung von Sexualtrieben im analytischen Sinne, die man mit den von Anfang an zugestandenen „Selbsterhaltungstrieben“ identifizieren mußte. Somit war der ursprüngliche Gegensatz von Ichtrieben und Sexualtrieben unzureichend geworden. Ein Teil der Ichtriebe war als libidinös erkannt; im Ich waren — neben anderen wahrscheinlich — auch Sexualtriebe wirksam, doch ist man berechtigt zu sagen, daß die alte Formel, die Psychoneurose beruhe auf einem Konflikt zwischen den Ichtrieben und den Sexualtrieben, nichts enthielt, was heute zu verwerfen wäre. Der Unterschied der beiden Triebarten, der ursprünglich irgendwie qualitativ gemeint war, ist jetzt nur anders, nämlich topisch zu bestimmen. Insbesondere die Übertragungsneurose, das eigentliche Studienobjekt der Psychoanalyse, bleibt das Ergebnis eines Konflikts zwischen dem Ich und der libidinösen Objektbesetzung.
-
-<!-- id: freud-13-01-0105 -->
-
-<a id="freud-13-01-0105"></a>
-
-<!-- gw-pages: 56,57 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 105 -->
-<!-- gw-type: body -->
-
-Um so mehr müssen wir den libidinösen Charakter der Selbsterhaltungstriebe jetzt betonen, da wir den weiteren Schritt wagen, den Sexualtrieb als den alles erhaltenden Eros zu erkennen und die narzißtische Libido des Ichs aus den Libidobeiträgen ableiten, mit denen die Somazellen aneinander haften. Nun aber finden wir uns plötzlich folgender Frage gegenüber: Wenn auch die Selbsterhaltungstriebe libidinöser Natur sind, dann haben wir vielleicht überhaupt keine anderen Triebe als libidinöse. Es sind wenigstens keine anderen zu sehen. Dann muß man aber doch den Kritikern recht geben, die von Anfang an geahnt haben, die Psychoanalyse erkläre alles aus der Sexualität, oder den Neuerern wie Jung, die, kurz entschlossen, Libido für „Triebkraft“ überhaupt gebraucht haben. Ist dem nicht so?’
+Der nächste Schritt erfolgte, als sich die Psychoanalyse näher an das psychologische Ich herantasten konnte, das ihr zunächst nur als verdrängende, zensurierende und zu Schutzbauten, Reaktionsbildungen befähigte Instanz bekannt geworden war. Kritische und andere weitblickende Geister hatten zwar längst gegen die Einschränkung des Libidobegriffes auf die Energie der dem Objekt zugewendeten Sexualtriebe Einspruch erhoben. Aber sie versäumten es mitzuteilen, woher ihnen die bessere Einsicht gekommen war, und verstanden nicht, etwas für die Analyse Brauchbares aus ihr abzuleiten. In bedächtigerem Fortschreiten fiel es nun der psychoanalytischen Beobachtung auf, wie regelmäßig Libido vom Objekt abgezogen und aufs Ich gerichtet wird (Introversion), und indem sie die Libidoentwicklung des Kindes in ihren frühesten Phasen studierte, kam sie zur Einsicht, daß das Ich das eigentliche und ursprüngliche Reservoir der Libido sei, die erst von da aus auf das Objekt erstreckt werde. Das Ich trat unter die Sexualobjekte und wurde gleich als das vornehmste unter ihnen erkannt. Wenn die Libido so im Ich verweilte, wurde sie narzißtisch genannt.[²⁹](#freud-13-01-0172) Diese narzißtische Libido war natürlich auch die Kraftäußerung von Sexualtrieben im analytischen Sinne, die man mit den von Anfang an zugestandenen „Selbsterhaltungstrieben“ identifizieren mußte. Somit war der ursprüngliche Gegensatz von Ichtrieben und Sexualtrieben unzureichend geworden. Ein Teil der Ichtriebe war als libidinös erkannt; im Ich waren — neben anderen wahrscheinlich — auch Sexualtriebe wirksam, doch ist man berechtigt zu sagen, daß die alte Formel, die Psychoneurose beruhe auf einem Konflikt zwischen den Ichtrieben und den Sexualtrieben, nichts enthielt, was heute zu verwerfen wäre. Der Unterschied der beiden Triebarten, der ursprünglich irgendwie qualitativ gemeint war, ist jetzt nur anders, nämlich topisch zu bestimmen. Insbesondere die Übertragungsneurose, das eigentliche Studienobjekt der Psychoanalyse, bleibt das Ergebnis eines Konflikts zwischen dem Ich und der libidinösen Objektbesetzung.
 
 <!-- id: freud-13-01-0172 -->
 
@@ -1203,11 +1248,24 @@ Um so mehr müssen wir den libidinösen Charakter der Selbsterhaltungstriebe jet
 
 <!-- gw-pages: 56 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 106 -->
+<!-- gw-order: 105 -->
 <!-- gw-note-anchor: freud-13-01-0104 -->
+<!-- gw-note-number: 29 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0104) Zur Einführung des Narzißmus. Jahrbuch der Psychoanalyse, VI, 1914. &#91;Ges. Werke, Bd. X.&#93;
+> [29)](#freud-13-01-0104) Zur Einführung des Narzißmus. Jahrbuch der Psychoanalyse, VI, 1914. &#91;Ges. Werke, Bd. X.&#93;
+
+<!-- id: freud-13-01-0105 -->
+
+<a id="freud-13-01-0105"></a>
+
+<!-- gw-pages: 56,57 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 106 -->
+<!-- gw-type: body -->
+
+Um so mehr müssen wir den libidinösen Charakter der Selbsterhaltungstriebe jetzt betonen, da wir den weiteren Schritt wagen, den Sexualtrieb als den alles erhaltenden Eros zu erkennen und die narzißtische Libido des Ichs aus den Libidobeiträgen ableiten, mit denen die Somazellen aneinander haften. Nun aber finden wir uns plötzlich folgender Frage gegenüber: Wenn auch die Selbsterhaltungstriebe libidinöser Natur sind, dann haben wir vielleicht überhaupt keine anderen Triebe als libidinöse. Es sind wenigstens keine anderen zu sehen. Dann muß man aber doch den Kritikern recht geben, die von Anfang an geahnt haben, die Psychoanalyse erkläre alles aus der Sexualität, oder den Neuerern wie Jung, die, kurz entschlossen, Libido für „Triebkraft“ überhaupt gebraucht haben. Ist dem nicht so?’
 
 <!-- id: freud-13-01-0106 -->
 
@@ -1229,18 +1287,7 @@ In unserer Absicht läge dies Resultat allerdings nicht. Wir sind ja vielmehr vo
 <!-- gw-order: 108 -->
 <!-- gw-type: body -->
 
-Bei dem gegenwärtigen Dunkel der Trieblehre tun wir wohl nicht gut, irgend einen Einfall, der uns Aufklärung verspricht, zurückzuweisen. Wir sind von der großen Gegensätzlichkeit von Lebens- und Todestrieben ausgegangen. Die Objektliebe selbst zeigt uns eine zweite solche Polarität, die von Liebe (Zärtlichkeit) und Haß (Aggression). Wenn es uns gelänge, diese beiden Polaritäten in Beziehung zu einander zu bringen, die eine auf die andere zurückzuführen! Wir haben von jeher eine sadistische Komponente des Sexualtriebes anerkannt;[¹](#freud-13-01-0173) sie kann sich, wie wir wissen, selbständig machen und als Perversion das gesamte Sexualstreben der Person beherrschen. Sie tritt auch in einer der von mir sogenannten „prägenitalen Organisationen“ als dominierender Partialtrieb hervor. Wie soll man aber den sadistischen Trieb, der auf die Schädigung des Objekts zielt, vom lebenserhaltenden Eros ableiten können? Liegt da nicht die Annahme nahe, daß dieser Sadismus eigentlich ein Todestrieb ist, der durch den Einfluß der narzißtischen Libido vom Ich abgedrängt wurde, so daß er erst am Objekt zum Vorschein kommt? Er tritt dann in den Dienst der Sexualfunktion; im oralen Organisationsstadium der Libido fällt die Liebesbemächtigung noch mit der Vernichtung des Objekts zusammen, später trennt sich der sadistische Trieb ab und endlich übernimmt er auf der Stufe des Genitalprimats zum Zwecke der Fortpflanzung die Funktion, das Sexualobjekt so weit zu bewältigen, als es die Ausführung des Geschlechtsaktes erfordert. Ja, man könnte sagen, der aus dem Ich herausgedrängte Sadismus habe den libidinösen Komponenten des Sexualtriebs den Weg gezeigt; späterhin drängen diese zum Objekt nach. Wo der ursprüngliche Sadismus keine Ermäßigung und Verschmelzung erfährt, ist die bekannte Liebe-Haß-Ambivalenz des Liebeslebens hergestellt.
-
-<!-- id: freud-13-01-0108 -->
-
-<a id="freud-13-01-0108"></a>
-
-<!-- gw-pages: 58,59 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 109 -->
-<!-- gw-type: body -->
-
-Wenn es erlaubt ist, eine solche Annahme zu machen, so wäre die Forderung erfüllt, ein Beispiel eines — allerdings verschobenen — Todestriebes aufzuzeigen. Nur daß diese Auffassung von jeder Anschaulichkeit weit entfernt ist und einen geradezu mystischen Eindruck macht. Wir kommen in den Verdacht, um jeden Preis eine Auskunft aus einer großen Verlegenheit gesucht zu haben. Dann dürfen wir uns darauf berufen, daß eine solche Annahme nicht neu ist, daß wir sie bereits früher einmal gemacht haben, als von einer Verlegenheit noch keine Rede war. Klinische Beobachtungen haben uns seinerzeit zur Auffassung genötigt, daß der dem Sadismus komplementäre Partialtrieb des Masochismus als eine Rückwendung des Sadismus gegen das eigene Ich zu verstehen sei.[¹](#freud-13-01-0121) Eine Wendung des Triebes vom Objekt zum Ich ist aber prinzipiell nichts anderes als die Wendung vom Ich zum Objekt, die hier als neu in Frage steht. Der Masochismus, die Wendung des Triebes gegen das eigene Ich, wäre dann in Wirklichkeit eine Rückkehr zu einer früheren Phase desselben, eine Regression. In einem Punkte bedürfte die damals vom Masochismus gegebene Darstellung einer Berichtigung als allzu ausschließlich; der Masochismus könnte auch, was ich dort bestreiten wollte, ein primärer sein.[²](#freud-13-01-0175)
+Bei dem gegenwärtigen Dunkel der Trieblehre tun wir wohl nicht gut, irgend einen Einfall, der uns Aufklärung verspricht, zurückzuweisen. Wir sind von der großen Gegensätzlichkeit von Lebens- und Todestrieben ausgegangen. Die Objektliebe selbst zeigt uns eine zweite solche Polarität, die von Liebe (Zärtlichkeit) und Haß (Aggression). Wenn es uns gelänge, diese beiden Polaritäten in Beziehung zu einander zu bringen, die eine auf die andere zurückzuführen! Wir haben von jeher eine sadistische Komponente des Sexualtriebes anerkannt;[³⁰](#freud-13-01-0173) sie kann sich, wie wir wissen, selbständig machen und als Perversion das gesamte Sexualstreben der Person beherrschen. Sie tritt auch in einer der von mir sogenannten „prägenitalen Organisationen“ als dominierender Partialtrieb hervor. Wie soll man aber den sadistischen Trieb, der auf die Schädigung des Objekts zielt, vom lebenserhaltenden Eros ableiten können? Liegt da nicht die Annahme nahe, daß dieser Sadismus eigentlich ein Todestrieb ist, der durch den Einfluß der narzißtischen Libido vom Ich abgedrängt wurde, so daß er erst am Objekt zum Vorschein kommt? Er tritt dann in den Dienst der Sexualfunktion; im oralen Organisationsstadium der Libido fällt die Liebesbemächtigung noch mit der Vernichtung des Objekts zusammen, später trennt sich der sadistische Trieb ab und endlich übernimmt er auf der Stufe des Genitalprimats zum Zwecke der Fortpflanzung die Funktion, das Sexualobjekt so weit zu bewältigen, als es die Ausführung des Geschlechtsaktes erfordert. Ja, man könnte sagen, der aus dem Ich herausgedrängte Sadismus habe den libidinösen Komponenten des Sexualtriebs den Weg gezeigt; späterhin drängen diese zum Objekt nach. Wo der ursprüngliche Sadismus keine Ermäßigung und Verschmelzung erfährt, ist die bekannte Liebe-Haß-Ambivalenz des Liebeslebens hergestellt.
 
 <!-- id: freud-13-01-0173 -->
 
@@ -1248,22 +1295,24 @@ Wenn es erlaubt ist, eine solche Annahme zu machen, so wäre die Forderung erfü
 
 <!-- gw-pages: 58 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 110 -->
+<!-- gw-order: 109 -->
 <!-- gw-note-anchor: freud-13-01-0107 -->
+<!-- gw-note-number: 30 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0107) „Drei Abhandlungen zur Sexualtheorie“, von der I. Auflage, 1905, an. &#91;Ges. Werke, Bd. V.)
+> [30)](#freud-13-01-0107) „Drei Abhandlungen zur Sexualtheorie“, von der I. Auflage, 1905, an. &#91;Ges. Werke, Bd. V.&#93;
 
-<!-- id: freud-13-01-0109 -->
+<!-- id: freud-13-01-0108 -->
 
-<a id="freud-13-01-0109"></a>
+<a id="freud-13-01-0108"></a>
 
-<!-- gw-pages: 59,60 -->
+<!-- gw-pages: 58,59 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 111 -->
+<!-- gw-order: 110 -->
 <!-- gw-type: body -->
 
-Aber kehren wir zu den lebenserhaltenden Sexualtrieben zurück. Schon aus der Protistenforschung haben wir erfahren, daß die Verschmelzung zweier Individuen ohne nachfolgende Teilung, die Kopulation, auf beide Individuen, die sich dann bald von einander lösen, stärkend und verjüngend wirkt. (S. o. Lipschütz.) Sie zeigen in weiteren Generationen keine Degenerationserscheinungen und scheinen befähigt, den Schädlichkeiten ihres eigenen Stoffwechsels länger zu widerstehen. Ich meine, daß diese eine Beobachtung als vorbildlich für den Effekt auch der geschlechtlichen Vereinigung genommen werden darf. Aber auf welche Weise bringt die Verschmelzung zweier wenig verschiedener Zellen eine solche Erneuerung des Lebens zustande? Der Versuch, der die Kopulation bei den Protozoen durch die Einwirkung chemischer, ja selbst mechanischer Reize (l.c.) ersetzt, gestattet wohl eine sichere Antwort zu geben: Es geschieht durch die Zufuhr neuer Reizgrößen. Das stimmt nun aber gut zur Annahme, daß der Lebensprozeß des Individuums aus inneren Gründen zur Abgleichung chemischer Spannungen, das heißt zum Tode führt, während die Vereinigung mit einer individuell verschiedenen lebenden Substanz diese Spannungen vergrößert, sozusagen neue Vitaldifferenzen einführt, die dann abgelebt werden müssen. Für diese Verschiedenheit muß es natürlich ein oder mehrere Optima geben. Daß wir als die herrschende Tendenz des Seelenlebens, vielleicht des Nervenlebens überhaupt, das Streben nach Herabsetzung, Konstanterhaltung, Aufhebung der inneren Reizspannung erkannten (das Nirwana-Prinzip nach einem Ausdruck von Barbara Low), wie es im Lustprinzip zum Ausdruck kommt, das ist ja eines unserer stärksten Motive, an die Existenz von Todestrieben zu glauben.
+Wenn es erlaubt ist, eine solche Annahme zu machen, so wäre die Forderung erfüllt, ein Beispiel eines — allerdings verschobenen — Todestriebes aufzuzeigen. Nur daß diese Auffassung von jeder Anschaulichkeit weit entfernt ist und einen geradezu mystischen Eindruck macht. Wir kommen in den Verdacht, um jeden Preis eine Auskunft aus einer großen Verlegenheit gesucht zu haben. Dann dürfen wir uns darauf berufen, daß eine solche Annahme nicht neu ist, daß wir sie bereits früher einmal gemacht haben, als von einer Verlegenheit noch keine Rede war. Klinische Beobachtungen haben uns seinerzeit zur Auffassung genötigt, daß der dem Sadismus komplementäre Partialtrieb des Masochismus als eine Rückwendung des Sadismus gegen das eigene Ich zu verstehen sei.[³¹](#freud-13-01-0121) Eine Wendung des Triebes vom Objekt zum Ich ist aber prinzipiell nichts anderes als die Wendung vom Ich zum Objekt, die hier als neu in Frage steht. Der Masochismus, die Wendung des Triebes gegen das eigene Ich, wäre dann in Wirklichkeit eine Rückkehr zu einer früheren Phase desselben, eine Regression. In einem Punkte bedürfte die damals vom Masochismus gegebene Darstellung einer Berichtigung als allzu ausschließlich; der Masochismus könnte auch, was ich dort bestreiten wollte, ein primärer sein.[³²](#freud-13-01-0175)
 
 <!-- id: freud-13-01-0121 -->
 
@@ -1271,11 +1320,13 @@ Aber kehren wir zu den lebenserhaltenden Sexualtrieben zurück. Schon aus der Pr
 
 <!-- gw-pages: 59 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 112 -->
+<!-- gw-order: 111 -->
 <!-- gw-note-anchor: freud-13-01-0108 -->
+<!-- gw-note-number: 31 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0108) Vgl. Sexualtheorie, 4. Aufl, 1920, und „Triebe und Triebschicksale“. &#91;Ges. Werke, Bd. V u. X.&#93;
+> [31)](#freud-13-01-0108) Vgl. Sexualtheorie, 4. Aufl, 1920, und „Triebe und Triebschicksale“. &#91;Ges. Werke, Bd. V u. X.&#93;
 
 <!-- id: freud-13-01-0175 -->
 
@@ -1283,11 +1334,24 @@ Aber kehren wir zu den lebenserhaltenden Sexualtrieben zurück. Schon aus der Pr
 
 <!-- gw-pages: 59 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 113 -->
+<!-- gw-order: 112 -->
 <!-- gw-note-anchor: freud-13-01-0108 -->
+<!-- gw-note-number: 32 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-13-01-0108) In einer inhalts- und gedankenreichen, für mich leider nicht ganz durchsichtigen Arbeit hat Sabina Spielrein ein ganzes Stück dieser Spekulation vorweggenommen. Sie bezeichnet die sadistische Komponente des Sexualtriebs als die „destruktive“. (Die Destruktion als Ursache des Werdens. Jahrbuch für Psychoanalyse, IV, 1912.) In noch anderer Weise suchte A. Stärcke (Inleiding by de vertaling von S. Freud, De sexuele beschavingsmoral etc., 1914) den Libidobegriff selbst mit dem theoretisch zu supponierenden biologischen Begriff eines Antriebes zum Tode zu identifizieren. (Vgl. auch Rank, Der Künstler.) Alle diese Bemühungen zeigen, wie die im Texte, von dem Drang nach einer noch nicht erreichten Klärung in der Trieblehre.
+> [32)](#freud-13-01-0108) In einer inhalts- und gedankenreichen, für mich leider nicht ganz durchsichtigen Arbeit hat Sabina Spielrein ein ganzes Stück dieser Spekulation vorweggenommen. Sie bezeichnet die sadistische Komponente des Sexualtriebs als die „destruktive“. (Die Destruktion als Ursache des Werdens. Jahrbuch für Psychoanalyse, IV, 1912.) In noch anderer Weise suchte A. Stärcke (Inleiding by de vertaling von S. Freud, De sexuele beschavingsmoral etc., 1914) den Libidobegriff selbst mit dem theoretisch zu supponierenden biologischen Begriff eines Antriebes zum Tode zu identifizieren. (Vgl. auch Rank, Der Künstler.) Alle diese Bemühungen zeigen, wie die im Texte, von dem Drang nach einer noch nicht erreichten Klärung in der Trieblehre.
+
+<!-- id: freud-13-01-0109 -->
+
+<a id="freud-13-01-0109"></a>
+
+<!-- gw-pages: 59,60 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 113 -->
+<!-- gw-type: body -->
+
+Aber kehren wir zu den lebenserhaltenden Sexualtrieben zurück. Schon aus der Protistenforschung haben wir erfahren, daß die Verschmelzung zweier Individuen ohne nachfolgende Teilung, die Kopulation, auf beide Individuen, die sich dann bald von einander lösen, stärkend und verjüngend wirkt. (S. o. Lipschütz.) Sie zeigen in weiteren Generationen keine Degenerationserscheinungen und scheinen befähigt, den Schädlichkeiten ihres eigenen Stoffwechsels länger zu widerstehen. Ich meine, daß diese eine Beobachtung als vorbildlich für den Effekt auch der geschlechtlichen Vereinigung genommen werden darf. Aber auf welche Weise bringt die Verschmelzung zweier wenig verschiedener Zellen eine solche Erneuerung des Lebens zustande? Der Versuch, der die Kopulation bei den Protozoen durch die Einwirkung chemischer, ja selbst mechanischer Reize (l.c.) ersetzt, gestattet wohl eine sichere Antwort zu geben: Es geschieht durch die Zufuhr neuer Reizgrößen. Das stimmt nun aber gut zur Annahme, daß der Lebensprozeß des Individuums aus inneren Gründen zur Abgleichung chemischer Spannungen, das heißt zum Tode führt, während die Vereinigung mit einer individuell verschiedenen lebenden Substanz diese Spannungen vergrößert, sozusagen neue Vitaldifferenzen einführt, die dann abgelebt werden müssen. Für diese Verschiedenheit muß es natürlich ein oder mehrere Optima geben. Daß wir als die herrschende Tendenz des Seelenlebens, vielleicht des Nervenlebens überhaupt, das Streben nach Herabsetzung, Konstanterhaltung, Aufhebung der inneren Reizspannung erkannten (das Nirwana-Prinzip nach einem Ausdruck von Barbara Low), wie es im Lustprinzip zum Ausdruck kommt, das ist ja eines unserer stärksten Motive, an die Existenz von Todestrieben zu glauben.
 
 <!-- id: freud-13-01-0110 -->
 
@@ -1320,18 +1384,7 @@ Mit anderen Worten: wir sollen Auskunft schaffen über die Entstehung der geschl
 <!-- gw-order: 116 -->
 <!-- gw-type: body -->
 
-Die eine Auffassung benimmt dem Problem der Fortpflanzung seinen geheimnisvollen Reiz, indem sie die Fortpflanzung als eine Teilerscheinung des Wachstums darstellt (Vermehrung durch Teilung, Sprossung, Knospung). Die Entstehung der Fortpflanzung durch geschlechtlich differenzierte Keimzellen könnte man sich nach nüchterner Darwinscher Denkungsart so vorstellen, daß der Vorteil der Amphimixis, der sich dereinst bei der zufälligen Kopulation zweier Protisten ergab, in der ferneren Entwicklung festgehalten und weiter ausgenützt wurde.[¹](#freud-13-01-0176) Das „Geschlecht“ wäre also nicht sehr alt, und die außerordentlich heftigen Triebe, welche die geschlechtliche Vereinigung herbeiführen wollen, wiederholten dabei etwas, was sich zufällig einmal ereignet und seither als vorteilhaft befestigt hat.
-
-<!-- id: freud-13-01-0113 -->
-
-<a id="freud-13-01-0113"></a>
-
-<!-- gw-pages: 61,62 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 117 -->
-<!-- gw-type: body -->
-
-Es ist hier wiederum wie beim Tod die Frage, ob man bei den Protisten nichts anderes gelten lassen soll, als was sie zeigen, und ob man annehmen darf, daß Kräfte und Vorgänge, die erst bei höheren Lebewesen sichtbar werden, auch bei diesen zuerst entstanden sind. Für unsere Absichten leistet die erwähnte Auffassung der Sexualität sehr wenig. Man wird gegen sie einwenden dürfen, daß sie die Existenz von Lebenstrieben, die schon im einfachsten Lebewesen wirken, voraussetzt, denn sonst wäre ja die Kopulation, die dem Lebenslauf entgegenwirkt und die Aufgabe des Ablebens erschwert, nicht festgehalten und ausgearbeitet, sondern vermieden worden. Wenn man also die Annahme von Todestrieben nicht fahren lassen will, muß man ihnen von allem Anfang an Lebenstriebe zugesellen. Aber man muß es zugestehen, wir arbeiten da an einer Gleichung mit zwei Unbekannten. Was wir sonst in der Wissenschaft über die Entstehung der Geschlechtlichkeit finden, ist so wenig, daß man dies Problem einem Dunkel vergleichen kann, in welches auch nicht der Lichtstrahl einer Hypothese gedrungen ist. An ganz anderer Stelle begegnen wir allerdings einer solchen Hypothese, die aber von so phantastischer Art ist, — gewiß eher ein Mythus als eine wissenschaftliche Erklärung — daß ich nicht wagen würde, sie hier anzuführen, wenn sie nicht gerade die eine Bedingung erfüllen würde, nach deren Erfüllung wir streben. Sie leitet nämlich einen Trieb ab von dem Bedürfnis nach Wiederherstellung eines früheren Zustandes.
+Die eine Auffassung benimmt dem Problem der Fortpflanzung seinen geheimnisvollen Reiz, indem sie die Fortpflanzung als eine Teilerscheinung des Wachstums darstellt (Vermehrung durch Teilung, Sprossung, Knospung). Die Entstehung der Fortpflanzung durch geschlechtlich differenzierte Keimzellen könnte man sich nach nüchterner Darwinscher Denkungsart so vorstellen, daß der Vorteil der Amphimixis, der sich dereinst bei der zufälligen Kopulation zweier Protisten ergab, in der ferneren Entwicklung festgehalten und weiter ausgenützt wurde.[³³](#freud-13-01-0176) Das „Geschlecht“ wäre also nicht sehr alt, und die außerordentlich heftigen Triebe, welche die geschlechtliche Vereinigung herbeiführen wollen, wiederholten dabei etwas, was sich zufällig einmal ereignet und seither als vorteilhaft befestigt hat.
 
 <!-- id: freud-13-01-0176 -->
 
@@ -1339,11 +1392,24 @@ Es ist hier wiederum wie beim Tod die Frage, ob man bei den Protisten nichts and
 
 <!-- gw-pages: 61 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 118 -->
+<!-- gw-order: 117 -->
 <!-- gw-note-anchor: freud-13-01-0112 -->
+<!-- gw-note-number: 33 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0112) Obwohl Weismann (Das Keimplasma, 1892) auch diesen Vorteil leugnet: „Die Befruchtung bedeutet keinesfalls eine Verjüngung oder Erneuerung des Lebens, sie wäre durchaus nicht notwendig zur Fortdauer des Lebens, sie ist nichts als eine Einrichtung, um die Vermischung zweier verschiedener Vererbungstendenzen möglich zu machen.“ Als die Wirkung einer solchen Vermischung betrachtet er aber doch eine Steigerung der Variabilität der Lebewesen.
+> [33)](#freud-13-01-0112) Obwohl Weismann (Das Keimplasma, 1892) auch diesen Vorteil leugnet: „Die Befruchtung bedeutet keinesfalls eine Verjüngung oder Erneuerung des Lebens, sie wäre durchaus nicht notwendig zur Fortdauer des Lebens, sie ist nichts als eine Einrichtung, um die Vermischung zweier verschiedener Vererbungstendenzen möglich zu machen.“ Als die Wirkung einer solchen Vermischung betrachtet er aber doch eine Steigerung der Variabilität der Lebewesen.
+
+<!-- id: freud-13-01-0113 -->
+
+<a id="freud-13-01-0113"></a>
+
+<!-- gw-pages: 61,62 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 118 -->
+<!-- gw-type: body -->
+
+Es ist hier wiederum wie beim Tod die Frage, ob man bei den Protisten nichts anderes gelten lassen soll, als was sie zeigen, und ob man annehmen darf, daß Kräfte und Vorgänge, die erst bei höheren Lebewesen sichtbar werden, auch bei diesen zuerst entstanden sind. Für unsere Absichten leistet die erwähnte Auffassung der Sexualität sehr wenig. Man wird gegen sie einwenden dürfen, daß sie die Existenz von Lebenstrieben, die schon im einfachsten Lebewesen wirken, voraussetzt, denn sonst wäre ja die Kopulation, die dem Lebenslauf entgegenwirkt und die Aufgabe des Ablebens erschwert, nicht festgehalten und ausgearbeitet, sondern vermieden worden. Wenn man also die Annahme von Todestrieben nicht fahren lassen will, muß man ihnen von allem Anfang an Lebenstriebe zugesellen. Aber man muß es zugestehen, wir arbeiten da an einer Gleichung mit zwei Unbekannten. Was wir sonst in der Wissenschaft über die Entstehung der Geschlechtlichkeit finden, ist so wenig, daß man dies Problem einem Dunkel vergleichen kann, in welches auch nicht der Lichtstrahl einer Hypothese gedrungen ist. An ganz anderer Stelle begegnen wir allerdings einer solchen Hypothese, die aber von so phantastischer Art ist, — gewiß eher ein Mythus als eine wissenschaftliche Erklärung — daß ich nicht wagen würde, sie hier anzuführen, wenn sie nicht gerade die eine Bedingung erfüllen würde, nach deren Erfüllung wir streben. Sie leitet nämlich einen Trieb ab von dem Bedürfnis nach Wiederherstellung eines früheren Zustandes.
 
 <!-- id: freud-13-01-0114 -->
 
@@ -1354,18 +1420,7 @@ Es ist hier wiederum wie beim Tod die Frage, ob man bei den Protisten nichts and
 <!-- gw-order: 119 -->
 <!-- gw-type: body -->
 
-Ich meine natürlich die Theorie, die Plato im Symposion durch Aristophanes entwickeln läßt, und die nicht nur die Herkunft des Geschlechtstriebes, sondern auch seiner wichtigsten Variation in Bezug auf das Objekt behandelt.[¹](#freud-13-01-0177)
-
-<!-- id: freud-13-01-0115 -->
-
-<a id="freud-13-01-0115"></a>
-
-<!-- gw-pages: 62 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 120 -->
-<!-- gw-type: body -->
-
-„Unser Leib war nämlich zuerst gar nicht ebenso gebildet wie jetzt; er war ganz anders. Erstens gab es drei Geschlechter, nicht bloß wie jetzt männlich und weiblich, sondern noch ein drittes, das die beiden vereinigte... das Mannweibliche ...“ Alles an diesen Menschen war aber doppelt, sie hatten also vier Hände und vier Füße, zwei Gesichter, doppelte Schamteile usw. Da ließ sich Zeus bewegen, jeden Menschen in zwei Teile zu teilen, „wie man die Quitten zum Einmachen durchschneidet... Weil nun das ganze Wesen entzweigeschnitten war, trieb die Sehnsucht die beiden Hälften zusammen: sie umschlangen sich mit den Händen, verflochten sich ineinander im Verlangen, zusammenzuwachsen . . .“[²](#freud-13-01-0178)
+Ich meine natürlich die Theorie, die Plato im Symposion durch Aristophanes entwickeln läßt, und die nicht nur die Herkunft des Geschlechtstriebes, sondern auch seiner wichtigsten Variation in Bezug auf das Objekt behandelt.[³⁴](#freud-13-01-0177)
 
 <!-- id: freud-13-01-0177 -->
 
@@ -1373,11 +1428,24 @@ Ich meine natürlich die Theorie, die Plato im Symposion durch Aristophanes entw
 
 <!-- gw-pages: 62 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 121 -->
+<!-- gw-order: 120 -->
 <!-- gw-note-anchor: freud-13-01-0114 -->
+<!-- gw-note-number: 34 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0114) Übersetzung von U. v. Wilamowitz-Moellendorff (Platon I, S. 366 f.)
+> [34)](#freud-13-01-0114) Übersetzung von U. v. Wilamowitz-Moellendorff (Platon I, S. 366 f.)
+
+<!-- id: freud-13-01-0115 -->
+
+<a id="freud-13-01-0115"></a>
+
+<!-- gw-pages: 62 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 121 -->
+<!-- gw-type: body -->
+
+„Unser Leib war nämlich zuerst gar nicht ebenso gebildet wie jetzt; er war ganz anders. Erstens gab es drei Geschlechter, nicht bloß wie jetzt männlich und weiblich, sondern noch ein drittes, das die beiden vereinigte... das Mannweibliche ...“ Alles an diesen Menschen war aber doppelt, sie hatten also vier Hände und vier Füße, zwei Gesichter, doppelte Schamteile usw. Da ließ sich Zeus bewegen, jeden Menschen in zwei Teile zu teilen, „wie man die Quitten zum Einmachen durchschneidet... Weil nun das ganze Wesen entzweigeschnitten war, trieb die Sehnsucht die beiden Hälften zusammen: sie umschlangen sich mit den Händen, verflochten sich ineinander im Verlangen, zusammenzuwachsen . . .“[³⁵](#freud-13-01-0178)
 
 <!-- id: freud-13-01-0178 -->
 
@@ -1387,12 +1455,29 @@ Ich meine natürlich die Theorie, die Plato im Symposion durch Aristophanes entw
 <!-- gw-status: collated -->
 <!-- gw-order: 122 -->
 <!-- gw-note-anchor: freud-13-01-0115 -->
+<!-- gw-note-number: 35 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-13-01-0115) Prof, Heinrich Gomperz (Wien) verdanke ich die nachstehenden Andeutungen über die Herkunft des Platonischen Mythus, die ich zum Teil in seinen Worten wiedergebe: Ich möchte darauf aufmerksam machen, daß sich wesentlich dieselbe Theorie auch schon in den Upanishaden findet. Denn Brihad-Āranyaka-Upanishad, I, 4, 3 (Deussen, 60 Upanishads des Veda, S. 393), wo das Hervorgehen der Welt aus dem Atman (dem Selbst oder Ich) geschildert wird, heißt es: „... Aber er (der Atman, das Selbst oder das Ich) hatte auch keine Freude; darum hat einer keine Freude, wenn er allein ist. Da begehrte er nach einem Zweiten. Nämlich er war so groß wie ein Weib und ein Mann, wenn sie sich umschlungen halten. Dieses sein Selbst zerfällte er in zwei Teile: daraus entstanden Gatte und Gattin. Darum ist dieser Leib an dem Selbst gleichsam eine Halbscheid, so nämlich hat es Yājñavalkya erklärt. Darum wird dieser leere Raum hier durch das Weib ausgefüllt.“
-
-<!-- gw-navigation -->
-[↪](#freud-13-01-0179) [↪](#freud-13-01-0180)
+> [35)](#freud-13-01-0115) Prof, Heinrich Gomperz (Wien) verdanke ich die nachstehenden Andeutungen über die Herkunft des Platonischen Mythus, die ich zum Teil in seinen Worten wiedergebe: Ich möchte darauf aufmerksam machen, daß sich wesentlich dieselbe Theorie auch schon in den Upanishaden findet. Denn Brihad-Āranyaka-Upanishad, I, 4, 3 (Deussen, 60 Upanishads des Veda, S. 393), wo das Hervorgehen der Welt aus dem Atman (dem Selbst oder Ich) geschildert wird, heißt es: „... Aber er (der Atman, das Selbst oder das Ich) hatte auch keine Freude; darum hat einer keine Freude, wenn er allein ist. Da begehrte er nach einem Zweiten. Nämlich er war so groß wie ein Weib und ein Mann, wenn sie sich umschlungen halten. Dieses sein Selbst zerfällte er in zwei Teile: daraus entstanden Gatte und Gattin. Darum ist dieser Leib an dem Selbst gleichsam eine Halbscheid, so nämlich hat es Yājñavalkya erklärt. Darum wird dieser leere Raum hier durch das Weib ausgefüllt.“
+>
+> <!-- id: freud-13-01-0179 -->
+> <!-- gw-pages: 63 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 123 -->
+> <!-- gw-note-anchor: freud-13-01-0115 -->
+> <!-- gw-note-head: freud-13-01-0178 -->
+> <!-- gw-type: note -->
+> <a id="freud-13-01-0179"></a>Die Brihad-Āranyaka-Upanishad ist die älteste aller Upanishaden und wird wohl von keinem urteilsfähigen Forscher später angesetzt als etwa um das Jahr 800 v. Chr. Die Frage, ob eine, wenn auch nur mittelbare Abhängigkeit Platos von diesen indischen Gedanken möglich wäre, möchte ich im Gegensatz zur herrschenden Meinung nicht unbedingt verneinen, da eine solche Möglichkeit wohl auch für die Seelenwanderungslehre nicht geradezu in Abrede gestellt werden kann. Eine solche, zunächst durch Pythagoreer vermittelte Abhängigkeit würde dem gedanklichen Zusammentreffen kaum etwas von seiner Bedeutsamkeit nehmen, da Plato eine derartige ihm irgendwie aus orientalischer Überlieferung zugetragene Geschichte sich nicht zu eigen gemacht, geschweige denn ihr eine so bedeutsame Stellung angewiesen hätte, hätte sie ihm nicht selbst als wahrheitshältig eingeleuchtet.
+>
+> <!-- id: freud-13-01-0180 -->
+> <!-- gw-pages: 63 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 124 -->
+> <!-- gw-note-anchor: freud-13-01-0115 -->
+> <!-- gw-note-head: freud-13-01-0178 -->
+> <!-- gw-type: note -->
+> <a id="freud-13-01-0180"></a>In einem Aufsatz von K. Ziegler, Menschen- und Weltenwerden (Neue Jahrbücher für das klassische Altertum, Bd. 31, S. 529 ff., 1913), der sich planmäßig mit der Erforschung des fraglichen Gedankens vor Plato beschäftigt, wird dieser auf babylonische Vorstellungen zurückgeführt.
 
 <!-- id: freud-13-01-0116 -->
 
@@ -1400,7 +1485,7 @@ Ich meine natürlich die Theorie, die Plato im Symposion durch Aristophanes entw
 
 <!-- gw-pages: 63 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 123 -->
+<!-- gw-order: 125 -->
 <!-- gw-type: body -->
 
 Sollen wir, dem Wink des Dichterphilosophen folgend, die Annahme wagen, daß die lebende Substanz bei ihrer Belebung in kleine Partikel zerrissen wurde, die seither durch die Sexualtriebe ihre Wiedervereinigung anstreben? Daß diese Triebe, in denen sich die chemische Affinität der unbelebten Materie fortsetzt, durch das Reich der Protisten hindurch allmählich die Schwierigkeiten überwinden, welche eine mit lebensgefährlichen Reizen geladene Umgebung diesem Streben entgegensetzt, die sie zur Bildung einer schützenden Rindenschicht nötigt? Daß diese zersprengten Teilchen lebender Substanz so die Vielzelligkeit erreichen und endlich den Keimzellen den Trieb zur Wiedervereinigung in höchster Konzentration übertragen? Ich glaube, es ist hier die Stelle, abzubrechen.
@@ -1411,42 +1496,10 @@ Sollen wir, dem Wink des Dichterphilosophen folgend, die Annahme wagen, daß die
 
 <!-- gw-pages: 63,64,65 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 124 -->
+<!-- gw-order: 126 -->
 <!-- gw-type: body -->
 
 Doch nicht, ohne einige Worte kritischer Besinnung anzuschließen. Man könnte mich fragen, ob und inwieweit ich selbst von den hier entwickelten Annahmen überzeugt bin. Meine Antwort würde lauten, daß ich weder selbst überzeugt bin, noch bei anderen um Glauben für sie werbe. Richtiger: ich weiß nicht, wie weit ich an sie glaube. Es scheint mir, daß das affektive Moment der Überzeugung hier gar nicht in Betracht zu kommen braucht. Man kann sich doch einem Gedankengang hingeben, ihn verfolgen, soweit er führt, nur aus wissenschaftlicher Neugierde oder, wenn man will, als advocatus diaboli, der sich darum doch nicht dem Teufel selbst verschreibt. Ich verkenne nicht, daß der dritte Schritt in der Trieblehre, den ich hier unternehme, nicht dieselbe Sicherheit beanspruchen kann wie die beiden früheren, die Erweiterung des Begriffs der Sexualität und die Aufstellung des Narzißmus. Diese Neuerungen waren direkte Übersetzungen der Beobachtung in Theorie, mit nicht größeren Fehlerquellen behaftet, als in all solchen Fällen unvermeidlich ist. Die Behauptung des regressiven Charakters der Triebe ruht allerdings auch auf beobachtetem Material, nämlich auf den Tatsachen des Wiederholungszwanges. Allein vielleicht habe ich deren Bedeutung überschätzt. Die Durchführung dieser Idee ist jedenfalls nicht anders möglich, als daß man mehrmals nacheinander Tatsächliches mit bloß Erdachtem kombiniert und sich dabei weit von der Beobachtung entfernt. Man weiß, daß das Endergebnis um so unverläßlicher wird, je öfter man dies während des Aufbaues einer Theorie tut, aber der Grad der Unsicherheit ist nicht angebbar. Man kann dabei glücklich geraten haben oder schmählich in die Irre gegangen sein. Der sogenannten Intuition traue ich bei solchen Arbeiten wenig zu; was ich von ihr gesehen habe, schien mir eher der Erfolg einer gewissen Unparteilichkeit des Intellekts. Nur daß man leider selten unparteiisch ist, wo es sich um die letzten Dinge, die großen Probleme der Wissenschaft und des Lebens handelt. Ich glaube, ein jeder wird da von innerlich tief begründeten Vorlieben beherrscht, denen er mit seiner Spekulation unwissentlich in die Hände arbeitet. Bei so guten Gründen zum Mißtrauen bleibt wohl nichts anderes als ein kühles Wohlwollen für die Ergebnisse der eigenen Denkbemühung möglich. Ich beeile mich nur hinzuzufügen, daß solche Selbstkritik durchaus nicht zu besonderer Toleranz gegen abweichende Meinungen verpflichtet. Man darf unerbittlich Theorien abweisen, denen schon die ersten Schritte in der Analyse der Beobachtung widersprechen, und kann dabei doch wissen, daß die Richtigkeit derer, die man vertritt, doch nur eine vorläufige ist. In der Beurteilung unserer Spekulation über die Lebens- und Todestriebe würde es uns wenig stören, daß so viel befremdende und unanschauliche Vorgänge darin vorkommen, wie ein Trieb werde von anderen herausgedrängt, oder er wende sich vom Ich zum Objekt und dergleichen. Dies rührt nur daher, daß wir genötigt sind, mit den wissenschaftlichen Terminis, das heißt mit der eigenen Bildersprache der Psychologie (richtig: der Tiefenpsychologie) zu arbeiten. Sonst könnten wir die entsprechenden Vorgänge überhaupt nicht beschreiben, ja, würden sie gar nicht wahrgenommen haben. Die Mängel unserer Beschreibung würden wahrscheinlich verschwinden, wenn wir anstatt der psychologischen Termini schon die physiologischen oder chemischen einsetzen könnten. Diese gehören zwar auch nur einer Bildersprache an, aber einer uns seit längerer Zeit vertrauten und vielleicht auch einfacheren.
-
-<!-- id: freud-13-01-0179 -->
-
-<a id="freud-13-01-0179"></a>
-
-<!-- gw-pages: 63 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 125 -->
-<!-- gw-note-anchor: freud-13-01-0115 -->
-<!-- gw-note-head: freud-13-01-0178 -->
-<!-- gw-type: note -->
-
-> Die Brihad-Āranyaka-Upanishad ist die älteste aller Upanishaden und wird wohl von keinem urteilsfähigen Forscher später angesetzt als etwa um das Jahr 800 v. Chr. Die Frage, ob eine, wenn auch nur mittelbare Abhängigkeit Platos von diesen indischen Gedanken möglich wäre, möchte ich im Gegensatz zur herrschenden Meinung nicht unbedingt verneinen, da eine solche Möglichkeit wohl auch für die Seelenwanderungslehre nicht geradezu in Abrede gestellt werden kann. Eine solche, zunächst durch Pythagoreer vermittelte Abhängigkeit würde dem gedanklichen Zusammentreffen kaum etwas von seiner Bedeutsamkeit nehmen, da Plato eine derartige ihm irgendwie aus orientalischer Überlieferung zugetragene Geschichte sich nicht zu eigen gemacht, geschweige denn ihr eine so bedeutsame Stellung angewiesen hätte, hätte sie ihm nicht selbst als wahrheitshältig eingeleuchtet.
-
-<!-- gw-navigation -->
-[↩](#freud-13-01-0178)
-
-<!-- id: freud-13-01-0180 -->
-
-<a id="freud-13-01-0180"></a>
-
-<!-- gw-pages: 63 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 126 -->
-<!-- gw-note-anchor: freud-13-01-0115 -->
-<!-- gw-note-head: freud-13-01-0178 -->
-<!-- gw-type: note -->
-
-> In einem Aufsatz von K. Ziegler, Menschen- und Weltenwerden (Neue Jahrbücher für das klassische Altertum, Bd. 31, S. 529 ff., 1913), der sich planmäßig mit der Erforschung des fraglichen Gedankens vor Plato beschäftigt, wird dieser auf babylonische Vorstellungen zurückgeführt.
-
-<!-- gw-navigation -->
-[↩](#freud-13-01-0178)
 
 <!-- id: freud-13-01-0118 -->
 
@@ -1457,7 +1510,7 @@ Doch nicht, ohne einige Worte kritischer Besinnung anzuschließen. Man könnte m
 <!-- gw-order: 127 -->
 <!-- gw-type: body -->
 
-Hingegen wollen wir uns recht klar machen, daß die Unsicherheit unserer Spekulation zu einem hohen Grade durch die Nötigung gesteigert wurde, Anleihen bei der biologischen Wissenschaft zu machen. Die Biologie ist wahrlich ein Reich der unbegrenzten Möglichkeiten, wir haben die überraschendsten Aufklärungen von ihr zu erwarten und können nicht erraten, welche Antworten sie auf die von uns an sie gestellten Fragen einige Jahrzehnte später geben würde. Vielleicht gerade solche, durch die unser ganzer künstlicher Bau von Hypothesen umgeblasen wird. Wenn dem so ist, könnte jemand fragen, wozu unternimmt man also solche Arbeiten, wie die in diesem Abschnitt niedergelegte, und warum bringt man sie doch zur Mitteilung? Nun, ich kann nicht in Abrede stellen, daß einige der Analogien, Verknüpfungen und Zusammenhänge darin mir der Beachtung würdig erschienen sind.[¹](#freud-13-01-0181)
+Hingegen wollen wir uns recht klar machen, daß die Unsicherheit unserer Spekulation zu einem hohen Grade durch die Nötigung gesteigert wurde, Anleihen bei der biologischen Wissenschaft zu machen. Die Biologie ist wahrlich ein Reich der unbegrenzten Möglichkeiten, wir haben die überraschendsten Aufklärungen von ihr zu erwarten und können nicht erraten, welche Antworten sie auf die von uns an sie gestellten Fragen einige Jahrzehnte später geben würde. Vielleicht gerade solche, durch die unser ganzer künstlicher Bau von Hypothesen umgeblasen wird. Wenn dem so ist, könnte jemand fragen, wozu unternimmt man also solche Arbeiten, wie die in diesem Abschnitt niedergelegte, und warum bringt man sie doch zur Mitteilung? Nun, ich kann nicht in Abrede stellen, daß einige der Analogien, Verknüpfungen und Zusammenhänge darin mir der Beachtung würdig erschienen sind.[³⁶](#freud-13-01-0181)
 
 <!-- id: freud-13-01-0181 -->
 
@@ -1467,9 +1520,11 @@ Hingegen wollen wir uns recht klar machen, daß die Unsicherheit unserer Spekula
 <!-- gw-status: collated -->
 <!-- gw-order: 128 -->
 <!-- gw-note-anchor: freud-13-01-0118 -->
+<!-- gw-note-number: 36 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-01-0118) Anschließend hier einige Worte zur Klärung unserer Namengebung, die im Laufe dieser Erörterungen eine gewisse Entwicklung durchgemacht hat. Was „Sexualtriebe“ sind, wußten wir aus ihrer Beziehung zu den Geschlechtern und zur Fortpflanzungsfunktion. Wir behielten dann diesen Namen bei, als wir durch die Ergebnisse der Psychoanalyse genötigt waren, deren Beziehung zur Fortpflanzung zu lockern. Mit der Aufstellung der narzißtischen Libido und der Ausdehnung des Libidobegriffes auf die einzelne Zelle wandelte sich uns der Sexualtrieb zum Eros, der die Teile der lebenden Substanz zueinanderzudrängen und zusammenzuhalten sucht, und die gemeinhin so genannten Sexualtriebe erschienen als der dem Objekt zugewandte Anteil dieses Eros. Die Spekulation läßt dann diesen Eros vom Anfang des Lebens an wirken und als „Lebenstrieb“ in Gegensatz zum „Todestrieb“ treten, der durch die Belebung des Anorganischen entstanden ist. Sie versucht das Rätsel des Lebens durch die Annahme dieser beiden von Uranfang an miteinander ringenden Triebe zu lösen. Unübersichtlicher ist vielleicht die Wandlung, die der Begriff der „Ichtriebe“ erfahren hat. Ursprünglich nannten wir so alle jene von uns nicht näher gekannten Triebrichtungen, die sich von den auf das Objekt gerichteten Sexualtrieben abscheiden lassen, und brachten die Ichtriebe in Gegensatz zu den Sexualtrieben, deren Ausdruck die Libido ist. Späterhin näherten wir uns der Analyse des Ichs und erkannten, daß auch ein Teil der „Ichtriebe“ libidinöser Natur ist, das eigene Ich zum Objekt genommen hat. Diese narzißtischen Selbsterhaltungstriebe mußten also jetzt den libidinösen Sexualtrieben zugerechnet werden. Der Gegensatz zwischen Ich- und Sexualtrieben wandelte sich in den zwischen Ich- und Objekttrieben, beide libidinöser Natur. An seine Stelle trat aber ein neuer Gegensatz zwischen libidinösen (Ich- und Objekt-) Trieben und anderen, die im Ich zu statuieren und vielleicht in den Destruktionstrieben aufzuzeigen sind. Die Spekulation wandelt diesen Gegensatz in den von Lebenstrieben (Eros) und von Todestrieben um.
+> [36)](#freud-13-01-0118) Anschließend hier einige Worte zur Klärung unserer Namengebung, die im Laufe dieser Erörterungen eine gewisse Entwicklung durchgemacht hat. Was „Sexualtriebe“ sind, wußten wir aus ihrer Beziehung zu den Geschlechtern und zur Fortpflanzungsfunktion. Wir behielten dann diesen Namen bei, als wir durch die Ergebnisse der Psychoanalyse genötigt waren, deren Beziehung zur Fortpflanzung zu lockern. Mit der Aufstellung der narzißtischen Libido und der Ausdehnung des Libidobegriffes auf die einzelne Zelle wandelte sich uns der Sexualtrieb zum Eros, der die Teile der lebenden Substanz zueinanderzudrängen und zusammenzuhalten sucht, und die gemeinhin so genannten Sexualtriebe erschienen als der dem Objekt zugewandte Anteil dieses Eros. Die Spekulation läßt dann diesen Eros vom Anfang des Lebens an wirken und als „Lebenstrieb“ in Gegensatz zum „Todestrieb“ treten, der durch die Belebung des Anorganischen entstanden ist. Sie versucht das Rätsel des Lebens durch die Annahme dieser beiden von Uranfang an miteinander ringenden Triebe zu lösen. Unübersichtlicher ist vielleicht die Wandlung, die der Begriff der „Ichtriebe“ erfahren hat. Ursprünglich nannten wir so alle jene von uns nicht näher gekannten Triebrichtungen, die sich von den auf das Objekt gerichteten Sexualtrieben abscheiden lassen, und brachten die Ichtriebe in Gegensatz zu den Sexualtrieben, deren Ausdruck die Libido ist. Späterhin näherten wir uns der Analyse des Ichs und erkannten, daß auch ein Teil der „Ichtriebe“ libidinöser Natur ist, das eigene Ich zum Objekt genommen hat. Diese narzißtischen Selbsterhaltungstriebe mußten also jetzt den libidinösen Sexualtrieben zugerechnet werden. Der Gegensatz zwischen Ich- und Sexualtrieben wandelte sich in den zwischen Ich- und Objekttrieben, beide libidinöser Natur. An seine Stelle trat aber ein neuer Gegensatz zwischen libidinösen (Ich- und Objekt-) Trieben und anderen, die im Ich zu statuieren und vielleicht in den Destruktionstrieben aufzuzeigen sind. Die Spekulation wandelt diesen Gegensatz in den von Lebenstrieben (Eros) und von Todestrieben um.
 
 <!-- id: freud-13-01-0182 -->
 

@@ -64,6 +64,8 @@ Diese Äußerung meines verehrten Freundes, der selbst einmal den Zauber der Ill
 <!-- gw-status: collated -->
 <!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-14-15-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-14-15-0004) Liluli, 1923. — Seit dem Erscheinen der beiden Bücher „La vie de Ramakrishna“ und „La vie de Vivekananda" (1930) brauche ich nicht mehr zu verbergen, daß der im Text gemeinte Freund Romain Rolland ist.
@@ -76,6 +78,8 @@ Diese Äußerung meines verehrten Freundes, der selbst einmal den Zauber der Ill
 <!-- gw-status: collated -->
 <!-- gw-order: 6 -->
 <!-- gw-note-anchor: freud-14-15-0004 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-14-15-0004) D. Chr. Grabbe, Hannibal: „Ja, aus der Welt werden wir nicht fallen. Wir sind einmal darin.“
@@ -100,7 +104,7 @@ Ich habe nichts vorzubringen, was die Lösung dieses Problems entscheidend beein
 <!-- gw-order: 8 -->
 <!-- gw-type: body -->
 
-Eine weitere Überlegung sagt: Dies Ichgefühl des Erwachsenen kann nicht von Anfang an so gewesen sein. Es muß eine Entwicklung durchgemacht haben, die sich begreiflicherweise nicht nachweisen, aber mit ziemlicher Wahrscheinlichkeit konstruieren läßt.[¹](#freud-14-15-0174) Der Säugling sondert noch nicht sein Ich von einer Außenwelt als Quelle der auf ihn einströmenden Empfindungen. Er lernt es allmählich auf verschiedene Anregungen hin. Es muß ihm den stärksten Eindruck machen, daß manche der Erregungsquellen, in denen er später seine Körperorgane erkennen wird, ihm jederzeit Empfindungen zusenden können, während andere sich ihm zeitweise entziehen — darunter das Begehrteste: die Mutterbrust — und erst durch ein Hilfe heischendes Schreien herbeigeholt werden. Damit stellt sich dem Ich zuerst ein „Objekt“ entgegen, als etwas, was sich „außerhalb“ befindet und erst durch eine besondere Aktion in die Erscheinung gedrängt wird. Einen weiteren Antrieb zur Loslösung des Ichs von der Empfindungsmasse, also zur Anerkennung eines „Draußen“, einer Außenwelt, geben die häufigen, vielfältigen, unvermeidlichen Schmerz- und Unlustempfindungen, die das unumschränkt herrschende Lustprinzip aufheben und vermeiden heißt. Es entsteht die Tendenz, alles, was Quelle solcher Unlust werden kann, vom Ich abzusondern, es nach außen zu werfen, ein reines Lust-Ich zu bilden, dem ein fremdes, drohendes Draußen gegenübersteht. Die Grenzen dieses primitiven Lust-Ichs können der Berichtigung durch die Erfahrung nicht entgehen. Manches, was man als lustspendend nicht aufgeben möchte, ist doch nicht Ich, ist Objekt, und manche Qual, die man hinausweisen will, erweist sich doch als unabtrennbar vom Ich, als innerer Herkunft. Man lernt ein Verfahren kennen, wie man durch absichtliche Lenkung der Sinnestätigkeit und geeignete Muskelaktion Innerliches — dem Ich Angehöriges — und Äußerliches — einer Außenwelt Entstammendes — unterscheiden kann, und tut damit den ersten Schritt zur Einsetzung des Realitätsprinzips, das die weitere Entwicklung beherrschen soll. Diese Unterscheidung dient natürlich der praktischen Absicht, sich der verspürten und der drohenden Unlustempfindungen zu erwehren. Daß das Ich zur Abwehr gewisser Unlusterregungen aus seinem Inneren keine anderen Methoden zur Anwendung bringt, als deren es sich gegen Unlust von außen bedient, wird dann der Ausgangspunkt bedeutsamer krankhafter Störungen.
+Eine weitere Überlegung sagt: Dies Ichgefühl des Erwachsenen kann nicht von Anfang an so gewesen sein. Es muß eine Entwicklung durchgemacht haben, die sich begreiflicherweise nicht nachweisen, aber mit ziemlicher Wahrscheinlichkeit konstruieren läßt.[³](#freud-14-15-0174) Der Säugling sondert noch nicht sein Ich von einer Außenwelt als Quelle der auf ihn einströmenden Empfindungen. Er lernt es allmählich auf verschiedene Anregungen hin. Es muß ihm den stärksten Eindruck machen, daß manche der Erregungsquellen, in denen er später seine Körperorgane erkennen wird, ihm jederzeit Empfindungen zusenden können, während andere sich ihm zeitweise entziehen — darunter das Begehrteste: die Mutterbrust — und erst durch ein Hilfe heischendes Schreien herbeigeholt werden. Damit stellt sich dem Ich zuerst ein „Objekt“ entgegen, als etwas, was sich „außerhalb“ befindet und erst durch eine besondere Aktion in die Erscheinung gedrängt wird. Einen weiteren Antrieb zur Loslösung des Ichs von der Empfindungsmasse, also zur Anerkennung eines „Draußen“, einer Außenwelt, geben die häufigen, vielfältigen, unvermeidlichen Schmerz- und Unlustempfindungen, die das unumschränkt herrschende Lustprinzip aufheben und vermeiden heißt. Es entsteht die Tendenz, alles, was Quelle solcher Unlust werden kann, vom Ich abzusondern, es nach außen zu werfen, ein reines Lust-Ich zu bilden, dem ein fremdes, drohendes Draußen gegenübersteht. Die Grenzen dieses primitiven Lust-Ichs können der Berichtigung durch die Erfahrung nicht entgehen. Manches, was man als lustspendend nicht aufgeben möchte, ist doch nicht Ich, ist Objekt, und manche Qual, die man hinausweisen will, erweist sich doch als unabtrennbar vom Ich, als innerer Herkunft. Man lernt ein Verfahren kennen, wie man durch absichtliche Lenkung der Sinnestätigkeit und geeignete Muskelaktion Innerliches — dem Ich Angehöriges — und Äußerliches — einer Außenwelt Entstammendes — unterscheiden kann, und tut damit den ersten Schritt zur Einsetzung des Realitätsprinzips, das die weitere Entwicklung beherrschen soll. Diese Unterscheidung dient natürlich der praktischen Absicht, sich der verspürten und der drohenden Unlustempfindungen zu erwehren. Daß das Ich zur Abwehr gewisser Unlusterregungen aus seinem Inneren keine anderen Methoden zur Anwendung bringt, als deren es sich gegen Unlust von außen bedient, wird dann der Ausgangspunkt bedeutsamer krankhafter Störungen.
 
 <!-- id: freud-14-15-0174 -->
 
@@ -110,9 +114,11 @@ Eine weitere Überlegung sagt: Dies Ichgefühl des Erwachsenen kann nicht von An
 <!-- gw-status: collated -->
 <!-- gw-order: 9 -->
 <!-- gw-note-anchor: freud-14-15-0006 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0006) S. die zahlreichen Arbeiten über Ichentwicklung und Ichgefühl von Ferenczi, Entwicklungsstufen des Wirklichkeitssinnes (1913), bis zu den Beiträgen von P. Federn 1926, 1927 und später.
+> [3)](#freud-14-15-0006) S. die zahlreichen Arbeiten über Ichentwicklung und Ichgefühl von Ferenczi, Entwicklungsstufen des Wirklichkeitssinnes (1913), bis zu den Beiträgen von P. Federn 1926, 1927 und später.
 
 <!-- id: freud-14-15-0007 -->
 
@@ -145,7 +151,7 @@ Unzweifelhaft; ein solches Vorkommnis ist weder auf seelischem noch auf anderen 
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
-Wir rühren hiermit an das allgemeinere Problem der Erhaltung im Psychischen, das kaum noch Bearbeitung gefunden hat, aber so reizvoll und bedeutsam ist, daß wir ihm auch bei unzureichendem Anlaß eine Weile Aufmerksamkeit schenken dürfen. Seitdem wir den Irrtum überwunden haben, daß das uns geläufige Vergessen eine Zerstörung der Gedächtnisspur, also eine Vernichtung bedeutet, neigen wir zu der entgegengesetzten Annahme, daß im Seelenleben nichts, was einmal gebildet wurde, untergehen kann, daß alles irgendwie erhalten bleibt und unter geeigneten Umständen, z. B. durch eine so weit reichende Regression wieder zum Vorschein gebracht werden kann. Man versuche sich durch einen Vergleich aus einem anderen Gebiet klar zu machen, was diese Annahme zum Inhalt hat. Wir greifen etwa die Entwicklung der Ewigen Stadt als Beispiel auf.[¹](#freud-14-15-0175) Historiker belehren uns, das älteste Rom war die Roma quadrata, eine umzäunte Ansiedlung auf dem Palatin. Dann folgte die Phase des Septimontium, eine Vereinigung der Niederlassungen auf den einzelnen Hügeln, darauf die Stadt, die durch die Servianische Mauer begrenzt wurde, und noch später, nach all den Umwandlungen der republikanischen und der früheren Kaiserzeit die Stadt, die Kaiser Aurelianus durch seine Mauern umschloß. Wir wollen die Wandlungen der Stadt nicht weiter verfolgen und uns fragen, was ein Besucher, den wir mit den vollkommensten historischen und topographischen Kenntnissen ausgestattet denken, im heutigen Rom von diesen frühen Stadien noch vorfinden mag. Die Aurelianische Mauer wird er bis auf wenige Durchbrüche fast unverändert sehen. An einzelnen Stellen kann er Strecken des Servianischen Walles durch Ausgrabung zutage gefördert finden. Wenn er genug weiß, — mehr als die heutige Archäologie, — kann er vielleicht den ganzen Verlauf dieser Mauer und den Umriß der Roma quadrata ins Stadtbild einzeichnen. Von den Gebäuden, die einst diese alten Rahmen ausgefüllt haben, findet er nichts oder geringe Reste, denn sie bestehen nicht mehr. Das Äußerste, was ihm die beste Kenntnis des Roms der Republik leisten kann, wäre, daß er die Stellen anzugeben weiß, wo die Tempel und öffentlichen Gebäude dieser Zeit gestanden hatten. Was jetzt diese Stellen einnimmt, sind Ruinen, aber nicht ihrer selbst, sondern ihrer Erneuerungen aus späteren Zeiten nach Bränden und Zerstörungen. Es bedarf kaum noch einer besonderen Erwähnung, daß alle diese Überreste des alten Roms als Einsprengungen in das Gewirre einer Großstadt aus den letzten Jahrhunderten seit der Renaissance erscheinen. Manches Alte ist gewiß noch im Boden der Stadt oder unter ihren modernen Bauwerken begraben. Dies ist die Art der Erhaltung des Vergangenen, die uns an historischen Stätten wie Rom entgegentritt.
+Wir rühren hiermit an das allgemeinere Problem der Erhaltung im Psychischen, das kaum noch Bearbeitung gefunden hat, aber so reizvoll und bedeutsam ist, daß wir ihm auch bei unzureichendem Anlaß eine Weile Aufmerksamkeit schenken dürfen. Seitdem wir den Irrtum überwunden haben, daß das uns geläufige Vergessen eine Zerstörung der Gedächtnisspur, also eine Vernichtung bedeutet, neigen wir zu der entgegengesetzten Annahme, daß im Seelenleben nichts, was einmal gebildet wurde, untergehen kann, daß alles irgendwie erhalten bleibt und unter geeigneten Umständen, z. B. durch eine so weit reichende Regression wieder zum Vorschein gebracht werden kann. Man versuche sich durch einen Vergleich aus einem anderen Gebiet klar zu machen, was diese Annahme zum Inhalt hat. Wir greifen etwa die Entwicklung der Ewigen Stadt als Beispiel auf.[⁴](#freud-14-15-0175) Historiker belehren uns, das älteste Rom war die Roma quadrata, eine umzäunte Ansiedlung auf dem Palatin. Dann folgte die Phase des Septimontium, eine Vereinigung der Niederlassungen auf den einzelnen Hügeln, darauf die Stadt, die durch die Servianische Mauer begrenzt wurde, und noch später, nach all den Umwandlungen der republikanischen und der früheren Kaiserzeit die Stadt, die Kaiser Aurelianus durch seine Mauern umschloß. Wir wollen die Wandlungen der Stadt nicht weiter verfolgen und uns fragen, was ein Besucher, den wir mit den vollkommensten historischen und topographischen Kenntnissen ausgestattet denken, im heutigen Rom von diesen frühen Stadien noch vorfinden mag. Die Aurelianische Mauer wird er bis auf wenige Durchbrüche fast unverändert sehen. An einzelnen Stellen kann er Strecken des Servianischen Walles durch Ausgrabung zutage gefördert finden. Wenn er genug weiß, — mehr als die heutige Archäologie, — kann er vielleicht den ganzen Verlauf dieser Mauer und den Umriß der Roma quadrata ins Stadtbild einzeichnen. Von den Gebäuden, die einst diese alten Rahmen ausgefüllt haben, findet er nichts oder geringe Reste, denn sie bestehen nicht mehr. Das Äußerste, was ihm die beste Kenntnis des Roms der Republik leisten kann, wäre, daß er die Stellen anzugeben weiß, wo die Tempel und öffentlichen Gebäude dieser Zeit gestanden hatten. Was jetzt diese Stellen einnimmt, sind Ruinen, aber nicht ihrer selbst, sondern ihrer Erneuerungen aus späteren Zeiten nach Bränden und Zerstörungen. Es bedarf kaum noch einer besonderen Erwähnung, daß alle diese Überreste des alten Roms als Einsprengungen in das Gewirre einer Großstadt aus den letzten Jahrhunderten seit der Renaissance erscheinen. Manches Alte ist gewiß noch im Boden der Stadt oder unter ihren modernen Bauwerken begraben. Dies ist die Art der Erhaltung des Vergangenen, die uns an historischen Stätten wie Rom entgegentritt.
 
 <!-- id: freud-14-15-0175 -->
 
@@ -155,9 +161,11 @@ Wir rühren hiermit an das allgemeinere Problem der Erhaltung im Psychischen, da
 <!-- gw-status: collated -->
 <!-- gw-order: 13 -->
 <!-- gw-note-anchor: freud-14-15-0009 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0009) Nach The Cambridge Ancient History, T. VII. 1928. „The founding of Rome“ by Hugh Last.
+> [4)](#freud-14-15-0009) Nach The Cambridge Ancient History, T. VII. 1928. „The founding of Rome“ by Hugh Last.
 
 <!-- id: freud-14-15-0010 -->
 
@@ -333,18 +341,7 @@ Wer jene beiden nicht besitzt,
 <!-- gw-order: 29 -->
 <!-- gw-type: body -->
 
-der habe Religion!“[¹](#freud-14-15-0178)
-
-<!-- id: freud-14-15-0030 -->
-
-<a id="freud-14-15-0030"></a>
-
-<!-- gw-pages: 432,433 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 30 -->
-<!-- gw-type: body -->
-
-Dieser Spruch bringt einerseits die Religion in einen Gegensatz zu den beiden Höchstleistungen des Menschen, anderseits behauptet er, daß sie einander in ihrem Lebenswert vertreten oder ersetzen können. Wenn wir auch dem gemeinen Mann die Religion bestreiten wollen, haben wir offenbar die Autorität des Dichters nicht auf unserer Seite. Wir versuchen einen besonderen Weg, um uns der Würdigung seines Satzes zu nähern. Das Leben, wie es uns auferlegt ist, ist zu schwer für uns, es bringt uns zuviel Schmerzen, Enttäuschungen, unlösbare Aufgaben. Um es zu ertragen, können wir Linderungsmittel nicht entbehren. (Es geht nicht ohne Hilfskonstruktionen, hat uns Theodor Fontane gesagt.) Solcher Mittel gibt es vielleicht dreierlei: mächtige Ablenkungen, die uns unser Elend gering schätzen lassen, Ersatzbefriedigungen, die es verringern, Rauschstoffe, die uns für dasselbe unempfindlich machen. Irgendetwas dieser Art ist unerläßlich.[²](#freud-14-15-0179) Auf die Ablenkungen zielt Voltaire, wenn er seinen „Candide“ in den Rat ausklingen läßt, seinen Garten zu bearbeiten; solch eine Ablenkung ist auch die wissenschaftliche Tätigkeit. Die Ersatzbefriedigungen, wie die Kunst sie bietet, sind gegen die Realität Illusionen, darum nicht minder psychisch wirksam dank der Rolle, die die Phantasie im Seelenleben behauptet hat. Die Rauschmittel beeinflussen unser Körperliches, ändern seinen Chemismus. Es ist nicht einfach, die Stellung der Religion innerhalb dieser Reihe anzugeben. Wir werden weiter ausholen müssen.
+der habe Religion!“[⁵](#freud-14-15-0178)
 
 <!-- id: freud-14-15-0178 -->
 
@@ -352,11 +349,24 @@ Dieser Spruch bringt einerseits die Religion in einen Gegensatz zu den beiden H�
 
 <!-- gw-pages: 432 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 31 -->
+<!-- gw-order: 30 -->
 <!-- gw-note-anchor: freud-14-15-0177 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0177) Goethe in den „Zahmen Xenien“ IX (Gedichte aus dem Nachlaß).
+> [5)](#freud-14-15-0177) Goethe in den „Zahmen Xenien“ IX (Gedichte aus dem Nachlaß).
+
+<!-- id: freud-14-15-0030 -->
+
+<a id="freud-14-15-0030"></a>
+
+<!-- gw-pages: 432,433 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 31 -->
+<!-- gw-type: body -->
+
+Dieser Spruch bringt einerseits die Religion in einen Gegensatz zu den beiden Höchstleistungen des Menschen, anderseits behauptet er, daß sie einander in ihrem Lebenswert vertreten oder ersetzen können. Wenn wir auch dem gemeinen Mann die Religion bestreiten wollen, haben wir offenbar die Autorität des Dichters nicht auf unserer Seite. Wir versuchen einen besonderen Weg, um uns der Würdigung seines Satzes zu nähern. Das Leben, wie es uns auferlegt ist, ist zu schwer für uns, es bringt uns zuviel Schmerzen, Enttäuschungen, unlösbare Aufgaben. Um es zu ertragen, können wir Linderungsmittel nicht entbehren. (Es geht nicht ohne Hilfskonstruktionen, hat uns Theodor Fontane gesagt.) Solcher Mittel gibt es vielleicht dreierlei: mächtige Ablenkungen, die uns unser Elend gering schätzen lassen, Ersatzbefriedigungen, die es verringern, Rauschstoffe, die uns für dasselbe unempfindlich machen. Irgendetwas dieser Art ist unerläßlich.[⁶](#freud-14-15-0179) Auf die Ablenkungen zielt Voltaire, wenn er seinen „Candide“ in den Rat ausklingen läßt, seinen Garten zu bearbeiten; solch eine Ablenkung ist auch die wissenschaftliche Tätigkeit. Die Ersatzbefriedigungen, wie die Kunst sie bietet, sind gegen die Realität Illusionen, darum nicht minder psychisch wirksam dank der Rolle, die die Phantasie im Seelenleben behauptet hat. Die Rauschmittel beeinflussen unser Körperliches, ändern seinen Chemismus. Es ist nicht einfach, die Stellung der Religion innerhalb dieser Reihe anzugeben. Wir werden weiter ausholen müssen.
 
 <!-- id: freud-14-15-0179 -->
 
@@ -366,9 +376,11 @@ Dieser Spruch bringt einerseits die Religion in einen Gegensatz zu den beiden H�
 <!-- gw-status: collated -->
 <!-- gw-order: 32 -->
 <!-- gw-note-anchor: freud-14-15-0030 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-14-15-0030) Auf erniedrigtem Niveau sagt Wilhelm Busch in der „Frommen Helene“ dasselbe: „Wer Sorgen hat, hat auch Likör.“
+> [6)](#freud-14-15-0030) Auf erniedrigtem Niveau sagt Wilhelm Busch in der „Frommen Helene“ dasselbe: „Wer Sorgen hat, hat auch Likör.“
 
 <!-- id: freud-14-15-0031 -->
 
@@ -401,7 +413,7 @@ Wir wenden uns darum der anspruchsloseren Frage zu, was die Menschen selbst durc
 <!-- gw-order: 35 -->
 <!-- gw-type: body -->
 
-Es ist, wie man merkt, einfach das Programm des Lustprinzips, das den Lebenszweck setzt. Dies Prinzip beherrscht die Leistung des seelischen Apparates vom Anfang an; an seiner Zweckdienlichkeit kann kein Zweifel sein, und doch ist sein Programm im Hader mit der ganzen Welt, mit dem Makrokosmos ebensowohl wie mit dem Mikrokosmos. Es ist überhaupt nicht durchführbar, alle Einrichtungen des Alls widerstreben ihm; man möchte sagen, die Absicht, daß der Mensch „glücklich“ sei, ist im Plan der „Schöpfung“ nicht enthalten. Was man im strengsten Sinne Glück heißt, entspringt der eher plötzlichen Befriedigung hoch aufgestauter Bedürfnisse und ist seiner Natur nach nur als episodisches Phänomen möglich. Jede Fortdauer einer vom Lustprinzip ersehnten Situation ergibt nur ein Gefühl von lauem Behagen; wir sind so eingerichtet, daß wir nur den Kontrast intensiv genießen können, den Zustand nur sehr wenig.[¹](#freud-14-15-0180) Somit sind unsere Glücksmöglichkeiten schon durch unsere Konstitution beschränkt. Weit weniger Schwierigkeiten hat es, Unglück zu erfahren. Von drei Seiten droht das Leiden, vom eigenen Körper her, der, zu Verfall und Auflösung bestimmt, sogar Schmerz und Angst als Warnungssignale nicht entbehren kann, von der Außenwelt, die mit übermächtigen, unerbittlichen, zerstörenden Kräften gegen uns wüten kann, und endlich aus den Beziehungen zu anderen Menschen. Das Leiden, das aus dieser Quelle stammt, empfinden wir vielleicht schmerzlicher als jedes andere; wir sind geneigt, es als eine gewissermaßen überflüssige Zutat anzusehen, obwohl es nicht weniger schicksalsmäßig unabwendbar sein dürfte als das Leiden anderer Herkunft.
+Es ist, wie man merkt, einfach das Programm des Lustprinzips, das den Lebenszweck setzt. Dies Prinzip beherrscht die Leistung des seelischen Apparates vom Anfang an; an seiner Zweckdienlichkeit kann kein Zweifel sein, und doch ist sein Programm im Hader mit der ganzen Welt, mit dem Makrokosmos ebensowohl wie mit dem Mikrokosmos. Es ist überhaupt nicht durchführbar, alle Einrichtungen des Alls widerstreben ihm; man möchte sagen, die Absicht, daß der Mensch „glücklich“ sei, ist im Plan der „Schöpfung“ nicht enthalten. Was man im strengsten Sinne Glück heißt, entspringt der eher plötzlichen Befriedigung hoch aufgestauter Bedürfnisse und ist seiner Natur nach nur als episodisches Phänomen möglich. Jede Fortdauer einer vom Lustprinzip ersehnten Situation ergibt nur ein Gefühl von lauem Behagen; wir sind so eingerichtet, daß wir nur den Kontrast intensiv genießen können, den Zustand nur sehr wenig.[⁷](#freud-14-15-0180) Somit sind unsere Glücksmöglichkeiten schon durch unsere Konstitution beschränkt. Weit weniger Schwierigkeiten hat es, Unglück zu erfahren. Von drei Seiten droht das Leiden, vom eigenen Körper her, der, zu Verfall und Auflösung bestimmt, sogar Schmerz und Angst als Warnungssignale nicht entbehren kann, von der Außenwelt, die mit übermächtigen, unerbittlichen, zerstörenden Kräften gegen uns wüten kann, und endlich aus den Beziehungen zu anderen Menschen. Das Leiden, das aus dieser Quelle stammt, empfinden wir vielleicht schmerzlicher als jedes andere; wir sind geneigt, es als eine gewissermaßen überflüssige Zutat anzusehen, obwohl es nicht weniger schicksalsmäßig unabwendbar sein dürfte als das Leiden anderer Herkunft.
 
 <!-- id: freud-14-15-0180 -->
 
@@ -411,9 +423,11 @@ Es ist, wie man merkt, einfach das Programm des Lustprinzips, das den Lebenszwec
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
 <!-- gw-note-anchor: freud-14-15-0033 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0033) Goethe mahnt sogar: „Nichts ist schwerer zu ertragen als eine Reihe von schönen Tagen“. Das mag immerhin eine Übertreibung sein.
+> [7)](#freud-14-15-0033) Goethe mahnt sogar: „Nichts ist schwerer zu ertragen als eine Reihe von schönen Tagen“. Das mag immerhin eine Übertreibung sein.
 
 <!-- id: freud-14-15-0039 -->
 
@@ -457,7 +471,7 @@ Der komplizierte Bau unseres seelischen Apparats gestattet aber auch eine ganze 
 <!-- gw-order: 40 -->
 <!-- gw-type: body -->
 
-Eine andere Technik der Leidabwehr bedient sich der Libidoverschiebungen, welche unser seelischer Apparat gestattet, durch die seine Funktion so viel an Geschmeidigkeit gewinnt. Die zu lösende Aufgabe ist, die Triebziele solcherart zu verlegen, daß sie von der Versagung der Außenwelt nicht getroffen werden können. Die Sublimierung der Triebe leiht dazu ihre Hilfe. Am meisten erreicht man, wenn man den Lustgewinn aus den Quellen psychischer und intellektueller Arbeit genügend zu erhöhen versteht. Das Schicksal kann einem dann wenig anhaben. Die Befriedigung solcher Art, wie die Freude des Künstlers am Schaffen, an der Verkörperung seiner Phantasiegebilde, die des Forschers an der Lösung von Problemen und am Erkennen der Wahrheit, haben eine besondere Qualität, die wir gewiß eines Tages werden metapsychologisch charakterisieren können. Derzeit können wir nur bildweise sagen, sie erscheinen uns „feiner und höher“, aber ihre Intensität ist im Vergleich mit der aus der Sättigung grober, primärer Triebregungen gedämpft; sie erschüttern nicht unsere Leiblichkeit. Die Schwäche dieser Methode liegt aber darin, daß sie nicht allgemein verwendbar, nur wenigen Menschen zugänglich ist. Sie setzt besondere, im wirksamen Ausmaß nicht gerade häufige Anlagen und Begabungen voraus. Auch diesen Wenigen kann sie nicht vollkommenen Leidensschutz gewähren, sie schafft ihnen keinen für die Pfeile des Schicksals undurchdringlichen Panzer und sie pflegt zu versagen, wenn der eigene Leib die Quelle des Leidens wird.[¹](#freud-14-15-0181)
+Eine andere Technik der Leidabwehr bedient sich der Libidoverschiebungen, welche unser seelischer Apparat gestattet, durch die seine Funktion so viel an Geschmeidigkeit gewinnt. Die zu lösende Aufgabe ist, die Triebziele solcherart zu verlegen, daß sie von der Versagung der Außenwelt nicht getroffen werden können. Die Sublimierung der Triebe leiht dazu ihre Hilfe. Am meisten erreicht man, wenn man den Lustgewinn aus den Quellen psychischer und intellektueller Arbeit genügend zu erhöhen versteht. Das Schicksal kann einem dann wenig anhaben. Die Befriedigung solcher Art, wie die Freude des Künstlers am Schaffen, an der Verkörperung seiner Phantasiegebilde, die des Forschers an der Lösung von Problemen und am Erkennen der Wahrheit, haben eine besondere Qualität, die wir gewiß eines Tages werden metapsychologisch charakterisieren können. Derzeit können wir nur bildweise sagen, sie erscheinen uns „feiner und höher“, aber ihre Intensität ist im Vergleich mit der aus der Sättigung grober, primärer Triebregungen gedämpft; sie erschüttern nicht unsere Leiblichkeit. Die Schwäche dieser Methode liegt aber darin, daß sie nicht allgemein verwendbar, nur wenigen Menschen zugänglich ist. Sie setzt besondere, im wirksamen Ausmaß nicht gerade häufige Anlagen und Begabungen voraus. Auch diesen Wenigen kann sie nicht vollkommenen Leidensschutz gewähren, sie schafft ihnen keinen für die Pfeile des Schicksals undurchdringlichen Panzer und sie pflegt zu versagen, wenn der eigene Leib die Quelle des Leidens wird.[⁸](#freud-14-15-0181)
 
 <!-- id: freud-14-15-0181 -->
 
@@ -467,9 +481,11 @@ Eine andere Technik der Leidabwehr bedient sich der Libidoverschiebungen, welche
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
 <!-- gw-note-anchor: freud-14-15-0042 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0042) Wenn nicht besondere Veranlagung den Lebensinteressen gebieterisch die Richtung vorschreibt, kann die gemeine, jedermann zugängliche Berufsarbeit an die Stelle rücken, die ihr von dem weisen Ratschlag Voltaires angewiesen wird. Es ist nicht möglich, die Bedeutung der Arbeit für die Libidoökonomie im Rahmen einer knappen Übersicht ausreichend zu würdigen. Keine andere Technik der Lebensführung bindet den Einzelnen so fest an die Realität als die Betonung der Arbeit, die ihn wenigstens in ein Stück der Realität, in die menschliche Gemeinschaft sicher einfügt. Die Möglichkeit, ein starkes Ausmaß libidinöser Komponenten, narzißtische, aggressive und selbst erotische, auf die Berufsarbeit und auf die mit ihr verknüpften menschlichen Beziehungen zu verschieben, leiht ihr einen Wert, der hinter ihrer Unerläßlichkeit zur Behauptung und Rechtfertigung der Existenz in der Gesellschaft nicht zurücksteht. Besondere Befriedigung vermittelt die Berufstätigkeit, wenn sie eine frei gewählte ist, also bestehende Neigungen, fortgeführte oder konstitutionell verstärkte Triebregungen durch Sublimierung nutzbar zu machen gestattet. Und dennoch wird Arbeit als Weg zum Glück von den Menschen wenig geschätzt. Man drängt sich nicht zu ihr wie zu anderen Möglichkeiten der Befriedigung. Die große Mehrzahl der Menschen arbeitet nur notgedrungen, und aus dieser natürlichen Arbeitsscheu der Menschen leiten sich die schwierigsten sozialen Probleme ab.
+> [8)](#freud-14-15-0042) Wenn nicht besondere Veranlagung den Lebensinteressen gebieterisch die Richtung vorschreibt, kann die gemeine, jedermann zugängliche Berufsarbeit an die Stelle rücken, die ihr von dem weisen Ratschlag Voltaires angewiesen wird. Es ist nicht möglich, die Bedeutung der Arbeit für die Libidoökonomie im Rahmen einer knappen Übersicht ausreichend zu würdigen. Keine andere Technik der Lebensführung bindet den Einzelnen so fest an die Realität als die Betonung der Arbeit, die ihn wenigstens in ein Stück der Realität, in die menschliche Gemeinschaft sicher einfügt. Die Möglichkeit, ein starkes Ausmaß libidinöser Komponenten, narzißtische, aggressive und selbst erotische, auf die Berufsarbeit und auf die mit ihr verknüpften menschlichen Beziehungen zu verschieben, leiht ihr einen Wert, der hinter ihrer Unerläßlichkeit zur Behauptung und Rechtfertigung der Existenz in der Gesellschaft nicht zurücksteht. Besondere Befriedigung vermittelt die Berufstätigkeit, wenn sie eine frei gewählte ist, also bestehende Neigungen, fortgeführte oder konstitutionell verstärkte Triebregungen durch Sublimierung nutzbar zu machen gestattet. Und dennoch wird Arbeit als Weg zum Glück von den Menschen wenig geschätzt. Man drängt sich nicht zu ihr wie zu anderen Möglichkeiten der Befriedigung. Die große Mehrzahl der Menschen arbeitet nur notgedrungen, und aus dieser natürlichen Arbeitsscheu der Menschen leiten sich die schwierigsten sozialen Probleme ab.
 
 <!-- id: freud-14-15-0043 -->
 
@@ -480,18 +496,7 @@ Eine andere Technik der Leidabwehr bedient sich der Libidoverschiebungen, welche
 <!-- gw-order: 42 -->
 <!-- gw-type: body -->
 
-Wenn schon bei diesem Verfahren die Absicht deutlich wird, sich von der Außenwelt unabhängig zu machen, indem man seine Befriedigungen in inneren, psychischen Vorgängen sucht, so treten die gleichen Züge noch stärker bei dem nächsten hervor. Hier wird der Zusammenhang mit der Realität noch mehr gelockert, die Befriedigung wird aus Illusionen gewonnen, die man als solche erkennt, ohne sich durch deren Abweichung von der Wirklichkeit im Genuß stören zu lassen. Das Gebiet, aus dem diese Illusionen stammen, ist das des Phantasielebens; es wurde seinerzeit, als sich die Entwicklung des Realitätssinnes vollzog, ausdrücklich den Ansprüchen der Realitätsprüfung entzogen und blieb für die Erfüllung schwer durchsetzbarer Wünsche bestimmt. Obenan unter diesen Phantasiebefriedigungen steht der Genuß an Werken der Kunst, der auch dem nicht selbst Schöpferischen durch die Vermittlung des Künstlers zugänglich gemacht wird.[¹](#freud-14-15-0182) Wer für den Einfluß der Kunst empfänglich ist, weiß ihn als Lustquelle und Lebenströstung nicht hoch genug einzuschätzen. Doch vermag die milde Narkose, in die uns die Kunst versetzt, nicht mehr als eine flüchtige Entrückung aus den Nöten des Lebens herbeizuführen und ist nicht stark genug, um reales Elend vergessen zu machen.
-
-<!-- id: freud-14-15-0044 -->
-
-<a id="freud-14-15-0044"></a>
-
-<!-- gw-pages: 439,440 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 43 -->
-<!-- gw-type: body -->
-
-Energischer und gründlicher geht ein anderes Verfahren vor, das den einzigen Feind in der Realität erblickt, die die Quelle alles Leids ist, mit der sich nicht leben läßt, mit der man darum alle Beziehungen abbrechen muß, wenn man in irgendeinem Sinne glücklich sein will. Der Eremit kehrt dieser Welt den Rücken, er will nichts mit ihr zu schaffen haben. Aber man kann mehr tun, man kann sie umschaffen wollen, anstatt ihrer eine andere aufbauen, in der die unerträglichsten Züge ausgetilgt und durch andere im Sinne der eigenen Wünsche ersetzt sind. Wer in verzweifelter Empörung diesen Weg zum Glück einschlägt, wird in der Regel nichts erreichen; die Wirklichkeit ist zu stark für ihn. Er wird ein Wahnsinniger, der in der Durchsetzung seines Wahns meist keine Helfer findet. Es wird aber behauptet, daß jeder von uns sich in irgendeinem Punkte ähnlich wie der Paranoiker benimmt, eine ihm unleidliche Seite der Welt durch eine Wunschbildung korrigiert und diesen Wahn in die Realität einträgt. Eine besondere Bedeutung beansprucht der Fall, daß eine größere Anzahl von Menschen gemeinsam den Versuch unternimmt, sich Glücksversicherung und Leidensschutz durch wahnhafte Umbildung der Wirklichkeit zu schaffen. Als solchen Massenwahn müssen wir auch die Religionen der Menschheit kennzeichnen. Den Wahn erkennt natürlich niemals, wer ihn selbst noch teilt.
+Wenn schon bei diesem Verfahren die Absicht deutlich wird, sich von der Außenwelt unabhängig zu machen, indem man seine Befriedigungen in inneren, psychischen Vorgängen sucht, so treten die gleichen Züge noch stärker bei dem nächsten hervor. Hier wird der Zusammenhang mit der Realität noch mehr gelockert, die Befriedigung wird aus Illusionen gewonnen, die man als solche erkennt, ohne sich durch deren Abweichung von der Wirklichkeit im Genuß stören zu lassen. Das Gebiet, aus dem diese Illusionen stammen, ist das des Phantasielebens; es wurde seinerzeit, als sich die Entwicklung des Realitätssinnes vollzog, ausdrücklich den Ansprüchen der Realitätsprüfung entzogen und blieb für die Erfüllung schwer durchsetzbarer Wünsche bestimmt. Obenan unter diesen Phantasiebefriedigungen steht der Genuß an Werken der Kunst, der auch dem nicht selbst Schöpferischen durch die Vermittlung des Künstlers zugänglich gemacht wird.[⁹](#freud-14-15-0182) Wer für den Einfluß der Kunst empfänglich ist, weiß ihn als Lustquelle und Lebenströstung nicht hoch genug einzuschätzen. Doch vermag die milde Narkose, in die uns die Kunst versetzt, nicht mehr als eine flüchtige Entrückung aus den Nöten des Lebens herbeizuführen und ist nicht stark genug, um reales Elend vergessen zu machen.
 
 <!-- id: freud-14-15-0182 -->
 
@@ -499,11 +504,24 @@ Energischer und gründlicher geht ein anderes Verfahren vor, das den einzigen Fe
 
 <!-- gw-pages: 439 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 44 -->
+<!-- gw-order: 43 -->
 <!-- gw-note-anchor: freud-14-15-0043 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0043) Vgl. „Formulierungen über die zwei Prinzipien des psychischen Geschehens“, 1911, (Ges. Werke, Bd. VIII) und „Vorlesungen zur Einführung in die Psychoanalyse“, XXIII (Ges. Werke, Bd. XI).
+> [9)](#freud-14-15-0043) Vgl. „Formulierungen über die zwei Prinzipien des psychischen Geschehens“, 1911, (Ges. Werke, Bd. VIII) und „Vorlesungen zur Einführung in die Psychoanalyse“, XXIII (Ges. Werke, Bd. XI).
+
+<!-- id: freud-14-15-0044 -->
+
+<a id="freud-14-15-0044"></a>
+
+<!-- gw-pages: 439,440 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 44 -->
+<!-- gw-type: body -->
+
+Energischer und gründlicher geht ein anderes Verfahren vor, das den einzigen Feind in der Realität erblickt, die die Quelle alles Leids ist, mit der sich nicht leben läßt, mit der man darum alle Beziehungen abbrechen muß, wenn man in irgendeinem Sinne glücklich sein will. Der Eremit kehrt dieser Welt den Rücken, er will nichts mit ihr zu schaffen haben. Aber man kann mehr tun, man kann sie umschaffen wollen, anstatt ihrer eine andere aufbauen, in der die unerträglichsten Züge ausgetilgt und durch andere im Sinne der eigenen Wünsche ersetzt sind. Wer in verzweifelter Empörung diesen Weg zum Glück einschlägt, wird in der Regel nichts erreichen; die Wirklichkeit ist zu stark für ihn. Er wird ein Wahnsinniger, der in der Durchsetzung seines Wahns meist keine Helfer findet. Es wird aber behauptet, daß jeder von uns sich in irgendeinem Punkte ähnlich wie der Paranoiker benimmt, eine ihm unleidliche Seite der Welt durch eine Wunschbildung korrigiert und diesen Wahn in die Realität einträgt. Eine besondere Bedeutung beansprucht der Fall, daß eine größere Anzahl von Menschen gemeinsam den Versuch unternimmt, sich Glücksversicherung und Leidensschutz durch wahnhafte Umbildung der Wirklichkeit zu schaffen. Als solchen Massenwahn müssen wir auch die Religionen der Menschheit kennzeichnen. Den Wahn erkennt natürlich niemals, wer ihn selbst noch teilt.
 
 <!-- id: freud-14-15-0045 -->
 
@@ -536,18 +554,7 @@ Hier kann man den interessanten Fall anschließen, daß das Lebensglück vorwieg
 <!-- gw-order: 47 -->
 <!-- gw-type: body -->
 
-Trotz dieser Unvollständigkeit getraue ich mich bereits einiger unsere Untersuchung abschließenden Bemerkungen. Das Programm, welches uns das Lustprinzip aufdrängt, glücklich zu werden, ist nicht zu erfüllen, doch darf man — nein, kann man — die Bemühungen, es irgendwie der Erfüllung näherzubringen, nicht aufgeben. Man kann sehr verschiedene Wege dahin einschlagen, entweder den positiven Inhalt des Ziels, den Lustgewinn, oder den negativen, die Unlustvermeidung, voranstellen. Auf keinem dieser Wege können wir alles, was wir begehren, erreichen. Das Glück in jenem ermäßigten Sinn, in dem es als möglich erkannt wird, ist ein Problem der individuellen Libidoökonomie. Es gibt hier keinen Rat, der für alle taugt; ein jeder muß selbst versuchen, auf welche besondere Fasson er selig werden kann. Die mannigfachsten Faktoren werden sich geltend machen, um seiner Wahl die Wege zu weisen. Es kommt darauf an, wieviel reale Befriedigung er von der Außenwelt zu erwarten hat und inwieweit er veranlaßt ist, sich von ihr unabhängig zu machen; zuletzt auch, wieviel Kraft er sich zutraut, diese nach seinen Wünschen abzuändern. Schon dabei wird außer den äußeren Verhältnissen die psychische Konstitution des Individuums entscheidend werden. Der vorwiegend erotische Mensch wird die Gefühlsbeziehungen zu anderen Personen voranstellen, der eher selbstgenügsame Narzißtische die wesentlichen Befriedigungen in seinen inneren seelischen Vorgängen suchen, der Tatenmensch von der Außenwelt nicht ablassen, an der er seine Kraft erproben kann. Für den mittleren dieser Typen wird die Art seiner Begabung und das Ausmaß der ihm möglichen Triebsublimierung dafür bestimmend werden, wohin er seine Interessen verlegen soll. Jede extreme Entscheidung wird sich dadurch strafen, daß sie das Individuum den Gefahren aussetzt, die die Unzulänglichkeit der ausschließend gewählten Lebenstechnik mit sich bringt. Wie der vorsichtige Kaufmann es vermeidet, sein ganzes Kapital an einer Stelle festzulegen, so wird vielleicht auch die Lebensweisheit raten, nicht alle Befriedigung von einer einzigen Strebung zu erwarten. Der Erfolg ist niemals sicher, er hängt vom Zusammentreffen vieler Momente ab, von keinem vielleicht mehr als von der Fähigkeit der psychischen Konstitution, ihre Funktion der Umwelt anzupassen und diese für Lustgewinn auszunützen. Wer eine besonders ungünstige Triebkonstitution mitgebracht und die zur späteren Leistung unerläßliche Umbildung und Neuordnung seiner Libidokomponenten nicht regelrecht durchgemacht hat, wird es schwer haben, aus seiner äußeren Situation Glück zu gewinnen, zumal wenn er vor schwierigere Aufgaben gestellt wird. Als letzte Lebenstechnik, die ihm wenigstens Ersatzbefriedigungen verspricht, bietet sich ihm die Flucht in die neurotische Krankheit, die er meist schon in jungen Jahren vollzieht. Wer dann in späterer Lebenszeit seine Bemühungen um das Glück vereitelt sieht, findet noch Trost im Lustgewinn der chronischen Intoxikation, oder er unternimmt den verzweifelten Auflehnungsversuch der Psychose.[¹](#freud-14-15-0183)
-
-<!-- id: freud-14-15-0048 -->
-
-<a id="freud-14-15-0048"></a>
-
-<!-- gw-pages: 443,444 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 48 -->
-<!-- gw-type: body -->
-
-Die Religion beeinträchtigt dieses Spiel der Auswahl und Anpassung, indem sie ihren Weg zum Glückserwerb und Leidensschutz allen in gleicher Weise aufdrängt. Ihre Technik besteht darin, den Wert des Lebens herabzudrücken und das Bild der realen Welt wahnhaft zu entstellen, was die Einschüchterung der Intelligenz zur Voraussetzung hat. Um diesen Preis, durch gewaltsame Fixierung eines psychischen Infantilismus und Einbeziehung in einen Massenwahn gelingt es der Religion, vielen Menschen die individuelle Neurose zu ersparen. Aber kaum mehr; es gibt, wie wir gesagt haben, viele Wege, die zu dem Glück führen können, wie es dem Menschen erreichbar ist, keinen, der sicher dahin leitet. Auch die Religion kann ihr Versprechen nicht halten. Wenn der Gläubige sich endlich genötigt findet, von Gottes „unerforschlichem Ratschluß“ zu reden, so gesteht er damit ein, daß ihm als letzte Trostmöglichkeit und Lustquelle im Leiden nur die bedingungslose Unterwerfung übriggeblieben ist. Und wenn er zu dieser bereit ist, hätte er sich wahrscheinlich den Umweg ersparen können.
+Trotz dieser Unvollständigkeit getraue ich mich bereits einiger unsere Untersuchung abschließenden Bemerkungen. Das Programm, welches uns das Lustprinzip aufdrängt, glücklich zu werden, ist nicht zu erfüllen, doch darf man — nein, kann man — die Bemühungen, es irgendwie der Erfüllung näherzubringen, nicht aufgeben. Man kann sehr verschiedene Wege dahin einschlagen, entweder den positiven Inhalt des Ziels, den Lustgewinn, oder den negativen, die Unlustvermeidung, voranstellen. Auf keinem dieser Wege können wir alles, was wir begehren, erreichen. Das Glück in jenem ermäßigten Sinn, in dem es als möglich erkannt wird, ist ein Problem der individuellen Libidoökonomie. Es gibt hier keinen Rat, der für alle taugt; ein jeder muß selbst versuchen, auf welche besondere Fasson er selig werden kann. Die mannigfachsten Faktoren werden sich geltend machen, um seiner Wahl die Wege zu weisen. Es kommt darauf an, wieviel reale Befriedigung er von der Außenwelt zu erwarten hat und inwieweit er veranlaßt ist, sich von ihr unabhängig zu machen; zuletzt auch, wieviel Kraft er sich zutraut, diese nach seinen Wünschen abzuändern. Schon dabei wird außer den äußeren Verhältnissen die psychische Konstitution des Individuums entscheidend werden. Der vorwiegend erotische Mensch wird die Gefühlsbeziehungen zu anderen Personen voranstellen, der eher selbstgenügsame Narzißtische die wesentlichen Befriedigungen in seinen inneren seelischen Vorgängen suchen, der Tatenmensch von der Außenwelt nicht ablassen, an der er seine Kraft erproben kann. Für den mittleren dieser Typen wird die Art seiner Begabung und das Ausmaß der ihm möglichen Triebsublimierung dafür bestimmend werden, wohin er seine Interessen verlegen soll. Jede extreme Entscheidung wird sich dadurch strafen, daß sie das Individuum den Gefahren aussetzt, die die Unzulänglichkeit der ausschließend gewählten Lebenstechnik mit sich bringt. Wie der vorsichtige Kaufmann es vermeidet, sein ganzes Kapital an einer Stelle festzulegen, so wird vielleicht auch die Lebensweisheit raten, nicht alle Befriedigung von einer einzigen Strebung zu erwarten. Der Erfolg ist niemals sicher, er hängt vom Zusammentreffen vieler Momente ab, von keinem vielleicht mehr als von der Fähigkeit der psychischen Konstitution, ihre Funktion der Umwelt anzupassen und diese für Lustgewinn auszunützen. Wer eine besonders ungünstige Triebkonstitution mitgebracht und die zur späteren Leistung unerläßliche Umbildung und Neuordnung seiner Libidokomponenten nicht regelrecht durchgemacht hat, wird es schwer haben, aus seiner äußeren Situation Glück zu gewinnen, zumal wenn er vor schwierigere Aufgaben gestellt wird. Als letzte Lebenstechnik, die ihm wenigstens Ersatzbefriedigungen verspricht, bietet sich ihm die Flucht in die neurotische Krankheit, die er meist schon in jungen Jahren vollzieht. Wer dann in späterer Lebenszeit seine Bemühungen um das Glück vereitelt sieht, findet noch Trost im Lustgewinn der chronischen Intoxikation, oder er unternimmt den verzweifelten Auflehnungsversuch der Psychose.[¹⁰](#freud-14-15-0183)
 
 <!-- id: freud-14-15-0183 -->
 
@@ -555,11 +562,24 @@ Die Religion beeinträchtigt dieses Spiel der Auswahl und Anpassung, indem sie i
 
 <!-- gw-pages: 443 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 49 -->
+<!-- gw-order: 48 -->
 <!-- gw-note-anchor: freud-14-15-0047 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0047) Es drängt mich, wenigstens auf eine der Lücken hinzuweisen, die in obiger Darstellung geblieben sind. Eine Betrachtung der menschlichen Glücksmöglichkeiten sollte es nicht unterlassen, das relative Verhältnis des Narzißmus zur Objektlibido in Rechnung zu bringen. Man verlangt zu wissen, was es für die Libidoökonomie bedeutet, im wesentlichen auf sich selbst gestellt zu sein.
+> [10)](#freud-14-15-0047) Es drängt mich, wenigstens auf eine der Lücken hinzuweisen, die in obiger Darstellung geblieben sind. Eine Betrachtung der menschlichen Glücksmöglichkeiten sollte es nicht unterlassen, das relative Verhältnis des Narzißmus zur Objektlibido in Rechnung zu bringen. Man verlangt zu wissen, was es für die Libidoökonomie bedeutet, im wesentlichen auf sich selbst gestellt zu sein.
+
+<!-- id: freud-14-15-0048 -->
+
+<a id="freud-14-15-0048"></a>
+
+<!-- gw-pages: 443,444 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 49 -->
+<!-- gw-type: body -->
+
+Die Religion beeinträchtigt dieses Spiel der Auswahl und Anpassung, indem sie ihren Weg zum Glückserwerb und Leidensschutz allen in gleicher Weise aufdrängt. Ihre Technik besteht darin, den Wert des Lebens herabzudrücken und das Bild der realen Welt wahnhaft zu entstellen, was die Einschüchterung der Intelligenz zur Voraussetzung hat. Um diesen Preis, durch gewaltsame Fixierung eines psychischen Infantilismus und Einbeziehung in einen Massenwahn gelingt es der Religion, vielen Menschen die individuelle Neurose zu ersparen. Aber kaum mehr; es gibt, wie wir gesagt haben, viele Wege, die zu dem Glück führen können, wie es dem Menschen erreichbar ist, keinen, der sicher dahin leitet. Auch die Religion kann ihr Versprechen nicht halten. Wenn der Gläubige sich endlich genötigt findet, von Gottes „unerforschlichem Ratschluß“ zu reden, so gesteht er damit ein, daß ihm als letzte Trostmöglichkeit und Lustquelle im Leiden nur die bedingungslose Unterwerfung übriggeblieben ist. Und wenn er zu dieser bereit ist, hätte er sich wahrscheinlich den Umweg ersparen können.
 
 <!-- id: freud-14-15-0184 -->
 
@@ -636,7 +656,7 @@ Es scheint festzustehen, daß wir uns in unserer heutigen Kultur nicht wohlfühl
 <!-- gw-order: 56 -->
 <!-- gw-type: body -->
 
-Es ist Zeit, daß wir uns um das Wesen dieser Kultur kümmern, deren Glückswert in Zweifel gezogen wird. Wir werden keine Formel fordern, die dieses Wesen in wenigen Worten ausdrückt, noch ehe wir etwas aus der Untersuchung erfahren haben. Es genügt uns also, zu wiederholen,[¹](#freud-14-15-0187) daß das Wort „Kultur“ die ganze Summe der Leistungen und Einrichtungen bezeichnet, in denen sich unser Leben von dem unserer tierischen Ahnen entfernt und die zwei Zwecken dienen: dem Schutz des Menschen gegen die Natur und der Regelung der Beziehungen der Menschen untereinander. Um mehr zu verstehen, werden wir die Züge der Kultur im einzelnen zusammensuchen, wie sie sich in menschlichen Gemeinschaften zeigen. Wir lassen uns dabei ohne Bedenken vom Sprachgebrauch, oder wie man auch sagt: Sprachgefühl, leiten im Vertrauen darauf, daß wir so inneren Einsichten gerecht werden, die sich dem Ausdruck in abstrakten Worten noch widersetzen.
+Es ist Zeit, daß wir uns um das Wesen dieser Kultur kümmern, deren Glückswert in Zweifel gezogen wird. Wir werden keine Formel fordern, die dieses Wesen in wenigen Worten ausdrückt, noch ehe wir etwas aus der Untersuchung erfahren haben. Es genügt uns also, zu wiederholen,[¹¹](#freud-14-15-0187) daß das Wort „Kultur“ die ganze Summe der Leistungen und Einrichtungen bezeichnet, in denen sich unser Leben von dem unserer tierischen Ahnen entfernt und die zwei Zwecken dienen: dem Schutz des Menschen gegen die Natur und der Regelung der Beziehungen der Menschen untereinander. Um mehr zu verstehen, werden wir die Züge der Kultur im einzelnen zusammensuchen, wie sie sich in menschlichen Gemeinschaften zeigen. Wir lassen uns dabei ohne Bedenken vom Sprachgebrauch, oder wie man auch sagt: Sprachgefühl, leiten im Vertrauen darauf, daß wir so inneren Einsichten gerecht werden, die sich dem Ausdruck in abstrakten Worten noch widersetzen.
 
 <!-- id: freud-14-15-0187 -->
 
@@ -646,9 +666,11 @@ Es ist Zeit, daß wir uns um das Wesen dieser Kultur kümmern, deren Glückswert
 <!-- gw-status: collated -->
 <!-- gw-order: 57 -->
 <!-- gw-note-anchor: freud-14-15-0059 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0059) Siehe: Die Zukunft einer Illusion, 1927. (Ges. Werke, Bd. XIV.)
+> [11)](#freud-14-15-0059) Siehe: Die Zukunft einer Illusion, 1927. (Ges. Werke, Bd. XIV.)
 
 <!-- id: freud-14-15-0060 -->
 
@@ -659,7 +681,7 @@ Es ist Zeit, daß wir uns um das Wesen dieser Kultur kümmern, deren Glückswert
 <!-- gw-order: 58 -->
 <!-- gw-type: body -->
 
-Der Eingang ist leicht: Als kulturell anerkennen wir alle Tätigkeiten und Werte, die dem Menschen nützen, indem sie ihm die Erde dienstbar machen, ihn gegen die Gewalt der Naturkräfte schützen u. dgl. Über diese Seite des Kulturellen besteht ja am wenigsten Zweifel. Um weit genug zurückzugehen, die ersten kulturellen Taten waren der Gebrauch von Werkzeugen, die Zähmung des Feuers, der Bau von Wohnstätten. Unter ihnen ragt die Zähmung des Feuers als eine ganz außerordentliche, vorbildlose Leistung hervor,[¹](#freud-14-15-0188) mit den anderen schlug der Mensch Wege ein, die er seither immer weiter verfolgt hat, zu denen die Anregung leicht zu erraten ist. Mit all seinen Werkzeugen vervollkommnet der Mensch seine Organe — die motorischen wie die sensorischen — oder räumt die Schranken für ihre Leistung weg. Die Motoren stellen ihm riesige Kräfte zur Verfügung, die er wie seine Muskeln in beliebige Richtungen schicken kann, das Schiff und das Flugzeug machen, daß weder Wasser noch Luft seine Fortbewegung hindern können. Mit der Brille korrigiert er die Mängel der Linse in seinem Auge, mit dem Fernrohr schaut er in entfernte Weiten, mit dem Mikroskop überwindet er die Grenzen der Sichtbarkeit, die durch den Bau seiner Netzhaut abgesteckt werden. In der photographischen Kamera hat er ein Instrument geschaffen, das die flüchtigen Seheindrücke festhält, was ihm die Grammophonplatte für die ebenso vergänglichen. Schalleindrücke leisten muß, beides im Grunde Materialisationen des ihm gegebenen Vermögens der Erinnerung, seines Gedächtnisses. Mit Hilfe des Telephons hört er aus Entfernungen, die selbst das Märchen als unerreichbar respektieren würde; die Schrift ist ursprünglich die Sprache des Abwesenden, das Wohnhaus ein Ersatz für den Mutterleib, die erste, wahrscheinlich noch immer ersehnte Behausung, in der man sicher war und sich so wohl fühlte.
+Der Eingang ist leicht: Als kulturell anerkennen wir alle Tätigkeiten und Werte, die dem Menschen nützen, indem sie ihm die Erde dienstbar machen, ihn gegen die Gewalt der Naturkräfte schützen u. dgl. Über diese Seite des Kulturellen besteht ja am wenigsten Zweifel. Um weit genug zurückzugehen, die ersten kulturellen Taten waren der Gebrauch von Werkzeugen, die Zähmung des Feuers, der Bau von Wohnstätten. Unter ihnen ragt die Zähmung des Feuers als eine ganz außerordentliche, vorbildlose Leistung hervor,[¹²](#freud-14-15-0188) mit den anderen schlug der Mensch Wege ein, die er seither immer weiter verfolgt hat, zu denen die Anregung leicht zu erraten ist. Mit all seinen Werkzeugen vervollkommnet der Mensch seine Organe — die motorischen wie die sensorischen — oder räumt die Schranken für ihre Leistung weg. Die Motoren stellen ihm riesige Kräfte zur Verfügung, die er wie seine Muskeln in beliebige Richtungen schicken kann, das Schiff und das Flugzeug machen, daß weder Wasser noch Luft seine Fortbewegung hindern können. Mit der Brille korrigiert er die Mängel der Linse in seinem Auge, mit dem Fernrohr schaut er in entfernte Weiten, mit dem Mikroskop überwindet er die Grenzen der Sichtbarkeit, die durch den Bau seiner Netzhaut abgesteckt werden. In der photographischen Kamera hat er ein Instrument geschaffen, das die flüchtigen Seheindrücke festhält, was ihm die Grammophonplatte für die ebenso vergänglichen. Schalleindrücke leisten muß, beides im Grunde Materialisationen des ihm gegebenen Vermögens der Erinnerung, seines Gedächtnisses. Mit Hilfe des Telephons hört er aus Entfernungen, die selbst das Märchen als unerreichbar respektieren würde; die Schrift ist ursprünglich die Sprache des Abwesenden, das Wohnhaus ein Ersatz für den Mutterleib, die erste, wahrscheinlich noch immer ersehnte Behausung, in der man sicher war und sich so wohl fühlte.
 
 <!-- id: freud-14-15-0188 -->
 
@@ -669,9 +691,11 @@ Der Eingang ist leicht: Als kulturell anerkennen wir alle Tätigkeiten und Werte
 <!-- gw-status: collated -->
 <!-- gw-order: 59 -->
 <!-- gw-note-anchor: freud-14-15-0060 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0060) Psychoanalytisches Material, unvollständig, nicht sicher deutbar, läßt doch wenigstens eine — phantastisch klingende — Vermutung über den Ursprung dieser menschlichen Großtat zu. Als wäre der Urmensch gewohnt gewesen, wenn er dem Feuer begegnete, eine infantile Lust an ihm zu befriedigen, indem er es durch seinen Harnstrahl auslöschte. An der ursprünglichen phallischen Auffassung der züngelnden, sich in die Höhe reckenden Flamme kann nach vorhandenen Sagen kein Zweifel sein. Das Feuerlöschen durch Urinieren — auf das noch die späten Riesenkinder Gulliver in Liliput und Rabelais' Gargantua zurückgreifen — war also wie ein sexueller Akt mit einem Mann, ein Genuß der männlichen Potenz im homosexuellen Wettkampf. Wer zuerst auf diese Lust verzichtete, das Feuer verschonte, konnte es mit sich forttragen und in seinen Dienst zwingen. Dadurch daß er das Feuer seiner eigenen sexuellen Erregung dämpfte, hatte er die Naturkraft des Feuers gezähmt. Diese große kulturelle Eroberung wäre also der Lohn für einen Triebverzicht. Und weiter, als hätte man das Weib zur Hüterin des auf dem häuslichen Herd gefangengehaltenen Feuers bestellt, weil ihr anatomischer Bau es ihr verbietet, einer solchen Lustversuchung nachzugeben. Es ist auch bemerkenswert, wie regelmäßig die analytischen Erfahrungen den Zusammenhang von Ehrgeiz, Feuer und Harnerotik bezeugen.
+> [12)](#freud-14-15-0060) Psychoanalytisches Material, unvollständig, nicht sicher deutbar, läßt doch wenigstens eine — phantastisch klingende — Vermutung über den Ursprung dieser menschlichen Großtat zu. Als wäre der Urmensch gewohnt gewesen, wenn er dem Feuer begegnete, eine infantile Lust an ihm zu befriedigen, indem er es durch seinen Harnstrahl auslöschte. An der ursprünglichen phallischen Auffassung der züngelnden, sich in die Höhe reckenden Flamme kann nach vorhandenen Sagen kein Zweifel sein. Das Feuerlöschen durch Urinieren — auf das noch die späten Riesenkinder Gulliver in Liliput und Rabelais' Gargantua zurückgreifen — war also wie ein sexueller Akt mit einem Mann, ein Genuß der männlichen Potenz im homosexuellen Wettkampf. Wer zuerst auf diese Lust verzichtete, das Feuer verschonte, konnte es mit sich forttragen und in seinen Dienst zwingen. Dadurch daß er das Feuer seiner eigenen sexuellen Erregung dämpfte, hatte er die Naturkraft des Feuers gezähmt. Diese große kulturelle Eroberung wäre also der Lohn für einen Triebverzicht. Und weiter, als hätte man das Weib zur Hüterin des auf dem häuslichen Herd gefangengehaltenen Feuers bestellt, weil ihr anatomischer Bau es ihr verbietet, einer solchen Lustversuchung nachzugeben. Es ist auch bemerkenswert, wie regelmäßig die analytischen Erfahrungen den Zusammenhang von Ehrgeiz, Feuer und Harnerotik bezeugen.
 
 <!-- id: freud-14-15-0061 -->
 
@@ -748,7 +772,7 @@ Die individuelle Freiheit ist kein Kulturgut. Sie war am größten vor jeder Kul
 <!-- gw-order: 66 -->
 <!-- gw-type: body -->
 
-Indem wir uns vom gemeinen Empfinden sagen ließen, welche Züge im Leben der Menschen kulturell zu nennen sind, haben wir einen deutlichen Eindruck vom Gesamtbild der Kultur bekommen, freilich zunächst nichts erfahren, was nicht allgemein bekannt ist. Dabei haben wir uns gehütet, dem Vorurteil beizustimmen, Kultur sei gleichbedeutend mit Vervollkommnung, sei der Weg zur Vollkommenheit, die dem Menschen vorgezeichnet ist. Nun aber drängt sich uns eine Auffassung auf, die vielleicht anderswohin führt. Die Kulturentwicklung erscheint uns als ein eigenartiger Prozeß, der über die Menschheit abläuft, an dem uns manches wie vertraut anmutet. Diesen Prozeß können wir durch die Veränderungen charakterisieren, die er mit den bekannten menschlichen Triebanlagen vornimmt, deren Befriedigung doch die ökonomische Aufgabe unseres Lebens ist. Einige dieser Triebe werden in solcher Weise aufgezehrt, daß an ihrer Stelle etwas auftritt, was wir beim Einzelindividuum als Charaktereigenschaft beschreiben. Das merkwürdigste Beispiel dieses Vorganges haben wir an der Analerotik des jugendlichen Menschen gefunden. Sein ursprüngliches Interesse an der Exkretionsfunktion, ihren Organen und Produkten wandelt sich im Lauf des Wachstums in die Gruppe von Eigenschaften um, die uns als Sparsamkeit, Sinn für Ordnung und Reinlichkeit bekannt sind, die, an und für sich wertvoll und willkommen, sich zu auffälliger Vorherrschaft steigern können und dann das ergeben, was man den Analcharakter heißt. Wie das zugeht, wissen wir nicht, an der Richtigkeit dieser Auffassung ist kein Zweifel.[¹](#freud-14-15-0189) Nun haben wir gefunden, daß Ordnung und Reinlichkeit wesentliche Kulturansprüche sind, obgleich ihre Lebensnotwendigkeit nicht gerade einleuchtet, ebensowenig wie ihre Eignung als Genußquellen. An dieser Stelle mußte sich uns die Ähnlichkeit des Kulturprozesses mit der Libidoentwicklung des Einzelnen zuerst aufdrängen. Andere Triebe werden dazu veranlaßt, die Bedingungen ihrer Befriedigung zu verschieben, auf andere Wege zu verlegen, was in den meisten Fällen mit der uns wohlbekannten Sublimierung (der Triebziele) zusammenfällt, in anderen sich noch von ihr sondern läßt. Die Triebsublimierung ist ein besonders hervorstechender Zug der Kulturentwicklung, sie macht es möglich, daß höhere psychische Tätigkeiten, wissenschaftliche, künstlerische, ideologische, eine so bedeutsame Rolle im Kulturleben spielen. Wenn man dem ersten Eindruck nachgibt, ist man versucht zu sagen, die Sublimierung sei überhaupt ein von der Kultur erzwungenes Triebschicksal. Aber man tut besser, sich das noch länger zu überlegen. Drittens endlich, und das scheint das Wichtigste, ist es unmöglich zu übersehen, in welchem Ausmaß die Kultur auf Triebverzicht aufgebaut ist, wie sehr sie gerade die Nichtbefriedigung (Unterdrückung, Verdrängung oder sonst etwas?) von mächtigen Trieben zur Voraussetzung hat. Diese „Kulturversagung“ beherrscht das große Gebiet der sozialen Beziehungen der Menschen; wir wissen bereits, sie ist die Ursache der Feindseligkeit, gegen die alle Kulturen zu kämpfen haben. Sie wird auch an unsere wissenschaftliche Arbeit schwere Anforderungen stellen, wir haben da viel Aufklärung zu geben. Es ist nicht leicht zu verstehen, wie man es möglich macht, einem Trieb die Befriedigung zu entziehen. Es ist gar nicht so ungefährlich; wenn man es nicht ökonomisch kompensiert, kann man sich auf ernste Störungen gefaßt machen..
+Indem wir uns vom gemeinen Empfinden sagen ließen, welche Züge im Leben der Menschen kulturell zu nennen sind, haben wir einen deutlichen Eindruck vom Gesamtbild der Kultur bekommen, freilich zunächst nichts erfahren, was nicht allgemein bekannt ist. Dabei haben wir uns gehütet, dem Vorurteil beizustimmen, Kultur sei gleichbedeutend mit Vervollkommnung, sei der Weg zur Vollkommenheit, die dem Menschen vorgezeichnet ist. Nun aber drängt sich uns eine Auffassung auf, die vielleicht anderswohin führt. Die Kulturentwicklung erscheint uns als ein eigenartiger Prozeß, der über die Menschheit abläuft, an dem uns manches wie vertraut anmutet. Diesen Prozeß können wir durch die Veränderungen charakterisieren, die er mit den bekannten menschlichen Triebanlagen vornimmt, deren Befriedigung doch die ökonomische Aufgabe unseres Lebens ist. Einige dieser Triebe werden in solcher Weise aufgezehrt, daß an ihrer Stelle etwas auftritt, was wir beim Einzelindividuum als Charaktereigenschaft beschreiben. Das merkwürdigste Beispiel dieses Vorganges haben wir an der Analerotik des jugendlichen Menschen gefunden. Sein ursprüngliches Interesse an der Exkretionsfunktion, ihren Organen und Produkten wandelt sich im Lauf des Wachstums in die Gruppe von Eigenschaften um, die uns als Sparsamkeit, Sinn für Ordnung und Reinlichkeit bekannt sind, die, an und für sich wertvoll und willkommen, sich zu auffälliger Vorherrschaft steigern können und dann das ergeben, was man den Analcharakter heißt. Wie das zugeht, wissen wir nicht, an der Richtigkeit dieser Auffassung ist kein Zweifel.[¹³](#freud-14-15-0189) Nun haben wir gefunden, daß Ordnung und Reinlichkeit wesentliche Kulturansprüche sind, obgleich ihre Lebensnotwendigkeit nicht gerade einleuchtet, ebensowenig wie ihre Eignung als Genußquellen. An dieser Stelle mußte sich uns die Ähnlichkeit des Kulturprozesses mit der Libidoentwicklung des Einzelnen zuerst aufdrängen. Andere Triebe werden dazu veranlaßt, die Bedingungen ihrer Befriedigung zu verschieben, auf andere Wege zu verlegen, was in den meisten Fällen mit der uns wohlbekannten Sublimierung (der Triebziele) zusammenfällt, in anderen sich noch von ihr sondern läßt. Die Triebsublimierung ist ein besonders hervorstechender Zug der Kulturentwicklung, sie macht es möglich, daß höhere psychische Tätigkeiten, wissenschaftliche, künstlerische, ideologische, eine so bedeutsame Rolle im Kulturleben spielen. Wenn man dem ersten Eindruck nachgibt, ist man versucht zu sagen, die Sublimierung sei überhaupt ein von der Kultur erzwungenes Triebschicksal. Aber man tut besser, sich das noch länger zu überlegen. Drittens endlich, und das scheint das Wichtigste, ist es unmöglich zu übersehen, in welchem Ausmaß die Kultur auf Triebverzicht aufgebaut ist, wie sehr sie gerade die Nichtbefriedigung (Unterdrückung, Verdrängung oder sonst etwas?) von mächtigen Trieben zur Voraussetzung hat. Diese „Kulturversagung“ beherrscht das große Gebiet der sozialen Beziehungen der Menschen; wir wissen bereits, sie ist die Ursache der Feindseligkeit, gegen die alle Kulturen zu kämpfen haben. Sie wird auch an unsere wissenschaftliche Arbeit schwere Anforderungen stellen, wir haben da viel Aufklärung zu geben. Es ist nicht leicht zu verstehen, wie man es möglich macht, einem Trieb die Befriedigung zu entziehen. Es ist gar nicht so ungefährlich; wenn man es nicht ökonomisch kompensiert, kann man sich auf ernste Störungen gefaßt machen..
 
 <!-- id: freud-14-15-0189 -->
 
@@ -758,9 +782,11 @@ Indem wir uns vom gemeinen Empfinden sagen ließen, welche Züge im Leben der Me
 <!-- gw-status: collated -->
 <!-- gw-order: 67 -->
 <!-- gw-note-anchor: freud-14-15-0067 -->
+<!-- gw-note-number: 13 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0067) S. Charakter und Analerotik, 1908 (Ges. Werke, Bd. VII) und zahlreiche weitere Beiträge von E. Jones u. a.
+> [13)](#freud-14-15-0067) S. Charakter und Analerotik, 1908 (Ges. Werke, Bd. VII) und zahlreiche weitere Beiträge von E. Jones u. a.
 
 <!-- id: freud-14-15-0068 -->
 
@@ -804,7 +830,7 @@ Diese Aufgabe scheint übergroß, man darf seine Verzagtheit eingestehen. Hier d
 <!-- gw-order: 71 -->
 <!-- gw-type: body -->
 
-Nachdem der Urmensch entdeckt hatte, daß es — wörtlich so verstanden — in seiner Hand lag, sein Los auf der Erde durch Arbeit zu verbessern, konnte es ihm nicht gleichgültig sein, ob ein Anderer mit oder gegen ihn arbeitete. Der Andere gewann für ihn den Wert des Mitarbeiters, mit dem zusammen zu leben nützlich war. Noch vorher, in seiner affenähnlichen Vorzeit, hatte er die Gewohnheit angenommen, Familien zu bilden; die Mitglieder der Familie waren wahrscheinlich seine ersten Helfer. Vermutlich hing die Gründung der Familie damit zusammen, daß das Bedürfnis genitaler Befriedigung nicht mehr wie ein Gast auftrat, der plötzlich bei einem erscheint und nach seiner Abreise lange nichts mehr von sich hören läßt, sondern sich als Dauermieter beim Einzelnen niederließ. Damit bekam das Männchen ein Motiv, das Weib oder allgemeiner: die Sexualobjekte bei sich zu behalten; die Weibchen, die sich von ihren hilflosen Jungen nicht trennen wollten, mußten auch in deren Interesse beim stärkeren Männchen bleiben.[¹](#freud-14-15-0191) In dieser primitiven Familie vermissen wir noch einen wesentlichen Zug der Kultur; die Willkür des Oberhauptes und Vaters war unbeschränkt. In „Totem und Tabu“ habe ich versucht, den Weg aufzuzeigen, der von dieser Familie zur nächsten Stufe des Zusammenlebens in Form der Brüderbünde führte. Bei der Überwältigung des Vaters hatten die Söhne die Erfahrung gemacht, daß eine Vereinigung stärker sein kann als der Einzelne. Die totemistische Kultur ruht auf den Einschränkungen, die sie zur Aufrechthaltung des neuen Zustandes einander auferlegen mußten. Die Tabuvorschriften waren das erste „Recht“. Das Zusammenleben der Menschen war also zweifach begründet durch den Zwang zur Arbeit, den die äußere Not schuf, und durch die Macht der Liebe, die von Seiten des Mannes das Sexualobjekt im Weibe, von Seiten des Weibes das von ihr abgelöste Teilstück des Kindes nicht entbehren wollte. Eros und Ananke sind auch die Eltern der menschlichen Kultur geworden. Der erste Kulturerfolg war, daß nun auch eine größere Anzahl von Menschen in Gemeinschaft bleiben konnten. Und da beide großen Mächte dabei zusammenwirkten, könnte man erwarten, daß sich die weitere Entwicklung glatt vollziehen würde, zu immer besserer Beherrschung der Außenwelt wie zur weiteren Ausdehnung der von der Gemeinschaft umfaßten Menschenzahl. Man versteht auch nicht leicht, wie diese Kultur auf ihre Teilnehmer anders als beglückend wirken kann.
+Nachdem der Urmensch entdeckt hatte, daß es — wörtlich so verstanden — in seiner Hand lag, sein Los auf der Erde durch Arbeit zu verbessern, konnte es ihm nicht gleichgültig sein, ob ein Anderer mit oder gegen ihn arbeitete. Der Andere gewann für ihn den Wert des Mitarbeiters, mit dem zusammen zu leben nützlich war. Noch vorher, in seiner affenähnlichen Vorzeit, hatte er die Gewohnheit angenommen, Familien zu bilden; die Mitglieder der Familie waren wahrscheinlich seine ersten Helfer. Vermutlich hing die Gründung der Familie damit zusammen, daß das Bedürfnis genitaler Befriedigung nicht mehr wie ein Gast auftrat, der plötzlich bei einem erscheint und nach seiner Abreise lange nichts mehr von sich hören läßt, sondern sich als Dauermieter beim Einzelnen niederließ. Damit bekam das Männchen ein Motiv, das Weib oder allgemeiner: die Sexualobjekte bei sich zu behalten; die Weibchen, die sich von ihren hilflosen Jungen nicht trennen wollten, mußten auch in deren Interesse beim stärkeren Männchen bleiben.[¹⁴](#freud-14-15-0191) In dieser primitiven Familie vermissen wir noch einen wesentlichen Zug der Kultur; die Willkür des Oberhauptes und Vaters war unbeschränkt. In „Totem und Tabu“ habe ich versucht, den Weg aufzuzeigen, der von dieser Familie zur nächsten Stufe des Zusammenlebens in Form der Brüderbünde führte. Bei der Überwältigung des Vaters hatten die Söhne die Erfahrung gemacht, daß eine Vereinigung stärker sein kann als der Einzelne. Die totemistische Kultur ruht auf den Einschränkungen, die sie zur Aufrechthaltung des neuen Zustandes einander auferlegen mußten. Die Tabuvorschriften waren das erste „Recht“. Das Zusammenleben der Menschen war also zweifach begründet durch den Zwang zur Arbeit, den die äußere Not schuf, und durch die Macht der Liebe, die von Seiten des Mannes das Sexualobjekt im Weibe, von Seiten des Weibes das von ihr abgelöste Teilstück des Kindes nicht entbehren wollte. Eros und Ananke sind auch die Eltern der menschlichen Kultur geworden. Der erste Kulturerfolg war, daß nun auch eine größere Anzahl von Menschen in Gemeinschaft bleiben konnten. Und da beide großen Mächte dabei zusammenwirkten, könnte man erwarten, daß sich die weitere Entwicklung glatt vollziehen würde, zu immer besserer Beherrschung der Außenwelt wie zur weiteren Ausdehnung der von der Gemeinschaft umfaßten Menschenzahl. Man versteht auch nicht leicht, wie diese Kultur auf ihre Teilnehmer anders als beglückend wirken kann.
 
 <!-- id: freud-14-15-0191 -->
 
@@ -814,28 +840,20 @@ Nachdem der Urmensch entdeckt hatte, daß es — wörtlich so verstanden — in 
 <!-- gw-status: collated -->
 <!-- gw-order: 72 -->
 <!-- gw-note-anchor: freud-14-15-0073 -->
+<!-- gw-note-number: 14 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0073) Die organische Periodizität des Sexualvorgangs ist zwar erhalten geblieben, aber ihr Einfluß auf die psychische Sexualerregung hat sich eher ins Gegenteil verkehrt. Diese Veränderung hängt am ehesten zusammen mit dem Zurücktreten der Geruchsreize, durch welche der Menstruationsvorgang auf die männliche Psyche einwirkte. Deren Rolle wurde von Gesichtserregungen übernommen, die im Gegensatz zu den intermittierenden Geruchsreizen eine permanente Wirkung unterhalten konnten. Das Tabu der Menstruation entstammt dieser „organischen Verdrängung“ als Abwehr einer überwundenen Entwicklungsphase; alle anderen Motivierungen sind wahrscheinlich sekundärer Natur. (Vgl. C. D. Daly, Hindumythologie und Kastrationskomplex, Imago XIII, 1927.) Dieser Vorgang wiederholt sich auf anderem Niveau, wenn die Götter einer überholten Kulturperiode zu Dämonen werden. Das Zurücktreten der Geruchsreize scheint aber selbst Folge der Abwendung des Menschen von der Erde, des Entschlusses zum aufrechten Gang, der nun die bisher gedeckten Genitalien sichtbar und schutzbedürftig macht und so das Schämen hervorruft. Am Beginne des verhängnisvollen Kulturprozesses stünde also die Aufrichtung des Menschen. Die Verkettung läuft von hier aus über die Entwertung der Geruchsreize und die Isolierung der Periode zum Übergewicht der Gesichtsreize, Sichtbarwerden der Genitalien, weiter zur Kontinuität der Sexualerregung, Gründung der Familie und damit zur Schwelle der menschlichen Kultur. Dies ist nur eine theoretische Spekulation, aber wichtig genug, um eine exakte Nachprüfung an den Lebensverhältnissen der dem Menschen nahestehenden Tiere zu verdienen.
-
-<!-- gw-navigation -->
-[↪](#freud-14-15-0082)
-
-<!-- id: freud-14-15-0082 -->
-
-<a id="freud-14-15-0082"></a>
-
-<!-- gw-pages: 459 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 73 -->
-<!-- gw-note-anchor: freud-14-15-0073 -->
-<!-- gw-note-head: freud-14-15-0191 -->
-<!-- gw-type: note -->
-
-> Auch in dem Kulturstreben nach Reinlichkeit, das in hygienischen Rücksichten eine nachträgliche Rechtfertigung findet, aber sich bereits vor dieser Einsicht geäußert hat, ist ein soziales Moment unverkennbar. Der Antrieb zur Reinlichkeit entspringt dem Drang nach Beseitigung der Exkremente, die der Sinneswahrnehmung unangenehm geworden sind. Wir wissen, daß es in der Kinderstube anders ist. Die Exkremente erregen beim Kinde keinen Abscheu, erscheinen ihm als losgelöster Teil seines Körpers wertvoll. Die Erziehung dringt hier besonders energisch auf die Beschleunigung des bevorstehenden Entwicklungsganges, der die Exkremente wertlos, ekelhaft, abscheulich und verwerflich machen soll. Eine solche Umwertung wäre kaum möglich, wenn diese dem Körper entzogenen Stoffe nicht durch ihre starken Gerüche verurteilt wären, an dem Schicksal teilzunehmen, das nach der Aufrichtung des Menschen vom Boden den Geruchsreizen vorbehalten ist. Die Analerotik erliegt also zunächst der „organischen Verdrängung“, die den Weg zur Kultur gebahnt hat. Der soziale Faktor, der die weitere Umwandlung der Analerotik besorgt, bezeugt sich durch die Tatsache, daß trotz aller Entwicklungsfortschritte dem Menschen der Geruch der eigenen Exkremente kaum anstößig ist, immer nur der der Ausscheidungen des Anderen. Der Unreinliche, d. h. der, der seine Exkremente nicht verbirgt, beleidigt also den Anderen, zeigt keine Rücksicht für ihn, und dasselbe besagen ja auch die kräftigsten, gebräuchlichsten Beschimpfungen. Es wäre auch unverständlich, daß der Mensch den Namen seines treuesten Freundes in der Tierwelt als Schimpfwort verwendet, wenn der Hund nicht durch zwei Eigenschaften die Verachtung des Menschen auf sich zöge, daß er ein Geruchstier ist, das sich vor Exkrementen nicht scheut, und daß er sich seiner sexuellen Funktionen nicht schämt.
-
-<!-- gw-navigation -->
-[↩](#freud-14-15-0191)
+> [14)](#freud-14-15-0073) Die organische Periodizität des Sexualvorgangs ist zwar erhalten geblieben, aber ihr Einfluß auf die psychische Sexualerregung hat sich eher ins Gegenteil verkehrt. Diese Veränderung hängt am ehesten zusammen mit dem Zurücktreten der Geruchsreize, durch welche der Menstruationsvorgang auf die männliche Psyche einwirkte. Deren Rolle wurde von Gesichtserregungen übernommen, die im Gegensatz zu den intermittierenden Geruchsreizen eine permanente Wirkung unterhalten konnten. Das Tabu der Menstruation entstammt dieser „organischen Verdrängung“ als Abwehr einer überwundenen Entwicklungsphase; alle anderen Motivierungen sind wahrscheinlich sekundärer Natur. (Vgl. C. D. Daly, Hindumythologie und Kastrationskomplex, Imago XIII, 1927.) Dieser Vorgang wiederholt sich auf anderem Niveau, wenn die Götter einer überholten Kulturperiode zu Dämonen werden. Das Zurücktreten der Geruchsreize scheint aber selbst Folge der Abwendung des Menschen von der Erde, des Entschlusses zum aufrechten Gang, der nun die bisher gedeckten Genitalien sichtbar und schutzbedürftig macht und so das Schämen hervorruft. Am Beginne des verhängnisvollen Kulturprozesses stünde also die Aufrichtung des Menschen. Die Verkettung läuft von hier aus über die Entwertung der Geruchsreize und die Isolierung der Periode zum Übergewicht der Gesichtsreize, Sichtbarwerden der Genitalien, weiter zur Kontinuität der Sexualerregung, Gründung der Familie und damit zur Schwelle der menschlichen Kultur. Dies ist nur eine theoretische Spekulation, aber wichtig genug, um eine exakte Nachprüfung an den Lebensverhältnissen der dem Menschen nahestehenden Tiere zu verdienen.
+>
+> <!-- id: freud-14-15-0082 -->
+> <!-- gw-pages: 459 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 73 -->
+> <!-- gw-note-anchor: freud-14-15-0073 -->
+> <!-- gw-note-head: freud-14-15-0191 -->
+> <!-- gw-type: note -->
+> <a id="freud-14-15-0082"></a>Auch in dem Kulturstreben nach Reinlichkeit, das in hygienischen Rücksichten eine nachträgliche Rechtfertigung findet, aber sich bereits vor dieser Einsicht geäußert hat, ist ein soziales Moment unverkennbar. Der Antrieb zur Reinlichkeit entspringt dem Drang nach Beseitigung der Exkremente, die der Sinneswahrnehmung unangenehm geworden sind. Wir wissen, daß es in der Kinderstube anders ist. Die Exkremente erregen beim Kinde keinen Abscheu, erscheinen ihm als losgelöster Teil seines Körpers wertvoll. Die Erziehung dringt hier besonders energisch auf die Beschleunigung des bevorstehenden Entwicklungsganges, der die Exkremente wertlos, ekelhaft, abscheulich und verwerflich machen soll. Eine solche Umwertung wäre kaum möglich, wenn diese dem Körper entzogenen Stoffe nicht durch ihre starken Gerüche verurteilt wären, an dem Schicksal teilzunehmen, das nach der Aufrichtung des Menschen vom Boden den Geruchsreizen vorbehalten ist. Die Analerotik erliegt also zunächst der „organischen Verdrängung“, die den Weg zur Kultur gebahnt hat. Der soziale Faktor, der die weitere Umwandlung der Analerotik besorgt, bezeugt sich durch die Tatsache, daß trotz aller Entwicklungsfortschritte dem Menschen der Geruch der eigenen Exkremente kaum anstößig ist, immer nur der der Ausscheidungen des Anderen. Der Unreinliche, d. h. der, der seine Exkremente nicht verbirgt, beleidigt also den Anderen, zeigt keine Rücksicht für ihn, und dasselbe besagen ja auch die kräftigsten, gebräuchlichsten Beschimpfungen. Es wäre auch unverständlich, daß der Mensch den Namen seines treuesten Freundes in der Tierwelt als Schimpfwort verwendet, wenn der Hund nicht durch zwei Eigenschaften die Verachtung des Menschen auf sich zöge, daß er ein Geruchstier ist, das sich vor Exkrementen nicht scheut, und daß er sich seiner sexuellen Funktionen nicht schämt.
 
 <!-- id: freud-14-15-0074 -->
 
@@ -912,7 +930,7 @@ Von Seiten der Kultur ist die Tendenz zur Einschränkung des Sexuallebens nicht 
 <!-- gw-order: 80 -->
 <!-- gw-type: body -->
 
-Das ist natürlich ein Extrem. Es ist bekannt, daß es sich als undurchführbar, selbst für kürzere Zeiten, erwiesen hat. Nur die Schwächlinge haben sich einem so weitgehenden Einbruch in ihre Sexualfreiheit gefügt, stärkere Naturen nur unter einer kompensierenden Bedingung, von der später die Rede sein kann. Die Kulturgesellschaft hat sich genötigt gesehen, viele Überschreitungen stillschweigend zuzulassen, die sie nach ihren Satzungen hätte verfolgen müssen. Doch darf man nicht nach der anderen Seite irregehen und annehmen, eine solche kulturelle Einstellung sei überhaupt harmlos, weil sie nicht alle ihre Absichten erreiche. Das Sexualleben des Kulturmenschen ist doch schwer geschädigt, es macht mitunter den Eindruck einer in Rückbildung befindlichen Funktion, wie unser Gebiß und unsere Kopfhaare als Organe zu sein scheinen. Man hat wahrscheinlich ein Recht anzunehmen, daß seine Bedeutung als Quelle von Glücksempfindungen, also in der Erfüllung unseres Lebenszweckes, empfindlich nachgelassen hat.[¹](#freud-14-15-0192) Manchmal glaubt man zu erkennen, es sei nicht allein der Druck der Kultur, sondern etwas am Wesen der Funktion selbst versage uns die volle Befriedigung und dränge uns auf andere Wege. Es mag ein Irrtum sein, es ist schwer zu entscheiden.[²](#freud-14-15-0193)
+Das ist natürlich ein Extrem. Es ist bekannt, daß es sich als undurchführbar, selbst für kürzere Zeiten, erwiesen hat. Nur die Schwächlinge haben sich einem so weitgehenden Einbruch in ihre Sexualfreiheit gefügt, stärkere Naturen nur unter einer kompensierenden Bedingung, von der später die Rede sein kann. Die Kulturgesellschaft hat sich genötigt gesehen, viele Überschreitungen stillschweigend zuzulassen, die sie nach ihren Satzungen hätte verfolgen müssen. Doch darf man nicht nach der anderen Seite irregehen und annehmen, eine solche kulturelle Einstellung sei überhaupt harmlos, weil sie nicht alle ihre Absichten erreiche. Das Sexualleben des Kulturmenschen ist doch schwer geschädigt, es macht mitunter den Eindruck einer in Rückbildung befindlichen Funktion, wie unser Gebiß und unsere Kopfhaare als Organe zu sein scheinen. Man hat wahrscheinlich ein Recht anzunehmen, daß seine Bedeutung als Quelle von Glücksempfindungen, also in der Erfüllung unseres Lebenszweckes, empfindlich nachgelassen hat.[¹⁵](#freud-14-15-0192) Manchmal glaubt man zu erkennen, es sei nicht allein der Druck der Kultur, sondern etwas am Wesen der Funktion selbst versage uns die volle Befriedigung und dränge uns auf andere Wege. Es mag ein Irrtum sein, es ist schwer zu entscheiden.[¹⁶](#freud-14-15-0193)
 
 <!-- id: freud-14-15-0192 -->
 
@@ -922,9 +940,11 @@ Das ist natürlich ein Extrem. Es ist bekannt, daß es sich als undurchführbar,
 <!-- gw-status: collated -->
 <!-- gw-order: 81 -->
 <!-- gw-note-anchor: freud-14-15-0080 -->
+<!-- gw-note-number: 15 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0080) Unter den Dichtungen des feinsinnigen Engländers J. Galsworthy, der sich heute allgemeiner Anerkennung erfreut, schätzte ich früh eine kleine Geschichte, betitelt: „The Appletree“. Sie zeigt in eindringlicher Weise, wie im Leben des heutigen Kulturmenschen für die einfache, natürliche Liebe zweier Menschenkinder kein Raum mehr ist.
+> [15)](#freud-14-15-0080) Unter den Dichtungen des feinsinnigen Engländers J. Galsworthy, der sich heute allgemeiner Anerkennung erfreut, schätzte ich früh eine kleine Geschichte, betitelt: „The Appletree“. Sie zeigt in eindringlicher Weise, wie im Leben des heutigen Kulturmenschen für die einfache, natürliche Liebe zweier Menschenkinder kein Raum mehr ist.
 
 <!-- id: freud-14-15-0193 -->
 
@@ -934,12 +954,20 @@ Das ist natürlich ein Extrem. Es ist bekannt, daß es sich als undurchführbar,
 <!-- gw-status: collated -->
 <!-- gw-order: 82 -->
 <!-- gw-note-anchor: freud-14-15-0080 -->
+<!-- gw-note-number: 16 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-14-15-0080) Folgende Bemerkungen, um die oben ausgesprochene Vermutung zu stützen: Auch der Mensch ist ein Tierwesen von unzweideutig bisexueller Anlage. Das Individuum entspricht einer Verschmelzung zweier symmetrischer Hälften, von denen nach Ansicht mancher Forscher die eine rein männlich, die andere weiblich ist. Ebensowohl ist es möglich, daß jede Hälfte ursprünglich hermaphroditisch war. Die Geschlechtlichkeit ist eine biologische Tatsache, die, obwohl von außerordentlicher Bedeutung für das Seelenleben, psychologisch schwer zu erfassen ist. Wir sind gewohnt zu sagen: jeder Mensch zeige sowohl männliche als weibliche Triebregungen, Bedürfnisse, Eigenschaften, aber den Charakter des Männlichen und Weiblichen kann zwar die Anatomie, aber nicht die Psychologie aufzeigen. Für sie verblaßt der geschlechtliche Gegensatz zu dem von Aktivität und Passivität, wobei wir allzu unbedenklich die Aktivität mit der Männlichkeit, die Passivität mit der Weiblichkeit zusammenfallen lassen, was sich in der Tierreihe keineswegs ausnahmslos bestätigt. Die Lehre von der Bisexualität liegt noch sehr im Dunkeln, und daß sie noch keine Verknüpfung mit der Trieblehre gefunden hat, müssen wir in der Psychoanalyse als schwere Störung verspüren. Wie dem auch sein mag, wenn wir als tatsächlich annehmen, daß der Einzelne in seinem Sexualleben männliche wie weibliche Wünsche befriedigen will, sind wir für die Möglichkeit vorbereitet, daß diese Ansprüche nicht durch das nämliche Objekt erfüllt werden und daß sie einander stören, wenn es nicht gelingt, sie auseinander zu halten und jede Regung in eine besondere, ihr angemessene Bahn zu leiten. Eine andere Schwierigkeit ergibt sich daraus, daß der erotischen Beziehung außer der ihr eigenen sadistischen Komponente so häufig ein Betrag von direkter Aggressionsneigung beigesellt ist. Das Liebesobjekt wird diesen Komplikationen nicht immer soviel Verständnis und Toleranz entgegenbringen, wie jene Bäuerin, die sich beklagt, daß ihr Mann sie nicht mehr liebt, weil er sie seit einer Woche nicht mehr geprügelt hat.
-
-<!-- gw-navigation -->
-[↪](#freud-14-15-0085)
+> [16)](#freud-14-15-0080) Folgende Bemerkungen, um die oben ausgesprochene Vermutung zu stützen: Auch der Mensch ist ein Tierwesen von unzweideutig bisexueller Anlage. Das Individuum entspricht einer Verschmelzung zweier symmetrischer Hälften, von denen nach Ansicht mancher Forscher die eine rein männlich, die andere weiblich ist. Ebensowohl ist es möglich, daß jede Hälfte ursprünglich hermaphroditisch war. Die Geschlechtlichkeit ist eine biologische Tatsache, die, obwohl von außerordentlicher Bedeutung für das Seelenleben, psychologisch schwer zu erfassen ist. Wir sind gewohnt zu sagen: jeder Mensch zeige sowohl männliche als weibliche Triebregungen, Bedürfnisse, Eigenschaften, aber den Charakter des Männlichen und Weiblichen kann zwar die Anatomie, aber nicht die Psychologie aufzeigen. Für sie verblaßt der geschlechtliche Gegensatz zu dem von Aktivität und Passivität, wobei wir allzu unbedenklich die Aktivität mit der Männlichkeit, die Passivität mit der Weiblichkeit zusammenfallen lassen, was sich in der Tierreihe keineswegs ausnahmslos bestätigt. Die Lehre von der Bisexualität liegt noch sehr im Dunkeln, und daß sie noch keine Verknüpfung mit der Trieblehre gefunden hat, müssen wir in der Psychoanalyse als schwere Störung verspüren. Wie dem auch sein mag, wenn wir als tatsächlich annehmen, daß der Einzelne in seinem Sexualleben männliche wie weibliche Wünsche befriedigen will, sind wir für die Möglichkeit vorbereitet, daß diese Ansprüche nicht durch das nämliche Objekt erfüllt werden und daß sie einander stören, wenn es nicht gelingt, sie auseinander zu halten und jede Regung in eine besondere, ihr angemessene Bahn zu leiten. Eine andere Schwierigkeit ergibt sich daraus, daß der erotischen Beziehung außer der ihr eigenen sadistischen Komponente so häufig ein Betrag von direkter Aggressionsneigung beigesellt ist. Das Liebesobjekt wird diesen Komplikationen nicht immer soviel Verständnis und Toleranz entgegenbringen, wie jene Bäuerin, die sich beklagt, daß ihr Mann sie nicht mehr liebt, weil er sie seit einer Woche nicht mehr geprügelt hat.
+>
+> <!-- id: freud-14-15-0085 -->
+> <!-- gw-pages: 466 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 83 -->
+> <!-- gw-note-anchor: freud-14-15-0080 -->
+> <!-- gw-note-head: freud-14-15-0193 -->
+> <!-- gw-type: note -->
+> <a id="freud-14-15-0085"></a>Am tiefsten reicht aber die Vermutung, die an die Ausführungen in der Anmerkung S. 66 anknüpft, daß mit der Aufrichtung des Menschen und der Entwertung des Geruchssinnes die gesamte Sexualität, nicht nur die Analerotik, ein Opfer der organischen Verdrängung zu werden drohte, so daß seither die sexuelle Funktion von einem weiter nicht zu begründenden Widerstreben begleitet wird, das eine volle Befriedigung verhindert und vom Sexualziel wegdrängt zu Sublimierungen und Libidoverschiebungen. Ich weiß, daß Bleuler („Der Sexualwiderstand“. Jahrbuch für psychoanalyt. und psychopathol. Forschungen, Bd. V, 1913) einmal auf das Vorhandensein einer solchen ursprünglichen abweisenden Einstellung zum Sexualleben hingewiesen hat. An der Tatsache des „Inter urinas et faeces nascimur“ nehmen alle Neurotiker und viele außer ihnen Anstoß. Die Genitalien erzeugen auch starke Geruchsempfindungen, die vielen Menschen unerträglich sind und ihnen den Sexualverkehr verleiden. So ergäbe sich als tiefste Wurzel der mit der Kultur fortschreitenden Sexualverdrängung die organische Abwehr der mit dem aufrechten Gang gewonnenen neuen Lebensform gegen die frühere animalische Existenz, ein Resultat wissenschaftlicher Erforschung, das sich in merkwürdiger Weise mit oft laut gewordenen banalen Vorurteilen deckt. Immerhin sind dies derzeit nur ungesicherte, von der Wissenschaft nicht erhärtete Möglichkeiten. Wir wollen auch nicht vergessen, daß trotz der unleugbaren Entwertung der Geruchsreize es selbst in Europa Völker gibt, die die starken, uns so widrigen Genitalgerüche als Reizmittel der Sexualität hochschätzen und auf sie nicht verzichten wollen. (Siehe die folkloristischen Erhebungen auf die „Umfrage“ von Iwan Bloch „Über den Geruchssinn in der vita sexualis" in verschiedenen Jahrgängen der „Anthroprophyteia“ von Friedrich S. Krauß.)
 
 <!-- id: freud-14-15-0194 -->
 
@@ -947,7 +975,7 @@ Das ist natürlich ein Extrem. Es ist bekannt, daß es sich als undurchführbar,
 
 <!-- gw-pages: 466 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 83 -->
+<!-- gw-order: 84 -->
 <!-- gw-type: heading -->
 
 ## V
@@ -958,26 +986,10 @@ Das ist natürlich ein Extrem. Es ist bekannt, daß es sich als undurchführbar,
 
 <!-- gw-pages: 466,467 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 84 -->
+<!-- gw-order: 85 -->
 <!-- gw-type: body -->
 
 Die psychoanalytische Arbeit hat uns gelehrt, daß gerade diese Versagungen des Sexuallebens von den sogenannten Neurotikern nicht vertragen werden. Sie schaffen sich in ihren Symptomen Ersatzbefriedigungen, die aber entweder an sich Leiden schaffen oder Leidensquelle werden, indem sie ihnen Schwierigkeiten mit Umwelt und Gesellschaft bereiten. Das letztere ist leicht verständlich, das andere gibt uns ein neues Rätsel auf. Die Kultur verlangt aber noch andere Opfer als an Sexualbefriedigung.
-
-<!-- id: freud-14-15-0085 -->
-
-<a id="freud-14-15-0085"></a>
-
-<!-- gw-pages: 466 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 85 -->
-<!-- gw-note-anchor: freud-14-15-0080 -->
-<!-- gw-note-head: freud-14-15-0193 -->
-<!-- gw-type: note -->
-
-> Am tiefsten reicht aber die Vermutung, die an die Ausführungen in der Anmerkung S. 66 anknüpft, daß mit der Aufrichtung des Menschen und der Entwertung des Geruchssinnes die gesamte Sexualität, nicht nur die Analerotik, ein Opfer der organischen Verdrängung zu werden drohte, so daß seither die sexuelle Funktion von einem weiter nicht zu begründenden Widerstreben begleitet wird, das eine volle Befriedigung verhindert und vom Sexualziel wegdrängt zu Sublimierungen und Libidoverschiebungen. Ich weiß, daß Bleuler („Der Sexmalwiderstand“. Jahrbuch für psychoanalyt. und psychopathol. Forschungen, Bd. V, 1913) einmal auf das Vorhandensein einer solchen ursprünglichen abweisenden Einstellung zum Sexualleben hingewiesen hat. An der Tatsache des „Inter urinas et faeces nascimur“ nehmen alle Neurotiker und viele außer ihnen Anstoß. Die Genitalien erzeugen auch starke Geruchsempfindungen, die vielen Menschen unerträglich sind und ihnen den Sexualverkehr verleiden. So ergäbe sich als tiefste Wurzel der mit der Kultur fortschreitenden Sexualverdrängung die organische Abwehr der mit dem aufrechten Gang gewonnenen neuen Lebensform gegen die frühere animalische Existenz, ein Resultat wissenschaftlicher Erforschung, das sich in merkwürdiger Weise mit oft laut gewordenen banalen Vorurteilen deckt. Immerhin sind dies derzeit nur ungesicherte, von der Wissenschaft nicht erhärtete Möglichkeiten. Wir wollen auch nicht vergessen, daß trotz der unleugbaren Entwertung der Geruchsreize es selbst in Europa Völker gibt, die die starken, uns so widrigen Genitalgerüche als Reizmittel der Sexualität hochschätzen und auf sie nicht verzichten wollen. (Siehe die folkloristischen Erhebungen auf die „Umfrage“ von Iwan Bloch „Über den Geruchssinn in der vita sexualis" in verschiedenen Jahrgängen der „Anthroprophyteia“ von Friedrich S. Krauß.)
-
-<!-- gw-navigation -->
-[↩](#freud-14-15-0193)
 
 <!-- id: freud-14-15-0088 -->
 
@@ -1021,7 +1033,7 @@ Eine der sogenannten Idealforderungen der Kulturgesellschaft kann uns hier die S
 <!-- gw-order: 89 -->
 <!-- gw-type: body -->
 
-Wenn ich näher zusehe, finde ich noch mehr Schwierigkeiten. Dieser Fremde ist nicht nur im allgemeinen nicht liebenswert, ich muß ehrlich bekennen, er hat mehr Anspruch auf meine Feindseligkeit, sogar auf meinen Haß. Er scheint nicht die mindeste Liebe für mich zu haben, bezeigt mir nicht die geringste Rücksicht. Wenn es ihm einen Nutzen bringt, hat er kein Bedenken, mich zu schädigen, fragt sich dabei auch nicht, ob die Höhe seines Nutzens der Größe des Schadens, den er mir zufügt, entspricht. Ja, er braucht nicht einmal einen Nutzen davon zu haben; wenn er nur irgend eine Lust damit befriedigen kann, macht er sich nichts daraus, mich zu verspotten, zu beleidigen, zu verleumden, seine Macht an mir zu zeigen, und je sicherer er sich fühlt, je hilfloser ich bin, desto sicherer darf ich dies Benehmen gegen mich von ihm erwarten. Wenn er sich anders verhält, wenn er mir als Fremdem Rücksicht und Schonung erweist, bin ich ohnedies, ohne jene Vorschrift, bereit, es ihm in ähnlicher Weise zu vergelten. Ja, wenn jenes großartige Gebot lauten würde: Liebe deinen Nächsten wie dein Nächster dich liebt, dann würde ich nicht widersprechen. Es gibt ein zweites Gebot, das mir noch unfaßbarer scheint und ein noch heftigeres Sträuben in mir entfesselt. Es heißt: Liebe deine Feinde. Wenn ich's recht überlege, habe ich unrecht, es als eine noch stärkere Zumutung abzuweisen. Es ist im Grunde dasselbe.[¹](#freud-14-15-0195)
+Wenn ich näher zusehe, finde ich noch mehr Schwierigkeiten. Dieser Fremde ist nicht nur im allgemeinen nicht liebenswert, ich muß ehrlich bekennen, er hat mehr Anspruch auf meine Feindseligkeit, sogar auf meinen Haß. Er scheint nicht die mindeste Liebe für mich zu haben, bezeigt mir nicht die geringste Rücksicht. Wenn es ihm einen Nutzen bringt, hat er kein Bedenken, mich zu schädigen, fragt sich dabei auch nicht, ob die Höhe seines Nutzens der Größe des Schadens, den er mir zufügt, entspricht. Ja, er braucht nicht einmal einen Nutzen davon zu haben; wenn er nur irgend eine Lust damit befriedigen kann, macht er sich nichts daraus, mich zu verspotten, zu beleidigen, zu verleumden, seine Macht an mir zu zeigen, und je sicherer er sich fühlt, je hilfloser ich bin, desto sicherer darf ich dies Benehmen gegen mich von ihm erwarten. Wenn er sich anders verhält, wenn er mir als Fremdem Rücksicht und Schonung erweist, bin ich ohnedies, ohne jene Vorschrift, bereit, es ihm in ähnlicher Weise zu vergelten. Ja, wenn jenes großartige Gebot lauten würde: Liebe deinen Nächsten wie dein Nächster dich liebt, dann würde ich nicht widersprechen. Es gibt ein zweites Gebot, das mir noch unfaßbarer scheint und ein noch heftigeres Sträuben in mir entfesselt. Es heißt: Liebe deine Feinde. Wenn ich's recht überlege, habe ich unrecht, es als eine noch stärkere Zumutung abzuweisen. Es ist im Grunde dasselbe.[¹⁷](#freud-14-15-0195)
 
 <!-- id: freud-14-15-0195 -->
 
@@ -1031,9 +1043,11 @@ Wenn ich näher zusehe, finde ich noch mehr Schwierigkeiten. Dieser Fremde ist n
 <!-- gw-status: collated -->
 <!-- gw-order: 90 -->
 <!-- gw-note-anchor: freud-14-15-0091 -->
+<!-- gw-note-number: 17 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0091) Ein großer Dichter darf sich gestatten, schwer verpönte psychologische Wahrheiten wenigstens scherzend zum Ausdruck zu bringen. So gesteht H. Heine: „Ich habe die friedlichste Gesinnung. Meine Wünsche sind: eine bescheidene Hütte, ein Strohdach, aber ein gutes Bett, gutes Essen, Milch und Butter, sehr frisch, vor dem Fenster Blumen, vor der Tür einige schöne Bäume, und wenn der liebe Gott mich ganz glücklich machen will, läßt er mich die Freude erleben, daß an diesen Bäumen etwa sechs bis sieben meiner Feinde aufgehängt werden. Mit gerührtem Herzen werde ich ihnen vor ihrem Tode alle Unbill verzeihen, die sie mir im Leben zugefügt — ja, man muß seinen Feinden verzeihen, aber nicht früher, als bis sie gehenkt werden.“ (Heine, Gedanken und Einfälle.)
+> [17)](#freud-14-15-0091) Ein großer Dichter darf sich gestatten, schwer verpönte psychologische Wahrheiten wenigstens scherzend zum Ausdruck zu bringen. So gesteht H. Heine: „Ich habe die friedlichste Gesinnung. Meine Wünsche sind: eine bescheidene Hütte, ein Strohdach, aber ein gutes Bett, gutes Essen, Milch und Butter, sehr frisch, vor dem Fenster Blumen, vor der Tür einige schöne Bäume, und wenn der liebe Gott mich ganz glücklich machen will, läßt er mich die Freude erleben, daß an diesen Bäumen etwa sechs bis sieben meiner Feinde aufgehängt werden. Mit gerührtem Herzen werde ich ihnen vor ihrem Tode alle Unbill verzeihen, die sie mir im Leben zugefügt — ja, man muß seinen Feinden verzeihen, aber nicht früher, als bis sie gehenkt werden.“ (Heine, Gedanken und Einfälle.)
 
 <!-- id: freud-14-15-0092 -->
 
@@ -1088,7 +1102,7 @@ Die Existenz dieser Aggressionsneigung, die wir bei uns selbst verspüren könne
 <!-- gw-order: 95 -->
 <!-- gw-type: body -->
 
-Die Kommunisten glauben den Weg zur Erlösung vom Übel gefunden zu haben. Der Mensch ist eindeutig gut, seinem Nächsten wohlgesinnt, aber die Einrichtung des privaten Eigentums hat seine Natur verdorben. Besitz an privaten Gütern gibt dem einen die Macht und damit die Versuchung, den Nächsten zu mißhandeln; der vom Besitz Ausgeschlossene muß sich in Feindseligkeit gegen den Unterdrücker auflehnen. Wenn man das Privateigentum aufhebt, alle Güter gemeinsam macht und alle Menschen an deren Genuß teilnehmen läßt, werden Übelwollen und Feindseligkeit unter den Menschen verschwinden. Da alle Bedürfnisse befriedigt sind, wird keiner Grund haben, in dem anderen seinen Feind zu sehen; der notwendigen Arbeit werden sich alle bereitwillig unterziehen. Ich habe nichts mit der wirtschaftlichen Kritik des kommunistischen Systems zu tun, ich kann nicht untersuchen, ob die Abschaffung des privaten Eigentums zweckdienlich und vorteilhaft ist.[¹](#freud-14-15-0196) Aber seine psychologische Voraussetzung vermag ich als haltlose Illusion zu erkennen. Mit der Aufhebung des Privateigentums entzieht man der menschlichen Aggressionslust eines ihrer Werkzeuge, gewiß ein starkes, und gewiß nicht das stärkste. An den Unterschieden von Macht und Einfluß, welche die Aggression für ihre Absichten mißbraucht, daran hat man nichts geändert, auch an ihrem Wesen nicht. Sie ist nicht durch das Eigentum geschaffen worden, herrschte fast uneingeschränkt in Urzeiten, als das Eigentum noch sehr armselig war, zeigt sich bereits in der Kinderstube, kaum daß das Eigentum seine anale Urform aufgegeben hat, bildet den Bodensatz aller zärtlichen und Liebesbeziehungen unter den Menschen, vielleicht mit alleiniger Ausnahme der einer Mutter zu ihrem männlichen Kind. Räumt man das persönliche Anrecht auf dingliche Güter weg, so bleibt noch das Vorrecht aus sexuellen Beziehungen, das die Quelle der stärksten Mißgunst und der heftigsten Feindseligkeit unter den sonst gleichgestellten Menschen werden muß. Hebt man auch dieses auf durch die völlige Befreiung des Sexuallebens, beseitigt also die Familie, die Keimzelle der Kultur, so läßt sich zwar nicht vorhersehen, welche neuen Wege die Kulturentwicklung einschlagen kann, aber eines darf man erwarten, daß der unzerstörbare Zug der menschlichen Natur ihr auch dorthin folgen wird.
+Die Kommunisten glauben den Weg zur Erlösung vom Übel gefunden zu haben. Der Mensch ist eindeutig gut, seinem Nächsten wohlgesinnt, aber die Einrichtung des privaten Eigentums hat seine Natur verdorben. Besitz an privaten Gütern gibt dem einen die Macht und damit die Versuchung, den Nächsten zu mißhandeln; der vom Besitz Ausgeschlossene muß sich in Feindseligkeit gegen den Unterdrücker auflehnen. Wenn man das Privateigentum aufhebt, alle Güter gemeinsam macht und alle Menschen an deren Genuß teilnehmen läßt, werden Übelwollen und Feindseligkeit unter den Menschen verschwinden. Da alle Bedürfnisse befriedigt sind, wird keiner Grund haben, in dem anderen seinen Feind zu sehen; der notwendigen Arbeit werden sich alle bereitwillig unterziehen. Ich habe nichts mit der wirtschaftlichen Kritik des kommunistischen Systems zu tun, ich kann nicht untersuchen, ob die Abschaffung des privaten Eigentums zweckdienlich und vorteilhaft ist.[¹⁸](#freud-14-15-0196) Aber seine psychologische Voraussetzung vermag ich als haltlose Illusion zu erkennen. Mit der Aufhebung des Privateigentums entzieht man der menschlichen Aggressionslust eines ihrer Werkzeuge, gewiß ein starkes, und gewiß nicht das stärkste. An den Unterschieden von Macht und Einfluß, welche die Aggression für ihre Absichten mißbraucht, daran hat man nichts geändert, auch an ihrem Wesen nicht. Sie ist nicht durch das Eigentum geschaffen worden, herrschte fast uneingeschränkt in Urzeiten, als das Eigentum noch sehr armselig war, zeigt sich bereits in der Kinderstube, kaum daß das Eigentum seine anale Urform aufgegeben hat, bildet den Bodensatz aller zärtlichen und Liebesbeziehungen unter den Menschen, vielleicht mit alleiniger Ausnahme der einer Mutter zu ihrem männlichen Kind. Räumt man das persönliche Anrecht auf dingliche Güter weg, so bleibt noch das Vorrecht aus sexuellen Beziehungen, das die Quelle der stärksten Mißgunst und der heftigsten Feindseligkeit unter den sonst gleichgestellten Menschen werden muß. Hebt man auch dieses auf durch die völlige Befreiung des Sexuallebens, beseitigt also die Familie, die Keimzelle der Kultur, so läßt sich zwar nicht vorhersehen, welche neuen Wege die Kulturentwicklung einschlagen kann, aber eines darf man erwarten, daß der unzerstörbare Zug der menschlichen Natur ihr auch dorthin folgen wird.
 
 <!-- id: freud-14-15-0196 -->
 
@@ -1098,9 +1112,11 @@ Die Kommunisten glauben den Weg zur Erlösung vom Übel gefunden zu haben. Der M
 <!-- gw-status: collated -->
 <!-- gw-order: 96 -->
 <!-- gw-note-anchor: freud-14-15-0096 -->
+<!-- gw-note-number: 18 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0096) Wer in seinen eigenen jungen Jahren das Elend der Armut verkostet, die Gleichgiltigkeit und den Hochmut der Besitzenden erfahren hat, sollte vor dem Verdacht geschützt sein, daß er kein Verständnis und kein Wohlwollen für die Bestrebungen hat, die Besitzungleichheit der Menschen und was sich aus ihr ableitet, zu bekämpfen. Freilich, wenn sich dieser Kampf auf die abstrakte Gerechtigkeitsforderung der Gleichheit aller Menschen berufen will, liegt der Einwand zu nahe, daß die Natur durch die höchst ungleichmäßige körperliche Ausstattung und geistige Begabung der Einzelnen Ungerechtigkeiten eingesetzt hat, gegen die es keine Abhilfe gibt.
+> [18)](#freud-14-15-0096) Wer in seinen eigenen jungen Jahren das Elend der Armut verkostet, die Gleichgiltigkeit und den Hochmut der Besitzenden erfahren hat, sollte vor dem Verdacht geschützt sein, daß er kein Verständnis und kein Wohlwollen für die Bestrebungen hat, die Besitzungleichheit der Menschen und was sich aus ihr ableitet, zu bekämpfen. Freilich, wenn sich dieser Kampf auf die abstrakte Gerechtigkeitsforderung der Gleichheit aller Menschen berufen will, liegt der Einwand zu nahe, daß die Natur durch die höchst ungleichmäßige körperliche Ausstattung und geistige Begabung der Einzelnen Ungerechtigkeiten eingesetzt hat, gegen die es keine Abhilfe gibt.
 
 <!-- id: freud-14-15-0097 -->
 
@@ -1133,7 +1149,7 @@ Wenn die Kultur nicht allein der Sexualität, sondern auch der Aggressionsneigun
 <!-- gw-order: 99 -->
 <!-- gw-type: body -->
 
-Wenn wir gegen unseren jetzigen Kulturzustand mit Recht einwenden, wie unzureichend er unsere Forderungen an eine beglückende Lebensordnung erfüllt, wie viel Leid er gewähren läßt, das wahrscheinlich zu vermeiden wäre, wenn wir mit schonungsloser Kritik die Wurzeln seiner Unvollkommenheit aufzudecken streben, üben wir gewiß unser gutes Recht und zeigen uns nicht als Kulturfeinde. Wir dürfen erwarten, allmählich solche Abänderungen unserer Kultur durchzusetzen, die unsere Bedürfnisse besser befriedigen und jener Kritik entgehen. Aber vielleicht machen wir uns auch mit der Idee vertraut, daß es Schwierigkeiten gibt, die dem Wesen der Kultur anhaften und die keinem Reformversuch weichen werden. Außer den Aufgaben der Triebeinschränkung, auf die wir vorbereitet sind, drängt sich uns die Gefahr eines Zustandes auf, den man „das psychologische Elend der Masse“ benennen kann. Diese Gefahr droht am ehesten, wo die gesellschaftliche Bindung hauptsächlich durch Identifizierung der Teilnehmer untereinander hergestellt wird, während Führerindividualitäten nicht zu jener Bedeutung kommen, die ihnen bei der Massenbildung zufallen sollte.[¹](#freud-14-15-0197) Der gegenwärtige Kulturzustand Amerikas gäbe eine gute Gelegenheit, diesen befürchteten Kulturschaden zu studieren. Aber ich vermeide die Versuchung, in die Kritik der Kultur Amerikas einzugehen; ich will nicht den Eindruck hervorrufen, als wollte ich mich selbst amerikanischer Methoden bedienen.
+Wenn wir gegen unseren jetzigen Kulturzustand mit Recht einwenden, wie unzureichend er unsere Forderungen an eine beglückende Lebensordnung erfüllt, wie viel Leid er gewähren läßt, das wahrscheinlich zu vermeiden wäre, wenn wir mit schonungsloser Kritik die Wurzeln seiner Unvollkommenheit aufzudecken streben, üben wir gewiß unser gutes Recht und zeigen uns nicht als Kulturfeinde. Wir dürfen erwarten, allmählich solche Abänderungen unserer Kultur durchzusetzen, die unsere Bedürfnisse besser befriedigen und jener Kritik entgehen. Aber vielleicht machen wir uns auch mit der Idee vertraut, daß es Schwierigkeiten gibt, die dem Wesen der Kultur anhaften und die keinem Reformversuch weichen werden. Außer den Aufgaben der Triebeinschränkung, auf die wir vorbereitet sind, drängt sich uns die Gefahr eines Zustandes auf, den man „das psychologische Elend der Masse“ benennen kann. Diese Gefahr droht am ehesten, wo die gesellschaftliche Bindung hauptsächlich durch Identifizierung der Teilnehmer untereinander hergestellt wird, während Führerindividualitäten nicht zu jener Bedeutung kommen, die ihnen bei der Massenbildung zufallen sollte.[¹⁹](#freud-14-15-0197) Der gegenwärtige Kulturzustand Amerikas gäbe eine gute Gelegenheit, diesen befürchteten Kulturschaden zu studieren. Aber ich vermeide die Versuchung, in die Kritik der Kultur Amerikas einzugehen; ich will nicht den Eindruck hervorrufen, als wollte ich mich selbst amerikanischer Methoden bedienen.
 
 <!-- id: freud-14-15-0197 -->
 
@@ -1143,9 +1159,11 @@ Wenn wir gegen unseren jetzigen Kulturzustand mit Recht einwenden, wie unzureich
 <!-- gw-status: collated -->
 <!-- gw-order: 100 -->
 <!-- gw-note-anchor: freud-14-15-0099 -->
+<!-- gw-note-number: 19 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0099) Siehe: Massenpsychologie und Ich-Analyse, 1921. (Ges. Werke, Bd. XIII.)
+> [19)](#freud-14-15-0099) Siehe: Massenpsychologie und Ich-Analyse, 1921. (Ges. Werke, Bd. XIII.)
 
 <!-- id: freud-14-15-0198 -->
 
@@ -1189,7 +1207,7 @@ Es wird sich zeigen, daß dem nicht so ist, daß es sich bloß darum handelt, ei
 <!-- gw-order: 104 -->
 <!-- gw-type: body -->
 
-Jeder Analytiker wird zugeben, daß dies auch heute nicht wie ein längst überwundener Irrtum klingt. Doch wurde eine Abänderung unerläßlich, als unsere Forschung vom Verdrängten zum Verdrängenden, von den Objekttrieben zum Ich fortschritt. Entscheidend wurde hier die Einführung des Begriffes Narzißmus, d. h. die Einsicht, daß das Ich selbst mit Libido besetzt ist, sogar deren ursprüngliche Heimstätte sei und gewissermaßen auch ihr Hauptquartier bleibe. Diese narzißtische Libido wendet sich den Objekten zu, wird so zur Objektlibido und kann sich in narzißtische Libido zurückverwandeln. Der Begriff Narzißmus machte es möglich, die traumatische Neurose sowie viele den Psychosen nahestehende Affektionen und diese selbst analytisch zu erfassen. Die Deutung der Übertragungsneurosen als Versuche des Ichs, sich der Sexualität zu erwehren, brauchte nicht verlassen zu werden, aber der Begriff der Libido geriet in Gefahr. Da auch die Ichtriebe libidinös waren, schien es eine Weile unvermeidlich, Libido mit Triebenergie überhaupt zusammenfallen zu lassen, wie C. G. Jung schon früher gewollt hatte. Doch blieb etwas zurück wie eine noch nicht zu begründende Gewißheit, daß die Triebe nicht alle von gleicher Art sein können. Den nächsten Schritt machte ich in „Jenseits des Lustprinzips“ (1920), als mir der Wiederholungszwang und der konservative Charakter des Trieblebens zuerst auffiel. Ausgehend von Spekulationen über den Anfang des Lebens und von biologischen Parallelen zog ich den Schluß, es müsse außer dem Trieb, die lebende Substanz zu erhalten und zu immer größeren Einheiten zusammenzufassen,[¹](#freud-14-15-0199) einen anderen, ihm gegensätzlichen, geben, der diese Einheiten aufzulösen und in den uranfänglichen, anorganischen Zustand zurückzuführen strebe. Also außer dem Eros einen Todestrieb; aus dem Zusammen- und Gegeneinanderwirken dieser beiden ließen sich die Phänomene des Lebens erklären. Nun war es nicht leicht, die Tätigkeit dieses angenommenen Todestriebs aufzuzeigen. Die Äußerungen des Eros waren auffällig und geräuschvoll genug; man konnte annehmen, daß der Todestrieb stumm im Inneren des Lebewesens an dessen Auflösung arbeite, aber das war natürlich kein Nachweis. Weiter führte die Idee, daß sich ein Anteil des Triebes gegen die Außenwelt wende und dann als Trieb zur Aggression und Destruktion zum Vorschein komme. Der Trieb würde so selbst in den Dienst des Eros gezwängt, indem das Lebewesen anderes, Belebtes wie Unbelebtes, anstatt seines eigenen Selbst vernichtete. Umgekehrt würde die Einschränkung dieser Aggression nach außen die ohnehin immer vor sich gehende Selbstzerstörung steigern müssen. Gleichzeitig konnte man aus diesem Beispiel erraten, daß die beiden Triebarten selten — vielleicht niemals — voneinander isoliert auftreten, sondern sich in verschiedenen, sehr wechselnden Mengungsverhältnissen miteinander legieren und dadurch unserem Urteil unkenntlich machen. Im längst als Partialtrieb der Sexualität bekannten Sadismus hätte man eine derartige besonders starke Legierung des Liebesstrebens mit dem Destruktionstrieb vor sich, wie in seinem Widerpart, im Masochismus, eine Verbindung der nach innen gerichteten Destruktion mit der Sexualität, durch welche die sonst unwahrnehmbare Strebung eben auffällig und fühlbar wird.
+Jeder Analytiker wird zugeben, daß dies auch heute nicht wie ein längst überwundener Irrtum klingt. Doch wurde eine Abänderung unerläßlich, als unsere Forschung vom Verdrängten zum Verdrängenden, von den Objekttrieben zum Ich fortschritt. Entscheidend wurde hier die Einführung des Begriffes Narzißmus, d. h. die Einsicht, daß das Ich selbst mit Libido besetzt ist, sogar deren ursprüngliche Heimstätte sei und gewissermaßen auch ihr Hauptquartier bleibe. Diese narzißtische Libido wendet sich den Objekten zu, wird so zur Objektlibido und kann sich in narzißtische Libido zurückverwandeln. Der Begriff Narzißmus machte es möglich, die traumatische Neurose sowie viele den Psychosen nahestehende Affektionen und diese selbst analytisch zu erfassen. Die Deutung der Übertragungsneurosen als Versuche des Ichs, sich der Sexualität zu erwehren, brauchte nicht verlassen zu werden, aber der Begriff der Libido geriet in Gefahr. Da auch die Ichtriebe libidinös waren, schien es eine Weile unvermeidlich, Libido mit Triebenergie überhaupt zusammenfallen zu lassen, wie C. G. Jung schon früher gewollt hatte. Doch blieb etwas zurück wie eine noch nicht zu begründende Gewißheit, daß die Triebe nicht alle von gleicher Art sein können. Den nächsten Schritt machte ich in „Jenseits des Lustprinzips“ (1920), als mir der Wiederholungszwang und der konservative Charakter des Trieblebens zuerst auffiel. Ausgehend von Spekulationen über den Anfang des Lebens und von biologischen Parallelen zog ich den Schluß, es müsse außer dem Trieb, die lebende Substanz zu erhalten und zu immer größeren Einheiten zusammenzufassen,[²⁰](#freud-14-15-0199) einen anderen, ihm gegensätzlichen, geben, der diese Einheiten aufzulösen und in den uranfänglichen, anorganischen Zustand zurückzuführen strebe. Also außer dem Eros einen Todestrieb; aus dem Zusammen- und Gegeneinanderwirken dieser beiden ließen sich die Phänomene des Lebens erklären. Nun war es nicht leicht, die Tätigkeit dieses angenommenen Todestriebs aufzuzeigen. Die Äußerungen des Eros waren auffällig und geräuschvoll genug; man konnte annehmen, daß der Todestrieb stumm im Inneren des Lebewesens an dessen Auflösung arbeite, aber das war natürlich kein Nachweis. Weiter führte die Idee, daß sich ein Anteil des Triebes gegen die Außenwelt wende und dann als Trieb zur Aggression und Destruktion zum Vorschein komme. Der Trieb würde so selbst in den Dienst des Eros gezwängt, indem das Lebewesen anderes, Belebtes wie Unbelebtes, anstatt seines eigenen Selbst vernichtete. Umgekehrt würde die Einschränkung dieser Aggression nach außen die ohnehin immer vor sich gehende Selbstzerstörung steigern müssen. Gleichzeitig konnte man aus diesem Beispiel erraten, daß die beiden Triebarten selten — vielleicht niemals — voneinander isoliert auftreten, sondern sich in verschiedenen, sehr wechselnden Mengungsverhältnissen miteinander legieren und dadurch unserem Urteil unkenntlich machen. Im längst als Partialtrieb der Sexualität bekannten Sadismus hätte man eine derartige besonders starke Legierung des Liebesstrebens mit dem Destruktionstrieb vor sich, wie in seinem Widerpart, im Masochismus, eine Verbindung der nach innen gerichteten Destruktion mit der Sexualität, durch welche die sonst unwahrnehmbare Strebung eben auffällig und fühlbar wird.
 
 <!-- id: freud-14-15-0199 -->
 
@@ -1199,9 +1217,11 @@ Jeder Analytiker wird zugeben, daß dies auch heute nicht wie ein längst überw
 <!-- gw-status: collated -->
 <!-- gw-order: 105 -->
 <!-- gw-note-anchor: freud-14-15-0106 -->
+<!-- gw-note-number: 20 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0106) Der Gegensatz, in den hierbei die rastlose Ausbreitungstendenz des Eros zur allgemeinen konservativen Natur der Triebe tritt, ist auffällig und kann der Ausgangspunkt weiterer Problemstellungen werden.
+> [20)](#freud-14-15-0106) Der Gegensatz, in den hierbei die rastlose Ausbreitungstendenz des Eros zur allgemeinen konservativen Natur der Triebe tritt, ist auffällig und kann der Ausgangspunkt weiterer Problemstellungen werden.
 
 <!-- id: freud-14-15-0107 -->
 
@@ -1212,18 +1232,7 @@ Jeder Analytiker wird zugeben, daß dies auch heute nicht wie ein längst überw
 <!-- gw-order: 106 -->
 <!-- gw-type: body -->
 
-Die Annahme des Todes- oder Destruktionstriebes hat selbst in analytischen Kreisen Widerstand gefunden; ich weiß, daß vielfach die Neigung besteht, alles, was an der Liebe gefährlich und feindselig gefunden wird, lieber einer ursprünglichen Bipolarität ihres eigenen Wesens zuzuschreiben. Ich hatte die hier entwickelten Auffassungen anfangs nur versuchsweise vertreten, aber im Laufe der Zeit haben sie eine solche Macht über mich gewonnen, daß ich nicht mehr anders denken kann. Ich meine, sie sind theoretisch ungleich brauchbarer als alle möglichen anderen, sie stellen jene Vereinfachung ohne Vernachlässigung oder Vergewaltigung der Tatsachen her, nach der wir in der wissenschaftlichen Arbeit streben. Ich erkenne, daß wir im Sadismus und Masochismus die stark mit Erotik legierten Äußerungen des nach außen und nach innen gerichteten Destruktionstriebes immer vor uns gesehen haben, aber ich verstehe nicht mehr, daß wir die Ubiquität der nicht erotischen Aggression und Destruktion übersehen und versäumen konnten, ihr die gebührende Stellung in der Deutung des Lebens einzuräumen. (Die nach innen gewendete Destruktionssucht entzieht sich ja, wenn sie nicht erotisch gefärbt ist, meist der Wahrnehmung.) Ich erinnere mich meiner eigenen Abwehr, als die Idee des Destruktionstriebs zuerst in der psychoanalytischen Literatur auftauchte, und wie lange es dauerte, bis ich für sie empfänglich wurde. Daß andere dieselbe Ablehnung zeigten und noch zeigen, verwundert mich weniger. Denn die Kindlein, sie hören es nicht gerne, wenn die angeborene Neigung des Menschen zum „Bösen“, zur Aggression, Destruktion und damit auch zur Grausamkeit erwähnt wird. Gott hat sie ja zum Ebenbild seiner eigenen Vollkommenheit geschaffen, man will nicht daran gemahnt werden, wie schwer es ist, die — trotz der Beteuerungen der Christian Science — unleugbare Existenz des Bösen mit seiner Allmacht oder seiner Allgüte zu vereinen. Der Teufel wäre zur Entschuldigung Gottes die beste Auskunft, er würde dabei dieselbe ökonomisch entlastende Rolle übernehmen, wie der Jude in der Welt des arischen Ideals. Aber selbst dann: man kann doch von Gott ebensowohl Rechenschaft für die Existenz des Teufels verlangen, wie für die des Bösen, das er verkörpert. Angesichts dieser Schwierigkeiten ist es für jedermann ratsam, an geeigneter Stelle eine tiefe Verbeugung vor der tief sittlichen Natur des Menschen zu machen; es verhilft einem zur allgemeinen Beliebtheit und es wird einem manches dafür nachgesehen.[¹](#freud-14-15-0200)
-
-<!-- id: freud-14-15-0108 -->
-
-<a id="freud-14-15-0108"></a>
-
-<!-- gw-pages: 480,481 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 107 -->
-<!-- gw-type: body -->
-
-Der Name Libido kann wiederum für die Kraftäußerungen des Eros verwendet werden, um sie von der Energie des Todestriebs zu sondern.[²](#freud-14-15-0212) Es ist zuzugestehen, daß wir letzteren um so viel schwerer erfassen, gewissermaßen nur als Rückstand hinter dem Eros erraten und daß er sich uns entzieht, wo er nicht durch die Legierung mit dem Eros verraten wird. Im Sadismus, wo er das erotische Ziel in seinem Sinne umbiegt, dabei doch das sexuelle Streben voll befriedigt, gelingt uns die klarste Einsicht in sein Wesen und seine Beziehung zum Eros. Aber auch wo er ohne sexuelle Absicht auftritt, noch in der blindesten Zerstörungswut läßt sich nicht verkennen, daß seine Befriedigung mit einem außerordentlich hohen narzißtischen Genuß verknüpft ist, indem sie dem Ich die Erfüllung seiner alten Allmachtswünsche zeigt. Gemäßigt und gebändigt, gleichsam zielgehemmt, muß der Destruktionstrieb, auf die Objekte gerichtet, dem Ich die Befriedigung seiner Lebensbedürfnisse und die Herrschaft über die Natur verschaffen. Da seine Annahme wesentlich auf theoretischen Gründen ruht, muß man zugeben, daß sie auch gegen theoretische Einwendungen nicht voll gesichert ist. Aber so erscheint es uns eben jetzt beim gegenwärtigen Stand unserer Einsichten; zukünftige Forschung und Überlegung wird gewiß die entscheidende Klarheit bringen.
+Die Annahme des Todes- oder Destruktionstriebes hat selbst in analytischen Kreisen Widerstand gefunden; ich weiß, daß vielfach die Neigung besteht, alles, was an der Liebe gefährlich und feindselig gefunden wird, lieber einer ursprünglichen Bipolarität ihres eigenen Wesens zuzuschreiben. Ich hatte die hier entwickelten Auffassungen anfangs nur versuchsweise vertreten, aber im Laufe der Zeit haben sie eine solche Macht über mich gewonnen, daß ich nicht mehr anders denken kann. Ich meine, sie sind theoretisch ungleich brauchbarer als alle möglichen anderen, sie stellen jene Vereinfachung ohne Vernachlässigung oder Vergewaltigung der Tatsachen her, nach der wir in der wissenschaftlichen Arbeit streben. Ich erkenne, daß wir im Sadismus und Masochismus die stark mit Erotik legierten Äußerungen des nach außen und nach innen gerichteten Destruktionstriebes immer vor uns gesehen haben, aber ich verstehe nicht mehr, daß wir die Ubiquität der nicht erotischen Aggression und Destruktion übersehen und versäumen konnten, ihr die gebührende Stellung in der Deutung des Lebens einzuräumen. (Die nach innen gewendete Destruktionssucht entzieht sich ja, wenn sie nicht erotisch gefärbt ist, meist der Wahrnehmung.) Ich erinnere mich meiner eigenen Abwehr, als die Idee des Destruktionstriebs zuerst in der psychoanalytischen Literatur auftauchte, und wie lange es dauerte, bis ich für sie empfänglich wurde. Daß andere dieselbe Ablehnung zeigten und noch zeigen, verwundert mich weniger. Denn die Kindlein, sie hören es nicht gerne, wenn die angeborene Neigung des Menschen zum „Bösen“, zur Aggression, Destruktion und damit auch zur Grausamkeit erwähnt wird. Gott hat sie ja zum Ebenbild seiner eigenen Vollkommenheit geschaffen, man will nicht daran gemahnt werden, wie schwer es ist, die — trotz der Beteuerungen der Christian Science — unleugbare Existenz des Bösen mit seiner Allmacht oder seiner Allgüte zu vereinen. Der Teufel wäre zur Entschuldigung Gottes die beste Auskunft, er würde dabei dieselbe ökonomisch entlastende Rolle übernehmen, wie der Jude in der Welt des arischen Ideals. Aber selbst dann: man kann doch von Gott ebensowohl Rechenschaft für die Existenz des Teufels verlangen, wie für die des Bösen, das er verkörpert. Angesichts dieser Schwierigkeiten ist es für jedermann ratsam, an geeigneter Stelle eine tiefe Verbeugung vor der tief sittlichen Natur des Menschen zu machen; es verhilft einem zur allgemeinen Beliebtheit und es wird einem manches dafür nachgesehen.[²¹](#freud-14-15-0200)
 
 <!-- id: freud-14-15-0200 -->
 
@@ -1231,62 +1240,51 @@ Der Name Libido kann wiederum für die Kraftäußerungen des Eros verwendet werd
 
 <!-- gw-pages: 480 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 108 -->
+<!-- gw-order: 107 -->
 <!-- gw-note-anchor: freud-14-15-0107 -->
+<!-- gw-note-number: 21 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0107) Ganz besonders überzeugend wirkt die Identifizierung des bösen Prinzips mit dem Destruktionstrieb in Goethes Mephistopheles:
+> [21)](#freud-14-15-0107) Ganz besonders überzeugend wirkt die Identifizierung des bösen Prinzips mit dem Destruktionstrieb in Goethes Mephistopheles:
+>
+> <!-- id: freud-14-15-0202 -->
+> <!-- gw-pages: 480 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 108 -->
+> <!-- gw-note-anchor: freud-14-15-0107 -->
+> <!-- gw-note-head: freud-14-15-0200 -->
+> <!-- gw-type: note -->
+> <a id="freud-14-15-0202"></a>„Denn alles, was entsteht,<br>Ist wert, daß es zu Grunde geht.<br>— — — — — — — — — —<br>So ist denn alles, was Ihr Sünde,<br>Zerstörung, kurz das Böse nennt,<br>Mein eigentliches Element.“
+>
+> <!-- id: freud-14-15-0206 -->
+> <!-- gw-pages: 480 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 109 -->
+> <!-- gw-note-anchor: freud-14-15-0107 -->
+> <!-- gw-note-head: freud-14-15-0200 -->
+> <!-- gw-type: note -->
+> <a id="freud-14-15-0206"></a>Als seinen Gegner nennt der Teufel selbst nicht das Heilige, das Gute, sondern die Kraft der Natur zum Zeugen, zur Mehrung des Lebens, also den Eros.
+>
+> <!-- id: freud-14-15-0207 -->
+> <!-- gw-pages: 480 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 110 -->
+> <!-- gw-note-anchor: freud-14-15-0107 -->
+> <!-- gw-note-head: freud-14-15-0200 -->
+> <!-- gw-type: note -->
+> <a id="freud-14-15-0207"></a>— — — — — — — — — — — — —<br>„Der Luft, dem Wasser, wie der Erden<br>Entwinden tausend Keime sich,<br>Im Trocknen, Feuchten, Warmen, Kalten!<br>Hätt’ ich mir nicht die Flamme vorbehalten,<br>Ich hätte nichts Aparts für mich.“
 
-<!-- gw-navigation -->
-[↪](#freud-14-15-0202) [↪](#freud-14-15-0206) [↪](#freud-14-15-0207)
+<!-- id: freud-14-15-0108 -->
 
-<!-- id: freud-14-15-0202 -->
+<a id="freud-14-15-0108"></a>
 
-<a id="freud-14-15-0202"></a>
-
-<!-- gw-pages: 480 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 109 -->
-<!-- gw-note-anchor: freud-14-15-0107 -->
-<!-- gw-note-head: freud-14-15-0200 -->
-<!-- gw-type: note -->
-
-> „Denn alles, was entsteht,<br>Ist wert, daß es zu Grunde geht.<br>— — — — — — — — — —<br>So ist denn alles, was Ihr Sünde,<br>Zerstörung, kurz das Böse nennt,<br>Mein eigentliches Element.“
-
-<!-- gw-navigation -->
-[↩](#freud-14-15-0200)
-
-<!-- id: freud-14-15-0206 -->
-
-<a id="freud-14-15-0206"></a>
-
-<!-- gw-pages: 480 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 110 -->
-<!-- gw-note-anchor: freud-14-15-0107 -->
-<!-- gw-note-head: freud-14-15-0200 -->
-<!-- gw-type: note -->
-
-> Als seinen Gegner nennt der Teufel selbst nicht das Heilige, das Gute, sondern die Kraft der Natur zum Zeugen, zur Mehrung des Lebens, also den Eros.
-
-<!-- gw-navigation -->
-[↩](#freud-14-15-0200)
-
-<!-- id: freud-14-15-0207 -->
-
-<a id="freud-14-15-0207"></a>
-
-<!-- gw-pages: 480 -->
+<!-- gw-pages: 480,481 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 111 -->
-<!-- gw-note-anchor: freud-14-15-0107 -->
-<!-- gw-note-head: freud-14-15-0200 -->
-<!-- gw-type: note -->
+<!-- gw-type: body -->
 
-> — — — — — — — — — — — — —<br>„Der Luft, dem Wasser, wie der Erden<br>Entwinden tausend Keime sich,<br>Im Trocknen, Feuchten, Warmen, Kalten!<br>Hätt’ ich mir nicht die Flamme vorbehalten,<br>Ich hätte nichts Aparts für mich.“
-
-<!-- gw-navigation -->
-[↩](#freud-14-15-0200)
+Der Name Libido kann wiederum für die Kraftäußerungen des Eros verwendet werden, um sie von der Energie des Todestriebs zu sondern.[²²](#freud-14-15-0212) Es ist zuzugestehen, daß wir letzteren um so viel schwerer erfassen, gewissermaßen nur als Rückstand hinter dem Eros erraten und daß er sich uns entzieht, wo er nicht durch die Legierung mit dem Eros verraten wird. Im Sadismus, wo er das erotische Ziel in seinem Sinne umbiegt, dabei doch das sexuelle Streben voll befriedigt, gelingt uns die klarste Einsicht in sein Wesen und seine Beziehung zum Eros. Aber auch wo er ohne sexuelle Absicht auftritt, noch in der blindesten Zerstörungswut läßt sich nicht verkennen, daß seine Befriedigung mit einem außerordentlich hohen narzißtischen Genuß verknüpft ist, indem sie dem Ich die Erfüllung seiner alten Allmachtswünsche zeigt. Gemäßigt und gebändigt, gleichsam zielgehemmt, muß der Destruktionstrieb, auf die Objekte gerichtet, dem Ich die Befriedigung seiner Lebensbedürfnisse und die Herrschaft über die Natur verschaffen. Da seine Annahme wesentlich auf theoretischen Gründen ruht, muß man zugeben, daß sie auch gegen theoretische Einwendungen nicht voll gesichert ist. Aber so erscheint es uns eben jetzt beim gegenwärtigen Stand unserer Einsichten; zukünftige Forschung und Überlegung wird gewiß die entscheidende Klarheit bringen.
 
 <!-- id: freud-14-15-0212 -->
 
@@ -1296,9 +1294,11 @@ Der Name Libido kann wiederum für die Kraftäußerungen des Eros verwendet werd
 <!-- gw-status: collated -->
 <!-- gw-order: 112 -->
 <!-- gw-note-anchor: freud-14-15-0108 -->
+<!-- gw-note-number: 22 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-14-15-0108) Unsere gegenwärtige Auffassung kann man ungefähr in dem Satz ausdrücken, daß an jeder Triebäußerung Libido beteiligt ist, aber daß nicht alles an ihr Libido ist.
+> [22)](#freud-14-15-0108) Unsere gegenwärtige Auffassung kann man ungefähr in dem Satz ausdrücken, daß an jeder Triebäußerung Libido beteiligt ist, aber daß nicht alles an ihr Libido ist.
 
 <!-- id: freud-14-15-0109 -->
 
@@ -1309,7 +1309,7 @@ Der Name Libido kann wiederum für die Kraftäußerungen des Eros verwendet werd
 <!-- gw-order: 113 -->
 <!-- gw-type: body -->
 
-Für alles Weitere stelle ich mich also auf den Standpunkt, daß die Aggressionsneigung eine ursprüngliche, selbständige Triebanlage des Menschen ist, und komme darauf zurück, daß die Kultur ihr stärkstes Hindernis in ihr findet. Irgendeinmal im Laufe dieser Untersuchung hat sich uns die Einsicht aufgedrängt, die Kultur sei ein besonderer Prozeß, der über die Menschheit abläuft, und wir stehen noch immer unter dem Banne dieser Idee. Wir fügen hinzu, sie sei ein Prozeß im Dienste des Eros, der vereinzelte menschliche Individuen, später Familien, dann Stämme, Völker, Nationen zu einer großen Einheit, der Menschheit, zusammenfassen wolle. Warum das geschehen müsse, wissen wir nicht; das sei eben das Werk des Eros. Diese Menschenmengen sollen libidinös aneinander gebunden werden; die Notwendigkeit allein, die Vorteile der Arbeitsgemeinschaft werden sie nicht zusammenhalten. Diesem Programm der Kultur widersetzt sich aber der natürliche Aggressionstrieb der Menschen, die Feindseligkeit eines gegen alle und aller gegen einen. Dieser Aggressionstrieb ist der Abkömmling und Hauptvertreter des Todestriebes, den wir neben dem Eros gefunden haben, der sich mit ihm in die Weltherrschaft teilt. Und nun, meine ich, ist uns der Sinn der Kulturentwicklung nicht mehr dunkel. Sie muß uns den Kampf zwischen Eros und Tod, Lebenstrieb und Destruktionstrieb zeigen, wie er sich an der Menschenart vollzieht. Dieser Kampf ist der wesentliche Inhalt des Lebens überhaupt und darum ist die Kulturentwicklung kurzweg zu bezeichnen als der Lebenskampf der Menschenart.[¹](#freud-14-15-0213) Und diesen Streit der Giganten wollen unsere Kinderfrauen beschwichtigen mit dem „Eiapopeia vom Himmel“!
+Für alles Weitere stelle ich mich also auf den Standpunkt, daß die Aggressionsneigung eine ursprüngliche, selbständige Triebanlage des Menschen ist, und komme darauf zurück, daß die Kultur ihr stärkstes Hindernis in ihr findet. Irgendeinmal im Laufe dieser Untersuchung hat sich uns die Einsicht aufgedrängt, die Kultur sei ein besonderer Prozeß, der über die Menschheit abläuft, und wir stehen noch immer unter dem Banne dieser Idee. Wir fügen hinzu, sie sei ein Prozeß im Dienste des Eros, der vereinzelte menschliche Individuen, später Familien, dann Stämme, Völker, Nationen zu einer großen Einheit, der Menschheit, zusammenfassen wolle. Warum das geschehen müsse, wissen wir nicht; das sei eben das Werk des Eros. Diese Menschenmengen sollen libidinös aneinander gebunden werden; die Notwendigkeit allein, die Vorteile der Arbeitsgemeinschaft werden sie nicht zusammenhalten. Diesem Programm der Kultur widersetzt sich aber der natürliche Aggressionstrieb der Menschen, die Feindseligkeit eines gegen alle und aller gegen einen. Dieser Aggressionstrieb ist der Abkömmling und Hauptvertreter des Todestriebes, den wir neben dem Eros gefunden haben, der sich mit ihm in die Weltherrschaft teilt. Und nun, meine ich, ist uns der Sinn der Kulturentwicklung nicht mehr dunkel. Sie muß uns den Kampf zwischen Eros und Tod, Lebenstrieb und Destruktionstrieb zeigen, wie er sich an der Menschenart vollzieht. Dieser Kampf ist der wesentliche Inhalt des Lebens überhaupt und darum ist die Kulturentwicklung kurzweg zu bezeichnen als der Lebenskampf der Menschenart.[²³](#freud-14-15-0213) Und diesen Streit der Giganten wollen unsere Kinderfrauen beschwichtigen mit dem „Eiapopeia vom Himmel“!
 
 <!-- id: freud-14-15-0213 -->
 
@@ -1319,9 +1319,11 @@ Für alles Weitere stelle ich mich also auf den Standpunkt, daß die Aggressions
 <!-- gw-status: collated -->
 <!-- gw-order: 114 -->
 <!-- gw-note-anchor: freud-14-15-0109 -->
+<!-- gw-note-number: 23 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0109) Wahrscheinlich mit der näheren Bestimmung: wie er sich von einem gewissen, noch zu erratenden Ereignis an gestalten mußte.
+> [23)](#freud-14-15-0109) Wahrscheinlich mit der näheren Bestimmung: wie er sich von einem gewissen, noch zu erratenden Ereignis an gestalten mußte.
 
 <!-- id: freud-14-15-0214 -->
 
@@ -1376,18 +1378,7 @@ Eine andere Frage liegt uns näher. Welcher Mittel bedient sich die Kultur, um d
 <!-- gw-order: 119 -->
 <!-- gw-type: body -->
 
-Man heißt diesen Zustand „schlechtes Gewissen“, aber eigentlich verdient er diesen Namen nicht, denn auf dieser Stufe ist das Schuldbewußtsein offenbar nur Angst vor dem Liebesverlust, „soziale“ Angst. Beim kleinen Kind kann es niemals etwas anderes sein, aber auch bei vielen Erwachsenen ändert sich nicht mehr daran, als daß an Stelle des Vaters oder beider Eltern die größere menschliche Gemeinschaft tritt. Darum gestatten sie sich regelmäßig, das Böse, das ihnen Annehmlichkeiten verspricht, auszuführen, wenn sie nur sicher sind, daß die Autorität nichts davon erfährt oder ihnen nichts anhaben kann, und ihre Angst gilt allein der Entdeckung.[¹](#freud-14-15-0215) Mit diesem Zustand hat die Gesellschaft unserer Tage im allgemeinen zu rechnen.
-
-<!-- id: freud-14-15-0130 -->
-
-<a id="freud-14-15-0130"></a>
-
-<!-- gw-pages: 484,485 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 120 -->
-<!-- gw-type: body -->
-
-Eine große Änderung tritt erst ein, wenn die Autorität durch die Aufrichtung eines Über-Ichs verinnerlicht wird. Damit werden die Gewissensphänomene auf eine neue Stufe gehoben, im Grunde sollte man erst jetzt von Gewissen und Schuldgefühl sprechen.[²](#freud-14-15-0216) Jetzt entfällt auch die Angst vor dem Entdecktwerden und vollends der Unterschied zwischen Böses tun und Böses wollen, denn vor dem Über-Ich kann sich nichts verbergen, auch Gedanken nicht. Der reale Ernst der Situation ist allerdings vergangen, denn die neue Autorität, das Über-Ich, hat unseres Glaubens kein Motiv, das Ich, mit dem es innig zusammengehört, zu mißhandeln. Aber der Einfluß der Genese, der das Vergangene und Überwundene weiterleben läßt, äußert sich darin, daß es im Grunde so bleibt, wie es zu Anfang war. Das Über-Ich peinigt das sündige Ich mit den nämlichen Angstempfindungen und lauert auf Gelegenheiten, es von der Außenwelt bestrafen zu lassen.
+Man heißt diesen Zustand „schlechtes Gewissen“, aber eigentlich verdient er diesen Namen nicht, denn auf dieser Stufe ist das Schuldbewußtsein offenbar nur Angst vor dem Liebesverlust, „soziale“ Angst. Beim kleinen Kind kann es niemals etwas anderes sein, aber auch bei vielen Erwachsenen ändert sich nicht mehr daran, als daß an Stelle des Vaters oder beider Eltern die größere menschliche Gemeinschaft tritt. Darum gestatten sie sich regelmäßig, das Böse, das ihnen Annehmlichkeiten verspricht, auszuführen, wenn sie nur sicher sind, daß die Autorität nichts davon erfährt oder ihnen nichts anhaben kann, und ihre Angst gilt allein der Entdeckung.[²⁴](#freud-14-15-0215) Mit diesem Zustand hat die Gesellschaft unserer Tage im allgemeinen zu rechnen.
 
 <!-- id: freud-14-15-0215 -->
 
@@ -1395,11 +1386,24 @@ Eine große Änderung tritt erst ein, wenn die Autorität durch die Aufrichtung 
 
 <!-- gw-pages: 484 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 121 -->
+<!-- gw-order: 120 -->
 <!-- gw-note-anchor: freud-14-15-0129 -->
+<!-- gw-note-number: 24 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0129) Man denke an Rousseaus berühmten Mandarin!
+> [24)](#freud-14-15-0129) Man denke an Rousseaus berühmten Mandarin!
+
+<!-- id: freud-14-15-0130 -->
+
+<a id="freud-14-15-0130"></a>
+
+<!-- gw-pages: 484,485 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 121 -->
+<!-- gw-type: body -->
+
+Eine große Änderung tritt erst ein, wenn die Autorität durch die Aufrichtung eines Über-Ichs verinnerlicht wird. Damit werden die Gewissensphänomene auf eine neue Stufe gehoben, im Grunde sollte man erst jetzt von Gewissen und Schuldgefühl sprechen.[²⁵](#freud-14-15-0216) Jetzt entfällt auch die Angst vor dem Entdecktwerden und vollends der Unterschied zwischen Böses tun und Böses wollen, denn vor dem Über-Ich kann sich nichts verbergen, auch Gedanken nicht. Der reale Ernst der Situation ist allerdings vergangen, denn die neue Autorität, das Über-Ich, hat unseres Glaubens kein Motiv, das Ich, mit dem es innig zusammengehört, zu mißhandeln. Aber der Einfluß der Genese, der das Vergangene und Überwundene weiterleben läßt, äußert sich darin, daß es im Grunde so bleibt, wie es zu Anfang war. Das Über-Ich peinigt das sündige Ich mit den nämlichen Angstempfindungen und lauert auf Gelegenheiten, es von der Außenwelt bestrafen zu lassen.
 
 <!-- id: freud-14-15-0216 -->
 
@@ -1409,9 +1413,11 @@ Eine große Änderung tritt erst ein, wenn die Autorität durch die Aufrichtung 
 <!-- gw-status: collated -->
 <!-- gw-order: 122 -->
 <!-- gw-note-anchor: freud-14-15-0130 -->
+<!-- gw-note-number: 25 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-14-15-0130) Daß in dieser übersichtlichen Darstellung scharf getrennt wird, was sich in Wirklichkeit in fließenden Übergängen vollzieht, daß es sich nicht um die Existenz eines Über-Ichs allein, sondern um dessen relative Stärke und Einflußsphäre handelt, wird jeder Einsichtige verstehen und in Rechnung bringen. Alles Bisherige über Gewissen und Schuld ist ja allgemein bekannt und nahezu unbestritten.
+> [25)](#freud-14-15-0130) Daß in dieser übersichtlichen Darstellung scharf getrennt wird, was sich in Wirklichkeit in fließenden Übergängen vollzieht, daß es sich nicht um die Existenz eines Über-Ichs allein, sondern um dessen relative Stärke und Einflußsphäre handelt, wird jeder Einsichtige verstehen und in Rechnung bringen. Alles Bisherige über Gewissen und Schuld ist ja allgemein bekannt und nahezu unbestritten.
 
 <!-- id: freud-14-15-0131 -->
 
@@ -1422,7 +1428,7 @@ Eine große Änderung tritt erst ein, wenn die Autorität durch die Aufrichtung 
 <!-- gw-order: 123 -->
 <!-- gw-type: body -->
 
-Auf dieser zweiten Entwicklungsstufe zeigt das Gewissen eine Eigentümlichkeit, die der ersten fremd war und die nicht mehr leicht zu erklären ist. Es benimmt sich nämlich um so strenger und mißtrauischer, je tugendhafter der Mensch ist, so daß am Ende gerade, die es in der Heiligkeit am weitesten gebracht, sich der ärgsten Sündhaftigkeit beschuldigen. Die Tugend büßt dabei ein Stück des ihr zugesagten Lohnes ein, das gefügige und enthaltsame Ich genießt nicht das Vertrauen seines Mentors, bemüht sich, wie es scheint, vergeblich, es zu erwerben. Nun wird man bereit sein einzuwenden: das seien künstlich zurechtgemachte Schwierigkeiten. Das strengere und wachsamere Gewissen sei eben der ihn kennzeichnende Zug des sittlichen Menschen, und wenn die Heiligen sich für Sünder ausgeben, so täten sie es nicht mit Unrecht unter Berufung auf die Versuchungen zur Triebbefriedigung, denen sie in besonders hohem Maße ausgesetzt sind, da Versuchungen bekanntlich durch beständige Versagung nur wachsen, während sie bei gelegentlicher Befriedigung wenigstens zeitweilig nachlassen. Eine andere Tatsache des an Problemen so reichen Gebiets der Ethik ist die, daß Mißgeschick, also äußere Versagung die Macht des Gewissens im Über-Ich so sehr fördert. Solange es dem Menschen gut geht, ist auch sein Gewissen milde und läßt dem Ich allerlei angehen; wenn ihn ein Unglück getroffen hat, hält er Einkehr in sich, erkennt seine Sündhaftigkeit, steigert seine Gewissensansprüche, legt sich Enthaltungen auf und bestraft sich durch Bußen.[¹](#freud-14-15-0217) Ganze Völker haben sich ebenso benommen und benehmen sich noch immer so. Aber dies erklärt sich bequem aus der ursprünglichen infantilen Stufe des Gewissens, die also nach der Introjektion ins Über-Ich nicht verlassen wird, sondern neben und hinter ihr fortbesteht. Das Schicksal wird als Ersatz der Elterninstanz angesehen; wenn man Unglück hat, bedeutet es, daß man von dieser höchsten Macht nicht mehr geliebt wird, und von diesem Liebesverlust bedroht, beugt man sich von neuem vor der Elternvertretung im Über-Ich, die man im Glück vernachlässigen wollte. Dies wird besonders deutlich, wenn man in streng religiösem Sinne im Schicksal nur den Ausdruck des göttlichen Willens erkennt. Das Volk Israel hatte sich für Gottes bevorzugtes Kind gehalten, und als der große Vater Unglück nach Unglück über dies sein Volk hereinbrechen ließ, wurde es nicht etwa irre an dieser Beziehung oder zweifelte an Gottes Macht und Gerechtigkeit, sondern erzeugte die Propheten, die ihm seine Sündhaftigkeit vorhielten, und schuf aus seinem Schuldbewußtsein die überstrengen Vorschriften seiner Priesterreligion. Es ist merkwürdig, wie anders sich der Primitive benimmt! Wenn er Unglück gehabt hat, gibt er nicht sich die Schuld, sondern dem Fetisch, der offenbar seine Schuldigkeit nicht getan hat, und verprügelt ihn, anstatt sich selbst zu bestrafen.
+Auf dieser zweiten Entwicklungsstufe zeigt das Gewissen eine Eigentümlichkeit, die der ersten fremd war und die nicht mehr leicht zu erklären ist. Es benimmt sich nämlich um so strenger und mißtrauischer, je tugendhafter der Mensch ist, so daß am Ende gerade, die es in der Heiligkeit am weitesten gebracht, sich der ärgsten Sündhaftigkeit beschuldigen. Die Tugend büßt dabei ein Stück des ihr zugesagten Lohnes ein, das gefügige und enthaltsame Ich genießt nicht das Vertrauen seines Mentors, bemüht sich, wie es scheint, vergeblich, es zu erwerben. Nun wird man bereit sein einzuwenden: das seien künstlich zurechtgemachte Schwierigkeiten. Das strengere und wachsamere Gewissen sei eben der ihn kennzeichnende Zug des sittlichen Menschen, und wenn die Heiligen sich für Sünder ausgeben, so täten sie es nicht mit Unrecht unter Berufung auf die Versuchungen zur Triebbefriedigung, denen sie in besonders hohem Maße ausgesetzt sind, da Versuchungen bekanntlich durch beständige Versagung nur wachsen, während sie bei gelegentlicher Befriedigung wenigstens zeitweilig nachlassen. Eine andere Tatsache des an Problemen so reichen Gebiets der Ethik ist die, daß Mißgeschick, also äußere Versagung die Macht des Gewissens im Über-Ich so sehr fördert. Solange es dem Menschen gut geht, ist auch sein Gewissen milde und läßt dem Ich allerlei angehen; wenn ihn ein Unglück getroffen hat, hält er Einkehr in sich, erkennt seine Sündhaftigkeit, steigert seine Gewissensansprüche, legt sich Enthaltungen auf und bestraft sich durch Bußen.[²⁶](#freud-14-15-0217) Ganze Völker haben sich ebenso benommen und benehmen sich noch immer so. Aber dies erklärt sich bequem aus der ursprünglichen infantilen Stufe des Gewissens, die also nach der Introjektion ins Über-Ich nicht verlassen wird, sondern neben und hinter ihr fortbesteht. Das Schicksal wird als Ersatz der Elterninstanz angesehen; wenn man Unglück hat, bedeutet es, daß man von dieser höchsten Macht nicht mehr geliebt wird, und von diesem Liebesverlust bedroht, beugt man sich von neuem vor der Elternvertretung im Über-Ich, die man im Glück vernachlässigen wollte. Dies wird besonders deutlich, wenn man in streng religiösem Sinne im Schicksal nur den Ausdruck des göttlichen Willens erkennt. Das Volk Israel hatte sich für Gottes bevorzugtes Kind gehalten, und als der große Vater Unglück nach Unglück über dies sein Volk hereinbrechen ließ, wurde es nicht etwa irre an dieser Beziehung oder zweifelte an Gottes Macht und Gerechtigkeit, sondern erzeugte die Propheten, die ihm seine Sündhaftigkeit vorhielten, und schuf aus seinem Schuldbewußtsein die überstrengen Vorschriften seiner Priesterreligion. Es ist merkwürdig, wie anders sich der Primitive benimmt! Wenn er Unglück gehabt hat, gibt er nicht sich die Schuld, sondern dem Fetisch, der offenbar seine Schuldigkeit nicht getan hat, und verprügelt ihn, anstatt sich selbst zu bestrafen.
 
 <!-- id: freud-14-15-0217 -->
 
@@ -1432,9 +1438,11 @@ Auf dieser zweiten Entwicklungsstufe zeigt das Gewissen eine Eigentümlichkeit, 
 <!-- gw-status: collated -->
 <!-- gw-order: 124 -->
 <!-- gw-note-anchor: freud-14-15-0131 -->
+<!-- gw-note-number: 26 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0131) Diese Förderung der Moral durch Mißgeschick behandelt Mark Twain in einer köstlichen kleinen Geschichte: The first melon I ever stole. Diese erste Melone ist zufällig unreif. Ich hörte Mark Twain diese kleine Geschichte selbst vortragen. Nachdem er ihren Titel ausgesprochen hatte, hielt er inne und fragte sich wie zweifelnd: „Was it the first“? Damit hatte er alles gesagt. Die erste war also nicht die einzige geblieben.
+> [26)](#freud-14-15-0131) Diese Förderung der Moral durch Mißgeschick behandelt Mark Twain in einer köstlichen kleinen Geschichte: The first melon I ever stole. Diese erste Melone ist zufällig unreif. Ich hörte Mark Twain diese kleine Geschichte selbst vortragen. Nachdem er ihren Titel ausgesprochen hatte, hielt er inne und fragte sich wie zweifelnd: „Was it the first“? Damit hatte er alles gesagt. Die erste war also nicht die einzige geblieben.
 
 <!-- id: freud-14-15-0132 -->
 
@@ -1478,7 +1486,7 @@ Eigentlich ist der Widerspruch dieses Satzes gegen die gegebene Genese des Gewis
 <!-- gw-order: 128 -->
 <!-- gw-type: body -->
 
-Welche der beiden Auffassungen hat nun recht? Die frühere, die uns genetisch so unanfechtbar erschien, oder die neuere, welche die Theorie in so willkommener Weise abrundet? Offenbar, auch nach dem Zeugnis der direkten Beobachtung, sind beide berechtigt; sie widerstreiten einander nicht, treffen sogar an einer Stelle zusammen, denn die rachsüchtige Aggression des Kindes wird durch das Maß der strafenden Aggression, die es vom Vater erwartet, mitbestimmt werden. Die Erfahrung aber lehrt, daß die Strenge des Über-Ichs, das ein Kind entwickelt, keineswegs die Strenge der Behandlung, die es selbst erfahren hat, wiedergibt.[¹](#freud-14-15-0218) Sie erscheint unabhängig von ihr, bei sehr milder Erziehung kann ein Kind ein sehr strenges Gewissen bekommen. Doch wäre es auch unrichtig, wollte man diese Unabhängigkeit übertreiben; es ist nicht schwer sich zu überzeugen, daß die Strenge der Erziehung auch auf die Bildung des kindlichen Über-Ichs einen starken Einfluß übt. Es kommt darauf hinaus, daß bei der Bildung des Über-Ichs und Entstehung des Gewissens mitgebrachte konstitutionelle Faktoren und Einflüsse des Milieus der realen Umgebung zusammenwirken, und das ist keineswegs befremdend, sondern die allgemeine ätiologische Bedingung all solcher Vorgänge.[¹](#freud-14-15-0219)
+Welche der beiden Auffassungen hat nun recht? Die frühere, die uns genetisch so unanfechtbar erschien, oder die neuere, welche die Theorie in so willkommener Weise abrundet? Offenbar, auch nach dem Zeugnis der direkten Beobachtung, sind beide berechtigt; sie widerstreiten einander nicht, treffen sogar an einer Stelle zusammen, denn die rachsüchtige Aggression des Kindes wird durch das Maß der strafenden Aggression, die es vom Vater erwartet, mitbestimmt werden. Die Erfahrung aber lehrt, daß die Strenge des Über-Ichs, das ein Kind entwickelt, keineswegs die Strenge der Behandlung, die es selbst erfahren hat, wiedergibt.[²⁷](#freud-14-15-0218) Sie erscheint unabhängig von ihr, bei sehr milder Erziehung kann ein Kind ein sehr strenges Gewissen bekommen. Doch wäre es auch unrichtig, wollte man diese Unabhängigkeit übertreiben; es ist nicht schwer sich zu überzeugen, daß die Strenge der Erziehung auch auf die Bildung des kindlichen Über-Ichs einen starken Einfluß übt. Es kommt darauf hinaus, daß bei der Bildung des Über-Ichs und Entstehung des Gewissens mitgebrachte konstitutionelle Faktoren und Einflüsse des Milieus der realen Umgebung zusammenwirken, und das ist keineswegs befremdend, sondern die allgemeine ätiologische Bedingung all solcher Vorgänge.[²⁸](#freud-14-15-0219)
 
 <!-- id: freud-14-15-0218 -->
 
@@ -1488,20 +1496,11 @@ Welche der beiden Auffassungen hat nun recht? Die frühere, die uns genetisch so
 <!-- gw-status: collated -->
 <!-- gw-order: 129 -->
 <!-- gw-note-anchor: freud-14-15-0135 -->
+<!-- gw-note-number: 27 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0135) Wie von Melanie Klein und anderen, englischen Autoren richtig hervorgehoben wurde.
-
-<!-- id: freud-14-15-0136 -->
-
-<a id="freud-14-15-0136"></a>
-
-<!-- gw-pages: 490,491 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 130 -->
-<!-- gw-type: body -->
-
-Man kann auch sagen, wenn das Kind auf die ersten großen Triebversagungen mit überstarker Aggression und entsprechender Strenge des Über-Ichs reagiert, folgt es dabei einem phylogenetischen Vorbild und setzt sich über die aktuell gerechtfertigte Reaktion hinaus, denn der Vater der Vorzeit war gewiß fürchterlich und ihm durfte man das äußerste Maß von Aggression zumuten. Die Unterschiede der beiden Auffassungen von der Genese des Gewissens verringern sich also noch mehr, wenn man von der individuellen zur phylogenetischen Entwicklungsgeschichte übergeht. Dafür zeigt sich ein neuer bedeutsamer Unterschied in diesen beiden Vorgängen. Wir können nicht über die Annahme hinaus, daß das Schuldgefühl der Menschheit aus dem Ödipuskomplex stammt und bei der Tötung des Vaters durch die Brüdervereinigung erworben wurde. Damals wurde eine Aggression nicht unterdrückt, sondern ausgeführt, dieselbe Aggression, deren Unterdrückung beim Kinde die Quelle des Schuldgefühls sein soll. Nun würde ich mich nicht verwundern, wenn ein Leser ärgerlich ausriefe: „Es ist also ganz gleichgültig, ob man den Vater umbringt oder nicht, ein Schuldgefühl bekommt man auf alle Fälle! Da darf man sich einige Zweifel erlauben. Entweder ist es falsch, daß das Schuldgefühl von unterdrückten Aggressionen herrührt, oder die ganze Geschichte von der Vatertötung ist ein Roman und die Urmenschenkinder haben ihre Väter nicht häufiger umgebracht, als es die heutigen pflegen. Übrigens, wenn es kein Roman, sondern plausible Historie ist, so hätte man einen Fall, in dem das geschieht, was alle Welt erwartet, nämlich, daß man sich schuldig fühlt, weil man wirklich etwas, was nicht zu rechtfertigen ist, getan hat. Und für diesen Fall, der sich immerhin alle Tage ereignet, ist uns die Psychoanalyse die Erklärung schuldig geblieben."
+> [27)](#freud-14-15-0135) Wie von Melanie Klein und anderen, englischen Autoren richtig hervorgehoben wurde.
 
 <!-- id: freud-14-15-0219 -->
 
@@ -1509,11 +1508,24 @@ Man kann auch sagen, wenn das Kind auf die ersten großen Triebversagungen mit �
 
 <!-- gw-pages: 490 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 131 -->
+<!-- gw-order: 130 -->
 <!-- gw-note-anchor: freud-14-15-0135 -->
+<!-- gw-note-number: 28 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0135) Fr. Alexander hat in der „Psychoanalyse der Gesamtpersönlichkeit“ (1927) die beiden Haupttypen der pathogenen Erziehungsmethoden, die Überstrenge und die Verwöhnung, im Anschluß an Aichhorns Studie über die Verwahrlosung zutreffend gewürdigt. Der „übermäßig weiche und nachsichtige“ Vater wird beim Kinde Anlaß zur Bildung eines überstrengen Über-Ichs werden, weil diesem Kind unter dem Eindruck der Liebe, die es empfängt, kein anderer Ausweg für seine Aggression bleibt als die Wendung nach innen. Beim Verwahrlosten, der ohne Liebe erzogen wurde, entfällt die Spannung zwischen Ich und Über-Ich, seine ganze Aggression kann sich nach außen richten. Sieht man also von einem anzunehmenden konstitutionellen Faktor ab, so darf man sagen, das strenge Gewissen entstehe aus dem Zusammenwirken zweier Lebenseinflüsse, der Triebversagung, welche die Aggression entfesselt, und der Liebeserfahrung, welche diese Aggression nach innen wendet und dem Über-Ich überträgt.
+> [28)](#freud-14-15-0135) Fr. Alexander hat in der „Psychoanalyse der Gesamtpersönlichkeit“ (1927) die beiden Haupttypen der pathogenen Erziehungsmethoden, die Überstrenge und die Verwöhnung, im Anschluß an Aichhorns Studie über die Verwahrlosung zutreffend gewürdigt. Der „übermäßig weiche und nachsichtige“ Vater wird beim Kinde Anlaß zur Bildung eines überstrengen Über-Ichs werden, weil diesem Kind unter dem Eindruck der Liebe, die es empfängt, kein anderer Ausweg für seine Aggression bleibt als die Wendung nach innen. Beim Verwahrlosten, der ohne Liebe erzogen wurde, entfällt die Spannung zwischen Ich und Über-Ich, seine ganze Aggression kann sich nach außen richten. Sieht man also von einem anzunehmenden konstitutionellen Faktor ab, so darf man sagen, das strenge Gewissen entstehe aus dem Zusammenwirken zweier Lebenseinflüsse, der Triebversagung, welche die Aggression entfesselt, und der Liebeserfahrung, welche diese Aggression nach innen wendet und dem Über-Ich überträgt.
+
+<!-- id: freud-14-15-0136 -->
+
+<a id="freud-14-15-0136"></a>
+
+<!-- gw-pages: 490,491 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 131 -->
+<!-- gw-type: body -->
+
+Man kann auch sagen, wenn das Kind auf die ersten großen Triebversagungen mit überstarker Aggression und entsprechender Strenge des Über-Ichs reagiert, folgt es dabei einem phylogenetischen Vorbild und setzt sich über die aktuell gerechtfertigte Reaktion hinaus, denn der Vater der Vorzeit war gewiß fürchterlich und ihm durfte man das äußerste Maß von Aggression zumuten. Die Unterschiede der beiden Auffassungen von der Genese des Gewissens verringern sich also noch mehr, wenn man von der individuellen zur phylogenetischen Entwicklungsgeschichte übergeht. Dafür zeigt sich ein neuer bedeutsamer Unterschied in diesen beiden Vorgängen. Wir können nicht über die Annahme hinaus, daß das Schuldgefühl der Menschheit aus dem Ödipuskomplex stammt und bei der Tötung des Vaters durch die Brüdervereinigung erworben wurde. Damals wurde eine Aggression nicht unterdrückt, sondern ausgeführt, dieselbe Aggression, deren Unterdrückung beim Kinde die Quelle des Schuldgefühls sein soll. Nun würde ich mich nicht verwundern, wenn ein Leser ärgerlich ausriefe: „Es ist also ganz gleichgültig, ob man den Vater umbringt oder nicht, ein Schuldgefühl bekommt man auf alle Fälle! Da darf man sich einige Zweifel erlauben. Entweder ist es falsch, daß das Schuldgefühl von unterdrückten Aggressionen herrührt, oder die ganze Geschichte von der Vatertötung ist ein Roman und die Urmenschenkinder haben ihre Väter nicht häufiger umgebracht, als es die heutigen pflegen. Übrigens, wenn es kein Roman, sondern plausible Historie ist, so hätte man einen Fall, in dem das geschieht, was alle Welt erwartet, nämlich, daß man sich schuldig fühlt, weil man wirklich etwas, was nicht zu rechtfertigen ist, getan hat. Und für diesen Fall, der sich immerhin alle Tage ereignet, ist uns die Psychoanalyse die Erklärung schuldig geblieben."
 
 <!-- id: freud-14-15-0137 -->
 
@@ -1579,7 +1591,21 @@ Dann überlaßt Ihr ihn der Pein,
 <!-- gw-order: 137 -->
 <!-- gw-type: body -->
 
-Denn jede Schuld rächt sich auf Erden.“[¹](#freud-14-15-0221)
+Denn jede Schuld rächt sich auf Erden.“[²⁹](#freud-14-15-0221)
+
+<!-- id: freud-14-15-0221 -->
+
+<a id="freud-14-15-0221"></a>
+
+<!-- gw-pages: 493 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 138 -->
+<!-- gw-note-anchor: freud-14-15-0142 -->
+<!-- gw-note-number: 29 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [29)](#freud-14-15-0142) Goethe, Lieder des Harfners in „Wilhelm Meister“.
 
 <!-- id: freud-14-15-0143 -->
 
@@ -1587,7 +1613,7 @@ Denn jede Schuld rächt sich auf Erden.“[¹](#freud-14-15-0221)
 
 <!-- gw-pages: 493 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 138 -->
+<!-- gw-order: 139 -->
 <!-- gw-type: body -->
 
 Und man darf wohl aufseufzen bei der Erkenntnis, daß es einzelnen Menschen gegeben ist, aus dem Wirbel der eigenen Gefühle die tiefsten Einsichten doch eigentlich mühelos heraufzuholen, zu denen wir anderen uns durch qualvolle Unsicherheit und rastloses Tasten den Weg zu bahnen haben.
@@ -1598,7 +1624,7 @@ Und man darf wohl aufseufzen bei der Erkenntnis, daß es einzelnen Menschen gege
 
 <!-- gw-pages: 493 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 139 -->
+<!-- gw-order: 140 -->
 <!-- gw-type: heading -->
 
 ## VIII
@@ -1609,7 +1635,7 @@ Und man darf wohl aufseufzen bei der Erkenntnis, daß es einzelnen Menschen gege
 
 <!-- gw-pages: 493 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 140 -->
+<!-- gw-order: 141 -->
 <!-- gw-type: body -->
 
 Am Ende eines solchen Weges angelangt, muß der Autor seine Leser um Entschuldigung bitten, daß er ihnen kein geschickter Führer gewesen, ihnen das Erlebnis öder Strecken und beschwerlicher Umwege nicht erspart hat. Es ist kein Zweifel, daß man es besser machen kann. Ich will versuchen, nachträglich etwas gutzumachen.
@@ -1620,22 +1646,10 @@ Am Ende eines solchen Weges angelangt, muß der Autor seine Leser um Entschuldig
 
 <!-- gw-pages: 493,494,495 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 141 -->
+<!-- gw-order: 142 -->
 <!-- gw-type: body -->
 
-Zunächst vermute ich bei den Lesern den Eindruck, daß die Erörterungen über das Schuldgefühl den Rahmen dieses Aufsatzes sprengen, indem sie zuviel Raum für sich einnehmen und ihren anderen Inhalt, mit dem sie nicht immer innig zusammenhängen, an den Rand drängen. Das mag den Aufbau der Abhandlung gestört haben, entspricht aber durchaus der Absicht, das Schuldgefühl als das wichtigste Problem der Kulturentwicklung hinzustellen und darzutun, daß der Preis für den Kulturfortschritt in der Glückseinbuße durch die Erhöhung des Schuldgefühls bezahlt wird.[¹](#freud-14-15-0222) Was an diesem Satz, dem Endergebnis unserer Untersuchung, noch befremdlich klingt, läßt sich wahrscheinlich auf das ganz sonderbare, noch durchaus unverstandene Verhältnis des Schuldgefühls zu unserem Bewußtsein zurückführen. In den gemeinen, uns als normal geltenden Fällen von Reue macht es sich dem Bewußtsein deutlich genug wahrnehmbar; wir sind doch gewöhnt, anstatt Schuldgefühl „Schuldbewußtsein“ zu sagen. Aus dem Studium der Neurosen, denen wir doch die wertvollsten Winke zum Verständnis des Normalen danken, ergeben sich widerspruchsvolle Verhältnisse. Bei einer dieser Affektionen, der Zwangsneurose, drängt sich das Schuldgefühl überlaut dem Bewußtsein auf, es beherrscht das Krankheitsbild wie das Leben der Kranken, läßt kaum anderes neben sich aufkommen. Aber in den meisten anderen Fällen und Formen von Neurose bleibt es völlig unbewußt, ohne darum geringfügigere Wirkungen zu äußern. Die Kranken glauben uns nicht, wenn wir ihnen ein „unbewußtes Schuldgefühl“ zumuten; um nur halbwegs von ihnen verstanden zu werden, erzählen wir ihnen von einem unbewußten Strafbedürfnis, in dem sich das Schuldgefühl äußert. Aber die Beziehung zur Neurosenform darf nicht überschätzt werden; es gibt auch bei der Zwangsneurose Typen von Kranken, die ihr Schuldgefühl nicht wahrnehmen oder es als ein quälendes Unbehagen, eine Art von Angst erst dann empfinden, wenn sie an der Ausführung gewisser Handlungen verhindert werden. Diese Dinge sollte man endlich einmal verstehen können, man kann es noch nicht. Vielleicht ist hier die Bemerkung willkommen, daß das Schuldgefühl im Grunde nichts ist als eine topische Abart der Angst, in seinen späteren Phasen fällt es ganz mit der Angst vor dem Über-Ich zusammen. Und bei der Angst zeigen sich im Verhältnis zum Bewußtsein dieselben außerordentlichen Variationen. Irgendwie steckt die Angst hinter allen Symptomen, aber bald nimmt sie lärmend das Bewußtsein ganz für sich in Anspruch, bald verbirgt sie sich so vollkommen, daß wir genötigt sind, von unbewußter Angst oder — wenn wir ein reineres psychologisches Gewissen haben wollen, da ja die Angst zunächst nur eine Empfindung ist, — von Angstmöglichkeiten zu reden. Und darum ist es sehr wohl denkbar, daß auch das durch die Kultur erzeugte Schuldbewußtsein nicht als solches erkannt wird, zum großen Teil unbewußt bleibt oder als ein Unbehagen, eine Unzufriedenheit zum Vorschein kommt, für die man andere Motivierungen sucht. Die Religionen wenigstens haben die Rolle des Schuldgefühls in der Kultur nie verkannt. Sie treten ja, was ich an anderer Stelle nicht gewürdigt hatte,[¹](#freud-14-15-0224) auch mit dem Anspruch auf, die Menschheit von diesem Schuldgefühl, das sie Sünde heißen, zu erlösen. Aus der Art, wie im Christentum diese Erlösung gewonnen wird, durch den Opfertod eines Einzelnen, der damit eine allen gemeinsame Schuld auf sich nimmt, haben wir ja einen Schluß darauf gezogen, welches der erste Anlaß zur Erwerbung dieser Urschuld, mit der auch die Kultur begann, gewesen sein mag.[²](#freud-14-15-0225)
-
-<!-- id: freud-14-15-0221 -->
-
-<a id="freud-14-15-0221"></a>
-
-<!-- gw-pages: 493 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 142 -->
-<!-- gw-note-anchor: freud-14-15-0142 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-14-15-0142) Goethe, Lieder des Harfners in „Wilhelm Meister“.
+Zunächst vermute ich bei den Lesern den Eindruck, daß die Erörterungen über das Schuldgefühl den Rahmen dieses Aufsatzes sprengen, indem sie zuviel Raum für sich einnehmen und ihren anderen Inhalt, mit dem sie nicht immer innig zusammenhängen, an den Rand drängen. Das mag den Aufbau der Abhandlung gestört haben, entspricht aber durchaus der Absicht, das Schuldgefühl als das wichtigste Problem der Kulturentwicklung hinzustellen und darzutun, daß der Preis für den Kulturfortschritt in der Glückseinbuße durch die Erhöhung des Schuldgefühls bezahlt wird.[³⁰](#freud-14-15-0222) Was an diesem Satz, dem Endergebnis unserer Untersuchung, noch befremdlich klingt, läßt sich wahrscheinlich auf das ganz sonderbare, noch durchaus unverstandene Verhältnis des Schuldgefühls zu unserem Bewußtsein zurückführen. In den gemeinen, uns als normal geltenden Fällen von Reue macht es sich dem Bewußtsein deutlich genug wahrnehmbar; wir sind doch gewöhnt, anstatt Schuldgefühl „Schuldbewußtsein“ zu sagen. Aus dem Studium der Neurosen, denen wir doch die wertvollsten Winke zum Verständnis des Normalen danken, ergeben sich widerspruchsvolle Verhältnisse. Bei einer dieser Affektionen, der Zwangsneurose, drängt sich das Schuldgefühl überlaut dem Bewußtsein auf, es beherrscht das Krankheitsbild wie das Leben der Kranken, läßt kaum anderes neben sich aufkommen. Aber in den meisten anderen Fällen und Formen von Neurose bleibt es völlig unbewußt, ohne darum geringfügigere Wirkungen zu äußern. Die Kranken glauben uns nicht, wenn wir ihnen ein „unbewußtes Schuldgefühl“ zumuten; um nur halbwegs von ihnen verstanden zu werden, erzählen wir ihnen von einem unbewußten Strafbedürfnis, in dem sich das Schuldgefühl äußert. Aber die Beziehung zur Neurosenform darf nicht überschätzt werden; es gibt auch bei der Zwangsneurose Typen von Kranken, die ihr Schuldgefühl nicht wahrnehmen oder es als ein quälendes Unbehagen, eine Art von Angst erst dann empfinden, wenn sie an der Ausführung gewisser Handlungen verhindert werden. Diese Dinge sollte man endlich einmal verstehen können, man kann es noch nicht. Vielleicht ist hier die Bemerkung willkommen, daß das Schuldgefühl im Grunde nichts ist als eine topische Abart der Angst, in seinen späteren Phasen fällt es ganz mit der Angst vor dem Über-Ich zusammen. Und bei der Angst zeigen sich im Verhältnis zum Bewußtsein dieselben außerordentlichen Variationen. Irgendwie steckt die Angst hinter allen Symptomen, aber bald nimmt sie lärmend das Bewußtsein ganz für sich in Anspruch, bald verbirgt sie sich so vollkommen, daß wir genötigt sind, von unbewußter Angst oder — wenn wir ein reineres psychologisches Gewissen haben wollen, da ja die Angst zunächst nur eine Empfindung ist, — von Angstmöglichkeiten zu reden. Und darum ist es sehr wohl denkbar, daß auch das durch die Kultur erzeugte Schuldbewußtsein nicht als solches erkannt wird, zum großen Teil unbewußt bleibt oder als ein Unbehagen, eine Unzufriedenheit zum Vorschein kommt, für die man andere Motivierungen sucht. Die Religionen wenigstens haben die Rolle des Schuldgefühls in der Kultur nie verkannt. Sie treten ja, was ich an anderer Stelle nicht gewürdigt hatte,[³¹](#freud-14-15-0224) auch mit dem Anspruch auf, die Menschheit von diesem Schuldgefühl, das sie Sünde heißen, zu erlösen. Aus der Art, wie im Christentum diese Erlösung gewonnen wird, durch den Opfertod eines Einzelnen, der damit eine allen gemeinsame Schuld auf sich nimmt, haben wir ja einen Schluß darauf gezogen, welches der erste Anlaß zur Erwerbung dieser Urschuld, mit der auch die Kultur begann, gewesen sein mag.[³²](#freud-14-15-0225)
 
 <!-- id: freud-14-15-0222 -->
 
@@ -1645,39 +1659,20 @@ Zunächst vermute ich bei den Lesern den Eindruck, daß die Erörterungen über 
 <!-- gw-status: collated -->
 <!-- gw-order: 143 -->
 <!-- gw-note-anchor: freud-14-15-0153 -->
+<!-- gw-note-number: 30 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0153) „So macht Gewissen Feige aus uns allen...“
-
-<!-- gw-navigation -->
-[↪](#freud-14-15-0223)
-
-<!-- id: freud-14-15-0223 -->
-
-<a id="freud-14-15-0223"></a>
-
-<!-- gw-pages: 494 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 144 -->
-<!-- gw-note-anchor: freud-14-15-0153 -->
-<!-- gw-note-head: freud-14-15-0222 -->
-<!-- gw-type: note -->
-
-> Daß sie dem jugendlichen Menschen verheimlicht, welche Rolle die Sexualität in seinem Leben spielen wird, ist nicht der einzige Vorwurf, den man gegen die heutige Erziehung erheben muß. Sie sündigt außerdem darin, daß sie ihn nicht auf die Aggression vorbereitet, deren Objekt er zu werden bestimmt ist. Indem sie die Jugend mit so unrichtiger psychologischer Orientierung ins Leben entläßt, benimmt sich die Erziehung nicht anders, als wenn man Leute, die auf eine Polarexpedition gehen, mit Sommerkleidern und Karten der oberitalischen Seen ausrüsten würde. Dabei wird ein gewisser Mißbrauch der ethischen Forderungen deutlich. Die Strenge derselben würde nicht viel schaden, wenn die Erziehung sagte: So sollten die Menschen sein, um glücklich zu werden und andere glücklich zu machen; aber man muß damit rechnen, daß sie nicht so sind. Anstatt dessen läßt man den Jugendlichen glauben, daß alle anderen die ethischen Vorschriften erfüllen, also tugendhaft sind. Damit begründet man die Forderung, daß er auch so werde.
-
-<!-- gw-navigation -->
-[↩](#freud-14-15-0222)
-
-<!-- id: freud-14-15-0154 -->
-
-<a id="freud-14-15-0154"></a>
-
-<!-- gw-pages: 495,496 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 145 -->
-<!-- gw-type: body -->
-
-Es kann nicht sehr wichtig werden, mag aber nicht überflüssig sein, daß wir die Bedeutung einiger Worte wie: Über-Ich, Gewissen, Schuldgefühl, Strafbedürfnis, Reue erläutern, die wir vielleicht oft zu lose und eines fürs andere gebraucht haben. Alle beziehen sich auf dasselbe Verhältnis, benennen aber verschiedene Seiten desselben. Das Über-Ich ist eine von uns erschlossene Instanz, das Gewissen eine Funktion, die wir ihm neben anderen zuschreiben, die die Handlungen und Absichten des Ichs zu überwachen und zu beurteilen hat, eine zensorische Tätigkeit ausübt. Das Schuldgefühl, die Härte des Über-Ichs, ist also dasselbe wie die Strenge des Gewissens, ist die dem Ich zugeteilte Wahrnehmung, daß es in solcher Weise überwacht wird, die Abschätzung der Spannung zwischen seinen Strebungen und den Forderungen des Über-Ichs, und die der ganzen Beziehung zugrunde liegende Angst vor dieser kritischen Instanz, das Strafbedürfnis, ist eine Triebäußerung des Ichs, das unter dem Einfluß des sadistischen Über-Ichs masochistisch geworden ist, d. h. ein Stück des in ihm vorhandenen Triebes zur inneren Destruktion zu einer erotischen Bindung an das Über-Ich verwendet. Vom Gewissen sollte man nicht eher sprechen, als bis ein Über-Ich nachweisbar ist; vom Schuldbewußtsein muß man zugeben, daß es früher besteht als das Über-Ich, also auch als das Gewissen. Es ist dann der unmittelbare Ausdruck der Angst vor der äußeren Autorität, die Anerkennung der Spannung zwischen dem Ich und dieser letzteren, der direkte Abkömmling des Konflikts zwischen dem Bedürfnis nach deren Liebe und dem Drang nach Triebbefriedigung, dessen Hemmung die Neigung zur Aggression erzeugt. Die Übereinanderlagerung dieser beiden Schichten des Schuldgefühls — aus Angst vor der äußeren und vor der inneren Autorität — hat uns manchen Einblick in die Beziehungen des Gewissens erschwert. Reue ist eine Gesamtbezeichnung für die Reaktion des Ichs in einem Falle des Schuldgefühls, enthält das wenig umgewandelte Empfindungsmaterial der dahinter wirksamen Angst, ist selbst eine Strafe und kann das Strafbedürfnis einschließen; auch sie kann also älter sein als das Gewissen.
+> [30)](#freud-14-15-0153) „So macht Gewissen Feige aus uns allen...“
+>
+> <!-- id: freud-14-15-0223 -->
+> <!-- gw-pages: 494 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 144 -->
+> <!-- gw-note-anchor: freud-14-15-0153 -->
+> <!-- gw-note-head: freud-14-15-0222 -->
+> <!-- gw-type: note -->
+> <a id="freud-14-15-0223"></a>Daß sie dem jugendlichen Menschen verheimlicht, welche Rolle die Sexualität in seinem Leben spielen wird, ist nicht der einzige Vorwurf, den man gegen die heutige Erziehung erheben muß. Sie sündigt außerdem darin, daß sie ihn nicht auf die Aggression vorbereitet, deren Objekt er zu werden bestimmt ist. Indem sie die Jugend mit so unrichtiger psychologischer Orientierung ins Leben entläßt, benimmt sich die Erziehung nicht anders, als wenn man Leute, die auf eine Polarexpedition gehen, mit Sommerkleidern und Karten der oberitalischen Seen ausrüsten würde. Dabei wird ein gewisser Mißbrauch der ethischen Forderungen deutlich. Die Strenge derselben würde nicht viel schaden, wenn die Erziehung sagte: So sollten die Menschen sein, um glücklich zu werden und andere glücklich zu machen; aber man muß damit rechnen, daß sie nicht so sind. Anstatt dessen läßt man den Jugendlichen glauben, daß alle anderen die ethischen Vorschriften erfüllen, also tugendhaft sind. Damit begründet man die Forderung, daß er auch so werde.
 
 <!-- id: freud-14-15-0224 -->
 
@@ -1685,11 +1680,13 @@ Es kann nicht sehr wichtig werden, mag aber nicht überflüssig sein, daß wir d
 
 <!-- gw-pages: 495 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 146 -->
+<!-- gw-order: 145 -->
 <!-- gw-note-anchor: freud-14-15-0153 -->
+<!-- gw-note-number: 31 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0153) Ich meine: Die Zukunft einer Illusion (1927), enthalten in diesem Bande.
+> [31)](#freud-14-15-0153) Ich meine: Die Zukunft einer Illusion (1927), enthalten in diesem Bande.
 
 <!-- id: freud-14-15-0225 -->
 
@@ -1697,11 +1694,24 @@ Es kann nicht sehr wichtig werden, mag aber nicht überflüssig sein, daß wir d
 
 <!-- gw-pages: 495 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 147 -->
+<!-- gw-order: 146 -->
 <!-- gw-note-anchor: freud-14-15-0153 -->
+<!-- gw-note-number: 32 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-14-15-0153) Totem und Tabu (1912). (Ges. Werke, Bd. IX.)
+> [32)](#freud-14-15-0153) Totem und Tabu (1912). (Ges. Werke, Bd. IX.)
+
+<!-- id: freud-14-15-0154 -->
+
+<a id="freud-14-15-0154"></a>
+
+<!-- gw-pages: 495,496 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 147 -->
+<!-- gw-type: body -->
+
+Es kann nicht sehr wichtig werden, mag aber nicht überflüssig sein, daß wir die Bedeutung einiger Worte wie: Über-Ich, Gewissen, Schuldgefühl, Strafbedürfnis, Reue erläutern, die wir vielleicht oft zu lose und eines fürs andere gebraucht haben. Alle beziehen sich auf dasselbe Verhältnis, benennen aber verschiedene Seiten desselben. Das Über-Ich ist eine von uns erschlossene Instanz, das Gewissen eine Funktion, die wir ihm neben anderen zuschreiben, die die Handlungen und Absichten des Ichs zu überwachen und zu beurteilen hat, eine zensorische Tätigkeit ausübt. Das Schuldgefühl, die Härte des Über-Ichs, ist also dasselbe wie die Strenge des Gewissens, ist die dem Ich zugeteilte Wahrnehmung, daß es in solcher Weise überwacht wird, die Abschätzung der Spannung zwischen seinen Strebungen und den Forderungen des Über-Ichs, und die der ganzen Beziehung zugrunde liegende Angst vor dieser kritischen Instanz, das Strafbedürfnis, ist eine Triebäußerung des Ichs, das unter dem Einfluß des sadistischen Über-Ichs masochistisch geworden ist, d. h. ein Stück des in ihm vorhandenen Triebes zur inneren Destruktion zu einer erotischen Bindung an das Über-Ich verwendet. Vom Gewissen sollte man nicht eher sprechen, als bis ein Über-Ich nachweisbar ist; vom Schuldbewußtsein muß man zugeben, daß es früher besteht als das Über-Ich, also auch als das Gewissen. Es ist dann der unmittelbare Ausdruck der Angst vor der äußeren Autorität, die Anerkennung der Spannung zwischen dem Ich und dieser letzteren, der direkte Abkömmling des Konflikts zwischen dem Bedürfnis nach deren Liebe und dem Drang nach Triebbefriedigung, dessen Hemmung die Neigung zur Aggression erzeugt. Die Übereinanderlagerung dieser beiden Schichten des Schuldgefühls — aus Angst vor der äußeren und vor der inneren Autorität — hat uns manchen Einblick in die Beziehungen des Gewissens erschwert. Reue ist eine Gesamtbezeichnung für die Reaktion des Ichs in einem Falle des Schuldgefühls, enthält das wenig umgewandelte Empfindungsmaterial der dahinter wirksamen Angst, ist selbst eine Strafe und kann das Strafbedürfnis einschließen; auch sie kann also älter sein als das Gewissen.
 
 <!-- id: freud-14-15-0155 -->
 
@@ -1723,7 +1733,7 @@ Es kann auch nichts schaden, daß wir uns nochmals die Widersprüche vorführen,
 <!-- gw-order: 149 -->
 <!-- gw-type: body -->
 
-Hier ist, meine ich, der Ort, eine Auffassung ernsthaft zu vertreten, die ich vorhin zur vorläufigen Annahme empfohlen hatte. In der neuesten analytischen Literatur zeigt sich eine Vorliebe für die Lehre, daß jede Art von Versagung, jede verhinderte Triebbefriedigung eine Steigerung des Schuldgefühls zur Folge habe oder haben könnte.[¹](#freud-14-15-0226) Ich glaube, man schafft sich eine große theoretische Erleichterung, wenn man das nur von den aggressiven Trieben gelten läßt, und man wird nicht viel finden, was dieser Annahme widerspricht. Wie soll man es denn dynamisch und ökonomisch erklären, daß an Stelle eines nicht erfüllten erotischen Anspruchs eine Steigerung des Schuldgefühls auftritt? Das scheint doch nur auf dem Umwege möglich, daß die Verhinderung der erotischen Befriedigung ein Stück Aggressionsneigung gegen die Person hervorruft, welche die Befriedigung stört, und daß diese Aggression selbst wieder unterdrückt werden muß. Dann aber ist es doch nur die Aggression, die sich in Schuldgefühl umwandelt, indem sie unterdrückt und dem Über-Ich zugeschoben wird. Ich bin überzeugt, wir werden viele Vorgänge einfacher und durchsichtiger darstellen können, wenn wir den Fund der Psychoanalyse zur Ableitung des Schuldgefühls auf die aggressiven Triebe einschränken. Die Befragung des klinischen Materials gibt hier keine eindeutige Antwort, weil unserer Voraussetzung gemäß die beiden Triebarten kaum jemals rein, voneinander isoliert, auftreten; aber die Würdigung extremer Fälle wird wohl nach der Richtung weisen, die ich erwarte. Ich bin versucht, von dieser strengeren Auffassung einen ersten Nutzen zu ziehen, indem ich sie auf den Verdrängungsvorgang anwende. Die Symptome der Neurosen sind, wie wir gelernt haben, wesentlich Ersatzbefriedigungen für unerfüllte sexuelle Wünsche. Im Laufe der analytischen Arbeit haben wir zu unserer Überraschung erfahren, daß vielleicht jede Neurose einen Betrag von unbewußtem Schuldgefühl verhüllt, der wiederum die Symptome durch ihre Verwendung zur Strafe befestigt. Nun liegt es nahe, den Satz zu formulieren: wenn eine Triebstrebung der Verdrängung unterliegt, so werden ihre libidinösen Anteile in Symptome, ihre aggressiven Komponenten in Schuldgefühl umgesetzt. Auch wenn dieser Satz nur in durchschnittlicher Annäherung richtig ist, verdient er unser Interesse.
+Hier ist, meine ich, der Ort, eine Auffassung ernsthaft zu vertreten, die ich vorhin zur vorläufigen Annahme empfohlen hatte. In der neuesten analytischen Literatur zeigt sich eine Vorliebe für die Lehre, daß jede Art von Versagung, jede verhinderte Triebbefriedigung eine Steigerung des Schuldgefühls zur Folge habe oder haben könnte.[³³](#freud-14-15-0226) Ich glaube, man schafft sich eine große theoretische Erleichterung, wenn man das nur von den aggressiven Trieben gelten läßt, und man wird nicht viel finden, was dieser Annahme widerspricht. Wie soll man es denn dynamisch und ökonomisch erklären, daß an Stelle eines nicht erfüllten erotischen Anspruchs eine Steigerung des Schuldgefühls auftritt? Das scheint doch nur auf dem Umwege möglich, daß die Verhinderung der erotischen Befriedigung ein Stück Aggressionsneigung gegen die Person hervorruft, welche die Befriedigung stört, und daß diese Aggression selbst wieder unterdrückt werden muß. Dann aber ist es doch nur die Aggression, die sich in Schuldgefühl umwandelt, indem sie unterdrückt und dem Über-Ich zugeschoben wird. Ich bin überzeugt, wir werden viele Vorgänge einfacher und durchsichtiger darstellen können, wenn wir den Fund der Psychoanalyse zur Ableitung des Schuldgefühls auf die aggressiven Triebe einschränken. Die Befragung des klinischen Materials gibt hier keine eindeutige Antwort, weil unserer Voraussetzung gemäß die beiden Triebarten kaum jemals rein, voneinander isoliert, auftreten; aber die Würdigung extremer Fälle wird wohl nach der Richtung weisen, die ich erwarte. Ich bin versucht, von dieser strengeren Auffassung einen ersten Nutzen zu ziehen, indem ich sie auf den Verdrängungsvorgang anwende. Die Symptome der Neurosen sind, wie wir gelernt haben, wesentlich Ersatzbefriedigungen für unerfüllte sexuelle Wünsche. Im Laufe der analytischen Arbeit haben wir zu unserer Überraschung erfahren, daß vielleicht jede Neurose einen Betrag von unbewußtem Schuldgefühl verhüllt, der wiederum die Symptome durch ihre Verwendung zur Strafe befestigt. Nun liegt es nahe, den Satz zu formulieren: wenn eine Triebstrebung der Verdrängung unterliegt, so werden ihre libidinösen Anteile in Symptome, ihre aggressiven Komponenten in Schuldgefühl umgesetzt. Auch wenn dieser Satz nur in durchschnittlicher Annäherung richtig ist, verdient er unser Interesse.
 
 <!-- id: freud-14-15-0226 -->
 
@@ -1733,9 +1743,11 @@ Hier ist, meine ich, der Ort, eine Auffassung ernsthaft zu vertreten, die ich vo
 <!-- gw-status: collated -->
 <!-- gw-order: 150 -->
 <!-- gw-note-anchor: freud-14-15-0156 -->
+<!-- gw-note-number: 33 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-14-15-0156) Insbesondere bei E. Jones, Susan Isaacs, Melanie Klein; wie ich verstehe, aber auch bei Reik und Alexander.
+> [33)](#freud-14-15-0156) Insbesondere bei E. Jones, Susan Isaacs, Melanie Klein; wie ich verstehe, aber auch bei Reik und Alexander.
 
 <!-- id: freud-14-15-0163 -->
 

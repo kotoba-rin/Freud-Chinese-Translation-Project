@@ -23,28 +23,30 @@ GW X, 401–410 · [Imago](https://archive.org/details/freud-1946-gw-10/page/n41
 
 Vor einer Reihe von Jahren habe ich aus der psychoanalytischen Beobachtung die Vermutung geschöpft, daß das konstante Zusammentreffen der drei Charaktereigenschaften: ordentlich, sparsam und eigensinnig auf eine Verstärkung der analerotischen Komponente in der Sexualkonstitution solcher Personen hindeute, bei denen es aber im Laufe der Entwicklung durch Aufzehrung ihrer Analerotik zur Ausbildung solcher bevorzugter Reaktionsweisen des Ichs gekommen ist.[¹](#freud-10-21-0019)
 
-<!-- id: freud-10-21-0002 -->
-
-<a id="freud-10-21-0002"></a>
-
-<!-- gw-pages: 402 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 2 -->
-<!-- gw-type: body -->
-
-Es lag mir damals daran, eine als tatsächlich erkannte Beziehung bekanntzugeben; um ihre theoretische Würdigung bekümmerte ich mich wenig. Seither hat sich wohl allgemein die Auffassung durchgesetzt, daß jede einzelne der drei Eigenschaften: Geiz, Pedanterie und Eigensinn aus den Triebquellen der Analerotik hervorgeht oder — vorsichtiger und vollständiger ausgedrückt — mächtige Zuschüsse aus diesen Quellen bezieht. Die Fälle, denen die Vereinigung der erwähnten drei Charakterfehler ein besonderes Gepräge aufdrückte (Analcharakter), waren eben nur die Extreme, an denen sich der uns interessierende Zusammenhang auch einer stumpfen Beobachtung verraten mußte.
-
 <!-- id: freud-10-21-0019 -->
 
 <a id="freud-10-21-0019"></a>
 
 <!-- gw-pages: 402 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 3 -->
+<!-- gw-order: 2 -->
 <!-- gw-note-anchor: freud-10-21-0001 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-21-0001) Charakter und Analerotik, 1908 &#91;Band VII der Ges. Werke&#93;.
+
+<!-- id: freud-10-21-0002 -->
+
+<a id="freud-10-21-0002"></a>
+
+<!-- gw-pages: 402 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 3 -->
+<!-- gw-type: body -->
+
+Es lag mir damals daran, eine als tatsächlich erkannte Beziehung bekanntzugeben; um ihre theoretische Würdigung bekümmerte ich mich wenig. Seither hat sich wohl allgemein die Auffassung durchgesetzt, daß jede einzelne der drei Eigenschaften: Geiz, Pedanterie und Eigensinn aus den Triebquellen der Analerotik hervorgeht oder — vorsichtiger und vollständiger ausgedrückt — mächtige Zuschüsse aus diesen Quellen bezieht. Die Fälle, denen die Vereinigung der erwähnten drei Charakterfehler ein besonderes Gepräge aufdrückte (Analcharakter), waren eben nur die Extreme, an denen sich der uns interessierende Zusammenhang auch einer stumpfen Beobachtung verraten mußte.
 
 <!-- id: freud-10-21-0003 -->
 
@@ -55,7 +57,21 @@ Es lag mir damals daran, eine als tatsächlich erkannte Beziehung bekanntzugeben
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
-Einige Jahre später habe ich aus einer Fülle von Eindrücken, geleitet durch eine besonders zwingende analytische Erfahrung, den Schluß gezogen, daß in der Entwicklung der menschlichen Libido vor der Phase des Genitalprimats eine „prägenitale Organisation“ anzunehmen ist, in welcher der Sadismus und die Analerotik die leitenden Rollen spielen.[¹](#freud-10-21-0020)
+Einige Jahre später habe ich aus einer Fülle von Eindrücken, geleitet durch eine besonders zwingende analytische Erfahrung, den Schluß gezogen, daß in der Entwicklung der menschlichen Libido vor der Phase des Genitalprimats eine „prägenitale Organisation“ anzunehmen ist, in welcher der Sadismus und die Analerotik die leitenden Rollen spielen.[²](#freud-10-21-0020)
+
+<!-- id: freud-10-21-0020 -->
+
+<a id="freud-10-21-0020"></a>
+
+<!-- gw-pages: 403 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 5 -->
+<!-- gw-note-anchor: freud-10-21-0003 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-10-21-0003) Die Disposition zur Zwangsneurose. &#91;Ges. Werke, Bd. VIII&#93;.
 
 <!-- id: freud-10-21-0004 -->
 
@@ -63,7 +79,7 @@ Einige Jahre später habe ich aus einer Fülle von Eindrücken, geleitet durch e
 
 <!-- gw-pages: 403 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
 Die Frage nach dem weiteren Verbleib der analerotischen Triebregungen war von da an unabweisbar. Welches wurde ihr Schicksal, nachdem sie durch die Herstellung der endgültigen Genitalorganisation ihre Bedeutung für das Sexualleben eingebüßt hatten? Blieben sie als solche, aber nun im Zustande der Verdrängung, fortbestehen, unterlagen sie der Sublimierung oder der Aufzehrung unter Umsetzung in Eigenschaften des Charakters, oder fanden sie Aufnahme in die neue, vom Primat der Genitalien bestimmte Gestaltung der Sexualität? Oder besser, da wahrscheinlich keines dieser Schicksale der Analerotik das ausschließliche sein dürfte, in welchem Ausmaß und in welcher Weise teilen sich diese verschiedenen Möglichkeiten in die Entscheidung über die Schicksale der Analerotik, deren organische Quellen ja durch das Auftreten der Genitalorganisation nicht verschüttet werden konnten’?
@@ -74,22 +90,10 @@ Die Frage nach dem weiteren Verbleib der analerotischen Triebregungen war von da
 
 <!-- gw-pages: 403,404 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
 Man sollte meinen, es könnte an Material für die Beantwortung dieser Fragen nicht fehlen, da die betreffenden Vorgänge von Entwicklung und Umsetzung sich bei allen Personen vollzogen haben müssen, die Gegenstand. der psychoanalytischen Untersuchung werden. Allein dies Material ist so undurchsichtig, die Fülle von immer wiederkehrenden Eindrücken wirkt so verwirrend, daß ich auch heute keine vollständige Lösung des Problems, bloß Beiträge zur Lösung zu geben vermag. Ich brauche dabei der Gelegenheit nicht aus dem Wege zu gehen, wenn der Zusammenhang es gestattet, einige andere Triebumsetzungen zu erwähnen, welche nicht die Analerotik betreffen. Es bedarf endlich: kaum der Hervorhebung, daß die beschriebenen Entwicklungsvorgänge — hier wie anderwärts in der Psychoanalyse — aus den Regressionen erschlossen worden sind, zu welchen sie durch die neurotischen Prozesse genötigt wurden.
-
-<!-- id: freud-10-21-0020 -->
-
-<a id="freud-10-21-0020"></a>
-
-<!-- gw-pages: 403 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 7 -->
-<!-- gw-note-anchor: freud-10-21-0003 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-21-0003) Die Disposition zur Zwangsneurose. &#91;Ges. Werke, Bd. VIII.
 
 <!-- id: freud-10-21-0006 -->
 
@@ -237,7 +241,7 @@ Ein anderes Stück des Zusammenhanges ist weit deutlicher beim Manne zu erkennen
 <!-- gw-order: 20 -->
 <!-- gw-type: body -->
 
-Wenn das Kind auftritt, wird es durch die Sexualforschung als „Lumpf“ erkannt und mit mächtigem, analerotischem Interesse besetzt. Einen zweiten Zuzug aus gleicher Quelle erhält der Kindwunsch, wenn die soziale Erfahrung lehrt, daß das Kind als Liebesbeweis, als Geschenk, aufgefaßt werden kann. Alle drei, Kotsäule, Penis und Kind, sind feste Körper, welche ein Schleimhautrohr (den Enddarm und die ihm nach einem guten Worte von Lou Andreas-Salomé gleichsam abgemietete Vagina)[¹](#freud-10-21-0030) bei ihrem Eindringen oder Herausdringen erregen. Der infantilen Sexualforschung kann von diesem Sachverhalt nur bekannt werden, daß das Kind denselben Weg nimmt wie die Kotsäule; die Funktion des Penis wird von der kindlichen Forschung in der Regel nicht aufgedeckt. Doch ist es interessant zu sehen, daß eine organische Übereinstimmung nach so vielen Umwegen wieder im Psychischen als eine unbewußte Identität zum Vorschein kommt.
+Wenn das Kind auftritt, wird es durch die Sexualforschung als „Lumpf“ erkannt und mit mächtigem, analerotischem Interesse besetzt. Einen zweiten Zuzug aus gleicher Quelle erhält der Kindwunsch, wenn die soziale Erfahrung lehrt, daß das Kind als Liebesbeweis, als Geschenk, aufgefaßt werden kann. Alle drei, Kotsäule, Penis und Kind, sind feste Körper, welche ein Schleimhautrohr (den Enddarm und die ihm nach einem guten Worte von Lou Andreas-Salomé gleichsam abgemietete Vagina)[³](#freud-10-21-0030) bei ihrem Eindringen oder Herausdringen erregen. Der infantilen Sexualforschung kann von diesem Sachverhalt nur bekannt werden, daß das Kind denselben Weg nimmt wie die Kotsäule; die Funktion des Penis wird von der kindlichen Forschung in der Regel nicht aufgedeckt. Doch ist es interessant zu sehen, daß eine organische Übereinstimmung nach so vielen Umwegen wieder im Psychischen als eine unbewußte Identität zum Vorschein kommt.
 
 <!-- id: freud-10-21-0030 -->
 
@@ -247,6 +251,8 @@ Wenn das Kind auftritt, wird es durch die Sexualforschung als „Lumpf“ erkann
 <!-- gw-status: collated -->
 <!-- gw-order: 21 -->
 <!-- gw-note-anchor: freud-10-21-0018 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-21-0018) „Anal“ und „Sexual“, Imago, IV, 5. 1916.
+> [3)](#freud-10-21-0018) „Anal“ und „Sexual“, Imago, IV, 5. 1916.

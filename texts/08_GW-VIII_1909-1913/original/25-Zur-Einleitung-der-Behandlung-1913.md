@@ -45,39 +45,30 @@ Ich werde im folgenden versuchen, einige dieser Regeln für die Einleitung der K
 
 Die wichtigsten Indikationen für die Auswahl der Kranken habe ich bereits vor Jahren an anderer Stelle angegeben.[¹](#freud-08-25-0049) Ich wiederhole sie darum hier nicht; sie haben unterdes die Zustimmung anderer Psychoanalytiker gefunden. Ich füge aber hinzu, daß ich mich seither gewöhnt habe, Kranke, von denen ich wenig weiß, vorerst nur provisorisch, für die Dauer von einer bis zwei Wochen, anzunehmen. Bricht man innerhalb dieser Zeit ab, so erspart man dem Kranken den peinlichen Eindruck eines verunglückten Heilungsversuches. Man hat eben nur eine Sondierung vorgenommen, um den Fall kennen zu lernen und um zu entscheiden, ob er für die Psychoanalyse geeignet ist. Eine andere Art der Erprobung als einen solchen Versuch hat man nicht zur Verfügung; noch so lange fortgesetzte Unterhaltungen und Ausfragungen in der Sprechstunde würden keinen Ersatz bieten. Dieser Vorversuch aber ist bereits der Beginn der Psychoanalyse und soll den Regeln derselben folgen. Man kann ihn etwa dadurch gesondert halten, daß man hauptsächlich den Patienten reden läßt und ihm von Aufklärungen nicht mehr mitteilt, als zur Fortführung seiner Erzählung durchaus unerläßlich ist.
 
-<!-- id: freud-08-25-0005 -->
-
-<a id="freud-08-25-0005"></a>
-
-<!-- gw-pages: 455,456 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 4 -->
-<!-- gw-type: body -->
-
-Die Einleitung der Behandlung mit einer solchen für einige Wochen angesetzten Probezeit hat übrigens auch eine diagnostische Motivierung. Oft genug, wenn man eine Neurose mit hysterischen oder Zwangssymptomen vor sich hat, von nicht exzessiver Ausprägung und von kürzerem Bestande, also gerade solche Formen, die man als günstig für die Behandlung ansehen wollte, muß man dem Zweifel Raum geben, ob der Fall nicht einem Vorstadium einer sogenannten Dementia praecox (Schizophrenie nach Bleuler, Paraphrenie nach meinem Vorschlage) entspricht und nach kürzerer oder längerer Zeit ein ausgesprochenes Bild dieser Affektion zeigen wird. Ich bestreite es, daß es immer so leicht möglich ist, die Unterscheidung zu treffen. Ich weiß, daß es Psychiater gibt, die in der Differentialdiagnose seltener schwanken, aber ich habe mich überzeugt, daß sie ebenso häufig irren. Der Irrtum ist nur für den Psychoanalytiker verhängnisvoller als für den sogenannten klinischen Psychiater. Denn der letztere unternimmt in dem einen Falle so wenig wie in dem anderen etwas Ersprießliches; er läuft nur die Gefahr eines theoretischen Irrtums und seine Diagnose hat nur akademisches Interesse. Der Psychoanalytiker hat aber im ungünstigen Falle einen praktischen Mißgriff begangen, er hat einen vergeblichen Aufwand verschuldet und sein Heilverfahren diskreditiert. Er kann sein Heilungsversprechen nicht halten, wenn der Kranke nicht an Hysterie oder Zwangsneurose, sondern an Paraphrenie leidet, und hat darum besonders starke Motive, den diagnostischen Irrtum zu vermeiden. In einer Probebehandlung von einigen Wochen wird er oft verdächtige Wahrnehmungen machen, die ihn bestimmen können, den Versuch nicht weiter fortzusetzen. Ich kann leider nicht behaupten, daß ein solcher Versuch regelmäßig eine sichere Entscheidung ermöglicht; es ist nur eine gute Vorsicht mehr.[¹](#freud-08-25-0050)
-
 <!-- id: freud-08-25-0049 -->
 
 <a id="freud-08-25-0049"></a>
 
 <!-- gw-pages: 455 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-08-25-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-08-25-0004) Über Psychotherapie, 1905 (Ges. Werke, Bd. V.).
 
-<!-- id: freud-08-25-0006 -->
+<!-- id: freud-08-25-0005 -->
 
-<a id="freud-08-25-0006"></a>
+<a id="freud-08-25-0005"></a>
 
-<!-- gw-pages: 456,457 -->
+<!-- gw-pages: 455,456 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 5 -->
 <!-- gw-type: body -->
 
-Lange Vorbesprechungen vor Beginn der analytischen Behandlung, eine andersartige Therapie vorher, sowie frühere Bekanntschaft zwischen dem Arzte und dem zu Analysierenden haben bestimmte ungünstige Folgen, auf die man vorbereitet sein muß. Sie machen nämlich, daß der Patient dem Arzte in einer fertigen Übertragungseinstellung gegenübertritt, die der Arzt erst langsam aufdecken muß, anstatt daß er die Gelegenheit hat, das Wachsen und Werden der Übertragung von Anfang an zu beobachten. Der Patient hat so eine Zeitlang einen Vorsprung, den man ihm in der Kur nur ungern gönnt.
+Die Einleitung der Behandlung mit einer solchen für einige Wochen angesetzten Probezeit hat übrigens auch eine diagnostische Motivierung. Oft genug, wenn man eine Neurose mit hysterischen oder Zwangssymptomen vor sich hat, von nicht exzessiver Ausprägung und von kürzerem Bestande, also gerade solche Formen, die man als günstig für die Behandlung ansehen wollte, muß man dem Zweifel Raum geben, ob der Fall nicht einem Vorstadium einer sogenannten Dementia praecox (Schizophrenie nach Bleuler, Paraphrenie nach meinem Vorschlage) entspricht und nach kürzerer oder längerer Zeit ein ausgesprochenes Bild dieser Affektion zeigen wird. Ich bestreite es, daß es immer so leicht möglich ist, die Unterscheidung zu treffen. Ich weiß, daß es Psychiater gibt, die in der Differentialdiagnose seltener schwanken, aber ich habe mich überzeugt, daß sie ebenso häufig irren. Der Irrtum ist nur für den Psychoanalytiker verhängnisvoller als für den sogenannten klinischen Psychiater. Denn der letztere unternimmt in dem einen Falle so wenig wie in dem anderen etwas Ersprießliches; er läuft nur die Gefahr eines theoretischen Irrtums und seine Diagnose hat nur akademisches Interesse. Der Psychoanalytiker hat aber im ungünstigen Falle einen praktischen Mißgriff begangen, er hat einen vergeblichen Aufwand verschuldet und sein Heilverfahren diskreditiert. Er kann sein Heilungsversprechen nicht halten, wenn der Kranke nicht an Hysterie oder Zwangsneurose, sondern an Paraphrenie leidet, und hat darum besonders starke Motive, den diagnostischen Irrtum zu vermeiden. In einer Probebehandlung von einigen Wochen wird er oft verdächtige Wahrnehmungen machen, die ihn bestimmen können, den Versuch nicht weiter fortzusetzen. Ich kann leider nicht behaupten, daß ein solcher Versuch regelmäßig eine sichere Entscheidung ermöglicht; es ist nur eine gute Vorsicht mehr.[²](#freud-08-25-0050)
 
 <!-- id: freud-08-25-0050 -->
 
@@ -85,11 +76,24 @@ Lange Vorbesprechungen vor Beginn der analytischen Behandlung, eine andersartige
 
 <!-- gw-pages: 456 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 6 -->
 <!-- gw-note-anchor: freud-08-25-0005 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-25-0005) Über das Thema dieser diagnostischen Unsicherheit, über die Chancen der Analyse bei leichten Formen von Paraphrenie und über die Begründung der Ähnlichkeit beider Affektionen wäre sehr viel zu sagen, was ich in diesem Zusammenhange nicht ausführen kann. Gern würde ich nach Jungs Vorgang Hysterie und Zwangsneurose als „Übertragungsneurosen“ den paraphrenischen Affektionen als „Introversionsneurosen“ gegenüberstellen, wenn bei diesem Gebrauch der Begriff der „Introversion“ (der Libido) nicht seinem einzig berechtigten Sinne entfremdet würde.
+> [2)](#freud-08-25-0005) Über das Thema dieser diagnostischen Unsicherheit, über die Chancen der Analyse bei leichten Formen von Paraphrenie und über die Begründung der Ähnlichkeit beider Affektionen wäre sehr viel zu sagen, was ich in diesem Zusammenhange nicht ausführen kann. Gern würde ich nach Jungs Vorgang Hysterie und Zwangsneurose als „Übertragungsneurosen“ den paraphrenischen Affektionen als „Introversionsneurosen“ gegenüberstellen, wenn bei diesem Gebrauch der Begriff der „Introversion“ (der Libido) nicht seinem einzig berechtigten Sinne entfremdet würde.
+
+<!-- id: freud-08-25-0006 -->
+
+<a id="freud-08-25-0006"></a>
+
+<!-- gw-pages: 456,457 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 7 -->
+<!-- gw-type: body -->
+
+Lange Vorbesprechungen vor Beginn der analytischen Behandlung, eine andersartige Therapie vorher, sowie frühere Bekanntschaft zwischen dem Arzte und dem zu Analysierenden haben bestimmte ungünstige Folgen, auf die man vorbereitet sein muß. Sie machen nämlich, daß der Patient dem Arzte in einer fertigen Übertragungseinstellung gegenübertritt, die der Arzt erst langsam aufdecken muß, anstatt daß er die Gelegenheit hat, das Wachsen und Werden der Übertragung von Anfang an zu beobachten. Der Patient hat so eine Zeitlang einen Vorsprung, den man ihm in der Kur nur ungern gönnt.
 
 <!-- id: freud-08-25-0007 -->
 
@@ -331,7 +335,7 @@ Es ist im ganzen gleichgültig, mit welchem Stoffe man die Behandlung beginnt, o
 <!-- gw-order: 29 -->
 <!-- gw-type: body -->
 
-Nur für die Grundregel der psychoanalytischen Technik, die der Patient zu beobachten hat, macht man eine Ausnahme. Mit dieser macht man ihn von allem Anfang an bekannt: Noch eines, ehe Sie beginnen. Ihre Erzählung soll sich doch in einem Punkte von einer gewöhnlichen Konversation unterscheiden. Während Sie sonst mit Recht versuchen, in Ihrer Darstellung den Faden des Zusammenhanges festzuhalten und alle störenden Einfälle und Nebengedanken abweisen, um nicht, wie man sagt, aus dem Hundertsten ins Tausendste zu kommen, sollen Sie hier anders vorgehen. Sie werden beobachten, daß Ihnen während Ihrer Erzählung verschiedene Gedanken kommen, welche Sie mit gewissen kritischen Einwendungen zurückweisen möchten. Sie werden versucht sein, sich zu sagen: Dies oder jenes gehört nicht hieher, oder es ist ganz unwichtig, oder es ist unsinnig, man braucht es darum nicht zu sagen. Geben Sie dieser Kritik niemals nach und sagen Sie es trotzdem, ja gerade darum, weil Sie eine Abneigung dagegen verspüren. Den Grund für diese Vorschrift — eigentlich die einzige, die Sie befolgen sollen — werden Sie später erfahren und einsehen lernen. Sagen Sie also alles, was Ihnen durch den Sinn geht. Benehmen Sie sich so, wie zum Beispiel ein Reisender, der am Fensterplatze des Eisenbahnwagens sitzt und dem im Inneren Untergebrachten beschreibt, wie sich vor seinen Blicken die Aussicht verändert. Endlich vergessen Sie nie daran, daß Sie volle Aufrichtigkeit versprochen haben, und gehen Sie nie über etwas hinweg, weil Ihnen dessen Mitteilung aus irgendeinem Grunde unangenehm ist.[¹](#freud-08-25-0051)
+Nur für die Grundregel der psychoanalytischen Technik, die der Patient zu beobachten hat, macht man eine Ausnahme. Mit dieser macht man ihn von allem Anfang an bekannt: Noch eines, ehe Sie beginnen. Ihre Erzählung soll sich doch in einem Punkte von einer gewöhnlichen Konversation unterscheiden. Während Sie sonst mit Recht versuchen, in Ihrer Darstellung den Faden des Zusammenhanges festzuhalten und alle störenden Einfälle und Nebengedanken abweisen, um nicht, wie man sagt, aus dem Hundertsten ins Tausendste zu kommen, sollen Sie hier anders vorgehen. Sie werden beobachten, daß Ihnen während Ihrer Erzählung verschiedene Gedanken kommen, welche Sie mit gewissen kritischen Einwendungen zurückweisen möchten. Sie werden versucht sein, sich zu sagen: Dies oder jenes gehört nicht hieher, oder es ist ganz unwichtig, oder es ist unsinnig, man braucht es darum nicht zu sagen. Geben Sie dieser Kritik niemals nach und sagen Sie es trotzdem, ja gerade darum, weil Sie eine Abneigung dagegen verspüren. Den Grund für diese Vorschrift — eigentlich die einzige, die Sie befolgen sollen — werden Sie später erfahren und einsehen lernen. Sagen Sie also alles, was Ihnen durch den Sinn geht. Benehmen Sie sich so, wie zum Beispiel ein Reisender, der am Fensterplatze des Eisenbahnwagens sitzt und dem im Inneren Untergebrachten beschreibt, wie sich vor seinen Blicken die Aussicht verändert. Endlich vergessen Sie nie daran, daß Sie volle Aufrichtigkeit versprochen haben, und gehen Sie nie über etwas hinweg, weil Ihnen dessen Mitteilung aus irgendeinem Grunde unangenehm ist.[³](#freud-08-25-0051)
 
 <!-- id: freud-08-25-0051 -->
 
@@ -341,9 +345,11 @@ Nur für die Grundregel der psychoanalytischen Technik, die der Patient zu beoba
 <!-- gw-status: collated -->
 <!-- gw-order: 30 -->
 <!-- gw-note-anchor: freud-08-25-0028 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-08-25-0028) Über die Erfahrungen mit der ψα Grundregel wäre viel zu sagen. Man trifft gelegentlich auf Personen, die sich benehmen, als ob sie sich diese Regel selbst gegeben hätten. Andere sündigen gegen sie von allem Anfang an. Ihre Mitteilung ist in den ersten Stadien der Behandlung unerläßlich, auch nutzbringend; später unter der Herrschaft der Widerstände versagt der Gehorsam gegen sie, und für jeden kommt irgend einmal die Zeit, sich über sie hinauszusetzen. Man muß sich aus seiner Selbstanalyse daran erinnern, wie unwiderstehlich die Versuchung auftritt, jenen kritischen Vorwänden zur Abweisung von Einfällen nachzugeben. Von der geringen Wirksamkeit solcher Verträge, wie man sie durch die Aufstellung der ψα Grundregel mit dem Patienten schließt, kann man sich regelmäßig überzeugen, wenn sich zum erstenmal etwas Intimes über dritte Personen zur Mitteilung einstellt. Der Patient weiß, daß er alles sagen soll, aber er macht aus der Diskretion gegen andere eine neue Abhaltung. „Soll ich wirklich alles sagen? Ich habe geglaubt, das gilt nur für Dinge, die mich selbst betreffen.“ Es ist natürlich unmöglich, eine analytische Behandlung durchzuführen, bei der die Beziehungen des Patienten zu anderen Personen und seine Gedanken über sie von der Mitteilung ausgenommen sind. Pour faire une omelette il faut casser des oeufs. Ein anständiger Mensch vergißt bereitwillig, was ihm von solchen Geheimnissen fremder Leute nicht wissenswert erscheint, Auch auf die Mitteilung von Namen kann man nicht verzichten; die Erzählungen des Patienten bekommen sonst etwas Schattenhaftes wie die Szenen der „natürlichen Tochter“ Goethes, was im Gedächtnis des Arztes nicht haften will; auch decken die zurückgehaltenen Namen den Zugang zu allerlei wichtigen Beziehungen. Man kann Namen etwa reservieren lassen, bis der Analysierte mit dem Arzt und dem Verfahren vertrauter geworden ist. Es ist sehr merkwürdig, daß die ganze Aufgabe unlösbar wird, sowie man die Reserve an einer einzigen Stelle gestattet hat. Aber man bedenke, wenn bei uns ein Asylrecht, zum Beispiel für einen einzigen Platz in der Stadt, bestände, wie lange es brauchen würde, bis alles Gesindel der Stadt auf diesem einen Platze zusammenträfe. Ich“ behandelte einmal einen hohen Funktionär, der durch seinen Diensteid genötigt war, gewisse Dinge als Staatsgeheimnisse vor der Mitteilung zu bewahren, und scheiterte bei ihm an dieser Einschränkung. Die psychoanalytische Behandlung muß sich über alle Rücksichten hinaussetzen, weil die Neurose und ihre Widerstände rücksichtslos sind.
+> [3)](#freud-08-25-0028) Über die Erfahrungen mit der ψα Grundregel wäre viel zu sagen. Man trifft gelegentlich auf Personen, die sich benehmen, als ob sie sich diese Regel selbst gegeben hätten. Andere sündigen gegen sie von allem Anfang an. Ihre Mitteilung ist in den ersten Stadien der Behandlung unerläßlich, auch nutzbringend; später unter der Herrschaft der Widerstände versagt der Gehorsam gegen sie, und für jeden kommt irgend einmal die Zeit, sich über sie hinauszusetzen. Man muß sich aus seiner Selbstanalyse daran erinnern, wie unwiderstehlich die Versuchung auftritt, jenen kritischen Vorwänden zur Abweisung von Einfällen nachzugeben. Von der geringen Wirksamkeit solcher Verträge, wie man sie durch die Aufstellung der ψα Grundregel mit dem Patienten schließt, kann man sich regelmäßig überzeugen, wenn sich zum erstenmal etwas Intimes über dritte Personen zur Mitteilung einstellt. Der Patient weiß, daß er alles sagen soll, aber er macht aus der Diskretion gegen andere eine neue Abhaltung. „Soll ich wirklich alles sagen? Ich habe geglaubt, das gilt nur für Dinge, die mich selbst betreffen.“ Es ist natürlich unmöglich, eine analytische Behandlung durchzuführen, bei der die Beziehungen des Patienten zu anderen Personen und seine Gedanken über sie von der Mitteilung ausgenommen sind. Pour faire une omelette il faut casser des oeufs. Ein anständiger Mensch vergißt bereitwillig, was ihm von solchen Geheimnissen fremder Leute nicht wissenswert erscheint, Auch auf die Mitteilung von Namen kann man nicht verzichten; die Erzählungen des Patienten bekommen sonst etwas Schattenhaftes wie die Szenen der „natürlichen Tochter“ Goethes, was im Gedächtnis des Arztes nicht haften will; auch decken die zurückgehaltenen Namen den Zugang zu allerlei wichtigen Beziehungen. Man kann Namen etwa reservieren lassen, bis der Analysierte mit dem Arzt und dem Verfahren vertrauter geworden ist. Es ist sehr merkwürdig, daß die ganze Aufgabe unlösbar wird, sowie man die Reserve an einer einzigen Stelle gestattet hat. Aber man bedenke, wenn bei uns ein Asylrecht, zum Beispiel für einen einzigen Platz in der Stadt, bestände, wie lange es brauchen würde, bis alles Gesindel der Stadt auf diesem einen Platze zusammenträfe. Ich“ behandelte einmal einen hohen Funktionär, der durch seinen Diensteid genötigt war, gewisse Dinge als Staatsgeheimnisse vor der Mitteilung zu bewahren, und scheiterte bei ihm an dieser Einschränkung. Die psychoanalytische Behandlung muß sich über alle Rücksichten hinaussetzen, weil die Neurose und ihre Widerstände rücksichtslos sind.
 
 <!-- id: freud-08-25-0029 -->
 
@@ -365,7 +371,21 @@ Patienten, die ihr Kranksein von einem bestimmten Momente an rechnen, stellen si
 <!-- gw-order: 32 -->
 <!-- gw-type: body -->
 
-Es gibt Patienten, die sich von den ersten Stunden an sorgfältig auf ihre Erzählung vorbereiten, angeblich um so die bessere Ausnützung der Behandlungszeit zu sichern. Was sich so als Eifer drapiert, ist Widerstand. Man widerrate solche Vorbereitung, die nur zum Schutze gegen das Auftauchen unerwünschter Einfälle geübt wird.[¹](#freud-08-25-0052) Mag der Kranke noch so aufrichtig an seine löbliche Absicht glauben, der Widerstand wird seinen Anteil an der absichtlichen Vorbereitungsart fordern und es durchsetzen, daß das wertvollste Material der Mitteilung entschlüpft. Man wird bald merken, daß der Patient noch andere Methoden erfindet, um der Behandlung das Verlangte zu entziehen. Er wird sich etwa täglich mit einem intimen Freunde über die Kur besprechen und in dieser Unterhaltung alle die Gedanken unterbringen, die sich ihm im Beisein des Arztes aufdrängen sollten. Die Kur hat dann ein Leck, durch das gerade das Beste verrinnt. Es wird dann bald an der Zeit sein, dem Patienten anzuraten, daß er seine analytische Kur als eine Angelegenheit zwischen seinem Arzte und ihm selbst behandle und alle anderen Personen, mögen sie noch so nahestehend oder noch so neugierig sein, von der Mitwisserschaft ausschließe. In späteren Stadien der Behandlung ist der Patient in der Regel solchen Versuchungen nicht unterworfen.
+Es gibt Patienten, die sich von den ersten Stunden an sorgfältig auf ihre Erzählung vorbereiten, angeblich um so die bessere Ausnützung der Behandlungszeit zu sichern. Was sich so als Eifer drapiert, ist Widerstand. Man widerrate solche Vorbereitung, die nur zum Schutze gegen das Auftauchen unerwünschter Einfälle geübt wird.[⁴](#freud-08-25-0052) Mag der Kranke noch so aufrichtig an seine löbliche Absicht glauben, der Widerstand wird seinen Anteil an der absichtlichen Vorbereitungsart fordern und es durchsetzen, daß das wertvollste Material der Mitteilung entschlüpft. Man wird bald merken, daß der Patient noch andere Methoden erfindet, um der Behandlung das Verlangte zu entziehen. Er wird sich etwa täglich mit einem intimen Freunde über die Kur besprechen und in dieser Unterhaltung alle die Gedanken unterbringen, die sich ihm im Beisein des Arztes aufdrängen sollten. Die Kur hat dann ein Leck, durch das gerade das Beste verrinnt. Es wird dann bald an der Zeit sein, dem Patienten anzuraten, daß er seine analytische Kur als eine Angelegenheit zwischen seinem Arzte und ihm selbst behandle und alle anderen Personen, mögen sie noch so nahestehend oder noch so neugierig sein, von der Mitwisserschaft ausschließe. In späteren Stadien der Behandlung ist der Patient in der Regel solchen Versuchungen nicht unterworfen.
+
+<!-- id: freud-08-25-0052 -->
+
+<a id="freud-08-25-0052"></a>
+
+<!-- gw-pages: 470 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 33 -->
+<!-- gw-note-anchor: freud-08-25-0030 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [4)](#freud-08-25-0030) Ausnahmen lasse man nur zu für Daten wie: Familientafel, Aufenthalte, Operationen u. dgl.
 
 <!-- id: freud-08-25-0031 -->
 
@@ -373,7 +393,7 @@ Es gibt Patienten, die sich von den ersten Stunden an sorgfältig auf ihre Erzä
 
 <!-- gw-pages: 470 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 33 -->
+<!-- gw-order: 34 -->
 <!-- gw-type: body -->
 
 Kranken, die ihre Behandlung geheim halten wollen, oft darum, weil sie auch ihre Neurose geheim gehalten haben, lege ich keine Schwierigkeiten in den Weg. Es kommt natürlich nicht in Betracht, wenn infolge dieser Reservation einige der schönsten Heilerfolge ihre Wirkung auf die Mitwelt verfehlen. Die Entscheidung der Patienten für das Geheimnis bringt selbstverständlich bereits einen Zug ihrer Geheimgeschichte ans Licht.
@@ -384,22 +404,10 @@ Kranken, die ihre Behandlung geheim halten wollen, oft darum, weil sie auch ihre
 
 <!-- gw-pages: 470,471 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 34 -->
+<!-- gw-order: 35 -->
 <!-- gw-type: body -->
 
 Wenn man den Kranken einschärft, zu Beginn ihrer Behandlung möglichst wenig Personen zu Mitwissern zu machen, so schützt man sie dadurch auch einigermaßen vor den vielen feindseligen Einflüssen, die es versuchen werden, sie der Analyse abspenstig zu machen. Solche Beeinflussungen können zu Anfang der Kur verderblich werden. Späterhin sind sie meist gleichgültig oder selbst nützlich, um Widerstände, die sich verbergen wollen, zum Vorscheine zu bringen.
-
-<!-- id: freud-08-25-0052 -->
-
-<a id="freud-08-25-0052"></a>
-
-<!-- gw-pages: 470 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 35 -->
-<!-- gw-note-anchor: freud-08-25-0030 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-08-25-0030) Ausnahmen lasse man nur zu für Daten wie: Familientafel, Aufenthalte, Operationen u. dgl.
 
 <!-- id: freud-08-25-0033 -->
 

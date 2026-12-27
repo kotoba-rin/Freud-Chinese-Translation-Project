@@ -32,7 +32,7 @@ Allgemein bekannt sind die Wahndichtungen der Paranoiker, welche die Größe und
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
 
-Gemeinsame Quelle und normales Vorbild all dieser phantastischen Schöpfungen sind die sogenannten Tagträume der Jugend, die in der Literatur bereits eine gewisse, obwohl noch nicht zureichende, Beachtung gefunden haben.[¹](#freud-07-07-0026) Bei beiden Geschlechtern vielleicht gleich häufig, scheinen sie bei Mädchen und Frauen durchweg erotischer, bei Männern erotischer oder ehrgeiziger Natur zu sein. Doch darf man die Bedeutung des erotischen Moments auch bei Männern nicht in die zweite Linie rücken wollen; bei näherem Eingehen in den Tagtraum des Mannes ergibt sich gewöhnlich, daß all diese Heldentaten nur verrichtet, alle Erfolge nur errungen werden, um einem Weib zu gefallen und von ihr anderen Männern vorgezogen zu werden.[¹](#freud-07-07-0027) Diese Phantasien sind Wunschbefriedigungen, aus der Entbehrung und der Sehnsucht hervorgegangen; sie führen den Namen „Tagträume“ mit Recht, denn sie geben den Schlüssel zum Verständnis der nächtlichen Träume, in denen nichts anderes als solche komplizierte, entstellte und von der bewußten psychischen Instanz mißverstandene Tagesphantasien den Kern der Traumbildung herstellen.[²](#freud-07-07-0028)
+Gemeinsame Quelle und normales Vorbild all dieser phantastischen Schöpfungen sind die sogenannten Tagträume der Jugend, die in der Literatur bereits eine gewisse, obwohl noch nicht zureichende, Beachtung gefunden haben.[¹](#freud-07-07-0026) Bei beiden Geschlechtern vielleicht gleich häufig, scheinen sie bei Mädchen und Frauen durchweg erotischer, bei Männern erotischer oder ehrgeiziger Natur zu sein. Doch darf man die Bedeutung des erotischen Moments auch bei Männern nicht in die zweite Linie rücken wollen; bei näherem Eingehen in den Tagtraum des Mannes ergibt sich gewöhnlich, daß all diese Heldentaten nur verrichtet, alle Erfolge nur errungen werden, um einem Weib zu gefallen und von ihr anderen Männern vorgezogen zu werden.[²](#freud-07-07-0027) Diese Phantasien sind Wunschbefriedigungen, aus der Entbehrung und der Sehnsucht hervorgegangen; sie führen den Namen „Tagträume“ mit Recht, denn sie geben den Schlüssel zum Verständnis der nächtlichen Träume, in denen nichts anderes als solche komplizierte, entstellte und von der bewußten psychischen Instanz mißverstandene Tagesphantasien den Kern der Traumbildung herstellen.[³](#freud-07-07-0028)
 
 <!-- id: freud-07-07-0026 -->
 
@@ -42,20 +42,11 @@ Gemeinsame Quelle und normales Vorbild all dieser phantastischen Schöpfungen si
 <!-- gw-status: collated -->
 <!-- gw-order: 3 -->
 <!-- gw-note-anchor: freud-07-07-0002 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-07-0002) Vgl. Breuer und Freud: Studien über Hysterie, 1895. (4. Aufl. 1922.) &#91;Bd. I dieser Gesamtausgabe.&#93; — P. Janet: Nevroses et idées fixes, I. (Les reveries subeonscientes.) 1898. — Havelock Ellis: Geschlechtstrieb und Schamgefühl (deutsch von Kötscher). 1900. — Freud: Traumdeutung, 1900, 7. Aufl., 1922. &#91;Bd. II und III dieser Gesamtausgabe.) — A. Pick: Über pathologische Träumerei und ihre Beziehungen zur Hysterie, Jahrbuch für Psychiatrie und Neurologie, XIV, 1896.
-
-<!-- id: freud-07-07-0003 -->
-
-<a id="freud-07-07-0003"></a>
-
-<!-- gw-pages: 192,193 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 4 -->
-<!-- gw-type: body -->
-
-Diese Tagträume werden mit großem Interesse besetzt, sorgfältig gepflegt und meist sehr schamhaft behütet, als ob sie zu den intimsten Gütern der Persönlichkeit zählten. Auf der Straße erkennt man aber leicht den im Tagtraum Begriffenen an einem plötzlichen, wie abwesenden Lächeln, am Selbstgespräch oder an der laufartigen Beschleunigung des Ganges, womit er den Höhepunkt der erträumten Situation bezeichnet. — Alle hysterischen Anfälle, die ich bisher untersuchen konnte, erwiesen sich nun als solche unwillkürlich hereinbrechende Tagträume. Die Beobachtung läßt nämlich keinen Zweifel darüber, daß es solche Phantasien ebensowohl unbewußt gibt wie bewußt, und sobald dieselben zu unbewußten geworden sind, können sie auch pathogen werden, d. h. sich in Symptomen und Anfällen ausdrücken. Unter günstigen Umständen kann man eine solche unbewußte Phantasie noch mit dem Bewußtsein erhaschen. Eine meiner Patientinnen, die ich auf ihre Phantasien aufmerksam gemacht hatte, erzählte mir, sie habe sich einmal auf der Straße plötzlich in Tränen gefunden, und bei raschem Besinnen, worüber sie eigentlich weine, sei sie der Phantasie habhaft geworden, daß sie mit einem stadtbekannten (ihr aber persönlich unbekannten) Klaviervirtuosen ein zärtliches Verhältnis eingegangen sei, ein Kind von ihm bekommen habe (sie war kinderlos), und dann mit dem Kinde von ihm im Elend verlassen worden sei. An dieser Stelle des Romanes brachen ihre Tränen hervor.
+> [1)](#freud-07-07-0002) Vgl. Breuer und Freud: Studien über Hysterie, 1895. (4. Aufl. 1922.) &#91;Bd. I dieser Gesamtausgabe.&#93; — P. Janet: Névroses et idées fixes, I. (Les rêveries subconscientes.) 1898. — Havelock Ellis: Geschlechtstrieb und Schamgefühl (deutsch von Kötscher). 1900. — Freud: Traumdeutung, 1900, 7. Aufl., 1922. &#91;Bd. II und III dieser Gesamtausgabe.&#93; — A. Pick: Über pathologische Träumerei und ihre Beziehungen zur Hysterie, Jahrbuch für Psychiatrie und Neurologie, XIV, 1896.
 
 <!-- id: freud-07-07-0027 -->
 
@@ -63,11 +54,13 @@ Diese Tagträume werden mit großem Interesse besetzt, sorgfältig gepflegt und 
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-07-07-0002 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-07-0002) Ähnlich urteilt hierüber H. Ellis, 1. ce. 185 f.
+> [2)](#freud-07-07-0002) Ähnlich urteilt hierüber H. Ellis, l. c., 185 f.
 
 <!-- id: freud-07-07-0028 -->
 
@@ -75,11 +68,24 @@ Diese Tagträume werden mit großem Interesse besetzt, sorgfältig gepflegt und 
 
 <!-- gw-pages: 192 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 5 -->
 <!-- gw-note-anchor: freud-07-07-0002 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-07-0002) Vgl. Freud: Traumdeutung, 8. Aufl., S. 336. &#91;Ges Werke, Bd. II/III).
+> [3)](#freud-07-07-0002) Vgl. Freud: Traumdeutung, 8. Aufl., S. 336. &#91;Ges Werke, Bd. II/III&#93;.
+
+<!-- id: freud-07-07-0003 -->
+
+<a id="freud-07-07-0003"></a>
+
+<!-- gw-pages: 192,193 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 6 -->
+<!-- gw-type: body -->
+
+Diese Tagträume werden mit großem Interesse besetzt, sorgfältig gepflegt und meist sehr schamhaft behütet, als ob sie zu den intimsten Gütern der Persönlichkeit zählten. Auf der Straße erkennt man aber leicht den im Tagtraum Begriffenen an einem plötzlichen, wie abwesenden Lächeln, am Selbstgespräch oder an der laufartigen Beschleunigung des Ganges, womit er den Höhepunkt der erträumten Situation bezeichnet. — Alle hysterischen Anfälle, die ich bisher untersuchen konnte, erwiesen sich nun als solche unwillkürlich hereinbrechende Tagträume. Die Beobachtung läßt nämlich keinen Zweifel darüber, daß es solche Phantasien ebensowohl unbewußt gibt wie bewußt, und sobald dieselben zu unbewußten geworden sind, können sie auch pathogen werden, d. h. sich in Symptomen und Anfällen ausdrücken. Unter günstigen Umständen kann man eine solche unbewußte Phantasie noch mit dem Bewußtsein erhaschen. Eine meiner Patientinnen, die ich auf ihre Phantasien aufmerksam gemacht hatte, erzählte mir, sie habe sich einmal auf der Straße plötzlich in Tränen gefunden, und bei raschem Besinnen, worüber sie eigentlich weine, sei sie der Phantasie habhaft geworden, daß sie mit einem stadtbekannten (ihr aber persönlich unbekannten) Klaviervirtuosen ein zärtliches Verhältnis eingegangen sei, ein Kind von ihm bekommen habe (sie war kinderlos), und dann mit dem Kinde von ihm im Elend verlassen worden sei. An dieser Stelle des Romanes brachen ihre Tränen hervor.
 
 <!-- id: freud-07-07-0004 -->
 
@@ -90,7 +96,7 @@ Diese Tagträume werden mit großem Interesse besetzt, sorgfältig gepflegt und 
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
-Die unbewußten Phantasien sind entweder von jeher unbewußt gewesen, im Unbewußten gebildet worden oder, was der häufigere Fall ist, sie waren einmal bewußte Phantasien, Tagträume, und sind dann mit Absicht vergessen worden, durch die „Verdrängung“ ins Unbewußte geraten. Ihr Inhalt ist dann entweder der nämliche geblieben oder er hat Abänderungen erfahren, so daß die jetzt unbewußte Phantasie einen Abkömmling der einst bewußten darstellt. Die unbewußte Phantasie steht nun in einer sehr wichtigen Beziehung zum Sexualleben der Person; sie ist nämlich identisch mit der Phantasie, welche derselben während einer Periode von Masturbation zur sexuellen Befriedigung gedient hat. Der masturbatorische (im weitesten Sinne: onanistische) Akt setzte sich damals aus zwei Stücken zusammen, aus der Hervorrufung der Phantasie und aus der aktiven Leistung zur Selbstbefriedigung auf der Höhe derselben. Diese Zusammensetzung ist bekanntlich selbst eine Verlötung.[¹](#freud-07-07-0029) Ursprünglich war die Aktion eine rein autoerotische Vornahme zur Lustgewinnung von einer bestimmten, erogen zu nennenden Körperstelle. Später verschmolz diese Aktion mit einer Wunschvorstellung aus dem Kreise der Objektliebe und diente zur teilweisen Realisierung der Situation, in welcher diese Phantasie gipfelte. Wenn dann die Person auf diese Art der masturbatorisch-phantastischen Befriedigung verzichtet, so wird die Aktion unterlassen, die Phantasie aber wird aus einer bewußten zu einer unbewußten. Tritt keine andere Weise der sexuellen Befriedigung ein, verbleibt die Person in der Abstinenz und gelingt es ihr nicht, ihre Libido zu sublimieren, das heißt die sexuelle Erregung auf ein höheres Ziel abzulenken, so ist jetzt die Bedingung dafür gegeben, daß die unbewußte Phantasie aufgefrischt werde, wuchere und sich mit der ganzen Macht des Liebesbedürfnisses wenigstens in einem Stück ihres Inhalts als Krankheitssymptom durchsetze.
+Die unbewußten Phantasien sind entweder von jeher unbewußt gewesen, im Unbewußten gebildet worden oder, was der häufigere Fall ist, sie waren einmal bewußte Phantasien, Tagträume, und sind dann mit Absicht vergessen worden, durch die „Verdrängung“ ins Unbewußte geraten. Ihr Inhalt ist dann entweder der nämliche geblieben oder er hat Abänderungen erfahren, so daß die jetzt unbewußte Phantasie einen Abkömmling der einst bewußten darstellt. Die unbewußte Phantasie steht nun in einer sehr wichtigen Beziehung zum Sexualleben der Person; sie ist nämlich identisch mit der Phantasie, welche derselben während einer Periode von Masturbation zur sexuellen Befriedigung gedient hat. Der masturbatorische (im weitesten Sinne: onanistische) Akt setzte sich damals aus zwei Stücken zusammen, aus der Hervorrufung der Phantasie und aus der aktiven Leistung zur Selbstbefriedigung auf der Höhe derselben. Diese Zusammensetzung ist bekanntlich selbst eine Verlötung.[⁴](#freud-07-07-0029) Ursprünglich war die Aktion eine rein autoerotische Vornahme zur Lustgewinnung von einer bestimmten, erogen zu nennenden Körperstelle. Später verschmolz diese Aktion mit einer Wunschvorstellung aus dem Kreise der Objektliebe und diente zur teilweisen Realisierung der Situation, in welcher diese Phantasie gipfelte. Wenn dann die Person auf diese Art der masturbatorisch-phantastischen Befriedigung verzichtet, so wird die Aktion unterlassen, die Phantasie aber wird aus einer bewußten zu einer unbewußten. Tritt keine andere Weise der sexuellen Befriedigung ein, verbleibt die Person in der Abstinenz und gelingt es ihr nicht, ihre Libido zu sublimieren, das heißt die sexuelle Erregung auf ein höheres Ziel abzulenken, so ist jetzt die Bedingung dafür gegeben, daß die unbewußte Phantasie aufgefrischt werde, wuchere und sich mit der ganzen Macht des Liebesbedürfnisses wenigstens in einem Stück ihres Inhalts als Krankheitssymptom durchsetze.
 
 <!-- id: freud-07-07-0029 -->
 
@@ -100,9 +106,11 @@ Die unbewußten Phantasien sind entweder von jeher unbewußt gewesen, im Unbewu�
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
 <!-- gw-note-anchor: freud-07-07-0004 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-07-0004) Vgl. Freud: Drei Abhandlungen zur Sexualtheorie, 1905, 5. Aufl., 1922. &#91;Ges. Werke, Bd. V&#93;
+> [4)](#freud-07-07-0004) Vgl. Freud: Drei Abhandlungen zur Sexualtheorie, 1905, 5. Aufl., 1922. &#91;Ges. Werke, Bd. V&#93;
 
 <!-- id: freud-07-07-0005 -->
 
@@ -146,18 +154,7 @@ Alles, was man über die Sexualität der Psychoneurotiker erfahren kann, wird au
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
-Wahrscheinlich infolge der Schwierigkeiten, die dem Bestreben der unbewußten Phantasien, sich Ausdruck zu verschaffen, im Wege stehen, ist das Verhältnis der Phantasien zu den Symptomen kein einfaches, sondern ein mehrfach kompliziertes.[¹](#freud-07-07-0030) In der Regel, das heißt bei voller Entwicklung und nach längerem Bestande der Neurose, entspricht ein Symptom nicht einer einzigen unbewußten Phantasie, sondern einer Mehrzahl von solchen, und zwar nicht in willkürlicher Weise, sondern in gesetzmäßiger Zusammensetzung. Zu Beginn des Krankheitsfalles werden wohl nicht alle diese Komplikationen entwickelt sein.
-
-<!-- id: freud-07-07-0009 -->
-
-<a id="freud-07-07-0009"></a>
-
-<!-- gw-pages: 195,196 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 13 -->
-<!-- gw-type: body -->
-
-Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser Mitteilung und füge eine Reihe von Formeln ein, die sich bemühen, das Wesen der hysterischen Symptome fortschreitend zu erschöpfen. Sie widersprechen einander nicht, sondern entsprechen teils vollständigeren und schärferen Fassungen, teils der Anwendung verschiedener Gesichtspunkte.
+Wahrscheinlich infolge der Schwierigkeiten, die dem Bestreben der unbewußten Phantasien, sich Ausdruck zu verschaffen, im Wege stehen, ist das Verhältnis der Phantasien zu den Symptomen kein einfaches, sondern ein mehrfach kompliziertes.[⁵](#freud-07-07-0030) In der Regel, das heißt bei voller Entwicklung und nach längerem Bestande der Neurose, entspricht ein Symptom nicht einer einzigen unbewußten Phantasie, sondern einer Mehrzahl von solchen, und zwar nicht in willkürlicher Weise, sondern in gesetzmäßiger Zusammensetzung. Zu Beginn des Krankheitsfalles werden wohl nicht alle diese Komplikationen entwickelt sein.
 
 <!-- id: freud-07-07-0030 -->
 
@@ -165,11 +162,24 @@ Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser
 
 <!-- gw-pages: 195 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 14 -->
+<!-- gw-order: 13 -->
 <!-- gw-note-anchor: freud-07-07-0008 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-07-0008) Das nämliche gilt für die Beziehung zwischen den „latenten“ Traumgedanken und den Elementen des „manifesten“ Trauminhaltes. Siehe den Abschnitt über die „Traumarbeit“ in des Verfassers „Traumdeutung“.
+> [5)](#freud-07-07-0008) Das nämliche gilt für die Beziehung zwischen den „latenten“ Traumgedanken und den Elementen des „manifesten“ Trauminhaltes. Siehe den Abschnitt über die „Traumarbeit“ in des Verfassers „Traumdeutung“.
+
+<!-- id: freud-07-07-0009 -->
+
+<a id="freud-07-07-0009"></a>
+
+<!-- gw-pages: 195,196 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 14 -->
+<!-- gw-type: body -->
+
+Dem allgemeinen Interesse zuliebe überschreite ich hier den Zusammenhang dieser Mitteilung und füge eine Reihe von Formeln ein, die sich bemühen, das Wesen der hysterischen Symptome fortschreitend zu erschöpfen. Sie widersprechen einander nicht, sondern entsprechen teils vollständigeren und schärferen Fassungen, teils der Anwendung verschiedener Gesichtspunkte.
 
 <!-- id: freud-07-07-0010 -->
 
@@ -323,18 +333,7 @@ Ich begnüge mich also damit, den Satz aufzustellen und seine Bedeutung zu erlä
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
-Ich bemerke ausdrücklich, daß ich diesem Satze eine ähnliche Allgemeingültigkeit nicht zusprechen kann, wie ich sie für die anderen Formeln in Anspruch genommen habe. Er trifft, soviel ich sehen kann, weder für alle Symptome eines Falles, noch für alle Fälle zu. Es ist im Gegenteile nicht schwer, Fälle aufzuzeigen, bei denen die entgegengesetztgeschlechtlichen Regungen gesonderten symptomatischen Ausdruck gefunden haben, so daß sich die Symptome der Hetero- und der Homosexualität so scharf voneinander scheiden lassen, wie die hinter ihnen verborgenen Phantasien. Doch ist das in der neunten Formel behauptete Verhältnis häufig genug, und wo es sich findet, bedeutsam genug, um eine besondere Hervorhebung zu verdienen. Es scheint mir die höchste Stufe der Kompliziertheit, zu der sich die Determinierung eines hysterischen Symptoms erheben kann, zu bedeuten, und ist also nur bei langem Bestande einer Neurose und bei großer Organisationsarbeit innerhalb derselben zu erwarten.[¹](#freud-07-07-0031)
-
-<!-- id: freud-07-07-0024 -->
-
-<a id="freud-07-07-0024"></a>
-
-<!-- gw-pages: 198 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 29 -->
-<!-- gw-type: body -->
-
-Die in immerhin zahlreichen Fällen nachweisbare bisexuelle Bedeutung hysterischer Symptome ist gewiß ein interessanter Beleg für die von mir aufgestellte Behauptung,[²](#freud-07-07-0032) daß die supponierte bisexuelle Anlage des Menschen sich bei den Psychoneurotikern durch Psychoanalyse besonders deutlich erkennen läßt. Ein durchaus analoger Vorgang aus dem nämlichen Gebiete ist es, wenn der Masturbant in seinen bewußten Phantasien sich sowohl in den Mann, als auch in das Weib der vorgestellten Situation einzufühlen versucht, und weitere Gegenstücke zeigen gewisse hysterische Anfälle, in denen die Kranke gleichzeitig beide Rollen der zugrunde liegenden sexuellen Phantasie spielt, also zum Beispiel wie in einem Falle meiner Beobachtung, mit der einen Hand das Gewand an den Leib preßt (als Weib), mit der anderen es abzureißen sucht (als Mann). Diese widerspruchsvolle Gleichzeitigkeit bedingt zum guten Teile die Unverständlichkeit der doch sonst im Anfalle so plastisch dargestellten Situation und eignet sich also vortrefflich zur Verhüllung der wirksamen unbewußten Phantasie.
+Ich bemerke ausdrücklich, daß ich diesem Satze eine ähnliche Allgemeingültigkeit nicht zusprechen kann, wie ich sie für die anderen Formeln in Anspruch genommen habe. Er trifft, soviel ich sehen kann, weder für alle Symptome eines Falles, noch für alle Fälle zu. Es ist im Gegenteile nicht schwer, Fälle aufzuzeigen, bei denen die entgegengesetztgeschlechtlichen Regungen gesonderten symptomatischen Ausdruck gefunden haben, so daß sich die Symptome der Hetero- und der Homosexualität so scharf voneinander scheiden lassen, wie die hinter ihnen verborgenen Phantasien. Doch ist das in der neunten Formel behauptete Verhältnis häufig genug, und wo es sich findet, bedeutsam genug, um eine besondere Hervorhebung zu verdienen. Es scheint mir die höchste Stufe der Kompliziertheit, zu der sich die Determinierung eines hysterischen Symptoms erheben kann, zu bedeuten, und ist also nur bei langem Bestande einer Neurose und bei großer Organisationsarbeit innerhalb derselben zu erwarten.[⁶](#freud-07-07-0031)
 
 <!-- id: freud-07-07-0031 -->
 
@@ -342,11 +341,24 @@ Die in immerhin zahlreichen Fällen nachweisbare bisexuelle Bedeutung hysterisch
 
 <!-- gw-pages: 198 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 30 -->
+<!-- gw-order: 29 -->
 <!-- gw-note-anchor: freud-07-07-0023 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-07-07-0023) I. Sadger, der kürzlich den in Rede stehenden Satz durch eigene Psychoanalysen selbständig aufgefunden hat (Die Bedeutung der psychoanalytischen Methode nach Freud, Zentralbl. f. Nerv. u. Psych., Nr. 229, 1907), tritt allerdings für dessen allgemeine Gültigkeit ein.
+> [6)](#freud-07-07-0023) I. Sadger, der kürzlich den in Rede stehenden Satz durch eigene Psychoanalysen selbständig aufgefunden hat (Die Bedeutung der psychoanalytischen Methode nach Freud, Zentralbl. f. Nerv. u. Psych., Nr. 229, 1907), tritt allerdings für dessen allgemeine Gültigkeit ein.
+
+<!-- id: freud-07-07-0024 -->
+
+<a id="freud-07-07-0024"></a>
+
+<!-- gw-pages: 198 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 30 -->
+<!-- gw-type: body -->
+
+Die in immerhin zahlreichen Fällen nachweisbare bisexuelle Bedeutung hysterischer Symptome ist gewiß ein interessanter Beleg für die von mir aufgestellte Behauptung,[⁷](#freud-07-07-0032) daß die supponierte bisexuelle Anlage des Menschen sich bei den Psychoneurotikern durch Psychoanalyse besonders deutlich erkennen läßt. Ein durchaus analoger Vorgang aus dem nämlichen Gebiete ist es, wenn der Masturbant in seinen bewußten Phantasien sich sowohl in den Mann, als auch in das Weib der vorgestellten Situation einzufühlen versucht, und weitere Gegenstücke zeigen gewisse hysterische Anfälle, in denen die Kranke gleichzeitig beide Rollen der zugrunde liegenden sexuellen Phantasie spielt, also zum Beispiel wie in einem Falle meiner Beobachtung, mit der einen Hand das Gewand an den Leib preßt (als Weib), mit der anderen es abzureißen sucht (als Mann). Diese widerspruchsvolle Gleichzeitigkeit bedingt zum guten Teile die Unverständlichkeit der doch sonst im Anfalle so plastisch dargestellten Situation und eignet sich also vortrefflich zur Verhüllung der wirksamen unbewußten Phantasie.
 
 <!-- id: freud-07-07-0032 -->
 
@@ -356,9 +368,11 @@ Die in immerhin zahlreichen Fällen nachweisbare bisexuelle Bedeutung hysterisch
 <!-- gw-status: collated -->
 <!-- gw-order: 31 -->
 <!-- gw-note-anchor: freud-07-07-0024 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-07-07-0024) Drei Abhandlungen zur Sexualtheorie.
+> [7)](#freud-07-07-0024) Drei Abhandlungen zur Sexualtheorie.
 
 <!-- id: freud-07-07-0025 -->
 

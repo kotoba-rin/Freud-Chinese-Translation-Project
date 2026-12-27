@@ -23,13 +23,27 @@ GW XIII, 361–368 · [Imago](https://archive.org/details/freud-1940-gw-13/page/
 
 Ich habe kürzlich[¹](#freud-13-11-0012) einen der unterscheidenden Züge zwischen Neurose und Psychose dahin bestimmt, daß bei ersterer das Ich in Abhängigkeit von der Realität ein Stück des Es (Trieblebens) unterdrückt, während sich dasselbe Ich bei der Psychose im Dienste des Es von einem Stück der Realität zurückzieht. Für die Neurose wäre also die Übermacht des Realeinflusses, für die Psychose die des Es maßgebend. Der Realitätsverlust wäre für die Psychose von vorneherein gegeben; für die Neurose, sollte man meinen, wäre er vermieden.
 
+<!-- id: freud-13-11-0012 -->
+
+<a id="freud-13-11-0012"></a>
+
+<!-- gw-pages: 363 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 2 -->
+<!-- gw-note-anchor: freud-13-11-0001 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-13-11-0001) Neurose und Psychose. Internat. Zschr. f. PsA. X (1924). Heft 1. &#91;Ges. Werke, Bd. XIII&#93;.
+
 <!-- id: freud-13-11-0002 -->
 
 <a id="freud-13-11-0002"></a>
 
 <!-- gw-pages: 363 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 2 -->
+<!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
 Das stimmt nun aber gar nicht zur Erfahrung, die wir alle machen können, daß jede Neurose das Verhältnis des Kranken zur Realität irgendwie stört, daß sie ihm ein Mittel ist, sich von ihr zurückzuziehen und in ihren schweren Ausbildungen direkt eine Flucht aus dem realen Leben bedeutet. Dieser Widerspruch erscheint bedenklich, allein er ist leicht zu beseitigen und seine Aufklärung wird unser Verständnis der Neurose nur gefördert haben.
@@ -40,22 +54,10 @@ Das stimmt nun aber gar nicht zur Erfahrung, die wir alle machen können, daß j
 
 <!-- gw-pages: 363,364 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 3 -->
+<!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
 Der Widerspruch besteht nämlich nur so lange, als wir die Eingangssituation der Neurose ins Auge fassen, in welcher das Ich im Dienst der Realität die Verdrängung einer Triebregung vornimmt. Das ist aber noch nicht die Neurose selbst. Diese besteht vielmehr in den Vorgängen, welche dem geschädigten Anteil des Es eine Entschädigung bringen, also in der Reaktion gegen die Verdrängung und im Mißglücken derselben. Die Lockerung des Verhältnisses zur Realität ist dann die Folge dieses zweiten Schrittes in der Neurosenbildung und es sollte uns nicht verwundern, wenn die Detailuntersuchung zeigte, daß der Realitätsverlust gerade jenes Stück der Realität betrifft, über dessen Anforderung die Triebverdrängung erfolgte.
-
-<!-- id: freud-13-11-0012 -->
-
-<a id="freud-13-11-0012"></a>
-
-<!-- gw-pages: 363 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 4 -->
-<!-- gw-note-anchor: freud-13-11-0001 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-11-0001) Neurose und Psychose. Internat. Zschr. f. PsA. X (1924). Heft 1. &#91;Ges. Werke, Bd. XIII&#93;.
 
 <!-- id: freud-13-11-0004 -->
 
@@ -77,18 +79,7 @@ Die Charakteristik der Neurose als Erfolg einer mißglückten Verdrängung ist n
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
-Das nämliche Bedenken wird übrigens in besonders eindrucksvoller Weise wiederauftreten, wenn es sich um einen Fall von Neurose handelt, dessen Veranlassung („die traumatische Szene“) bekannt ist und an dem man sehen kann, wie sich die Person von einem solchen Erlebnis abwendet und es der Amnesie überantwortet. Ich will zum Beispiel auf einen vor langen Jahren analysierten Fall zurückgreifen,[¹](#freud-13-11-0014) in dem das in ihren Schwager verliebte Mädchen am Totenbett der Schwester durch die Idee erschüttert wird: Nun ist er frei und kann dich heiraten. Diese Szene wird sofort vergessen und damit der Regressionsvorgang eingeleitet, der zu den hysterischen Schmerzen führt. Es ist aber gerade hier lehrreich, zu sehen, auf welchem Wege die Neurose den Konflikt zu erledigen versucht. Sie entwertet die reale Veränderung, indem sie den in Betracht kommenden Triebanspruch, also die Liebe zum Schwager, verdrängt. Die psychotische Reaktion wäre gewesen, die Tatsache des Todes der Schwester zu verleugnen.
-
-<!-- id: freud-13-11-0006 -->
-
-<a id="freud-13-11-0006"></a>
-
-<!-- gw-pages: 364,365 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 7 -->
-<!-- gw-type: body -->
-
-Man könnte nun erwarten, daß sich bei der Entstehung der Psychose etwas dem Vorgang bei der Neurose Analoges ereignet, natürlich zwischen anderen Instanzen. Also daß auch bei der Psychose zwei Schritte deutlich werden, von denen der erste das Ich diesmal von der Realität losreißt, der zweite aber den Schaden wieder gutmachen will und nun die Beziehung zur Realität auf Kosten des Es wiederherstellt. Wirklich ist auch etwas Analoges an der Psychose zu beobachten; es gibt auch hier zwei Schritte, von denen der zweite den Charakter der Reparation an sich trägt, aber dann weicht die Analogie einer viel weiter gehenden Gleichsinnigkeit der Vorgänge. Der zweite Schritt der Psychose will auch den Realitätsverlust ausgleichen, aber nicht auf Kosten einer Einschränkung des Es, wie bei der Neurose auf Kosten der Realbeziehung, sondern auf einem anderen, mehr selbstherrlichen Weg durch Schöpfung einer neuen Realität, welche nicht mehr den nämlichen Anstoß bietet wie die verlassene. Der zweite Schritt wird also bei der Neurose wie bei der Psychose von denselben Tendenzen getragen, er dient in beiden Fällen dem Machtbestreben des Es, das sich von der Realität nicht zwingen läßt. Neurose wie Psychose sind also beide Ausdruck der Rebellion des Es gegen die Außenwelt, seiner Unlust oder wenn man will, seiner Unfähigkeit, sich der realen Not, der Avdyxn, anzupassen. Neurose und Psychose unterscheiden sich weit mehr von einander in der ersten einleitenden Reaktion als in dem auf sie folgenden Reparationsversuch.
+Das nämliche Bedenken wird übrigens in besonders eindrucksvoller Weise wiederauftreten, wenn es sich um einen Fall von Neurose handelt, dessen Veranlassung („die traumatische Szene“) bekannt ist und an dem man sehen kann, wie sich die Person von einem solchen Erlebnis abwendet und es der Amnesie überantwortet. Ich will zum Beispiel auf einen vor langen Jahren analysierten Fall zurückgreifen,[²](#freud-13-11-0014) in dem das in ihren Schwager verliebte Mädchen am Totenbett der Schwester durch die Idee erschüttert wird: Nun ist er frei und kann dich heiraten. Diese Szene wird sofort vergessen und damit der Regressionsvorgang eingeleitet, der zu den hysterischen Schmerzen führt. Es ist aber gerade hier lehrreich, zu sehen, auf welchem Wege die Neurose den Konflikt zu erledigen versucht. Sie entwertet die reale Veränderung, indem sie den in Betracht kommenden Triebanspruch, also die Liebe zum Schwager, verdrängt. Die psychotische Reaktion wäre gewesen, die Tatsache des Todes der Schwester zu verleugnen.
 
 <!-- id: freud-13-11-0014 -->
 
@@ -96,11 +87,24 @@ Man könnte nun erwarten, daß sich bei der Entstehung der Psychose etwas dem Vo
 
 <!-- gw-pages: 364 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 8 -->
+<!-- gw-order: 7 -->
 <!-- gw-note-anchor: freud-13-11-0005 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-11-0005) In den „Studien über Hysterie“, 1895. &#91;Ges. Werke, Bd. I.&#93;
+> [2)](#freud-13-11-0005) In den „Studien über Hysterie“, 1895. &#91;Ges. Werke, Bd. I.&#93;
+
+<!-- id: freud-13-11-0006 -->
+
+<a id="freud-13-11-0006"></a>
+
+<!-- gw-pages: 364,365 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 8 -->
+<!-- gw-type: body -->
+
+Man könnte nun erwarten, daß sich bei der Entstehung der Psychose etwas dem Vorgang bei der Neurose Analoges ereignet, natürlich zwischen anderen Instanzen. Also daß auch bei der Psychose zwei Schritte deutlich werden, von denen der erste das Ich diesmal von der Realität losreißt, der zweite aber den Schaden wieder gutmachen will und nun die Beziehung zur Realität auf Kosten des Es wiederherstellt. Wirklich ist auch etwas Analoges an der Psychose zu beobachten; es gibt auch hier zwei Schritte, von denen der zweite den Charakter der Reparation an sich trägt, aber dann weicht die Analogie einer viel weiter gehenden Gleichsinnigkeit der Vorgänge. Der zweite Schritt der Psychose will auch den Realitätsverlust ausgleichen, aber nicht auf Kosten einer Einschränkung des Es, wie bei der Neurose auf Kosten der Realbeziehung, sondern auf einem anderen, mehr selbstherrlichen Weg durch Schöpfung einer neuen Realität, welche nicht mehr den nämlichen Anstoß bietet wie die verlassene. Der zweite Schritt wird also bei der Neurose wie bei der Psychose von denselben Tendenzen getragen, er dient in beiden Fällen dem Machtbestreben des Es, das sich von der Realität nicht zwingen läßt. Neurose wie Psychose sind also beide Ausdruck der Rebellion des Es gegen die Außenwelt, seiner Unlust oder wenn man will, seiner Unfähigkeit, sich der realen Not, der Avdyxn, anzupassen. Neurose und Psychose unterscheiden sich weit mehr von einander in der ersten einleitenden Reaktion als in dem auf sie folgenden Reparationsversuch.
 
 <!-- id: freud-13-11-0007 -->
 

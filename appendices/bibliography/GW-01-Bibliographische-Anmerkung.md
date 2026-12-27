@@ -709,6 +709,21 @@ Die Einleitung zu den „Studien über Hysterie“ war unter dem Titel „Über 
 
 1909 Übersetzt von A. A. Brill unter dem Titel „Selected Papers on Hysteria and other Psychoneuroses by Sigmund Freud“, Nervous and Mental Disease Monograph Series, No. 4, New York.<sup><a id="gw-bib-01-ref-1" href="#gw-bib-01-note-1">1</a></sup>
 
+<!-- id: gw-bib-01-0068 -->
+
+<a id="gw-bib-01-0068"></a>
+
+<!-- gw-pages: 577 -->
+<!-- gw-scan: GW-01-Bibliographie.pdf -->
+<!-- gw-status: read -->
+<!-- gw-order: 59 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: 1 / 1) -->
+<!-- gw-type: note -->
+<!-- gw-note-for: gw-bib-01-0058 -->
+
+> <a id="gw-bib-01-note-1" href="#gw-bib-01-ref-1">1)</a> Enthält u.a. die von Freud herrührenden Beiträge zu den „Studien über Hysterie“ und die von Breuer und Freud gemeinsam verfasste Arbeit „Über den psychischen Mechanismus hysterischer Phänomene (Vorläufige Mitteilung)“.
+
 <!-- id: gw-bib-01-0059 -->
 
 <a id="gw-bib-01-0059"></a>
@@ -716,7 +731,7 @@ Die Einleitung zu den „Studien über Hysterie“ war unter dem Titel „Über 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-01-Bibliographie.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 59 -->
+<!-- gw-order: 60 -->
 <!-- gw-type: entry -->
 
 1912 Zweite Auflage.
@@ -728,7 +743,7 @@ Die Einleitung zu den „Studien über Hysterie“ war unter dem Titel „Über 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-01-Bibliographie.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 60 -->
+<!-- gw-order: 61 -->
 <!-- gw-type: entry -->
 
 1920 Dritte, erweiterte Auflage.
@@ -740,7 +755,7 @@ Die Einleitung zu den „Studien über Hysterie“ war unter dem Titel „Über 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-01-Bibliographie.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 61 -->
+<!-- gw-order: 62 -->
 <!-- gw-type: entry -->
 
 1924 „Über den psychischen Mechanismus hysterischer Phänomene(Vorläufige Mitteilung)“, übersetzt von John Rickman, in „Collected Papers“, Vol. I, The International Psycho-Analytical Library, No. 7, The Hogarth Press, London.
@@ -752,7 +767,7 @@ Die Einleitung zu den „Studien über Hysterie“ war unter dem Titel „Über 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-01-Bibliographie.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 62 -->
+<!-- gw-order: 63 -->
 <!-- gw-type: entry -->
 
 1936 Übersetzt von A. A. Brill, unter dem Titel „Studies in Hysteria“ by Dr. Joseph Breuer and Dr. Sigmund Freud, in Nervous and Mental Disease Monograph Series, No. 61, New York.
@@ -764,7 +779,7 @@ Die Einleitung zu den „Studien über Hysterie“ war unter dem Titel „Über 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-01-Bibliographie.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 63 -->
+<!-- gw-order: 64 -->
 <!-- gw-type: language -->
 
 *In japanischer Sprache:*
@@ -776,7 +791,7 @@ Die Einleitung zu den „Studien über Hysterie“ war unter dem Titel „Über 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-01-Bibliographie.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 64 -->
+<!-- gw-order: 65 -->
 <!-- gw-type: entry -->
 
 1930 Übersetzt von Yusada Tokotaru, Verlag Ars, Tokio.
@@ -788,7 +803,7 @@ Die Einleitung zu den „Studien über Hysterie“ war unter dem Titel „Über 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-01-Bibliographie.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 65 -->
+<!-- gw-order: 66 -->
 <!-- gw-type: language -->
 
 *In spanischer Sprache:*
@@ -800,7 +815,7 @@ Die Einleitung zu den „Studien über Hysterie“ war unter dem Titel „Über 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-01-Bibliographie.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 66 -->
+<!-- gw-order: 67 -->
 <!-- gw-type: entry -->
 
 1925 Übersetzt von Luis Lopez-Ballesteros y de Torres, in „Obras Completas“, Band X, Biblioteca Nueva, Madrid.
@@ -812,23 +827,10 @@ Die Einleitung zu den „Studien über Hysterie“ war unter dem Titel „Über 
 <!-- gw-pages: 577 -->
 <!-- gw-scan: GW-01-Bibliographie.pdf -->
 <!-- gw-status: read -->
-<!-- gw-order: 67 -->
+<!-- gw-order: 68 -->
 <!-- gw-type: entry -->
 
 1948 In „Obras Completas“, Band I der Dünndruckausgabe in 2 Bänden, im gleichen Verlag.
-
-<!-- id: gw-bib-01-0068 -->
-
-<a id="gw-bib-01-0068"></a>
-
-<!-- gw-pages: 577 -->
-<!-- gw-scan: GW-01-Bibliographie.pdf -->
-<!-- gw-status: read -->
-<!-- gw-order: 68 -->
-<!-- gw-type: note -->
-<!-- gw-note-for: gw-bib-01-0058 -->
-
-<a id="gw-bib-01-note-1" href="#gw-bib-01-ref-1">1)</a> Enthält u.a. die von Freud herrührenden Beiträge zu den „Studien über Hysterie“ und die von Breuer und Freud gemeinsam verfasste Arbeit „Über den psychischen Mechanismus hysterischer Phänomene (Vorläufige Mitteilung)“.
 
 **GW I, 578** · [Imago](https://archive.org/details/freud-1952-gw-1/page/n591/mode/1up)
 

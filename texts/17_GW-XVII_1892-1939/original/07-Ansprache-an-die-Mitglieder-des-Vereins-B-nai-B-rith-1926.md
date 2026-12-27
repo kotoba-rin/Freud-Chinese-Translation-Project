@@ -1,7 +1,6 @@
 # Ansprache an die Mitglieder des Vereins B’nai B’rith (1926)
 
 <a id="freud-17-07-title"></a>
-[↪](#freud-17-07-0001)
 
 Sigmund Freud
 
@@ -26,9 +25,6 @@ GW XVII, 49–53 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n6
 <!-- gw-type: note -->
 
 > Verlesen bei der Feier des 70. Geburtstages (6. Mai 1926) als Erwiderung auf die von Prof. Ludwig Braun gehaltene Festrede.
-
-<!-- gw-navigation -->
-[↩](#freud-17-07-title)
 
 <!-- id: freud-17-07-0002 -->
 

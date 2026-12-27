@@ -320,28 +320,30 @@ Der Sachverhalt ist hier wirklich ein anderer. Es kann zunächst vorkommen, daß
 
 Die Feststellung, daß es der Verdrängung gelingen kann, die Umsetzung der Triebregung in Affektäußerung zu hemmen, ist für uns von besonderem Interesse. Sie zeigt uns, daß das System Bw normalerweise die Affektivität wie den Zugang zur Motilität beherrscht, und hebt den Wert der Verdrängung, indem sie als deren Folgen nicht nur die Abhaltung vom Bewußtsein, sondern. auch von der Affektentwicklung und von der Motivierung der Muskeltätigkeit aufzeigt. Wir können auch in umgekehrter Darstellung sagen: Solange das System Bw Affektivität und Motilität beherrscht, heißen wir den psychischen Zustand des Individuums normal. Indes ist ein Unterschied in der Beziehung des herrschenden Systems zu den beiden einander nahe stehenden Abfuhraktionen unverkennbar.[¹](#freud-10-14-0130) Während die Herrschaft des Bw über die willkürliche Motilität fest gegründet ist, dem Ansturm der Neurose regelmäßig widersteht und erst in der Psychose zusammenbricht, ist die Beherrschung der Affektentwicklung durch Bw minder gefestigt. Noch innerhalb des normalen Lebens läßt sich ein beständiges Ringen der beiden Systeme Bw und Ubw um den Primat in der Affektivität erkennen, grenzen sich gewisse Einflußsphären voneinauder ab und stellen sich Vermengungen der wirksamen Kräfte her.
 
-<!-- id: freud-10-14-0028 -->
-
-<a id="freud-10-14-0028"></a>
-
-<!-- gw-pages: 278,279 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 29 -->
-<!-- gw-type: body -->
-
-Die Bedeutung des Systems Bw (Vbw) für die Zugänge zur Affektentbindung und Aktion macht uns auch die Rolle verständlich, welche in der Krankheitsgestaltung der Ersatzvorstellung zufällt. Es ist möglich, daß die Affektentwicklung direkt vom System Ubw ausgeht, in diesem Falle hat sie immer den Charakter der Angst, gegen welche alle „verdrängten“ Affekte eingetauscht werden. Häufig aber muß die Triebregung warten, bis sie eine Ersatzvorstellung im System Bw gefunden hat. Dann ist die Affektentwicklung von diesem bewußten Ersatz her ermöglicht und der qualitative Charakter des Affekts durch dessen Natur bestimmt. Wir haben behauptet, daß bei der Verdrängung eine Trennung des Affekts von seiner Vorstellung stattfindet, worauf beide ihren gesonderten Schicksalen entgegengehen. Das ist deskriptiv unbestreitbar; der wirkliche Vorgang aber ist in der Regel, daß ein Affekt so lange nicht zu stande kommt, bis nicht der Durchbruch zu einer neuen Vertretung im System Bw gelungen ist.
-
 <!-- id: freud-10-14-0130 -->
 
 <a id="freud-10-14-0130"></a>
 
 <!-- gw-pages: 278 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 30 -->
+<!-- gw-order: 29 -->
 <!-- gw-note-anchor: freud-10-14-0027 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-10-14-0027) Die Affektivität äußert sich wesentlich in motorischer (sekretorischer, gefäßregulierender) Abfuhr zur (inneren) Veränderung des eigenen Körpers ohne Beziehung zur Außenwelt, die Motilität in Aktionen, die zur Veränderung der Außenwelt bestimmt sind.
+
+<!-- id: freud-10-14-0028 -->
+
+<a id="freud-10-14-0028"></a>
+
+<!-- gw-pages: 278,279 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 30 -->
+<!-- gw-type: body -->
+
+Die Bedeutung des Systems Bw (Vbw) für die Zugänge zur Affektentbindung und Aktion macht uns auch die Rolle verständlich, welche in der Krankheitsgestaltung der Ersatzvorstellung zufällt. Es ist möglich, daß die Affektentwicklung direkt vom System Ubw ausgeht, in diesem Falle hat sie immer den Charakter der Angst, gegen welche alle „verdrängten“ Affekte eingetauscht werden. Häufig aber muß die Triebregung warten, bis sie eine Ersatzvorstellung im System Bw gefunden hat. Dann ist die Affektentwicklung von diesem bewußten Ersatz her ermöglicht und der qualitative Charakter des Affekts durch dessen Natur bestimmt. Wir haben behauptet, daß bei der Verdrängung eine Trennung des Affekts von seiner Vorstellung stattfindet, worauf beide ihren gesonderten Schicksalen entgegengehen. Das ist deskriptiv unbestreitbar; der wirkliche Vorgang aber ist in der Regel, daß ein Affekt so lange nicht zu stande kommt, bis nicht der Durchbruch zu einer neuen Vertretung im System Bw gelungen ist.
 
 <!-- id: freud-10-14-0131 -->
 
@@ -539,7 +541,21 @@ Es gibt in diesem System keine Negation, keinen Zweifel, keine Grade von Sicherh
 <!-- gw-order: 48 -->
 <!-- gw-type: body -->
 
-Es herrscht eine weit größere Beweglichkeit der Besetzungsintensitäten. Durch den Prozeß der Verschiebung kann eine Vorstellung den ganzen Betrag ihrer Besetzung an eine andere abgeben, durch den der Verdichtung die ganze Besetzung mehrerer anderer an sich nehmen. Ich habe vorgeschlagen, diese beiden Prozesse als Anzeichen des sogenannten psychischen Primärvorganges anzusehen. Im System Vbw herrscht der Sekundärvorgang;[¹](#freud-10-14-0135) wo ein solcher Primärvorgang sich an Elementen des Systems Vbw abspielen darf, erscheint er „komisch“ und erregt Lachen.
+Es herrscht eine weit größere Beweglichkeit der Besetzungsintensitäten. Durch den Prozeß der Verschiebung kann eine Vorstellung den ganzen Betrag ihrer Besetzung an eine andere abgeben, durch den der Verdichtung die ganze Besetzung mehrerer anderer an sich nehmen. Ich habe vorgeschlagen, diese beiden Prozesse als Anzeichen des sogenannten psychischen Primärvorganges anzusehen. Im System Vbw herrscht der Sekundärvorgang;[²](#freud-10-14-0135) wo ein solcher Primärvorgang sich an Elementen des Systems Vbw abspielen darf, erscheint er „komisch“ und erregt Lachen.
+
+<!-- id: freud-10-14-0135 -->
+
+<a id="freud-10-14-0135"></a>
+
+<!-- gw-pages: 286 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 49 -->
+<!-- gw-note-anchor: freud-10-14-0045 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-10-14-0045) Siehe die Ausführungen im VII. Abschnitt der Traumdeutung &#91;Ges. Werke, Band II/III&#93;, welche sich auf die von J. Breuer in den „Studien über Hysterie“ entwickelten Ideen stützt
 
 <!-- id: freud-10-14-0046 -->
 
@@ -547,7 +563,7 @@ Es herrscht eine weit größere Beweglichkeit der Besetzungsintensitäten. Durch
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 49 -->
+<!-- gw-order: 50 -->
 <!-- gw-type: body -->
 
 Die Vorgänge des Systems Ubw sind zeitlos, d. h. sie sind nicht zeitlich geordnet, werden durch die verlaufende Zeit nicht abgeändert, haben überhaupt keine Beziehung zur Zeit. Auch die Zeitbeziehung ist an die Arbeit des Bw-Systems geknüpft.
@@ -558,7 +574,7 @@ Die Vorgänge des Systems Ubw sind zeitlos, d. h. sie sind nicht zeitlich geordn
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 50 -->
+<!-- gw-order: 51 -->
 <!-- gw-type: body -->
 
 (Ebensowenig kennen die Ubw-Vorgänge eine Rücksicht auf die Realität. Sie sind dem Lustprinzip unterworfen; ihr Schicksal hängt nur davon ab, wie stark sie sind, und ob sie die Anforderungen der Lust-Unlustregulierung erfüllen.
@@ -569,33 +585,10 @@ Die Vorgänge des Systems Ubw sind zeitlos, d. h. sie sind nicht zeitlich geordn
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 51 -->
-<!-- gw-type: body -->
-
-Fassen wir zusammen: Widerspruchslosigkeit, Primärvorgang (Beweglichkeit der Besetzungen), Zeitlosigkeit und Ersetzung der äußeren Realität durch die psychische sind die Charaktere, die wir an zum System Ubw gehörigen Vorgängen zu finden erwarten dürfen.[²](#freud-10-14-0136)
-
-<!-- id: freud-10-14-0049 -->
-
-<a id="freud-10-14-0049"></a>
-
-<!-- gw-pages: 286,287 -->
-<!-- gw-status: collated -->
 <!-- gw-order: 52 -->
 <!-- gw-type: body -->
 
-Die unbewußten Vorgänge werden für uns nur unter den Bedingungen des Träumens und der Neurosen erkennbar, also dann, wenn Vorgänge des höheren Vbw-Systems durch eine Erniedrigung (Regression) auf eine frühere Stufe zurückversetzt werden. An und für sich sind sie unerkennbar, auch existenzunfähig, weil das System Ubw sehr frühzeitig von dem Vbw überlagert wird, welches den Zugang zum Bewußtsein und zur Motilität an sich gerissen hat. Die Abfuhr des Systems Ubw geht in die Körperinnervation zur Affektentwicklung, aber auch dieser Entladungsweg wird ihm, wie wir gehört haben, vom Vbw streitig gemacht. Für sich allein könnte das Ubw-System unter normalen Verhältnissen keine zweckmäßige Muskelaktion zu stande bringen, mit Ausnahme jener, die als Reflexe bereits organisiert sind.
-
-<!-- id: freud-10-14-0135 -->
-
-<a id="freud-10-14-0135"></a>
-
-<!-- gw-pages: 286 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 53 -->
-<!-- gw-note-anchor: freud-10-14-0045 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-10-14-0045) Siehe die Ausführungen im VII. Abschnitt der Traumdeutung &#91;Ges. Werke, Band /III&#93;, welche sich auf die von J. Breuerin den „Studien über Hysterie‘ entwickelten Ideen stützt
+Fassen wir zusammen: Widerspruchslosigkeit, Primärvorgang (Beweglichkeit der Besetzungen), Zeitlosigkeit und Ersetzung der äußeren Realität durch die psychische sind die Charaktere, die wir an zum System Ubw gehörigen Vorgängen zu finden erwarten dürfen.[³](#freud-10-14-0136)
 
 <!-- id: freud-10-14-0136 -->
 
@@ -603,11 +596,24 @@ Die unbewußten Vorgänge werden für uns nur unter den Bedingungen des Träumen
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 54 -->
+<!-- gw-order: 53 -->
 <!-- gw-note-anchor: freud-10-14-0048 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-10-14-0048) Die Erwähnung eines anderen bedeutsamen Vorrechtes des Ubw sparen wir für einen anderen Zusammenhang auf.
+> [3)](#freud-10-14-0048) Die Erwähnung eines anderen bedeutsamen Vorrechtes des Ubw sparen wir für einen anderen Zusammenhang auf.
+
+<!-- id: freud-10-14-0049 -->
+
+<a id="freud-10-14-0049"></a>
+
+<!-- gw-pages: 286,287 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 54 -->
+<!-- gw-type: body -->
+
+Die unbewußten Vorgänge werden für uns nur unter den Bedingungen des Träumens und der Neurosen erkennbar, also dann, wenn Vorgänge des höheren Vbw-Systems durch eine Erniedrigung (Regression) auf eine frühere Stufe zurückversetzt werden. An und für sich sind sie unerkennbar, auch existenzunfähig, weil das System Ubw sehr frühzeitig von dem Vbw überlagert wird, welches den Zugang zum Bewußtsein und zur Motilität an sich gerissen hat. Die Abfuhr des Systems Ubw geht in die Körperinnervation zur Affektentwicklung, aber auch dieser Entladungsweg wird ihm, wie wir gehört haben, vom Vbw streitig gemacht. Für sich allein könnte das Ubw-System unter normalen Verhältnissen keine zweckmäßige Muskelaktion zu stande bringen, mit Ausnahme jener, die als Reflexe bereits organisiert sind.
 
 <!-- id: freud-10-14-0050 -->
 
@@ -959,18 +965,7 @@ Die Bewegung „des sich anders Stellen“, bemerkt Tausk, ist eine Darstellung 
 <!-- gw-order: 86 -->
 <!-- gw-type: body -->
 
-Soweit zeugen diese beiden Beobachtungen für das, was wir hypochondrische oder Organsprache genannt haben. Sie mahnen aber auch, was uns wichtiger erscheint, an einen anderen Sachverhalt, der sich beliebig oft z. B. an den in Bleulers Monographie gesammelten Beispielen nachweisen und in eine bestimmte Formel fassen läßt. Bei der Schizophrenie werden die Worte demselben Prozeß unterworfen; der aus den latenten Traumgedanken die Traumbilder macht, den wir den psychischen Primärvorgang geheißen haben. Sie werden verdichtet und übertragen einander ihre Besetzungen restlos durch Verschiebung; der Prozeß kann so weit gehen, daß ein einziges, durch mehrfache Beziehungen dazu geeignetes Wort die Vertretung einer ganzen Gedankenkette übernimmt. Die Arbeiten von Bleuler, Jung und ihren Schülern haben gerade für diese Behauptung reichliches Material ergeben.[¹](#freud-10-14-0143)
-
-<!-- id: freud-10-14-0082 -->
-
-<a id="freud-10-14-0082"></a>
-
-<!-- gw-pages: 298,299 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 87 -->
-<!-- gw-type: body -->
-
-Ehe wir aus solchen Eindrücken einen Schluß ziehen, wollen wir noch der feinen, aber doch befremdlich wirkenden Unterschiede zwischen der schizophrenen und der hysterischen und zwangsneurotischen Ersatzbildung gedenken. Ein Patient, den ich gegenwärtig beobachte, läßt sich durch den schlechten Zustand seiner Gesichtshaut von allen Interessen des Lebens abziehen. Er behauptet, Mitesser zu haben und tiefe Löcher im Gesicht, die ihm jedermann ansieht. Die Analyse weist nach, daß er seinen Kastrationskomplex an seiner Haut abspielt. Er beschäftigte sich zunächst reuelos mit seinen Mitessern, deren Ausdrücken ihm große Befriedigung bereitete, weil dabei etwas herausspritzte, wie er sagt. Dann begann er zu glauben, daß überall dort, wo er einen Comedo beseitigt hatte, eine tiefe Grube entstanden sei, und er machte sich die heftigsten Vorwürfe, durch sein „beständiges Herumarbeiten mit der Hand“ seine Haut für alle Zeiten verdorben zu haben. Es ist evident, daß ihm das Auspressen des Inhaltes der Mitesser ein Ersatz für die Onanie ist. Die Grube, die darauf durch seine Schuld entsteht, ist das weibliche Genitale, d. h. die Erfüllung der durch die Onanie provozierten Kastrationsdrohung (resp. der sie vertretenden Phantasie). Diese Ersatzbildung hat trotz ihres hypochondrischen Charakters viel Ähnlichkeit mit einer hysterischen Konversion, und doch wird man das Gefühl haben, daß hier etwas anderes vorgehen müsse, daß man solche Ersatzbildung einer Hysterie nicht zutrauen dürfe, noch ehe man sagen kann, worin die Verschiedenheit begründet ist. Ein winziges Grübchen wie eine Hautpore wird ein Hysteriker kaum zum Symbol der Vagina nehmen, die er sonst mit allen möglichen Gegenständen vergleicht, welche einen Hohlraum umschließen. Auch meinen wir, daß die Vielheit der Grübchen ihn abhalten wird, sie als Ersatz für das weibliche Genitale zu verwenden. Ähnliches gilt für einen jugendlichen Patienten, über den Tausk vor Jahren der Wiener Psychoanalytischen Gesellschaft berichtet hat. Er benahm sich sonst ganz wie ein Zwangsneurotiker, verbrauchte Stunden für seine Toilette u. dgl. Es war aber an ihm auffällig, daß er widerstandslos die Bedeutung seiner Hemmungen mitteilen konnte. Beim Anziehen der Strümpfe störte ihn z. B. die Idee, daß er die Maschen des Gewebes, also Löcher, auseinanderziehen müsse, und jedes Loch war ihm Symbol der weiblichen Geschlechtsöffnung. Auch dies ist einem Zwangsneurotiker nicht zuzutrauen; ein solcher, aus der Beobachtung von R. Reitler, der am gleichen Verweilen beim Strumpfanziehen litt, fand nach Überwindung der Widerstände die Erklärung, daß der Fuß ein Penissymbol sei, das Überziehen des Strumpfes ein onanistischer Akt, und er mußte den Strumpf fortgesetzt an- und ausziehen, zum Teil, um das Bild der Onanie zu vervollkommnen, zum Teil, um sie ungeschehen zu machen.
+Soweit zeugen diese beiden Beobachtungen für das, was wir hypochondrische oder Organsprache genannt haben. Sie mahnen aber auch, was uns wichtiger erscheint, an einen anderen Sachverhalt, der sich beliebig oft z. B. an den in Bleulers Monographie gesammelten Beispielen nachweisen und in eine bestimmte Formel fassen läßt. Bei der Schizophrenie werden die Worte demselben Prozeß unterworfen; der aus den latenten Traumgedanken die Traumbilder macht, den wir den psychischen Primärvorgang geheißen haben. Sie werden verdichtet und übertragen einander ihre Besetzungen restlos durch Verschiebung; der Prozeß kann so weit gehen, daß ein einziges, durch mehrfache Beziehungen dazu geeignetes Wort die Vertretung einer ganzen Gedankenkette übernimmt. Die Arbeiten von Bleuler, Jung und ihren Schülern haben gerade für diese Behauptung reichliches Material ergeben.[⁴](#freud-10-14-0143)
 
 <!-- id: freud-10-14-0143 -->
 
@@ -978,11 +973,24 @@ Ehe wir aus solchen Eindrücken einen Schluß ziehen, wollen wir noch der feinen
 
 <!-- gw-pages: 298 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 88 -->
+<!-- gw-order: 87 -->
 <!-- gw-note-anchor: freud-10-14-0142 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-10-14-0142) Gelegentlich behandelt die Traumarbeit die Worte wie die Dinge und schafft dann sehr ähnliche „schizophrene“ Reden oder Wortneubildungen.
+> [4)](#freud-10-14-0142) Gelegentlich behandelt die Traumarbeit die Worte wie die Dinge und schafft dann sehr ähnliche „schizophrene“ Reden oder Wortneubildungen.
+
+<!-- id: freud-10-14-0082 -->
+
+<a id="freud-10-14-0082"></a>
+
+<!-- gw-pages: 298,299 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 88 -->
+<!-- gw-type: body -->
+
+Ehe wir aus solchen Eindrücken einen Schluß ziehen, wollen wir noch der feinen, aber doch befremdlich wirkenden Unterschiede zwischen der schizophrenen und der hysterischen und zwangsneurotischen Ersatzbildung gedenken. Ein Patient, den ich gegenwärtig beobachte, läßt sich durch den schlechten Zustand seiner Gesichtshaut von allen Interessen des Lebens abziehen. Er behauptet, Mitesser zu haben und tiefe Löcher im Gesicht, die ihm jedermann ansieht. Die Analyse weist nach, daß er seinen Kastrationskomplex an seiner Haut abspielt. Er beschäftigte sich zunächst reuelos mit seinen Mitessern, deren Ausdrücken ihm große Befriedigung bereitete, weil dabei etwas herausspritzte, wie er sagt. Dann begann er zu glauben, daß überall dort, wo er einen Comedo beseitigt hatte, eine tiefe Grube entstanden sei, und er machte sich die heftigsten Vorwürfe, durch sein „beständiges Herumarbeiten mit der Hand“ seine Haut für alle Zeiten verdorben zu haben. Es ist evident, daß ihm das Auspressen des Inhaltes der Mitesser ein Ersatz für die Onanie ist. Die Grube, die darauf durch seine Schuld entsteht, ist das weibliche Genitale, d. h. die Erfüllung der durch die Onanie provozierten Kastrationsdrohung (resp. der sie vertretenden Phantasie). Diese Ersatzbildung hat trotz ihres hypochondrischen Charakters viel Ähnlichkeit mit einer hysterischen Konversion, und doch wird man das Gefühl haben, daß hier etwas anderes vorgehen müsse, daß man solche Ersatzbildung einer Hysterie nicht zutrauen dürfe, noch ehe man sagen kann, worin die Verschiedenheit begründet ist. Ein winziges Grübchen wie eine Hautpore wird ein Hysteriker kaum zum Symbol der Vagina nehmen, die er sonst mit allen möglichen Gegenständen vergleicht, welche einen Hohlraum umschließen. Auch meinen wir, daß die Vielheit der Grübchen ihn abhalten wird, sie als Ersatz für das weibliche Genitale zu verwenden. Ähnliches gilt für einen jugendlichen Patienten, über den Tausk vor Jahren der Wiener Psychoanalytischen Gesellschaft berichtet hat. Er benahm sich sonst ganz wie ein Zwangsneurotiker, verbrauchte Stunden für seine Toilette u. dgl. Es war aber an ihm auffällig, daß er widerstandslos die Bedeutung seiner Hemmungen mitteilen konnte. Beim Anziehen der Strümpfe störte ihn z. B. die Idee, daß er die Maschen des Gewebes, also Löcher, auseinanderziehen müsse, und jedes Loch war ihm Symbol der weiblichen Geschlechtsöffnung. Auch dies ist einem Zwangsneurotiker nicht zuzutrauen; ein solcher, aus der Beobachtung von R. Reitler, der am gleichen Verweilen beim Strumpfanziehen litt, fand nach Überwindung der Widerstände die Erklärung, daß der Fuß ein Penissymbol sei, das Überziehen des Strumpfes ein onanistischer Akt, und er mußte den Strumpf fortgesetzt an- und ausziehen, zum Teil, um das Bild der Onanie zu vervollkommnen, zum Teil, um sie ungeschehen zu machen.
 
 <!-- id: freud-10-14-0083 -->
 

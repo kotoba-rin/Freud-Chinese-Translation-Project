@@ -1453,13 +1453,27 @@ Wenn jemand einen ihm sonst vertrauten Eigennamen vergißt oder ihn trotz aller 
 
 „Ein Herr Y verliebte sich erfolglos in eine Dame, welche bald darauf einen Herrn X heiratete. Trotzdem nun Herr Y den Herrn X schon seit geraumer Zeit kennt und sogar in geschäftlichen Verbindungen mit ihm steht, vergißt er immer und immer wieder dessen Namen, so daß er sich mehrere Male bei anderen Leuten danach erkundigen mußte, als er mit Herrn X korrespondieren wollte.“[¹](#freud-11-01-0907)
 
+<!-- id: freud-11-01-0907 -->
+
+<a id="freud-11-01-0907"></a>
+
+<!-- gw-pages: 46 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 132 -->
+<!-- gw-note-anchor: freud-11-01-0104 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-11-01-0104) Nach C. G. Jung.
+
 <!-- id: freud-11-01-0105 -->
 
 <a id="freud-11-01-0105"></a>
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 132 -->
+<!-- gw-order: 133 -->
 <!-- gw-type: body -->
 
 Herr Y will offenbar nichts von seinem glücklichen Rivalen wissen. „Nicht gedacht soll seiner werden.“
@@ -1470,33 +1484,10 @@ Herr Y will offenbar nichts von seinem glücklichen Rivalen wissen. „Nicht ged
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 133 -->
-<!-- gw-type: body -->
-
-Oder: Eine Dame erkundigt sich bei dem Arzt nach einer gemeinsamen Bekannten, nennt sie aber bei ihrem Mädchennamen. Den in der Heirat angenommenen Namen hat sie vergessen. Sie gesteht dann zu, daß sie mit dieser Heirat sehr unzufrieden war und den Mann dieser Freundin nicht leiden mochte.[²](#freud-11-01-0908)
-
-<!-- id: freud-11-01-0107 -->
-
-<a id="freud-11-01-0107"></a>
-
-<!-- gw-pages: 46 -->
-<!-- gw-status: collated -->
 <!-- gw-order: 134 -->
 <!-- gw-type: body -->
 
-Wir werden vom Namenvergessen noch in anderen Hinsichten manches zu sagen haben; jetzt interessiert uns vorwiegend die psychische Situation, in welche das Vergessen fällt.
-
-<!-- id: freud-11-01-0907 -->
-
-<a id="freud-11-01-0907"></a>
-
-<!-- gw-pages: 46 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 135 -->
-<!-- gw-note-anchor: freud-11-01-0104 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-11-01-0104) Nach C. G. Jung.
+Oder: Eine Dame erkundigt sich bei dem Arzt nach einer gemeinsamen Bekannten, nennt sie aber bei ihrem Mädchennamen. Den in der Heirat angenommenen Namen hat sie vergessen. Sie gesteht dann zu, daß sie mit dieser Heirat sehr unzufrieden war und den Mann dieser Freundin nicht leiden mochte.[²](#freud-11-01-0908)
 
 <!-- id: freud-11-01-0908 -->
 
@@ -1504,11 +1495,24 @@ Wir werden vom Namenvergessen noch in anderen Hinsichten manches zu sagen haben;
 
 <!-- gw-pages: 46 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 136 -->
+<!-- gw-order: 135 -->
 <!-- gw-note-anchor: freud-11-01-0106 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-11-01-0106) Nach A. A. Brill.
+
+<!-- id: freud-11-01-0107 -->
+
+<a id="freud-11-01-0107"></a>
+
+<!-- gw-pages: 46 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 136 -->
+<!-- gw-type: body -->
+
+Wir werden vom Namenvergessen noch in anderen Hinsichten manches zu sagen haben; jetzt interessiert uns vorwiegend die psychische Situation, in welche das Vergessen fällt.
 
 <!-- id: freud-11-01-0108 -->
 
@@ -1541,7 +1545,7 @@ Wenn der Sinn dieses Vergessens von Vorsätzen auch den Laien so wenig zweifelha
 <!-- gw-order: 139 -->
 <!-- gw-type: body -->
 
-Die Fälle des Vergessens von Vorsätzen sind im allgemeinen so klar, daß sie für unsere Absicht, Indizien für den Sinn der Fehlleistung aus der psychischen Situation abzuleiten, wenig brauchbar sind. Wenden wir uns darum zu einer besonders vieldeutigen und undurchsichtigen Fehlhandlung, zum Verlieren und Verlegen. Daß beim Verlieren, einer oft so schmerzlich empfundenen Zutälligkeit, wir selbst mit einer Absicht beteiligt sein sollten, werden Sie gewiß nicht glaubwürdig finden. Aber es gibt reichlich Beobachtungen wie diese: Ein junger Mann verliert seinen Crayon, der ihm sehr lieb gewesen war. Tags zuvor hatte er einen Brief von seinem Schwager erhalten, der mit den Worten schloß: Ich habe vorläufig weder Lust noch Zeit, Deinen Leichtsinn und Deine Faulheit zu unterstützen.[¹](#freud-11-01-0909) Der Bleistift war aber gerade ein Geschenk dieses Schwagers. Ohne dieses Zusammentreffen könnten wir natürlich nicht behaupten, daß an diesem Verlieren die Absicht beteiligt war, sich der Sache zu entledigen. Ähnliche Fälle sind sehr häufig. Man verliert Gegenstände, wenn man sich mit dem Geber derselben verfeindet hat und nicht mehr an ihn erinnert werden will, oder auch, wenn man sie selbst nicht mehr mag und sich einen Vorwand schaffen will, sie durch andere und bessere zu ersetzen. Derselben Absicht gegen einen Gegenstand dient natürlich auch das Fallenlassen, Zerbrechen, Zerschlagen. Kann man es für zufällig halten, wenn ein Schulkind gerade vor seinem Geburtstag seine Gebrauchsgegenstände verliert, ruiniert, zerbricht, z. B. seine Schultasche und seine Taschenuhr?
+Die Fälle des Vergessens von Vorsätzen sind im allgemeinen so klar, daß sie für unsere Absicht, Indizien für den Sinn der Fehlleistung aus der psychischen Situation abzuleiten, wenig brauchbar sind. Wenden wir uns darum zu einer besonders vieldeutigen und undurchsichtigen Fehlhandlung, zum Verlieren und Verlegen. Daß beim Verlieren, einer oft so schmerzlich empfundenen Zutälligkeit, wir selbst mit einer Absicht beteiligt sein sollten, werden Sie gewiß nicht glaubwürdig finden. Aber es gibt reichlich Beobachtungen wie diese: Ein junger Mann verliert seinen Crayon, der ihm sehr lieb gewesen war. Tags zuvor hatte er einen Brief von seinem Schwager erhalten, der mit den Worten schloß: Ich habe vorläufig weder Lust noch Zeit, Deinen Leichtsinn und Deine Faulheit zu unterstützen.[³](#freud-11-01-0909) Der Bleistift war aber gerade ein Geschenk dieses Schwagers. Ohne dieses Zusammentreffen könnten wir natürlich nicht behaupten, daß an diesem Verlieren die Absicht beteiligt war, sich der Sache zu entledigen. Ähnliche Fälle sind sehr häufig. Man verliert Gegenstände, wenn man sich mit dem Geber derselben verfeindet hat und nicht mehr an ihn erinnert werden will, oder auch, wenn man sie selbst nicht mehr mag und sich einen Vorwand schaffen will, sie durch andere und bessere zu ersetzen. Derselben Absicht gegen einen Gegenstand dient natürlich auch das Fallenlassen, Zerbrechen, Zerschlagen. Kann man es für zufällig halten, wenn ein Schulkind gerade vor seinem Geburtstag seine Gebrauchsgegenstände verliert, ruiniert, zerbricht, z. B. seine Schultasche und seine Taschenuhr?
 
 <!-- id: freud-11-01-0909 -->
 
@@ -1551,9 +1555,11 @@ Die Fälle des Vergessens von Vorsätzen sind im allgemeinen so klar, daß sie f
 <!-- gw-status: collated -->
 <!-- gw-order: 140 -->
 <!-- gw-note-anchor: freud-11-01-0110 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-11-01-0110) Nach B. Dattner.
+> [3)](#freud-11-01-0110) Nach B. Dattner.
 
 <!-- id: freud-11-01-0111 -->
 
@@ -1597,7 +1603,7 @@ Mit dem Erlöschen des Motivs fand auch das Verlegtsein des Gegenstandes ein End
 <!-- gw-order: 144 -->
 <!-- gw-type: body -->
 
-Meine Damen und Herren! Ich könnte diese Sammlung von Beispielen ins Ungemessene vermehren. Ich will es aber hier nicht tun. In meiner „Psychopathologie des Alltagslebens“ (1901 zuerst erschienen) finden Sie ohnedies eine überreiche Kasuistik zum Studium der Fehlleistungen.[¹](#freud-11-01-0911) Alle diese Beispiele ergeben immer wieder das nämliche; sie machen Ihnen wahrscheinlich, daß Fehlleistungen einen Sinn haben, und zeigen Ihnen, wie man diesen Sinn aus den Begleitumständen errät oder bestätigt. Ich fasse mich heute kürzer, weil wir uns ja auf die Absicht eingeschränkt haben, aus dem Studium dieser Phänomene Gewinn für eine Vorbereitung zur Psychoanalyse zu ziehen. Nur auf zwei Gruppen von Beobachtungen muß ich hier noch eingehen, auf die gehäuften und kombinierten Fehlleistungen und auf die Bestätigung unserer Deutungen durch später eintreffende Ereignisse.
+Meine Damen und Herren! Ich könnte diese Sammlung von Beispielen ins Ungemessene vermehren. Ich will es aber hier nicht tun. In meiner „Psychopathologie des Alltagslebens“ (1901 zuerst erschienen) finden Sie ohnedies eine überreiche Kasuistik zum Studium der Fehlleistungen.[⁴](#freud-11-01-0911) Alle diese Beispiele ergeben immer wieder das nämliche; sie machen Ihnen wahrscheinlich, daß Fehlleistungen einen Sinn haben, und zeigen Ihnen, wie man diesen Sinn aus den Begleitumständen errät oder bestätigt. Ich fasse mich heute kürzer, weil wir uns ja auf die Absicht eingeschränkt haben, aus dem Studium dieser Phänomene Gewinn für eine Vorbereitung zur Psychoanalyse zu ziehen. Nur auf zwei Gruppen von Beobachtungen muß ich hier noch eingehen, auf die gehäuften und kombinierten Fehlleistungen und auf die Bestätigung unserer Deutungen durch später eintreffende Ereignisse.
 
 <!-- id: freud-11-01-0911 -->
 
@@ -1607,9 +1613,11 @@ Meine Damen und Herren! Ich könnte diese Sammlung von Beispielen ins Ungemessen
 <!-- gw-status: collated -->
 <!-- gw-order: 145 -->
 <!-- gw-note-anchor: freud-11-01-0114 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-11-01-0114) Ebenso in den Sammlungen von A. Maeder (franz.), A. A. Brill (engl.), E. Jones (engl.), J. Stärcke (holländ.) u. a.
+> [4)](#freud-11-01-0114) Ebenso in den Sammlungen von A. Maeder (franz.), A. A. Brill (engl.), E. Jones (engl.), J. Stärcke (holländ.) u. a.
 
 <!-- id: freud-11-01-0115 -->
 
@@ -1631,18 +1639,7 @@ Die gehäuften und kombinierten Fehlleistungen sind gewiß die höchste Blüte i
 <!-- gw-order: 147 -->
 <!-- gw-type: body -->
 
-In einem anderen Falle kombiniert sich ein Vergreifen mit einem Verlegen. Eine Dame reist mit ihrem Schwager, einem berühmten Künstler, nach Rom. Der Besucher wird von den in Rom lebenden Deutschen sehr gefeiert und erhält unter anderem eine goldene Medaille antiker Herkunft zum Geschenk. Die Dame kränkt sich darüber, daß ihr Schwager das schöne Stück nicht genug zu schätzen weiß. Nachdem sie, von ihrer Schwester abgelöst, wieder zu Hause angelangt ist, entdeckt sie beim Auspacken, daß sie die Medaille — sie weiß nicht wie — mitgenommen hat. Sie teilt es sofort dem Schwager brieflich mit und kündigt ihm an, daß sie das Entführte am nächsten Tage nach Rom zurückschicken wird. Am nächsten Tage aber ist die Medaille so geschickt verlegt, daß sie unauffindbar und unabsendbar ist, und dann dämmert der Dame, was ihre „Zerstreutheit“ bedeute, nämlich, daß sie das Stück für sich selbst behalten wolle.[¹](#freud-11-01-0912)
-
-<!-- id: freud-11-01-0117 -->
-
-<a id="freud-11-01-0117"></a>
-
-<!-- gw-pages: 51 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 148 -->
-<!-- gw-type: body -->
-
-Ich habe Ihnen schon früher ein Beispiel der Kombination eines Vergessens mit einem Irrtum berichtet, wie jemand ein erstesmal ein Rendezvous vergißt und das zweitemal mit dem Vorsatz, gewiß nicht zu vergessen, zu einer anderen als der verabredeten Stunde erscheint. Einen ganz analogen Fall hat mir aus seinem eigenen Erleben ein Freund erzählt, der außer wissenschaftlichen auch literarische Interessen verfolgt. Er sagt: „Ich habe vor einigen Jahren die Wahl in den Ausschuß einer bestimmten literarischen Vereinigung angenommen, weil ich vermutete, die Gesellschaft könnte mir einmal behilflich sein, eine Aufführung meines Dramas durchzusetzen, und nahm regelmäßig, wenn auch ohne viel Interesse, an den jeden Freitag stattfindenden Sitzungen teil. Vor einigen Monaten erhielt ich nun die Zusicherung einer Aufführung am Theater in F. und seither passierte es mir regelmäßig, daß ich die Sitzungen jenes Vereins vergaß. Als ich Ihre Schrift über diese Dinge las, schämte ich mich meines Vergessens, machte mir Vorwürfe, es sei doch eine Gemeinheit, daß ich jetzt ausbleibe, nachdem ich die Leute nicht mehr brauche, und beschloß, nächsten Freitag gewiß nicht zu vergessen. Ich erinnerte mich an diesen Vorsatz immer wieder, bis ich ihn ausführte und vor der Tür des Sitzungssaales stand. Zu meinem Erstaunen war sie geschlossen, die Sitzung war schon vorüber; ich hatte mich nämlich im Tage geirrt: es war schon Samstag!“
+In einem anderen Falle kombiniert sich ein Vergreifen mit einem Verlegen. Eine Dame reist mit ihrem Schwager, einem berühmten Künstler, nach Rom. Der Besucher wird von den in Rom lebenden Deutschen sehr gefeiert und erhält unter anderem eine goldene Medaille antiker Herkunft zum Geschenk. Die Dame kränkt sich darüber, daß ihr Schwager das schöne Stück nicht genug zu schätzen weiß. Nachdem sie, von ihrer Schwester abgelöst, wieder zu Hause angelangt ist, entdeckt sie beim Auspacken, daß sie die Medaille — sie weiß nicht wie — mitgenommen hat. Sie teilt es sofort dem Schwager brieflich mit und kündigt ihm an, daß sie das Entführte am nächsten Tage nach Rom zurückschicken wird. Am nächsten Tage aber ist die Medaille so geschickt verlegt, daß sie unauffindbar und unabsendbar ist, und dann dämmert der Dame, was ihre „Zerstreutheit“ bedeute, nämlich, daß sie das Stück für sich selbst behalten wolle.[⁵](#freud-11-01-0912)
 
 <!-- id: freud-11-01-0912 -->
 
@@ -1650,11 +1647,24 @@ Ich habe Ihnen schon früher ein Beispiel der Kombination eines Vergessens mit e
 
 <!-- gw-pages: 51 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 149 -->
+<!-- gw-order: 148 -->
 <!-- gw-note-anchor: freud-11-01-0116 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-11-01-0116) Nach R. Reitler.
+> [5)](#freud-11-01-0116) Nach R. Reitler.
+
+<!-- id: freud-11-01-0117 -->
+
+<a id="freud-11-01-0117"></a>
+
+<!-- gw-pages: 51 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 149 -->
+<!-- gw-type: body -->
+
+Ich habe Ihnen schon früher ein Beispiel der Kombination eines Vergessens mit einem Irrtum berichtet, wie jemand ein erstesmal ein Rendezvous vergißt und das zweitemal mit dem Vorsatz, gewiß nicht zu vergessen, zu einer anderen als der verabredeten Stunde erscheint. Einen ganz analogen Fall hat mir aus seinem eigenen Erleben ein Freund erzählt, der außer wissenschaftlichen auch literarische Interessen verfolgt. Er sagt: „Ich habe vor einigen Jahren die Wahl in den Ausschuß einer bestimmten literarischen Vereinigung angenommen, weil ich vermutete, die Gesellschaft könnte mir einmal behilflich sein, eine Aufführung meines Dramas durchzusetzen, und nahm regelmäßig, wenn auch ohne viel Interesse, an den jeden Freitag stattfindenden Sitzungen teil. Vor einigen Monaten erhielt ich nun die Zusicherung einer Aufführung am Theater in F. und seither passierte es mir regelmäßig, daß ich die Sitzungen jenes Vereins vergaß. Als ich Ihre Schrift über diese Dinge las, schämte ich mich meines Vergessens, machte mir Vorwürfe, es sei doch eine Gemeinheit, daß ich jetzt ausbleibe, nachdem ich die Leute nicht mehr brauche, und beschloß, nächsten Freitag gewiß nicht zu vergessen. Ich erinnerte mich an diesen Vorsatz immer wieder, bis ich ihn ausführte und vor der Tür des Sitzungssaales stand. Zu meinem Erstaunen war sie geschlossen, die Sitzung war schon vorüber; ich hatte mich nämlich im Tage geirrt: es war schon Samstag!“
 
 <!-- id: freud-11-01-0118 -->
 
@@ -1830,7 +1840,21 @@ Die störende Intention beim Versprechen kann in inhaltlicher Beziehung zur gest
 <!-- gw-order: 165 -->
 <!-- gw-type: body -->
 
-Belege für die erstere der beiden Beziehungen können wir in den uns bereits bekannten und in ähnlichen Beispielen mühelos finden. Fast in allen Fällen von Versprechen zum Gegenteil drückt die störende Intention den Gegensatz zur gestörten aus, ist die Fehlleistung die Darstellung des Konflikts zwischen zwei unvereinbaren Strebungen. Ich erkläre die Sitzung für eröffnet, möchte sie aber lieber schon geschlossen haben, ist der Sinn des Versprechens des Präsidenten. Eine politische Zeitung, die der Bestechlichkeit beschuldigt worden ist, verteidigt sich in einem Artikel, der in den Worten gipfeln soll: Unsere Leser werden uns das Zeugnis ausstellen, daß wir immer in uneigennützigster Weise für das Wohl der Allgemeinheit eingetreten sind. Der mit der Abfassung der Verteidigung betraute Redakteur schreibt aber: in eigennützigster Weise. Das heißt, er denkt: So muß ich zwar schreiben, aber ich weiß es anders. Ein Volksvertreter, der dazu auffordert, dem Kaiser rückhaltlos die Wahrheit zu sagen, muß eine Stimme in seinem Innern anhören, die ob seiner Kühnheit erschrickt, und durch ein Versprechen das rückhaltlos in rückgratlos verwandelt.[¹](#freud-11-01-0916)
+Belege für die erstere der beiden Beziehungen können wir in den uns bereits bekannten und in ähnlichen Beispielen mühelos finden. Fast in allen Fällen von Versprechen zum Gegenteil drückt die störende Intention den Gegensatz zur gestörten aus, ist die Fehlleistung die Darstellung des Konflikts zwischen zwei unvereinbaren Strebungen. Ich erkläre die Sitzung für eröffnet, möchte sie aber lieber schon geschlossen haben, ist der Sinn des Versprechens des Präsidenten. Eine politische Zeitung, die der Bestechlichkeit beschuldigt worden ist, verteidigt sich in einem Artikel, der in den Worten gipfeln soll: Unsere Leser werden uns das Zeugnis ausstellen, daß wir immer in uneigennützigster Weise für das Wohl der Allgemeinheit eingetreten sind. Der mit der Abfassung der Verteidigung betraute Redakteur schreibt aber: in eigennützigster Weise. Das heißt, er denkt: So muß ich zwar schreiben, aber ich weiß es anders. Ein Volksvertreter, der dazu auffordert, dem Kaiser rückhaltlos die Wahrheit zu sagen, muß eine Stimme in seinem Innern anhören, die ob seiner Kühnheit erschrickt, und durch ein Versprechen das rückhaltlos in rückgratlos verwandelt.[⁶](#freud-11-01-0916)
+
+<!-- id: freud-11-01-0916 -->
+
+<a id="freud-11-01-0916"></a>
+
+<!-- gw-pages: 57 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 166 -->
+<!-- gw-note-anchor: freud-11-01-0131 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [6)](#freud-11-01-0131) Im deutschen Reichstag, Nov. 1908.
 
 <!-- id: freud-11-01-0132 -->
 
@@ -1838,7 +1862,7 @@ Belege für die erstere der beiden Beziehungen können wir in den uns bereits be
 
 <!-- gw-pages: 57 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 166 -->
+<!-- gw-order: 167 -->
 <!-- gw-type: body -->
 
 In den Ihnen bekannten Beispielen, die den Eindruck von Zusammenziehungen und Verkürzungen machen, handelt es sich um Berichtigungen, Zusätze oder Fortsetzungen, mit denen sich eine zweite Tendenz neben der ersten zur Geltung bringt. Es sind da Dinge zum Vorschein gekommen, aber sag' es lieber gerad' heraus, es waren Schweinereien; also: es sind Dinge zum Vorschwein gekommen. — Die Leute, die das verstehen, kann man an den Fingern einer Hand abzählen; aber nein, es gibt doch eigentlich nur einen, der das versteht, also: an einem Finger abzählen. — Oder, mein Mann kann essen und trinken, was er will. Aber Sie wissen ja, ich dulde es überhaupt nicht, daß er etwas will; also: er darf essen und trinken, was ich will. In all diesen Fällen geht also das Versprechen aus dem Inhalt der gestörten Intention selbst hervor oder es knüpft an ihn an.
@@ -1849,22 +1873,10 @@ In den Ihnen bekannten Beispielen, die den Eindruck von Zusammenziehungen und Ve
 
 <!-- gw-pages: 57,58 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 167 -->
+<!-- gw-order: 168 -->
 <!-- gw-type: body -->
 
 Die andere Art der Beziehung zwischen den beiden interferierenden Intentionen wirkt befremdend. Wenn die störende Intention nichts mit dem Inhalt der gestörten zu tun hat, woher kommt sie denn und woher rührt es, daß sie sich gerade an solcher Stelle als Störung bemerkbar macht? Die Beobachtung, die hier allein Antwort geben kann, läßt erkennen, daß die Störung von einem Gedankengang herrührt, der die betreffende Person kurz vorher beschäftigt hatte, und der nun in solcher Weise nachwirkt, gleichgültig ob er bereits Ausdruck in der Rede gefunden hat oder nicht. Sie ist also wirklich als Nachklang zu bezeichnen, aber nicht notwendig als Nachklang von gesprochenen Worten. Es fehlt auch hier nicht an einem assoziativen Zusammenhang zwischen dem Störenden und dem Gestörten, aber er ist nicht im Inhalt gegeben, sondern künstlich, oft auf sehr gezwungenen Verbindungswegen hergestellt.
-
-<!-- id: freud-11-01-0916 -->
-
-<a id="freud-11-01-0916"></a>
-
-<!-- gw-pages: 57 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 168 -->
-<!-- gw-note-anchor: freud-11-01-0131 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-11-01-0131) Im deutschen Reichstag, Nov. 1908.
 
 <!-- id: freud-11-01-0134 -->
 
@@ -2249,7 +2261,21 @@ Sie haben recht, das ist auffällig und fordert eine Erklärung. Aber ich werde 
 <!-- gw-order: 203 -->
 <!-- gw-type: body -->
 
-Meine Damen und Herren! Eines Tages machte man die Entdeckung, daß die Leidenssymptone gewisser Nervöser einen Sinn haben.[¹](#freud-11-01-0922) Daraufhin wurde das psychoanalytische Heilverfahren begründet. In dieser Behandlung ereignete es sich, daß die Kranken an Stelle ihrer Symptome auch Träume vorbrachten. Somit entstand die Vermutung, daß auch diese Träume einen Sinn haben.
+Meine Damen und Herren! Eines Tages machte man die Entdeckung, daß die Leidenssymptone gewisser Nervöser einen Sinn haben.[⁷](#freud-11-01-0922) Daraufhin wurde das psychoanalytische Heilverfahren begründet. In dieser Behandlung ereignete es sich, daß die Kranken an Stelle ihrer Symptome auch Träume vorbrachten. Somit entstand die Vermutung, daß auch diese Träume einen Sinn haben.
+
+<!-- id: freud-11-01-0922 -->
+
+<a id="freud-11-01-0922"></a>
+
+<!-- gw-pages: 79 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 204 -->
+<!-- gw-note-anchor: freud-11-01-0168 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [7)](#freud-11-01-0168) Josef Breuer in den Jahren 1880—1882. Vgl. hiezu meine in Amerika 1909 gehaltenen Vorlesungen „Über Psychoanalyse“ und „Zur Geschichte der psychoanalytischen Bewegung“. (Band VIII und X dieser Gesamtausgabe.)
 
 <!-- id: freud-11-01-0169 -->
 
@@ -2257,7 +2283,7 @@ Meine Damen und Herren! Eines Tages machte man die Entdeckung, daß die Leidenss
 
 <!-- gw-pages: 79 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 204 -->
+<!-- gw-order: 205 -->
 <!-- gw-type: body -->
 
 Wir werden aber nicht diesen historischen Weg gehen, sondern den umgekehrten einschlagen. Wir wollen den Sinn der Träume nachweisen, als Vorbereitung zum Studium der Neurosen. Diese Verkehrung ist gerechtfertigt, denn das Studium des Traumes ist nicht nur die beste Vorbereitung für das der Neurosen, der Traum selbst ist auch ein neurotisches Symptom, und zwar eines, das den für uns unschätzbaren Vorteil hat, bei allen Gesunden vorzukommen. Ja, wenn alle Menschen gesund wären und nur träumen würden, so könnten wir aus ihren Träumen fast alle die Einsichten gewinnen, zu denen die Untersuchung der Neurosen geführt hat.
@@ -2268,22 +2294,10 @@ Wir werden aber nicht diesen historischen Weg gehen, sondern den umgekehrten ein
 
 <!-- gw-pages: 79,80 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 205 -->
+<!-- gw-order: 206 -->
 <!-- gw-type: body -->
 
 So wird also der Traum zum Objekt der psychoanalytischen Forschung. Wieder ein gewöhnliches, gering geschätztes Phänomen, scheinbar ohne praktischen Wert wie die Fehlleistungen, mit denen er ja das Vorkommen bei Gesunden gemein hat. Aber sonst sind die Bedingungen für unsere Arbeit eher ungünstiger. Die Fehlleistungen waren nur von der Wissenschaft vernachlässigt worden, man hatte sich wenig um sie bekümmert; aber schließlich war es keine Schande, sich mit ihnen zu beschäftigen. Man sagte, es gibt zwar Wichtigeres, aber vielleicht kann auch dabei etwas herauskommen. Die Beschäftigung mit dem Traum ist aber nicht bloß unpraktisch und überflüssig, sondern direkt schimpflich; sie bringt das Odium der Unwissenschaftlichkeit mit sich, weckt den Verdacht einer persönlichen Hinneigung zum Mystizismus. Daß ein Mediziner sich mit dem Traume abgeben sollte, wo es selbst in der Neuropathologie und Psychiatrie soviel Ernsthafteres gibt: Tumoren bis zu Apfelgröße, die das Organ des Seelenlebens komprimieren, Blutergüsse, chronische Entzündungen, bei denen man die Veränderungen der Gewebsteile unter dem Mikroskop demonstrieren kann! Nein, der Traum ist ein allzu geringfügiges und der Erforschung unwürdiges Objekt.
-
-<!-- id: freud-11-01-0922 -->
-
-<a id="freud-11-01-0922"></a>
-
-<!-- gw-pages: 79 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 206 -->
-<!-- gw-note-anchor: freud-11-01-0168 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-11-01-0168) Josef Breuer in den Jahren 1880—1882. Vgl. hiezu meine in Amerika 1909 gehaltenen Vorlesungen „Über Psychoanalyse“ und „Zur Geschichte der psychoanalytischen Bewegung“. (Band VIII und X dieser Gesamtausgabe.)
 
 <!-- id: freud-11-01-0171 -->
 
@@ -3548,18 +3562,7 @@ Wir wollen übrigens nicht behaupten, daß die nach infantiler Art gebildeten Wu
 <!-- gw-order: 321 -->
 <!-- gw-type: body -->
 
-Ich zeige Ihnen hier an der Reproduktion eines Schwindschen Bildes aus der Schackgalerie in München, wie richtig der Maler die Entstehung eines Traumes aus einer dominierenden Situation erfaßt hat.[¹](#freud-11-01-0936) Es ist der „Traum eines Gefangenen“, der nichts anderes als seine Befreiung zum Inhalt haben kann. Es ist sehr hübsch, daß die Befreiung durch das Fenster erfolgen soll, denn durch das Fenster ist der Lichtreiz eingedrungen, der dem Schlaf des Gefangenen ein Ende macht. Die übereinander stehenden Gnomen repräsentieren wohl die eigenen sukzessiven Stellungen, die er beim Emporklettern zur Höhe des Fensters einzunehmen hätte, und irre ich nicht, lege ich dem Künstler dabei nicht zuviel Absichtlichkeit unter, so trägt der oberste der Gnomen, welcher das Gitter durchsägt, also das tut, was der Gefangene selbst möchte, die nämlichen Züge wie er selbst.
-
-<!-- id: freud-11-01-0281 -->
-
-<a id="freud-11-01-0281"></a>
-
-<!-- gw-pages: 134,135 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 322 -->
-<!-- gw-type: body -->
-
-Bei allen anderen Träumen außer den Kinderträumen und denen von infantilem Typus tritt uns, wie gesagt, die Traumentstellung hindernd in den Weg. Wir können zunächst nicht sagen, ob auch sie Wunscherfüllungen sind, wie wir vermuten; wir erraten aus ihrem manifesten Inhalt nicht, welchem psychischen Reiz sie ihren Ursprung verdanken, und wir können nicht erweisen, daß sie sich gleichfalls um die Wegschaffung oder Erledigung dieses Reizes bemühen. Sie müssen wohl gedeutet, d. h. übersetzt werden, ihre Entstellung rückgängig gemacht, ihr manifester Inhalt durch den latenten ersetzt, ehe wir ein Urteil darüber fällen können, ob das an den infantilen Träumen Gefundene für alle Träume Gültigkeit beanspruchen darf.
+Ich zeige Ihnen hier an der Reproduktion eines Schwindschen Bildes aus der Schackgalerie in München, wie richtig der Maler die Entstehung eines Traumes aus einer dominierenden Situation erfaßt hat.[⁸](#freud-11-01-0936) Es ist der „Traum eines Gefangenen“, der nichts anderes als seine Befreiung zum Inhalt haben kann. Es ist sehr hübsch, daß die Befreiung durch das Fenster erfolgen soll, denn durch das Fenster ist der Lichtreiz eingedrungen, der dem Schlaf des Gefangenen ein Ende macht. Die übereinander stehenden Gnomen repräsentieren wohl die eigenen sukzessiven Stellungen, die er beim Emporklettern zur Höhe des Fensters einzunehmen hätte, und irre ich nicht, lege ich dem Künstler dabei nicht zuviel Absichtlichkeit unter, so trägt der oberste der Gnomen, welcher das Gitter durchsägt, also das tut, was der Gefangene selbst möchte, die nämlichen Züge wie er selbst.
 
 <!-- id: freud-11-01-0936 -->
 
@@ -3567,16 +3570,29 @@ Bei allen anderen Träumen außer den Kinderträumen und denen von infantilem Ty
 
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 323 -->
+<!-- gw-order: 322 -->
 <!-- gw-note-anchor: freud-11-01-0280 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-11-01-0280) S. Beilage.
+> [8)](#freud-11-01-0280) S. Beilage.
 
 <!-- gw-figure -->
 ![Schwind · Der Traum der Gefangenen](../../../assets/gw/11-143.png)
 
 Schwind · Der Traum der Gefangenen · GW XI, Tafel
+
+<!-- id: freud-11-01-0281 -->
+
+<a id="freud-11-01-0281"></a>
+
+<!-- gw-pages: 134,135 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 323 -->
+<!-- gw-type: body -->
+
+Bei allen anderen Träumen außer den Kinderträumen und denen von infantilem Typus tritt uns, wie gesagt, die Traumentstellung hindernd in den Weg. Wir können zunächst nicht sagen, ob auch sie Wunscherfüllungen sind, wie wir vermuten; wir erraten aus ihrem manifesten Inhalt nicht, welchem psychischen Reiz sie ihren Ursprung verdanken, und wir können nicht erweisen, daß sie sich gleichfalls um die Wegschaffung oder Erledigung dieses Reizes bemühen. Sie müssen wohl gedeutet, d. h. übersetzt werden, ihre Entstellung rückgängig gemacht, ihr manifester Inhalt durch den latenten ersetzt, ehe wir ein Urteil darüber fällen können, ob das an den infantilen Träumen Gefundene für alle Träume Gültigkeit beanspruchen darf.
 
 <!-- id: freud-11-01-0938 -->
 
@@ -3642,18 +3658,7 @@ Die Traumentstellung ist dasjenige, was uns den Traum fremdartig und unverständ
 <!-- gw-order: 329 -->
 <!-- gw-type: body -->
 
-Und nun hören Sie folgenden Traum an. Er ist von einer Dame unseres Kreises[¹](#freud-11-01-0942) verzeichnet worden, stammt nach ihrer Auskunft von einer hochangesehenen, feingebildeten älteren Dame her. Eine Analyse dieses Traumes ist nicht angestellt worden. Unsere Referentin bemerkt, daß es für Psychoanalytiker keiner Deutung bedürfe. Die Träumerin selbst hat ihn auch nicht gedeutet, aber sie hat ihn beurteilt und so verurteilt, als ob sie ihn zu deuten verstünde. Denn sie äußerte über ihn: Und solches abscheuliche, dumme Zeug träumt einer Frau von 50 Jahren, die Tag und Nacht keinen anderen Gedanken hat als die Sorge um ihr Kind!
-
-<!-- id: freud-11-01-0285 -->
-
-<a id="freud-11-01-0285"></a>
-
-<!-- gw-pages: 137,138 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 330 -->
-<!-- gw-type: body -->
-
-Und nun der Traum von den „Liebesdiensten“. „Sie geht ins Garnisonsspital Nr. 1 und sagt dem Posten beim Tor, sie müsse den Oberarzt ..... (sie nennt einen ihr unbekannten Namen) sprechen, da sie im Spitale Dienst tun wolle. Dabei betont sie das Wort ‚Dienst‘ so, daß der Unteroffizier sofort merkt, es handle sich um ‚Liebes‘-dienste. Da sie eine alte Frau ist, läßt er sie nach einigem Zögern passieren. Statt aber zum Oberarzt zu kommen, gelangt sie in ein großes, düsteres Zimmer, in dem viele Offiziere und Militärärzte an einem langen Tisch stehen und sitzen. Sie wendet sich mit ihrem Antrag an einen Stabsarzt, der sie nach wenigen Worten schon versteht. Der Wortlaut ihrer Rede im Traum ist: ‚Ich und zahlreiche andere Frauen und junge Mädchen Wiens sind bereit, den Soldaten, Mannschaft und Offiziere ohne Unterschied,....‘ Hier folgt im Traum ein Gemurmel. Daß dasselbe aber von allen Anwesenden richtig verstanden wird, zeigen ihr die teils verlegenen, teils hämischen Mienen der Offiziere. Die Dame fährt fort: ‚Ich weiß, daß unser Entschluß befremdend klingt, aber es ist uns bitterernst. Der Soldat im Feld wird auch nicht gefragt, ob er sterben will oder nicht.‘ Ein minutenlanges peinliches Schweigen folgt. Der Stabsarzt legt ihr den Arm um die Mitte und sagt: ‚Gnädige Frau, nehmen Sie den Fall, es würde tatsächlich dazu kommen, ...‘ (Gemurmel). Sie entzieht sich seinem Arm mit dem Gedanken: Es ist doch einer wie der andere, und erwidert: ‚Mein Gott, ich bin eine alte Frau und werde vielleicht gar nicht in die Lage kommen. Übrigens eine Bedingung müßte eingehalten werden: die Berücksichtigung des Alters; daß nicht eine ältere Frau einem ganz jungen Burschen ... (Gemurmel); das wäre entsetzlich.‘ — Der Stabsarzt: ‚Ich verstehe vollkommen.‘ Einige Offiziere, darunter einer, der sich in jungen Jahren um sie beworben hatte, lachen hell auf, und die Dame wünscht zu dem ihr bekannten Oberarzt geführt zu werden, damit alles ins reine gebracht werde. Dabei fällt ihr zur größten Bestürzung ein, daß sie seinen Namen nicht kennt. Der Stabsarzt weist sie trotzdem sehr höflich und respektvoll an, über eine sehr schmale eiserne Wendeltreppe, die direkt von dem Zimmer aus in die oberen Stockwerke führt, in den zweiten Stock zu gehen. Im Hinaufsteigen hört sie einen Offizier sagen: ‚Das ist ein kolossaler Entschluß, gleichgültig, ob eine jung oder alt ist; alle Achtung!‘
+Und nun hören Sie folgenden Traum an. Er ist von einer Dame unseres Kreises[⁹](#freud-11-01-0942) verzeichnet worden, stammt nach ihrer Auskunft von einer hochangesehenen, feingebildeten älteren Dame her. Eine Analyse dieses Traumes ist nicht angestellt worden. Unsere Referentin bemerkt, daß es für Psychoanalytiker keiner Deutung bedürfe. Die Träumerin selbst hat ihn auch nicht gedeutet, aber sie hat ihn beurteilt und so verurteilt, als ob sie ihn zu deuten verstünde. Denn sie äußerte über ihn: Und solches abscheuliche, dumme Zeug träumt einer Frau von 50 Jahren, die Tag und Nacht keinen anderen Gedanken hat als die Sorge um ihr Kind!
 
 <!-- id: freud-11-01-0942 -->
 
@@ -3661,11 +3666,24 @@ Und nun der Traum von den „Liebesdiensten“. „Sie geht ins Garnisonsspital 
 
 <!-- gw-pages: 137 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 331 -->
+<!-- gw-order: 330 -->
 <!-- gw-note-anchor: freud-11-01-0284 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-11-01-0284) Frau Dr. von Hug-Hellmuth.
+> [9)](#freud-11-01-0284) Frau Dr. von Hug-Hellmuth.
+
+<!-- id: freud-11-01-0285 -->
+
+<a id="freud-11-01-0285"></a>
+
+<!-- gw-pages: 137,138 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 331 -->
+<!-- gw-type: body -->
+
+Und nun der Traum von den „Liebesdiensten“. „Sie geht ins Garnisonsspital Nr. 1 und sagt dem Posten beim Tor, sie müsse den Oberarzt ..... (sie nennt einen ihr unbekannten Namen) sprechen, da sie im Spitale Dienst tun wolle. Dabei betont sie das Wort ‚Dienst‘ so, daß der Unteroffizier sofort merkt, es handle sich um ‚Liebes‘-dienste. Da sie eine alte Frau ist, läßt er sie nach einigem Zögern passieren. Statt aber zum Oberarzt zu kommen, gelangt sie in ein großes, düsteres Zimmer, in dem viele Offiziere und Militärärzte an einem langen Tisch stehen und sitzen. Sie wendet sich mit ihrem Antrag an einen Stabsarzt, der sie nach wenigen Worten schon versteht. Der Wortlaut ihrer Rede im Traum ist: ‚Ich und zahlreiche andere Frauen und junge Mädchen Wiens sind bereit, den Soldaten, Mannschaft und Offiziere ohne Unterschied,....‘ Hier folgt im Traum ein Gemurmel. Daß dasselbe aber von allen Anwesenden richtig verstanden wird, zeigen ihr die teils verlegenen, teils hämischen Mienen der Offiziere. Die Dame fährt fort: ‚Ich weiß, daß unser Entschluß befremdend klingt, aber es ist uns bitterernst. Der Soldat im Feld wird auch nicht gefragt, ob er sterben will oder nicht.‘ Ein minutenlanges peinliches Schweigen folgt. Der Stabsarzt legt ihr den Arm um die Mitte und sagt: ‚Gnädige Frau, nehmen Sie den Fall, es würde tatsächlich dazu kommen, ...‘ (Gemurmel). Sie entzieht sich seinem Arm mit dem Gedanken: Es ist doch einer wie der andere, und erwidert: ‚Mein Gott, ich bin eine alte Frau und werde vielleicht gar nicht in die Lage kommen. Übrigens eine Bedingung müßte eingehalten werden: die Berücksichtigung des Alters; daß nicht eine ältere Frau einem ganz jungen Burschen ... (Gemurmel); das wäre entsetzlich.‘ — Der Stabsarzt: ‚Ich verstehe vollkommen.‘ Einige Offiziere, darunter einer, der sich in jungen Jahren um sie beworben hatte, lachen hell auf, und die Dame wünscht zu dem ihr bekannten Oberarzt geführt zu werden, damit alles ins reine gebracht werde. Dabei fällt ihr zur größten Bestürzung ein, daß sie seinen Namen nicht kennt. Der Stabsarzt weist sie trotzdem sehr höflich und respektvoll an, über eine sehr schmale eiserne Wendeltreppe, die direkt von dem Zimmer aus in die oberen Stockwerke führt, in den zweiten Stock zu gehen. Im Hinaufsteigen hört sie einen Offizier sagen: ‚Das ist ein kolossaler Entschluß, gleichgültig, ob eine jung oder alt ist; alle Achtung!‘
 
 <!-- id: freud-11-01-0286 -->
 
@@ -4655,7 +4673,7 @@ Die dritte Leistung der Traumarbeit ist die psychologisch interessanteste. Sie b
 <!-- gw-order: 421 -->
 <!-- gw-type: body -->
 
-Es ist klar, daß diese Leistung keine leichte ist. Um sich einen Begriff von ihren Schwierigkeiten zu machen, müssen Sie sich vorstellen, Sie hätten die Aufgabe übernommen, einen politischen Leitartikel einer Zeitung durch eine Reihe von Illustrationen zu ersetzen, Sie wären also von der Buchstabenschrift zur Bilderschrift zurückgeworfen. Was in diesem Artikel von Personen und konkreten Gegenständen genannt wird, das werden Sie leicht und vielleicht selbst mit Vorteil durch Bilder ersetzen, aber die Schwierigkeiten erwarten Sie bei der Darstellung aller abstrakten Worte und aller Redeteile, die Denkbeziehungen anzeigen wie der Partikeln, Konjunktionen u. dgl. Bei den abstrakten Worten werden Sie sich durch allerlei Kunstgriffe helfen können. Sie werden z. B. bemüht sein, den Text des Artikels in anderen Wortlaut umzusetzen, der vielleicht ungewohnter klingt, aber mehr konkrete und der Darstellung fähige Bestandteile enthält. Dann werden Sie sich erinnern, daß die meisten abstrakten Worte abgeblaßte konkrete sind, und werden darum, so oft Sie können, auf die ursprüngliche konkrete Bedeutung dieser Worte zurückgreifen. Sie werden also froh sein, daß Sie ein „Besitzen“ eines Objekts als ein wirkliches körperliches Daraufsitzen darstellen können. So macht es auch die Traumarbeit. Große Ansprüche an die Genauigkeit der Darstellung werden Sie unter solchen Umständen kaum machen können. Sie werden es also auch der Traumarbeit hingehen lassen, daß sie z. B. ein so schwer bildlich zu bewältigendes Element wie Ehebruch durch einen anderen Bruch, einen Beinbruch, ersetzt.[¹](#freud-11-01-0951) Auf solche Weise werden Sie es dazu bringen, die Ungeschicklichkeiten der Bilderschrift, wenn sie die Buchstabenschrift ersetzen soll, einigermaßen auszugleichen.
+Es ist klar, daß diese Leistung keine leichte ist. Um sich einen Begriff von ihren Schwierigkeiten zu machen, müssen Sie sich vorstellen, Sie hätten die Aufgabe übernommen, einen politischen Leitartikel einer Zeitung durch eine Reihe von Illustrationen zu ersetzen, Sie wären also von der Buchstabenschrift zur Bilderschrift zurückgeworfen. Was in diesem Artikel von Personen und konkreten Gegenständen genannt wird, das werden Sie leicht und vielleicht selbst mit Vorteil durch Bilder ersetzen, aber die Schwierigkeiten erwarten Sie bei der Darstellung aller abstrakten Worte und aller Redeteile, die Denkbeziehungen anzeigen wie der Partikeln, Konjunktionen u. dgl. Bei den abstrakten Worten werden Sie sich durch allerlei Kunstgriffe helfen können. Sie werden z. B. bemüht sein, den Text des Artikels in anderen Wortlaut umzusetzen, der vielleicht ungewohnter klingt, aber mehr konkrete und der Darstellung fähige Bestandteile enthält. Dann werden Sie sich erinnern, daß die meisten abstrakten Worte abgeblaßte konkrete sind, und werden darum, so oft Sie können, auf die ursprüngliche konkrete Bedeutung dieser Worte zurückgreifen. Sie werden also froh sein, daß Sie ein „Besitzen“ eines Objekts als ein wirkliches körperliches Daraufsitzen darstellen können. So macht es auch die Traumarbeit. Große Ansprüche an die Genauigkeit der Darstellung werden Sie unter solchen Umständen kaum machen können. Sie werden es also auch der Traumarbeit hingehen lassen, daß sie z. B. ein so schwer bildlich zu bewältigendes Element wie Ehebruch durch einen anderen Bruch, einen Beinbruch, ersetzt.[¹⁰](#freud-11-01-0951) Auf solche Weise werden Sie es dazu bringen, die Ungeschicklichkeiten der Bilderschrift, wenn sie die Buchstabenschrift ersetzen soll, einigermaßen auszugleichen.
 
 <!-- id: freud-11-01-0951 -->
 
@@ -4665,92 +4683,56 @@ Es ist klar, daß diese Leistung keine leichte ist. Um sich einen Begriff von ih
 <!-- gw-status: collated -->
 <!-- gw-order: 422 -->
 <!-- gw-note-anchor: freud-11-01-0370 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-11-01-0370) Der Zufall führt mir während der Korrektur dieser Bogen eine Zeitungsnotiz zu, die ich als unerwartete Erläuterung zu den obigen Sätzen hier abdrucke:
-
-<!-- gw-navigation -->
-[↪](#freud-11-01-0952) [↪](#freud-11-01-0953) [↪](#freud-11-01-0954) [↪](#freud-11-01-0955) [↪](#freud-11-01-0956)
-
-<!-- id: freud-11-01-0952 -->
-
-<a id="freud-11-01-0952"></a>
-
-<!-- gw-pages: 179 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 423 -->
-<!-- gw-note-anchor: freud-11-01-0370 -->
-<!-- gw-note-head: freud-11-01-0951 -->
-<!-- gw-type: note -->
-
-> „DIE STRAFE GOTTES. (Armbruch für Ehebruch.) Frau Anna M., die Gattin eines Landstürmers, verklagte Frau Klementine K. wegen Ehebruches. In der Klage heißt es, daß die K. mit Karl M. ein strafbares Verhältnis gepflogen habe, während ihr eigener Mann im Felde steht, von wo er ihr sogar siebzig Kronen monatlich schickt. Die K. habe von dem Gatten der Klägerin schon ziemlich viel Geld erhalten, während sie mit ihrem Kinde in Hunger und Elend leben müsse. Kameraden ihres Mannes hatten ihr hinterbracht, daß die K. mit M. Weinstuben besucht und dort bis in die späte Nacht hinein gezecht habe. Einmal habe die Angeklagte den Mann der Klägerin vor mehreren Infanteristen sogar gefragt, ob er sich denn nicht von seiner „Alten“ schon bald scheiden lasse, um zu ihr zu ziehen. Auch die Hausbesorgerin der K. habe den Mann der Klägerin wiederholt im tiefsten Negligee in der Wohnung der K. gesehen.
-
-<!-- gw-navigation -->
-[↩](#freud-11-01-0951)
-
-<!-- id: freud-11-01-0953 -->
-
-<a id="freud-11-01-0953"></a>
-
-<!-- gw-pages: 179 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 424 -->
-<!-- gw-note-anchor: freud-11-01-0370 -->
-<!-- gw-note-head: freud-11-01-0951 -->
-<!-- gw-type: note -->
-
-> Die K. leugnete gestern vor einem Richter der Leopoldstadt, den M. zu kennen, von intimen Beziehungen könne schon gar keine Rede sein.
-
-<!-- gw-navigation -->
-[↩](#freud-11-01-0951)
-
-<!-- id: freud-11-01-0954 -->
-
-<a id="freud-11-01-0954"></a>
-
-<!-- gw-pages: 179 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 425 -->
-<!-- gw-note-anchor: freud-11-01-0370 -->
-<!-- gw-note-head: freud-11-01-0951 -->
-<!-- gw-type: note -->
-
-> Die Zeugin Albertine M. gab jedoch an, daß die K. den Gatten der Klägerin geküßt habe und dabei von ihr überrascht wurde.
-
-<!-- gw-navigation -->
-[↩](#freud-11-01-0951)
-
-<!-- id: freud-11-01-0955 -->
-
-<a id="freud-11-01-0955"></a>
-
-<!-- gw-pages: 179 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 426 -->
-<!-- gw-note-anchor: freud-11-01-0370 -->
-<!-- gw-note-head: freud-11-01-0951 -->
-<!-- gw-type: note -->
-
-> Der schon in einer früheren Verhandlung als Zeuge vernommene M. hatte damals die intimen Beziehungen zur Angeklagten in Abrede gestellt. Gestern lag dem Richter ein Brief vor, worin der Zeuge seine in der ersten Verhandlung gemachten Aussagen widerrief und zugibt, bis vorigen Juni mit der K. ein Liebesverhältnis unterhalten zu haben. Er habe in der früheren Verhandlung seine Beziehungen zur Beschuldigten bloß deswegen in Abrede gestellt, weil diese vor der Verhandlung bei ihm erschienen sei und ihn kniefällig gebeten habe, er möge sie doch retten und nichts aussagen. „Heute“ — schrieb der Zeuge — „fühle ich mich dazu gedrängt, dem Gerichte ein volles Geständnis abzulegen, da ich meinen linken Arm gebrochen habe und mir dies als eine Strafe Gottes für mein Vergehen erscheint.“
-
-<!-- gw-navigation -->
-[↩](#freud-11-01-0951)
-
-<!-- id: freud-11-01-0956 -->
-
-<a id="freud-11-01-0956"></a>
-
-<!-- gw-pages: 179 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 427 -->
-<!-- gw-note-anchor: freud-11-01-0370 -->
-<!-- gw-note-head: freud-11-01-0951 -->
-<!-- gw-type: note -->
-
-> Der Richter stellte fest, daß die strafbare Handlung bereits verjährt ist, worauf die Klägerin ihre Klage zurückzog und der Freispruch der Angeklagten erfolgte.
-
-<!-- gw-navigation -->
-[↩](#freud-11-01-0951)
+> [10)](#freud-11-01-0370) Der Zufall führt mir während der Korrektur dieser Bogen eine Zeitungsnotiz zu, die ich als unerwartete Erläuterung zu den obigen Sätzen hier abdrucke:
+>
+> <!-- id: freud-11-01-0952 -->
+> <!-- gw-pages: 179 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 423 -->
+> <!-- gw-note-anchor: freud-11-01-0370 -->
+> <!-- gw-note-head: freud-11-01-0951 -->
+> <!-- gw-type: note -->
+> <a id="freud-11-01-0952"></a>„DIE STRAFE GOTTES. (Armbruch für Ehebruch.) Frau Anna M., die Gattin eines Landstürmers, verklagte Frau Klementine K. wegen Ehebruches. In der Klage heißt es, daß die K. mit Karl M. ein strafbares Verhältnis gepflogen habe, während ihr eigener Mann im Felde steht, von wo er ihr sogar siebzig Kronen monatlich schickt. Die K. habe von dem Gatten der Klägerin schon ziemlich viel Geld erhalten, während sie mit ihrem Kinde in Hunger und Elend leben müsse. Kameraden ihres Mannes hatten ihr hinterbracht, daß die K. mit M. Weinstuben besucht und dort bis in die späte Nacht hinein gezecht habe. Einmal habe die Angeklagte den Mann der Klägerin vor mehreren Infanteristen sogar gefragt, ob er sich denn nicht von seiner „Alten“ schon bald scheiden lasse, um zu ihr zu ziehen. Auch die Hausbesorgerin der K. habe den Mann der Klägerin wiederholt im tiefsten Negligee in der Wohnung der K. gesehen.
+>
+> <!-- id: freud-11-01-0953 -->
+> <!-- gw-pages: 179 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 424 -->
+> <!-- gw-note-anchor: freud-11-01-0370 -->
+> <!-- gw-note-head: freud-11-01-0951 -->
+> <!-- gw-type: note -->
+> <a id="freud-11-01-0953"></a>Die K. leugnete gestern vor einem Richter der Leopoldstadt, den M. zu kennen, von intimen Beziehungen könne schon gar keine Rede sein.
+>
+> <!-- id: freud-11-01-0954 -->
+> <!-- gw-pages: 179 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 425 -->
+> <!-- gw-note-anchor: freud-11-01-0370 -->
+> <!-- gw-note-head: freud-11-01-0951 -->
+> <!-- gw-type: note -->
+> <a id="freud-11-01-0954"></a>Die Zeugin Albertine M. gab jedoch an, daß die K. den Gatten der Klägerin geküßt habe und dabei von ihr überrascht wurde.
+>
+> <!-- id: freud-11-01-0955 -->
+> <!-- gw-pages: 179 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 426 -->
+> <!-- gw-note-anchor: freud-11-01-0370 -->
+> <!-- gw-note-head: freud-11-01-0951 -->
+> <!-- gw-type: note -->
+> <a id="freud-11-01-0955"></a>Der schon in einer früheren Verhandlung als Zeuge vernommene M. hatte damals die intimen Beziehungen zur Angeklagten in Abrede gestellt. Gestern lag dem Richter ein Brief vor, worin der Zeuge seine in der ersten Verhandlung gemachten Aussagen widerrief und zugibt, bis vorigen Juni mit der K. ein Liebesverhältnis unterhalten zu haben. Er habe in der früheren Verhandlung seine Beziehungen zur Beschuldigten bloß deswegen in Abrede gestellt, weil diese vor der Verhandlung bei ihm erschienen sei und ihn kniefällig gebeten habe, er möge sie doch retten und nichts aussagen. „Heute“ — schrieb der Zeuge — „fühle ich mich dazu gedrängt, dem Gerichte ein volles Geständnis abzulegen, da ich meinen linken Arm gebrochen habe und mir dies als eine Strafe Gottes für mein Vergehen erscheint.“
+>
+> <!-- id: freud-11-01-0956 -->
+> <!-- gw-pages: 179 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 427 -->
+> <!-- gw-note-anchor: freud-11-01-0370 -->
+> <!-- gw-note-head: freud-11-01-0951 -->
+> <!-- gw-type: note -->
+> <a id="freud-11-01-0956"></a>Der Richter stellte fest, daß die strafbare Handlung bereits verjährt ist, worauf die Klägerin ihre Klage zurückzog und der Freispruch der Angeklagten erfolgte.
 
 <!-- id: freud-11-01-0372 -->
 
@@ -5982,18 +5964,7 @@ Wenn Sie drittens sich an die Auffassung erinnern, daß der gegen seine Wünsche
 <!-- gw-order: 539 -->
 <!-- gw-type: body -->
 
-Im ganzen habe ich also Ihrem Einspruch gegen die Theorie der Wunscherfüllung keine Konzession gemacht. Wir sind aber verpflichtet, an jedem beliebigen entstellten Traum die Wunscherfüllung nachzuweisen, und wollen uns dieser Aufgabe gewiß nicht entziehen. Greifen wir auf jenen bereits gedeuteten Traum von den drei schlechten Theaterkarten für 1 fl. 50 zurück, an dem wir schon so manches gelernt haben. Ich hoffe, Sie erinnern sich noch an ihn. Eine Dame, der ihr Mann am Tage mitgeteilt, daß ihre nur um drei Monate jüngere Freundin Elise sich verlobt hat, träumt, daß sie mit ihrem Manne im Theater sitzt. Eine Seite des Parketts ist fast leer. Ihr Mann sagt ihr, die Elise und ihr Bräutigam hätten auch ins Theater gehen wollen, konnten aber nicht, da sie nur schlechte Karten bekamen, drei um einen Gulden fünfzig. Sie meint, es wäre auch kein Unglück gewesen. Wir hatten erraten, daß sich die Traumgedanken auf den Ärger, so früh geheiratet zu haben und auf die Unzufriedenheit mit ihrem Mann beziehen. Wir dürfen neugierig sein, wie diese trüben Gedanken zu einer Wunscherfüllung umgearbeitet worden sind, und wo sich deren Spur im manifesten Inhalt findet. Nun wissen wir schon, daß das Element „zu früh, voreilig“ durch die Zensur aus dem Traum eliminiert wurde. Das leere Parkett ist eine Anspielung darauf. Das rätselhafte „3 um einen Gulden fünfzig“ wird uns jetzt mit Hilfe der Symbolik, die wir seither gelernt haben, besser verständlich.[¹](#freud-11-01-0965) Die 3 bedeutet wirklich einen Mann und das manifeste Element ist leicht zu übersetzen: sich einen Mann für die Mitgift kaufen. („Einen zehnmal besseren hätte ich mir für meine Mitgift kaufen können.“) Das Heiraten ist offenbar ersetzt durch das Ins-Theater-Gehen. Das „zu früh Theaterkarten besorgen“ steht ja direkt an Stelle des zu früh Heiratens. Diese Ersetzung ist aber das Werk der Wunscherfüllung. Unsere Träumerin war nicht immer so unzufrieden mit ihrer frühen Heirat wie am Tage, da sie die Nachricht von der Verlobung ihrer Freundin erhielt. Sie war seinerzeit stolz darauf und fand sich vor der Freundin bevorzugt. Naive Mädchen sollen häufig nach ihrer Verlobung ihre Freude darüber verraten haben, daß sie nun bald zu allen bisher verbotenen Stücken ins Theater gehen, alles mitansehen dürfen. Das Stück Schaulust oder Neugierde, das hier zum Vorschein kommt, war gewiß anfänglich sexuelle Schaulust, dem Geschlechtsleben, besonders der Eltern, zugewendet, und wurde dann zu einem starken Motiv, das die Mädchen zum frühen Heiraten drängte. Auf solche Art wird der Theaterbesuch zu einem naheliegenden Andeutungsersatz für das Verheiratetsein. In dem gegenwärtigen Ärger über ihre frühe Heirat greift sie also auf jene Zeit zurück, in welcher ihr die frühe Heirat Wunscherfüllung war, weil sie ihre Schaulust befriedigte, und ersetzt von dieser alten Wunschregung geleitet das Heiraten durch das Ins-Theater-Gehen.
-
-<!-- id: freud-11-01-0480 -->
-
-<a id="freud-11-01-0480"></a>
-
-<!-- gw-pages: 226,227 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 540 -->
-<!-- gw-type: body -->
-
-Wir können sagen, daß wir uns für den Nachweis einer versteckten Wunscherfüllung nicht gerade das bequemste Beispiel herausgesucht haben. In analoger Weise müßten wir bei anderen entstellten Träumen verfahren. Ich kann das vor Ihnen nicht tun und will bloß die Überzeugung aussprechen, daß es überall gelingen wird. Aber ich will bei diesem Punkte der Theorie noch länger verweilen. Die Erfahrung hat mich belehrt, daß er einer der gefährdetsten der ganzen Traumlehre ist, und daß viele Widersprüche und Mißverständnisse an ihn anknüpfen. Außerdem werden Sie vielleicht noch unter dem Eindruck stehen, daß ich bereits ein Stück meiner Behauptung zurückgenommen, indem ich äußerte, der Traum sei ein erfüllter Wunsch oder das Gegenteil davon, eine verwirklichte Angst oder Bestrafung, und werden meinen, es sei die Gelegenheit, mir weitere Einschränkungen abzunötigen. Ich habe auch den Vorwurf gehört, daß ich Dinge, die mir selbst evident scheinen, zu knapp und darum nicht überzeugend genug darstelle.
+Im ganzen habe ich also Ihrem Einspruch gegen die Theorie der Wunscherfüllung keine Konzession gemacht. Wir sind aber verpflichtet, an jedem beliebigen entstellten Traum die Wunscherfüllung nachzuweisen, und wollen uns dieser Aufgabe gewiß nicht entziehen. Greifen wir auf jenen bereits gedeuteten Traum von den drei schlechten Theaterkarten für 1 fl. 50 zurück, an dem wir schon so manches gelernt haben. Ich hoffe, Sie erinnern sich noch an ihn. Eine Dame, der ihr Mann am Tage mitgeteilt, daß ihre nur um drei Monate jüngere Freundin Elise sich verlobt hat, träumt, daß sie mit ihrem Manne im Theater sitzt. Eine Seite des Parketts ist fast leer. Ihr Mann sagt ihr, die Elise und ihr Bräutigam hätten auch ins Theater gehen wollen, konnten aber nicht, da sie nur schlechte Karten bekamen, drei um einen Gulden fünfzig. Sie meint, es wäre auch kein Unglück gewesen. Wir hatten erraten, daß sich die Traumgedanken auf den Ärger, so früh geheiratet zu haben und auf die Unzufriedenheit mit ihrem Mann beziehen. Wir dürfen neugierig sein, wie diese trüben Gedanken zu einer Wunscherfüllung umgearbeitet worden sind, und wo sich deren Spur im manifesten Inhalt findet. Nun wissen wir schon, daß das Element „zu früh, voreilig“ durch die Zensur aus dem Traum eliminiert wurde. Das leere Parkett ist eine Anspielung darauf. Das rätselhafte „3 um einen Gulden fünfzig“ wird uns jetzt mit Hilfe der Symbolik, die wir seither gelernt haben, besser verständlich.[¹¹](#freud-11-01-0965) Die 3 bedeutet wirklich einen Mann und das manifeste Element ist leicht zu übersetzen: sich einen Mann für die Mitgift kaufen. („Einen zehnmal besseren hätte ich mir für meine Mitgift kaufen können.“) Das Heiraten ist offenbar ersetzt durch das Ins-Theater-Gehen. Das „zu früh Theaterkarten besorgen“ steht ja direkt an Stelle des zu früh Heiratens. Diese Ersetzung ist aber das Werk der Wunscherfüllung. Unsere Träumerin war nicht immer so unzufrieden mit ihrer frühen Heirat wie am Tage, da sie die Nachricht von der Verlobung ihrer Freundin erhielt. Sie war seinerzeit stolz darauf und fand sich vor der Freundin bevorzugt. Naive Mädchen sollen häufig nach ihrer Verlobung ihre Freude darüber verraten haben, daß sie nun bald zu allen bisher verbotenen Stücken ins Theater gehen, alles mitansehen dürfen. Das Stück Schaulust oder Neugierde, das hier zum Vorschein kommt, war gewiß anfänglich sexuelle Schaulust, dem Geschlechtsleben, besonders der Eltern, zugewendet, und wurde dann zu einem starken Motiv, das die Mädchen zum frühen Heiraten drängte. Auf solche Art wird der Theaterbesuch zu einem naheliegenden Andeutungsersatz für das Verheiratetsein. In dem gegenwärtigen Ärger über ihre frühe Heirat greift sie also auf jene Zeit zurück, in welcher ihr die frühe Heirat Wunscherfüllung war, weil sie ihre Schaulust befriedigte, und ersetzt von dieser alten Wunschregung geleitet das Heiraten durch das Ins-Theater-Gehen.
 
 <!-- id: freud-11-01-0965 -->
 
@@ -6001,11 +5972,24 @@ Wir können sagen, daß wir uns für den Nachweis einer versteckten Wunscherfül
 
 <!-- gw-pages: 226 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 541 -->
+<!-- gw-order: 540 -->
 <!-- gw-note-anchor: freud-11-01-0479 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-11-01-0479) Eine andere naheliegende Deutung dieser 3 bei der kinderlosen Frau erwähne ich nicht, weil diese Analyse kein Material hierfür brachte.
+> [11)](#freud-11-01-0479) Eine andere naheliegende Deutung dieser 3 bei der kinderlosen Frau erwähne ich nicht, weil diese Analyse kein Material hierfür brachte.
+
+<!-- id: freud-11-01-0480 -->
+
+<a id="freud-11-01-0480"></a>
+
+<!-- gw-pages: 226,227 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 541 -->
+<!-- gw-type: body -->
+
+Wir können sagen, daß wir uns für den Nachweis einer versteckten Wunscherfüllung nicht gerade das bequemste Beispiel herausgesucht haben. In analoger Weise müßten wir bei anderen entstellten Träumen verfahren. Ich kann das vor Ihnen nicht tun und will bloß die Überzeugung aussprechen, daß es überall gelingen wird. Aber ich will bei diesem Punkte der Theorie noch länger verweilen. Die Erfahrung hat mich belehrt, daß er einer der gefährdetsten der ganzen Traumlehre ist, und daß viele Widersprüche und Mißverständnisse an ihn anknüpfen. Außerdem werden Sie vielleicht noch unter dem Eindruck stehen, daß ich bereits ein Stück meiner Behauptung zurückgenommen, indem ich äußerte, der Traum sei ein erfüllter Wunsch oder das Gegenteil davon, eine verwirklichte Angst oder Bestrafung, und werden meinen, es sei die Gelegenheit, mir weitere Einschränkungen abzunötigen. Ich habe auch den Vorwurf gehört, daß ich Dinge, die mir selbst evident scheinen, zu knapp und darum nicht überzeugend genug darstelle.
 
 <!-- id: freud-11-01-0481 -->
 
@@ -6610,18 +6594,7 @@ Stellen wir nun zusammen, was eine kurze und erschwerte psychoanalytische Bemüh
 <!-- gw-order: 596 -->
 <!-- gw-type: body -->
 
-Natürlich sind damit nicht alle Fragen beantwortet, die wir aus Anlaß dieses Falles stellen durften. Der Krankheitsfall starrt vielmehr von weiteren Problemen, solchen, die überhaupt noch nicht lösbar geworden sind, und anderen, die sich wegen der Ungunst der besonderen Verhältnisse nicht lösen ließen. Z. B. warum erliegt diese in glücklicher Ehe lebende Frau einer Verliebtheit in ihren Schwiegersohn, und warum erfolgt die Erleichterung, die auch auf andere Weise möglich wäre, in der Form einer solchen Spiegelung, einer Projektion ihres eigenen Zustandes auf ihren Mann? Glauben Sie nicht, daß es müßig und mutwillig ist, solche Fragen aufzuwerfen. Es steht uns bereits manches Material für eine mögliche Beantwortung derselben zu Gebote. Die Frau befindet sich in dem kritischen Alter, das dem weiblichen Sexualbedürfnis eine unerwünschte plötzliche Steigerung bringt; das mag für sich allein hinreichen. Oder es mag hinzukommen, daß ihr guter und treuer Ehemann seit manchen Jahren nicht mehr im Besitze jener sexuellen Leistungsfähigkeit ist, deren die wohlerhaltene Frau zu ihrer Befriedigung bedürfte. Die Erfahrung hat uns darauf aufmerksam gemacht, daß gerade solche Männer, deren Treue dann selbstverständlich ist, sich durch besondere Zartheit in der Behandlung ihrer Frauen und durch ungewöhnliche Nachsicht mit deren nervösen Beschwerden auszeichnen. Oder es ist weiters nicht gleichgültig, daß es gerade der junge Ehemann einer Tochter ist, welcher zum Objekt dieser pathogenen Verliebtheit wurde. Eine starke erotische Bindung an die Tochter, die im letzten Grunde auf die Sexualkonstitution der Mutter zurückführt, findet oft den Weg dazu, sich in solcher Umwandlung fortzusetzen. Ich darf Sie vielleicht in diesem Zusammenhange daran erinnern, daß das Verhältnis zwischen Schwiegermutter und Schwiegersohn den Menschen von jeher als ein besonders heikles gegolten und bei den Primitiven Anlaß zu sehr mächtigen Tabuvorschriften und „Vermeidungen“ gegeben hat.[¹](#freud-11-01-0974) Es geht häufig nach der positiven wie nach der negativen Seite über das kulturell erwünschte Maß hinaus. Welches dieser drei Momente nun in unserem Falle zur Wirkung gekommen ist, ob zwei davon, ob sie alle zusammengetroffen sind, das kann ich Ihnen freilich nicht sagen, aber nur darum nicht, weil es mir nicht gestattet war, die Analyse des Falles über die zweite Stunde hinaus fortzusetzen.
-
-<!-- id: freud-11-01-0533 -->
-
-<a id="freud-11-01-0533"></a>
-
-<!-- gw-pages: 261,262 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 597 -->
-<!-- gw-type: body -->
-
-Ich merke jetzt, meine Herren, daß ich von lauter Dingen gesprochen habe, für die Ihr Verständnis noch nicht vorbereitet ist. Ich tat es, um die Vergleichung der Psychiatrie mit der Psychoanalyse durchzuführen. Aber eines darf ich Sie jetzt fragen: Haben Sie irgend etwas von einem Widerspruch zwischen den beiden bemerkt? Die Psychiatrie wendet die technischen Methoden der Psychoanalyse nicht an, sie unterläßt es, etwas an den Inhalt der Wahnidee anzuknüpfen, und sie gibt uns im Hinweis auf die Heredität eine sehr allgemeine und entfernte Ätiologie, anstatt zuerst die speziellere und näherliegende Verursachung aufzuzeigen. Aber liegt darin ein Widerspruch, ein Gegensatz? Ist’s nicht vielmehr eine Vervollständigung? Widerspricht denn das hereditäre Moment der Bedeutung des Erlebnisses, setzen sich nicht vielmehr beide in der wirksamsten Weise zusammen? Sie werden mir zugeben, daß im Wesen der psychiatrischen Arbeit nichts liegt, was sich gegen die psychoanalytische Forschung sträuben könnte. Die Psychiater sind’s also, die sich der Psychoanalyse widersetzen, nicht die Psychiatrie. Die Psychoanalyse verhält sich zur Psychiatrie etwa wie die Histologie zur Anatomie; die eine studiert die äußeren Formen der Organe, die andere den Aufbau derselben aus den Geweben und Elementarteilen. Ein Widerspruch zwischen diesen beiden Arten des Studiums, von denen das eine das andere fortsetzt, ist nicht gut denkbar. Sie wissen, die Anatomie gilt uns heute als die Grundlage einer wissenschaftlichen Medizin, aber es gab eine Zeit, in der es ebenso verboten war, menschliche Leichen zu zerlegen, um den inneren Bau des Körpers kennen zu lernen, wie es heute verpönt erscheint, Psychoanalyse zu üben, um das innere Getriebe des Seelenlebens zu erkunden. Und voraussichtlich bringt uns eine nicht zu ferne Zeit die Einsicht, daß eine wissenschaftlich vertiefte Psychiatrie nicht möglich ist ohne eine gute Kenntnis der tieferliegenden, der unbewußten Vorgänge im Seelenleben.
+Natürlich sind damit nicht alle Fragen beantwortet, die wir aus Anlaß dieses Falles stellen durften. Der Krankheitsfall starrt vielmehr von weiteren Problemen, solchen, die überhaupt noch nicht lösbar geworden sind, und anderen, die sich wegen der Ungunst der besonderen Verhältnisse nicht lösen ließen. Z. B. warum erliegt diese in glücklicher Ehe lebende Frau einer Verliebtheit in ihren Schwiegersohn, und warum erfolgt die Erleichterung, die auch auf andere Weise möglich wäre, in der Form einer solchen Spiegelung, einer Projektion ihres eigenen Zustandes auf ihren Mann? Glauben Sie nicht, daß es müßig und mutwillig ist, solche Fragen aufzuwerfen. Es steht uns bereits manches Material für eine mögliche Beantwortung derselben zu Gebote. Die Frau befindet sich in dem kritischen Alter, das dem weiblichen Sexualbedürfnis eine unerwünschte plötzliche Steigerung bringt; das mag für sich allein hinreichen. Oder es mag hinzukommen, daß ihr guter und treuer Ehemann seit manchen Jahren nicht mehr im Besitze jener sexuellen Leistungsfähigkeit ist, deren die wohlerhaltene Frau zu ihrer Befriedigung bedürfte. Die Erfahrung hat uns darauf aufmerksam gemacht, daß gerade solche Männer, deren Treue dann selbstverständlich ist, sich durch besondere Zartheit in der Behandlung ihrer Frauen und durch ungewöhnliche Nachsicht mit deren nervösen Beschwerden auszeichnen. Oder es ist weiters nicht gleichgültig, daß es gerade der junge Ehemann einer Tochter ist, welcher zum Objekt dieser pathogenen Verliebtheit wurde. Eine starke erotische Bindung an die Tochter, die im letzten Grunde auf die Sexualkonstitution der Mutter zurückführt, findet oft den Weg dazu, sich in solcher Umwandlung fortzusetzen. Ich darf Sie vielleicht in diesem Zusammenhange daran erinnern, daß das Verhältnis zwischen Schwiegermutter und Schwiegersohn den Menschen von jeher als ein besonders heikles gegolten und bei den Primitiven Anlaß zu sehr mächtigen Tabuvorschriften und „Vermeidungen“ gegeben hat.[¹²](#freud-11-01-0974) Es geht häufig nach der positiven wie nach der negativen Seite über das kulturell erwünschte Maß hinaus. Welches dieser drei Momente nun in unserem Falle zur Wirkung gekommen ist, ob zwei davon, ob sie alle zusammengetroffen sind, das kann ich Ihnen freilich nicht sagen, aber nur darum nicht, weil es mir nicht gestattet war, die Analyse des Falles über die zweite Stunde hinaus fortzusetzen.
 
 <!-- id: freud-11-01-0974 -->
 
@@ -6629,11 +6602,24 @@ Ich merke jetzt, meine Herren, daß ich von lauter Dingen gesprochen habe, für 
 
 <!-- gw-pages: 261 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 598 -->
+<!-- gw-order: 597 -->
 <!-- gw-note-anchor: freud-11-01-0532 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-11-01-0532) Vgl. „Totem und Tabu“. Band IX dieser Gesamtausgabe.
+> [12)](#freud-11-01-0532) Vgl. „Totem und Tabu“. Band IX dieser Gesamtausgabe.
+
+<!-- id: freud-11-01-0533 -->
+
+<a id="freud-11-01-0533"></a>
+
+<!-- gw-pages: 261,262 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 598 -->
+<!-- gw-type: body -->
+
+Ich merke jetzt, meine Herren, daß ich von lauter Dingen gesprochen habe, für die Ihr Verständnis noch nicht vorbereitet ist. Ich tat es, um die Vergleichung der Psychiatrie mit der Psychoanalyse durchzuführen. Aber eines darf ich Sie jetzt fragen: Haben Sie irgend etwas von einem Widerspruch zwischen den beiden bemerkt? Die Psychiatrie wendet die technischen Methoden der Psychoanalyse nicht an, sie unterläßt es, etwas an den Inhalt der Wahnidee anzuknüpfen, und sie gibt uns im Hinweis auf die Heredität eine sehr allgemeine und entfernte Ätiologie, anstatt zuerst die speziellere und näherliegende Verursachung aufzuzeigen. Aber liegt darin ein Widerspruch, ein Gegensatz? Ist’s nicht vielmehr eine Vervollständigung? Widerspricht denn das hereditäre Moment der Bedeutung des Erlebnisses, setzen sich nicht vielmehr beide in der wirksamsten Weise zusammen? Sie werden mir zugeben, daß im Wesen der psychiatrischen Arbeit nichts liegt, was sich gegen die psychoanalytische Forschung sträuben könnte. Die Psychiater sind’s also, die sich der Psychoanalyse widersetzen, nicht die Psychiatrie. Die Psychoanalyse verhält sich zur Psychiatrie etwa wie die Histologie zur Anatomie; die eine studiert die äußeren Formen der Organe, die andere den Aufbau derselben aus den Geweben und Elementarteilen. Ein Widerspruch zwischen diesen beiden Arten des Studiums, von denen das eine das andere fortsetzt, ist nicht gut denkbar. Sie wissen, die Anatomie gilt uns heute als die Grundlage einer wissenschaftlichen Medizin, aber es gab eine Zeit, in der es ebenso verboten war, menschliche Leichen zu zerlegen, um den inneren Bau des Körpers kennen zu lernen, wie es heute verpönt erscheint, Psychoanalyse zu üben, um das innere Getriebe des Seelenlebens zu erkunden. Und voraussichtlich bringt uns eine nicht zu ferne Zeit die Einsicht, daß eine wissenschaftlich vertiefte Psychiatrie nicht möglich ist ohne eine gute Kenntnis der tieferliegenden, der unbewußten Vorgänge im Seelenleben.
 
 <!-- id: freud-11-01-0534 -->
 
@@ -6721,7 +6707,21 @@ Das ist doch gewiß ein tolles Leiden. Ich glaube, der ausschweifendsten psychia
 <!-- gw-order: 606 -->
 <!-- gw-type: body -->
 
-Vielleicht wollen Sie im Hinblick auf unsere Besprechungen vorher wissen, wie sich die gegenwärtige Psychiatrie zu den Problemen der Zwangsneurose verhält. Das ist aber ein armseliges Kapitel. Die Psychiatrie gibt den verschiedenen Zwängen Namen, sagt sonst weiter nichts über sie. Dafür betont sie, daß die Träger solcher Symptome „Degenerierte“ sind. Das ist wenig Befriedigung, eigentlich ein Werturteil, eine Verurteilung anstatt einer Erklärung. Wir sollen uns etwa denken, bei Leuten, die aus der Art geschlagen sind, kämen eben alle möglichen Sonderbarkeiten vor. Nun glauben wir ja, daß Personen, die solche Symptome entwickeln, von Natur aus etwas anders sein müssen als andere Menschen. Aber wir möchten fragen: Sind sie mehr „degeneriert“ als andere Nervöse, z. B. die Hysteriker oder als die an Psychosen Erkrankenden? Die Charakteristik ist offenbar wieder zu allgemein. Ja man kann bezweifeln, ob sie auch nur berechtigt ist, wenn man erfährt, daß solche Symptome auch bei ausgezeichneten Menschen von besonders hoher und für die Allgemeinheit bedeutsamer Leistungsfähigkeit vorkommen. Für gewöhnlich erfahren wir ja, dank ihrer eigenen Diskretion und der Verlogenheit ihrer Biographen von unseren vorbildlich großen Männern wenig Intimes, aber es kommt doch vor, daß einer ein Wahrheitsfanatiker ist wie Emile Zola, und dann hören wir von ihm, an wieviel sonderbaren Zwangsgewohnheiten er sein Leben über gelitten hat.[¹](#freud-11-01-0979)
+Vielleicht wollen Sie im Hinblick auf unsere Besprechungen vorher wissen, wie sich die gegenwärtige Psychiatrie zu den Problemen der Zwangsneurose verhält. Das ist aber ein armseliges Kapitel. Die Psychiatrie gibt den verschiedenen Zwängen Namen, sagt sonst weiter nichts über sie. Dafür betont sie, daß die Träger solcher Symptome „Degenerierte“ sind. Das ist wenig Befriedigung, eigentlich ein Werturteil, eine Verurteilung anstatt einer Erklärung. Wir sollen uns etwa denken, bei Leuten, die aus der Art geschlagen sind, kämen eben alle möglichen Sonderbarkeiten vor. Nun glauben wir ja, daß Personen, die solche Symptome entwickeln, von Natur aus etwas anders sein müssen als andere Menschen. Aber wir möchten fragen: Sind sie mehr „degeneriert“ als andere Nervöse, z. B. die Hysteriker oder als die an Psychosen Erkrankenden? Die Charakteristik ist offenbar wieder zu allgemein. Ja man kann bezweifeln, ob sie auch nur berechtigt ist, wenn man erfährt, daß solche Symptome auch bei ausgezeichneten Menschen von besonders hoher und für die Allgemeinheit bedeutsamer Leistungsfähigkeit vorkommen. Für gewöhnlich erfahren wir ja, dank ihrer eigenen Diskretion und der Verlogenheit ihrer Biographen von unseren vorbildlich großen Männern wenig Intimes, aber es kommt doch vor, daß einer ein Wahrheitsfanatiker ist wie Emile Zola, und dann hören wir von ihm, an wieviel sonderbaren Zwangsgewohnheiten er sein Leben über gelitten hat.[¹³](#freud-11-01-0979)
+
+<!-- id: freud-11-01-0979 -->
+
+<a id="freud-11-01-0979"></a>
+
+<!-- gw-pages: 268 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 607 -->
+<!-- gw-note-anchor: freud-11-01-0540 -->
+<!-- gw-note-number: 13 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [13)](#freud-11-01-0540) E. Toulouse, Emile Zola. Enquête médico-psychologique, Paris 1896.
 
 <!-- id: freud-11-01-0978 -->
 
@@ -6729,7 +6729,7 @@ Vielleicht wollen Sie im Hinblick auf unsere Besprechungen vorher wissen, wie si
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 607 -->
+<!-- gw-order: 608 -->
 <!-- gw-type: body -->
 
 Die Psychiatrie hat sich da die Auskunft geschaffen, von Dégénérés superieurs zu sprechen. Schön — aber durch die Psychoanalyse haben wir die Erfahrung gemacht, daß man diese sonderbaren Zwangssymptome wie andere Leiden und wie bei anderen nicht degenerierten Menschen dauernd beseitigen kann. Mir selbst ist solches wiederholt gelungen.
@@ -6740,7 +6740,7 @@ Die Psychiatrie hat sich da die Auskunft geschaffen, von Dégénérés superieur
 
 <!-- gw-pages: 268 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 608 -->
+<!-- gw-order: 609 -->
 <!-- gw-type: body -->
 
 Ich will Ihnen nur zwei Beispiele von Analyse eines Zwangssymptoms mitteilen, eines aus alter Beobachtung, das ich durch kein schöneres zu ersetzen weiß, und ein kürzlich gewonnenes. Ich beschränke mich auf eine so geringe Anzahl, weil man bei einer solchen Mitteilung sehr weitläufig werden, in alle Einzelheiten eingehen muß.
@@ -6751,22 +6751,10 @@ Ich will Ihnen nur zwei Beispiele von Analyse eines Zwangssymptoms mitteilen, ei
 
 <!-- gw-pages: 268,269,270 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 609 -->
+<!-- gw-order: 610 -->
 <!-- gw-type: body -->
 
 Eine nahe an 30 Jahre alte Dame, die an den schwersten Zwangserscheinungen litt, und der ich vielleicht geholfen hätte, wenn ein tückischer Zufall nicht meine Arbeit zunichte gemacht hätte — vielleicht erzähle ich ihnen noch davon —, führte unter anderen folgende merkwürdige Zwangshandlung vielmals im Tage aus. Sie lief aus ihrem Zimmer in ein anderes nebenan, stellte sich dort an eine bestimmte Stelle bei dem in der Mitte stehenden Tisch hin, schellte ihrem Stubenmädchen, gab ihr einen gleichgültigen Auftrag oder entließ sie auch ohne solchen und lief dann wieder zurück. Das war nun gewiß kein schweres Leidenssymptom, aber es durfte doch die Wißbegierde reizen. Die Aufklärung ergab sich auch auf die unbedenklichste, einwandfreieste Weise unter Ausschluß jedes Beitrages von Seiten des Arztes. Ich weiß gar nicht, wie ich zu einer Vermutung über den Sinn dieser Zwangshandlung, zu einem Vorschlag ihrer Deutung hätte kommen können. So oft ich die Kranke gefragt hatte: Warum tun Sie das? Was hat das für einen Sinn? — hatte sie geantwortet: Ich weiß es nicht. Aber eines Tages, nachdem es mir gelungen war, ein großes prinzipielles Bedenken bei ihr niederzukämpfen, wurde sie plötzlich wissend und erzählte, was zur Zwangshandlung gehörte. Sie hatte vor mehr als zehn Jahren einen weitaus älteren Mann geheiratet, der sich in der Hochzeitsnacht impotent erwies. Er war ungezählte Male in dieser Nacht aus seinem Zimmer in ihres gelaufen, um den Versuch zu wiederholen, aber jedesmal erfolglos. Am Morgen sagte er ärgerlich: Da muß man sich ja vor dem Stubenmädchen schämen, wenn sie das Bett macht, ergriff eine Flasche roter Tinte, die zufällig im Zimmer war, und goß ihren Inhalt aufs Bettuch, aber nicht gerade auf eine Stelle, die ein Anrecht auf einen solchen Fleck gehabt hätte. Ich verstand anfangs nicht, was diese Erinnerung mit der fraglichen Zwangshandlung zu tun haben sollte, da ich nur in dem wiederholten Aus-einem-Zimmer-in-das-andere-Laufen eine Übereinstimmung fand und etwa noch im Auftreten des Stubenmädchens. Da führte mich die Patientin zu dem Tisch im zweiten Zimmer hin und ließ mich auf dessen Decke einen großen Fleck entdecken. Sie erklärte auch, sie stelle sich so zum Tisch hin, daß das zu ihr gerufene Mädchen den Fleck nicht übersehen könne. Nun war an der intimen Beziehung zwischen jener Szene nach der Brautnacht und ihrer heutigen Zwangshandlung nicht mehr zu zweifeln, aber auch noch allerlei daran zu lernen.
-
-<!-- id: freud-11-01-0979 -->
-
-<a id="freud-11-01-0979"></a>
-
-<!-- gw-pages: 268 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 610 -->
-<!-- gw-note-anchor: freud-11-01-0540 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-11-01-0540) E. Toulouse, Emile Zola. Enquête médico-psychologique, Paris 1896.
 
 <!-- id: freud-11-01-0543 -->
 

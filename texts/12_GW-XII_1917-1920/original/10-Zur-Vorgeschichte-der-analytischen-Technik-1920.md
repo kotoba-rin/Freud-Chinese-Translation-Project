@@ -56,13 +56,27 @@ Doch nicht solcher Widerspruch ist das Motiv unserer Beschäftigung mit dem Essa
 
 Kenner der psychoanalytischen Literatur werden sich hier jener schönen Stelle im Briefwechsel Schillers mit Körner erinnern,[¹](#freud-12-10-0009) in welcher der große Dichter und Denker (1788) demjenigen, der produktiv sein möchte, die Beachtung des freien Einfalles empfiehlt. Es ist zu vermuten, daß die angeblich neue Wilkinsonsche Technik bereits vielen anderen vorgeschwebt hat, und ihre systematische Anwendung in der Psychoanalyse wird uns nicht so sehr als Beweis für die künstlerische Artung Freuds erscheinen, wie als Konsequenz seiner nach Art eines Vorurteils festgehaltenen Überzeugung von der durchgängigen Determinierung alles seelischen Geschehens. Die Zugehörigkeit des freien Einfalles zum fixierten Thema ergab sich dann als die nächste und wahrscheinlichste Möglichkeit, welche auch durch die Erfahrung in der Analyse bestätigt wird, insofern nicht übergroße Widerstände den vermuteten Zusammenhang unkenntlich machen.
 
+<!-- id: freud-12-10-0009 -->
+
+<a id="freud-12-10-0009"></a>
+
+<!-- gw-pages: 311 -->
+<!-- gw-status: read -->
+<!-- gw-order: 5 -->
+<!-- gw-note-anchor: freud-12-10-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-12-10-0004) Entdeckt von O. Rank und zitiert in der Traumdeutung, siebente Auflage, 1922, Seite 72. &#91;Ges. Werke, Bd. II/III.&#93;
+
 <!-- id: freud-12-10-0005 -->
 
 <a id="freud-12-10-0005"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-status: read -->
-<!-- gw-order: 5 -->
+<!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
 Indes darf man es als sicher annehmen, daß weder Schiller noch Garth Wilkinson auf die Wahl der psychoanalytischen Technik Einfluß geübt haben. Mehr persönliche Beziehung scheint sich von einer anderen Seite her anzudeuten.
@@ -73,22 +87,10 @@ Indes darf man es als sicher annehmen, daß weder Schiller noch Garth Wilkinson 
 
 <!-- gw-pages: 311,312 -->
 <!-- gw-status: read -->
-<!-- gw-order: 6 -->
+<!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
 Vor kurzem machte Dr. Hugo Dubowitz in Budapest Dr. Ferenczi auf einen kleinen, nur $4\frac{1}{2}$ Seiten umfassenden Aufsatz von Ludwig Börne aufmerksam, der, 1823 verfaßt, im ersten Band seiner Gesammelten Schriften (Ausgabe von 1862) abgedruckt ist. Er ist betitelt: „Die Kunst, in drei Tagen ein Originalschriftsteller zu werden“ und trägt die bekannten Eigentümlichkeiten des Jean Paulschen Stils, dem Börne damals huldigte, an sich. Er schließt mit den Sätzen: „Und hier folgt die versprochene Nutzanwendung. Nehmt einige Bogen Papier und schreibt drei Tage hintereinander, ohne Falsch und Heuchelei, alles nieder, was euch durch den Kopf geht. Schreibt, was ihr denkt von euch selbst, von euren Weibern, von dem Türkenkrieg, von Goethe, von Fonks Kriminalprozeß, vom jüngsten Gericht, von euren Vorgesetzten — und nach Verlauf der drei Tage werdet ihr vor Verwunderung, was ihr für neue unerhörte Gedanken gehabt, ganz außer euch kommen. Das ist die Kunst, in drei Tagen ein Originalschriftsteller zu werden!“
-
-<!-- id: freud-12-10-0009 -->
-
-<a id="freud-12-10-0009"></a>
-
-<!-- gw-pages: 311 -->
-<!-- gw-status: read -->
-<!-- gw-order: 7 -->
-<!-- gw-note-anchor: freud-12-10-0004 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-12-10-0004) Entdeckt von O. Rank und zitiert in der Traumdeutung, siebente Auflage, 1922, Seite 72. &#91;Ges. Werke, Bd. II/III.&#93;
 
 <!-- id: freud-12-10-0007 -->
 

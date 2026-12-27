@@ -1,0 +1,21 @@
+# 评贝尔克汉的《改善聋哑的尝试及其结果》
+
+西格蒙德·弗洛伊德
+
+<!-- source-original: supplement/19_GW-Nachtragsband_1885-1938/original/09-Referat-über-Berkhan-Versuche-die-Taubstummheit-zu-bessern-und-die-Erfolge-dieser-Versuche-1887.md -->
+<!-- source-language: de -->
+<!-- target-language: zh -->
+<!-- gw-volume: Nachtragsband -->
+
+<!-- id: freud-nb-09-0001 -->
+
+<a id="freud-nb-09-0001"></a>
+
+<!-- gw-pages: pending -->
+<!-- gw-order: 1 -->
+<!-- gw-type: body -->
+
+贝尔克汉。《改善聋哑的尝试及其结果》（《柏林临床周刊》，1887 年第 6 期，第 96 页）。这篇报告一定会引起轰动，使医生们重新觉得，催眠术之父、独具创见的研究者布雷德的著作值得一读。照布雷德的记述，他把几个生来聋哑的人置于催眠状态，能使他们至少部分地恢复听力。贝尔克汉根据这些记述，同诊治聋哑人的医生取得联系，要把这种试验重做一遍。有几个男孩在试验以前已经确诊为全聋。研究者让他们盯住一个发亮的玻璃球看，借此给他们施催眠术。过了 5 至 9 分钟，催眠就成功了。在催眠期间，人们对着男孩们的耳朵高声喊出各个元音，在他们面前摇铃、吹哨等等。过了八天，又施行催眠，每人一共做了四到六次。催眠以后再检查男孩们的听力，确定其中有几个已经能听见几个元音、塔钟报时的响声、火车的汽笛声之类了。所得的好处是持久的，有一例在试验过了一年半以后还查得到。在萨尔佩特里耶尔医院夏尔科的科里，已经有人证明**催眠使感官中枢的兴奋性大大提高**，这样一来，这些成绩就好懂了。贝尔克汉也坦率地报告，有几个聋哑男孩，他一点成绩也没取得。弗洛伊德（维也纳）。
+
+<!-- gw-navigation -->
+[↗](../../../sources/nb/09-Referat-%C3%BCber-Berkhan-Versuche-die-Taubstummheit-zu-bessern-und-die-Erfolge-dieser-Versuche-1887.pdf#page=1) [↗](../../../sources/nb/09-Referat-%C3%BCber-Berkhan-Versuche-die-Taubstummheit-zu-bessern-und-die-Erfolge-dieser-Versuche-1887.pdf#page=2)

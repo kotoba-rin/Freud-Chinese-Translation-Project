@@ -53,6 +53,8 @@ Wir haben, wie erinnerlich,[¹](#freud-13-12-0026) das Prinzip, welches alle see
 <!-- gw-status: collated -->
 <!-- gw-order: 4 -->
 <!-- gw-note-anchor: freud-13-12-0003 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-13-12-0003) Jenseits des Lustprinzips, I.
@@ -176,7 +178,7 @@ Wenn man sich über einige Ungenauigkeit hinaussetzen will, kann man sagen, der 
 <!-- gw-order: 15 -->
 <!-- gw-type: body -->
 
-Der erogene Masochismus macht alle Entwicklungsphasen der Libido mit und entnimmt ihnen seine wechselnden psychischen Umkleidungen. Die Angst, vom Totemtier (Vater) gefressen zu werden, stammt aus der primitiven oralen Organisation, der Wunsch, vom Vater geschlagen zu werden, aus der darauffolgenden sadistisch-analen Phase; als Niederschlag der phallischen Organisationsstufe[¹](#freud-13-12-0031) tritt die Kastration, obwohl später verleugnet, in den Inhalt der masochistischen Phantasien ein, von der endgültigen Genitalorganisation leiten sich natürlich die für die Weiblichkeit charakteristischen Situationen des Koitiertwerdens und des Gebärens ab. Auch die Rolle der Nates im Masochismus ist, abgesehen von der offenkundigen Realbegründung, leicht zu verstehen. Die Nates sind die erogen bevorzugte Körperpartie der sadistisch-analen Phase wie die Mamma der oralen, der Penis der genitalen.
+Der erogene Masochismus macht alle Entwicklungsphasen der Libido mit und entnimmt ihnen seine wechselnden psychischen Umkleidungen. Die Angst, vom Totemtier (Vater) gefressen zu werden, stammt aus der primitiven oralen Organisation, der Wunsch, vom Vater geschlagen zu werden, aus der darauffolgenden sadistisch-analen Phase; als Niederschlag der phallischen Organisationsstufe[²](#freud-13-12-0031) tritt die Kastration, obwohl später verleugnet, in den Inhalt der masochistischen Phantasien ein, von der endgültigen Genitalorganisation leiten sich natürlich die für die Weiblichkeit charakteristischen Situationen des Koitiertwerdens und des Gebärens ab. Auch die Rolle der Nates im Masochismus ist, abgesehen von der offenkundigen Realbegründung, leicht zu verstehen. Die Nates sind die erogen bevorzugte Körperpartie der sadistisch-analen Phase wie die Mamma der oralen, der Penis der genitalen.
 
 <!-- id: freud-13-12-0031 -->
 
@@ -186,9 +188,11 @@ Der erogene Masochismus macht alle Entwicklungsphasen der Libido mit und entnimm
 <!-- gw-status: collated -->
 <!-- gw-order: 16 -->
 <!-- gw-note-anchor: freud-13-12-0014 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-12-0014) S. Die infantile Genitalorganisation &#91;Ges. Werke, Bd. XIII&#93;.
+> [2)](#freud-13-12-0014) S. Die infantile Genitalorganisation &#91;Ges. Werke, Bd. XIII&#93;.
 
 <!-- id: freud-13-12-0015 -->
 
@@ -210,7 +214,7 @@ Die dritte Form des Masochismus, der moralische Masochismus, ist vor allem dadur
 <!-- gw-order: 18 -->
 <!-- gw-type: body -->
 
-Einer technischen Gewöhnung getreu wollen wir uns zuerst mit der extremen, unzweifelhaft pathologischen Form dieses Masochismus beschäftigen. Ich habe an anderer Stelle[¹](#freud-13-12-0032) ausgeführt, daß wir in der analytischen Behandlung auf Patienten stoßen, deren Benehmen gegen die Einflüsse der Kur uns nötigt, ihnen ein „unbewußtes“ Schuldgefühl zuzuschreiben. Ich habe dort angegeben, woran man diese Personen erkennt („die negative therapeutische Reaktion“), und auch nicht verhehlt, daß die Stärke einer solchen Regung einen der schwersten Widerstände und die größte Gefahr für den Erfolg unserer ärztlichen oder erzieherischen Absichten bedeutet. Die Befriedigung dieses unbewußten Schuldgefühls ist der vielleicht mächtigste Posten des in der Regel zusammengesetzten Krankheitsgewinnes, der Kräftesumme, welche sich gegen die Genesung sträubt und das Kranksein nicht aufgeben will; das Leiden, das die Neurose mit sich bringt, ist gerade das Moment, durch das sie der masochistischen Tendenz wertvoll wird. Es ist auch lehrreich zu erfahren, daß gegen alle Theorie und Erwartung eine Neurose, die allen therapeutischen Bemühungen getrotzt hat, verschwinden kann, wenn die Person in das Elend einer unglücklichen Ehe geraten ist, ihr Vermögen verloren oder eine bedrohliche organische Erkrankung erworben hat. Eine Form des Leidens ist dann durch eine andere abgelöst worden und wir sehen, es kam nur darauf an, ein gewisses Maß von Leiden festhalten zu können.
+Einer technischen Gewöhnung getreu wollen wir uns zuerst mit der extremen, unzweifelhaft pathologischen Form dieses Masochismus beschäftigen. Ich habe an anderer Stelle[³](#freud-13-12-0032) ausgeführt, daß wir in der analytischen Behandlung auf Patienten stoßen, deren Benehmen gegen die Einflüsse der Kur uns nötigt, ihnen ein „unbewußtes“ Schuldgefühl zuzuschreiben. Ich habe dort angegeben, woran man diese Personen erkennt („die negative therapeutische Reaktion“), und auch nicht verhehlt, daß die Stärke einer solchen Regung einen der schwersten Widerstände und die größte Gefahr für den Erfolg unserer ärztlichen oder erzieherischen Absichten bedeutet. Die Befriedigung dieses unbewußten Schuldgefühls ist der vielleicht mächtigste Posten des in der Regel zusammengesetzten Krankheitsgewinnes, der Kräftesumme, welche sich gegen die Genesung sträubt und das Kranksein nicht aufgeben will; das Leiden, das die Neurose mit sich bringt, ist gerade das Moment, durch das sie der masochistischen Tendenz wertvoll wird. Es ist auch lehrreich zu erfahren, daß gegen alle Theorie und Erwartung eine Neurose, die allen therapeutischen Bemühungen getrotzt hat, verschwinden kann, wenn die Person in das Elend einer unglücklichen Ehe geraten ist, ihr Vermögen verloren oder eine bedrohliche organische Erkrankung erworben hat. Eine Form des Leidens ist dann durch eine andere abgelöst worden und wir sehen, es kam nur darauf an, ein gewisses Maß von Leiden festhalten zu können.
 
 <!-- id: freud-13-12-0032 -->
 
@@ -220,9 +224,11 @@ Einer technischen Gewöhnung getreu wollen wir uns zuerst mit der extremen, unzw
 <!-- gw-status: collated -->
 <!-- gw-order: 19 -->
 <!-- gw-note-anchor: freud-13-12-0016 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-12-0016) Das Ich und das Es.
+> [3)](#freud-13-12-0016) Das Ich und das Es.
 
 <!-- id: freud-13-12-0017 -->
 
@@ -255,7 +261,21 @@ Wir haben dem Über-Ich die Funktion des Gewissens zugeschrieben und im Schuldbe
 <!-- gw-order: 22 -->
 <!-- gw-type: body -->
 
-Wenn wir gesagt haben, das Ich finde seine Funktion darin, die Ansprüche der drei Instanzen, denen es dient, miteinander zu vereinbaren, sie zu versöhnen, so können wir hinzufügen, es hat auch dabei sein Vorbild, dem es nachstreben kann, im Über-Ich. Dies Über-Ich ist nämlich ebensosehr der Vertreter des Es wie der Außenwelt. Es ist dadurch entstanden, daß die ersten Objekte der libidinösen Regungen des Es, das Elternpaar, ins Ich introjiziert wurden, wobei die Beziehung zu ihnen desexualisiert wurde, eine Ablenkung von den direkten Sexualzielen erfuhr. Auf diese Art wurde erst die Überwindung des Ödipuskomplexes ermöglicht. Das Über-Ich behielt nun wesentliche Charaktere der introjizierten Personen bei, ihre Macht, Strenge, Neigung zur Beaufsichtigung und Bestrafung. Wie an anderer Stelle ausgeführt,[¹](#freud-13-12-0033) ist es leicht denkbar, daß durch die Triebentmischung, welche mit einer solchen Einführung ins Ich einhergeht, die Strenge eine Steigerung erfuhr. Das Über-Ich, das in ihm wirksame Gewissen, kann nun hart, grausam, unerbittlich gegen das von ihm behütete Ich werden. Der kategorische Imperativ Kants ist so der direkte Erbe des Ödipuskomplexes.
+Wenn wir gesagt haben, das Ich finde seine Funktion darin, die Ansprüche der drei Instanzen, denen es dient, miteinander zu vereinbaren, sie zu versöhnen, so können wir hinzufügen, es hat auch dabei sein Vorbild, dem es nachstreben kann, im Über-Ich. Dies Über-Ich ist nämlich ebensosehr der Vertreter des Es wie der Außenwelt. Es ist dadurch entstanden, daß die ersten Objekte der libidinösen Regungen des Es, das Elternpaar, ins Ich introjiziert wurden, wobei die Beziehung zu ihnen desexualisiert wurde, eine Ablenkung von den direkten Sexualzielen erfuhr. Auf diese Art wurde erst die Überwindung des Ödipuskomplexes ermöglicht. Das Über-Ich behielt nun wesentliche Charaktere der introjizierten Personen bei, ihre Macht, Strenge, Neigung zur Beaufsichtigung und Bestrafung. Wie an anderer Stelle ausgeführt,[⁴](#freud-13-12-0033) ist es leicht denkbar, daß durch die Triebentmischung, welche mit einer solchen Einführung ins Ich einhergeht, die Strenge eine Steigerung erfuhr. Das Über-Ich, das in ihm wirksame Gewissen, kann nun hart, grausam, unerbittlich gegen das von ihm behütete Ich werden. Der kategorische Imperativ Kants ist so der direkte Erbe des Ödipuskomplexes.
+
+<!-- id: freud-13-12-0033 -->
+
+<a id="freud-13-12-0033"></a>
+
+<!-- gw-pages: 380 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 23 -->
+<!-- gw-note-anchor: freud-13-12-0019 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [4)](#freud-13-12-0019) Das Ich und das Es.
 
 <!-- id: freud-13-12-0020 -->
 
@@ -263,7 +283,7 @@ Wenn wir gesagt haben, das Ich finde seine Funktion darin, die Ansprüche der dr
 
 <!-- gw-pages: 380 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 23 -->
+<!-- gw-order: 24 -->
 <!-- gw-type: body -->
 
 Die nämlichen Personen aber, welche im Über-Ich als Gewissensinstanz weiterwirken, nachdem sie aufgehört haben, Objekte der libidinösen Regungen des Es zu sein, gehören aber auch der realen Außenwelt an. Dieser sind sie entnommen worden; ihre Macht, hinter der sich alle Einflüsse der Vergangenheit und Überlieferung verbergen, war eine der fühlbarsten Äußerungen der Realität. Dank diesem Zusammenfallen wird das Über-Ich, der Ersatz des Ödipuskomplexes, auch zum Repräsentanten der realen Außenwelt und so zum Vorbild für das Streben des Ichs.
@@ -274,22 +294,10 @@ Die nämlichen Personen aber, welche im Über-Ich als Gewissensinstanz weiterwir
 
 <!-- gw-pages: 380,381 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 24 -->
+<!-- gw-order: 25 -->
 <!-- gw-type: body -->
 
-Der Ödipuskomplex erweist sich so, wie bereits historisch gemutmaßt wurde,[²](#freud-13-12-0034) als die Quelle unserer individuellen Sittlichkeit (Moral). Im Laufe der Kindheitsentwicklung, welche zur fortschreitenden Loslösung von den Eltern führt, tritt deren persönliche Bedeutung für das Über-Ich zurück. An die von ihnen erübrigten Imagines schließen dann die Einflüsse von Lehrern, Autoritäten, selbstgewählten Vorbildern und sozial anerkannten Helden an, deren Personen von dem resistenter gewordenen Ich nicht mehr introjiziert zu werden brauchen. Die letzte Gestalt dieser mit den Eltern beginnenden Reihe ist die dunkle Macht des Schicksals, welches erst die wenigsten von uns unpersönlich zu erfassen vermögen. Wenn der holländische Dichter Multatuli[¹](#freud-13-12-0035) die Μοῖρα der Griechen durch das Götterpaar Λόγος καὶ Ἀνάγκη ersetzt, so ist dagegen wenig einzuwenden; aber alle, die die Leitung des Weltgeschehens der Vorsehung, Gott oder Gott und der Natur übertragen, erwecken den Verdacht, daß sie diese äußersten und fernsten Gewalten immer noch wie ein Elternpaar — mythologisch — empfinden und sich mit ihnen durch libidinöse Bindungen verknüpft glauben. Ich habe im „Ich und Es“ den Versuch gemacht, auch die reale Todesangst der Menschen von einer solchen elterlichen Auffassung des Schicksals abzuleiten. Es scheint sehr schwer, sich von ihr frei zu machen.
-
-<!-- id: freud-13-12-0033 -->
-
-<a id="freud-13-12-0033"></a>
-
-<!-- gw-pages: 380 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 25 -->
-<!-- gw-note-anchor: freud-13-12-0019 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-12-0019) Das Ich und das Es.
+Der Ödipuskomplex erweist sich so, wie bereits historisch gemutmaßt wurde,[⁵](#freud-13-12-0034) als die Quelle unserer individuellen Sittlichkeit (Moral). Im Laufe der Kindheitsentwicklung, welche zur fortschreitenden Loslösung von den Eltern führt, tritt deren persönliche Bedeutung für das Über-Ich zurück. An die von ihnen erübrigten Imagines schließen dann die Einflüsse von Lehrern, Autoritäten, selbstgewählten Vorbildern und sozial anerkannten Helden an, deren Personen von dem resistenter gewordenen Ich nicht mehr introjiziert zu werden brauchen. Die letzte Gestalt dieser mit den Eltern beginnenden Reihe ist die dunkle Macht des Schicksals, welches erst die wenigsten von uns unpersönlich zu erfassen vermögen. Wenn der holländische Dichter Multatuli[⁶](#freud-13-12-0035) die Μοῖρα der Griechen durch das Götterpaar Λόγος καὶ Ἀνάγκη ersetzt, so ist dagegen wenig einzuwenden; aber alle, die die Leitung des Weltgeschehens der Vorsehung, Gott oder Gott und der Natur übertragen, erwecken den Verdacht, daß sie diese äußersten und fernsten Gewalten immer noch wie ein Elternpaar — mythologisch — empfinden und sich mit ihnen durch libidinöse Bindungen verknüpft glauben. Ich habe im „Ich und Es“ den Versuch gemacht, auch die reale Todesangst der Menschen von einer solchen elterlichen Auffassung des Schicksals abzuleiten. Es scheint sehr schwer, sich von ihr frei zu machen.
 
 <!-- id: freud-13-12-0034 -->
 
@@ -299,20 +307,11 @@ Der Ödipuskomplex erweist sich so, wie bereits historisch gemutmaßt wurde,[²]
 <!-- gw-status: collated -->
 <!-- gw-order: 26 -->
 <!-- gw-note-anchor: freud-13-12-0021 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-13-12-0021) Totem und Tabu, Abschnitt IV.
-
-<!-- id: freud-13-12-0022 -->
-
-<a id="freud-13-12-0022"></a>
-
-<!-- gw-pages: 381,382 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 27 -->
-<!-- gw-type: body -->
-
-Nach diesen Vorbereitungen können wir zur Würdigung des moralischen Masochismus zurückkehren. Wir sagten, die betreffenden Personen erwecken durch ihr Benehmen — in der Kur und im Leben — den Eindruck, als seien sie übermäßig moralisch gehemmt, ständen unter der Herrschaft eines besonders empfindlichen Gewissens, obwohl ihnen von solcher Übermoral nichts bewußt ist. Bei näherem Eingehen bemerken wir wohl den Unterschied, der eine solche unbewußte Fortsetzung der Moral vom moralischen Masochismus trennt. Bei der ersteren fällt der Akzent auf den gesteigerten Sadismus des Über-Ichs, dem das Ich sich unterwirft, beim letzteren hingegen auf den eigenen Masochismus des Ichs, der nach Strafe, sei es vom Über-Ich, sei es von den Elternmächten draußen, verlangt. Unsere anfängliche Verwechslung darf entschuldigt werden, denn beide Male handelt es sich um eine Relation zwischen dem Ich und dem Über-Ich oder ihm gleichstehenden Mächten; in beiden Fällen kommt es auf ein Bedürfnis hinaus, das durch Strafe und Leiden befriedigt wird. Es ist dann ein kaum gleichgültiger Nebenumstand, daß der Sadismus des Über-Ichs meist grell bewußt wird, während das masochistische Streben des Ichs in der Regel der Person verborgen bleibt und aus ihrem Verhalten erschlossen werden muß.
+> [5)](#freud-13-12-0021) Totem und Tabu, Abschnitt IV.
 
 <!-- id: freud-13-12-0035 -->
 
@@ -320,11 +319,24 @@ Nach diesen Vorbereitungen können wir zur Würdigung des moralischen Masochismu
 
 <!-- gw-pages: 381 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 28 -->
+<!-- gw-order: 27 -->
 <!-- gw-note-anchor: freud-13-12-0021 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-13-12-0021) Ed. Douwes Dekker (1820—1887).
+> [6)](#freud-13-12-0021) Ed. Douwes Dekker (1820—1887).
+
+<!-- id: freud-13-12-0022 -->
+
+<a id="freud-13-12-0022"></a>
+
+<!-- gw-pages: 381,382 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 28 -->
+<!-- gw-type: body -->
+
+Nach diesen Vorbereitungen können wir zur Würdigung des moralischen Masochismus zurückkehren. Wir sagten, die betreffenden Personen erwecken durch ihr Benehmen — in der Kur und im Leben — den Eindruck, als seien sie übermäßig moralisch gehemmt, ständen unter der Herrschaft eines besonders empfindlichen Gewissens, obwohl ihnen von solcher Übermoral nichts bewußt ist. Bei näherem Eingehen bemerken wir wohl den Unterschied, der eine solche unbewußte Fortsetzung der Moral vom moralischen Masochismus trennt. Bei der ersteren fällt der Akzent auf den gesteigerten Sadismus des Über-Ichs, dem das Ich sich unterwirft, beim letzteren hingegen auf den eigenen Masochismus des Ichs, der nach Strafe, sei es vom Über-Ich, sei es von den Elternmächten draußen, verlangt. Unsere anfängliche Verwechslung darf entschuldigt werden, denn beide Male handelt es sich um eine Relation zwischen dem Ich und dem Über-Ich oder ihm gleichstehenden Mächten; in beiden Fällen kommt es auf ein Bedürfnis hinaus, das durch Strafe und Leiden befriedigt wird. Es ist dann ein kaum gleichgültiger Nebenumstand, daß der Sadismus des Über-Ichs meist grell bewußt wird, während das masochistische Streben des Ichs in der Regel der Person verborgen bleibt und aus ihrem Verhalten erschlossen werden muß.
 
 <!-- id: freud-13-12-0023 -->
 

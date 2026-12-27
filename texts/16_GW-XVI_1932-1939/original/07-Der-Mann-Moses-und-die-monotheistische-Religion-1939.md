@@ -67,28 +67,30 @@ Der Mann Moses, der dem jüdischen Volke Befreier, Gesetzgeber und Religionsstif
 
 Das Erste, das an der Person Moses’ unser Interesse anzieht, ist der Name, der im Hebräischen Mosche lautet. Man darf fragen: woher stammt er? Was bedeutet er? Bekanntlich bringt schon der Bericht in Exodus, Kap. 2, eine Antwort. Dort wird erzählt, daß die ägyptische Prinzessin, die das im Nil ausgesetzte Knäblein gerettet, ihm diesen Namen gegeben mit der etymologischen Begründung: denn ich habe ihn aus dem Wasser gezogen. Allein diese Erklärung ist offenbar unzulänglich. „Die biblische Deutung des Namens ‚Der aus dem Wasser Gezogene ‘“ urteilt ein Autor im „Jüdischen Lexikon“,[¹](#freud-16-07-0277) „ist Volksetymologie, mit der schon die aktive hebräische Form (‚Mosche‘ kann höchstens ‚der Herauszieher‘ heißen) nicht in Einklang zu bringen ist.‘‘ Man kann diese Ablehnung mit zwei weiteren Gründen unterstützen, erstens, daß es unsinnig ist, einer ägyptischen Prinzessin eine Ableitung des Namens aus dem Hebräischen zuzuschreiben, und zweitens, daß das Wasser, aus dem das Kind gezogen wurde, höchstwahrscheinlich nicht das Wasser des Nils war.
 
-<!-- id: freud-16-07-0276 -->
-
-<a id="freud-16-07-0276"></a>
-
-<!-- gw-pages: 104,105 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 6 -->
-<!-- gw-type: body -->
-
-Hingegen ist seit langem und von verschiedenen Seiten die Vermutung ausgesprochen worden, daß der Name Moses aus dem ägyptischen Sprachschatz herrührt. Anstatt alle Autoren anzuführen, die sich in diesem Sinn geäußert haben, will ich die entsprechende Stelle aus einem neueren Buch von J. H. Breasted übersetzt einschalten,[²](#freud-16-07-0278) einem Autor, dessen „History of Egypt‘ (1906) als maßgebend geschätzt wird. „Es ist bemerkenswert, daß sein (dieses Führers) Name, Moses, ägyptisch war. Es ist einfach das ägyptische Wort ‚mose‘, das ‚Kind‘ bedeutet, und ist die Abkürzung von volleren Namensformen wie z. B. Amen-mose, das heißt Amon-Kind, oder Ptah-mose, Ptah-Kind, welche Namen selbst wieder Abkürzungen der längeren Sätze sind: Amon (hat geschenkt ein) Kind oder Ptah (hat geschenkt ein) Kind. Der Name ‚Kind‘ wurde bald ein bequemer Ersatz für den weitläufigen vollen Namen und die Namensform ‚Mose‘ findet sich auf ägyptischen. Denkmälern nicht selten vor. Der Vater des Moses hatte seinem Sohn sicherlich einen mit Ptah oder Amon zusammengesetzten Namen gegeben, und der Gottesname fiel im täglichen Leben nach und nach aus, bis der Knabe einfach ‚Mose‘ gerufen wurde. (Das ‚s‘ am Ende des Namens Moses stammt aus der griechischen Übersetzung des alten Testaments. Es gehört auch nicht dem Hebräischen an, wo der Name ‚Mosche‘ lautet.)‘‘ Ich habe die Stelle wörtlich wiedergegeben und bin keineswegs bereit, die Verantwortung für ihre Einzelheiten zu teilen. Ich verwundere mich auch ein wenig, daß Breasted in seiner Aufzählung grade die analogen theophoren Namen übergangen hat, die sich in der Liste der ägyptischen Könige vorfinden, wie Ah-mose, Thut-mose (Tothmes) und Ra-mose (Ramses).
-
 <!-- id: freud-16-07-0277 -->
 
 <a id="freud-16-07-0277"></a>
 
 <!-- gw-pages: 104 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 7 -->
+<!-- gw-order: 6 -->
 <!-- gw-note-anchor: freud-16-07-0004 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-16-07-0004) Jüdisches Lexikon, begründet von Herlitz und Kirschner, Bd. IV, 1930, Jüdischer Verlag, Berlin.
+
+<!-- id: freud-16-07-0276 -->
+
+<a id="freud-16-07-0276"></a>
+
+<!-- gw-pages: 104,105 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 7 -->
+<!-- gw-type: body -->
+
+Hingegen ist seit langem und von verschiedenen Seiten die Vermutung ausgesprochen worden, daß der Name Moses aus dem ägyptischen Sprachschatz herrührt. Anstatt alle Autoren anzuführen, die sich in diesem Sinn geäußert haben, will ich die entsprechende Stelle aus einem neueren Buch von J. H. Breasted übersetzt einschalten,[²](#freud-16-07-0278) einem Autor, dessen „History of Egypt‘ (1906) als maßgebend geschätzt wird. „Es ist bemerkenswert, daß sein (dieses Führers) Name, Moses, ägyptisch war. Es ist einfach das ägyptische Wort ‚mose‘, das ‚Kind‘ bedeutet, und ist die Abkürzung von volleren Namensformen wie z. B. Amen-mose, das heißt Amon-Kind, oder Ptah-mose, Ptah-Kind, welche Namen selbst wieder Abkürzungen der längeren Sätze sind: Amon (hat geschenkt ein) Kind oder Ptah (hat geschenkt ein) Kind. Der Name ‚Kind‘ wurde bald ein bequemer Ersatz für den weitläufigen vollen Namen und die Namensform ‚Mose‘ findet sich auf ägyptischen. Denkmälern nicht selten vor. Der Vater des Moses hatte seinem Sohn sicherlich einen mit Ptah oder Amon zusammengesetzten Namen gegeben, und der Gottesname fiel im täglichen Leben nach und nach aus, bis der Knabe einfach ‚Mose‘ gerufen wurde. (Das ‚s‘ am Ende des Namens Moses stammt aus der griechischen Übersetzung des alten Testaments. Es gehört auch nicht dem Hebräischen an, wo der Name ‚Mosche‘ lautet.)‘‘ Ich habe die Stelle wörtlich wiedergegeben und bin keineswegs bereit, die Verantwortung für ihre Einzelheiten zu teilen. Ich verwundere mich auch ein wenig, daß Breasted in seiner Aufzählung grade die analogen theophoren Namen übergangen hat, die sich in der Liste der ägyptischen Könige vorfinden, wie Ah-mose, Thut-mose (Tothmes) und Ra-mose (Ramses).
 
 <!-- id: freud-16-07-0278 -->
 
@@ -98,6 +100,8 @@ Hingegen ist seit langem und von verschiedenen Seiten die Vermutung ausgesproche
 <!-- gw-status: collated -->
 <!-- gw-order: 8 -->
 <!-- gw-note-anchor: freud-16-07-0276 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
 > [2)](#freud-16-07-0276) The Dawn of Conscience, London 1934, S. 350.
@@ -111,7 +115,30 @@ Hingegen ist seit langem und von verschiedenen Seiten die Vermutung ausgesproche
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
-Nun sollte man erwarten, daß irgendeiner der Vielen, die den Namen Moses als ägyptisch erkannt haben, auch den Schluß gezogen oder wenigstens die Möglichkeit erwogen hätte, daß der Träger des ägyptischen Namens selbst ein Ägypter gewesen sei. Für moderne Zeiten gestatten wir uns solche Schlüsse ohne Bedenken, obwohl gegenwärtig eine Person nicht einen Namen führt, sondern zwei, Familiennamen und Vornamen, und obwohl Namensänderungen und Angleichungen unter neueren Bedingungen nicht ausgeschlossen sind. Wir sind dann keineswegs überrascht, bestätigt zu finden, daß der Dichter Chamisso französischer Abkunft ist, Napoleon Buonaparte dagegen italienischer, und daß Benjamin Disraeli wirklich ein italienischer Jude ist, wie sein Name erwarten läßt. Und für alte und frühe Zeiten, sollte man meinen, müßte ein solcher Schluß vom Namen auf die Volkszugehörigkeit noch weit zuverlässiger sein und eigentlich zwingend erscheinen. Dennoch hat meines Wissens im Falle Moses’ kein Historiker diesen Schluß gezogen, auch keiner von denen, die, wie gerade wieder Breasted, bereit sind anzunehmen, daß Moses „mit aller Weisheit der Ägypter‘‘ vertraut war.[¹](#freud-16-07-0279)
+Nun sollte man erwarten, daß irgendeiner der Vielen, die den Namen Moses als ägyptisch erkannt haben, auch den Schluß gezogen oder wenigstens die Möglichkeit erwogen hätte, daß der Träger des ägyptischen Namens selbst ein Ägypter gewesen sei. Für moderne Zeiten gestatten wir uns solche Schlüsse ohne Bedenken, obwohl gegenwärtig eine Person nicht einen Namen führt, sondern zwei, Familiennamen und Vornamen, und obwohl Namensänderungen und Angleichungen unter neueren Bedingungen nicht ausgeschlossen sind. Wir sind dann keineswegs überrascht, bestätigt zu finden, daß der Dichter Chamisso französischer Abkunft ist, Napoleon Buonaparte dagegen italienischer, und daß Benjamin Disraeli wirklich ein italienischer Jude ist, wie sein Name erwarten läßt. Und für alte und frühe Zeiten, sollte man meinen, müßte ein solcher Schluß vom Namen auf die Volkszugehörigkeit noch weit zuverlässiger sein und eigentlich zwingend erscheinen. Dennoch hat meines Wissens im Falle Moses’ kein Historiker diesen Schluß gezogen, auch keiner von denen, die, wie gerade wieder Breasted, bereit sind anzunehmen, daß Moses „mit aller Weisheit der Ägypter‘‘ vertraut war.[³](#freud-16-07-0279)
+
+<!-- id: freud-16-07-0279 -->
+
+<a id="freud-16-07-0279"></a>
+
+<!-- gw-pages: 106 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 10 -->
+<!-- gw-note-anchor: freud-16-07-0006 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [3)](#freud-16-07-0006) l. c., S. 334.
+>
+> <!-- id: freud-16-07-0280 -->
+> <!-- gw-pages: 106 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 11 -->
+> <!-- gw-note-anchor: freud-16-07-0006 -->
+> <!-- gw-note-head: freud-16-07-0279 -->
+> <!-- gw-type: note -->
+> <a id="freud-16-07-0280"></a>Obwohl die Vermutung, daß Moses Ägypter war, von den ältesten Zeiten bis zur Gegenwart häufig genug ohne Berufung auf den Namen geäußert wurde.
 
 <!-- id: freud-16-07-0007 -->
 
@@ -119,7 +146,7 @@ Nun sollte man erwarten, daß irgendeiner der Vielen, die den Namen Moses als ä
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 10 -->
+<!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
 Was da im Wege stand, ist nicht sicher zu erraten. Vielleicht war der Respekt vor der biblischen Tradition unüberwindlich. Vielleicht erschien die Vorstellung zu ungeheuerlich, daß der Mann Moses etwas anderes als ein Hebräer gewesen sein sollte. Jedenfalls stellt sich heraus, daß die Anerkennung des ägyptischen Namens nicht als entscheidend für die Beurteilung der Abkunft Moses’ betrachtet, daß nichts weiter aus ihr gefolgert wird. Hält man die Frage nach der Nationalität dieses großen Mannes für bedeutsam, so wäre es wohl wünschenswert, neues Material zu deren Beantwortung vorzubringen.
@@ -130,7 +157,7 @@ Was da im Wege stand, ist nicht sicher zu erraten. Vielleicht war der Respekt vo
 
 <!-- gw-pages: 106 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 11 -->
+<!-- gw-order: 13 -->
 <!-- gw-type: body -->
 
 Dies unternimmt meine kleine Abhandlung. Ihr Anspruch auf einen Platz in der Zeitschrift „Imago“ gründet sich darauf, daß ihr Beitrag eine Anwendung der Psychoanalyse zum Inhalt hat. Das so gewonnene Argument wird gewiß nur auf jene Minderheit von Lesern. Eindruck machen, die mit analytischem Denken vertraut ist und dessen Ergebnisse zu schätzen weiß. Ihnen aber wird es hoffentlich bedeutsam scheinen.
@@ -141,41 +168,10 @@ Dies unternimmt meine kleine Abhandlung. Ihr Anspruch auf einen Platz in der Zei
 
 <!-- gw-pages: 106,107 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 12 -->
+<!-- gw-order: 14 -->
 <!-- gw-type: body -->
 
-Im Jahre 1909 hat O. Rank, damals noch unter meinem Einfluß, auf meine Anregung eine Schrift veröffentlicht, die betitelt ist „Der Mythus von der Geburt des Helden“.[²](#freud-16-07-0281) Sie behandelt die Tatsache, daß „fast alle bedeutenden Kulturvölker....... frühzeitig ihre Helden, sagenhaften Könige und Fürsten, Religionsstifter, Dynastie-, Reichs- und Städtegründer, kurz ihre Nationalheroen in Dichtungen und Sagen verherrlicht‘‘ haben. „Besonders haben sie die Geburts- und Jugendgeschichte dieser Personen mit phantastischen Zügen ausgestattet, deren verblüffende Ähnlichkeit, ja teilweise wörtliche Übereinstimmung bei verschiedenen, mitunter weit getrennten und völlig unabhängigen Völkern längst bekannt und vielen Forschern aufgefallen ist.‘‘ Konstruiert man nach dem Vorgang von Rank, etwa in Galtonscher Technik, eine „Durchschnittssage‘‘, welche die wesentlichen Züge all dieser Geschichten heraushebt, so erhält man folgendes Bild:
-
-<!-- id: freud-16-07-0279 -->
-
-<a id="freud-16-07-0279"></a>
-
-<!-- gw-pages: 106 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 13 -->
-<!-- gw-note-anchor: freud-16-07-0006 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-16-07-0006) l. c., S. 334.
-
-<!-- gw-navigation -->
-[↪](#freud-16-07-0280)
-
-<!-- id: freud-16-07-0280 -->
-
-<a id="freud-16-07-0280"></a>
-
-<!-- gw-pages: 106 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 14 -->
-<!-- gw-note-anchor: freud-16-07-0006 -->
-<!-- gw-note-head: freud-16-07-0279 -->
-<!-- gw-type: note -->
-
-> Obwohl die Vermutung, daß Moses Ägypter war, von den ältesten Zeiten bis zur Gegenwart häufig genug ohne Berufung auf den Namen geäußert wurde.
-
-<!-- gw-navigation -->
-[↩](#freud-16-07-0279)
+Im Jahre 1909 hat O. Rank, damals noch unter meinem Einfluß, auf meine Anregung eine Schrift veröffentlicht, die betitelt ist „Der Mythus von der Geburt des Helden“.[⁴](#freud-16-07-0281) Sie behandelt die Tatsache, daß „fast alle bedeutenden Kulturvölker....... frühzeitig ihre Helden, sagenhaften Könige und Fürsten, Religionsstifter, Dynastie-, Reichs- und Städtegründer, kurz ihre Nationalheroen in Dichtungen und Sagen verherrlicht‘‘ haben. „Besonders haben sie die Geburts- und Jugendgeschichte dieser Personen mit phantastischen Zügen ausgestattet, deren verblüffende Ähnlichkeit, ja teilweise wörtliche Übereinstimmung bei verschiedenen, mitunter weit getrennten und völlig unabhängigen Völkern längst bekannt und vielen Forschern aufgefallen ist.‘‘ Konstruiert man nach dem Vorgang von Rank, etwa in Galtonscher Technik, eine „Durchschnittssage‘‘, welche die wesentlichen Züge all dieser Geschichten heraushebt, so erhält man folgendes Bild:
 
 <!-- id: freud-16-07-0281 -->
 
@@ -185,9 +181,11 @@ Im Jahre 1909 hat O. Rank, damals noch unter meinem Einfluß, auf meine Anregung
 <!-- gw-status: collated -->
 <!-- gw-order: 15 -->
 <!-- gw-note-anchor: freud-16-07-0009 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-07-0009) Fünftes Heft der „Schriften zur angewandten Seelenkunde“, Fr. Deuticke, Wien. Es liegt mir ferne, den Wert der selbständigen Beiträge Ranks zu dieser Arbeit zu verkleinern.
+> [4)](#freud-16-07-0009) Fünftes Heft der „Schriften zur angewandten Seelenkunde“, Fr. Deuticke, Wien. Es liegt mir ferne, den Wert der selbständigen Beiträge Ranks zu dieser Arbeit zu verkleinern.
 
 <!-- id: freud-16-07-0376 -->
 
@@ -319,7 +317,35 @@ Wir gehen von den zwei Familien aus, zwischen denen die Sage das Schicksal des K
 <!-- gw-order: 27 -->
 <!-- gw-type: body -->
 
-Ganz anders ist es im Falle des Moses. Hier ist die erste Familie, sonst die vornehme, bescheiden genug. Er ist das Kind jüdischer Leviten. Die zweite aber, die niedrige Familie, in der sonst der Held aufwächst, ist durch das Königshaus von Ägypten ersetzt; die Prinzessin zieht ihn als ihren eigenen Sohn auf. Diese Abweichung vom Typus hat auf Viele befremdend gewirkt. Ed. Meyer, und andere nach ihm, haben angenommen, die Sage habe ursprünglich anders gelautet: Der Pharao sei durch einen prophetischen Traum[¹](#freud-16-07-0282) gewarnt worden, daß ein Sohn seiner Tochter ihm und dem Reiche Gefahr bringen werde. Er läßt darum das Kind nach seiner Geburt im Nil aussetzen. Aber es wird von jüdischen Leuten gerettet und als ihr Kind aufgezogen. Zufolge von „nationalen Motiven‘, wie Rank es ausdrückt,[²](#freud-16-07-0283) habe die Sage eine Umarbeitung in die uns bekannte Form erfahren.
+Ganz anders ist es im Falle des Moses. Hier ist die erste Familie, sonst die vornehme, bescheiden genug. Er ist das Kind jüdischer Leviten. Die zweite aber, die niedrige Familie, in der sonst der Held aufwächst, ist durch das Königshaus von Ägypten ersetzt; die Prinzessin zieht ihn als ihren eigenen Sohn auf. Diese Abweichung vom Typus hat auf Viele befremdend gewirkt. Ed. Meyer, und andere nach ihm, haben angenommen, die Sage habe ursprünglich anders gelautet: Der Pharao sei durch einen prophetischen Traum[⁵](#freud-16-07-0282) gewarnt worden, daß ein Sohn seiner Tochter ihm und dem Reiche Gefahr bringen werde. Er läßt darum das Kind nach seiner Geburt im Nil aussetzen. Aber es wird von jüdischen Leuten gerettet und als ihr Kind aufgezogen. Zufolge von „nationalen Motiven‘, wie Rank es ausdrückt,[⁶](#freud-16-07-0283) habe die Sage eine Umarbeitung in die uns bekannte Form erfahren.
+
+<!-- id: freud-16-07-0282 -->
+
+<a id="freud-16-07-0282"></a>
+
+<!-- gw-pages: 110 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 28 -->
+<!-- gw-note-anchor: freud-16-07-0021 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [5)](#freud-16-07-0021) Auch im Bericht von Flavius Josephus erwähnt.
+
+<!-- id: freud-16-07-0283 -->
+
+<a id="freud-16-07-0283"></a>
+
+<!-- gw-pages: 110 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 29 -->
+<!-- gw-note-anchor: freud-16-07-0021 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [6)](#freud-16-07-0021) l. c., S. 80, Anmerkung.
 
 <!-- id: freud-16-07-0022 -->
 
@@ -327,7 +353,7 @@ Ganz anders ist es im Falle des Moses. Hier ist die erste Familie, sonst die vor
 
 <!-- gw-pages: 110 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 28 -->
+<!-- gw-order: 30 -->
 <!-- gw-type: body -->
 
 Aber die nächste Überlegung lehrt, daß eine solche ursprüngliche Mosessage, die nicht mehr von den anderen abweicht, nicht bestanden haben kann. Denn die Sage ist entweder ägyptischen oder jüdischen Ursprungs. Der erste Fall schließt sich aus; Ägypter hatten kein Motiv, Moses zu verherrlichen, er war kein Held für sie. Also sollte die Sage im jüdischen Volk geschaffen, d. h. in ihrer bekannten Form an die Person des Führers geknüpft worden sein. Allein dazu war sie ganz ungeeignet, denn was sollte dem Volke eine Sage fruchten, die seinen großen Mann zu einem Volksfremden machte?
@@ -338,34 +364,10 @@ Aber die nächste Überlegung lehrt, daß eine solche ursprüngliche Mosessage, 
 
 <!-- gw-pages: 110,111 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 29 -->
+<!-- gw-order: 31 -->
 <!-- gw-type: body -->
 
 In der Form, in der die Mosessage uns heute vorliegt, bleibt sie in bemerkenswerter Weise hinter ihren geheimen Absichten zurück. Wenn Moses kein Königssprosse ist, so kann ihn die Sage nicht zum Helden stempeln; wenn er ein Judenkind bleibt, hat sie nichts zu seiner Erhöhung getan. Nur ein Stückchen des ganzen Mythus bleibt wirksam, die Versicherung, daß das Kind starken äußeren Gewalten zum Trotz sich erhalten hat, und diesen Zug hat denn auch die Kindheitsgeschichte Jesu wiederholt, in der König Herodes die Rolle des Pharao übernimmt. Es steht uns dann wirklich frei anzunehmen, daß irgend ein später, ungeschickter Bearbeiter des Sagenstoffes sich veranlaßt fand, etwas der klassischen, den Helden auszeichnenden, Aussetzungssage Ähnliches bei seinem Helden Moses unterzubringen, was wegen der besonderen Verhältnisse des Falles zu ihm nicht passen konnte.
-
-<!-- id: freud-16-07-0282 -->
-
-<a id="freud-16-07-0282"></a>
-
-<!-- gw-pages: 110 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 30 -->
-<!-- gw-note-anchor: freud-16-07-0021 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-16-07-0021) Auch im Bericht von Flavius Josephus erwähnt.
-
-<!-- id: freud-16-07-0283 -->
-
-<a id="freud-16-07-0283"></a>
-
-<!-- gw-pages: 110 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 31 -->
-<!-- gw-note-anchor: freud-16-07-0021 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-16-07-0021) l. c., S. 80, Anmerkung.
 
 <!-- id: freud-16-07-0024 -->
 
@@ -409,7 +411,7 @@ Die Abweichung der Mosessage von allen anderen ihrer Art konnte aber auf eine Be
 <!-- gw-order: 35 -->
 <!-- gw-type: body -->
 
-Wir haben diese kleine Untersuchung in der Erwartung unternommen, aus ihr ein zweites, neues Argument für die Vermutung zu gewinnen, daß Moses ein Ägypter war. Wir haben gehört, daß das erste Argument, das aus dem Namen, auf Viele keinen entscheidenden Eindruck gemacht hat.[¹](#freud-16-07-0284) Man muß darauf vorbereitet sein, daß das neue Argument, aus der Analyse der Aussetzungssage, kein besseres Glück haben wird. Die Einwendungen werden wohl lauten, daß die Verhältnisse der Bildung und Umgestaltung von Sagen doch zu undurchsichtig sind, um einen Schluß wie den unsrigen zu rechtfertigen, und daß die Traditionen über die Heldengestalt Moses in ihrer Verworrenheit, ihren Widersprüchen, mit den unverkennbaren Anzeichen von jahrhundertelang fortgesetzter tendenziöser Umarbeitung und Überlagerung alle Bemühungen vereiteln müssen, den Kern von historischer Wahrheit dahinter ans Licht zu bringen. Ich selbst teile diese ablehnende Einstellung nicht, aber ich bin auch nicht imstande, sie zurückzuweisen.
+Wir haben diese kleine Untersuchung in der Erwartung unternommen, aus ihr ein zweites, neues Argument für die Vermutung zu gewinnen, daß Moses ein Ägypter war. Wir haben gehört, daß das erste Argument, das aus dem Namen, auf Viele keinen entscheidenden Eindruck gemacht hat.[⁷](#freud-16-07-0284) Man muß darauf vorbereitet sein, daß das neue Argument, aus der Analyse der Aussetzungssage, kein besseres Glück haben wird. Die Einwendungen werden wohl lauten, daß die Verhältnisse der Bildung und Umgestaltung von Sagen doch zu undurchsichtig sind, um einen Schluß wie den unsrigen zu rechtfertigen, und daß die Traditionen über die Heldengestalt Moses in ihrer Verworrenheit, ihren Widersprüchen, mit den unverkennbaren Anzeichen von jahrhundertelang fortgesetzter tendenziöser Umarbeitung und Überlagerung alle Bemühungen vereiteln müssen, den Kern von historischer Wahrheit dahinter ans Licht zu bringen. Ich selbst teile diese ablehnende Einstellung nicht, aber ich bin auch nicht imstande, sie zurückzuweisen.
 
 <!-- id: freud-16-07-0284 -->
 
@@ -419,9 +421,11 @@ Wir haben diese kleine Untersuchung in der Erwartung unternommen, aus ihr ein zw
 <!-- gw-status: collated -->
 <!-- gw-order: 36 -->
 <!-- gw-note-anchor: freud-16-07-0027 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0027) So sagt z. B. Ed. Meyer: Die Mosessagen und die Leviten, Berliner Sitzber. 1905: „Der Name Mose ist wahrscheinlich, der Name Pinchas in dem Priestergeschlecht von Silo... zweifellos ägyptisch. Das beweist natürlich nicht, daß diese Geschlechter ägyptischen Ursprungs waren, wohl aber, daß sie Beziehungen zu Ägypten hatten“. 651). Man kann freilich fragen, an welche Art von Beziehungen man dabei denken soll.
+> [7)](#freud-16-07-0027) So sagt z. B. Ed. Meyer: Die Mosessagen und die Leviten, Berliner Sitzber. 1905: „Der Name Mose ist wahrscheinlich, der Name Pinchas in dem Priestergeschlecht von Silo... zweifellos ägyptisch. Das beweist natürlich nicht, daß diese Geschlechter ägyptischen Ursprungs waren, wohl aber, daß sie Beziehungen zu Ägypten hatten“ (S. 651). Man kann freilich fragen, an welche Art von Beziehungen man dabei denken soll.
 
 <!-- id: freud-16-07-0028 -->
 
@@ -465,7 +469,7 @@ Wenn nicht mehr Sicherheit zu erreichen war, warum habe ich diese Untersuchung �
 <!-- gw-order: 40 -->
 <!-- gw-type: body -->
 
-In einem früheren Beitrag zu dieser Zeitschrift[¹](#freud-16-07-0286) habe ich die Vermutung, daß der Mann Moses, der Befreier und Gesetzgeber des jüdischen Volkes, kein Jude, sondern ein Ägypter war, durch ein neues Argument zu bekräftigen versucht. Daß sein Name aus dem ägyptischen Sprachschatz stammt, war längst bemerkt, wenn auch nicht entsprechend gewürdigt worden; ich habe hinzugefügt, daß die Deutung des an Moses geknüpften Aussetzungsmythus zum Schluß nötige, er sei ein Ägypter gewesen, den das Bedürfnis eines Volkes zum Juden machen wollte. An Ende meines Aufsatzes habe ich gesagt, daß sich wichtige und weittragende Folgerungen aus der Annahme ableiten, daß Moses ein Ägypter gewesen sei; ich sei aber nicht bereit, öffentlich für diese einzutreten, denn sie ruhen nur auf psychologischen Wahrscheinlichkeiten und entbehren eines objektiven Beweises. Je bedeutsamer die so gewonnenen Einsichten sind, desto stärker verspüre man die Warnung, sie nicht ohne sichere Begründung dem kritischen Angriff der Umwelt auszusetzen, gleichsam wie ein ehernes Bild auf tönernen Füßen. Keine noch so verführerische Wahrscheinlichkeit schütze vor Irrtum; selbst wenn alle Teile eines Problems sich einzuordnen scheinen wie die Stücke eines Zusammenlegspieles, müßte man daran denken, daß das Wahrscheinliche nicht notwendig das Wahre sei und die Wahrheit nicht immer wahrscheinlich. Und endlich sei es nicht verlockend, den Scholastikern und Talmudisten angereiht zu werden, die es befriedigt, ihren Scharfsinn spielen zu lassen, gleichgültig dagegen, wie fremd der Wirklichkeit ihre Behauptung sein mag.
+In einem früheren Beitrag zu dieser Zeitschrift[⁸](#freud-16-07-0286) habe ich die Vermutung, daß der Mann Moses, der Befreier und Gesetzgeber des jüdischen Volkes, kein Jude, sondern ein Ägypter war, durch ein neues Argument zu bekräftigen versucht. Daß sein Name aus dem ägyptischen Sprachschatz stammt, war längst bemerkt, wenn auch nicht entsprechend gewürdigt worden; ich habe hinzugefügt, daß die Deutung des an Moses geknüpften Aussetzungsmythus zum Schluß nötige, er sei ein Ägypter gewesen, den das Bedürfnis eines Volkes zum Juden machen wollte. An Ende meines Aufsatzes habe ich gesagt, daß sich wichtige und weittragende Folgerungen aus der Annahme ableiten, daß Moses ein Ägypter gewesen sei; ich sei aber nicht bereit, öffentlich für diese einzutreten, denn sie ruhen nur auf psychologischen Wahrscheinlichkeiten und entbehren eines objektiven Beweises. Je bedeutsamer die so gewonnenen Einsichten sind, desto stärker verspüre man die Warnung, sie nicht ohne sichere Begründung dem kritischen Angriff der Umwelt auszusetzen, gleichsam wie ein ehernes Bild auf tönernen Füßen. Keine noch so verführerische Wahrscheinlichkeit schütze vor Irrtum; selbst wenn alle Teile eines Problems sich einzuordnen scheinen wie die Stücke eines Zusammenlegspieles, müßte man daran denken, daß das Wahrscheinliche nicht notwendig das Wahre sei und die Wahrheit nicht immer wahrscheinlich. Und endlich sei es nicht verlockend, den Scholastikern und Talmudisten angereiht zu werden, die es befriedigt, ihren Scharfsinn spielen zu lassen, gleichgültig dagegen, wie fremd der Wirklichkeit ihre Behauptung sein mag.
 
 <!-- id: freud-16-07-0286 -->
 
@@ -475,9 +479,11 @@ In einem früheren Beitrag zu dieser Zeitschrift[¹](#freud-16-07-0286) habe ich
 <!-- gw-status: collated -->
 <!-- gw-order: 41 -->
 <!-- gw-note-anchor: freud-16-07-0030 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0030) Imago, Bd. XXIII, 1937, Heft 1: „Moses ein Ägypter“.
+> [8)](#freud-16-07-0030) Imago, Bd. XXIII, 1937, Heft 1: „Moses ein Ägypter“.
 
 <!-- id: freud-16-07-0031 -->
 
@@ -510,18 +516,7 @@ Ungeachtet dieser Bedenken, die heute so schwer wiegen wie damals, ist aus dem W
 <!-- gw-order: 44 -->
 <!-- gw-type: body -->
 
-Wenn also Moses ein Ägypter war —, so ist der erste Gewinn aus dieser Annahme eine neue, schwer zu beantwortende Rätselfrage. Wenn ein Volk oder ein Stamm[¹](#freud-16-07-0287) sich zu einer großen Unternehmung anschickt, so ist nichts anderes zu erwarten, als daß einer von den Volksgenossen sich zum Führer aufwirft oder zu dieser Rolle durch Wahl bestimmt wird. Aber was einen vornehmen Ägypter — vielleicht Prinz, Priester, hoher Beamter — bewegen sollte, sich an die Spitze eines Haufens von eingewanderten, kulturell rückständigen Fremdlingen zu stellen und mit ihnen das Land zu verlassen, das ist nicht leicht zu erraten. Die bekannte Verachtung des Ägypters für ein ihm fremdes Volkstum macht einen solchen Vorgang besonders unwahrscheinlich. Ja, ich möchte glauben, gerade darum haben selbst Historiker, die den Namen als ägyptisch erkannten und dem Mann alle Weisheit Ägyptens zuschrieben, die naheliegende Möglichkeit nicht aufnehmen wollen, daß Moses ein Ägypter war.
-
-<!-- id: freud-16-07-0034 -->
-
-<a id="freud-16-07-0034"></a>
-
-<!-- gw-pages: 115,116 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 45 -->
-<!-- gw-type: body -->
-
-Zu dieser ersten Schwierigkeit kommt bald eine zweite hinzu. Wir dürfen nicht vergessen, daß Moses nicht nur der politische Führer der in Ägypten ansässigen Juden war, er war auch ihr Gesetzgeber, Erzieher, und zwang sie in den Dienst einer neuen Religion, die noch heute nach ihm die mosaische genannt wird. Aber kommt ein einzelner Mensch so leicht dazu, eine neue Religion zu schaffen? Und wenn jemand die Religion eines anderen beeinflussen will, ist es nicht das natürlichste, daß er ihn zu seiner eigenen Religion bekehrt? Das Judenvolk in Ägypten war sicherlich nicht ohne irgend eine Form von Religion, und wenn Moses, der ihm eine neue gegeben, ein Ägypter war, so ist die Vermutung nicht abzuweisen, daß die andere, neue Religion die ägyptische war.
+Wenn also Moses ein Ägypter war —, so ist der erste Gewinn aus dieser Annahme eine neue, schwer zu beantwortende Rätselfrage. Wenn ein Volk oder ein Stamm[⁹](#freud-16-07-0287) sich zu einer großen Unternehmung anschickt, so ist nichts anderes zu erwarten, als daß einer von den Volksgenossen sich zum Führer aufwirft oder zu dieser Rolle durch Wahl bestimmt wird. Aber was einen vornehmen Ägypter — vielleicht Prinz, Priester, hoher Beamter — bewegen sollte, sich an die Spitze eines Haufens von eingewanderten, kulturell rückständigen Fremdlingen zu stellen und mit ihnen das Land zu verlassen, das ist nicht leicht zu erraten. Die bekannte Verachtung des Ägypters für ein ihm fremdes Volkstum macht einen solchen Vorgang besonders unwahrscheinlich. Ja, ich möchte glauben, gerade darum haben selbst Historiker, die den Namen als ägyptisch erkannten und dem Mann alle Weisheit Ägyptens zuschrieben, die naheliegende Möglichkeit nicht aufnehmen wollen, daß Moses ein Ägypter war.
 
 <!-- id: freud-16-07-0287 -->
 
@@ -529,11 +524,24 @@ Zu dieser ersten Schwierigkeit kommt bald eine zweite hinzu. Wir dürfen nicht v
 
 <!-- gw-pages: 115 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 46 -->
+<!-- gw-order: 45 -->
 <!-- gw-note-anchor: freud-16-07-0033 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0033) Wir haben keine Vorstellung davon, um welche Zahlen es sich beim Auszug aus Ägypten handelt.
+> [9)](#freud-16-07-0033) Wir haben keine Vorstellung davon, um welche Zahlen es sich beim Auszug aus Ägypten handelt.
+
+<!-- id: freud-16-07-0034 -->
+
+<a id="freud-16-07-0034"></a>
+
+<!-- gw-pages: 115,116 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 46 -->
+<!-- gw-type: body -->
+
+Zu dieser ersten Schwierigkeit kommt bald eine zweite hinzu. Wir dürfen nicht vergessen, daß Moses nicht nur der politische Führer der in Ägypten ansässigen Juden war, er war auch ihr Gesetzgeber, Erzieher, und zwang sie in den Dienst einer neuen Religion, die noch heute nach ihm die mosaische genannt wird. Aber kommt ein einzelner Mensch so leicht dazu, eine neue Religion zu schaffen? Und wenn jemand die Religion eines anderen beeinflussen will, ist es nicht das natürlichste, daß er ihn zu seiner eigenen Religion bekehrt? Das Judenvolk in Ägypten war sicherlich nicht ohne irgend eine Form von Religion, und wenn Moses, der ihm eine neue gegeben, ein Ägypter war, so ist die Vermutung nicht abzuweisen, daß die andere, neue Religion die ägyptische war.
 
 <!-- id: freud-16-07-0035 -->
 
@@ -599,18 +607,7 @@ Eine merkwürdige Tatsache der ägyptischen Religionsgeschichte, die erst spät 
 <!-- gw-order: 52 -->
 <!-- gw-type: body -->
 
-In der glorreichen 18ten Dynastie, unter der Ägypten zuerst ein Weltreich wurde, kam um das Jahr 1375 v. Chr. ein junger Pharao auf den Thron, der zuerst Amenhotep (IV.) hieß wie sein Vater, später aber seinen Namen änderte, und nicht bloß seinen Namen. Dieser König unternahm es, seinen Ägyptern eine neue Religion aufzudrängen, die ihren jahrtausendealten Traditionen und all ihren vertrauten Lebensgewohnheiten zuwiderlief. Es war ein strenger Monotheismus, der erste Versuch dieser Art in der Weltgeschichte, soweit unsere Kenntnis reicht, und mit dem Glauben an einen einzigen Gott wurde wie unvermeidlich die religiöse Intoleranz geboren, die dem Altertum vorher — und noch lange nachher — fremd geblieben. Aber die Regierung Amenhoteps dauerte nur 17 Jahre; sehr bald nach seinem 1358 erfolgten Tode war die neue Religion hinweggefegt, das Andenken des ketzerischen Königs geächtet worden. Aus dem Trümmerfeld der neuen Residenz, die er erbaut und seinem Gott geweiht hatte, und aus den Inschriften in den zu ihr gehörigen Felsgräbern rührt das wenige her, was wir über ihn wissen. Alles, was wir über diese merkwürdige, ja einzigartige Persönlichkeit erfahren können, ist des höchsten Interesses würdig.[¹](#freud-16-07-0288)
-
-<!-- id: freud-16-07-0041 -->
-
-<a id="freud-16-07-0041"></a>
-
-<!-- gw-pages: 118,119 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 53 -->
-<!-- gw-type: body -->
-
-Alles Neue muß seine Vorbereitungen und Vorbedingungen in Früherem haben. Die Ursprünge des ägyptischen Monotheismus lassen sich mit einiger Sicherheit ein Stück weit zurückverfolgen.[²](#freud-16-07-0289) In ‚der Priesterschule des Sonnentempels zu On (Heliopolis) waren seit längerer Zeit Tendenzen tätig, um die Vorstellung eines universellen Gottes zu entwickeln und die ethische Seite seines Wesens zu betonen. Maat, die Göttin der Wahrheit, Ordnung, Gerechtigkeit war eine Tochter des Sonnengottes Re. Schon unter Amenhotep III., dem Vater und Vorgänger des Reformators, nahm die Verehrung des Sonnengottes einen neuen Aufschwung, wahrscheinlich in Gegnerschaft zum übermächtig gewordenen Amon von Theben. Ein uralter Name des Sonnengottes Aton oder Atum wurde neu hervorgeholt und in dieser Atonreligion fand der junge König eine Bewegung vor, die er nicht erst zu erwecken brauchte, der er sich anschließen konnte.
+In der glorreichen 18ten Dynastie, unter der Ägypten zuerst ein Weltreich wurde, kam um das Jahr 1375 v. Chr. ein junger Pharao auf den Thron, der zuerst Amenhotep (IV.) hieß wie sein Vater, später aber seinen Namen änderte, und nicht bloß seinen Namen. Dieser König unternahm es, seinen Ägyptern eine neue Religion aufzudrängen, die ihren jahrtausendealten Traditionen und all ihren vertrauten Lebensgewohnheiten zuwiderlief. Es war ein strenger Monotheismus, der erste Versuch dieser Art in der Weltgeschichte, soweit unsere Kenntnis reicht, und mit dem Glauben an einen einzigen Gott wurde wie unvermeidlich die religiöse Intoleranz geboren, die dem Altertum vorher — und noch lange nachher — fremd geblieben. Aber die Regierung Amenhoteps dauerte nur 17 Jahre; sehr bald nach seinem 1358 erfolgten Tode war die neue Religion hinweggefegt, das Andenken des ketzerischen Königs geächtet worden. Aus dem Trümmerfeld der neuen Residenz, die er erbaut und seinem Gott geweiht hatte, und aus den Inschriften in den zu ihr gehörigen Felsgräbern rührt das wenige her, was wir über ihn wissen. Alles, was wir über diese merkwürdige, ja einzigartige Persönlichkeit erfahren können, ist des höchsten Interesses würdig.[¹⁰](#freud-16-07-0288)
 
 <!-- id: freud-16-07-0288 -->
 
@@ -618,11 +615,24 @@ Alles Neue muß seine Vorbereitungen und Vorbedingungen in Früherem haben. Die 
 
 <!-- gw-pages: 118 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 54 -->
+<!-- gw-order: 53 -->
 <!-- gw-note-anchor: freud-16-07-0040 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0040) „The first individual in human history‘ nennt ihn Breasted.
+> [10)](#freud-16-07-0040) „The first individual in human history‘ nennt ihn Breasted.
+
+<!-- id: freud-16-07-0041 -->
+
+<a id="freud-16-07-0041"></a>
+
+<!-- gw-pages: 118,119 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 54 -->
+<!-- gw-type: body -->
+
+Alles Neue muß seine Vorbereitungen und Vorbedingungen in Früherem haben. Die Ursprünge des ägyptischen Monotheismus lassen sich mit einiger Sicherheit ein Stück weit zurückverfolgen.[¹¹](#freud-16-07-0289) In ‚der Priesterschule des Sonnentempels zu On (Heliopolis) waren seit längerer Zeit Tendenzen tätig, um die Vorstellung eines universellen Gottes zu entwickeln und die ethische Seite seines Wesens zu betonen. Maat, die Göttin der Wahrheit, Ordnung, Gerechtigkeit war eine Tochter des Sonnengottes Re. Schon unter Amenhotep III., dem Vater und Vorgänger des Reformators, nahm die Verehrung des Sonnengottes einen neuen Aufschwung, wahrscheinlich in Gegnerschaft zum übermächtig gewordenen Amon von Theben. Ein uralter Name des Sonnengottes Aton oder Atum wurde neu hervorgeholt und in dieser Atonreligion fand der junge König eine Bewegung vor, die er nicht erst zu erwecken brauchte, der er sich anschließen konnte.
 
 <!-- id: freud-16-07-0289 -->
 
@@ -632,9 +642,11 @@ Alles Neue muß seine Vorbereitungen und Vorbedingungen in Früherem haben. Die 
 <!-- gw-status: collated -->
 <!-- gw-order: 55 -->
 <!-- gw-note-anchor: freud-16-07-0041 -->
+<!-- gw-note-number: 11 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-07-0041) Das Nachfolgende hauptsächlich nach den Darstellungen von J. H. Breasted in seiner „History of Egypt‘‘, 1906, sowie in „The Dawn of Conscience“, 1934, und den entsprechenden Abschnitten in „The Cambridge Ancient History“, Vol. II.
+> [11)](#freud-16-07-0041) Das Nachfolgende hauptsächlich nach den Darstellungen von J. H. Breasted in seiner „History of Egypt‘‘, 1906, sowie in „The Dawn of Conscience“, 1934, und den entsprechenden Abschnitten in „The Cambridge Ancient History“, Vol. II.
 
 <!-- id: freud-16-07-0042 -->
 
@@ -645,18 +657,7 @@ Alles Neue muß seine Vorbereitungen und Vorbedingungen in Früherem haben. Die 
 <!-- gw-order: 56 -->
 <!-- gw-type: body -->
 
-Die politischen Verhältnisse Ägyptens hatten um diese Zeit begonnen, die ägyptische Religion nachhaltig zu beeinflussen. Durch die Waffentaten des großen Eroberers Thotmes III. war Ägypten eine Weltmacht geworden, im Süden war Nubien, im Norden Palästina, Syrien und ein Stück von Mesopotamien zum Reich hinzugekommen. Dieser Imperialismus spiegelte sich nun in der Religion als Universalismus und Monotheismus. Da die Fürsorge des Pharao jetzt außer Ägypten auch Nubien und Syrien umfaßte, mußte auch die Gottheit ihre nationale Beschränkung aufgeben, und wie der Pharao der einzige und unumschränkte Herrscher der dem Ägypter bekannten Welt war, so mußte wohl auch die neue Gottheit der Ägypter werden. Zudem war es natürlich, daß mit der Erweiterung der Reichsgrenzen Ägypten für ausländische Einflüsse zugänglicher wurde; manche der königlichen Frauen[¹](#freud-16-07-0291) waren asiatische Prinzessinnen und möglicherweise waren selbst direkte Anregungen zum Monotheismus aus Syrien eingedrungen.
-
-<!-- id: freud-16-07-0043 -->
-
-<a id="freud-16-07-0043"></a>
-
-<!-- gw-pages: 119,120 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 57 -->
-<!-- gw-type: body -->
-
-Amenhotep hat seinen Anschluß an den Sonnenkult von On niemals verleugnet. In den zwei Hymnen an den Aton, die uns durch die Inschriften in den Felsgräbern erhalten geblieben sind und wahrscheinlich von ihm selbst gedichtet wurden, preist er die Sonne als Schöpfer und Erhalter alles Lebenden in und außerhalb Ägyptens mit einer Inbrunst, wie sie erst viele Jahrhunderte später in den Psalmen zu Ehren des jüdischen Gottes Jahve wiederkehrt. Er begnügte sich aber nicht mit dieser erstaunlichen Vorwegnahme der wissenschaftlichen Erkenntnis von der Wirkung der Sonnenstrahlung. Es ist kein Zweifel, daß er einen Schritt weiter ging, daß er die Sonne nicht als materielles Objekt verehrte, sondern als Symbol eines göttlichen Wesens, dessen Energie sich in ihren Strahlen kundgab.[¹](#freud-16-07-0292)
+Die politischen Verhältnisse Ägyptens hatten um diese Zeit begonnen, die ägyptische Religion nachhaltig zu beeinflussen. Durch die Waffentaten des großen Eroberers Thotmes III. war Ägypten eine Weltmacht geworden, im Süden war Nubien, im Norden Palästina, Syrien und ein Stück von Mesopotamien zum Reich hinzugekommen. Dieser Imperialismus spiegelte sich nun in der Religion als Universalismus und Monotheismus. Da die Fürsorge des Pharao jetzt außer Ägypten auch Nubien und Syrien umfaßte, mußte auch die Gottheit ihre nationale Beschränkung aufgeben, und wie der Pharao der einzige und unumschränkte Herrscher der dem Ägypter bekannten Welt war, so mußte wohl auch die neue Gottheit der Ägypter werden. Zudem war es natürlich, daß mit der Erweiterung der Reichsgrenzen Ägypten für ausländische Einflüsse zugänglicher wurde; manche der königlichen Frauen[¹²](#freud-16-07-0291) waren asiatische Prinzessinnen und möglicherweise waren selbst direkte Anregungen zum Monotheismus aus Syrien eingedrungen.
 
 <!-- id: freud-16-07-0291 -->
 
@@ -664,22 +665,24 @@ Amenhotep hat seinen Anschluß an den Sonnenkult von On niemals verleugnet. In d
 
 <!-- gw-pages: 119 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 58 -->
+<!-- gw-order: 57 -->
 <!-- gw-note-anchor: freud-16-07-0042 -->
+<!-- gw-note-number: 12 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0042) Vielleicht selbst Amenhoteps geliebte Gemahlin Nofretete.
+> [12)](#freud-16-07-0042) Vielleicht selbst Amenhoteps geliebte Gemahlin Nofretete.
 
-<!-- id: freud-16-07-0044 -->
+<!-- id: freud-16-07-0043 -->
 
-<a id="freud-16-07-0044"></a>
+<a id="freud-16-07-0043"></a>
 
-<!-- gw-pages: 120,121 -->
+<!-- gw-pages: 119,120 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 59 -->
+<!-- gw-order: 58 -->
 <!-- gw-type: body -->
 
-Wir werden dem König aber nicht gerecht, wenn wir ihn nur als den Anhänger und Förderer einer schon vor ihm bestehenden Atonreligion betrachten. Seine Tätigkeit war weit eingreifender. Er brachte etwas Neues hinzu, wodurch die Lehre vom universellen Gott erst zum Monotheismus wurde, das Moment der Ausschließlichkeit. In einer seiner Hymnen wird es direkt ausgesagt: „O Du einziger Gott, neben dem kein anderer ist.“[²](#freud-16-07-0293) Und wir wollen nicht vergessen, daß für die Würdigung der neuen Lehre die Kenntnis ihres positiven Inhalts allein nicht genügt; beinahe ebenso wichtig ist ihre negative Seite, die Kenntnis dessen, was sie verwirft. Es wäre auch irrtümlich anzunehmen, daß die neue Religion mit einem Schlage fertig und voll gerüstet ins Leben gerufen wurde wie Athene aus dem Haupt des Zeus. Vielmehr spricht alles dafür, daß sie während der Regierung Amenhoteps allmählich erstarkte zu immer größerer Klarheit, Konsequenz, Schroffheit und Unduldsamkeit. Wahrscheinlich vollzog sich diese Entwicklung unter dem Einfluß der heftigen Gegnerschaft, die sich unter den Priestern des Amon gegen die Reform des Königs erhob. Im sechsten Jahre der Regierung Amenhoteps war die Verfeindung soweit gediehen, daß der König seinen Namen änderte, von dem der nun verpönte Gottesname Amon ein Teil war. Er nannte sich anstatt ‚Amenhotep jetzt Ikhnaton.[¹](#freud-16-07-0294) Aber nicht nur aus seinem Namen tilgte er den des verhaßten Gottes aus, sondern auch aus allen Inschriften und selbst dort, wo er sich im Namen seines Vaters Amenhotep III. fand. Bald nach der Namensänderung verließ Ikhnaton das von Amon beherrschte Theben und erbaute sich stromabwärts eine neue Residenz, die er Akhetaton (Horizont des Aton) nannte. Ihre Trümmerstätte heißt heute Tell-el-Amarna.[²](#freud-16-07-0295)
+Amenhotep hat seinen Anschluß an den Sonnenkult von On niemals verleugnet. In den zwei Hymnen an den Aton, die uns durch die Inschriften in den Felsgräbern erhalten geblieben sind und wahrscheinlich von ihm selbst gedichtet wurden, preist er die Sonne als Schöpfer und Erhalter alles Lebenden in und außerhalb Ägyptens mit einer Inbrunst, wie sie erst viele Jahrhunderte später in den Psalmen zu Ehren des jüdischen Gottes Jahve wiederkehrt. Er begnügte sich aber nicht mit dieser erstaunlichen Vorwegnahme der wissenschaftlichen Erkenntnis von der Wirkung der Sonnenstrahlung. Es ist kein Zweifel, daß er einen Schritt weiter ging, daß er die Sonne nicht als materielles Objekt verehrte, sondern als Symbol eines göttlichen Wesens, dessen Energie sich in ihren Strahlen kundgab.[¹³](#freud-16-07-0292)
 
 <!-- id: freud-16-07-0292 -->
 
@@ -687,11 +690,24 @@ Wir werden dem König aber nicht gerecht, wenn wir ihn nur als den Anhänger und
 
 <!-- gw-pages: 120 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 60 -->
+<!-- gw-order: 59 -->
 <!-- gw-note-anchor: freud-16-07-0043 -->
+<!-- gw-note-number: 13 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0043) Breasted, History of Egypt, S. 360: „But however evident the Heliopolitan origin of the new state religion might be, it was not merely sun-worship; the word Aton was employed in the place of the old word for ‚god‘ (nuter) and the god is clearly distinguished from the material sun.‘ „It is evident that what the king was deifying was the force, by which the Sun made itself felt on earth“ (Dawn of Conscience, S. 279) — ähnlich das Urteil über eine Formel zu Ehren des Gottes bei A. Erman (Die Ägyptische Religion, 1905): „es sind... Worte, die möglichst abstrakt ausdrücken sollen, daß man nicht das Gestirn selbst verehrt, sondern das Wesen, das sich in ihm offenbart.‘
+> [13)](#freud-16-07-0043) Breasted, History of Egypt, S. 360: „But however evident the Heliopolitan origin of the new state religion might be, it was not merely sun-worship; the word Aton was employed in the place of the old word for ‚god‘ (nuter) and the god is clearly distinguished from the material sun.‘ „It is evident that what the king was deifying was the force, by which the Sun made itself felt on earth“ (Dawn of Conscience, S. 279) — ähnlich das Urteil über eine Formel zu Ehren des Gottes bei A. Erman (Die Ägyptische Religion, 1905): „es sind... Worte, die möglichst abstrakt ausdrücken sollen, daß man nicht das Gestirn selbst verehrt, sondern das Wesen, das sich in ihm offenbart.‘
+
+<!-- id: freud-16-07-0044 -->
+
+<a id="freud-16-07-0044"></a>
+
+<!-- gw-pages: 120,121 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 60 -->
+<!-- gw-type: body -->
+
+Wir werden dem König aber nicht gerecht, wenn wir ihn nur als den Anhänger und Förderer einer schon vor ihm bestehenden Atonreligion betrachten. Seine Tätigkeit war weit eingreifender. Er brachte etwas Neues hinzu, wodurch die Lehre vom universellen Gott erst zum Monotheismus wurde, das Moment der Ausschließlichkeit. In einer seiner Hymnen wird es direkt ausgesagt: „O Du einziger Gott, neben dem kein anderer ist.“[¹⁴](#freud-16-07-0293) Und wir wollen nicht vergessen, daß für die Würdigung der neuen Lehre die Kenntnis ihres positiven Inhalts allein nicht genügt; beinahe ebenso wichtig ist ihre negative Seite, die Kenntnis dessen, was sie verwirft. Es wäre auch irrtümlich anzunehmen, daß die neue Religion mit einem Schlage fertig und voll gerüstet ins Leben gerufen wurde wie Athene aus dem Haupt des Zeus. Vielmehr spricht alles dafür, daß sie während der Regierung Amenhoteps allmählich erstarkte zu immer größerer Klarheit, Konsequenz, Schroffheit und Unduldsamkeit. Wahrscheinlich vollzog sich diese Entwicklung unter dem Einfluß der heftigen Gegnerschaft, die sich unter den Priestern des Amon gegen die Reform des Königs erhob. Im sechsten Jahre der Regierung Amenhoteps war die Verfeindung soweit gediehen, daß der König seinen Namen änderte, von dem der nun verpönte Gottesname Amon ein Teil war. Er nannte sich anstatt ‚Amenhotep jetzt Ikhnaton.[¹⁵](#freud-16-07-0294) Aber nicht nur aus seinem Namen tilgte er den des verhaßten Gottes aus, sondern auch aus allen Inschriften und selbst dort, wo er sich im Namen seines Vaters Amenhotep III. fand. Bald nach der Namensänderung verließ Ikhnaton das von Amon beherrschte Theben und erbaute sich stromabwärts eine neue Residenz, die er Akhetaton (Horizont des Aton) nannte. Ihre Trümmerstätte heißt heute Tell-el-Amarna.[¹⁶](#freud-16-07-0295)
 
 <!-- id: freud-16-07-0293 -->
 
@@ -701,20 +717,11 @@ Wir werden dem König aber nicht gerecht, wenn wir ihn nur als den Anhänger und
 <!-- gw-status: collated -->
 <!-- gw-order: 61 -->
 <!-- gw-note-anchor: freud-16-07-0044 -->
+<!-- gw-note-number: 14 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-07-0044) l. c. History of Egypt, S. 374.
-
-<!-- id: freud-16-07-0045 -->
-
-<a id="freud-16-07-0045"></a>
-
-<!-- gw-pages: 121,122 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 62 -->
-<!-- gw-type: body -->
-
-Die Verfolgung des Königs traf Amon am härtesten, aber nicht ihn allein. Überall im Reiche wurden die Tempel geschlossen, der Gottesdienst untersagt, die Tempelgüter beschlagnahmt. Ja, der Eifer des Königs ging so weit, daß er die alten Denkmäler untersuchen ließ, um das Wort „Gott‘‘ in ihnen auszumerzen, wenn es in der Mehrzahl gebraucht war.[³](#freud-16-07-0296) Es ist nicht zu verwundern, daß diese Maßnahmen Ikhnatons eine Stimmung fanatischer Rachsucht bei der unterdrückten Priesterschaft und beim unbefriedigten Volk hervorriefen, die sich nach des Königs Tode frei betätigen konnte. Die Atonreligion war nicht populär geworden, war wahrscheinlich auf einen kleinen Kreis um seine Person beschränkt geblieben. Der Ausgang Ikhnatons bleibt für uns in Dunkel gehüllt. Wir hören von einigen kurzlebigen, schattenhaften Nachfolgern aus seiner Familie. Schon sein Schwiegersohn Tutankhaton wurde genötigt, nach Theben zurückzukehren und in seinem Namen den Gott Aton durch Amon zu ersetzen. Dann folgte eine Zeit der Anarchie, bis es dem Feldherrn Haremhab 1350 gelang, die Ordnung wiederherzustellen. Die glorreiche 18te Dynastie war erloschen, gleichzeitig deren Eroberungen in Nubien und Asien verloren gegangen. In dieser trüben Zwischenzeit waren die alten Religionen Ägyptens wieder eingesetzt worden. Die Atonreligion war abgetan, die Residenz Ikhnatons zerstört und geplündert, sein Andenken als das eines Verbrechers geächtet.
+> [14)](#freud-16-07-0044) l. c. History of Egypt, S. 374.
 
 <!-- id: freud-16-07-0294 -->
 
@@ -722,11 +729,13 @@ Die Verfolgung des Königs traf Amon am härtesten, aber nicht ihn allein. Über
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 63 -->
+<!-- gw-order: 62 -->
 <!-- gw-note-anchor: freud-16-07-0044 -->
+<!-- gw-note-number: 15 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0044) Ich folge bei diesem Namen der englischen Schreibart (sonst Akhenaton). Der neue Name des Königs bedeutet ungefähr dasselbe wie sein früherer: Der Gott ist zufrieden. Vgl. unser Gotthold, Gottfried.
+> [15)](#freud-16-07-0044) Ich folge bei diesem Namen der englischen Schreibart (sonst Akhenaton). Der neue Name des Königs bedeutet ungefähr dasselbe wie sein früherer: Der Gott ist zufrieden. Vgl. unser Gotthold, Gottfried.
 
 <!-- id: freud-16-07-0295 -->
 
@@ -734,11 +743,24 @@ Die Verfolgung des Königs traf Amon am härtesten, aber nicht ihn allein. Über
 
 <!-- gw-pages: 121 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 64 -->
+<!-- gw-order: 63 -->
 <!-- gw-note-anchor: freud-16-07-0044 -->
+<!-- gw-note-number: 16 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-07-0044) Dort wurde 1887 die für die Geschichtskenntnis so wichtige Korrespondenz der ägyptischen Könige mit den Freunden und Vasallen in Asien gefunden.
+> [16)](#freud-16-07-0044) Dort wurde 1887 die für die Geschichtskenntnis so wichtige Korrespondenz der ägyptischen Könige mit den Freunden und Vasallen in Asien gefunden.
+
+<!-- id: freud-16-07-0045 -->
+
+<a id="freud-16-07-0045"></a>
+
+<!-- gw-pages: 121,122 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 64 -->
+<!-- gw-type: body -->
+
+Die Verfolgung des Königs traf Amon am härtesten, aber nicht ihn allein. Überall im Reiche wurden die Tempel geschlossen, der Gottesdienst untersagt, die Tempelgüter beschlagnahmt. Ja, der Eifer des Königs ging so weit, daß er die alten Denkmäler untersuchen ließ, um das Wort „Gott‘‘ in ihnen auszumerzen, wenn es in der Mehrzahl gebraucht war.[¹⁷](#freud-16-07-0296) Es ist nicht zu verwundern, daß diese Maßnahmen Ikhnatons eine Stimmung fanatischer Rachsucht bei der unterdrückten Priesterschaft und beim unbefriedigten Volk hervorriefen, die sich nach des Königs Tode frei betätigen konnte. Die Atonreligion war nicht populär geworden, war wahrscheinlich auf einen kleinen Kreis um seine Person beschränkt geblieben. Der Ausgang Ikhnatons bleibt für uns in Dunkel gehüllt. Wir hören von einigen kurzlebigen, schattenhaften Nachfolgern aus seiner Familie. Schon sein Schwiegersohn Tutankhaton wurde genötigt, nach Theben zurückzukehren und in seinem Namen den Gott Aton durch Amon zu ersetzen. Dann folgte eine Zeit der Anarchie, bis es dem Feldherrn Haremhab 1350 gelang, die Ordnung wiederherzustellen. Die glorreiche 18te Dynastie war erloschen, gleichzeitig deren Eroberungen in Nubien und Asien verloren gegangen. In dieser trüben Zwischenzeit waren die alten Religionen Ägyptens wieder eingesetzt worden. Die Atonreligion war abgetan, die Residenz Ikhnatons zerstört und geplündert, sein Andenken als das eines Verbrechers geächtet.
 
 <!-- id: freud-16-07-0296 -->
 
@@ -748,9 +770,11 @@ Die Verfolgung des Königs traf Amon am härtesten, aber nicht ihn allein. Über
 <!-- gw-status: collated -->
 <!-- gw-order: 65 -->
 <!-- gw-note-anchor: freud-16-07-0045 -->
+<!-- gw-note-number: 17 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-16-07-0045) l. c. History of Egypt, S. 363.
+> [17)](#freud-16-07-0045) l. c. History of Egypt, S. 363.
 
 <!-- id: freud-16-07-0297 -->
 
@@ -761,29 +785,7 @@ Die Verfolgung des Königs traf Amon am härtesten, aber nicht ihn allein. Über
 <!-- gw-order: 66 -->
 <!-- gw-type: body -->
 
-Es dient einer bestimmten Absicht, wenn wir nun einige Punkte aus der negativen Charakteristik der Atonreligion herausheben. Zunächst, daß alles Mythische, Magische und Zauberische von ihr ausgeschlossen ist.[¹](#freud-16-07-0298)
-
-<!-- id: freud-16-07-0046 -->
-
-<a id="freud-16-07-0046"></a>
-
-<!-- gw-pages: 122 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 67 -->
-<!-- gw-type: body -->
-
-Sodann die Art der Darstellung des Sonnengottes, nicht mehr wie in früher Zeit durch eine kleine Pyramide und einen Falken, sondern, was beinahe nüchtern zu nennen ist, durch eine runde Scheibe, von der Strahlen ausgehen, die in menschlichen Händen endigen. Trotz aller Kunstfreudigkeit der Amarnaperiode ist eine andere Darstellung des Sonnengottes, ein persönliches Bild des Aton, nicht gefunden worden, und man darf es zuversichtlich sagen, es wird nicht gefunden werden.[²](#freud-16-07-0299)
-
-<!-- id: freud-16-07-0047 -->
-
-<a id="freud-16-07-0047"></a>
-
-<!-- gw-pages: 122 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 68 -->
-<!-- gw-type: body -->
-
-Endlich das völlige Schweigen über den Totengott Osiris und das Totenreich. Weder die Hymnen, noch die Grabinschriften wissen etwas von dem, was dem Herzen des Ägypters vielleicht am nächsten lag. Der Gegensatz zur Volksreligion kann nicht deutlicher veranschaulicht werden.[³](#freud-16-07-0300)
+Es dient einer bestimmten Absicht, wenn wir nun einige Punkte aus der negativen Charakteristik der Atonreligion herausheben. Zunächst, daß alles Mythische, Magische und Zauberische von ihr ausgeschlossen ist.[¹⁸](#freud-16-07-0298)
 
 <!-- id: freud-16-07-0298 -->
 
@@ -791,11 +793,24 @@ Endlich das völlige Schweigen über den Totengott Osiris und das Totenreich. We
 
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 69 -->
+<!-- gw-order: 67 -->
 <!-- gw-note-anchor: freud-16-07-0297 -->
+<!-- gw-note-number: 18 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0297) Weigall (The Life and Times of Ikhnaton, 1923, S. 121) sagt, Ikhnaton wollte nichts von einer Hölle wissen, gegen deren Schrecken man sich durch ungezählte Zauberformeln schützen sollte. „Akhnaton flung all these formulae into the fire. Djins, bogies, spirits, monsters, demigods and Osiris himself with all his court, were swept into the blaze and reduced to ashes.‘
+> [18)](#freud-16-07-0297) Weigall (The Life and Times of Ikhnaton, 1923, S. 121) sagt, Ikhnaton wollte nichts von einer Hölle wissen, gegen deren Schrecken man sich durch ungezählte Zauberformeln schützen sollte. „Akhnaton flung all these formulae into the fire. Djins, bogies, spirits, monsters, demigods and Osiris himself with all his court, were swept into the blaze and reduced to ashes.‘
+
+<!-- id: freud-16-07-0046 -->
+
+<a id="freud-16-07-0046"></a>
+
+<!-- gw-pages: 122 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 68 -->
+<!-- gw-type: body -->
+
+Sodann die Art der Darstellung des Sonnengottes, nicht mehr wie in früher Zeit durch eine kleine Pyramide und einen Falken, sondern, was beinahe nüchtern zu nennen ist, durch eine runde Scheibe, von der Strahlen ausgehen, die in menschlichen Händen endigen. Trotz aller Kunstfreudigkeit der Amarnaperiode ist eine andere Darstellung des Sonnengottes, ein persönliches Bild des Aton, nicht gefunden worden, und man darf es zuversichtlich sagen, es wird nicht gefunden werden.[¹⁹](#freud-16-07-0299)
 
 <!-- id: freud-16-07-0299 -->
 
@@ -803,11 +818,24 @@ Endlich das völlige Schweigen über den Totengott Osiris und das Totenreich. We
 
 <!-- gw-pages: 122 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 70 -->
+<!-- gw-order: 69 -->
 <!-- gw-note-anchor: freud-16-07-0046 -->
+<!-- gw-note-number: 19 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-07-0046) A. Weigall (l. c.). „Akhnaton did not permit any graven image to be made of the Aton. The true God, said the King, had no form; and he held to this opinion throughout his life.‘ (S. 103).
+> [19)](#freud-16-07-0046) A. Weigall (l. c.). „Akhnaton did not permit any graven image to be made of the Aton. The true God, said the King, had no form; and he held to this opinion throughout his life.‘ (S. 103).
+
+<!-- id: freud-16-07-0047 -->
+
+<a id="freud-16-07-0047"></a>
+
+<!-- gw-pages: 122 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 70 -->
+<!-- gw-type: body -->
+
+Endlich das völlige Schweigen über den Totengott Osiris und das Totenreich. Weder die Hymnen, noch die Grabinschriften wissen etwas von dem, was dem Herzen des Ägypters vielleicht am nächsten lag. Der Gegensatz zur Volksreligion kann nicht deutlicher veranschaulicht werden.[²⁰](#freud-16-07-0300)
 
 <!-- id: freud-16-07-0300 -->
 
@@ -817,9 +845,11 @@ Endlich das völlige Schweigen über den Totengott Osiris und das Totenreich. We
 <!-- gw-status: collated -->
 <!-- gw-order: 71 -->
 <!-- gw-note-anchor: freud-16-07-0047 -->
+<!-- gw-note-number: 20 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-16-07-0047) Erman c. S. 70: „vom Osiris und seinem Reich sollte man nichts mehr hören.“ — Breasted, D. of C., S. 291: „Osiris is completely ignored. He is never mentioned in any record of Ikhnaton or in any of the tombs at Amarna.“
+> [20)](#freud-16-07-0047) Erman c. S. 70: „vom Osiris und seinem Reich sollte man nichts mehr hören.“ — Breasted, D. of C., S. 291: „Osiris is completely ignored. He is never mentioned in any record of Ikhnaton or in any of the tombs at Amarna.“
 
 <!-- id: freud-16-07-0048 -->
 
@@ -863,7 +893,7 @@ Wir haben vorhin die jüdische Religion mit der ägyptischen Volksreligion vergl
 <!-- gw-order: 75 -->
 <!-- gw-type: body -->
 
-Es gäbe einen kurzen Weg zum Erweis unserer These, daß die mosaische Religion nichts anderes ist als die des Aton, nämlich über ein Geständnis, eine Proklamation. Aber ich fürchte, man wird uns sagen, daß dieser Weg nicht gangbar ist. Das jüdische Glaubensbekenntnis lautet bekanntlich: Schema Jisroel Adonai Elohenu Adonai Echod. Wenn der Name des ägyptischen Aton (oder Atum) nicht nur zufällig an das hebräische Wort Adonai und den syrischen Gottesnamen Adonis anklingt, sondern infolge urzeitlicher Sprach- und Sinngemeinschaft, so könnte man jene jüdische Formel übersetzen: Höre Israel, unser Gott Aton (Adonai) ist ein einziger Gott. Ich bin leider völlig inkompetent, um diese Frage zu beantworten, konnte auch nur wenig darüber in der Literatur finden,[¹](#freud-16-07-0301) aber wahrscheinlich darf man es sich nicht so leicht machen. Übrigens werden wir auf die Probleme des Gottesnamens noch einmal zurückkommen müssen.
+Es gäbe einen kurzen Weg zum Erweis unserer These, daß die mosaische Religion nichts anderes ist als die des Aton, nämlich über ein Geständnis, eine Proklamation. Aber ich fürchte, man wird uns sagen, daß dieser Weg nicht gangbar ist. Das jüdische Glaubensbekenntnis lautet bekanntlich: Schema Jisroel Adonai Elohenu Adonai Echod. Wenn der Name des ägyptischen Aton (oder Atum) nicht nur zufällig an das hebräische Wort Adonai und den syrischen Gottesnamen Adonis anklingt, sondern infolge urzeitlicher Sprach- und Sinngemeinschaft, so könnte man jene jüdische Formel übersetzen: Höre Israel, unser Gott Aton (Adonai) ist ein einziger Gott. Ich bin leider völlig inkompetent, um diese Frage zu beantworten, konnte auch nur wenig darüber in der Literatur finden,[²¹](#freud-16-07-0301) aber wahrscheinlich darf man es sich nicht so leicht machen. Übrigens werden wir auf die Probleme des Gottesnamens noch einmal zurückkommen müssen.
 
 <!-- id: freud-16-07-0301 -->
 
@@ -873,9 +903,11 @@ Es gäbe einen kurzen Weg zum Erweis unserer These, daß die mosaische Religion 
 <!-- gw-status: collated -->
 <!-- gw-order: 76 -->
 <!-- gw-note-anchor: freud-16-07-0051 -->
+<!-- gw-note-number: 21 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0051) Nur einige Stellen bei Weigall (l. c.): „Der Gott Atum, der Re als die untergehende Sonne bezeichnete, war vielleicht gleichen Ursprungs wie der in Nordsyrien allgemein verehrte Aton, und eine ausländische Königin sowie ihr Gefolge mag sich darum eher zu Heliopolis hingezogen gefühlt haben als zu Theben“ (S. 12 und S. 19).
+> [21)](#freud-16-07-0051) Nur einige Stellen bei Weigall (l. c.): „Der Gott Atum, der Re als die untergehende Sonne bezeichnete, war vielleicht gleichen Ursprungs wie der in Nordsyrien allgemein verehrte Aton, und eine ausländische Königin sowie ihr Gefolge mag sich darum eher zu Heliopolis hingezogen gefühlt haben als zu Theben“ (S. 12 und S. 19).
 
 <!-- id: freud-16-07-0052 -->
 
@@ -897,7 +929,7 @@ Die Ähnlichkeiten wie die Verschiedenheiten der beiden Religionen sind leicht e
 <!-- gw-order: 78 -->
 <!-- gw-type: body -->
 
-Moses hat den Juden nicht nur eine neue Religion gegeben; man kann auch mit gleicher Bestimmtheit behaupten, daß er die Sitte der Beschneidung bei ihnen eingeführt hat. Diese Tatsache hat eine entscheidende Bedeutung für unser Problem und ist kaum je gewürdigt worden. Der biblische Bericht widerspricht ihr zwar mehrfach, er führt einerseits die Beschneidung in die Urväterzeit zurück als Zeichen des Bundes zwischen Gott und Abraham, anderseits erzählt er an einer ganz besonders dunkeln Stelle, daß Gott Moses zürnte, weil er den geheiligten Gebrauch vernachlässigt hatte, daß er ihn darum töten wollte, und daß Moses’ Ehefrau, eine Midianiterin, den bedrohten Mann durch rasche Ausführung der Operation vor Gottes Zorn rettete. Aber dies sind Entstellungen, die uns nicht irre machen dürfen; wir werden später Einsicht in ihre Motive gewinnen. Es bleibt bestehen, daß es auf die Frage, woher die Sitte der Beschneidung zu den Juden kam, nur eine Antwort gibt: aus Ägypten. Herodot, der „Vater der Geschichte‘‘, teilt uns mit, daß die Sitte der Beschneidung in Ägypten seit langen Zeiten heimisch war, und seine Angaben sind durch die Befunde an Mumien, ja durch Darstellungen an den Wänden von Gräbern bestätigt worden. Kein anderes Volk des östlichen Mittelmeeres hat, soviel wir wissen, diese Sitte geübt; von den Semiten, Babyloniern, Sumerern ist es sicher anzunehmen, daß sie unbeschnitten waren. Von den Einwohnern Kanaans sagt es die biblische Geschichte selbst; es ist die Voraussetzung für den Ausgang des Abenteuers der Tochter Jakobs mit dem Prinzen von Sichem.[¹](#freud-16-07-0303) Die Möglichkeit, daß die in Ägypten weilenden Juden die Sitte der Beschneidung auf anderem Wege angenommen haben als im Zusammenhange mit der Religionsstiftung Moses’, dürfen wir als völlig haltlos abweisen. Nun halten wir fest, daß die Beschneidung als allgemeine Volkssitte in Ägypten geübt wurde, und nehmen für einen Augenblick die gebräuchliche Annahme hinzu, daß Moses ein Jude war, der seine Volksgenossen vom ägyptischen Frondienst befreien, sie zur Entwicklung einer selbständigen und selbstbewußten nationalen Existenz außer Landes führen wollte — wie es ja wirklich geschah —, welchen Sinn konnte es haben, daß er ihnen zur gleichen Zeit eine beschwerliche Sitte aufdrängte, die sie gewissermaßen selbst zu Ägyptern machte, die ihre Erinnerung an Ägypten immer wachhalten mußte, während sein Streben doch nur aufs Gegenteil gerichtet: sein konnte, daß sein Volk sich dem Lande der Knechtschaft entfremden und die Sehnsucht nach den „Fleischtöpfen Ägyptens“ überwinden sollte? Nein, die Tatsache, von der wir ausgingen, und die Annahme, die wir an sie anfügten, sind so unvereinbar miteinander, daß man den Mut zu einer Schlußfolge findet: Wenn Moses den Juden nicht nur eine neue Religion, sondern auch das Gebot der Beschneidung gab, so war er kein Jude, sondern ein Ägypter, und dann war die mosaische Religion wahrscheinlich eine ägyptische und zwar wegen des Gegensatzes zur Volksreligion die Religion des Aton, mit der die spätere jüdische Religion auch in einigen bemerkenswerten Punkten übereinstimmt.
+Moses hat den Juden nicht nur eine neue Religion gegeben; man kann auch mit gleicher Bestimmtheit behaupten, daß er die Sitte der Beschneidung bei ihnen eingeführt hat. Diese Tatsache hat eine entscheidende Bedeutung für unser Problem und ist kaum je gewürdigt worden. Der biblische Bericht widerspricht ihr zwar mehrfach, er führt einerseits die Beschneidung in die Urväterzeit zurück als Zeichen des Bundes zwischen Gott und Abraham, anderseits erzählt er an einer ganz besonders dunkeln Stelle, daß Gott Moses zürnte, weil er den geheiligten Gebrauch vernachlässigt hatte, daß er ihn darum töten wollte, und daß Moses’ Ehefrau, eine Midianiterin, den bedrohten Mann durch rasche Ausführung der Operation vor Gottes Zorn rettete. Aber dies sind Entstellungen, die uns nicht irre machen dürfen; wir werden später Einsicht in ihre Motive gewinnen. Es bleibt bestehen, daß es auf die Frage, woher die Sitte der Beschneidung zu den Juden kam, nur eine Antwort gibt: aus Ägypten. Herodot, der „Vater der Geschichte‘‘, teilt uns mit, daß die Sitte der Beschneidung in Ägypten seit langen Zeiten heimisch war, und seine Angaben sind durch die Befunde an Mumien, ja durch Darstellungen an den Wänden von Gräbern bestätigt worden. Kein anderes Volk des östlichen Mittelmeeres hat, soviel wir wissen, diese Sitte geübt; von den Semiten, Babyloniern, Sumerern ist es sicher anzunehmen, daß sie unbeschnitten waren. Von den Einwohnern Kanaans sagt es die biblische Geschichte selbst; es ist die Voraussetzung für den Ausgang des Abenteuers der Tochter Jakobs mit dem Prinzen von Sichem.[²²](#freud-16-07-0303) Die Möglichkeit, daß die in Ägypten weilenden Juden die Sitte der Beschneidung auf anderem Wege angenommen haben als im Zusammenhange mit der Religionsstiftung Moses’, dürfen wir als völlig haltlos abweisen. Nun halten wir fest, daß die Beschneidung als allgemeine Volkssitte in Ägypten geübt wurde, und nehmen für einen Augenblick die gebräuchliche Annahme hinzu, daß Moses ein Jude war, der seine Volksgenossen vom ägyptischen Frondienst befreien, sie zur Entwicklung einer selbständigen und selbstbewußten nationalen Existenz außer Landes führen wollte — wie es ja wirklich geschah —, welchen Sinn konnte es haben, daß er ihnen zur gleichen Zeit eine beschwerliche Sitte aufdrängte, die sie gewissermaßen selbst zu Ägyptern machte, die ihre Erinnerung an Ägypten immer wachhalten mußte, während sein Streben doch nur aufs Gegenteil gerichtet: sein konnte, daß sein Volk sich dem Lande der Knechtschaft entfremden und die Sehnsucht nach den „Fleischtöpfen Ägyptens“ überwinden sollte? Nein, die Tatsache, von der wir ausgingen, und die Annahme, die wir an sie anfügten, sind so unvereinbar miteinander, daß man den Mut zu einer Schlußfolge findet: Wenn Moses den Juden nicht nur eine neue Religion, sondern auch das Gebot der Beschneidung gab, so war er kein Jude, sondern ein Ägypter, und dann war die mosaische Religion wahrscheinlich eine ägyptische und zwar wegen des Gegensatzes zur Volksreligion die Religion des Aton, mit der die spätere jüdische Religion auch in einigen bemerkenswerten Punkten übereinstimmt.
 
 <!-- id: freud-16-07-0303 -->
 
@@ -907,9 +939,11 @@ Moses hat den Juden nicht nur eine neue Religion gegeben; man kann auch mit glei
 <!-- gw-status: collated -->
 <!-- gw-order: 79 -->
 <!-- gw-note-anchor: freud-16-07-0053 -->
+<!-- gw-note-number: 22 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0053) Wenn wir mit der biblischen Tradition so selbstherrlich und willkürlich verfahren, sie zur Bestätigung heranziehen, wo sie uns taugt, und sie unbedenklich verwerfen, wo sie uns widerspricht, so wissen wir sehr wohl, daß wir uns dadurch ernster methodischer Kritik aussetzen und die Beweiskraft unserer Ausführungen abschwächen. Aber es ist die einzige Art, wie man ein Material behandeln kann, von dem man mit Bestimmtheit weiß, daß seine Zuverlässigkeit durch den Einfluß entstellender Tendenzen schwer geschädigt worden ist. Eine gewisse Rechtfertigung hofft man später zu erwerben, wenn man jenen geheimen Motiven auf die Spur kommt. Sicherheit ist ja überhaupt nicht zu erreichen, und übrigens dürfen wir sagen, daß alle anderen Autoren ebenso verfahren sind.
+> [22)](#freud-16-07-0053) Wenn wir mit der biblischen Tradition so selbstherrlich und willkürlich verfahren, sie zur Bestätigung heranziehen, wo sie uns taugt, und sie unbedenklich verwerfen, wo sie uns widerspricht, so wissen wir sehr wohl, daß wir uns dadurch ernster methodischer Kritik aussetzen und die Beweiskraft unserer Ausführungen abschwächen. Aber es ist die einzige Art, wie man ein Material behandeln kann, von dem man mit Bestimmtheit weiß, daß seine Zuverlässigkeit durch den Einfluß entstellender Tendenzen schwer geschädigt worden ist. Eine gewisse Rechtfertigung hofft man später zu erwerben, wenn man jenen geheimen Motiven auf die Spur kommt. Sicherheit ist ja überhaupt nicht zu erreichen, und übrigens dürfen wir sagen, daß alle anderen Autoren ebenso verfahren sind.
 
 <!-- id: freud-16-07-0054 -->
 
@@ -920,18 +954,7 @@ Moses hat den Juden nicht nur eine neue Religion gegeben; man kann auch mit glei
 <!-- gw-order: 80 -->
 <!-- gw-type: body -->
 
-Wir haben bemerkt, daß unsere Annahme, Moses sei kein Jude, sondern ein Ägypter, ein neues Rätsel schafft. Die Handlungsweise, die beim Juden leicht verständlich schien, wird beim Ägypter unbegreiflich. Wenn wir aber Moses in die Zeit des Ikhnaton versetzen und in Beziehung zu diesem Pharao bringen, dann schwindet dieses Rätsel und es enthüllt sich die Möglichkeit einer Motivierung, die alle unsere Fragen beantwortet. Gehen wir von der Voraussetzung aus, daß Moses ein vornehmer und hochstehender Mann war, vielleicht wirklich ein Mitglied des königlichen Hauses, wie die Sage von ihm behauptet. Er war gewiß seiner großen Fähigkeiten bewußt, ehrgeizig und tatkräftig; vielleicht schwebte ihm selbst das Ziel vor, eines Tages das Volk zu leiten, das Reich zu beherrschen. Dem Pharao nahe, war er ein überzeugter Anhänger der neuen Religion, deren Grundgedanken er sich zu eigen gemacht hatte. Mit dem Tod des Königs und dem Einsetzen der Reaktion sah er all seine Hoffnungen und Aussichten zerstört; wenn er seine ihm teuren Überzeugungen nicht abschwören wollte, hatte ihm Ägypten nichts mehr zu bieten, er hatte sein Vaterland verloren. In dieser Notlage fand er einen ungewöhnlichen Ausweg. Der Träumer Ikhnaton hatte sich seinem Volk entfremdet und hatte sein Weltreich zerbröckeln lassen. Moses’ energischer Natur entsprach der Plan, ein neues Reich zu gründen, ein neues Volk zu finden, dem er die von Ägypten verschmähte Religion zur Verehrung schenken wollte. Es war, wie man erkennt, ein heldenhafter Versuch, das Schicksal zu bestreiten, sich nach zwei Richtungen zu entschädigen für die Verluste, die ihm die Katastrophe Ikhnatons gebracht hatte. Vielleicht war er zur Zeit Statthalter jener Grenzprovinz (Gosen), in der sich (noch zur Zeit der Hyksos?) gewisse semitische Stämme niedergelassen hatten. Diese wählte er aus, daß sie sein neues Volk sein sollten. Eine weltgeschichtliche Entscheidung&#33;[¹](#freud-16-07-0305) Er setzte sich mit ihnen ins Einvernehmen, stellte sich an ihre Spitze, besorgte ihre Abwanderung „mit starker Hand“. In vollem Gegensatz zur biblischen Tradition sollte man annehmen, daß sich dieser Auszug friedlich und ohne Verfolgung vollzog. Die Autorität Moses’ ermöglichte ihn, und eine Zentralgewalt, die ihn hätte verhindern wollen, war damals nicht vorhanden.
-
-<!-- id: freud-16-07-0304 -->
-
-<a id="freud-16-07-0304"></a>
-
-<!-- gw-pages: 127,128 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 81 -->
-<!-- gw-type: body -->
-
-Zufolge dieser unserer Konstruktion würde der Auszug aus Ägypten in die Zeit zwischen 1358 und 1350 fallen, d. h. nach dem Tode Ikhnatons und vor der Herstellung der staatlichen Autorität durch Haremhab.[¹](#freud-16-07-0306) Das Ziel der Wanderung konnte nur das Land Kanaan sein. Dort waren nach dem Zusammenbruch der ägyptischen Herrschaft Scharen von kriegerischen Aramäern eingebrochen, erobernd und plündernd, und hatten so gezeigt, wo ein tüchtiges Volk sich neuen Landbesitz holen konnte. Wir kennen diese Krieger aus den Briefen, die 1887 im Archiv der Ruinenstadt Amarna gefunden wurden. Sie werden dort Habiru genannt, und der Name ist, man weiß nicht wie, auf die später kommenden jüdischen Eindringlinge — Hebräer — übergegangen, die in den Amarnabriefen nicht gemeint sein können. Südlich von Palästina — in Kanaan — wohnten auch jene Stämme, die die nächsten Verwandten der jetzt aus Ägypten ausziehenden Juden waren.
+Wir haben bemerkt, daß unsere Annahme, Moses sei kein Jude, sondern ein Ägypter, ein neues Rätsel schafft. Die Handlungsweise, die beim Juden leicht verständlich schien, wird beim Ägypter unbegreiflich. Wenn wir aber Moses in die Zeit des Ikhnaton versetzen und in Beziehung zu diesem Pharao bringen, dann schwindet dieses Rätsel und es enthüllt sich die Möglichkeit einer Motivierung, die alle unsere Fragen beantwortet. Gehen wir von der Voraussetzung aus, daß Moses ein vornehmer und hochstehender Mann war, vielleicht wirklich ein Mitglied des königlichen Hauses, wie die Sage von ihm behauptet. Er war gewiß seiner großen Fähigkeiten bewußt, ehrgeizig und tatkräftig; vielleicht schwebte ihm selbst das Ziel vor, eines Tages das Volk zu leiten, das Reich zu beherrschen. Dem Pharao nahe, war er ein überzeugter Anhänger der neuen Religion, deren Grundgedanken er sich zu eigen gemacht hatte. Mit dem Tod des Königs und dem Einsetzen der Reaktion sah er all seine Hoffnungen und Aussichten zerstört; wenn er seine ihm teuren Überzeugungen nicht abschwören wollte, hatte ihm Ägypten nichts mehr zu bieten, er hatte sein Vaterland verloren. In dieser Notlage fand er einen ungewöhnlichen Ausweg. Der Träumer Ikhnaton hatte sich seinem Volk entfremdet und hatte sein Weltreich zerbröckeln lassen. Moses’ energischer Natur entsprach der Plan, ein neues Reich zu gründen, ein neues Volk zu finden, dem er die von Ägypten verschmähte Religion zur Verehrung schenken wollte. Es war, wie man erkennt, ein heldenhafter Versuch, das Schicksal zu bestreiten, sich nach zwei Richtungen zu entschädigen für die Verluste, die ihm die Katastrophe Ikhnatons gebracht hatte. Vielleicht war er zur Zeit Statthalter jener Grenzprovinz (Gosen), in der sich (noch zur Zeit der Hyksos?) gewisse semitische Stämme niedergelassen hatten. Diese wählte er aus, daß sie sein neues Volk sein sollten. Eine weltgeschichtliche Entscheidung&#33;[²³](#freud-16-07-0305) Er setzte sich mit ihnen ins Einvernehmen, stellte sich an ihre Spitze, besorgte ihre Abwanderung „mit starker Hand“. In vollem Gegensatz zur biblischen Tradition sollte man annehmen, daß sich dieser Auszug friedlich und ohne Verfolgung vollzog. Die Autorität Moses’ ermöglichte ihn, und eine Zentralgewalt, die ihn hätte verhindern wollen, war damals nicht vorhanden.
 
 <!-- id: freud-16-07-0305 -->
 
@@ -939,22 +962,24 @@ Zufolge dieser unserer Konstruktion würde der Auszug aus Ägypten in die Zeit z
 
 <!-- gw-pages: 127 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 82 -->
+<!-- gw-order: 81 -->
 <!-- gw-note-anchor: freud-16-07-0054 -->
+<!-- gw-note-number: 23 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0054) Wenn Moses ein hoher Beamter war, so erleichtert dies unser Verständnis für die Führerrolle, die er bei den Juden übernahm; wenn ein Priester, dann lag es ihm nahe, als Religionsstifter aufzutreten. In beiden Fällen wäre es die Fortsetzung seines bisherigen Berufs gewesen. Ein Prinz des königlichen Hauses konnte leicht beides sein, Statthalter und Priester. In der Erzählung des Flavius Josephus (Antiqu. jud.), der die Aussetzungssage annimmt, aber andere Traditionen als die biblische zu kennen scheint, hat Moses als ägyptischer Feldherr einen siegreichen Feldzug in Äthiopien durchgeführt.
+> [23)](#freud-16-07-0054) Wenn Moses ein hoher Beamter war, so erleichtert dies unser Verständnis für die Führerrolle, die er bei den Juden übernahm; wenn ein Priester, dann lag es ihm nahe, als Religionsstifter aufzutreten. In beiden Fällen wäre es die Fortsetzung seines bisherigen Berufs gewesen. Ein Prinz des königlichen Hauses konnte leicht beides sein, Statthalter und Priester. In der Erzählung des Flavius Josephus (Antiqu. jud.), der die Aussetzungssage annimmt, aber andere Traditionen als die biblische zu kennen scheint, hat Moses als ägyptischer Feldherr einen siegreichen Feldzug in Äthiopien durchgeführt.
 
-<!-- id: freud-16-07-0055 -->
+<!-- id: freud-16-07-0304 -->
 
-<a id="freud-16-07-0055"></a>
+<a id="freud-16-07-0304"></a>
 
-<!-- gw-pages: 128,129 -->
+<!-- gw-pages: 127,128 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 83 -->
+<!-- gw-order: 82 -->
 <!-- gw-type: body -->
 
-Die Motivierung, die wir für das Ganze des Auszugs erraten haben, deckt auch die Einsetzung der Beschneidung. Man weiß, in welcher Weise sich die Menschen, Völker wie Einzelne, zu diesem uralten, kaum mehr verstandenen Gebrauch verhalten. Denjenigen, die ihn nicht üben, erscheint er sehr befremdlich, und sie grausen sich ein wenig davor — die anderen aber, die die Beschneidung angenommen haben, sind stolz darauf. Sie fühlen sich durch sie erhöht, wie geadelt, und schauen verächtlich auf die anderen herab, die ihnen als unrein gelten. Noch heute beschimpft der Türke den Christen als „unbeschnittenen Hund‘. Es ist glaublich, daß Moses, der als Ägypter selbst beschnitten war, diese Einstellung teilte. Die Juden, mit denen er das Vaterland verließ, sollten ihm ein besserer Ersatz für die Ägypter sein, die er im Lande zurückließ. Auf keinen Fall durften sie hinter diesen zurückstehen. Ein „geheiligtes Volk‘ wollte er aus ihnen machen, wie noch ausdrücklich im biblischen Text gesagt wird, und als Zeichen solcher Weihe führte er auch bei ihnen die Sitte ein, die sie den Ägyptern mindestens gleichstellte. Auch konnte es ihm nur willkommen sein, wenn sie durch ein solches Zeichen isoliert und von der Vermischung mit den Fremdvölkern abgehalten wurden, zu denen ihre Wanderung sie führen sollte, ähnlich wie die Ägypter selbst sich von allen Fremden abgesondert hatten.[¹](#freud-16-07-0307)
+Zufolge dieser unserer Konstruktion würde der Auszug aus Ägypten in die Zeit zwischen 1358 und 1350 fallen, d. h. nach dem Tode Ikhnatons und vor der Herstellung der staatlichen Autorität durch Haremhab.[²⁴](#freud-16-07-0306) Das Ziel der Wanderung konnte nur das Land Kanaan sein. Dort waren nach dem Zusammenbruch der ägyptischen Herrschaft Scharen von kriegerischen Aramäern eingebrochen, erobernd und plündernd, und hatten so gezeigt, wo ein tüchtiges Volk sich neuen Landbesitz holen konnte. Wir kennen diese Krieger aus den Briefen, die 1887 im Archiv der Ruinenstadt Amarna gefunden wurden. Sie werden dort Habiru genannt, und der Name ist, man weiß nicht wie, auf die später kommenden jüdischen Eindringlinge — Hebräer — übergegangen, die in den Amarnabriefen nicht gemeint sein können. Südlich von Palästina — in Kanaan — wohnten auch jene Stämme, die die nächsten Verwandten der jetzt aus Ägypten ausziehenden Juden waren.
 
 <!-- id: freud-16-07-0306 -->
 
@@ -962,22 +987,24 @@ Die Motivierung, die wir für das Ganze des Auszugs erraten haben, deckt auch di
 
 <!-- gw-pages: 128 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 84 -->
+<!-- gw-order: 83 -->
 <!-- gw-note-anchor: freud-16-07-0304 -->
+<!-- gw-note-number: 24 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0304) Das wäre etwa ein Jahrhundert früher, als die meisten Historiker annehmen, die ihn in die 19te Dynastie unter Merneptah verlegen. Vielleicht etwas später, denn die offizielle Geschichtsschreibung scheint das Interregnum in die Regierungszeit Haremhabs eingerechnet zu haben.
+> [24)](#freud-16-07-0304) Das wäre etwa ein Jahrhundert früher, als die meisten Historiker annehmen, die ihn in die 19te Dynastie unter Merneptah verlegen. Vielleicht etwas später, denn die offizielle Geschichtsschreibung scheint das Interregnum in die Regierungszeit Haremhabs eingerechnet zu haben.
 
-<!-- id: freud-16-07-0056 -->
+<!-- id: freud-16-07-0055 -->
 
-<a id="freud-16-07-0056"></a>
+<a id="freud-16-07-0055"></a>
 
-<!-- gw-pages: 129 -->
+<!-- gw-pages: 128,129 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 85 -->
+<!-- gw-order: 84 -->
 <!-- gw-type: body -->
 
-Die jüdische Tradition aber benahm sich später, als wäre sie durch die Schlußfolge bedrückt, die wir vorhin entwickelt haben. Wenn man zugestand, daß die Beschneidung eine ägyptische Sitte war, die Moses eingeführt hatte, so war das beinahe so viel wie eine Anerkennung, daß die Religion, die Moses ihnen überliefert, auch eine ägyptische gewesen war. Aber man hatte gute Gründe, diese Tatsache zu verleugnen; folglich mußte man auch dem Sachverhalt in betreff der Beschneidung widersprechen.
+Die Motivierung, die wir für das Ganze des Auszugs erraten haben, deckt auch die Einsetzung der Beschneidung. Man weiß, in welcher Weise sich die Menschen, Völker wie Einzelne, zu diesem uralten, kaum mehr verstandenen Gebrauch verhalten. Denjenigen, die ihn nicht üben, erscheint er sehr befremdlich, und sie grausen sich ein wenig davor — die anderen aber, die die Beschneidung angenommen haben, sind stolz darauf. Sie fühlen sich durch sie erhöht, wie geadelt, und schauen verächtlich auf die anderen herab, die ihnen als unrein gelten. Noch heute beschimpft der Türke den Christen als „unbeschnittenen Hund‘. Es ist glaublich, daß Moses, der als Ägypter selbst beschnitten war, diese Einstellung teilte. Die Juden, mit denen er das Vaterland verließ, sollten ihm ein besserer Ersatz für die Ägypter sein, die er im Lande zurückließ. Auf keinen Fall durften sie hinter diesen zurückstehen. Ein „geheiligtes Volk‘ wollte er aus ihnen machen, wie noch ausdrücklich im biblischen Text gesagt wird, und als Zeichen solcher Weihe führte er auch bei ihnen die Sitte ein, die sie den Ägyptern mindestens gleichstellte. Auch konnte es ihm nur willkommen sein, wenn sie durch ein solches Zeichen isoliert und von der Vermischung mit den Fremdvölkern abgehalten wurden, zu denen ihre Wanderung sie führen sollte, ähnlich wie die Ägypter selbst sich von allen Fremden abgesondert hatten.[²⁵](#freud-16-07-0307)
 
 <!-- id: freud-16-07-0307 -->
 
@@ -985,30 +1012,33 @@ Die jüdische Tradition aber benahm sich später, als wäre sie durch die Schlu�
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 86 -->
+<!-- gw-order: 85 -->
 <!-- gw-note-anchor: freud-16-07-0055 -->
+<!-- gw-note-number: 25 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0055) Herodot, der Ägypten um 450 v. Chr. besuchte, gibt in seinem Reisebericht eine Charakteristik des ägyptischen Volkes, die eine erstaunliche Ähnlichkeit mit bekannten Zügen des späteren Judentums aufzeigt: „Sie sind überhaupt in allen Punkten frömmer als die übrigen Menschen, von denen sie sich auch schon durch manche ihrer Sitten trennen. So durch die Beschneidung, die sie zuerst, und zwar aus Reinlichkeitsgründen, eingeführt haben; des weiteren durch ihren Abscheu vor den Schweinen, der gewiß damit zusammenhängt, daß Set als ein schwarzes Schwein den Horus verwundet hatte, und endlich und am meisten durch ihre Ehrfurcht vor den Kühen, die sie nie essen oder opfern würden, weil sie damit die kuhhörnige Isis beleidigen würden. Deshalb würde kein Ägypter und keine Ägypterin je einen Griechen küssen oder sein Messer, seinen Bratspieß oder seinen Kessel gebrauchen oder von dem Fleisch eines (sonst) reinen Ochsen essen, das mit einem griechischen Messer geschnitten wäre... .. sie sahen in hochmütiger Beschränktheit auf die anderen Völker herab, die unrein waren und den Göttern nicht so nahe standen wie sie.‘ (Nach Erman, Die Ägyptische Religion, S. 1, u. ff.)
+> [25)](#freud-16-07-0055) Herodot, der Ägypten um 450 v. Chr. besuchte, gibt in seinem Reisebericht eine Charakteristik des ägyptischen Volkes, die eine erstaunliche Ähnlichkeit mit bekannten Zügen des späteren Judentums aufzeigt: „Sie sind überhaupt in allen Punkten frömmer als die übrigen Menschen, von denen sie sich auch schon durch manche ihrer Sitten trennen. So durch die Beschneidung, die sie zuerst, und zwar aus Reinlichkeitsgründen, eingeführt haben; des weiteren durch ihren Abscheu vor den Schweinen, der gewiß damit zusammenhängt, daß Set als ein schwarzes Schwein den Horus verwundet hatte, und endlich und am meisten durch ihre Ehrfurcht vor den Kühen, die sie nie essen oder opfern würden, weil sie damit die kuhhörnige Isis beleidigen würden. Deshalb würde kein Ägypter und keine Ägypterin je einen Griechen küssen oder sein Messer, seinen Bratspieß oder seinen Kessel gebrauchen oder von dem Fleisch eines (sonst) reinen Ochsen essen, das mit einem griechischen Messer geschnitten wäre... .. sie sahen in hochmütiger Beschränktheit auf die anderen Völker herab, die unrein waren und den Göttern nicht so nahe standen wie sie.‘ (Nach Erman, Die Ägyptische Religion, S. 181, u. ff.)
+>
+> <!-- id: freud-16-07-0308 -->
+> <!-- gw-pages: 129 -->
+> <!-- gw-status: collated -->
+> <!-- gw-order: 86 -->
+> <!-- gw-note-anchor: freud-16-07-0055 -->
+> <!-- gw-note-head: freud-16-07-0307 -->
+> <!-- gw-type: note -->
+> <a id="freud-16-07-0308"></a>Wir wollen natürlich Parallelen hiezu aus dem Leben des indischen Volkes nicht vergessen. Wer hat es übrigens dem jüdischen Dichter H. Heine im 19. Jahrhundert n. Chr. eingegeben, seine Religion zu beklagen als „die aus dem Niltal mitgeschleppte Plage, den altägyptisch ungesunden Glauben“?
 
-<!-- gw-navigation -->
-[↪](#freud-16-07-0308)
+<!-- id: freud-16-07-0056 -->
 
-<!-- id: freud-16-07-0308 -->
-
-<a id="freud-16-07-0308"></a>
+<a id="freud-16-07-0056"></a>
 
 <!-- gw-pages: 129 -->
 <!-- gw-status: collated -->
 <!-- gw-order: 87 -->
-<!-- gw-note-anchor: freud-16-07-0055 -->
-<!-- gw-note-head: freud-16-07-0307 -->
-<!-- gw-type: note -->
+<!-- gw-type: body -->
 
-> Wir wollen natürlich Parallelen hiezu aus dem Leben des indischen Volkes nicht vergessen. Wer hat es übrigens dem jüdischen Dichter H. Heine im 19. Jahrhundert n. Chr. eingegeben, seine Religion zu beklagen als „die aus dem Niltal mitgeschleppte Plage, den altägyptisch ungesunden Glauben“?
-
-<!-- gw-navigation -->
-[↩](#freud-16-07-0307)
+Die jüdische Tradition aber benahm sich später, als wäre sie durch die Schlußfolge bedrückt, die wir vorhin entwickelt haben. Wenn man zugestand, daß die Beschneidung eine ägyptische Sitte war, die Moses eingeführt hatte, so war das beinahe so viel wie eine Anerkennung, daß die Religion, die Moses ihnen überliefert, auch eine ägyptische gewesen war. Aber man hatte gute Gründe, diese Tatsache zu verleugnen; folglich mußte man auch dem Sachverhalt in betreff der Beschneidung widersprechen.
 
 <!-- id: freud-16-07-0057 -->
 
@@ -1052,7 +1082,7 @@ Einige meiner eigenen kritischen Bemerkungen dürfen die Erörterung fortsetzen.
 <!-- gw-order: 91 -->
 <!-- gw-type: body -->
 
-Die Juden besitzen eine reichhaltige außerbiblische Literatur, in der man die Sagen und Mythen findet, die sich im Verlauf der Jahrhunderte um die großartige Figur des ersten Führers und Religionsstifters gebildet, sie verklärt und verdunkelt haben. In diesem Material mögen Stücke guter Tradition versprengt sein, die in den fünf Büchern keinen Raum gefunden haben. Eine solche Sage schildert in ansprechender Weise, wie sich der Ehrgeiz des Mannes Moses schon in seiner Kindheit geäußert.. Als ihn der Pharao einmal in die Arme nahm und im Spiele hoch hob, riß ihm das dreijährige Knäblein die Krone vom Haupt und setzte sie seinem eigenen auf. Der König erschrak über dies Vorzeichen und versäumte nicht, seine Weisen darüber zu befragen.[¹](#freud-16-07-0309) Ein andermal wird von siegreichen Kriegstaten erzählt, die er als ägyptischer Feldherr in Äthiopien vollführt, und daran geknüpft, daß er aus Ägypten floh, weil er den Neid einer Partei am Hofe oder des Pharao selbst zu fürchten hatte. Die biblische Darstellung selbst legt Moses einige Züge bei, denen man Glaubwürdigkeit zusprechen möchte. Sie beschreibt ihn als zornmütig, leicht aufbrausend, wie er in der Entrüstung den brutalen Aufseher erschlägt, der einen jüdischen Arbeiter mißhandelt, wie er in der Erbitterung über den Abfall des Volkes die Gesetzestafeln zerschmettert, die er vom Berge Gottes geholt, ja Gott selbst straft ihn am Ende wegen einer Tat der Ungeduld; es wird nicht gesagt, was sie war. Da eine solche Eigenschaft nicht der Verherrlichung dient, könnte sie historischer Wahrheit entsprechen. Man kann auch die Möglichkeit nicht abweisen, daß manche Charakterzüge, die die Juden in die frühe Vorstellung ihres Gottes eintrugen, indem sie ihn eifervoll, streng und unerbittlich hießen, im Grunde von der Erinnerung an Moses hergenommen waren, denn in Wirklichkeit hatte nicht ein unsichtbarer Gott, hatte der Mann Moses sie aus Ägypten herausgeführt.
+Die Juden besitzen eine reichhaltige außerbiblische Literatur, in der man die Sagen und Mythen findet, die sich im Verlauf der Jahrhunderte um die großartige Figur des ersten Führers und Religionsstifters gebildet, sie verklärt und verdunkelt haben. In diesem Material mögen Stücke guter Tradition versprengt sein, die in den fünf Büchern keinen Raum gefunden haben. Eine solche Sage schildert in ansprechender Weise, wie sich der Ehrgeiz des Mannes Moses schon in seiner Kindheit geäußert.. Als ihn der Pharao einmal in die Arme nahm und im Spiele hoch hob, riß ihm das dreijährige Knäblein die Krone vom Haupt und setzte sie seinem eigenen auf. Der König erschrak über dies Vorzeichen und versäumte nicht, seine Weisen darüber zu befragen.[²⁶](#freud-16-07-0309) Ein andermal wird von siegreichen Kriegstaten erzählt, die er als ägyptischer Feldherr in Äthiopien vollführt, und daran geknüpft, daß er aus Ägypten floh, weil er den Neid einer Partei am Hofe oder des Pharao selbst zu fürchten hatte. Die biblische Darstellung selbst legt Moses einige Züge bei, denen man Glaubwürdigkeit zusprechen möchte. Sie beschreibt ihn als zornmütig, leicht aufbrausend, wie er in der Entrüstung den brutalen Aufseher erschlägt, der einen jüdischen Arbeiter mißhandelt, wie er in der Erbitterung über den Abfall des Volkes die Gesetzestafeln zerschmettert, die er vom Berge Gottes geholt, ja Gott selbst straft ihn am Ende wegen einer Tat der Ungeduld; es wird nicht gesagt, was sie war. Da eine solche Eigenschaft nicht der Verherrlichung dient, könnte sie historischer Wahrheit entsprechen. Man kann auch die Möglichkeit nicht abweisen, daß manche Charakterzüge, die die Juden in die frühe Vorstellung ihres Gottes eintrugen, indem sie ihn eifervoll, streng und unerbittlich hießen, im Grunde von der Erinnerung an Moses hergenommen waren, denn in Wirklichkeit hatte nicht ein unsichtbarer Gott, hatte der Mann Moses sie aus Ägypten herausgeführt.
 
 <!-- id: freud-16-07-0309 -->
 
@@ -1062,9 +1092,11 @@ Die Juden besitzen eine reichhaltige außerbiblische Literatur, in der man die S
 <!-- gw-status: collated -->
 <!-- gw-order: 92 -->
 <!-- gw-note-anchor: freud-16-07-0060 -->
+<!-- gw-note-number: 26 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0060) Dieselbe Anekdote in leichter Abänderung bei Josephus.
+> [26)](#freud-16-07-0060) Dieselbe Anekdote in leichter Abänderung bei Josephus.
 
 <!-- id: freud-16-07-0061 -->
 
@@ -1097,7 +1129,21 @@ Nun aber, scheint es, ist unsere Arbeit zu einem vorläufigen Ende gekommen. Aus
 <!-- gw-order: 95 -->
 <!-- gw-type: body -->
 
-Diese neueren Historiker, als deren Vertreter wir Ed. Meyer[¹](#freud-16-07-0310) anerkennen mögen, schließen sich dem biblischen Bericht in einem entscheidenden Punkte an. Auch sie meinen, daß die jüdischen Stämme, aus denen später das Volk Israel hervorging, zu einem gewissen Zeitpunkt eine neue Religion angenommen haben. Aber dies Ereignis vollzog sich nicht in Ägypten, auch nicht am Fuße eines Berges auf der Sinaihalbinsel, sondern in einer Örtlichkeit, die Meribat-Qadeš genannt wird, einer durch ihren Reichtum an Quellen und Brunnen ausgezeichneten Oase in dem Landstrich südlich von Palästina zwischen dem östlichen Ausgang der Sinaihalbinsel und dem Westrand von Arabien. Sie übernahmen dort die Verehrung eines Gottes Jahve, wahrscheinlich von dem arabischen Stamm der nahebei wohnenden Midianiter. Vermutlich waren auch andere Nachbarstämme Anhänger dieses Gottes.
+Diese neueren Historiker, als deren Vertreter wir Ed. Meyer[²⁷](#freud-16-07-0310) anerkennen mögen, schließen sich dem biblischen Bericht in einem entscheidenden Punkte an. Auch sie meinen, daß die jüdischen Stämme, aus denen später das Volk Israel hervorging, zu einem gewissen Zeitpunkt eine neue Religion angenommen haben. Aber dies Ereignis vollzog sich nicht in Ägypten, auch nicht am Fuße eines Berges auf der Sinaihalbinsel, sondern in einer Örtlichkeit, die Meribat-Qadeš genannt wird, einer durch ihren Reichtum an Quellen und Brunnen ausgezeichneten Oase in dem Landstrich südlich von Palästina zwischen dem östlichen Ausgang der Sinaihalbinsel und dem Westrand von Arabien. Sie übernahmen dort die Verehrung eines Gottes Jahve, wahrscheinlich von dem arabischen Stamm der nahebei wohnenden Midianiter. Vermutlich waren auch andere Nachbarstämme Anhänger dieses Gottes.
+
+<!-- id: freud-16-07-0310 -->
+
+<a id="freud-16-07-0310"></a>
+
+<!-- gw-pages: 133 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 96 -->
+<!-- gw-note-anchor: freud-16-07-0063 -->
+<!-- gw-note-number: 27 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [27)](#freud-16-07-0063) Ed. Meyer, Die Israeliten und ihre Nachbarstämme, 1906.
 
 <!-- id: freud-16-07-0064 -->
 
@@ -1105,10 +1151,38 @@ Diese neueren Historiker, als deren Vertreter wir Ed. Meyer[¹](#freud-16-07-031
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 96 -->
+<!-- gw-order: 97 -->
 <!-- gw-type: body -->
 
-Jahve war sicherlich ein Vulkangott. Nun ist Ägypten bekanntlich frei von Vulkanen und auch die Berge der Sinaihalbinsel sind nie vulkanisch gewesen; dagegen finden sich Vulkane, die noch bis in späte Zeiten tätig gewesen sein mögen, längs des Westrandes Arabiens. Einer dieser Berge muß also der Sinai-Horeb gewesen sein, den man sich als den Wohnsitz Jahves dachte.[²](#freud-16-07-0311) Trotz aller Umarbeitungen, die der biblische Bericht erlitten hat, läßt sich nach Ed. Meyer das ursprüngliche Charakterbild des Gottes rekonstruieren: Er ist ein unheimlicher, blutgieriger Dämon, der bei Nacht umgeht und das Tageslicht scheut.[³](#freud-16-07-0312)
+Jahve war sicherlich ein Vulkangott. Nun ist Ägypten bekanntlich frei von Vulkanen und auch die Berge der Sinaihalbinsel sind nie vulkanisch gewesen; dagegen finden sich Vulkane, die noch bis in späte Zeiten tätig gewesen sein mögen, längs des Westrandes Arabiens. Einer dieser Berge muß also der Sinai-Horeb gewesen sein, den man sich als den Wohnsitz Jahves dachte.[²⁸](#freud-16-07-0311) Trotz aller Umarbeitungen, die der biblische Bericht erlitten hat, läßt sich nach Ed. Meyer das ursprüngliche Charakterbild des Gottes rekonstruieren: Er ist ein unheimlicher, blutgieriger Dämon, der bei Nacht umgeht und das Tageslicht scheut.[²⁹](#freud-16-07-0312)
+
+<!-- id: freud-16-07-0311 -->
+
+<a id="freud-16-07-0311"></a>
+
+<!-- gw-pages: 133 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 98 -->
+<!-- gw-note-anchor: freud-16-07-0064 -->
+<!-- gw-note-number: 28 -->
+<!-- gw-note-print: ² / 2) -->
+<!-- gw-type: note -->
+
+> [28)](#freud-16-07-0064) An einigen Stellen des biblischen Textes ist noch stehengeblieben, daß Jahve vom Sinai herab nach Meribat-Qadeš kam.
+
+<!-- id: freud-16-07-0312 -->
+
+<a id="freud-16-07-0312"></a>
+
+<!-- gw-pages: 133 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 99 -->
+<!-- gw-note-anchor: freud-16-07-0064 -->
+<!-- gw-note-number: 29 -->
+<!-- gw-note-print: ³ / 3) -->
+<!-- gw-type: note -->
+
+> [29)](#freud-16-07-0064) l. c. S. 38, 58.
 
 <!-- id: freud-16-07-0065 -->
 
@@ -1116,7 +1190,7 @@ Jahve war sicherlich ein Vulkangott. Nun ist Ägypten bekanntlich frei von Vulka
 
 <!-- gw-pages: 133 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 97 -->
+<!-- gw-order: 100 -->
 <!-- gw-type: body -->
 
 Der Mittler zwischen Gott und Volk bei dieser Religionsstiftung wird Moses genannt. Er ist Schwiegersohn des midianitischen Priesters Jethro, hütete dessen Herden, als er die göttliche Berufung erfuhr. Er erhält auch in Qadeš den Besuch Jethros, der ihm Unterweisungen gibt.
@@ -1127,57 +1201,10 @@ Der Mittler zwischen Gott und Volk bei dieser Religionsstiftung wird Moses genan
 
 <!-- gw-pages: 133,134 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 98 -->
-<!-- gw-type: body -->
-
-Ed. Meyer sagt zwar, es sei ihm nie zweifelhaft gewesen, daß die Geschichte vom Aufenthalt in Ägypten und von der Katastrophe der Ägypter irgendeinen historischen Kern enthält,:[¹](#freud-16-07-0313) aber er weiß offenbar nicht, wie er die von ihm anerkannte Tatsache unterbringen und verwerten soll. Nur die Sitte der Beschneidung ist er bereit, von Ägypten abzuleiten. Er bereichert unsere frühere Argumentation durch zwei wichtige Hinweise. Erstens, daß Josua das Volk zur Beschneidung auffordert, „um das Höhnen der Ägypter von sich abzuwälzen‘‘, sodann durch das Zitat aus Herodot, daß die Phöniker (wohl die Juden) und die Syrer in Palästina selbst zugeben, die Beschneidung von den Ägyptern gelernt zu haben.[²](#freud-16-07-0314) Aber für einen ägyptischen Moses hat er wenig übrig. „Der Moses, den wir kennen, ist der Ahnherr der Priester von Qadeš, also eine mit dem Kultus in Beziehung stehende Gestalt der genealogischen Sage, nicht eine geschichtliche Persönlichkeit. Es hat denn auch (abgesehen von denen, die die Tradition in Bausch und Bogen als geschichtliche Wahrheit hinnehmen) noch niemand von denen, die ihn als eine geschichtliche Gestalt behandeln, ihn mit irgendwelchem Inhalt zu erfüllen, ihn als eine konkrete Individualität darzustellen oder etwas anzugeben gewußt, was er geschaffen hätte und was sein geschichtliches Werk wäre.“[³](#freud-16-07-0315)
-
-<!-- id: freud-16-07-0310 -->
-
-<a id="freud-16-07-0310"></a>
-
-<!-- gw-pages: 133 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 99 -->
-<!-- gw-note-anchor: freud-16-07-0063 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-16-07-0063) Ed. Meyer, Die Israeliten und ihre Nachbarstämme, 1906.
-
-<!-- id: freud-16-07-0311 -->
-
-<a id="freud-16-07-0311"></a>
-
-<!-- gw-pages: 133 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 100 -->
-<!-- gw-note-anchor: freud-16-07-0064 -->
-<!-- gw-type: note -->
-
-> [2)](#freud-16-07-0064) An einigen Stellen des biblischen Textes ist noch stehengeblieben, daß Jahve vom Sinai herab nach Meribat-Qadeš kam.
-
-<!-- id: freud-16-07-0312 -->
-
-<a id="freud-16-07-0312"></a>
-
-<!-- gw-pages: 133 -->
-<!-- gw-status: collated -->
 <!-- gw-order: 101 -->
-<!-- gw-note-anchor: freud-16-07-0064 -->
-<!-- gw-type: note -->
-
-> [3)](#freud-16-07-0064) l. c. S. 38, 58.
-
-<!-- id: freud-16-07-0067 -->
-
-<a id="freud-16-07-0067"></a>
-
-<!-- gw-pages: 134,135 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 102 -->
 <!-- gw-type: body -->
 
-Dagegen wird er nicht müde, die Beziehung Moses’ zu Qadeš und Midian zu betonen. „Die Gestalt des Moses, die mit Midian und den Kultusstätten in der Wüste eng verwachsen ist.“[⁴](#freud-16-07-0316) „Diese Gestalt des Mose ist nun mit Qadeš (Massa und Merîba) untrennbar verbunden, die Verschwägerung mit dem midianitischen Priester bildet die Ergänzung dazu. Die Verbindung mit dem Exodus dagegen und vollends die Jugendgeschichte sind durchaus sekundär und lediglich die Folge der Einfügung Moses in eine zusammenhängend fortlaufende Sagengeschichte.“[⁵](#freud-16-07-0317) Er verweist auch darauf, daß die in der Jugendgeschichte des Moses enthaltenen Motive später sämtlich fallen gelassen werden. „Mose in Midian ist nicht mehr ein Ägypter und Enkel des Pharao, sondern ein Hirt, dem Jahve sich offenbart. In den Erzählungen von den Plagen ist von seinen alten Beziehungen nicht mehr die Rede, so leicht sie sich effektvoll hätten verwerten lassen, und der Befehl, die israelitischen Knaben zu töten, ist vollkommen vergessen. Bei dem Auszug und dem Untergang der Ägypter spielt Mose überhaupt keine Rolle, er wird nicht einmal genannt. Der Heldencharakter, den die Kindheitssage voraussetzt, fehlt dem späteren Mose gänzlich; er ist nur noch der Gottesmann, ein von Jahve mit übernatürlichen Kräften ausgestatteter Wundertäter. . . .“[¹](#freud-16-07-0319)
+Ed. Meyer sagt zwar, es sei ihm nie zweifelhaft gewesen, daß die Geschichte vom Aufenthalt in Ägypten und von der Katastrophe der Ägypter irgendeinen historischen Kern enthält,:[³⁰](#freud-16-07-0313) aber er weiß offenbar nicht, wie er die von ihm anerkannte Tatsache unterbringen und verwerten soll. Nur die Sitte der Beschneidung ist er bereit, von Ägypten abzuleiten. Er bereichert unsere frühere Argumentation durch zwei wichtige Hinweise. Erstens, daß Josua das Volk zur Beschneidung auffordert, „um das Höhnen der Ägypter von sich abzuwälzen‘‘, sodann durch das Zitat aus Herodot, daß die Phöniker (wohl die Juden) und die Syrer in Palästina selbst zugeben, die Beschneidung von den Ägyptern gelernt zu haben.[³¹](#freud-16-07-0314) Aber für einen ägyptischen Moses hat er wenig übrig. „Der Moses, den wir kennen, ist der Ahnherr der Priester von Qadeš, also eine mit dem Kultus in Beziehung stehende Gestalt der genealogischen Sage, nicht eine geschichtliche Persönlichkeit. Es hat denn auch (abgesehen von denen, die die Tradition in Bausch und Bogen als geschichtliche Wahrheit hinnehmen) noch niemand von denen, die ihn als eine geschichtliche Gestalt behandeln, ihn mit irgendwelchem Inhalt zu erfüllen, ihn als eine konkrete Individualität darzustellen oder etwas anzugeben gewußt, was er geschaffen hätte und was sein geschichtliches Werk wäre.“[³²](#freud-16-07-0315)
 
 <!-- id: freud-16-07-0313 -->
 
@@ -1185,11 +1212,13 @@ Dagegen wird er nicht müde, die Beziehung Moses’ zu Qadeš und Midian zu beto
 
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 103 -->
+<!-- gw-order: 102 -->
 <!-- gw-note-anchor: freud-16-07-0066 -->
+<!-- gw-note-number: 30 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0066) l. c. S. 49.
+> [30)](#freud-16-07-0066) l. c. S. 49.
 
 <!-- id: freud-16-07-0314 -->
 
@@ -1197,11 +1226,13 @@ Dagegen wird er nicht müde, die Beziehung Moses’ zu Qadeš und Midian zu beto
 
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 104 -->
+<!-- gw-order: 103 -->
 <!-- gw-note-anchor: freud-16-07-0066 -->
+<!-- gw-note-number: 31 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-07-0066) l. c. S. 449.
+> [31)](#freud-16-07-0066) l. c. S. 449.
 
 <!-- id: freud-16-07-0315 -->
 
@@ -1209,11 +1240,24 @@ Dagegen wird er nicht müde, die Beziehung Moses’ zu Qadeš und Midian zu beto
 
 <!-- gw-pages: 134 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 105 -->
+<!-- gw-order: 104 -->
 <!-- gw-note-anchor: freud-16-07-0066 -->
+<!-- gw-note-number: 32 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-16-07-0066) l. c. S. 451.
+> [32)](#freud-16-07-0066) l. c. S. 451.
+
+<!-- id: freud-16-07-0067 -->
+
+<a id="freud-16-07-0067"></a>
+
+<!-- gw-pages: 134,135 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 105 -->
+<!-- gw-type: body -->
+
+Dagegen wird er nicht müde, die Beziehung Moses’ zu Qadeš und Midian zu betonen. „Die Gestalt des Moses, die mit Midian und den Kultusstätten in der Wüste eng verwachsen ist.“[³³](#freud-16-07-0316) „Diese Gestalt des Mose ist nun mit Qadeš (Massa und Merîba) untrennbar verbunden, die Verschwägerung mit dem midianitischen Priester bildet die Ergänzung dazu. Die Verbindung mit dem Exodus dagegen und vollends die Jugendgeschichte sind durchaus sekundär und lediglich die Folge der Einfügung Moses in eine zusammenhängend fortlaufende Sagengeschichte.“[³⁴](#freud-16-07-0317) Er verweist auch darauf, daß die in der Jugendgeschichte des Moses enthaltenen Motive später sämtlich fallen gelassen werden. „Mose in Midian ist nicht mehr ein Ägypter und Enkel des Pharao, sondern ein Hirt, dem Jahve sich offenbart. In den Erzählungen von den Plagen ist von seinen alten Beziehungen nicht mehr die Rede, so leicht sie sich effektvoll hätten verwerten lassen, und der Befehl, die israelitischen Knaben zu töten, ist vollkommen vergessen. Bei dem Auszug und dem Untergang der Ägypter spielt Mose überhaupt keine Rolle, er wird nicht einmal genannt. Der Heldencharakter, den die Kindheitssage voraussetzt, fehlt dem späteren Mose gänzlich; er ist nur noch der Gottesmann, ein von Jahve mit übernatürlichen Kräften ausgestatteter Wundertäter. . . .“[³⁵](#freud-16-07-0319)
 
 <!-- id: freud-16-07-0316 -->
 
@@ -1223,9 +1267,11 @@ Dagegen wird er nicht müde, die Beziehung Moses’ zu Qadeš und Midian zu beto
 <!-- gw-status: collated -->
 <!-- gw-order: 106 -->
 <!-- gw-note-anchor: freud-16-07-0067 -->
+<!-- gw-note-number: 33 -->
+<!-- gw-note-print: ⁴ / 4) -->
 <!-- gw-type: note -->
 
-> [4)](#freud-16-07-0067) l. c. S. 49.
+> [33)](#freud-16-07-0067) l. c. S. 49.
 
 <!-- id: freud-16-07-0317 -->
 
@@ -1235,9 +1281,25 @@ Dagegen wird er nicht müde, die Beziehung Moses’ zu Qadeš und Midian zu beto
 <!-- gw-status: collated -->
 <!-- gw-order: 107 -->
 <!-- gw-note-anchor: freud-16-07-0067 -->
+<!-- gw-note-number: 34 -->
+<!-- gw-note-print: ⁵ / 5) -->
 <!-- gw-type: note -->
 
-> [5)](#freud-16-07-0067) l. c. S. 72.
+> [34)](#freud-16-07-0067) l. c. S. 72.
+
+<!-- id: freud-16-07-0319 -->
+
+<a id="freud-16-07-0319"></a>
+
+<!-- gw-pages: 135 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 108 -->
+<!-- gw-note-anchor: freud-16-07-0067 -->
+<!-- gw-note-number: 35 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [35)](#freud-16-07-0067) l. c. S. 47.
 
 <!-- id: freud-16-07-0068 -->
 
@@ -1245,7 +1307,7 @@ Dagegen wird er nicht müde, die Beziehung Moses’ zu Qadeš und Midian zu beto
 
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 108 -->
+<!-- gw-order: 109 -->
 <!-- gw-type: body -->
 
 Wir können den Eindruck nicht bestreiten, dieser Moses von Qadeš und Midian, dem die Tradition selbst die Aufrichtung einer ehernen Schlange als Heilgott zuschreiben durfte, ist ein ganz anderer als der von uns erschlossene großherrliche Ägypter, der dem Volk eine Religion eröffnete, in der alle Magie und Zauberei aufs strengste verpönt war. Unser ägyptischer Moses ist vom midianitischen Moses vielleicht nicht weniger verschieden als der universelle Gott Aton von dem auf dem Götterberg hausenden Dämon Jahve. Und wenn wir den Ermittlungen der neueren Historiker irgend ein Maß von Glauben schenken, müssen wir uns eingestehen, daß der Faden, den wir von der Annahme her spinnen wollten, Moses sei ein Ägypter gewesen, nun zum zweiten Mal abgerissen ist. Diesmal, wie es scheint, ohne Hoffnung auf Wiederanknüpfung.
@@ -1256,7 +1318,7 @@ Wir können den Eindruck nicht bestreiten, dieser Moses von Qadeš und Midian, d
 
 <!-- gw-pages: 135 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 109 -->
+<!-- gw-order: 110 -->
 <!-- gw-type: heading -->
 
 ## (5)
@@ -1267,22 +1329,24 @@ Wir können den Eindruck nicht bestreiten, dieser Moses von Qadeš und Midian, d
 
 <!-- gw-pages: 135,136 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 110 -->
+<!-- gw-order: 111 -->
 <!-- gw-type: body -->
 
-Unerwarteterweise findet sich auch hier ein Ausweg. Die Bemühungen, in Moses eine Gestalt zu erkennen, die über den Priester von Qadeš hinausreicht, und die Großartigkeit zu bestätigen, welche die Tradition an ihm rühmt, sind auch nach Ed. Meyer nicht zur Ruhe gekommen (Gressmann u. a.). Im Jahre 1922 hat dann Ed. Sellin eine Entdeckung gemacht, die unser Problem entscheidend beeinflußt.[¹](#freud-16-07-0320) Er fand beim Propheten Hosea (zweite Hälfte des achten Jahrhunderts) die unverkennbaren Anzeichen einer Tradition, die zum Inhalt hat, daß der Religionsstifter Moses in einem Aufstand seines widerspenstigen und halsstarrigen Volkes ein gewaltsames Ende fand. Gleichzeitig wurde die von ihm eingesetzte Religion abgeworfen. Diese Tradition ist aber nicht auf Hosea beschränkt, sie kehrt bei den meisten späteren Propheten wieder, ja, sie ist nach Sellin die Grundlage aller späteren messianischen Erwartungen geworden. Am Ausgang des babylonischen Exils entwickelte sich im jüdischen Volke die Hoffnung, der so schmählich Gemordete werde von den Toten wiederkommen und sein reuiges Volk, vielleicht dieses nicht allein, in das Reich einer dauernden Seligkeit führen. Die naheliegenden Beziehungen zum Schicksal eines späteren Religionsstifters liegen nicht auf unserem Weg.
+Unerwarteterweise findet sich auch hier ein Ausweg. Die Bemühungen, in Moses eine Gestalt zu erkennen, die über den Priester von Qadeš hinausreicht, und die Großartigkeit zu bestätigen, welche die Tradition an ihm rühmt, sind auch nach Ed. Meyer nicht zur Ruhe gekommen (Gressmann u. a.). Im Jahre 1922 hat dann Ed. Sellin eine Entdeckung gemacht, die unser Problem entscheidend beeinflußt.[³⁶](#freud-16-07-0320) Er fand beim Propheten Hosea (zweite Hälfte des achten Jahrhunderts) die unverkennbaren Anzeichen einer Tradition, die zum Inhalt hat, daß der Religionsstifter Moses in einem Aufstand seines widerspenstigen und halsstarrigen Volkes ein gewaltsames Ende fand. Gleichzeitig wurde die von ihm eingesetzte Religion abgeworfen. Diese Tradition ist aber nicht auf Hosea beschränkt, sie kehrt bei den meisten späteren Propheten wieder, ja, sie ist nach Sellin die Grundlage aller späteren messianischen Erwartungen geworden. Am Ausgang des babylonischen Exils entwickelte sich im jüdischen Volke die Hoffnung, der so schmählich Gemordete werde von den Toten wiederkommen und sein reuiges Volk, vielleicht dieses nicht allein, in das Reich einer dauernden Seligkeit führen. Die naheliegenden Beziehungen zum Schicksal eines späteren Religionsstifters liegen nicht auf unserem Weg.
 
-<!-- id: freud-16-07-0319 -->
+<!-- id: freud-16-07-0320 -->
 
-<a id="freud-16-07-0319"></a>
+<a id="freud-16-07-0320"></a>
 
-<!-- gw-pages: 135 -->
+<!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 111 -->
-<!-- gw-note-anchor: freud-16-07-0067 -->
+<!-- gw-order: 112 -->
+<!-- gw-note-anchor: freud-16-07-0318 -->
+<!-- gw-note-number: 36 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0067) l. c. S. 47.
+> [36)](#freud-16-07-0318) Ed. Sellin, Mose und seine Bedeutung für die israelitisch-jüdische Religionsgeschichte, 1922.
 
 <!-- id: freud-16-07-0071 -->
 
@@ -1290,7 +1354,7 @@ Unerwarteterweise findet sich auch hier ein Ausweg. Die Bemühungen, in Moses ei
 
 <!-- gw-pages: 136 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 112 -->
+<!-- gw-order: 113 -->
 <!-- gw-type: body -->
 
 Ich bin natürlich wiederum nicht in der Lage zu entscheiden, ob Sellin die prophetischen Stellen richtig gedeutet hat. Aber wenn er recht hat, so darf man der von ihm erkannten Tradition historische Glaubwürdigkeit zusprechen, denn solche Dinge erdichtet man nicht leicht. Es fehlt an einem greifbaren Motiv dafür; haben sie sich aber wirklich ereignet, so versteht sich leicht, daß man sie vergessen will. Wir brauchen nicht alle Einzelheiten der Tradition anzunehmen. Sellin meint, daß Schittim im Ostjordanland als der Schauplatz der Gewalttat an Moses bezeichnet wird. Wir werden bald erkennen, daß eine solche Lokalität für unsere Überlegungen unannehmbar ist.
@@ -1301,22 +1365,10 @@ Ich bin natürlich wiederum nicht in der Lage zu entscheiden, ob Sellin die prop
 
 <!-- gw-pages: 136,137 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 113 -->
+<!-- gw-order: 114 -->
 <!-- gw-type: body -->
 
 Wir entlehnen von Sellin die Annahme, daß der ägyptische Moses von den Juden erschlagen, die von ihm eingeführte Religion aufgegeben wurde. Sie gestattet uns, unsere Fäden weiter zu spinnen, ohne glaubwürdigen Ergebnissen der historischen Forschung zu widersprechen. Aber wir wagen es, uns sonst unabhängig von den Autoren zu halten, selbständig ‚einherzutreten auf der eigenen Spur‘. Der Auszug aus Ägypten bleibt unser Ausgangspunkt. Es muß eine beträchtliche Anzahl von Personen gewesen sein, die mit Moses das Land verließ; ein kleiner Haufe hätte dem ehrgeizigen, auf Großes abzielenden Mann nicht der Mühe gelohnt. Wahrscheinlich hatten die Einwanderer lange genug im Lande geweilt, um sich zu einer ansehnlichen Volkszahl zu entwickeln. Aber wir werden gewiß nicht irren, wenn wir mit der Mehrzahl der Autoren annehmen, daß nur ein Bruchteil des späteren Judenvolkes die Schicksale in Ägypten erfahren hat. Mit anderen Worten, der aus Ägypten zurückgekehrte Stamm vereinigte sich später im Landstrich zwischen Ägypten und Kanaan mit anderen verwandten Stämmen, die dort seit längerer Zeit ansässig gewesen waren. Ausdruck dieser Vereinigung, aus der das Volk Israel hervorging, war die Annahme einer neuen, allen Stämmen gemeinsamen Religion, der des Jahve, welches Ereignis sich nach Ed. Meyer unter midianitischem Einfluß in Qadeš vollzog. Darauf fühlte sich das Volk stark genug, seinen Einbruch in das Land Kanaan zu unternehmen. Mit diesem Hergang verträgt es sich nicht, daß die Katastrophe des Moses und seiner Religion im Ostjordanland vorfiel — sie muß lange vor der Vereinigung geschehen sein.
-
-<!-- id: freud-16-07-0320 -->
-
-<a id="freud-16-07-0320"></a>
-
-<!-- gw-pages: 136 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 114 -->
-<!-- gw-note-anchor: freud-16-07-0318 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-16-07-0318) Ed. Sellin, Mose und seine Bedeutung für die israelitisch-jüdische Religionsgeschichte, 1922.
 
 <!-- id: freud-16-07-0073 -->
 
@@ -1338,7 +1390,7 @@ Es ist gewiß, daß recht verschiedene Elemente zum Aufbau des jüdischen Volkes
 <!-- gw-order: 116 -->
 <!-- gw-type: body -->
 
-Vielleicht noch etwas anderes, was greifbarer war als eine Tradition. Zu den größten Rätseln der jüdischen Vorzeit gehört die Herkunft der Leviten. Sie werden von einem der zwölf Stämme Israels abgeleitet, vom Stamme Levi, aber keine Tradition hat anzugeben gewagt, wo dieser Stamm ursprünglich saß oder welches Stück des eroberten Landes Kanaan ihm zugewiesen war. Sie besetzen die wichtigsten Priesterposten, aber sie werden doch von den Priestern unterschieden, ein Levit ist nicht notwendig ein Priester; es ist nicht der Name einer Kaste. Unsere Voraussetzung über die Person des Moses legt uns eine Erklärung nahe. Es ist nicht glaubhaft, daß ein großer Herr wie der Ägypter Moses sich unbegleitet zu dem ihm fremden Volk begab. Er brachte gewiß sein Gefolge mit, seine nächsten Anhänger, seine Schreiber, sein Gesinde. Das waren ursprünglich die Leviten. Die Behauptung der Tradition, Moses war ein Levit, scheint eine durchsichtige Entstellung des Sachverhalts: Die Leviten waren die Leute des Moses. Diese Lösung wird durch die bereits in meinem früheren Aufsatz erwähnte Tatsache gestützt, daß einzig unter den Leviten später noch ägyptische Namen auftauchen.[¹](#freud-16-07-0321) Es ist anzunehmen, daß eine gute Anzahl dieser Mosesleute der Katastrophe entging, die ihn selbst und seine Religionsstiftung traf. Sie vermehrten sich in den nächsten Generationen, verschmolzen mit dem Volke, in dem sie lebten, aber sie blieben ihrem Herrn treu, bewahrten das Andenken an ihn und pflegten die Tradition seiner Lehren. Zur Zeit der Vereinigung mit den Jahvegläubigen bildeten sie eine einflußreiche, den anderen kulturell überlegene Minorität.
+Vielleicht noch etwas anderes, was greifbarer war als eine Tradition. Zu den größten Rätseln der jüdischen Vorzeit gehört die Herkunft der Leviten. Sie werden von einem der zwölf Stämme Israels abgeleitet, vom Stamme Levi, aber keine Tradition hat anzugeben gewagt, wo dieser Stamm ursprünglich saß oder welches Stück des eroberten Landes Kanaan ihm zugewiesen war. Sie besetzen die wichtigsten Priesterposten, aber sie werden doch von den Priestern unterschieden, ein Levit ist nicht notwendig ein Priester; es ist nicht der Name einer Kaste. Unsere Voraussetzung über die Person des Moses legt uns eine Erklärung nahe. Es ist nicht glaubhaft, daß ein großer Herr wie der Ägypter Moses sich unbegleitet zu dem ihm fremden Volk begab. Er brachte gewiß sein Gefolge mit, seine nächsten Anhänger, seine Schreiber, sein Gesinde. Das waren ursprünglich die Leviten. Die Behauptung der Tradition, Moses war ein Levit, scheint eine durchsichtige Entstellung des Sachverhalts: Die Leviten waren die Leute des Moses. Diese Lösung wird durch die bereits in meinem früheren Aufsatz erwähnte Tatsache gestützt, daß einzig unter den Leviten später noch ägyptische Namen auftauchen.[³⁷](#freud-16-07-0321) Es ist anzunehmen, daß eine gute Anzahl dieser Mosesleute der Katastrophe entging, die ihn selbst und seine Religionsstiftung traf. Sie vermehrten sich in den nächsten Generationen, verschmolzen mit dem Volke, in dem sie lebten, aber sie blieben ihrem Herrn treu, bewahrten das Andenken an ihn und pflegten die Tradition seiner Lehren. Zur Zeit der Vereinigung mit den Jahvegläubigen bildeten sie eine einflußreiche, den anderen kulturell überlegene Minorität.
 
 <!-- id: freud-16-07-0321 -->
 
@@ -1348,9 +1400,11 @@ Vielleicht noch etwas anderes, was greifbarer war als eine Tradition. Zu den gr�
 <!-- gw-status: collated -->
 <!-- gw-order: 117 -->
 <!-- gw-note-anchor: freud-16-07-0074 -->
+<!-- gw-note-number: 37 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0074) Diese Annahme verträgt sich gut mit den Angaben Yahudas über den ägyptischen Einfluß auf das frühjüdische Schrifttum. Siehe A. S. Yahuda, Die Sprache des Pentateuch in ihren Beziehungen zum Ägyptischen, 1929.
+> [37)](#freud-16-07-0074) Diese Annahme verträgt sich gut mit den Angaben Yahudas über den ägyptischen Einfluß auf das frühjüdische Schrifttum. Siehe A. S. Yahuda, Die Sprache des Pentateuch in ihren Beziehungen zum Ägyptischen, 1929.
 
 <!-- id: freud-16-07-0075 -->
 
@@ -1372,18 +1426,7 @@ Vielleicht noch etwas anderes, was greifbarer war als eine Tradition. Zu den gr�
 <!-- gw-order: 119 -->
 <!-- gw-type: body -->
 
-Wir dürfen uns hier wiederum auf das Zeugnis der Beschneidung berufen, die uns wiederholt, als Leitfossil sozusagen, die wichtigsten Dienste geleistet hat. Diese Sitte wurde auch in der Jahvereligion Gebot, und da sie unlösbar mit Ägypten verknüpft ist, kann ihre Annahme nur eine Konzession an die Mosesleute gewesen sein, die — oder die Leviten unter ihnen — auf dies Zeichen ihrer Heiligung nicht verzichten wollten. Soviel wollten sie von ihrer alten Religion retten, und dafür waren sie bereit, die neue Gottheit anzunehmen und was die Midianpriester von ihr erzählten. Es ist möglich, daß sie noch andere Konzessionen durchsetzten. Wir haben bereits erwähnt, daß das jüdische Ritual gewisse Einschränkungen im Gebrauch des Gottesnamens vorschrieb. Anstatt Jahve mußte Adonai gesprochen werden. Es liegt nahe, diese Vorschrift in unseren Zusammenhang zu bringen, aber es ist eine Vermutung ohne weiteren Anhalt. Das Verbot des Gottesnamens ist bekanntlich ein uraltes Tabu. Warum es gerade in der jüdischen Gesetzgebung aufgefrischt wurde, versteht man nicht; es ist nicht ausgeschlossen, daß dies unter dem Einfluß eines neuen Motivs geschah. Man braucht nicht anzunehmen, daß das Verbot konsequent durchgeführt wurde; für die Bildung theophorer Personennamen, also für Zusammensetzungen, blieb der Name des Gottes Jahve frei (Jochanan, Jehu, Josua). Aber es hatte doch mit diesem Namen eine besondere Bewandtnis. Es ist bekannt, daß die kritische Bibelforschung zwei Quellenschriften des Hexateuchs annimmt. Sie werden als J und als E bezeichnet, weil die eine den Gottesnamen Jahve, die andere den Elohim gebraucht. Elohim zwar, nicht Adonai, aber man mag der Bemerkung eines unserer Autoren gedenken: „Die verschiedenen Namen sind das deutliche Kennzeichen ursprünglich verschiedener Götter.“[¹](#freud-16-07-0322)
-
-<!-- id: freud-16-07-0077 -->
-
-<a id="freud-16-07-0077"></a>
-
-<!-- gw-pages: 140,141 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 120 -->
-<!-- gw-type: body -->
-
-Wir ließen die Beibehaltung der Beschneidung als Beweis dafür gelten, daß bei der Religionsstiftung in Qadeš ein Kompromiß stattgefunden hat. Den Inhalt desselben ersehen wir aus den übereinstimmenden Berichten von J und E, die also hierin auf eine gemeinsame Quelle (Niederschrift oder mündliche Tradition) zurückgehen. Die leitende Tendenz war, Größe und Macht des neuen Gottes Jahve zu erweisen. Da die Mosesleute so hohen Wert auf ihr Erlebnis des Auszugs aus Ägypten legten, mußte diese Befreiungstat Jahve verdankt werden, und dies Ereignis wurde mit Ausschmückungen versehen, die die schreckhafte Großartigkeit des Vulkangottes bekundeten, wie die Rauchsäule, die sich nachts in eine Feuersäule wandelte, der Sturm, der das Meer für eine Weile trocken legte, so daß die Verfolger von den rückkehrenden Wassermassen ertränkt wurden. Dabei wurden der Auszug und die Religionsstiftung nahe aneinandergerückt, das lange Intervall zwischen beiden verleugnet; auch die Gesetzgebung vollzog sich nicht in Qadeš, sondern am Fuß des Gottesberges unter den Anzeichen eines vulkanischen Ausbruches. Aber diese Darstellung beging ein schweres Unrecht gegen das Andenken des Mannes Moses; er war es ja, nicht der Vulkangott, der das Volk aus Ägypten befreit hatte. Somit war man ihm eine Entschädigung schuldig und fand sie darin, daß man Moses hinübernahm nach Qadeš oder an den Sinai-Horeb und ihn an die Stelle der midianitischen Priester setzte. Daß man durch diese Lösung eine zweite, unabweisbar dringende Tendenz befriedigte, werden wir später erörtern. Auf solche Weise hatte man gleichsam einen Ausgleich geschaffen; man ließ Jahve nach Ägypten übergreifen, der auf einem Berg in Midian hauste, und Moses’ Existenz und Tätigkeit dafür nach Qadeš und bis ins Ostjordanland. Er wurde so mit der Person des späteren Religionsstifters, dem Schwiegersohn des Midianiters Jethro verschmolzen, dem er seinen Namen Moses lieh. Aber von diesem anderen Moses wissen wir nichts Persönliches auszusagen, — er wird durch den anderen, den ägyptischen Moses so völlig verdunkelt. Es sei denn, daß man die Widersprüche in der Charakteristik Moses’ aufgreift, die sich im biblischen Bericht finden. Er wird uns oft genug als herrisch, jähzornig, ja gewalttätig geschildert, und doch wird auch von ihm gesagt, er sei der sanftmütigste und geduldigste aller Menschen gewesen. Es ist klar, diese letzteren Eigenschaften hätten dem Ägypter Moses, der mit seinem Volk so Großes und Schweres vorhatte, wenig getaugt; vielleicht gehörten sie dem anderen, dem Midianiter, an. Ich glaube, man ist berechtigt, die beiden Personen wieder von einander zu scheiden und anzunehmen, daß der ägyptische Moses nie in Qadeš war und den Namen Jahve nie gehört hatte und daß der midianitische Moses Ägypten nie betreten hatte und von Aton nichts wußte. Zum Zwecke der Verlötung der beiden Personen fiel der Tradition oder der Sagenbildung die Aufgabe zu, den ägyptischen Moses nach Midian zu bringen, und wir haben gehört, daß mehr als eine Erklärung hiefür im Umlauf war.
+Wir dürfen uns hier wiederum auf das Zeugnis der Beschneidung berufen, die uns wiederholt, als Leitfossil sozusagen, die wichtigsten Dienste geleistet hat. Diese Sitte wurde auch in der Jahvereligion Gebot, und da sie unlösbar mit Ägypten verknüpft ist, kann ihre Annahme nur eine Konzession an die Mosesleute gewesen sein, die — oder die Leviten unter ihnen — auf dies Zeichen ihrer Heiligung nicht verzichten wollten. Soviel wollten sie von ihrer alten Religion retten, und dafür waren sie bereit, die neue Gottheit anzunehmen und was die Midianpriester von ihr erzählten. Es ist möglich, daß sie noch andere Konzessionen durchsetzten. Wir haben bereits erwähnt, daß das jüdische Ritual gewisse Einschränkungen im Gebrauch des Gottesnamens vorschrieb. Anstatt Jahve mußte Adonai gesprochen werden. Es liegt nahe, diese Vorschrift in unseren Zusammenhang zu bringen, aber es ist eine Vermutung ohne weiteren Anhalt. Das Verbot des Gottesnamens ist bekanntlich ein uraltes Tabu. Warum es gerade in der jüdischen Gesetzgebung aufgefrischt wurde, versteht man nicht; es ist nicht ausgeschlossen, daß dies unter dem Einfluß eines neuen Motivs geschah. Man braucht nicht anzunehmen, daß das Verbot konsequent durchgeführt wurde; für die Bildung theophorer Personennamen, also für Zusammensetzungen, blieb der Name des Gottes Jahve frei (Jochanan, Jehu, Josua). Aber es hatte doch mit diesem Namen eine besondere Bewandtnis. Es ist bekannt, daß die kritische Bibelforschung zwei Quellenschriften des Hexateuchs annimmt. Sie werden als J und als E bezeichnet, weil die eine den Gottesnamen Jahve, die andere den Elohim gebraucht. Elohim zwar, nicht Adonai, aber man mag der Bemerkung eines unserer Autoren gedenken: „Die verschiedenen Namen sind das deutliche Kennzeichen ursprünglich verschiedener Götter.“[³⁸](#freud-16-07-0322)
 
 <!-- id: freud-16-07-0322 -->
 
@@ -1391,11 +1434,24 @@ Wir ließen die Beibehaltung der Beschneidung als Beweis dafür gelten, daß bei
 
 <!-- gw-pages: 140 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 121 -->
+<!-- gw-order: 120 -->
 <!-- gw-note-anchor: freud-16-07-0076 -->
+<!-- gw-note-number: 38 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0076) Gressmann, l. c. S. 54.
+> [38)](#freud-16-07-0076) Gressmann, l. c. S. 54.
+
+<!-- id: freud-16-07-0077 -->
+
+<a id="freud-16-07-0077"></a>
+
+<!-- gw-pages: 140,141 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 121 -->
+<!-- gw-type: body -->
+
+Wir ließen die Beibehaltung der Beschneidung als Beweis dafür gelten, daß bei der Religionsstiftung in Qadeš ein Kompromiß stattgefunden hat. Den Inhalt desselben ersehen wir aus den übereinstimmenden Berichten von J und E, die also hierin auf eine gemeinsame Quelle (Niederschrift oder mündliche Tradition) zurückgehen. Die leitende Tendenz war, Größe und Macht des neuen Gottes Jahve zu erweisen. Da die Mosesleute so hohen Wert auf ihr Erlebnis des Auszugs aus Ägypten legten, mußte diese Befreiungstat Jahve verdankt werden, und dies Ereignis wurde mit Ausschmückungen versehen, die die schreckhafte Großartigkeit des Vulkangottes bekundeten, wie die Rauchsäule, die sich nachts in eine Feuersäule wandelte, der Sturm, der das Meer für eine Weile trocken legte, so daß die Verfolger von den rückkehrenden Wassermassen ertränkt wurden. Dabei wurden der Auszug und die Religionsstiftung nahe aneinandergerückt, das lange Intervall zwischen beiden verleugnet; auch die Gesetzgebung vollzog sich nicht in Qadeš, sondern am Fuß des Gottesberges unter den Anzeichen eines vulkanischen Ausbruches. Aber diese Darstellung beging ein schweres Unrecht gegen das Andenken des Mannes Moses; er war es ja, nicht der Vulkangott, der das Volk aus Ägypten befreit hatte. Somit war man ihm eine Entschädigung schuldig und fand sie darin, daß man Moses hinübernahm nach Qadeš oder an den Sinai-Horeb und ihn an die Stelle der midianitischen Priester setzte. Daß man durch diese Lösung eine zweite, unabweisbar dringende Tendenz befriedigte, werden wir später erörtern. Auf solche Weise hatte man gleichsam einen Ausgleich geschaffen; man ließ Jahve nach Ägypten übergreifen, der auf einem Berg in Midian hauste, und Moses’ Existenz und Tätigkeit dafür nach Qadeš und bis ins Ostjordanland. Er wurde so mit der Person des späteren Religionsstifters, dem Schwiegersohn des Midianiters Jethro verschmolzen, dem er seinen Namen Moses lieh. Aber von diesem anderen Moses wissen wir nichts Persönliches auszusagen, — er wird durch den anderen, den ägyptischen Moses so völlig verdunkelt. Es sei denn, daß man die Widersprüche in der Charakteristik Moses’ aufgreift, die sich im biblischen Bericht finden. Er wird uns oft genug als herrisch, jähzornig, ja gewalttätig geschildert, und doch wird auch von ihm gesagt, er sei der sanftmütigste und geduldigste aller Menschen gewesen. Es ist klar, diese letzteren Eigenschaften hätten dem Ägypter Moses, der mit seinem Volk so Großes und Schweres vorhatte, wenig getaugt; vielleicht gehörten sie dem anderen, dem Midianiter, an. Ich glaube, man ist berechtigt, die beiden Personen wieder von einander zu scheiden und anzunehmen, daß der ägyptische Moses nie in Qadeš war und den Namen Jahve nie gehört hatte und daß der midianitische Moses Ägypten nie betreten hatte und von Aton nichts wußte. Zum Zwecke der Verlötung der beiden Personen fiel der Tradition oder der Sagenbildung die Aufgabe zu, den ägyptischen Moses nach Midian zu bringen, und wir haben gehört, daß mehr als eine Erklärung hiefür im Umlauf war.
 
 <!-- id: freud-16-07-0078 -->
 
@@ -1428,7 +1484,7 @@ Wir sind darauf vorbereitet, neuerdings den Tadel zu hören, daß wir unsere Rek
 <!-- gw-order: 124 -->
 <!-- gw-type: body -->
 
-Lassen wir uns zunächst von der kritischen Bibelforschung erzählen, was sie über die Entstehungsgeschichte des Hexateuchs (der fünf Bücher Moses’ und des Buches Josua, die uns hier allein interessieren) zu sagen weiß.[¹](#freud-16-07-0323) Als älteste Quellenschrift gilt J, der Jahvist, den man in neuester Zeit als den Priester Ebjatar, einen Zeitgenossen des Königs David, erkennen will.[²](#freud-16-07-0324) Etwas später, man weiß nicht, um wie viel, setzt man den sogenannten Elohisten an, der dem Nordreich angehört.[³](#freud-16-07-0325) Nach dem Untergang des Nordreiches 722 hat ein jüdischer Priester Stücke von J und E miteinander vereinigt und eigene Beiträge dazugetan. Seine Kompilation wird als JE bezeichnet. Im siebenten Jahrhundert kommt das Deuteronomium, das fünfte Buch, hinzu, angeblich als Ganzes im Tempel neu gefunden. In die Zeit nach der Zerstörung des Tempels (586), während des Exils und nach der Rückkehr wird die Umarbeitung versetzt, die man den „Priesterkodex‘ nennt; im fünften Jahrhundert erfährt das Werk seine endgültige Redaktion und ist seither nicht wesentlich verändert worden.[¹](#freud-16-07-0326)
+Lassen wir uns zunächst von der kritischen Bibelforschung erzählen, was sie über die Entstehungsgeschichte des Hexateuchs (der fünf Bücher Moses’ und des Buches Josua, die uns hier allein interessieren) zu sagen weiß.[³⁹](#freud-16-07-0323) Als älteste Quellenschrift gilt J, der Jahvist, den man in neuester Zeit als den Priester Ebjatar, einen Zeitgenossen des Königs David, erkennen will.[⁴⁰](#freud-16-07-0324) Etwas später, man weiß nicht, um wie viel, setzt man den sogenannten Elohisten an, der dem Nordreich angehört.[⁴¹](#freud-16-07-0325) Nach dem Untergang des Nordreiches 722 hat ein jüdischer Priester Stücke von J und E miteinander vereinigt und eigene Beiträge dazugetan. Seine Kompilation wird als JE bezeichnet. Im siebenten Jahrhundert kommt das Deuteronomium, das fünfte Buch, hinzu, angeblich als Ganzes im Tempel neu gefunden. In die Zeit nach der Zerstörung des Tempels (586), während des Exils und nach der Rückkehr wird die Umarbeitung versetzt, die man den „Priesterkodex‘ nennt; im fünften Jahrhundert erfährt das Werk seine endgültige Redaktion und ist seither nicht wesentlich verändert worden.[⁴²](#freud-16-07-0326)
 
 <!-- id: freud-16-07-0323 -->
 
@@ -1438,9 +1494,11 @@ Lassen wir uns zunächst von der kritischen Bibelforschung erzählen, was sie ü
 <!-- gw-status: collated -->
 <!-- gw-order: 125 -->
 <!-- gw-note-anchor: freud-16-07-0080 -->
+<!-- gw-note-number: 39 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0080) Encyclopedia Britannica, XI. Auflage, 1910. Artikel: Bible.
+> [39)](#freud-16-07-0080) Encyclopedia Britannica, XI. Auflage, 1910. Artikel: Bible.
 
 <!-- id: freud-16-07-0324 -->
 
@@ -1450,9 +1508,11 @@ Lassen wir uns zunächst von der kritischen Bibelforschung erzählen, was sie ü
 <!-- gw-status: collated -->
 <!-- gw-order: 126 -->
 <!-- gw-note-anchor: freud-16-07-0080 -->
+<!-- gw-note-number: 40 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-07-0080) Siehe Auerbach, Wüste und Gelobtes Land, 1932.
+> [40)](#freud-16-07-0080) Siehe Auerbach, Wüste und Gelobtes Land, 1932.
 
 <!-- id: freud-16-07-0325 -->
 
@@ -1462,20 +1522,11 @@ Lassen wir uns zunächst von der kritischen Bibelforschung erzählen, was sie ü
 <!-- gw-status: collated -->
 <!-- gw-order: 127 -->
 <!-- gw-note-anchor: freud-16-07-0080 -->
+<!-- gw-note-number: 41 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-16-07-0080) Jahvist und Elohist wurden zuerst 1753 von Astruc unterschieden.
-
-<!-- id: freud-16-07-0081 -->
-
-<a id="freud-16-07-0081"></a>
-
-<!-- gw-pages: 143,144 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 128 -->
-<!-- gw-type: body -->
-
-Die Geschichte des Königs David und seiner Zeit ist höchstwahrscheinlich das Werk eines Zeitgenossen. Es ist richtige Geschichtsschreibung, fünfhundert Jahre vor Herodot, dem ‚Vater der Geschichte‘. Man nähert sich dem Verständnis dieser Leistung, wenn man im Sinne unserer Annahme an ägyptischen Einfluß denkt.[²](#freud-16-07-0327) Es ist selbst die Vermutung aufgetaucht, daß die Israeliten jener Urzeit, also die Schreiber des Moses, nicht unbeteiligt an der Erfindung des ersten Alphabets gewesen sind.[³](#freud-16-07-0328) Inwieweit die Berichte über frühere Zeiten auf frühe Aufzeichnungen oder auf mündliche Traditionen zurückgehen und welche Zeitintervalle in den einzelnen Fällen zwischen Ereignis und Fixierung liegen, entzieht sich natürlich unserer Kenntnis. Der Text aber, wie er uns heute vorliegt, erzählt uns genug auch über seine eigenen Schicksale. Zwei einander entgegengesetzte Behandlungen haben ihre Spuren an ihm zurückgelassen. Einerseits haben sich Bearbeitungen seiner bemächtigt, die ihn im Sinne ihrer geheimen Absichten verfälscht, verstümmelt und erweitert, bis in sein Gegenteil verkehrt haben, anderseits hat eine schonungsvolle Pietät über ihm gewaltet, die alles erhalten wollte, wie sie es vorfand, gleichgültig, ob es zusammenstimmte oder sich selbst aufhob. So sind fast in allen Teilen auffällige Lücken, störende Wiederholungen, greifbare Widersprüche zustandegekommen, Anzeichen, die uns Dinge verraten, deren Mitteilung nicht beabsichtigt war. Es ist bei der Entstellung eines Textes ähnlich wie bei einem Mord. Die Schwierigkeit liegt nicht in der Ausführung der Tat, sondern in der Beseitigung ihrer Spuren. Man möchte dem Worte „Entstellung‘ den Doppelsinn verleihen, auf den es Anspruch hat, obwohl es heute keinen Gebrauch davon macht. Es sollte nicht nur bedeuten: in seiner Erscheinung verändern, sondern auch: an eine andere Stelle bringen, anderswohin verschieben. Somit dürfen wir in vielen Fällen von Textentstellung darauf rechnen, das Unterdrückte und Verleugnete doch irgendwo versteckt zu finden, wenn auch abgeändert und aus dem Zusammenhang gerissen. Es wird nur nicht immer leicht sein, es zu erkennen.
+> [41)](#freud-16-07-0080) Jahvist und Elohist wurden zuerst 1753 von Astruc unterschieden.
 
 <!-- id: freud-16-07-0326 -->
 
@@ -1483,11 +1534,24 @@ Die Geschichte des Königs David und seiner Zeit ist höchstwahrscheinlich das W
 
 <!-- gw-pages: 143 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 129 -->
+<!-- gw-order: 128 -->
 <!-- gw-note-anchor: freud-16-07-0080 -->
+<!-- gw-note-number: 42 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0080) Es ist historisch gesichert, daß die endgültige Fixierung des jüdischen Typus der Erfolg der Reform von Esra und Nehemia im fünften Jahrhundert vor Christi Geburt war, also nachexilisch, unter der den Juden wohlwollenden Perserherrschaft. Nach unserer Rechnung waren damals etwa 900 Jahre seit dem Auftreten Moses’ vergangen. In dieser Reform wurde mit den Bestimmungen Ernst gemacht, welche die Heiligung des gesamten Volkes bezweckten, wurde die Absonderung von den Umlebenden durch das Verbot der Mischehen durchgesetzt, der Pentateuch, das eigentliche Gesetzbuch, in seine definitive Form gebracht, jene Umarbeitung abgeschlossen, die als Priesterkodex bekannt ist. Es scheint aber gesichert, daß die Reform keine neuen Tendenzen einführte, sondern frühere Anregungen aufnahm und befestigte.
+> [42)](#freud-16-07-0080) Es ist historisch gesichert, daß die endgültige Fixierung des jüdischen Typus der Erfolg der Reform von Esra und Nehemia im fünften Jahrhundert vor Christi Geburt war, also nachexilisch, unter der den Juden wohlwollenden Perserherrschaft. Nach unserer Rechnung waren damals etwa 900 Jahre seit dem Auftreten Moses’ vergangen. In dieser Reform wurde mit den Bestimmungen Ernst gemacht, welche die Heiligung des gesamten Volkes bezweckten, wurde die Absonderung von den Umlebenden durch das Verbot der Mischehen durchgesetzt, der Pentateuch, das eigentliche Gesetzbuch, in seine definitive Form gebracht, jene Umarbeitung abgeschlossen, die als Priesterkodex bekannt ist. Es scheint aber gesichert, daß die Reform keine neuen Tendenzen einführte, sondern frühere Anregungen aufnahm und befestigte.
+
+<!-- id: freud-16-07-0081 -->
+
+<a id="freud-16-07-0081"></a>
+
+<!-- gw-pages: 143,144 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 129 -->
+<!-- gw-type: body -->
+
+Die Geschichte des Königs David und seiner Zeit ist höchstwahrscheinlich das Werk eines Zeitgenossen. Es ist richtige Geschichtsschreibung, fünfhundert Jahre vor Herodot, dem ‚Vater der Geschichte‘. Man nähert sich dem Verständnis dieser Leistung, wenn man im Sinne unserer Annahme an ägyptischen Einfluß denkt.[⁴³](#freud-16-07-0327) Es ist selbst die Vermutung aufgetaucht, daß die Israeliten jener Urzeit, also die Schreiber des Moses, nicht unbeteiligt an der Erfindung des ersten Alphabets gewesen sind.[⁴⁴](#freud-16-07-0328) Inwieweit die Berichte über frühere Zeiten auf frühe Aufzeichnungen oder auf mündliche Traditionen zurückgehen und welche Zeitintervalle in den einzelnen Fällen zwischen Ereignis und Fixierung liegen, entzieht sich natürlich unserer Kenntnis. Der Text aber, wie er uns heute vorliegt, erzählt uns genug auch über seine eigenen Schicksale. Zwei einander entgegengesetzte Behandlungen haben ihre Spuren an ihm zurückgelassen. Einerseits haben sich Bearbeitungen seiner bemächtigt, die ihn im Sinne ihrer geheimen Absichten verfälscht, verstümmelt und erweitert, bis in sein Gegenteil verkehrt haben, anderseits hat eine schonungsvolle Pietät über ihm gewaltet, die alles erhalten wollte, wie sie es vorfand, gleichgültig, ob es zusammenstimmte oder sich selbst aufhob. So sind fast in allen Teilen auffällige Lücken, störende Wiederholungen, greifbare Widersprüche zustandegekommen, Anzeichen, die uns Dinge verraten, deren Mitteilung nicht beabsichtigt war. Es ist bei der Entstellung eines Textes ähnlich wie bei einem Mord. Die Schwierigkeit liegt nicht in der Ausführung der Tat, sondern in der Beseitigung ihrer Spuren. Man möchte dem Worte „Entstellung‘ den Doppelsinn verleihen, auf den es Anspruch hat, obwohl es heute keinen Gebrauch davon macht. Es sollte nicht nur bedeuten: in seiner Erscheinung verändern, sondern auch: an eine andere Stelle bringen, anderswohin verschieben. Somit dürfen wir in vielen Fällen von Textentstellung darauf rechnen, das Unterdrückte und Verleugnete doch irgendwo versteckt zu finden, wenn auch abgeändert und aus dem Zusammenhang gerissen. Es wird nur nicht immer leicht sein, es zu erkennen.
 
 <!-- id: freud-16-07-0327 -->
 
@@ -1497,9 +1561,11 @@ Die Geschichte des Königs David und seiner Zeit ist höchstwahrscheinlich das W
 <!-- gw-status: collated -->
 <!-- gw-order: 130 -->
 <!-- gw-note-anchor: freud-16-07-0081 -->
+<!-- gw-note-number: 43 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-07-0081) Vgl. Yahuda c.
+> [43)](#freud-16-07-0081) Vgl. Yahuda l. c.
 
 <!-- id: freud-16-07-0328 -->
 
@@ -1509,9 +1575,11 @@ Die Geschichte des Königs David und seiner Zeit ist höchstwahrscheinlich das W
 <!-- gw-status: collated -->
 <!-- gw-order: 131 -->
 <!-- gw-note-anchor: freud-16-07-0081 -->
+<!-- gw-note-number: 44 -->
+<!-- gw-note-print: ³ / 3) -->
 <!-- gw-type: note -->
 
-> [3)](#freud-16-07-0081) Wenn sie unter dem Druck des Bilderverbots standen, hatten sie sogar ein Motiv, die hieroglyphische Bilderschrift zu verlassen, während sie ihre Schriftzeichen für den Ausdruck einer neuen Sprache zurichteten. — Vgl. Auerbach, l. c. S. 142.
+> [44)](#freud-16-07-0081) Wenn sie unter dem Druck des Bilderverbots standen, hatten sie sogar ein Motiv, die hieroglyphische Bilderschrift zu verlassen, während sie ihre Schriftzeichen für den Ausdruck einer neuen Sprache zurichteten. — Vgl. Auerbach, l. c. S. 142.
 
 <!-- id: freud-16-07-0082 -->
 
@@ -1533,18 +1601,7 @@ Die entstellenden Tendenzen, deren wir habhaft werden wollen, müssen schon auf 
 <!-- gw-order: 133 -->
 <!-- gw-type: body -->
 
-Man kann es kaum als das Auftreten einer neuen Tendenz bezeichnen, es ist vielmehr nur die Fortführung der früheren, wenn sich Bemühungen zeigen, die direkt in Abrede stellen, daß Jahve ein neuer, für die Juden fremder Gott gewesen sei. In dieser Absicht werden die Sagen von den Urvätern des Volkes, Abraham, Isaak und Jakob, herangezogen. Jahve versichert, daß er schon der Gott dieser Väter gewesen sei; freilich, muß er selbst zugestehen, hätten sie ihn nicht unter diesem seinen Namen verehrt.[¹](#freud-16-07-0329)
-
-<!-- id: freud-16-07-0084 -->
-
-<a id="freud-16-07-0084"></a>
-
-<!-- gw-pages: 145,146 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 134 -->
-<!-- gw-type: body -->
-
-Er fügt nicht hinzu, unter welchem anderen. Und hier findet sich der Anlaß zu einem entscheidenden Streich gegen die ägyptische Herkunft der Beschneidungssitte. Jahve hat sie bereits von Abraham verlangt, hat sie als Zeichen des Bundes zwischen sich und Abrahams Nachkommen eingesetzt. Aber das war eine besonders ungeschickte Erfindung. Als Abzeichen, das einen von anderen absondern und vor anderen bevorzugen soll, wählt man etwas, was bei den anderen nicht vorzufinden ist, und nicht etwas, was Millionen anderer in gleicher Weise aufzeigen können. Ein Israelit, nach Ägypten versetzt, hätte ja alle Ägypter als Bundesbrüder, als Brüder in Jahve, anerkennen müssen. Die Tatsache, daß die Beschneidung in Ägypten heimisch war, konnte den Israeliten, die den Text der Bibel schufen, unmöglich unbekannt sein. Die bei Ed. Meyer erwähnte Stelle aus Josua gibt es selbst unbedenklich zu, aber sie sollte eben um jeden Preis verleugnet werden.
+Man kann es kaum als das Auftreten einer neuen Tendenz bezeichnen, es ist vielmehr nur die Fortführung der früheren, wenn sich Bemühungen zeigen, die direkt in Abrede stellen, daß Jahve ein neuer, für die Juden fremder Gott gewesen sei. In dieser Absicht werden die Sagen von den Urvätern des Volkes, Abraham, Isaak und Jakob, herangezogen. Jahve versichert, daß er schon der Gott dieser Väter gewesen sei; freilich, muß er selbst zugestehen, hätten sie ihn nicht unter diesem seinen Namen verehrt.[⁴⁵](#freud-16-07-0329)
 
 <!-- id: freud-16-07-0329 -->
 
@@ -1552,11 +1609,24 @@ Er fügt nicht hinzu, unter welchem anderen. Und hier findet sich der Anlaß zu 
 
 <!-- gw-pages: 145 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 135 -->
+<!-- gw-order: 134 -->
 <!-- gw-note-anchor: freud-16-07-0083 -->
+<!-- gw-note-number: 45 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0083) Die Einschränkungen im Gebrauch dieses neuen Namens werden dadurch nicht verständlicher, wohl aber suspekter.
+> [45)](#freud-16-07-0083) Die Einschränkungen im Gebrauch dieses neuen Namens werden dadurch nicht verständlicher, wohl aber suspekter.
+
+<!-- id: freud-16-07-0084 -->
+
+<a id="freud-16-07-0084"></a>
+
+<!-- gw-pages: 145,146 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 135 -->
+<!-- gw-type: body -->
+
+Er fügt nicht hinzu, unter welchem anderen. Und hier findet sich der Anlaß zu einem entscheidenden Streich gegen die ägyptische Herkunft der Beschneidungssitte. Jahve hat sie bereits von Abraham verlangt, hat sie als Zeichen des Bundes zwischen sich und Abrahams Nachkommen eingesetzt. Aber das war eine besonders ungeschickte Erfindung. Als Abzeichen, das einen von anderen absondern und vor anderen bevorzugen soll, wählt man etwas, was bei den anderen nicht vorzufinden ist, und nicht etwas, was Millionen anderer in gleicher Weise aufzeigen können. Ein Israelit, nach Ägypten versetzt, hätte ja alle Ägypter als Bundesbrüder, als Brüder in Jahve, anerkennen müssen. Die Tatsache, daß die Beschneidung in Ägypten heimisch war, konnte den Israeliten, die den Text der Bibel schufen, unmöglich unbekannt sein. Die bei Ed. Meyer erwähnte Stelle aus Josua gibt es selbst unbedenklich zu, aber sie sollte eben um jeden Preis verleugnet werden.
 
 <!-- id: freud-16-07-0085 -->
 
@@ -1567,7 +1637,7 @@ Er fügt nicht hinzu, unter welchem anderen. Und hier findet sich der Anlaß zu 
 <!-- gw-order: 136 -->
 <!-- gw-type: body -->
 
-An religiöse Mythenbildungen wird man nicht den Anspruch stellen dürfen, daß sie auf logischen Zusammenhalt große Rücksicht nehmen. Sonst hätte das Volksempfinden berechtigten Anstoß an dem Verhalten einer Gottheit finden können, die mit den Ahnherren einen Vertrag mit gegenseitigen Verpflichtungen schließt, sich dann jahrhundertelang um die menschlichen Partner nicht kümmert, bis es ihr plötzlich einfällt, sich den Nachkommen von neuem zu offenbaren. Noch mehr befremdend wirkt die Vorstellung, daß ein Gott sich mit einem Male ein Volk „auswählt‘‘, es zu seinem Volk und sich zu seinem Gott erklärt. Ich glaube, es ist der einzige solche Fall in der Geschichte der menschlichen Religionen. Sonst gehören Gott und Volk untrennbar zusammen, sie sind von allem Anfang an Eines; man hört wohl manchmal davon, daß ein Volk einen anderen Gott annimmt, aber nie, daß ein Gott sich ein anderes Volk aussucht. Vielleicht nähern wir uns dem Verständnis dieses einmaligen Vorgangs, wenn wir der Beziehungen zwischen Moses und dem Judenvolke gedenken. Moses hatte sich zu den Juden herabgelassen, sie zu seinem Volk gemacht; sie waren sein „auserwähltes Volk‘“.[¹](#freud-16-07-0330)
+An religiöse Mythenbildungen wird man nicht den Anspruch stellen dürfen, daß sie auf logischen Zusammenhalt große Rücksicht nehmen. Sonst hätte das Volksempfinden berechtigten Anstoß an dem Verhalten einer Gottheit finden können, die mit den Ahnherren einen Vertrag mit gegenseitigen Verpflichtungen schließt, sich dann jahrhundertelang um die menschlichen Partner nicht kümmert, bis es ihr plötzlich einfällt, sich den Nachkommen von neuem zu offenbaren. Noch mehr befremdend wirkt die Vorstellung, daß ein Gott sich mit einem Male ein Volk „auswählt‘‘, es zu seinem Volk und sich zu seinem Gott erklärt. Ich glaube, es ist der einzige solche Fall in der Geschichte der menschlichen Religionen. Sonst gehören Gott und Volk untrennbar zusammen, sie sind von allem Anfang an Eines; man hört wohl manchmal davon, daß ein Volk einen anderen Gott annimmt, aber nie, daß ein Gott sich ein anderes Volk aussucht. Vielleicht nähern wir uns dem Verständnis dieses einmaligen Vorgangs, wenn wir der Beziehungen zwischen Moses und dem Judenvolke gedenken. Moses hatte sich zu den Juden herabgelassen, sie zu seinem Volk gemacht; sie waren sein „auserwähltes Volk‘“.[⁴⁶](#freud-16-07-0330)
 
 <!-- id: freud-16-07-0330 -->
 
@@ -1577,9 +1647,11 @@ An religiöse Mythenbildungen wird man nicht den Anspruch stellen dürfen, daß 
 <!-- gw-status: collated -->
 <!-- gw-order: 137 -->
 <!-- gw-note-anchor: freud-16-07-0085 -->
+<!-- gw-note-number: 46 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0085) Jahve war unzweifelhaft ein Vulkangott. Für Einwohner Ägyptens bestand kein Anlaß, ihn zu verehren. Ich bin gewiß nicht der erste, der von dem Gleichklang des Namens Jahve mit der Wurzel des anderen Götternamens Ju-piter (Jovis) betroffen wird. Der mit der Abkürzung des hebräischen Jahve zusammengesetzte Name Jochanan (etwa: Gotthold, punisches Äquivalent: Hannibal) ist in den Formen Johann, John, Jean, Juan, der beliebteste Vorname der europäischen Christenheit geworden. Wenn die Italiener ihn als Giovanni wiedergeben und dann einen Tag der Woche Giovedi heißen, so bringen sie eine Ähnlichkeit wieder ans Licht, die möglicherweise nichts, vielleicht sehr viel bedeutet. Es eröffnen sich hier weitreichende, aber auch sehr unsichere Perspektiven. Es scheint, daß die Länder um das östliche Becken des Mittelmeers in jenen dunkeln, der Geschichtsforschung kaum eröffneten Jahrhunderten der Schauplatz häufiger und heftiger vulkanischer Ausbrüche waren, die den Umwohnern den stärksten Eindruck machen mußten. Evans nimmt an, daß auch die endgültige Zerstörung des Minos-Palastes in Knossos die Folge eines Erdbebens war. Auf Kreta wurde damals, wie wahrscheinlich allgemein in der ägäischen Welt, die große Muttergottheit verehrt. Die Wahrnehmung, daß sie nicht imstande war, ihr Haus gegen die Angriffe einer stärkeren Macht zu schützen, mag dazu beigetragen haben, daß sie einer männlichen Gottheit den Platz räumen mußte, und dann hatte der Vulkangott das erste Anrecht darauf, sie zu ersetzen. Zeus ist ja immer noch der „Erderschütterer‘‘. Es ist wenig zweifelhaft, daß sich in jenen dunkeln Zeiten die Ablösung der Muttergottheiten durch männliche Götter (die vielleicht ursprünglich Söhne waren?) vollzog. Besonders eindrucksvoll ist das Schicksal der Pallas Athene, die gewiß die lokale Form der Muttergottheit war, durch den religiösen Umsturz zur Tochter herabgesetzt, ihrer eigenen Mutter beraubt und durch die ihr auferlegte Jungfräulichkeit dauernd von der Mutterschaft ausgeschlossen wurde.
+> [46)](#freud-16-07-0085) Jahve war unzweifelhaft ein Vulkangott. Für Einwohner Ägyptens bestand kein Anlaß, ihn zu verehren. Ich bin gewiß nicht der erste, der von dem Gleichklang des Namens Jahve mit der Wurzel des anderen Götternamens Ju-piter (Jovis) betroffen wird. Der mit der Abkürzung des hebräischen Jahve zusammengesetzte Name Jochanan (etwa: Gotthold, punisches Äquivalent: Hannibal) ist in den Formen Johann, John, Jean, Juan, der beliebteste Vorname der europäischen Christenheit geworden. Wenn die Italiener ihn als Giovanni wiedergeben und dann einen Tag der Woche Giovedi heißen, so bringen sie eine Ähnlichkeit wieder ans Licht, die möglicherweise nichts, vielleicht sehr viel bedeutet. Es eröffnen sich hier weitreichende, aber auch sehr unsichere Perspektiven. Es scheint, daß die Länder um das östliche Becken des Mittelmeers in jenen dunkeln, der Geschichtsforschung kaum eröffneten Jahrhunderten der Schauplatz häufiger und heftiger vulkanischer Ausbrüche waren, die den Umwohnern den stärksten Eindruck machen mußten. Evans nimmt an, daß auch die endgültige Zerstörung des Minos-Palastes in Knossos die Folge eines Erdbebens war. Auf Kreta wurde damals, wie wahrscheinlich allgemein in der ägäischen Welt, die große Muttergottheit verehrt. Die Wahrnehmung, daß sie nicht imstande war, ihr Haus gegen die Angriffe einer stärkeren Macht zu schützen, mag dazu beigetragen haben, daß sie einer männlichen Gottheit den Platz räumen mußte, und dann hatte der Vulkangott das erste Anrecht darauf, sie zu ersetzen. Zeus ist ja immer noch der „Erderschütterer‘‘. Es ist wenig zweifelhaft, daß sich in jenen dunkeln Zeiten die Ablösung der Muttergottheiten durch männliche Götter (die vielleicht ursprünglich Söhne waren?) vollzog. Besonders eindrucksvoll ist das Schicksal der Pallas Athene, die gewiß die lokale Form der Muttergottheit war, durch den religiösen Umsturz zur Tochter herabgesetzt, ihrer eigenen Mutter beraubt und durch die ihr auferlegte Jungfräulichkeit dauernd von der Mutterschaft ausgeschlossen wurde.
 
 <!-- id: freud-16-07-0086 -->
 
@@ -1634,7 +1706,7 @@ Und dies ist das wesentliche Ergebnis, der schicksalsschwere Inhalt der jüdisch
 <!-- gw-order: 142 -->
 <!-- gw-type: body -->
 
-Unter all den Begebenheiten der Vorzeit, die die späteren Dichter, Priester und Geschichtsschreiber zu bearbeiten unternahmen, hob sich eine heraus, deren Unterdrückung durch die nächstliegenden und besten menschlichen Motive geboten war. Es war die Ermordung des grossen Führers und Befreiers Moses, die Sellin aus Andeutungen bei den Propheten erraten hat. Man kann die Aufstellung Sellins nicht phantastisch heißen, sie ist wahrscheinlich genug. Moses, aus der Schule Ikhnatons stammend, bediente sich auch keiner anderen Methoden als der König, er befahl, drängte dem Volke seinen Glauben auf.[¹](#freud-16-07-0333) Vielleicht war die Lehre des Moses noch schroffer als die seines Meisters, er brauchte die Anlehnung an den Sonnengott nicht festzuhalten, die Schule von On hatte für sein Fremdvolk keine Bedeutung. Moses wie Ikhnaton fanden dasselbe Schicksal, das aller aufgeklärten Despoten wartet. Das Judenvolk des Moses war ebensowenig imstande, eine so hoch vergeistigte Religion zu ertragen, in ihren Darbietungen eine Befriedigung ihrer Bedürfnisse zu finden, wie die Ägypter der 18ten Dynastie. In beiden Fällen geschah dasselbe, die Bevormundeten und Verkürzten erhoben sich und warfen die Last der ihnen auferlegten Religion ab. Aber während die zahmen Ägypter damit warteten, bis das Schicksal die geheiligte Person des Pharao beseitigt hatte, nahmen die wilden Semiten das Schicksal in ihre Hand und räumten den Tyrannen aus dem Wege.[¹](#freud-16-07-0334)
+Unter all den Begebenheiten der Vorzeit, die die späteren Dichter, Priester und Geschichtsschreiber zu bearbeiten unternahmen, hob sich eine heraus, deren Unterdrückung durch die nächstliegenden und besten menschlichen Motive geboten war. Es war die Ermordung des grossen Führers und Befreiers Moses, die Sellin aus Andeutungen bei den Propheten erraten hat. Man kann die Aufstellung Sellins nicht phantastisch heißen, sie ist wahrscheinlich genug. Moses, aus der Schule Ikhnatons stammend, bediente sich auch keiner anderen Methoden als der König, er befahl, drängte dem Volke seinen Glauben auf.[⁴⁷](#freud-16-07-0333) Vielleicht war die Lehre des Moses noch schroffer als die seines Meisters, er brauchte die Anlehnung an den Sonnengott nicht festzuhalten, die Schule von On hatte für sein Fremdvolk keine Bedeutung. Moses wie Ikhnaton fanden dasselbe Schicksal, das aller aufgeklärten Despoten wartet. Das Judenvolk des Moses war ebensowenig imstande, eine so hoch vergeistigte Religion zu ertragen, in ihren Darbietungen eine Befriedigung ihrer Bedürfnisse zu finden, wie die Ägypter der 18ten Dynastie. In beiden Fällen geschah dasselbe, die Bevormundeten und Verkürzten erhoben sich und warfen die Last der ihnen auferlegten Religion ab. Aber während die zahmen Ägypter damit warteten, bis das Schicksal die geheiligte Person des Pharao beseitigt hatte, nahmen die wilden Semiten das Schicksal in ihre Hand und räumten den Tyrannen aus dem Wege.[⁴⁸](#freud-16-07-0334)
 
 <!-- id: freud-16-07-0333 -->
 
@@ -1644,9 +1716,25 @@ Unter all den Begebenheiten der Vorzeit, die die späteren Dichter, Priester und
 <!-- gw-status: collated -->
 <!-- gw-order: 143 -->
 <!-- gw-note-anchor: freud-16-07-0090 -->
+<!-- gw-note-number: 47 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0090) In jenen Zeiten war eine andere Art der Beeinflussung auch kaum möglich.
+> [47)](#freud-16-07-0090) In jenen Zeiten war eine andere Art der Beeinflussung auch kaum möglich.
+
+<!-- id: freud-16-07-0334 -->
+
+<a id="freud-16-07-0334"></a>
+
+<!-- gw-pages: 149 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 144 -->
+<!-- gw-note-anchor: freud-16-07-0090 -->
+<!-- gw-note-number: 48 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [48)](#freud-16-07-0090) Es ist wirklich bemerkenswert, wie wenig man in der jahrtausendelangen ägyptischen Geschichte von gewaltsamer Beseitigung oder Ermordung eines Pharao hört. Ein Vergleich, z. B. mit der assyrischen Geschichte, muß diese Verwunderung steigern. Natürlich kann dies daher kommen, daß die Geschichtsschreibung bei den Ägyptern ausschließlich offiziellen Absichten diente.
 
 <!-- id: freud-16-07-0091 -->
 
@@ -1654,7 +1742,7 @@ Unter all den Begebenheiten der Vorzeit, die die späteren Dichter, Priester und
 
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 144 -->
+<!-- gw-order: 145 -->
 <!-- gw-type: body -->
 
 Auch kann man nicht behaupten, daß der erhaltene Bibeltext uns nicht auf einen solchen Ausgang Moses’ vorbereitet. Der Bericht über die „Wüstenwanderung‘‘ — die für die Zeit der Herrschaft Moses’ stehen mag — schildert eine Kette von: ernsthaften Empörungen gegen seine Autorität, die auch — nach Jahves Gebot — durch blutige Züchtigung unterdrückt werden. Man kann sich leicht vorstellen, daß einmal ein solcher Aufstand ein anderes Ende nahm, als der Text es haben will. Auch der Abfall des Volkes von der neuen Religion wird im Text erzählt, als Episode freilich. Es ist die Geschichte vom goldenen Kalb, in der mit geschickter Wendung das symbolisch zu verstehende Zerbrechen der Gesetzestafeln (,‚‚er hat das Gesetz gebrochen‘) Moses selbst zugeschoben und durch seine zornige Entrüstung motiviert wird.
@@ -1665,7 +1753,7 @@ Auch kann man nicht behaupten, daß der erhaltene Bibeltext uns nicht auf einen 
 
 <!-- gw-pages: 149 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 145 -->
+<!-- gw-order: 146 -->
 <!-- gw-type: body -->
 
 Es kam eine Zeit, da man den Mord an Moses bedauerte und zu vergessen suchte. Sicherlich war es so zur Zeit des Zusammentreffens in Qadeš. Aber wenn man den Auszug näher heranrückte an die Religionsstiftung in der Oase und Moses an Stelle des anderen an ihr mitwirken ließ, so hatte man nicht nur den Anspruch der Mosesleute befriedigt, sondern auch die peinliche Tatsache seiner gewaltsamen Beseitigung erfolgreich verleugnet. In Wirklichkeit ist es sehr unwahrscheinlich, daß Moses an den Vorgängen in Qadeš hätte teilnehmen können, auch wenn sein Leben nicht verkürzt worden wäre.
@@ -1676,22 +1764,10 @@ Es kam eine Zeit, da man den Mord an Moses bedauerte und zu vergessen suchte. Si
 
 <!-- gw-pages: 149,150,151 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 146 -->
+<!-- gw-order: 147 -->
 <!-- gw-type: body -->
 
-Wir müssen hier den Versuch machen, die zeitlichen Verhältnisse dieser Begebenheiten aufzuklären. Wir haben den Auszug aus Ägypten in die Zeit nach dem Verlöschen der 18ten Dynastie versetzt (1350). Er mag damals oder eine Weile später erfolgt sein, denn die ägyptischen Chronisten haben die darauffolgenden Jahre der Anarchie in die Regierungszeit Haremhabs, der ihr ein Ende machte und bis 1315 herrschte, eingerechnet. Der nächste, aber auch der einzige Anhalt für die Chronologie ist durch die Stele Merneptahs gegeben (1225 - 15), die sich des Sieges über Isiraal (Israel) und der Verwüstung ihrer Saaten (?) rühmt. Die Verwertung dieser Inschrift ist leider zweifelhaft, man läßt sie als Beweis dafür gelten, daß israelitische Stämme damals schon in Kanaan ansässig waren.[¹](#freud-16-07-0335) Ed. Meyer schließt aus dieser Stele mit Recht, daß Merneptah nicht der Pharao des Auszugs gewesen sein kann, wie vorher gern angenommen wurde. Der Auszug muß einer früheren Zeit angehören. Die Frage nach dem Pharao des Auszugs erscheint uns überhaupt müßig. Es gab keinen Pharao des Auszugs, da dieser in ein Interregnum fiel. Aber auf das mögliche Datum der Vereinigung und Religionsannahme in Qadeš fällt auch durch die Entdeckung der Merneptah-Stele kein Licht. Irgendwann zwischen 1350 und 1215 ist alles, was wir mit Sicherheit sagen können. Innerhalb dieses Jahrhunderts, vermuten wir, kommt der Auszug dem Eingangsdatum sehr nahe, ist der Vorgang in Qadeš vom Enddatum nicht zu weit entfernt. Den größeren Teil des Zeitraumes möchten wir für das Intervall zwischen beiden Ereignissen in Anspruch nehmen. Wir brauchen nämlich eine längere Zeit, bis sich nach der Ermordung Moses’ die Leidenschaften bei den Rückkehrern beruhigt haben und der Einfluß der Mosesleute, der Leviten, so groß geworden ist, wie das Kompromiß in Qadeš es voraussetzt. Zwei Generationen, 60 Jahre, würden hiefür etwa ausreichen, aber es geht nur knapp zusammen. Die Folgerung aus der Merneptah-Stele kommt uns zu früh, und da wir erkennen, daß in unserem Aufbau hier eine Annahme nur auf einer anderen begründet ist, gestehen wir zu, daß diese Diskussion eine schwache Seite unserer Konstruktion aufdeckt. Leider ist alles, was mit der Niederlassung des jüdischen Volkes in Kanaan zusammenhängt, so ungeklärt und verworren. Es bleibt uns etwa die Auskunft, daß der Name auf der Israelstele sich nicht auf die Stämme bezieht, deren Schicksale wir zu verfolgen bemüht sind und die zum späteren Volk Israel zusammengetreten sind. Ist doch auch der Name der Habiru = Hebräer aus der Amarnazeit auf dies Volk übergegangen.
-
-<!-- id: freud-16-07-0334 -->
-
-<a id="freud-16-07-0334"></a>
-
-<!-- gw-pages: 149 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 147 -->
-<!-- gw-note-anchor: freud-16-07-0090 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-16-07-0090) Es ist wirklich bemerkenswert, wie wenig man in der jahrtausendelangen ägyptischen Geschichte von gewaltsamer Beseitigung oder Ermordung eines Pharao hört. Ein Vergleich, z. B. mit der assyrischen Geschichte, muß diese Verwunderung steigern. Natürlich kann dies daher kommen, daß die Geschichtsschreibung bei den Ägyptern ausschließlich offiziellen Absichten diente.
+Wir müssen hier den Versuch machen, die zeitlichen Verhältnisse dieser Begebenheiten aufzuklären. Wir haben den Auszug aus Ägypten in die Zeit nach dem Verlöschen der 18ten Dynastie versetzt (1350). Er mag damals oder eine Weile später erfolgt sein, denn die ägyptischen Chronisten haben die darauffolgenden Jahre der Anarchie in die Regierungszeit Haremhabs, der ihr ein Ende machte und bis 1315 herrschte, eingerechnet. Der nächste, aber auch der einzige Anhalt für die Chronologie ist durch die Stele Merneptahs gegeben (1225 - 15), die sich des Sieges über Isiraal (Israel) und der Verwüstung ihrer Saaten (?) rühmt. Die Verwertung dieser Inschrift ist leider zweifelhaft, man läßt sie als Beweis dafür gelten, daß israelitische Stämme damals schon in Kanaan ansässig waren.[⁴⁹](#freud-16-07-0335) Ed. Meyer schließt aus dieser Stele mit Recht, daß Merneptah nicht der Pharao des Auszugs gewesen sein kann, wie vorher gern angenommen wurde. Der Auszug muß einer früheren Zeit angehören. Die Frage nach dem Pharao des Auszugs erscheint uns überhaupt müßig. Es gab keinen Pharao des Auszugs, da dieser in ein Interregnum fiel. Aber auf das mögliche Datum der Vereinigung und Religionsannahme in Qadeš fällt auch durch die Entdeckung der Merneptah-Stele kein Licht. Irgendwann zwischen 1350 und 1215 ist alles, was wir mit Sicherheit sagen können. Innerhalb dieses Jahrhunderts, vermuten wir, kommt der Auszug dem Eingangsdatum sehr nahe, ist der Vorgang in Qadeš vom Enddatum nicht zu weit entfernt. Den größeren Teil des Zeitraumes möchten wir für das Intervall zwischen beiden Ereignissen in Anspruch nehmen. Wir brauchen nämlich eine längere Zeit, bis sich nach der Ermordung Moses’ die Leidenschaften bei den Rückkehrern beruhigt haben und der Einfluß der Mosesleute, der Leviten, so groß geworden ist, wie das Kompromiß in Qadeš es voraussetzt. Zwei Generationen, 60 Jahre, würden hiefür etwa ausreichen, aber es geht nur knapp zusammen. Die Folgerung aus der Merneptah-Stele kommt uns zu früh, und da wir erkennen, daß in unserem Aufbau hier eine Annahme nur auf einer anderen begründet ist, gestehen wir zu, daß diese Diskussion eine schwache Seite unserer Konstruktion aufdeckt. Leider ist alles, was mit der Niederlassung des jüdischen Volkes in Kanaan zusammenhängt, so ungeklärt und verworren. Es bleibt uns etwa die Auskunft, daß der Name auf der Israelstele sich nicht auf die Stämme bezieht, deren Schicksale wir zu verfolgen bemüht sind und die zum späteren Volk Israel zusammengetreten sind. Ist doch auch der Name der Habiru = Hebräer aus der Amarnazeit auf dies Volk übergegangen.
 
 <!-- id: freud-16-07-0335 -->
 
@@ -1701,9 +1777,11 @@ Wir müssen hier den Versuch machen, die zeitlichen Verhältnisse dieser Begeben
 <!-- gw-status: collated -->
 <!-- gw-order: 148 -->
 <!-- gw-note-anchor: freud-16-07-0093 -->
+<!-- gw-note-number: 49 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0093) Ed. Meyer, l. c. S. 222.
+> [49)](#freud-16-07-0093) Ed. Meyer, l. c. S. 222.
 
 <!-- id: freud-16-07-0094 -->
 
@@ -1714,18 +1792,7 @@ Wir müssen hier den Versuch machen, die zeitlichen Verhältnisse dieser Begeben
 <!-- gw-order: 149 -->
 <!-- gw-type: body -->
 
-Wann immer die Vereinigung der Stämme zur Nation durch die Annahme einer gemeinsamen Religion vor sich ging, es hätte leicht ein für die Weltgeschichte recht gleichgültiger Akt werden können. Die neue Religion wäre vom Strom der Ereignisse weggeschwemmt worden, Jahve hätte seinen Platz einnehmen dürfen in der Prozession gewesener Götter, die der Dichter Flaubert gesehen hat, und von seinem Volk wären alle zwölf Stämme „verloren“ gegangen, nicht nur die zehn, die von den Angelsachsen so lange gesucht worden sind. Der Gott Jahve, dem der midianitische Moses damals ein neues Volk zuführte, war wahrscheinlich in keiner Hinsicht ein hervorragendes Wesen. Ein roher, engherziger Lokalgott, gewalttätig und blutdürstig; er hatte seinen Anhängern versprochen, ihnen das Land zu geben, in dem „Milch und Honig fließt‘‘, und forderte sie auf, dessen gegenwärtige Einwohner auszurotten „mit der Schärfe des Schwertes“. Man darf sich verwundern, daß trotz aller Umarbeitungen in den biblischen Berichten so viel stehen gelassen wurde, um sein ursprüngliches Wesen zu erkennen. Es ist nicht einmal sicher, daß seine Religion ein wirklicher Monotheismus war, daß sie den Gottheiten anderer Völker die Gottesnatur bestritt. Es reichte wahrscheinlich hin, daß der eigene Gott mächtiger war als alle fremden Götter. Wenn dann in der Folge alles anders verlief, als solche Ansätze erwarten ließen, so können wir die Ursache hiefür nur in einer einzigen Tatsache finden. Einem Teil des Volkes hatte der ägyptische Moses eine andere, höher vergeistigte Gottesvorstellung gegeben, die Idee einer einzigen, die ganze Welt umfassenden Gottheit, die nicht minder alliebend war als allmächtig, die, allem Zeremoniell und Zauber abhold, den Menschen ein Leben in Wahrheit und Gerechtigkeit zum höchsten Ziel setzte. Denn so unvollkommen unsere Berichte über die ethische Seite der Atonreligion sein mögen, es kann nicht bedeutungslos sein, daß Ikhnaton sich in seinen Inschriften regelmäßig bezeichnete als „lebend in Maat‘“ (Wahrheit, Gerechtigkeit).[¹](#freud-16-07-0337) Auf die Dauer machte es nichts aus, daß das Volk, wahrscheinlich nach kurzer Zeit, die Lehre des Moses verwarf und ihn selbst beseitigte. Es blieb die Tradition davon, und ihr Einfluß erreichte, allerdings erst allmählich im Laufe der Jahrhunderte, was Moses selbst versagt geblieben war. Gott Jahve war zu unverdienten Ehren gekommen, als man von Qadeš an die Befreiungstat des Moses auf seine Rechnung schrieb, aber er hatte für diese Usurpation schwer zu büssen. Der Schatten des Gottes, dessen Stelle er eingenommen, wurde stärker als er; am Ende der Entwicklung war hinter seinem Wesen das des vergessenen mosaischen Gottes zum Vorschein gekommen. Niemand zweifelt daran, daß nur die Idee dieses anderen Gottes das Volk Israel alle Schicksalsschläge überstehen ließ und es bis in unsere Zeiten am Leben erhielt.
-
-<!-- id: freud-16-07-0095 -->
-
-<a id="freud-16-07-0095"></a>
-
-<!-- gw-pages: 152,153 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 150 -->
-<!-- gw-type: body -->
-
-Beim Endsieg des mosaischen Gottes über Jahve kann man den Anteil der Leviten nicht mehr feststellen. Diese hatten sich seinerzeit für Moses eingesetzt, als das Kompromiß in Qadeš geschlossen wurde, in noch lebendiger Erinnerung an den Herrn, dessen Gefolge und Landsgenossen sie waren. In den Jahrhunderten seither waren sie mit dem Volk verschmolzen oder mit der Priesterschaft, und es war die Hauptleistung der Priester geworden, das Ritual zu entwickeln und zu überwachen, überdies die heiligen Niederschriften zu behüten und nach ihren Absichten zu bearbeiten. Aber war nicht aller Opferdienst und alles Zeremoniell im Grunde nur Magie und Zauberwesen, wie es die alte Lehre Moses’ bedingungslos verworfen hatte? Da erhoben sich aus der Mitte des Volkes in einer nicht mehr abreißenden Reihe Männer, nicht durch ihre Herkunft mit Moses verbunden, aber von der großen und mächtigen Tradition erfaßt, die allmählich im Dunkeln angewachsen war, und diese Männer, die Propheten, waren es, die unermüdlich die alte mosaische Lehre verkündeten, die Gottheit verschmähe Opfer und Zeremoniell, sie fordere nur Glauben und ein Leben in Wahrheit und Gerechtigkeit („.Maat‘‘). Die Bemühungen der Propheten hatten dauernden Erfolg; die Lehren, mit denen sie den alten Glauben wiederherstellten, wurden zum bleibenden Inhalt der jüdischen Religion. Es ist Ehre genug für das jüdische Volk, daß es eine solche Tradition erhalten und Männer hervorbringen konnte, die ihr eine Stimme liehen, auch wenn die Anregung dazu von außen, von einem großen fremden Mann, gekommen war.
+Wann immer die Vereinigung der Stämme zur Nation durch die Annahme einer gemeinsamen Religion vor sich ging, es hätte leicht ein für die Weltgeschichte recht gleichgültiger Akt werden können. Die neue Religion wäre vom Strom der Ereignisse weggeschwemmt worden, Jahve hätte seinen Platz einnehmen dürfen in der Prozession gewesener Götter, die der Dichter Flaubert gesehen hat, und von seinem Volk wären alle zwölf Stämme „verloren“ gegangen, nicht nur die zehn, die von den Angelsachsen so lange gesucht worden sind. Der Gott Jahve, dem der midianitische Moses damals ein neues Volk zuführte, war wahrscheinlich in keiner Hinsicht ein hervorragendes Wesen. Ein roher, engherziger Lokalgott, gewalttätig und blutdürstig; er hatte seinen Anhängern versprochen, ihnen das Land zu geben, in dem „Milch und Honig fließt‘‘, und forderte sie auf, dessen gegenwärtige Einwohner auszurotten „mit der Schärfe des Schwertes“. Man darf sich verwundern, daß trotz aller Umarbeitungen in den biblischen Berichten so viel stehen gelassen wurde, um sein ursprüngliches Wesen zu erkennen. Es ist nicht einmal sicher, daß seine Religion ein wirklicher Monotheismus war, daß sie den Gottheiten anderer Völker die Gottesnatur bestritt. Es reichte wahrscheinlich hin, daß der eigene Gott mächtiger war als alle fremden Götter. Wenn dann in der Folge alles anders verlief, als solche Ansätze erwarten ließen, so können wir die Ursache hiefür nur in einer einzigen Tatsache finden. Einem Teil des Volkes hatte der ägyptische Moses eine andere, höher vergeistigte Gottesvorstellung gegeben, die Idee einer einzigen, die ganze Welt umfassenden Gottheit, die nicht minder alliebend war als allmächtig, die, allem Zeremoniell und Zauber abhold, den Menschen ein Leben in Wahrheit und Gerechtigkeit zum höchsten Ziel setzte. Denn so unvollkommen unsere Berichte über die ethische Seite der Atonreligion sein mögen, es kann nicht bedeutungslos sein, daß Ikhnaton sich in seinen Inschriften regelmäßig bezeichnete als „lebend in Maat‘“ (Wahrheit, Gerechtigkeit).[⁵⁰](#freud-16-07-0337) Auf die Dauer machte es nichts aus, daß das Volk, wahrscheinlich nach kurzer Zeit, die Lehre des Moses verwarf und ihn selbst beseitigte. Es blieb die Tradition davon, und ihr Einfluß erreichte, allerdings erst allmählich im Laufe der Jahrhunderte, was Moses selbst versagt geblieben war. Gott Jahve war zu unverdienten Ehren gekommen, als man von Qadeš an die Befreiungstat des Moses auf seine Rechnung schrieb, aber er hatte für diese Usurpation schwer zu büssen. Der Schatten des Gottes, dessen Stelle er eingenommen, wurde stärker als er; am Ende der Entwicklung war hinter seinem Wesen das des vergessenen mosaischen Gottes zum Vorschein gekommen. Niemand zweifelt daran, daß nur die Idee dieses anderen Gottes das Volk Israel alle Schicksalsschläge überstehen ließ und es bis in unsere Zeiten am Leben erhielt.
 
 <!-- id: freud-16-07-0337 -->
 
@@ -1733,11 +1800,24 @@ Beim Endsieg des mosaischen Gottes über Jahve kann man den Anteil der Leviten n
 
 <!-- gw-pages: 152 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 151 -->
+<!-- gw-order: 150 -->
 <!-- gw-note-anchor: freud-16-07-0094 -->
+<!-- gw-note-number: 50 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0094) Seine Hymnen betonen nicht nur die Universalität und Einzigkeit Gottes, sondern auch dessen liebevolle Fürsorge für alle Geschöpfe, fordern zur Freude an der Natur und zum Genuß ihrer Schönheit auf. Vgl. Breasted, The Dawn of Conscience.
+> [50)](#freud-16-07-0094) Seine Hymnen betonen nicht nur die Universalität und Einzigkeit Gottes, sondern auch dessen liebevolle Fürsorge für alle Geschöpfe, fordern zur Freude an der Natur und zum Genuß ihrer Schönheit auf. Vgl. Breasted, The Dawn of Conscience.
+
+<!-- id: freud-16-07-0095 -->
+
+<a id="freud-16-07-0095"></a>
+
+<!-- gw-pages: 152,153 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 151 -->
+<!-- gw-type: body -->
+
+Beim Endsieg des mosaischen Gottes über Jahve kann man den Anteil der Leviten nicht mehr feststellen. Diese hatten sich seinerzeit für Moses eingesetzt, als das Kompromiß in Qadeš geschlossen wurde, in noch lebendiger Erinnerung an den Herrn, dessen Gefolge und Landsgenossen sie waren. In den Jahrhunderten seither waren sie mit dem Volk verschmolzen oder mit der Priesterschaft, und es war die Hauptleistung der Priester geworden, das Ritual zu entwickeln und zu überwachen, überdies die heiligen Niederschriften zu behüten und nach ihren Absichten zu bearbeiten. Aber war nicht aller Opferdienst und alles Zeremoniell im Grunde nur Magie und Zauberwesen, wie es die alte Lehre Moses’ bedingungslos verworfen hatte? Da erhoben sich aus der Mitte des Volkes in einer nicht mehr abreißenden Reihe Männer, nicht durch ihre Herkunft mit Moses verbunden, aber von der großen und mächtigen Tradition erfaßt, die allmählich im Dunkeln angewachsen war, und diese Männer, die Propheten, waren es, die unermüdlich die alte mosaische Lehre verkündeten, die Gottheit verschmähe Opfer und Zeremoniell, sie fordere nur Glauben und ein Leben in Wahrheit und Gerechtigkeit („.Maat‘‘). Die Bemühungen der Propheten hatten dauernden Erfolg; die Lehren, mit denen sie den alten Glauben wiederherstellten, wurden zum bleibenden Inhalt der jüdischen Religion. Es ist Ehre genug für das jüdische Volk, daß es eine solche Tradition erhalten und Männer hervorbringen konnte, die ihr eine Stimme liehen, auch wenn die Anregung dazu von außen, von einem großen fremden Mann, gekommen war.
 
 <!-- id: freud-16-07-0096 -->
 
@@ -1748,7 +1828,7 @@ Beim Endsieg des mosaischen Gottes über Jahve kann man den Anteil der Leviten n
 <!-- gw-order: 152 -->
 <!-- gw-type: body -->
 
-Ich würde mich mit dieser Darstellung nicht sicher fühlen, wenn ich mich nicht auf das Urteil anderer, sachkundiger Forscher berufen könnte, die die Bedeutung Moses’ für die jüdische Religionsgeschichte im nämlichen Lichte sehen, auch wenn sie seine ägyptische Herkunft nicht anerkennen. So sagt z. B. Sellin:[¹](#freud-16-07-0338) „Mithin haben wir uns die eigentliche Religion des Mose, den Glauben an den einen sittlichen Gott, den er verkündet, seitdem von vornherein als das Besitztum eines kleinen Kreises im Volke vorzustellen. Von vornherein dürfen wir nicht erwarten, jenen in dem offiziellen Kulte, in der Religion der Priester, in dem Glauben des Volkes anzutreffen. Wir können von vornherein nur damit rechnen, daß bald hie bald da einmal ein Funke wieder auftaucht von dem Geistesbrand, den er einst entzündet hat, daß seine Ideen nicht ausgestorben sind, sondern hie und da in aller Stille auf Glaube und Sitte eingewirkt haben, bis sie etwa früher oder später unter der Einwirkung besonderer Erlebnisse oder von seinem Geist besonders erfaßter Persönlichkeiten einmal wieder stärker hervorbrachen und Einfluß gewannen auf breitere Volksmassen. Unter diesem Gesichtswinkel ist von vornherein die altisraelitische Religionsgeschichte zu betrachten. Wer nach der Religion, wie sie uns nach den Geschichtsurkunden im Volksleben der ersten fünf Jahrhunderte in Kanaan entgegentritt, etwa die mosaische Religion konstruieren wollte, der würde den schwersten methodischen Fehler begehen.‘ Und deutlicher noch Volz.[¹](#freud-16-07-0339) Er meint, „daß Moses’ himmelhohes Werk zunächst nur ganz schwach und spärlich verstanden und durchgeführt wurde, bis es im Lauf der Jahrhunderte mehr und mehr eindrang und endlich in den großen Propheten gleichgeartete Geister fand, die das Werk des Einsamen fortsetzten.“
+Ich würde mich mit dieser Darstellung nicht sicher fühlen, wenn ich mich nicht auf das Urteil anderer, sachkundiger Forscher berufen könnte, die die Bedeutung Moses’ für die jüdische Religionsgeschichte im nämlichen Lichte sehen, auch wenn sie seine ägyptische Herkunft nicht anerkennen. So sagt z. B. Sellin:[⁵¹](#freud-16-07-0338) „Mithin haben wir uns die eigentliche Religion des Mose, den Glauben an den einen sittlichen Gott, den er verkündet, seitdem von vornherein als das Besitztum eines kleinen Kreises im Volke vorzustellen. Von vornherein dürfen wir nicht erwarten, jenen in dem offiziellen Kulte, in der Religion der Priester, in dem Glauben des Volkes anzutreffen. Wir können von vornherein nur damit rechnen, daß bald hie bald da einmal ein Funke wieder auftaucht von dem Geistesbrand, den er einst entzündet hat, daß seine Ideen nicht ausgestorben sind, sondern hie und da in aller Stille auf Glaube und Sitte eingewirkt haben, bis sie etwa früher oder später unter der Einwirkung besonderer Erlebnisse oder von seinem Geist besonders erfaßter Persönlichkeiten einmal wieder stärker hervorbrachen und Einfluß gewannen auf breitere Volksmassen. Unter diesem Gesichtswinkel ist von vornherein die altisraelitische Religionsgeschichte zu betrachten. Wer nach der Religion, wie sie uns nach den Geschichtsurkunden im Volksleben der ersten fünf Jahrhunderte in Kanaan entgegentritt, etwa die mosaische Religion konstruieren wollte, der würde den schwersten methodischen Fehler begehen.‘ Und deutlicher noch Volz.[⁵²](#freud-16-07-0339) Er meint, „daß Moses’ himmelhohes Werk zunächst nur ganz schwach und spärlich verstanden und durchgeführt wurde, bis es im Lauf der Jahrhunderte mehr und mehr eindrang und endlich in den großen Propheten gleichgeartete Geister fand, die das Werk des Einsamen fortsetzten.“
 
 <!-- id: freud-16-07-0338 -->
 
@@ -1758,20 +1838,11 @@ Ich würde mich mit dieser Darstellung nicht sicher fühlen, wenn ich mich nicht
 <!-- gw-status: collated -->
 <!-- gw-order: 153 -->
 <!-- gw-note-anchor: freud-16-07-0096 -->
+<!-- gw-note-number: 51 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0096) l. c. S. 52.
-
-<!-- id: freud-16-07-0097 -->
-
-<a id="freud-16-07-0097"></a>
-
-<!-- gw-pages: 154,155 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 154 -->
-<!-- gw-type: body -->
-
-Hiemit wäre ich zum Abschluß meiner Arbeit gelangt, die ja nur der einzigen Absicht dienen sollte, die Gestalt eines ägyptischen Moses in den Zusammenhang der jüdischen Geschichte einzufügen. Um unser Ergebnis in der kürzesten Formel auszudrücken: Zu den bekannten Zweiheiten dieser Geschichte — zwei Volksmassen, die zur Bildung der Nation zusammentreten, zwei Reiche, in die diese Nation zerfällt, zwei Gottesnamen in den Quellenschriften der Bibel — fügen wir zwei neue hinzu: Zwei Religionsstiftungen, die erste durch die andere verdrängt und später doch siegreich hinter ihr zum Vorschein gekommen, zwei Religionsstifter, die beide mit dem gleichen Namen Moses benannt werden und deren Persönlichkeiten wir von einander zu sondern haben. Und alle diese Zweiheiten sind notwendige Folgen der ersten, der Tatsache, daß der eine Bestandteil des Volkes ein traumatisch zu wertendes Erlebnis gehabt hatte, das dem anderen fern geblieben war. Darüber hinaus gäbe es noch sehr viel zu erörtern, zu erklären und zu behaupten. Erst dann ließe sich eigentlich das Interesse an unserer rein historischen Studie rechtfertigen. Worin die eigentliche Natur einer Tradition besteht und worauf ihre besondere Macht beruht, wie unmöglich es ist, den persönlichen Einfluß einzelner großer Männer auf die Weltgeschichte zu leugnen, welchen Frevel an der großartigen Mannigfaltigkeit des Menschenlebens man begeht, wenn man nur Motive aus materiellen Bedürfnissen anerkennen will, aus welchen Quellen manche, besonders die religiösen, Ideen die Kraft schöpfen, mit der sie Menschen wie Völker unterjochen — all dies am Spezialfall der jüdischen Geschichte zu studieren, wäre eine verlockende Aufgabe. Eine solche Fortsetzung meiner Arbeit würde den Anschluß finden an Ausführungen, die ich vor 25 Jahren in „Totem und Tabu‘ niedergelegt habe. Aber ich traue mir nicht mehr die Kraft zu, dies zu leisten.
+> [51)](#freud-16-07-0096) l. c. S. 52.
 
 <!-- id: freud-16-07-0339 -->
 
@@ -1779,11 +1850,24 @@ Hiemit wäre ich zum Abschluß meiner Arbeit gelangt, die ja nur der einzigen Ab
 
 <!-- gw-pages: 154 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 155 -->
+<!-- gw-order: 154 -->
 <!-- gw-note-anchor: freud-16-07-0096 -->
+<!-- gw-note-number: 52 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0096) Paul Volz, Mose, Tübingen 1907 (S. 64).
+> [52)](#freud-16-07-0096) Paul Volz, Mose, Tübingen 1907 (S. 64).
+
+<!-- id: freud-16-07-0097 -->
+
+<a id="freud-16-07-0097"></a>
+
+<!-- gw-pages: 154,155 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 155 -->
+<!-- gw-type: body -->
+
+Hiemit wäre ich zum Abschluß meiner Arbeit gelangt, die ja nur der einzigen Absicht dienen sollte, die Gestalt eines ägyptischen Moses in den Zusammenhang der jüdischen Geschichte einzufügen. Um unser Ergebnis in der kürzesten Formel auszudrücken: Zu den bekannten Zweiheiten dieser Geschichte — zwei Volksmassen, die zur Bildung der Nation zusammentreten, zwei Reiche, in die diese Nation zerfällt, zwei Gottesnamen in den Quellenschriften der Bibel — fügen wir zwei neue hinzu: Zwei Religionsstiftungen, die erste durch die andere verdrängt und später doch siegreich hinter ihr zum Vorschein gekommen, zwei Religionsstifter, die beide mit dem gleichen Namen Moses benannt werden und deren Persönlichkeiten wir von einander zu sondern haben. Und alle diese Zweiheiten sind notwendige Folgen der ersten, der Tatsache, daß der eine Bestandteil des Volkes ein traumatisch zu wertendes Erlebnis gehabt hatte, das dem anderen fern geblieben war. Darüber hinaus gäbe es noch sehr viel zu erörtern, zu erklären und zu behaupten. Erst dann ließe sich eigentlich das Interesse an unserer rein historischen Studie rechtfertigen. Worin die eigentliche Natur einer Tradition besteht und worauf ihre besondere Macht beruht, wie unmöglich es ist, den persönlichen Einfluß einzelner großer Männer auf die Weltgeschichte zu leugnen, welchen Frevel an der großartigen Mannigfaltigkeit des Menschenlebens man begeht, wenn man nur Motive aus materiellen Bedürfnissen anerkennen will, aus welchen Quellen manche, besonders die religiösen, Ideen die Kraft schöpfen, mit der sie Menschen wie Völker unterjochen — all dies am Spezialfall der jüdischen Geschichte zu studieren, wäre eine verlockende Aufgabe. Eine solche Fortsetzung meiner Arbeit würde den Anschluß finden an Ausführungen, die ich vor 25 Jahren in „Totem und Tabu‘ niedergelegt habe. Aber ich traue mir nicht mehr die Kraft zu, dies zu leisten.
 
 <!-- id: freud-16-07-0341 -->
 
@@ -1849,18 +1933,7 @@ Hiemit wäre ich zum Abschluß meiner Arbeit gelangt, die ja nur der einzigen Ab
 <!-- gw-order: 161 -->
 <!-- gw-type: body -->
 
-Mit der Verwegenheit dessen, der nichts oder wenig zu verlieren hat, gehe ich daran, einen gut begründeten Vorsatz zum zweiten Mal zu brechen und den beiden Abhandlungen über Moses in „Imago“ (Bd. XXIII, Heft 1 und 3) das zurückgehaltene Endstück nachzuschicken. Ich schloß mit der Versicherung, ich wisse, daß meine Kräfte dazu nicht ausreichen würden, meinte natürlich die Abschwächung der schöpferischen Fähigkeiten, die mit dem hohen Alter einhergeht,[¹](#freud-16-07-0343) aber ich dachte auch an ein anderes Hemmnis.
-
-<!-- id: freud-16-07-0103 -->
-
-<a id="freud-16-07-0103"></a>
-
-<!-- gw-pages: 156,157 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 162 -->
-<!-- gw-type: body -->
-
-Wir leben in einer besonders merkwürdigen Zeit. Wir finden mit Erstaunen, daß der Fortschritt ein Bündnis mit der Barbarei geschlossen hat. In Sowjetrußland hat man es unternommen, etwa 100 Millionen in der Unterdrückung festgehaltener Menschen zu besseren Lebensformen zu erheben. Man war verwegen genug, ihnen das „Rauschgift‘‘ der Religion zu entziehen, und so weise, ihnen ein verständiges Maß von sexueller Freiheit zu geben, aber dabei unterwarf man sie dem grausamsten Zwang und raubte ihnen jede Möglichkeit der Denkfreiheit. Mit ähnlicher Gewalttätigkeit wird das italienische Volk zu Ordnung und Pflichtgefühl erzogen. Man empfindet es als Erleichterung von einer bedrückenden Sorge, wenn man im Fall des deutschen Volkes sieht, daß der Rückfall in nahezu vorgeschichtliche Barbarei auch ohne Anlehnung an irgendeine fortschrittliche Idee vor sich gehen kann. Immerhin hat es sich so gestaltet, daß heute die konservativen Demokratien die Hüter des kulturellen Fortschritts geworden sind und daß sonderbarerweise gerade die Institution der katholischen Kirche der Ausbreitung jener kulturellen Gefahr eine kräftige Abwehr entgegensetzt. Sie, bisher die unerbittliche Feindin der Denkfreiheit und des Fortschritts zur Erkenntnis der Wahrheit!
+Mit der Verwegenheit dessen, der nichts oder wenig zu verlieren hat, gehe ich daran, einen gut begründeten Vorsatz zum zweiten Mal zu brechen und den beiden Abhandlungen über Moses in „Imago“ (Bd. XXIII, Heft 1 und 3) das zurückgehaltene Endstück nachzuschicken. Ich schloß mit der Versicherung, ich wisse, daß meine Kräfte dazu nicht ausreichen würden, meinte natürlich die Abschwächung der schöpferischen Fähigkeiten, die mit dem hohen Alter einhergeht,[⁵³](#freud-16-07-0343) aber ich dachte auch an ein anderes Hemmnis.
 
 <!-- id: freud-16-07-0343 -->
 
@@ -1868,11 +1941,24 @@ Wir leben in einer besonders merkwürdigen Zeit. Wir finden mit Erstaunen, daß 
 
 <!-- gw-pages: 156 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 163 -->
+<!-- gw-order: 162 -->
 <!-- gw-note-anchor: freud-16-07-0102 -->
+<!-- gw-note-number: 53 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0102) Ich teile nicht die Ansicht meines Altersgenossen, Bernard Shaw, daß die Menschen erst dann etwas Rechtes leisten würden, wenn sie 300 Jahre alt werden könnten. Mit der Verlängerung der Lebensdauer wäre nichts erreicht, es müßte denn vieles andere an den Lebensbedingungen vom Grunde aus geändert werden.
+> [53)](#freud-16-07-0102) Ich teile nicht die Ansicht meines Altersgenossen, Bernard Shaw, daß die Menschen erst dann etwas Rechtes leisten würden, wenn sie 300 Jahre alt werden könnten. Mit der Verlängerung der Lebensdauer wäre nichts erreicht, es müßte denn vieles andere an den Lebensbedingungen vom Grunde aus geändert werden.
+
+<!-- id: freud-16-07-0103 -->
+
+<a id="freud-16-07-0103"></a>
+
+<!-- gw-pages: 156,157 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 163 -->
+<!-- gw-type: body -->
+
+Wir leben in einer besonders merkwürdigen Zeit. Wir finden mit Erstaunen, daß der Fortschritt ein Bündnis mit der Barbarei geschlossen hat. In Sowjetrußland hat man es unternommen, etwa 100 Millionen in der Unterdrückung festgehaltener Menschen zu besseren Lebensformen zu erheben. Man war verwegen genug, ihnen das „Rauschgift‘‘ der Religion zu entziehen, und so weise, ihnen ein verständiges Maß von sexueller Freiheit zu geben, aber dabei unterwarf man sie dem grausamsten Zwang und raubte ihnen jede Möglichkeit der Denkfreiheit. Mit ähnlicher Gewalttätigkeit wird das italienische Volk zu Ordnung und Pflichtgefühl erzogen. Man empfindet es als Erleichterung von einer bedrückenden Sorge, wenn man im Fall des deutschen Volkes sieht, daß der Rückfall in nahezu vorgeschichtliche Barbarei auch ohne Anlehnung an irgendeine fortschrittliche Idee vor sich gehen kann. Immerhin hat es sich so gestaltet, daß heute die konservativen Demokratien die Hüter des kulturellen Fortschritts geworden sind und daß sonderbarerweise gerade die Institution der katholischen Kirche der Ausbreitung jener kulturellen Gefahr eine kräftige Abwehr entgegensetzt. Sie, bisher die unerbittliche Feindin der Denkfreiheit und des Fortschritts zur Erkenntnis der Wahrheit!
 
 <!-- id: freud-16-07-0104 -->
 
@@ -2037,7 +2123,7 @@ Es ist der erste und vielleicht reinste Fall einer monotheistischen Religion in 
 <!-- gw-order: 178 -->
 <!-- gw-type: body -->
 
-Soweit, was historisch festgestellt ist, und nun setzt unsere hypothetische Fortsetzung ein. Unter den Personen, die Ikhnaton nahestanden, befand sich ein Mann, der vielleicht Thothmes hieß, wie damals viele andere,[¹](#freud-16-07-0346) — es kommt auf den Namen nicht viel an, nur daß sein zweiter Bestandteil -mose sein mußte. Er war in hoher Stellung, überzeugter Anhänger der Atonreligion, aber im Gegensatz zum grüblerischen König energisch und leidenschaftlich. Für diesen Mann bedeuteten der Ausgang Ikhnatons und die Abschaffung seiner Religion das Ende all seiner Erwartungen. Nur als ein Geächteter oder als ein Abtrünniger konnte er in Ägypten leben bleiben. Er war vielleicht als Statthalter der Grenzprovinz in Berührung mit einem semitischen Volksstamm gekommen, der dort vor einigen Generationen eingewandert war. In der Not der Enttäuschung und Vereinsamung wandte er sich diesen Fremden zu, suchte bei ihnen die Entschädigung für seine Verluste. Er wählte sie zu seinem Volke, versuchte seine Ideale an ihnen zu realisieren. Nachdem er, begleitet von seinen Gefolgsleuten, mit ihnen Ägypten verlassen hatte, heiligte er sie durch das Zeichen der Beschneidung, gab ihnen Gesetze, führte sie in die Lehren der Atonreligion ein, die die Ägypter eben abgeworfen hatten. Vielleicht waren die Vorschriften, die dieser Mann Moses seinen Juden gab, noch schroffer als die seines Herrn und Lehrers Ikhnaton, vielleicht gab er auch die Anlehnung an den Sonnengott von On auf, an der dieser noch festgehalten hatte.
+Soweit, was historisch festgestellt ist, und nun setzt unsere hypothetische Fortsetzung ein. Unter den Personen, die Ikhnaton nahestanden, befand sich ein Mann, der vielleicht Thothmes hieß, wie damals viele andere,[⁵⁴](#freud-16-07-0346) — es kommt auf den Namen nicht viel an, nur daß sein zweiter Bestandteil -mose sein mußte. Er war in hoher Stellung, überzeugter Anhänger der Atonreligion, aber im Gegensatz zum grüblerischen König energisch und leidenschaftlich. Für diesen Mann bedeuteten der Ausgang Ikhnatons und die Abschaffung seiner Religion das Ende all seiner Erwartungen. Nur als ein Geächteter oder als ein Abtrünniger konnte er in Ägypten leben bleiben. Er war vielleicht als Statthalter der Grenzprovinz in Berührung mit einem semitischen Volksstamm gekommen, der dort vor einigen Generationen eingewandert war. In der Not der Enttäuschung und Vereinsamung wandte er sich diesen Fremden zu, suchte bei ihnen die Entschädigung für seine Verluste. Er wählte sie zu seinem Volke, versuchte seine Ideale an ihnen zu realisieren. Nachdem er, begleitet von seinen Gefolgsleuten, mit ihnen Ägypten verlassen hatte, heiligte er sie durch das Zeichen der Beschneidung, gab ihnen Gesetze, führte sie in die Lehren der Atonreligion ein, die die Ägypter eben abgeworfen hatten. Vielleicht waren die Vorschriften, die dieser Mann Moses seinen Juden gab, noch schroffer als die seines Herrn und Lehrers Ikhnaton, vielleicht gab er auch die Anlehnung an den Sonnengott von On auf, an der dieser noch festgehalten hatte.
 
 <!-- id: freud-16-07-0346 -->
 
@@ -2047,9 +2133,11 @@ Soweit, was historisch festgestellt ist, und nun setzt unsere hypothetische Fort
 <!-- gw-status: collated -->
 <!-- gw-order: 179 -->
 <!-- gw-note-anchor: freud-16-07-0117 -->
+<!-- gw-note-number: 54 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0117) So hieß z. B. auch der Bildhauer, dessen Werkstätte in Tell-el-Amarna gefunden wurde.
+> [54)](#freud-16-07-0117) So hieß z. B. auch der Bildhauer, dessen Werkstätte in Tell-el-Amarna gefunden wurde.
 
 <!-- id: freud-16-07-0118 -->
 
@@ -2071,18 +2159,7 @@ Für den Auszug aus Ägypten müssen wir die Zeit des Interregnums nach 1350 ans
 <!-- gw-order: 181 -->
 <!-- gw-type: body -->
 
-Die zeitlichen Beziehungen dieser beiden Ereignisse zu einander und zum Auszug aus Ägypten sind sehr unsicher. Den nächsten historischen Anhaltspunkt gibt eine Stele des Pharao Merneptah (bis 1215), die im Bericht über Kriegszüge in Syrien und Palästina ‚‚Israel“ unter den Besiegten anführt. Nimmt man das Datum dieser Stele als einen terminus ad quem, so bleibt für den ganzen Ablauf vom Auszug an etwa ein Jahrhundert (nach 1350 bis vor 1215). Es ist aber möglich, daß der Name /Israel sich noch nicht auf die Stämme bezieht, deren Schicksale wir verfolgen, und daß uns in Wirklichkeit ein längerer Zeitraum zur Verfügung steht. Die Niederlassung des späteren jüdischen Volkes in Kanaan war gewiß keine rasch ablaufende Eroberung, sondern ein Vorgang, der sich in Schüben vollzog und über längere Zeiten erstreckte. Machen wir uns von der Einschränkung durch die Merneptahstele frei, so können wir um so leichter ein Menschenalter (30 Jahre) als die Zeit des Moses ansehen,[¹](#freud-16-07-0347) dann mindestens zwei Generationen, wahrscheinlich aber mehr, bis zur Vereinigung in Qadeš vergehen lassen;[²](#freud-16-07-0348) das Intervall zwischen Qadeš und dem Aufbruch nach Kanaan braucht nur kurz zu sein; die jüdische Tradition hatte, wie in der vorigen Abhandlung gezeigt, gute Gründe, das Intervall zwischen Auszug und Religionsstiftung in Qadeš zu verkürzen; das Umgekehrte liegt im Interesse unserer Darstellung.
-
-<!-- id: freud-16-07-0120 -->
-
-<a id="freud-16-07-0120"></a>
-
-<!-- gw-pages: 164,165 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 182 -->
-<!-- gw-type: body -->
-
-Aber das ist alles noch Historie, Versuch, die Lücken unserer Geschichtskenntnis auszufüllen, zum Teil Wiederholung aus der zweiten Abhandlung in „Imago“. Unser Interesse folgt den Schicksalen des Moses und seiner Lehren, denen die Empörung der Juden nur scheinbar ein Ende gesetzt hatte. Aus dem Bericht des Jahvisten, der um das Jahr 1000 niedergeschrieben wurde, aber sich gewiß auf frühere Fixierungen stützte, haben wir erkannt, daß mit der Vereinigung und Religionsstiftung in Qadeš ein Kompromiß einherging, an dem beide Anteile noch gut zu unterscheiden sind. Dem einen Partner lag nur daran, die Neuheit und Fremdheit des Gottes Jahve zu verleugnen und seinen Anspruch auf die Ergebenheit des Volkes zu steigern, der andere wollte ihm teure Erinnerungen an die Befreiung aus Ägypten und an die großartige Gestalt des Führers Moses nicht preisgeben, und es gelang ihm auch, die Tatsache wie den Mann in der neuen Darstellung der Vorgeschichte unterzubringen, wenigstens das äußere Zeichen der Mosesreligion, die Beschneidung, zu erhalten und vielleicht gewisse Einschränkungen im Gebrauch des neuen Gottesnamens durchzusetzen. Wir haben gesagt, die Vertreter dieser Ansprüche waren die Nachkommen der Mosesleute, die Leviten, nur durch wenige Generationen von den Zeit- und Volksgenossen des Moses entfernt und noch durch lebendige Erinnerung an sein Andenken gebunden. Die poetisch ausgeschmückten Darstellungen, die wir dem Jahvisten und seinem späteren Konkurrenten, dem Elohisten, zuschreiben, waren wie die Grabbauten, unter denen die wahre Kunde von jenen frühen Dingen, von der Natur der mosaischen Religion und von der gewaltsamen Beseitigung des großen Mannes, dem Wissen der späteren Generationen entzogen, gleichsam ihre ewige Ruhe finden sollte. Und wenn wir den Vorgang richtig erraten haben, so ist auch weiter nichts Rätselhaftes an ihm; er könnte aber sehr wohl das definitive Ende der Mosesepisode in der Geschichte des jüdischen Volkes bedeutet haben.
+Die zeitlichen Beziehungen dieser beiden Ereignisse zu einander und zum Auszug aus Ägypten sind sehr unsicher. Den nächsten historischen Anhaltspunkt gibt eine Stele des Pharao Merneptah (bis 1215), die im Bericht über Kriegszüge in Syrien und Palästina ‚‚Israel“ unter den Besiegten anführt. Nimmt man das Datum dieser Stele als einen terminus ad quem, so bleibt für den ganzen Ablauf vom Auszug an etwa ein Jahrhundert (nach 1350 bis vor 1215). Es ist aber möglich, daß der Name /Israel sich noch nicht auf die Stämme bezieht, deren Schicksale wir verfolgen, und daß uns in Wirklichkeit ein längerer Zeitraum zur Verfügung steht. Die Niederlassung des späteren jüdischen Volkes in Kanaan war gewiß keine rasch ablaufende Eroberung, sondern ein Vorgang, der sich in Schüben vollzog und über längere Zeiten erstreckte. Machen wir uns von der Einschränkung durch die Merneptahstele frei, so können wir um so leichter ein Menschenalter (30 Jahre) als die Zeit des Moses ansehen,[⁵⁵](#freud-16-07-0347) dann mindestens zwei Generationen, wahrscheinlich aber mehr, bis zur Vereinigung in Qadeš vergehen lassen;[⁵⁶](#freud-16-07-0348) das Intervall zwischen Qadeš und dem Aufbruch nach Kanaan braucht nur kurz zu sein; die jüdische Tradition hatte, wie in der vorigen Abhandlung gezeigt, gute Gründe, das Intervall zwischen Auszug und Religionsstiftung in Qadeš zu verkürzen; das Umgekehrte liegt im Interesse unserer Darstellung.
 
 <!-- id: freud-16-07-0347 -->
 
@@ -2090,11 +2167,13 @@ Aber das ist alles noch Historie, Versuch, die Lücken unserer Geschichtskenntni
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 183 -->
+<!-- gw-order: 182 -->
 <!-- gw-note-anchor: freud-16-07-0119 -->
+<!-- gw-note-number: 55 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0119) Dies würde der 40-jährigen Wüstenwanderung des biblischen Textes entsprechen.
+> [55)](#freud-16-07-0119) Dies würde der 40-jährigen Wüstenwanderung des biblischen Textes entsprechen.
 
 <!-- id: freud-16-07-0348 -->
 
@@ -2102,11 +2181,24 @@ Aber das ist alles noch Historie, Versuch, die Lücken unserer Geschichtskenntni
 
 <!-- gw-pages: 164 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 184 -->
+<!-- gw-order: 183 -->
 <!-- gw-note-anchor: freud-16-07-0119 -->
+<!-- gw-note-number: 56 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-07-0119) Also etwa 1350 (40) – 1320 (10) Moses, 1260 oder eher später Qadeš, die Merneptahstele vor 1215.
+> [56)](#freud-16-07-0119) Also etwa 1350 (40) – 1320 (10) Moses, 1260 oder eher später Qadeš, die Merneptahstele vor 1215.
+
+<!-- id: freud-16-07-0120 -->
+
+<a id="freud-16-07-0120"></a>
+
+<!-- gw-pages: 164,165 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 184 -->
+<!-- gw-type: body -->
+
+Aber das ist alles noch Historie, Versuch, die Lücken unserer Geschichtskenntnis auszufüllen, zum Teil Wiederholung aus der zweiten Abhandlung in „Imago“. Unser Interesse folgt den Schicksalen des Moses und seiner Lehren, denen die Empörung der Juden nur scheinbar ein Ende gesetzt hatte. Aus dem Bericht des Jahvisten, der um das Jahr 1000 niedergeschrieben wurde, aber sich gewiß auf frühere Fixierungen stützte, haben wir erkannt, daß mit der Vereinigung und Religionsstiftung in Qadeš ein Kompromiß einherging, an dem beide Anteile noch gut zu unterscheiden sind. Dem einen Partner lag nur daran, die Neuheit und Fremdheit des Gottes Jahve zu verleugnen und seinen Anspruch auf die Ergebenheit des Volkes zu steigern, der andere wollte ihm teure Erinnerungen an die Befreiung aus Ägypten und an die großartige Gestalt des Führers Moses nicht preisgeben, und es gelang ihm auch, die Tatsache wie den Mann in der neuen Darstellung der Vorgeschichte unterzubringen, wenigstens das äußere Zeichen der Mosesreligion, die Beschneidung, zu erhalten und vielleicht gewisse Einschränkungen im Gebrauch des neuen Gottesnamens durchzusetzen. Wir haben gesagt, die Vertreter dieser Ansprüche waren die Nachkommen der Mosesleute, die Leviten, nur durch wenige Generationen von den Zeit- und Volksgenossen des Moses entfernt und noch durch lebendige Erinnerung an sein Andenken gebunden. Die poetisch ausgeschmückten Darstellungen, die wir dem Jahvisten und seinem späteren Konkurrenten, dem Elohisten, zuschreiben, waren wie die Grabbauten, unter denen die wahre Kunde von jenen frühen Dingen, von der Natur der mosaischen Religion und von der gewaltsamen Beseitigung des großen Mannes, dem Wissen der späteren Generationen entzogen, gleichsam ihre ewige Ruhe finden sollte. Und wenn wir den Vorgang richtig erraten haben, so ist auch weiter nichts Rätselhaftes an ihm; er könnte aber sehr wohl das definitive Ende der Mosesepisode in der Geschichte des jüdischen Volkes bedeutet haben.
 
 <!-- id: freud-16-07-0121 -->
 
@@ -2128,7 +2220,21 @@ Das Merkwürdige ist nun, daß dem nicht so ist, daß die stärksten Wirkungen j
 <!-- gw-order: 186 -->
 <!-- gw-type: body -->
 
-Die monotheistische Idee, die mit Ikhnaton aufgeblitzt war, war wieder verdunkelt und sollte noch lange Zeit im Dunkel bleiben. Funde auf der Insel Elephantine, dicht vor dem ersten Katarakt des Nils, haben die überraschende Kunde ergeben, daß dort eine seit Jahrhunderten angesiedelte jüdische Militärkolonie bestand, in deren Tempel neben dem Hauptgott Jahu zwei weibliche Gottheiten verehrt wurden, die eine Anat-Jahu genannt. Diese Juden waren allerdings vom Mutterlande abgeschnitten, hatten die religiöse Entwicklung daselbst nicht mitgemacht; die persische Reichsregierung (5tes Jahrhundert) übermittelte ihnen die Kenntnis der neuen Kultvorschriften von Jerusalem.[¹](#freud-16-07-0349) Zu älteren Zeiten zurückkehrend, dürfen wir sagen, daß Gott Jahve gewiß keine Ähnlichkeit mit dem mosaischen Gott hatte. Aton war Pazifist gewesen wie sein Vertreter auf Erden, eigentlich sein Vorbild, der Pharao Ikhnaton, der untätig zusah, wie das von seinen Ahnen gewonnene Weltreich auseinanderfiel. Für ein Volk, das sich zur gewaltsamen Besitzergreifung neuer Wohnsitze anschickte, war Jahve sicherlich besser geeignet. Und alles, was am mosaischen Gott verehrungswürdig war, entzog sich überhaupt dem Verständnis der primitiven Masse.
+Die monotheistische Idee, die mit Ikhnaton aufgeblitzt war, war wieder verdunkelt und sollte noch lange Zeit im Dunkel bleiben. Funde auf der Insel Elephantine, dicht vor dem ersten Katarakt des Nils, haben die überraschende Kunde ergeben, daß dort eine seit Jahrhunderten angesiedelte jüdische Militärkolonie bestand, in deren Tempel neben dem Hauptgott Jahu zwei weibliche Gottheiten verehrt wurden, die eine Anat-Jahu genannt. Diese Juden waren allerdings vom Mutterlande abgeschnitten, hatten die religiöse Entwicklung daselbst nicht mitgemacht; die persische Reichsregierung (5tes Jahrhundert) übermittelte ihnen die Kenntnis der neuen Kultvorschriften von Jerusalem.[⁵⁷](#freud-16-07-0349) Zu älteren Zeiten zurückkehrend, dürfen wir sagen, daß Gott Jahve gewiß keine Ähnlichkeit mit dem mosaischen Gott hatte. Aton war Pazifist gewesen wie sein Vertreter auf Erden, eigentlich sein Vorbild, der Pharao Ikhnaton, der untätig zusah, wie das von seinen Ahnen gewonnene Weltreich auseinanderfiel. Für ein Volk, das sich zur gewaltsamen Besitzergreifung neuer Wohnsitze anschickte, war Jahve sicherlich besser geeignet. Und alles, was am mosaischen Gott verehrungswürdig war, entzog sich überhaupt dem Verständnis der primitiven Masse.
+
+<!-- id: freud-16-07-0349 -->
+
+<a id="freud-16-07-0349"></a>
+
+<!-- gw-pages: 166 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 187 -->
+<!-- gw-note-anchor: freud-16-07-0122 -->
+<!-- gw-note-number: 57 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [57)](#freud-16-07-0122) Auerbach: Wüste und gelobtes Land. Bd. II, 1936.
 
 <!-- id: freud-16-07-0123 -->
 
@@ -2136,7 +2242,7 @@ Die monotheistische Idee, die mit Ikhnaton aufgeblitzt war, war wieder verdunkel
 
 <!-- gw-pages: 166 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 187 -->
+<!-- gw-order: 188 -->
 <!-- gw-type: body -->
 
 Ich habe schon gesagt — und mich dabei gern auf die Übereinstimmung mit anderen berufen —, die zentrale Tatsache der jüdischen Religionsentwicklung sei gewesen, daß der Gott Jahve im Laufe der Zeiten seine eigenen Charaktere verlor und immer mehr Ähnlichkeit mit dem alten Gotte Moses’, dem Aton, gewann. Es blieben zwar Unterschiede, die man auf den ersten Blick hoch einzuschätzen geneigt wäre, aber diese sind leicht aufzuklären. Aton hatte in Ägypten zu herrschen begonnen in einer glücklichen Zeit gesicherten Besitzes, und selbst als das Reich zu wanken begann, hatten seine Verehrer sich von der Störung abwenden können und fuhren fort, seine Schöpfungen zu preisen und zu genießen.
@@ -2147,22 +2253,10 @@ Ich habe schon gesagt — und mich dabei gern auf die Übereinstimmung mit ander
 
 <!-- gw-pages: 166,167 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 188 -->
+<!-- gw-order: 189 -->
 <!-- gw-type: body -->
 
 Dem jüdischen Volk brachte das Schicksal eine Reihe von schweren Prüfungen und schmerzlichen Erfahrungen, sein Gott wurde hart und strenge, wie verdüstert. Er behielt den Charakter des universellen Gottes bei, der über alle Länder und Völker waltet, aber die Tatsache, daß seine Verehrung von den Ägyptern auf die Juden übergegangen war, fand ihren Ausdruck in dem Zusatz, die Juden seien sein auserwähltes Volk, dessen besondere Verpflichtungen am Ende auch besonderen Lohn finden würden. Es mag dem Volke nicht leicht geworden sein, den Glauben an die Bevorzugung durch seinen allmächtigen Gott mit den traurigen Erfahrungen seiner unglücklichen Schicksale zu vereinen. Aber man ließ sich nicht irre machen, man steigerte sein eigenes Schuldgefühl, um seine Zweifel an Gott zu ersticken, und vielleicht wies man am Ende auf ‚Gottes unerforschlichen Ratschluß‘‘ hin, wie es die Frommen noch heute tun. Wenn man sich darüber verwundern wollte, daß er immer neue Gewalttäter auftreten ließ, von denen man unterworfen und mißhandelt wurde, die Assyrier, Babylonier, Perser, so erkannte man doch seine Macht darin, daß all diese bösen Feinde selbst wieder besiegt wurden und ihre Reiche verschwanden.
-
-<!-- id: freud-16-07-0349 -->
-
-<a id="freud-16-07-0349"></a>
-
-<!-- gw-pages: 166 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 189 -->
-<!-- gw-note-anchor: freud-16-07-0122 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-16-07-0122) Auerbach: Wüste und gelobtes Land. Bd. II, 1936.
 
 <!-- id: freud-16-07-0125 -->
 
@@ -2184,18 +2278,7 @@ In drei wichtigen Punkten ist der spätere Judengott endlich dem alten mosaische
 <!-- gw-order: 191 -->
 <!-- gw-type: body -->
 
-Es ist an der Zeit, die Frage aufzuwerfen, ob es überhaupt notwendig ist, den Einfluß des Moses auf die Endgestaltung der jüdischen Gottesvorstellung anzurufen, ob nicht die Annahme einer spontanen Entwicklung zu höherer Geistigkeit während eines über Jahrhunderte reichenden Kulturlebens genügt. Zu dieser Erklärungsmöglichkeit, die all unserem Rätselraten ein Ende setzen würde, ist zweierlei zu sagen. Erstens, daß sie nichts erklärt. Die gleichen Verhältnisse haben beim gewiß höchst begabten griechischen Volk nicht zum Monotheismus geführt, sondern zur Auflockerung der polytheistischen Religion und zum Beginn des philosophischen Denkens. In Ägypten war der Monotheismus erwachsen, so weit wir es verstehen, als eine Nebenwirkung des Imperialismus, Gott war die Spiegelung des ein großes Weltreich unumschränkt beherrschenden Pharao. Bei den Juden waren die politischen Zustände der Fortentwicklung von der Idee des exklusiven Volksgottes zu der des universellen Weltherrschers höchst ungünstig, und woher kam dieser winzigen und ohnmächtigen Nation die Vermessenheit, sich für das bevorzugte Lieblingskind des großen Herrn auszugeben? Die Frage nach der Entstehung des Monotheismus bei den Juden bliebe so unbeantwortet, oder man begnügte sich mit der geläufigen Antwort, das sei eben der Ausdruck des besonderen religiösen Genies dieses Volkes. Das Genie ist bekanntlich unbegreiflich und unverantwortlich, und darum soll man es nicht eher zur Erklärung anrufen, als bis jede andere Lösung versagt hat.[¹](#freud-16-07-0351)
-
-<!-- id: freud-16-07-0127 -->
-
-<a id="freud-16-07-0127"></a>
-
-<!-- gw-pages: 168,169 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 192 -->
-<!-- gw-type: body -->
-
-Ferner trifft man auf die Tatsache, daß die jüdische Berichterstattung und Geschichtsschreibung selbst uns den Weg zeigt, indem sie, diesmal ohne sich selbst zu widersprechen, mit größter Entschiedenheit behauptet, die Idee eines einzigen Gottes sei dem Volke von Moses gebracht worden. Wenn es einen Einwand gegen die Glaubwürdigkeit dieser Versicherung gibt, so ist es der, daß die priesterliche Bearbeitung des uns vorliegenden Textes offenbar viel zu viel auf Moses zurückführt. Institutionen wie Ritualvorschriften, die unverkennbar späteren Zeiten angehören, werden als mosaische Gebote ausgegeben, in der deutlichen Absicht, Autorität für sie zu gewinnen. Das ist für uns gewiß ein Grund zum Verdacht, aber nicht genügend für eine Verwerfung. Denn das tiefere Motiv einer solchen Übertreibung liegt klar zu Tage. Die priesterliche Darstellung will ein Kontinuum zwischen ihrer Gegenwart und der mosaischen Frühzeit herstellen, sie will gerade das verleugnen, was wir als die auffälligste Tatsache der jüdischen Religionsgeschichte bezeichnet haben, daß zwischen der Gesetzgebung des Moses und der späteren jüdischen Religion eine Lücke klafft, die zunächst vom Jahvedienst ausgefüllt und erst später langsam verstrichen wurde. Sie bestreitet diesen Vorgang mit allen Mitteln, obwohl seine historische Richtigkeit über jedem Zweifel feststeht, da bei der besonderen Behandlung, die der biblische Text erfahren hat, überreichliche Angaben stehen geblieben sind, die ihn erweisen. Die priesterliche Bearbeitung hat hier Ähnliches versucht wie jene entstellende Tendenz, die den neuen Gott Jahve zum Gott der Väter machte. Tragen wir diesem Motiv des Priesterkodex Rechnung, so wird es uns schwer, der Behauptung den Glauben zu versagen, daß wirklich Moses selbst seinen Juden die monotheistische Idee gegeben hat. Unsere Zustimmung sollte uns um so leichter werden, da wir zu sagen wissen, woher diese Idee zu Moses kam, was die jüdischen Priester gewiß nicht mehr gewußt haben.
+Es ist an der Zeit, die Frage aufzuwerfen, ob es überhaupt notwendig ist, den Einfluß des Moses auf die Endgestaltung der jüdischen Gottesvorstellung anzurufen, ob nicht die Annahme einer spontanen Entwicklung zu höherer Geistigkeit während eines über Jahrhunderte reichenden Kulturlebens genügt. Zu dieser Erklärungsmöglichkeit, die all unserem Rätselraten ein Ende setzen würde, ist zweierlei zu sagen. Erstens, daß sie nichts erklärt. Die gleichen Verhältnisse haben beim gewiß höchst begabten griechischen Volk nicht zum Monotheismus geführt, sondern zur Auflockerung der polytheistischen Religion und zum Beginn des philosophischen Denkens. In Ägypten war der Monotheismus erwachsen, so weit wir es verstehen, als eine Nebenwirkung des Imperialismus, Gott war die Spiegelung des ein großes Weltreich unumschränkt beherrschenden Pharao. Bei den Juden waren die politischen Zustände der Fortentwicklung von der Idee des exklusiven Volksgottes zu der des universellen Weltherrschers höchst ungünstig, und woher kam dieser winzigen und ohnmächtigen Nation die Vermessenheit, sich für das bevorzugte Lieblingskind des großen Herrn auszugeben? Die Frage nach der Entstehung des Monotheismus bei den Juden bliebe so unbeantwortet, oder man begnügte sich mit der geläufigen Antwort, das sei eben der Ausdruck des besonderen religiösen Genies dieses Volkes. Das Genie ist bekanntlich unbegreiflich und unverantwortlich, und darum soll man es nicht eher zur Erklärung anrufen, als bis jede andere Lösung versagt hat.[⁵⁸](#freud-16-07-0351)
 
 <!-- id: freud-16-07-0351 -->
 
@@ -2203,11 +2286,24 @@ Ferner trifft man auf die Tatsache, daß die jüdische Berichterstattung und Ges
 
 <!-- gw-pages: 168 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 193 -->
+<!-- gw-order: 192 -->
 <!-- gw-note-anchor: freud-16-07-0126 -->
+<!-- gw-note-number: 58 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0126) Dieselbe Erwägung gilt auch für den merkwürdigen Fall des William Shakespeare aus Stratford.
+> [58)](#freud-16-07-0126) Dieselbe Erwägung gilt auch für den merkwürdigen Fall des William Shakespeare aus Stratford.
+
+<!-- id: freud-16-07-0127 -->
+
+<a id="freud-16-07-0127"></a>
+
+<!-- gw-pages: 168,169 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 193 -->
+<!-- gw-type: body -->
+
+Ferner trifft man auf die Tatsache, daß die jüdische Berichterstattung und Geschichtsschreibung selbst uns den Weg zeigt, indem sie, diesmal ohne sich selbst zu widersprechen, mit größter Entschiedenheit behauptet, die Idee eines einzigen Gottes sei dem Volke von Moses gebracht worden. Wenn es einen Einwand gegen die Glaubwürdigkeit dieser Versicherung gibt, so ist es der, daß die priesterliche Bearbeitung des uns vorliegenden Textes offenbar viel zu viel auf Moses zurückführt. Institutionen wie Ritualvorschriften, die unverkennbar späteren Zeiten angehören, werden als mosaische Gebote ausgegeben, in der deutlichen Absicht, Autorität für sie zu gewinnen. Das ist für uns gewiß ein Grund zum Verdacht, aber nicht genügend für eine Verwerfung. Denn das tiefere Motiv einer solchen Übertreibung liegt klar zu Tage. Die priesterliche Darstellung will ein Kontinuum zwischen ihrer Gegenwart und der mosaischen Frühzeit herstellen, sie will gerade das verleugnen, was wir als die auffälligste Tatsache der jüdischen Religionsgeschichte bezeichnet haben, daß zwischen der Gesetzgebung des Moses und der späteren jüdischen Religion eine Lücke klafft, die zunächst vom Jahvedienst ausgefüllt und erst später langsam verstrichen wurde. Sie bestreitet diesen Vorgang mit allen Mitteln, obwohl seine historische Richtigkeit über jedem Zweifel feststeht, da bei der besonderen Behandlung, die der biblische Text erfahren hat, überreichliche Angaben stehen geblieben sind, die ihn erweisen. Die priesterliche Bearbeitung hat hier Ähnliches versucht wie jene entstellende Tendenz, die den neuen Gott Jahve zum Gott der Väter machte. Tragen wir diesem Motiv des Priesterkodex Rechnung, so wird es uns schwer, der Behauptung den Glauben zu versagen, daß wirklich Moses selbst seinen Juden die monotheistische Idee gegeben hat. Unsere Zustimmung sollte uns um so leichter werden, da wir zu sagen wissen, woher diese Idee zu Moses kam, was die jüdischen Priester gewiß nicht mehr gewußt haben.
 
 <!-- id: freud-16-07-0128 -->
 
@@ -2361,7 +2457,21 @@ Es sind Volksepen noch bei anderen Völkern, bei den Deutschen, Indern, Finnen, 
 <!-- gw-order: 207 -->
 <!-- gw-type: body -->
 
-Längstvergangene Zeiten haben eine große, eine oft rätselhafte Anziehung für die Phantasie der Menschen. So oft sie mit ihrer Gegenwart unzufrieden sind — und das sind sie oft genug —, wenden sie sich zurück in die Vergangenheit und hoffen, diesmal den nie erloschenen Traum von einem goldenen Zeitalter bewahrheiten zu können.[¹](#freud-16-07-0357) Wahrscheinlich stehen sie immer noch unter dem Zauber ihrer Kindheit, die ihnen von einer nicht unparteiischen Erinnerung als eine Zeit von ungestörter Seligkeit gespiegelt wird. Wenn von der Vergangenheit nur mehr die unvollständigen und verschwommenen Erinnerungen bestehen, die wir Tradition heißen, so ist das für den Künstler ein besonderer Anreiz, denn dann ist es ihm frei geworden, die Lücken der Erinnerung nach den Gelüsten seiner Phantasie auszufüllen und das Bild der Zeit, die er reproduzieren will, nach seinen Absichten zu gestalten. Beinahe könnte man sagen, je unbestimmter die Tradition geworden ist, desto brauchbarer wird sie für den Dichter. Über die Bedeutung der Tradition für die Dichtung brauchen wir uns also nicht zu verwundern, und die Analogie zur Bedingtheit des Epos wird uns der befremdlichen Annahme geneigter machen, daß es bei den Juden die Mosestradition war, welche den Jahvedienst im Sinne der alten Mosesreligion verwandelte. Aber die beiden Fälle sind sonst noch zu sehr verschieden. Dort ist das Ergebnis eine Dichtung, hier eine Religion, und für letztere haben wir angenommen, daß sie unter dem Antrieb der Tradition mit einer Treue reproduziert wurde, zu der der Fall des Epos natürlich das Gegenstück nicht zeigen kann. Somit bleibt von unserem Problem genug übrig, um das Bedürfnis nach besser zutreffenden Analogien zu rechtfertigen.
+Längstvergangene Zeiten haben eine große, eine oft rätselhafte Anziehung für die Phantasie der Menschen. So oft sie mit ihrer Gegenwart unzufrieden sind — und das sind sie oft genug —, wenden sie sich zurück in die Vergangenheit und hoffen, diesmal den nie erloschenen Traum von einem goldenen Zeitalter bewahrheiten zu können.[⁵⁹](#freud-16-07-0357) Wahrscheinlich stehen sie immer noch unter dem Zauber ihrer Kindheit, die ihnen von einer nicht unparteiischen Erinnerung als eine Zeit von ungestörter Seligkeit gespiegelt wird. Wenn von der Vergangenheit nur mehr die unvollständigen und verschwommenen Erinnerungen bestehen, die wir Tradition heißen, so ist das für den Künstler ein besonderer Anreiz, denn dann ist es ihm frei geworden, die Lücken der Erinnerung nach den Gelüsten seiner Phantasie auszufüllen und das Bild der Zeit, die er reproduzieren will, nach seinen Absichten zu gestalten. Beinahe könnte man sagen, je unbestimmter die Tradition geworden ist, desto brauchbarer wird sie für den Dichter. Über die Bedeutung der Tradition für die Dichtung brauchen wir uns also nicht zu verwundern, und die Analogie zur Bedingtheit des Epos wird uns der befremdlichen Annahme geneigter machen, daß es bei den Juden die Mosestradition war, welche den Jahvedienst im Sinne der alten Mosesreligion verwandelte. Aber die beiden Fälle sind sonst noch zu sehr verschieden. Dort ist das Ergebnis eine Dichtung, hier eine Religion, und für letztere haben wir angenommen, daß sie unter dem Antrieb der Tradition mit einer Treue reproduziert wurde, zu der der Fall des Epos natürlich das Gegenstück nicht zeigen kann. Somit bleibt von unserem Problem genug übrig, um das Bedürfnis nach besser zutreffenden Analogien zu rechtfertigen.
+
+<!-- id: freud-16-07-0357 -->
+
+<a id="freud-16-07-0357"></a>
+
+<!-- gw-pages: 176 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 208 -->
+<!-- gw-note-anchor: freud-16-07-0354 -->
+<!-- gw-note-number: 59 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [59)](#freud-16-07-0354) Diese Situation hat Macaulay seinen „Lays of Ancient Rome‘‘ zu Grunde gelegt. Er versetzt sich darin in die Rolle eines Sängers, der betrübt über die wüsten Parteikämpfe der Gegenwart seinen Zuhörern den Opfermut, die Einigkeit und den Patriotismus der Ahnen vorhält.
 
 <!-- id: freud-16-07-0355 -->
 
@@ -2369,7 +2479,7 @@ Längstvergangene Zeiten haben eine große, eine oft rätselhafte Anziehung für
 
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 208 -->
+<!-- gw-order: 209 -->
 <!-- gw-type: heading -->
 
 ## C
@@ -2380,7 +2490,7 @@ Längstvergangene Zeiten haben eine große, eine oft rätselhafte Anziehung für
 
 <!-- gw-pages: 176 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 209 -->
+<!-- gw-order: 210 -->
 <!-- gw-type: heading -->
 
 ## Die Analogie
@@ -2391,22 +2501,10 @@ Längstvergangene Zeiten haben eine große, eine oft rätselhafte Anziehung für
 
 <!-- gw-pages: 176,177 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 210 -->
+<!-- gw-order: 211 -->
 <!-- gw-type: body -->
 
 Die einzige befriedigende Analogie zu dem merkwürdigen Vorgang, den wir in der jüdischen Religionsgeschichte erkannt haben, findet sich auf einem scheinbar weit abgelegenen Gebiet; aber sie ist sehr vollständig, sie kommt der Identität nahe. Dort begegnen uns wieder das Phänomen der Latenz, das Auftauchen unverständlicher, Erklärung heischender Erscheinungen und die Bedingung des frühen, später vergessenen Erlebnisses. Und ebenso der Charakter des Zwanges, der sich mit Überwältigung des logischen Denkens der Psyche aufdrängt, ein Zug, der z. B. bei der Genese des Epos nicht in Betracht kam.
-
-<!-- id: freud-16-07-0357 -->
-
-<a id="freud-16-07-0357"></a>
-
-<!-- gw-pages: 176 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 211 -->
-<!-- gw-note-anchor: freud-16-07-0354 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-16-07-0354) Diese Situation hat Macaulay seinen „Lays of Ancient Rome‘‘ zu Grunde gelegt. Er versetzt sich darin in die Rolle eines Sängers, der betrübt über die wüsten Parteikämpfe der Gegenwart seinen Zuhörern den Opfermut, die Einigkeit und den Patriotismus der Ahnen vorhält.
 
 <!-- id: freud-16-07-0143 -->
 
@@ -2439,7 +2537,7 @@ Die früh erlebten, später vergessenen Eindrücke, denen wir eine so große Bed
 <!-- gw-order: 214 -->
 <!-- gw-type: body -->
 
-In diesem Zusammenhang heben sich aber zwei Punkte hervor. Der erste ist, daß die Genese der Neurose überall und jedesmal auf sehr frühe Kindheitseindrücke zurückgeht.[¹](#freud-16-07-0358) Zweitens, es ist richtig, daß es Fälle gibt, die man als „‚traumatische‘ auszeichnet, weil die Wirkungen unverkennbar auf einen oder mehrere starke Eindrücke dieser Frühzeit zurückgehen, die sich einer normalen Erledigung entzogen haben, so daß man urteilen möchte, wären diese nicht vorgefallen, so wäre auch die Neurose nicht zustandegekommen. Es reichte nun für unsere Absichten hin, wenn wir die gesuchte Analogie nur auf diese traumatischen Fälle beschränken müßten. Aber die Kluft zwischen beiden Gruppen scheint nicht unüberbrückbar: Es ist sehr wohl möglich, beide ätiologischen Bedingungen in einer Auffassung zu vereinigen; es kommt nur darauf an, was man als traumatisch definiert. Wenn man annehmen darf, daß das Erlebnis den traumatischen Charakter nur infolge eines quantitativen Faktors erwirbt, daß also in allen Fällen die Schuld an einem Zuviel von Anspruch liegt, wenn das Erlebnis ungewöhnliche, pathologische Reaktionen hervorruft, so kann man leicht zur Auskunft gelangen, daß bei der einen Konstitution etwas als Trauma wirkt, was bei einer anderen keine solche Wirkung hätte. Es ergibt sich dann die Vorstellung einer gleitenden sog. Ergänzungsreihe, in der zwei Faktoren zur ätiologischen Erfüllung zusammentreten, ein Minder von einem durch ein Mehr vom anderen ausgeglichen wird, im allgemeinen ein Zusammenwirken beider stattfindet und nur an den beiden Enden der Reihe von einer einfachen Motivierung die Rede sein kann. Nach dieser Erwägung kann man die Unterscheidung von traumatischer und nicht traumatischer Ätiologie als für die von uns gesuchte Analogie unwesentlich beiseite lassen.
+In diesem Zusammenhang heben sich aber zwei Punkte hervor. Der erste ist, daß die Genese der Neurose überall und jedesmal auf sehr frühe Kindheitseindrücke zurückgeht.[⁶⁰](#freud-16-07-0358) Zweitens, es ist richtig, daß es Fälle gibt, die man als „‚traumatische‘ auszeichnet, weil die Wirkungen unverkennbar auf einen oder mehrere starke Eindrücke dieser Frühzeit zurückgehen, die sich einer normalen Erledigung entzogen haben, so daß man urteilen möchte, wären diese nicht vorgefallen, so wäre auch die Neurose nicht zustandegekommen. Es reichte nun für unsere Absichten hin, wenn wir die gesuchte Analogie nur auf diese traumatischen Fälle beschränken müßten. Aber die Kluft zwischen beiden Gruppen scheint nicht unüberbrückbar: Es ist sehr wohl möglich, beide ätiologischen Bedingungen in einer Auffassung zu vereinigen; es kommt nur darauf an, was man als traumatisch definiert. Wenn man annehmen darf, daß das Erlebnis den traumatischen Charakter nur infolge eines quantitativen Faktors erwirbt, daß also in allen Fällen die Schuld an einem Zuviel von Anspruch liegt, wenn das Erlebnis ungewöhnliche, pathologische Reaktionen hervorruft, so kann man leicht zur Auskunft gelangen, daß bei der einen Konstitution etwas als Trauma wirkt, was bei einer anderen keine solche Wirkung hätte. Es ergibt sich dann die Vorstellung einer gleitenden sog. Ergänzungsreihe, in der zwei Faktoren zur ätiologischen Erfüllung zusammentreten, ein Minder von einem durch ein Mehr vom anderen ausgeglichen wird, im allgemeinen ein Zusammenwirken beider stattfindet und nur an den beiden Enden der Reihe von einer einfachen Motivierung die Rede sein kann. Nach dieser Erwägung kann man die Unterscheidung von traumatischer und nicht traumatischer Ätiologie als für die von uns gesuchte Analogie unwesentlich beiseite lassen.
 
 <!-- id: freud-16-07-0358 -->
 
@@ -2449,9 +2547,11 @@ In diesem Zusammenhang heben sich aber zwei Punkte hervor. Der erste ist, daß d
 <!-- gw-status: collated -->
 <!-- gw-order: 215 -->
 <!-- gw-note-anchor: freud-16-07-0145 -->
+<!-- gw-note-number: 60 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0145) So daß es also unsinnig ist, zu behaupten, man übe Psychoanalyse, wenn man gerade diese Urzeiten von der Erforschung und Berücksichtigung ausschließt, wie es von manchen Seiten geschieht.
+> [60)](#freud-16-07-0145) So daß es also unsinnig ist, zu behaupten, man übe Psychoanalyse, wenn man gerade diese Urzeiten von der Erforschung und Berücksichtigung ausschließt, wie es von manchen Seiten geschieht.
 
 <!-- id: freud-16-07-0146 -->
 
@@ -2781,18 +2881,7 @@ Die Wiedereinsetzung des Urvaters in seine historischen Rechte war ein großer F
 <!-- gw-order: 245 -->
 <!-- gw-type: body -->
 
-Daß sich der Erlöser schuldlos geopfert hatte, war eine offenbar tendenziöse Entstellung, die dem logischen Verständnis Schwierigkeiten bereitete, denn wie soll ein an der Mordtat Unschuldiger die Schuld der Mörder auf sich nehmen können, dadurch, daß er sich selbst töten läßt? In der historischen Wirklichkeit bestand ein solcher Widerspruch nicht. Der „Erlöser‘‘ konnte kein anderer sein als der Hauptschuldige, der Anführer der Brüderbande, die den Vater überwältigt hatte. Ob es einen solchen Hauptrebellen und Anführer gegeben hat, muß man nach meinem Urteil unentschieden lassen. Es ist sehr wohl möglich, aber man muß auch in Betracht ziehen, daß jeder einzelne der Brüderbande gewiß den Wunsch hatte, für sich allein die Tat zu begehen und sich so eine Ausnahmestellung und einen Ersatz für die aufzugebende, in der Gemeinschaft untergehende Vateridentifizierung zu schaffen. Wenn es keinen solchen Anführer gab, dann ist Christus der Erbe einer unerfüllt gebliebenen Wunschphantasie, wenn ja, dann ist er sein Nachfolger und seine Reinkarnation. Aber gleichgültig, ob hier Phantasie oder Wiederkehr einer vergessenen Realität vorliegt, jedenfalls ist an dieser Stelle der Ursprung der Vorstellung vom Heros zu finden, vom Helden, der sich ja immer gegen den Vater empört und ihn in irgendeiner Gestalt tötet.[¹](#freud-16-07-0361) Auch die wirkliche Begründung der sonst schwer nachweisbaren „tragischen Schuld‘ des Helden im Drama. Es ist kaum zu bezweifeln, daß der Held und der Chor im griechischen Drama diesen selben rebellischen Helden und die Brüderbande darstellen, und es ist nicht bedeutungslos, daß im Mittelalter das Theater mit der Darstellung der Passionsgeschichte wieder neu beginnt.
-
-<!-- id: freud-16-07-0175 -->
-
-<a id="freud-16-07-0175"></a>
-
-<!-- gw-pages: 193,194 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 246 -->
-<!-- gw-type: body -->
-
-Wir haben schon gesagt, daß die christliche Zeremonie der heiligen Kommunion, in der der Gläubige Blut und Fleisch des Heilands sich einverleibt, den Inhalt der alten Totemmahlzeit wiederholt, freilich nur in ihrem zärtlichen, die Verehrung ausdrückenden, nicht in ihrem aggressiven Sinn. Die Ambivalenz, die das Vaterverhältnis beherrscht, zeigte sich aber deutlich im Endergebnis der religiösen Neuerung. Angeblich zur Versöhnung des Vatergottes bestimmt, ging sie in dessen Entthronung und Beseitigung aus. Das Judentum war eine Vaterreligion gewesen, das Christentum wurde eine Sohnesreligion. Der alte Gottvater trat hinter Christus zurück, Christus, der Sohn, kam an seine Stelle, ganz so, wie es in jener Urzeit jeder Sohn ersehnt hatte. Paulus, der Fortsetzer des Judentums, wurde auch sein Zerstörer. Seinen Erfolg dankte er gewiß in erster Linie der Tatsache, daß er durch die Erlösungsidee das Schuldbewußtsein der Menschheit beschwor, aber daneben auch dem Umstand, daß er die Auserwähltheit seines Volkes und ihr sichtbares Anzeichen, die Beschneidung, aufgab, so daß die neue Religion eine universelle, alle Menschen umfassende werden konnte. Mag an diesem Schritt des Paulus auch seine persönliche Rachsucht Anteil gehabt haben ob des Widerspruchs, den seine Neuerung in jüdischen Kreisen fand, so war doch damit ein Charakter der alten Atonreligion wiederhergestellt, eine Einengung aufgehoben worden, die sie beim Übergang auf einen neuen Träger, auf das jüdische Volk, erworben hatte.
+Daß sich der Erlöser schuldlos geopfert hatte, war eine offenbar tendenziöse Entstellung, die dem logischen Verständnis Schwierigkeiten bereitete, denn wie soll ein an der Mordtat Unschuldiger die Schuld der Mörder auf sich nehmen können, dadurch, daß er sich selbst töten läßt? In der historischen Wirklichkeit bestand ein solcher Widerspruch nicht. Der „Erlöser‘‘ konnte kein anderer sein als der Hauptschuldige, der Anführer der Brüderbande, die den Vater überwältigt hatte. Ob es einen solchen Hauptrebellen und Anführer gegeben hat, muß man nach meinem Urteil unentschieden lassen. Es ist sehr wohl möglich, aber man muß auch in Betracht ziehen, daß jeder einzelne der Brüderbande gewiß den Wunsch hatte, für sich allein die Tat zu begehen und sich so eine Ausnahmestellung und einen Ersatz für die aufzugebende, in der Gemeinschaft untergehende Vateridentifizierung zu schaffen. Wenn es keinen solchen Anführer gab, dann ist Christus der Erbe einer unerfüllt gebliebenen Wunschphantasie, wenn ja, dann ist er sein Nachfolger und seine Reinkarnation. Aber gleichgültig, ob hier Phantasie oder Wiederkehr einer vergessenen Realität vorliegt, jedenfalls ist an dieser Stelle der Ursprung der Vorstellung vom Heros zu finden, vom Helden, der sich ja immer gegen den Vater empört und ihn in irgendeiner Gestalt tötet.[⁶¹](#freud-16-07-0361) Auch die wirkliche Begründung der sonst schwer nachweisbaren „tragischen Schuld‘ des Helden im Drama. Es ist kaum zu bezweifeln, daß der Held und der Chor im griechischen Drama diesen selben rebellischen Helden und die Brüderbande darstellen, und es ist nicht bedeutungslos, daß im Mittelalter das Theater mit der Darstellung der Passionsgeschichte wieder neu beginnt.
 
 <!-- id: freud-16-07-0361 -->
 
@@ -2800,11 +2889,24 @@ Wir haben schon gesagt, daß die christliche Zeremonie der heiligen Kommunion, i
 
 <!-- gw-pages: 193 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 247 -->
+<!-- gw-order: 246 -->
 <!-- gw-note-anchor: freud-16-07-0174 -->
+<!-- gw-note-number: 61 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0174) Ernest Jones macht darauf aufmerksam, daß der Gott Mithras, der den Stier tötet, diesen Anführer darstellen könnte, der sich seiner Tat rühmt. Es ist bekannt, wie lange die Mithrasverehrung mit dem jungen Christentum um den Endsieg stritt.
+> [61)](#freud-16-07-0174) Ernest Jones macht darauf aufmerksam, daß der Gott Mithras, der den Stier tötet, diesen Anführer darstellen könnte, der sich seiner Tat rühmt. Es ist bekannt, wie lange die Mithrasverehrung mit dem jungen Christentum um den Endsieg stritt.
+
+<!-- id: freud-16-07-0175 -->
+
+<a id="freud-16-07-0175"></a>
+
+<!-- gw-pages: 193,194 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 247 -->
+<!-- gw-type: body -->
+
+Wir haben schon gesagt, daß die christliche Zeremonie der heiligen Kommunion, in der der Gläubige Blut und Fleisch des Heilands sich einverleibt, den Inhalt der alten Totemmahlzeit wiederholt, freilich nur in ihrem zärtlichen, die Verehrung ausdrückenden, nicht in ihrem aggressiven Sinn. Die Ambivalenz, die das Vaterverhältnis beherrscht, zeigte sich aber deutlich im Endergebnis der religiösen Neuerung. Angeblich zur Versöhnung des Vatergottes bestimmt, ging sie in dessen Entthronung und Beseitigung aus. Das Judentum war eine Vaterreligion gewesen, das Christentum wurde eine Sohnesreligion. Der alte Gottvater trat hinter Christus zurück, Christus, der Sohn, kam an seine Stelle, ganz so, wie es in jener Urzeit jeder Sohn ersehnt hatte. Paulus, der Fortsetzer des Judentums, wurde auch sein Zerstörer. Seinen Erfolg dankte er gewiß in erster Linie der Tatsache, daß er durch die Erlösungsidee das Schuldbewußtsein der Menschheit beschwor, aber daneben auch dem Umstand, daß er die Auserwähltheit seines Volkes und ihr sichtbares Anzeichen, die Beschneidung, aufgab, so daß die neue Religion eine universelle, alle Menschen umfassende werden konnte. Mag an diesem Schritt des Paulus auch seine persönliche Rachsucht Anteil gehabt haben ob des Widerspruchs, den seine Neuerung in jüdischen Kreisen fand, so war doch damit ein Charakter der alten Atonreligion wiederhergestellt, eine Einengung aufgehoben worden, die sie beim Übergang auf einen neuen Träger, auf das jüdische Volk, erworben hatte.
 
 <!-- id: freud-16-07-0176 -->
 
@@ -2848,18 +2950,7 @@ Es wäre der Mühe wert zu verstehen, wie es kam, daß die monotheistische Idee 
 <!-- gw-order: 251 -->
 <!-- gw-type: body -->
 
-Die von Sellin aus ihren Spuren in der Tradition erkannte, merkwürdigerweise auch vom jungen Goethe ohne jeden Beweis angenommene, Tötung des Moses durch sein Judenvolk[¹](#freud-16-07-0362) wird so ein unentbehrliches Stück unserer Konstruktion, ein wichtiges Bindeglied zwischen dem vergessenen Vorgang der Urzeit und dem späten Wiederauftauchen in der Form der monotheistischen Religionen.[²](#freud-16-07-0363) Es ist eine ansprechende Vermutung, daß die Reue um den Mord an Moses den Antrieb zur Wunschphantasie vom Messias gab, der wiederkommen und seinem Volk die Erlösung und die versprochene Weltherrschaft bringen sollte. Wenn Moses dieser erste Messias war, dann ist Christus sein Ersatzmann und Nachfolger geworden, dann konnte auch Paulus mit einer gewissen historischen Berechtigung den Völkern zurufen: Sehet, der Messias ist wirklich gekommen, er ist ja vor Euren Augen hingemordet worden. Dann ist auch an der Auferstehung Christi ein Stück historischer Wahrheit, denn er war der wiedergekehrte Urvater der primitiven Horde, verklärt und als Sohn an die Stelle des Vaters gerückt.
-
-<!-- id: freud-16-07-0180 -->
-
-<a id="freud-16-07-0180"></a>
-
-<!-- gw-pages: 196,197 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 252 -->
-<!-- gw-type: body -->
-
-Das arme jüdische Volk, das mit gewohnter Hartnäckigkeit den Mord am Vater zu verleugnen fortfuhr, hat im Laufe der Zeiten schwer dafür gebüßt. Es wurde ihm immer wieder vorgehalten: Ihr habt unseren Gott getötet. Und dieser Vorwurf hat recht, wenn man ihn richtig übersetzt. Er lautet dann auf die Geschichte der Religionen bezogen: Ihr wollt nicht zugeben, daß ihr Gott (das Urbild Gottes, den Urvater, und seine späteren Reinkarnationen) gemordet habt. Ein Zusatz sollte aussagen: Wir haben freilich dasselbe getan, aber wir haben es zugestanden und wir sind seither entsühnt. Nicht alle Vorwürfe, mit denen der Antisemitismus die Nachkommen des jüdischen Volkes verfolgt, können sich auf eine ähnliche Rechtfertigung berufen. Ein Phänomen von der Intensität und Dauerhaftigkeit des Judenhasses der Völker muß natürlich mehr als nur einen Grund haben. Man kann eine ganze Reihe von Gründen erraten, manche offenkundig aus der Realität abgeleitet, die keiner Deutung bedürfen, andere tieferliegende, aus geheimen Quellen stammend, die man als die spezifischen Motive anerkennen möchte. Von den ersteren ist der Vorwurf der Landfremdheit wohl der hinfälligste, denn an vielen, heute vom Antisemitismus beherrschten Orten gehören die Juden zu den ältesten Anteilen der Bevölkerung oder sind selbst früher zur Stelle gewesen als die gegenwärtigen Einwohner. Das trifft z. B. zu für die Stadt Köln, wohin die Juden mit den Römern kamen, ehe sie noch von Germanen besetzt wurde. Andere Begründungen des Judenhasses sind stärker, so der Umstand, daß sie zumeist als Minoritäten unter anderen Völkern leben, denn das Gemeinschaftsgefühl der Massen braucht zu seiner Ergänzung die Feindseligkeit gegen eine außenstehende Minderzahl, und die numerische Schwäche dieser Ausgeschlossenen fordert zu deren Unterdrückung auf. Ganz unverzeihlich sind aber zwei andere Eigenheiten der Juden. Erstens, daß sie in manchen Hinsichten verschieden sind von ihren „Wirtsvölkern“.. Nicht grundverschieden, denn sie sind nicht fremdrassige Asiaten, wie die Feinde behaupten, sondern zumeist aus Resten der mediterranen Völker zusammengesetzt und Erben der Mittelmeerkultur. Aber sie sind doch anders, oft in undefinierbarer Art anders als zumal die nordischen Völker, und die Intoleranz der Massen äußert sich merkwürdigerweise gegen kleine Unterschiede stärker als gegen fundamentale Differenzen. Noch stärker wirkt der zweite Punkt, nämlich daß sie allen Bedrückungen trotzen, daß es den grausamsten Verfolgungen nicht gelungen ist, sie auszurotten, ja, daß sie vielmehr die Fähigkeit zeigen, sich im Erwerbsleben zu behaupten und, wo man sie zuläßt, wertvolle Beiträge zu allen kulturellen Leistungen zu machen.
+Die von Sellin aus ihren Spuren in der Tradition erkannte, merkwürdigerweise auch vom jungen Goethe ohne jeden Beweis angenommene, Tötung des Moses durch sein Judenvolk[⁶²](#freud-16-07-0362) wird so ein unentbehrliches Stück unserer Konstruktion, ein wichtiges Bindeglied zwischen dem vergessenen Vorgang der Urzeit und dem späten Wiederauftauchen in der Form der monotheistischen Religionen.[⁶³](#freud-16-07-0363) Es ist eine ansprechende Vermutung, daß die Reue um den Mord an Moses den Antrieb zur Wunschphantasie vom Messias gab, der wiederkommen und seinem Volk die Erlösung und die versprochene Weltherrschaft bringen sollte. Wenn Moses dieser erste Messias war, dann ist Christus sein Ersatzmann und Nachfolger geworden, dann konnte auch Paulus mit einer gewissen historischen Berechtigung den Völkern zurufen: Sehet, der Messias ist wirklich gekommen, er ist ja vor Euren Augen hingemordet worden. Dann ist auch an der Auferstehung Christi ein Stück historischer Wahrheit, denn er war der wiedergekehrte Urvater der primitiven Horde, verklärt und als Sohn an die Stelle des Vaters gerückt.
 
 <!-- id: freud-16-07-0362 -->
 
@@ -2867,11 +2958,13 @@ Das arme jüdische Volk, das mit gewohnter Hartnäckigkeit den Mord am Vater zu 
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 253 -->
+<!-- gw-order: 252 -->
 <!-- gw-note-anchor: freud-16-07-0179 -->
+<!-- gw-note-number: 62 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0179) Israel in der Wüste. Bd. 7 der Weimarer Ausgabe, S. 170.
+> [62)](#freud-16-07-0179) Israel in der Wüste. Bd. 7 der Weimarer Ausgabe, S. 170.
 
 <!-- id: freud-16-07-0363 -->
 
@@ -2879,11 +2972,24 @@ Das arme jüdische Volk, das mit gewohnter Hartnäckigkeit den Mord am Vater zu 
 
 <!-- gw-pages: 196 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 254 -->
+<!-- gw-order: 253 -->
 <!-- gw-note-anchor: freud-16-07-0179 -->
+<!-- gw-note-number: 63 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-16-07-0179) Vgl. zu diesem Thema die bekannten Ausführungen von Frazer, The Golden Bough, vol. III, The Dying God.
+> [63)](#freud-16-07-0179) Vgl. zu diesem Thema die bekannten Ausführungen von Frazer, The Golden Bough, vol. III, The Dying God.
+
+<!-- id: freud-16-07-0180 -->
+
+<a id="freud-16-07-0180"></a>
+
+<!-- gw-pages: 196,197 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 254 -->
+<!-- gw-type: body -->
+
+Das arme jüdische Volk, das mit gewohnter Hartnäckigkeit den Mord am Vater zu verleugnen fortfuhr, hat im Laufe der Zeiten schwer dafür gebüßt. Es wurde ihm immer wieder vorgehalten: Ihr habt unseren Gott getötet. Und dieser Vorwurf hat recht, wenn man ihn richtig übersetzt. Er lautet dann auf die Geschichte der Religionen bezogen: Ihr wollt nicht zugeben, daß ihr Gott (das Urbild Gottes, den Urvater, und seine späteren Reinkarnationen) gemordet habt. Ein Zusatz sollte aussagen: Wir haben freilich dasselbe getan, aber wir haben es zugestanden und wir sind seither entsühnt. Nicht alle Vorwürfe, mit denen der Antisemitismus die Nachkommen des jüdischen Volkes verfolgt, können sich auf eine ähnliche Rechtfertigung berufen. Ein Phänomen von der Intensität und Dauerhaftigkeit des Judenhasses der Völker muß natürlich mehr als nur einen Grund haben. Man kann eine ganze Reihe von Gründen erraten, manche offenkundig aus der Realität abgeleitet, die keiner Deutung bedürfen, andere tieferliegende, aus geheimen Quellen stammend, die man als die spezifischen Motive anerkennen möchte. Von den ersteren ist der Vorwurf der Landfremdheit wohl der hinfälligste, denn an vielen, heute vom Antisemitismus beherrschten Orten gehören die Juden zu den ältesten Anteilen der Bevölkerung oder sind selbst früher zur Stelle gewesen als die gegenwärtigen Einwohner. Das trifft z. B. zu für die Stadt Köln, wohin die Juden mit den Römern kamen, ehe sie noch von Germanen besetzt wurde. Andere Begründungen des Judenhasses sind stärker, so der Umstand, daß sie zumeist als Minoritäten unter anderen Völkern leben, denn das Gemeinschaftsgefühl der Massen braucht zu seiner Ergänzung die Feindseligkeit gegen eine außenstehende Minderzahl, und die numerische Schwäche dieser Ausgeschlossenen fordert zu deren Unterdrückung auf. Ganz unverzeihlich sind aber zwei andere Eigenheiten der Juden. Erstens, daß sie in manchen Hinsichten verschieden sind von ihren „Wirtsvölkern“.. Nicht grundverschieden, denn sie sind nicht fremdrassige Asiaten, wie die Feinde behaupten, sondern zumeist aus Resten der mediterranen Völker zusammengesetzt und Erben der Mittelmeerkultur. Aber sie sind doch anders, oft in undefinierbarer Art anders als zumal die nordischen Völker, und die Intoleranz der Massen äußert sich merkwürdigerweise gegen kleine Unterschiede stärker als gegen fundamentale Differenzen. Noch stärker wirkt der zweite Punkt, nämlich daß sie allen Bedrückungen trotzen, daß es den grausamsten Verfolgungen nicht gelungen ist, sie auszurotten, ja, daß sie vielmehr die Fähigkeit zeigen, sich im Erwerbsleben zu behaupten und, wo man sie zuläßt, wertvolle Beiträge zu allen kulturellen Leistungen zu machen.
 
 <!-- id: freud-16-07-0182 -->
 
@@ -3114,18 +3220,7 @@ Nach diesen Erörterungen trage ich kein Bedenken auszusprechen, die Menschen ha
 <!-- gw-order: 275 -->
 <!-- gw-type: body -->
 
-Zwei weitere Fragen sind hier zu beantworten. Erstens, unter welchen Bedingungen tritt eine solche Erinnerung in die archaische Erbschaft ein; zweitens, unter welchen Umständen kann sie aktiv werden, d. h. aus ihrem unbewußten Zustand im Es zum Bewußtsein, wenn auch verändert und entstellt, vordringen? Die Antwort auf die erste Frage ist leicht zu formulieren: Wenn das Ereignis wichtig genug war oder sich oft genug wiederholt hat oder beides. Für den Fall der Vatertötung sind beide Bedingungen erfüllt. Zur zweiten Frage ist zu bemerken: Es mögen eine ganze Anzahl von Einflüssen in Betracht kommen, die nicht alle bekannt zu sein brauchen, auch ist ein spontaner Ablauf denkbar in Analogie zum Vorgang bei manchen Neurosen. Sicherlich ist aber von entscheidender Bedeutung die Erweckung der vergessenen Erinnerungsspur durch eine rezente reale Wiederholung des Ereignisses. Eine solche Wiederholung war der Mord an Moses; später der vermeintliche Justizmord an Christus, so daß diese Begebenheiten in den Vordergrund der Verursachung rücken. Es ist, als ob die Genese des Monotheismus diese Vorfälle nicht hätte entbehren können. Man wird an den Ausspruch des Dichters erinnert: „Was unsterblich im Gesang soll leben, muß im Leben untergehen.“[¹](#freud-16-07-0368)
-
-<!-- id: freud-16-07-0203 -->
-
-<a id="freud-16-07-0203"></a>
-
-<!-- gw-pages: 208,209 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 276 -->
-<!-- gw-type: body -->
-
-Zum Schluß eine Bemerkung, die ein psychologisches Argument beibringt. Eine Tradition, die nur auf Mitteilung gegründet wäre, könnte nicht den Zwangscharakter erzeugen, der den religiösen Phänomenen zukommt. Sie würde angehört, beurteilt, eventuell abgewiesen werden wie jede andere Nachricht von außen, erreichte nie das Privileg der Befreiung vom Zwang des logischen Denkens. Sie muß erst das Schicksal der Verdrängung, den Zustand des Verweilens im Unbewußten durchgemacht haben, ehe sie bei ihrer Wiederkehr so mächtige Wirkungen entfalten, die Massen in ihren Bann zwingen kann, wie wir es an der religiösen Tradition mit Erstaunen und bisher ohne Verständnis gesehen haben. Und diese Überlegung fällt schwer ins Gewicht, um uns glauben zu machen, daß die Dinge wirklich so vorgefallen sind, wie wir zu schildern bemüht waren, oder wenigstens so ähnlich.
+Zwei weitere Fragen sind hier zu beantworten. Erstens, unter welchen Bedingungen tritt eine solche Erinnerung in die archaische Erbschaft ein; zweitens, unter welchen Umständen kann sie aktiv werden, d. h. aus ihrem unbewußten Zustand im Es zum Bewußtsein, wenn auch verändert und entstellt, vordringen? Die Antwort auf die erste Frage ist leicht zu formulieren: Wenn das Ereignis wichtig genug war oder sich oft genug wiederholt hat oder beides. Für den Fall der Vatertötung sind beide Bedingungen erfüllt. Zur zweiten Frage ist zu bemerken: Es mögen eine ganze Anzahl von Einflüssen in Betracht kommen, die nicht alle bekannt zu sein brauchen, auch ist ein spontaner Ablauf denkbar in Analogie zum Vorgang bei manchen Neurosen. Sicherlich ist aber von entscheidender Bedeutung die Erweckung der vergessenen Erinnerungsspur durch eine rezente reale Wiederholung des Ereignisses. Eine solche Wiederholung war der Mord an Moses; später der vermeintliche Justizmord an Christus, so daß diese Begebenheiten in den Vordergrund der Verursachung rücken. Es ist, als ob die Genese des Monotheismus diese Vorfälle nicht hätte entbehren können. Man wird an den Ausspruch des Dichters erinnert: „Was unsterblich im Gesang soll leben, muß im Leben untergehen.“[⁶⁴](#freud-16-07-0368)
 
 <!-- id: freud-16-07-0368 -->
 
@@ -3133,11 +3228,24 @@ Zum Schluß eine Bemerkung, die ein psychologisches Argument beibringt. Eine Tra
 
 <!-- gw-pages: 208 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 277 -->
+<!-- gw-order: 276 -->
 <!-- gw-note-anchor: freud-16-07-0201 -->
+<!-- gw-note-number: 64 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0201) Schiller, Die Götter Griechenlands.
+> [64)](#freud-16-07-0201) Schiller, Die Götter Griechenlands.
+
+<!-- id: freud-16-07-0203 -->
+
+<a id="freud-16-07-0203"></a>
+
+<!-- gw-pages: 208,209 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 277 -->
+<!-- gw-type: body -->
+
+Zum Schluß eine Bemerkung, die ein psychologisches Argument beibringt. Eine Tradition, die nur auf Mitteilung gegründet wäre, könnte nicht den Zwangscharakter erzeugen, der den religiösen Phänomenen zukommt. Sie würde angehört, beurteilt, eventuell abgewiesen werden wie jede andere Nachricht von außen, erreichte nie das Privileg der Befreiung vom Zwang des logischen Denkens. Sie muß erst das Schicksal der Verdrängung, den Zustand des Verweilens im Unbewußten durchgemacht haben, ehe sie bei ihrer Wiederkehr so mächtige Wirkungen entfalten, die Massen in ihren Bann zwingen kann, wie wir es an der religiösen Tradition mit Erstaunen und bisher ohne Verständnis gesehen haben. Und diese Überlegung fällt schwer ins Gewicht, um uns glauben zu machen, daß die Dinge wirklich so vorgefallen sind, wie wir zu schildern bemüht waren, oder wenigstens so ähnlich.
 
 <!-- id: freud-16-07-0204 -->
 
@@ -3236,18 +3344,7 @@ Wenn man sich klar darüber ist, daß ein Verfahren wie das unsrige, vom überli
 <!-- gw-order: 286 -->
 <!-- gw-type: body -->
 
-Man darf von einem Charakterzug der Juden ausgehen, der ihr Verhältnis zu den anderen beherrscht. Es ist kein Zweifel daran, sie haben eine besonders hohe Meinung von sich, halten sich für vornehmer, höher stehend, den anderen überlegen, von denen sie auch durch viele ihrer Sitten geschieden sind.[¹](#freud-16-07-0370) Dabei beseelt sie eine besondere Zuversicht im Leben, wie sie durch den geheimen Besitz eines kostbaren Gutes verliehen wird, eine Art von Optimismus; Fromme würden es Gottvertrauen nennen.
-
-<!-- id: freud-16-07-0213 -->
-
-<a id="freud-16-07-0213"></a>
-
-<!-- gw-pages: 212,213 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 287 -->
-<!-- gw-type: body -->
-
-Wir kennen den Grund dieses Verhaltens und wissen, was ihr geheimer Schatz ist. Sie halten sich wirklich für das von Gott auserwählte Volk, glauben ihm besonders nahe zu stehen, und dies macht sie stolz und zuversichtlich. Nach guten Nachrichten benahmen sie sich schon in hellenistischen Zeiten so wie heute, der Jude war also damals schon fertig, und die Griechen, unter denen und neben denen sie lebten, reagierten auf die jüdische Eigenart in der nämlichen Weise wie die heutigen ‚„Wirtsvölker‘‘. Man könnte meinen, sie reagierten, als ob auch sie an den Vorzug glaubten, den das Volk Israel für sich in Anspruch nahm. Wenn man der erklärte Liebling des gefürchteten Vaters ist, braucht man sich über die Eifersucht der Geschwister nicht zu verwundern, und wozu diese Eifersucht führen kann, zeigt sehr schön die jüdische Sage von Josef und seinen Brüdern. Der Verlauf der Weltgeschichte schien dann die jüdische Anmassung zu rechtfertigen, denn als es später Gott gefiel, der Menschheit einen Messias und: Erlöser zu senden, wählte er ihn wiederum aus dem Volke der Juden. Die anderen Völker hätten damals Anlaß gehabt, sich zu sagen: Wirklich, sie haben recht gehabt, sie sind das von Gott auserwählte Volk. Aber es geschah anstatt dessen, daß ihnen die Erlösung durch Jesus Christus nur eine Verstärkung ihres Judenhasses brachte, während die Juden selbst aus dieser zweiten Bevorzugung keinen Vorteil zogen, da sie den Erlöser nicht anerkannten.
+Man darf von einem Charakterzug der Juden ausgehen, der ihr Verhältnis zu den anderen beherrscht. Es ist kein Zweifel daran, sie haben eine besonders hohe Meinung von sich, halten sich für vornehmer, höher stehend, den anderen überlegen, von denen sie auch durch viele ihrer Sitten geschieden sind.[⁶⁵](#freud-16-07-0370) Dabei beseelt sie eine besondere Zuversicht im Leben, wie sie durch den geheimen Besitz eines kostbaren Gutes verliehen wird, eine Art von Optimismus; Fromme würden es Gottvertrauen nennen.
 
 <!-- id: freud-16-07-0370 -->
 
@@ -3255,11 +3352,24 @@ Wir kennen den Grund dieses Verhaltens und wissen, was ihr geheimer Schatz ist. 
 
 <!-- gw-pages: 212 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 288 -->
+<!-- gw-order: 287 -->
 <!-- gw-note-anchor: freud-16-07-0212 -->
+<!-- gw-note-number: 65 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0212) Die in alten Zeiten so häufige Schmähung, die Juden seien „Aussätzige‘“ (s. Manetho), hat wohl den Sinn einer Projektion: „Sie halten sich von uns so fern, als ob wir Aussätzige wären.“
+> [65)](#freud-16-07-0212) Die in alten Zeiten so häufige Schmähung, die Juden seien „Aussätzige‘“ (s. Manetho), hat wohl den Sinn einer Projektion: „Sie halten sich von uns so fern, als ob wir Aussätzige wären.“
+
+<!-- id: freud-16-07-0213 -->
+
+<a id="freud-16-07-0213"></a>
+
+<!-- gw-pages: 212,213 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 288 -->
+<!-- gw-type: body -->
+
+Wir kennen den Grund dieses Verhaltens und wissen, was ihr geheimer Schatz ist. Sie halten sich wirklich für das von Gott auserwählte Volk, glauben ihm besonders nahe zu stehen, und dies macht sie stolz und zuversichtlich. Nach guten Nachrichten benahmen sie sich schon in hellenistischen Zeiten so wie heute, der Jude war also damals schon fertig, und die Griechen, unter denen und neben denen sie lebten, reagierten auf die jüdische Eigenart in der nämlichen Weise wie die heutigen ‚„Wirtsvölker‘‘. Man könnte meinen, sie reagierten, als ob auch sie an den Vorzug glaubten, den das Volk Israel für sich in Anspruch nahm. Wenn man der erklärte Liebling des gefürchteten Vaters ist, braucht man sich über die Eifersucht der Geschwister nicht zu verwundern, und wozu diese Eifersucht führen kann, zeigt sehr schön die jüdische Sage von Josef und seinen Brüdern. Der Verlauf der Weltgeschichte schien dann die jüdische Anmassung zu rechtfertigen, denn als es später Gott gefiel, der Menschheit einen Messias und: Erlöser zu senden, wählte er ihn wiederum aus dem Volke der Juden. Die anderen Völker hätten damals Anlaß gehabt, sich zu sagen: Wirklich, sie haben recht gehabt, sie sind das von Gott auserwählte Volk. Aber es geschah anstatt dessen, daß ihnen die Erlösung durch Jesus Christus nur eine Verstärkung ihres Judenhasses brachte, während die Juden selbst aus dieser zweiten Bevorzugung keinen Vorteil zogen, da sie den Erlöser nicht anerkannten.
 
 <!-- id: freud-16-07-0214 -->
 
@@ -3303,18 +3413,7 @@ Wie ist es möglich, daß ein einzelner Mensch eine so außerordentliche Wirksam
 <!-- gw-order: 292 -->
 <!-- gw-type: body -->
 
-Das sind durchaus berechtigte Gesichtspunkte, aber sie geben uns Anlaß, an eine bedeutsame Unstimmigkeit zwischen der Einstellung unseres Denkorgans und der Einrichtung der Welt zu mahnen, die mittels unseres Denkens erfaßt werden soll. Unserem allerdings gebieterischen Kausalbedürfnis genügt es, wenn jeder Vorgang eine nachweisbare Ursache hat. In der Wirklichkeit außerhalb uns ist das aber kaum so der Fall; vielmehr scheint jedes Ereignis überdeterminiert zu sein, stellt sich als die Wirkung mehrerer konvergierender Ursachen heraus. Durch die unübersehbare Komplikation des Geschehens geschreckt, ergreift unsere Forschung Partei für den einen Zusammenhang gegen einen anderen, stellt Gegensätze auf, die nicht bestehen, nur durch die Zerreißung von umfassenderen Beziehungen entstanden sind.[¹](#freud-16-07-0371) Wenn uns also die Untersuchung eines bestimmten Falles den überragenden Einfluß einer einzelnen Persönlichkeit beweist, so braucht uns unser Gewissen nicht vorzuwerfen, daß wir mit dieser Annahme der Lehre von der Bedeutung jener allgemeinen, unpersönlichen Faktoren ins Gesicht geschlagen haben. Es ist grundsätzlich Raum für beides. Bei der Genese des Monotheismus können wir allerdings auf kein anderes äußeres Moment hinweisen als auf das bereits erwähnte, daß diese Entwicklung mit der Herstellung intimerer Beziehungen zwischen verschiedenen Nationen und dem Aufbau eines großes Reiches verknüpft ist.
-
-<!-- id: freud-16-07-0218 -->
-
-<a id="freud-16-07-0218"></a>
-
-<!-- gw-pages: 215,216 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 293 -->
-<!-- gw-type: body -->
-
-Wir wahren also dem „großen Mann‘ seine Stelle in der Kette oder vielmehr im Netzwerk der Verursachungen. Aber vielleicht wird es nicht ganz zwecklos sein zu fragen, unter welchen Bedingungen wir diesen Ehrennamen vergeben. Wir sind überrascht zu finden, daß es nicht ganz leicht ist, diese Frage zu beantworten. Eine erste Formulierung: wenn ein Mensch die Eigenschaften, die wir hochschätzen, in besonders hohem Maß besitzt, ist offenbar nach allen Richtungen unzutreffend. Schönheit z. B. und Muskelstärke, so beneidet sie auch sein mögen, geben keinen Anspruch auf „Größe“. Es müßten also geistige Qualitäten sein, psychische und intellektuelle Vorzüge. Bei letzteren kommt uns das Bedenken, daß wir einen Menschen, der ein außerordentlicher Könner auf einem bestimmten Gebiet ist, darum doch nicht ohne weiteres einen großen Mann heißen würden. Gewiß nicht einen Meister des Schachspiels oder einen Virtuosen auf einem Musikinstrument, aber auch nicht leicht einen ausgezeichneten Künstler oder Forscher. Es entspricht uns, in solchem Falle zu sagen, er sei ein großer Dichter, Maler, Mathematiker oder Physiker, ein Bahnbrecher auf dem Feld dieser oder jener Tätigkeit, aber wir halten mit der Anerkennung, er sei ein großer Mann, zurück. Wenn wir z.B. Goethe, Leonardo da Vinci, Beethoven unbedenklich für große Männer erklären, so muß uns noch etwas anderes bewegen als die Bewunderung ihrer großartigen Schöpfungen. Wären nicht grade solche Beispiele im Wege, so würde man wahrscheinlich auf die Idee kommen, der Name „ein großer Mann“ sei vorzugsweise für Männer der Tat reserviert, also Eroberer, Feldherrn, Herrscher, und anerkenne die Größe ihrer Leistung, die Stärke der Wirkung, die von ihnen ausging. Aber auch dies ist unbefriedigend und wird voll widerlegt durch unsere Verurteilung so vieler nichtswürdiger Personen, denen man doch die Wirkung auf Mit- und Nachwelt nicht bestreiten kann. Auch den Erfolg wird man nicht zum Kennzeichen der Größe wählen dürfen, wenn man an die Überzahl von großen Männern denkt, die, anstatt Erfolg zu haben, im Unglück zu Grunde gegangen sind.
+Das sind durchaus berechtigte Gesichtspunkte, aber sie geben uns Anlaß, an eine bedeutsame Unstimmigkeit zwischen der Einstellung unseres Denkorgans und der Einrichtung der Welt zu mahnen, die mittels unseres Denkens erfaßt werden soll. Unserem allerdings gebieterischen Kausalbedürfnis genügt es, wenn jeder Vorgang eine nachweisbare Ursache hat. In der Wirklichkeit außerhalb uns ist das aber kaum so der Fall; vielmehr scheint jedes Ereignis überdeterminiert zu sein, stellt sich als die Wirkung mehrerer konvergierender Ursachen heraus. Durch die unübersehbare Komplikation des Geschehens geschreckt, ergreift unsere Forschung Partei für den einen Zusammenhang gegen einen anderen, stellt Gegensätze auf, die nicht bestehen, nur durch die Zerreißung von umfassenderen Beziehungen entstanden sind.[⁶⁶](#freud-16-07-0371) Wenn uns also die Untersuchung eines bestimmten Falles den überragenden Einfluß einer einzelnen Persönlichkeit beweist, so braucht uns unser Gewissen nicht vorzuwerfen, daß wir mit dieser Annahme der Lehre von der Bedeutung jener allgemeinen, unpersönlichen Faktoren ins Gesicht geschlagen haben. Es ist grundsätzlich Raum für beides. Bei der Genese des Monotheismus können wir allerdings auf kein anderes äußeres Moment hinweisen als auf das bereits erwähnte, daß diese Entwicklung mit der Herstellung intimerer Beziehungen zwischen verschiedenen Nationen und dem Aufbau eines großes Reiches verknüpft ist.
 
 <!-- id: freud-16-07-0371 -->
 
@@ -3322,11 +3421,24 @@ Wir wahren also dem „großen Mann‘ seine Stelle in der Kette oder vielmehr i
 
 <!-- gw-pages: 215 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 294 -->
+<!-- gw-order: 293 -->
 <!-- gw-note-anchor: freud-16-07-0217 -->
+<!-- gw-note-number: 66 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0217) Ich protestiere aber gegen das Mißverständnis, als wollte ich sagen, die Welt sei so kompliziert, daß jede Behauptung, die man aufstellt, irgendwo ein Stück der Wahrheit treffen muß. Nein, unser Denken hat sich die Freiheit bewahrt, Abhängigkeiten und Zusammenhänge aufzufinden, denen nichts in der Wirklichkeit entspricht, und schätzt diese Gabe offenbar sehr hoch, da es irinerhalb wie außerhalb der Wissenschaft so reichlichen Gebrauch von ihr macht.
+> [66)](#freud-16-07-0217) Ich protestiere aber gegen das Mißverständnis, als wollte ich sagen, die Welt sei so kompliziert, daß jede Behauptung, die man aufstellt, irgendwo ein Stück der Wahrheit treffen muß. Nein, unser Denken hat sich die Freiheit bewahrt, Abhängigkeiten und Zusammenhänge aufzufinden, denen nichts in der Wirklichkeit entspricht, und schätzt diese Gabe offenbar sehr hoch, da es irinerhalb wie außerhalb der Wissenschaft so reichlichen Gebrauch von ihr macht.
+
+<!-- id: freud-16-07-0218 -->
+
+<a id="freud-16-07-0218"></a>
+
+<!-- gw-pages: 215,216 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 294 -->
+<!-- gw-type: body -->
+
+Wir wahren also dem „großen Mann‘ seine Stelle in der Kette oder vielmehr im Netzwerk der Verursachungen. Aber vielleicht wird es nicht ganz zwecklos sein zu fragen, unter welchen Bedingungen wir diesen Ehrennamen vergeben. Wir sind überrascht zu finden, daß es nicht ganz leicht ist, diese Frage zu beantworten. Eine erste Formulierung: wenn ein Mensch die Eigenschaften, die wir hochschätzen, in besonders hohem Maß besitzt, ist offenbar nach allen Richtungen unzutreffend. Schönheit z. B. und Muskelstärke, so beneidet sie auch sein mögen, geben keinen Anspruch auf „Größe“. Es müßten also geistige Qualitäten sein, psychische und intellektuelle Vorzüge. Bei letzteren kommt uns das Bedenken, daß wir einen Menschen, der ein außerordentlicher Könner auf einem bestimmten Gebiet ist, darum doch nicht ohne weiteres einen großen Mann heißen würden. Gewiß nicht einen Meister des Schachspiels oder einen Virtuosen auf einem Musikinstrument, aber auch nicht leicht einen ausgezeichneten Künstler oder Forscher. Es entspricht uns, in solchem Falle zu sagen, er sei ein großer Dichter, Maler, Mathematiker oder Physiker, ein Bahnbrecher auf dem Feld dieser oder jener Tätigkeit, aber wir halten mit der Anerkennung, er sei ein großer Mann, zurück. Wenn wir z.B. Goethe, Leonardo da Vinci, Beethoven unbedenklich für große Männer erklären, so muß uns noch etwas anderes bewegen als die Bewunderung ihrer großartigen Schöpfungen. Wären nicht grade solche Beispiele im Wege, so würde man wahrscheinlich auf die Idee kommen, der Name „ein großer Mann“ sei vorzugsweise für Männer der Tat reserviert, also Eroberer, Feldherrn, Herrscher, und anerkenne die Größe ihrer Leistung, die Stärke der Wirkung, die von ihnen ausging. Aber auch dies ist unbefriedigend und wird voll widerlegt durch unsere Verurteilung so vieler nichtswürdiger Personen, denen man doch die Wirkung auf Mit- und Nachwelt nicht bestreiten kann. Auch den Erfolg wird man nicht zum Kennzeichen der Größe wählen dürfen, wenn man an die Überzahl von großen Männern denkt, die, anstatt Erfolg zu haben, im Unglück zu Grunde gegangen sind.
 
 <!-- id: freud-16-07-0219 -->
 
@@ -3359,7 +3471,21 @@ Lassen wir es also gelten, daß der große Mann seine Mitmenschen auf zwei Wegen
 <!-- gw-order: 297 -->
 <!-- gw-type: body -->
 
-Unzweifelhaft war es ein gewaltiges Vatervorbild, das sich in der Person des Moses zu den armen jüdischen Fronarbeitern herabließ, um ihnen zu versichern, daß sie seine lieben Kinder seien. Und nicht minder überwältigend muß die Vorstellung eines einzigen, ewigen, allmächtigen Gottes auf sie gewirkt haben, dem sie nicht zu gering waren, um einen Bund mit ihnen zu schließen, und der für sie zu sorgen versprach, wenn sie seiner Verehrung treu blieben. Wahrscheinlich wurde es ihnen nicht leicht, das Bild des Mannes Moses von dem seines Gottes zu scheiden, und sie ahnten recht darin, denn Moses mag Züge seiner eigenen Person in den Charakter seines Gottes eingetragen haben wie die Zornmütigkeit und Unerbittlichkeit. Und wenn sie dann einmal diesen ihren großen Mann erschlugen, so wiederholten sie nur eine Untat, die sich in Urzeiten als Gesetz gegen den göttlichen König gerichtet hatte und die, wie wir wissen, auf ein noch älteres Vorbild zurückging.[¹](#freud-16-07-0372)
+Unzweifelhaft war es ein gewaltiges Vatervorbild, das sich in der Person des Moses zu den armen jüdischen Fronarbeitern herabließ, um ihnen zu versichern, daß sie seine lieben Kinder seien. Und nicht minder überwältigend muß die Vorstellung eines einzigen, ewigen, allmächtigen Gottes auf sie gewirkt haben, dem sie nicht zu gering waren, um einen Bund mit ihnen zu schließen, und der für sie zu sorgen versprach, wenn sie seiner Verehrung treu blieben. Wahrscheinlich wurde es ihnen nicht leicht, das Bild des Mannes Moses von dem seines Gottes zu scheiden, und sie ahnten recht darin, denn Moses mag Züge seiner eigenen Person in den Charakter seines Gottes eingetragen haben wie die Zornmütigkeit und Unerbittlichkeit. Und wenn sie dann einmal diesen ihren großen Mann erschlugen, so wiederholten sie nur eine Untat, die sich in Urzeiten als Gesetz gegen den göttlichen König gerichtet hatte und die, wie wir wissen, auf ein noch älteres Vorbild zurückging.[⁶⁷](#freud-16-07-0372)
+
+<!-- id: freud-16-07-0372 -->
+
+<a id="freud-16-07-0372"></a>
+
+<!-- gw-pages: 218 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 298 -->
+<!-- gw-note-anchor: freud-16-07-0221 -->
+<!-- gw-note-number: 67 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [67)](#freud-16-07-0221) Vgl. Frazer, l. c.
 
 <!-- id: freud-16-07-0222 -->
 
@@ -3367,7 +3493,7 @@ Unzweifelhaft war es ein gewaltiges Vatervorbild, das sich in der Person des Mos
 
 <!-- gw-pages: 218 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 298 -->
+<!-- gw-order: 299 -->
 <!-- gw-type: body -->
 
 Ist uns so auf der einen Seite die Gestalt des großen Mannes ins Göttliche gewachsen, so ist es anderseits Zeit, sich zu besinnen, daß auch der Vater einmal ein Kind gewesen war. Die große religiöse Idee, die der Mann Moses vertrat, war nach unseren Ausführungen nicht sein Eigentum; er hatte sie von seinem König Ikhnaton übernommen. Und dieser, dessen Größe als Religionsstifter unzweideutig bezeugt ist, folgte vielleicht Anregungen, die durch Vermittlung seiner Mutter oder auf anderen Wegen — aus dem näheren oder ferneren Asien — zu ihm gelangt waren.
@@ -3378,22 +3504,10 @@ Ist uns so auf der einen Seite die Gestalt des großen Mannes ins Göttliche gew
 
 <!-- gw-pages: 218,219 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 299 -->
+<!-- gw-order: 300 -->
 <!-- gw-type: body -->
 
 Weiter können wir die Verkettung nicht verfolgen, aber wenn diese ersten Stücke richtig erkannt sind, dann ist die monotheistische Idee Boomerang-artig in das Land ihrer Herkunft zurückgekommen. Es erscheint so unfruchtbar, das Verdienst eines Einzelnen um eine neue Idee feststellen zu wollen. Viele haben offenbar an ihrer Entwicklung mitgetan und Beiträge zu ihr geleistet. Anderseits wäre es offenkundiges Unrecht, die Kette der Verursachung bei Moses abzubrechen und zu vernachlässigen, was seine Nachfolger und Fortsetzer, die jüdischen Propheten, geleistet haben. Die Saat des Monotheismus war in Ägypten nicht aufgegangen. Dasselbe hätte in Israel geschehen können, nachdem das Volk die beschwerliche und anspruchsvolle Religion abgeschüttelt hatte. Aber aus dem jüdischen Volk erhoben sich immer wieder Männer, die die verblassende Tradition auffrischten, die Mahnungen und Anforderungen Moses’ erneuerten und nicht rasteten, ehe das Verlorene wiederhergestellt war. In der stetigen Bemühung von Jahrhunderten und endlich durch zwei große Reformen, die eine vor, die andere nach dem babylonischen Exil, vollzog sich die Verwandlung des Volksgottes Jahve in den Gott, dessen Verehrung Moses den Juden aufgedrängt hatte. Und es ist der Beweis einer besonderen psychischen Eignung in der Masse, die zum jüdischen Volk geworden war, wenn sie so viele Personen hervorbringen konnte, die bereit waren, die Beschwerden der Moses-Religion auf sich zu nehmen, für den Lohn des Auserwähltseins und vielleicht noch andere Prämien von ähnlichem Rang.
-
-<!-- id: freud-16-07-0372 -->
-
-<a id="freud-16-07-0372"></a>
-
-<!-- gw-pages: 218 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 300 -->
-<!-- gw-note-anchor: freud-16-07-0221 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-16-07-0221) Vgl. Frazer, l. c.
 
 <!-- id: freud-16-07-0224 -->
 
@@ -3734,18 +3848,7 @@ Es gibt nun eine Menge ähnlicher Vorgänge unter denen, die uns die analytische
 <!-- gw-order: 331 -->
 <!-- gw-type: body -->
 
-Es ist längst Gemeingut geworden, daß die Erlebnisse der ersten fünf Jahre einen bestimmenden Einfluß auf das Leben nehmen, dem sich nichts Späteres widersetzen kann. Über die Art, wie sich diese frühen Eindrücke gegen alle Einwirkungen reiferer Lebenszeiten behaupten, wäre viel Wissenwertes zu sagen, das nicht hierher gehört. Weniger bekannt dürfte aber sein, daß die stärkste zwangsartige Beeinflussung von jenen Eindrücken herrührt, die das Kind zu einer Zeit treffen, da wir seinen psychischen Apparat für noch nicht vollkommen aufnahmefähig halten müssen. An der Tatsache selbst ist nicht zu zweifeln, sie ist so befremdend, daß wir uns ihr Verständnis durch den Vergleich mit einer photographischen Aufnahme erleichtern dürfen, die nach einem beliebigen Aufschub entwickelt und in ein Bild verwandelt werden mag. Immerhin weist man gern darauf hin, daß ein phantasievoller Dichter mit der Poeten gestatteten Kühnheit diese unsere unbequeme Entdeckung vorweggenommen hat. E. T. A. Hoffmann pflegte den Reichtum an Gestalten, die sich ihm für seine Dichtungen zur Verfügung stellten, auf den Wechsel der Bilder und Eindrücke während einer wochenlangen Reise im Postwagen zurückzuführen, die er noch als Säugling an der Mutterbrust erlebt hatte. Was die Kinder im Alter von zwei Jahren erlebt und nicht verstanden haben, brauchen sie außer in Träumen nie zu erinnern. Erst durch eine psychoanalytische Behandlung kann es ihnen bekannt werden, aber es bricht zu irgend einer späteren Zeit mit Zwangsimpulsen in ihr Leben ein, dirigiert ihre Handlungen, drängt ihnen Sympathien und Antipathien auf, entscheidet oft genug über ihre Liebeswahl, die so häufig rationell nicht zu begründen ist. Es ist nicht zu verkennen, in welchen zwei Punkten diese Tatsachen unser Problem berühren. Erstens in der Entlegenheit der Zeit,[¹](#freud-16-07-0375) die hier als das eigentlich maßgebende Moment erkannt wird, z. B. in dem besonderen Zustand der Erinnerung, die wir bei diesen Kindheitserlebnissen als „unbewußt‘‘ klassifizieren. Wir erwarten hierin eine Analogie mit dem Zustand zu finden, den wir der Tradition im Seelenleben des Volkes zuschreiben möchten. Freilich war es nicht leicht, die Vorstellung des Unbewußten in die Massenpsychologie einzutragen.
-
-<!-- id: freud-16-07-0254 -->
-
-<a id="freud-16-07-0254"></a>
-
-<!-- gw-pages: 235,236 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 332 -->
-<!-- gw-type: body -->
-
-Regelmäßige Beiträge zu den von uns gesuchten Phänomenen bringen die Mechanismen, die zur Neurosenbildung führen. Auch hier fallen die maßgebenden Ereignisse in frühen Kinderzeiten vor, aber der Akzent ruht dabei nicht auf der Zeit, sondern auf dem Vorgang, der dem Ereignis entgegentritt, auf der Reaktion gegen dasselbe. In schematischer Darstellung kann man sagen: Als Folge des Erlebnisses erhebt sich ein Triebanspruch, der nach Befriedigung verlangt. Das Ich verweigert diese Befriedigung, entweder weil es durch die Größe des Anspruchs gelähmt wird oder weil es in ihm eine Gefahr erkennt. Die erstere dieser Begründungen ist die ursprünglichere, beide laufen auf die Vermeidung einer Gefahrsituation hinaus. Das Ich erwehrt sich der Gefahr durch den Prozeß der Verdrängung. Die Triebregung wird irgendwie gehemmt, der Anlaß mit den zugehörigen Wahrnehmungen und Vorstellungen vergessen. Damit ist aber der Prozeß nicht abgeschlossen, der Trieb hat entweder seine Stärke behalten oder er sammelt sie wieder oder er wird durch einen neuen Anlaß wieder geweckt. Er erneuert dann seinen Anspruch, und da ihm der Weg zur normalen Befriedigung durch das, was wir die Verdrängungsnarbe nennen können, verschlossen bleibt, bahnt er sich irgendwo an einer schwachen Stelle einen anderen Weg zu einer sogenannten Ersatzbefriedigung, die nun als Symptom zum Vorschein kommt, ohne die Einwilligung, aber auch ohne das Verständnis des Ichs. Alle Phänomene der Symptombildung können mit gutem Recht als „Wiederkehr des Verdrängten‘‘ beschrieben werden. Ihr auszeichnender Charakter ist aber die weitgehende Entstellung, die das Wiederkehrende im Vergleich zum Ursprünglichen erfahren hat. Vielleicht wird man meinen, daß wir uns mit der letzten Gruppe von Tatsachen zu weit von der Ähnlichkeit mit der Tradition entfernt haben. Aber es soll uns nicht gereuen, wenn wir damit in die Nähe der Probleme des Triebverzichts gekommen sind.
+Es ist längst Gemeingut geworden, daß die Erlebnisse der ersten fünf Jahre einen bestimmenden Einfluß auf das Leben nehmen, dem sich nichts Späteres widersetzen kann. Über die Art, wie sich diese frühen Eindrücke gegen alle Einwirkungen reiferer Lebenszeiten behaupten, wäre viel Wissenwertes zu sagen, das nicht hierher gehört. Weniger bekannt dürfte aber sein, daß die stärkste zwangsartige Beeinflussung von jenen Eindrücken herrührt, die das Kind zu einer Zeit treffen, da wir seinen psychischen Apparat für noch nicht vollkommen aufnahmefähig halten müssen. An der Tatsache selbst ist nicht zu zweifeln, sie ist so befremdend, daß wir uns ihr Verständnis durch den Vergleich mit einer photographischen Aufnahme erleichtern dürfen, die nach einem beliebigen Aufschub entwickelt und in ein Bild verwandelt werden mag. Immerhin weist man gern darauf hin, daß ein phantasievoller Dichter mit der Poeten gestatteten Kühnheit diese unsere unbequeme Entdeckung vorweggenommen hat. E. T. A. Hoffmann pflegte den Reichtum an Gestalten, die sich ihm für seine Dichtungen zur Verfügung stellten, auf den Wechsel der Bilder und Eindrücke während einer wochenlangen Reise im Postwagen zurückzuführen, die er noch als Säugling an der Mutterbrust erlebt hatte. Was die Kinder im Alter von zwei Jahren erlebt und nicht verstanden haben, brauchen sie außer in Träumen nie zu erinnern. Erst durch eine psychoanalytische Behandlung kann es ihnen bekannt werden, aber es bricht zu irgend einer späteren Zeit mit Zwangsimpulsen in ihr Leben ein, dirigiert ihre Handlungen, drängt ihnen Sympathien und Antipathien auf, entscheidet oft genug über ihre Liebeswahl, die so häufig rationell nicht zu begründen ist. Es ist nicht zu verkennen, in welchen zwei Punkten diese Tatsachen unser Problem berühren. Erstens in der Entlegenheit der Zeit,[⁶⁸](#freud-16-07-0375) die hier als das eigentlich maßgebende Moment erkannt wird, z. B. in dem besonderen Zustand der Erinnerung, die wir bei diesen Kindheitserlebnissen als „unbewußt‘‘ klassifizieren. Wir erwarten hierin eine Analogie mit dem Zustand zu finden, den wir der Tradition im Seelenleben des Volkes zuschreiben möchten. Freilich war es nicht leicht, die Vorstellung des Unbewußten in die Massenpsychologie einzutragen.
 
 <!-- id: freud-16-07-0375 -->
 
@@ -3753,11 +3856,24 @@ Regelmäßige Beiträge zu den von uns gesuchten Phänomenen bringen die Mechani
 
 <!-- gw-pages: 235 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 333 -->
+<!-- gw-order: 332 -->
 <!-- gw-note-anchor: freud-16-07-0253 -->
+<!-- gw-note-number: 68 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-16-07-0253) Auch hierin darf ein Dichter das Wort haben. Um seine Bindung zu erklären, erfindet er: Du warst in abgelebten Zeiten meine Schwester oder meine Frau. (Goethe, Bd. IV der Weimarer Ausgabe, S. 97.)
+> [68)](#freud-16-07-0253) Auch hierin darf ein Dichter das Wort haben. Um seine Bindung zu erklären, erfindet er: Du warst in abgelebten Zeiten meine Schwester oder meine Frau. (Goethe, Bd. IV der Weimarer Ausgabe, S. 97.)
+
+<!-- id: freud-16-07-0254 -->
+
+<a id="freud-16-07-0254"></a>
+
+<!-- gw-pages: 235,236 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 333 -->
+<!-- gw-type: body -->
+
+Regelmäßige Beiträge zu den von uns gesuchten Phänomenen bringen die Mechanismen, die zur Neurosenbildung führen. Auch hier fallen die maßgebenden Ereignisse in frühen Kinderzeiten vor, aber der Akzent ruht dabei nicht auf der Zeit, sondern auf dem Vorgang, der dem Ereignis entgegentritt, auf der Reaktion gegen dasselbe. In schematischer Darstellung kann man sagen: Als Folge des Erlebnisses erhebt sich ein Triebanspruch, der nach Befriedigung verlangt. Das Ich verweigert diese Befriedigung, entweder weil es durch die Größe des Anspruchs gelähmt wird oder weil es in ihm eine Gefahr erkennt. Die erstere dieser Begründungen ist die ursprünglichere, beide laufen auf die Vermeidung einer Gefahrsituation hinaus. Das Ich erwehrt sich der Gefahr durch den Prozeß der Verdrängung. Die Triebregung wird irgendwie gehemmt, der Anlaß mit den zugehörigen Wahrnehmungen und Vorstellungen vergessen. Damit ist aber der Prozeß nicht abgeschlossen, der Trieb hat entweder seine Stärke behalten oder er sammelt sie wieder oder er wird durch einen neuen Anlaß wieder geweckt. Er erneuert dann seinen Anspruch, und da ihm der Weg zur normalen Befriedigung durch das, was wir die Verdrängungsnarbe nennen können, verschlossen bleibt, bahnt er sich irgendwo an einer schwachen Stelle einen anderen Weg zu einer sogenannten Ersatzbefriedigung, die nun als Symptom zum Vorschein kommt, ohne die Einwilligung, aber auch ohne das Verständnis des Ichs. Alle Phänomene der Symptombildung können mit gutem Recht als „Wiederkehr des Verdrängten‘‘ beschrieben werden. Ihr auszeichnender Charakter ist aber die weitgehende Entstellung, die das Wiederkehrende im Vergleich zum Ursprünglichen erfahren hat. Vielleicht wird man meinen, daß wir uns mit der letzten Gruppe von Tatsachen zu weit von der Ähnlichkeit mit der Tradition entfernt haben. Aber es soll uns nicht gereuen, wenn wir damit in die Nähe der Probleme des Triebverzichts gekommen sind.
 
 <!-- id: freud-16-07-0255 -->
 

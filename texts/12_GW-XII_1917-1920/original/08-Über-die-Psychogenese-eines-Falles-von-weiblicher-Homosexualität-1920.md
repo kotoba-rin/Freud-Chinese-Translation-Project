@@ -218,6 +218,8 @@ Auf eine so weitschweifige Einleitung kann ich nur eine ganz knappe und übersic
 <!-- gw-status: read -->
 <!-- gw-order: 19 -->
 <!-- gw-note-anchor: freud-12-08-0018 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
 > [1)](#freud-12-08-0018) Ich sehe in der Einführung des Terminus „Elektrakomplex“ keinen Fortschritt oder Vorteil und möchte denselben nicht befürworten.
@@ -264,18 +266,7 @@ Der Zusammenhang, den ich nun im folgenden aufdecken werde, ist kein Produkt mei
 <!-- gw-order: 23 -->
 <!-- gw-type: body -->
 
-Die Analyse ließ unzweideutig erkennen, daß die geliebte Dame ein Ersatz für die — Mutter war. Nun war diese selbst allerdings keine Mutter, aber sie war auch nicht die erste Liebe des Mädchens gewesen. Die ersten Objekte ihrer Neigung seit der Geburt des letzten Bruders waren wirklich Mütter, Frauen zwischen dreißig und fünfunddreißig Jahren, die sie mit ihren Kindern in der Sommerfrische oder im Familienverkehr der Großstadt kennen lernte. Die Bedingung der Mütterlichkeit wurde später fallen gelassen, weil sie sich mit einer anderen, die immer gewichtiger wurde, in der Realität nicht gut vertrug. Die besonders intensive Bindung an die letzte Geliebte, die „Dame“, hatte noch einen anderen Grund, den das Mädchen eines Tages ohne Mühe auffand. Sie wurde durch die schlanke Erscheinung, die strenge Schönheit und das rauhe Wesen der Dame an ihren eigenen, etwas älteren Bruder gemahnt. Das endlich gewählte Objekt entsprach also nicht nur ihrem Frauen-, sondern auch ihrem Männerideal, es vereinigte die Befriedigung der homosexuellen Wunschrichtung mit jener der heterosexuellen. Bekanntlich hat die Analyse männlicher Homosexueller in zahlreichen Fällen das nämliche Zusammentreffen gezeigt, ein Wink, sich Wesen und Entstehung der Inversion nicht allzu einfach vorzustellen und die durchgängige Bisexualität des Menschen nicht aus dem Auge zu verlieren.[¹](#freud-12-08-0052)
-
-<!-- id: freud-12-08-0023 -->
-
-<a id="freud-12-08-0023"></a>
-
-<!-- gw-pages: 283,284 -->
-<!-- gw-status: read -->
-<!-- gw-order: 24 -->
-<!-- gw-type: body -->
-
-Wie soll man es aber verstehen, daß das Mädchen gerade durch die Geburt eines späten Kindes, als sie selbst schon reif geworden war und eigene starke Wünsche hatte, bewogen wurde, ihre leidenschaftliche Zärtlichkeit der Gebärerin dieses Kindes, ihrer eigenen Mutter, zuzuwenden und an einer Vertreterin der Mutter zum Ausdruck zu bringen? Nach allem, was man sonst weiß, hätte man das Gegenteil erwarten sollen. Die Mütter pflegen sich unter solchen Umständen vor ihren beinahe heiratsfähigen Töchtern zu genieren, die Töchter haben für die Mutter ein aus Mitleid, Verachtung und Neid gemischtes Gefühl bereit, das nichts dazu beiträgt, die Zärtlichkeit für die Mutter zu steigern. Das Mädchen unserer Beobachtung hatte überhaupt wenig Grund, für ihre Mutter zärtlich zu empfinden. Der selbst noch jugendlichen Frau war diese rasch erblühte Tochter eine unbequeme Konkurrentin, sie setzte sie hinter den Knaben zurück, schränkte ihre Selbständigkeit möglichst ein und wachte besonders eifrig darüber, daß sie dem Vater ferne blieb. Ein Bedürfnis nach einer liebenswürdigeren Mutter mag also bei dem Mädchen von jeher gerechtfertigt gewesen sein; warum es aber damals und in Gestalt einer verzehrenden Leidenschaft aufflackerte, ist nicht begreiflich.
+Die Analyse ließ unzweideutig erkennen, daß die geliebte Dame ein Ersatz für die — Mutter war. Nun war diese selbst allerdings keine Mutter, aber sie war auch nicht die erste Liebe des Mädchens gewesen. Die ersten Objekte ihrer Neigung seit der Geburt des letzten Bruders waren wirklich Mütter, Frauen zwischen dreißig und fünfunddreißig Jahren, die sie mit ihren Kindern in der Sommerfrische oder im Familienverkehr der Großstadt kennen lernte. Die Bedingung der Mütterlichkeit wurde später fallen gelassen, weil sie sich mit einer anderen, die immer gewichtiger wurde, in der Realität nicht gut vertrug. Die besonders intensive Bindung an die letzte Geliebte, die „Dame“, hatte noch einen anderen Grund, den das Mädchen eines Tages ohne Mühe auffand. Sie wurde durch die schlanke Erscheinung, die strenge Schönheit und das rauhe Wesen der Dame an ihren eigenen, etwas älteren Bruder gemahnt. Das endlich gewählte Objekt entsprach also nicht nur ihrem Frauen-, sondern auch ihrem Männerideal, es vereinigte die Befriedigung der homosexuellen Wunschrichtung mit jener der heterosexuellen. Bekanntlich hat die Analyse männlicher Homosexueller in zahlreichen Fällen das nämliche Zusammentreffen gezeigt, ein Wink, sich Wesen und Entstehung der Inversion nicht allzu einfach vorzustellen und die durchgängige Bisexualität des Menschen nicht aus dem Auge zu verlieren.[²](#freud-12-08-0052)
 
 <!-- id: freud-12-08-0052 -->
 
@@ -283,11 +274,24 @@ Wie soll man es aber verstehen, daß das Mädchen gerade durch die Geburt eines 
 
 <!-- gw-pages: 283 -->
 <!-- gw-status: read -->
-<!-- gw-order: 25 -->
+<!-- gw-order: 24 -->
 <!-- gw-note-anchor: freud-12-08-0022 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-08-0022) Vgl. I. Sadger: Jahresbericht über sexuelle Perversionen. Jahrbuch der Psychoanalyse, VI, 1914 und a. a. O.
+> [2)](#freud-12-08-0022) Vgl. I. Sadger: Jahresbericht über sexuelle Perversionen. Jahrbuch der Psychoanalyse, VI, 1914 und a. a. O.
+
+<!-- id: freud-12-08-0023 -->
+
+<a id="freud-12-08-0023"></a>
+
+<!-- gw-pages: 283,284 -->
+<!-- gw-status: read -->
+<!-- gw-order: 25 -->
+<!-- gw-type: body -->
+
+Wie soll man es aber verstehen, daß das Mädchen gerade durch die Geburt eines späten Kindes, als sie selbst schon reif geworden war und eigene starke Wünsche hatte, bewogen wurde, ihre leidenschaftliche Zärtlichkeit der Gebärerin dieses Kindes, ihrer eigenen Mutter, zuzuwenden und an einer Vertreterin der Mutter zum Ausdruck zu bringen? Nach allem, was man sonst weiß, hätte man das Gegenteil erwarten sollen. Die Mütter pflegen sich unter solchen Umständen vor ihren beinahe heiratsfähigen Töchtern zu genieren, die Töchter haben für die Mutter ein aus Mitleid, Verachtung und Neid gemischtes Gefühl bereit, das nichts dazu beiträgt, die Zärtlichkeit für die Mutter zu steigern. Das Mädchen unserer Beobachtung hatte überhaupt wenig Grund, für ihre Mutter zärtlich zu empfinden. Der selbst noch jugendlichen Frau war diese rasch erblühte Tochter eine unbequeme Konkurrentin, sie setzte sie hinter den Knaben zurück, schränkte ihre Selbständigkeit möglichst ein und wachte besonders eifrig darüber, daß sie dem Vater ferne blieb. Ein Bedürfnis nach einer liebenswürdigeren Mutter mag also bei dem Mädchen von jeher gerechtfertigt gewesen sein; warum es aber damals und in Gestalt einer verzehrenden Leidenschaft aufflackerte, ist nicht begreiflich.
 
 <!-- id: freud-12-08-0024 -->
 
@@ -320,18 +324,7 @@ Sie benahm sich dabei ganz ähnlich wie viele Männer, die nach einer ersten pei
 <!-- gw-order: 28 -->
 <!-- gw-type: body -->
 
-Unser Mädchen hatte also nach jener Enttäuschung den Wunsch nach dem Kinde, die Liebe zum Manne und die weibliche Rolle überhaupt von sich gewiesen. Und nun hätte offenbar sehr Verschiedenartiges geschehen können; was wirklich geschah, war das Extremste. Sie wandelte sich zum Manne um und nahm die Mutter an Stelle des Vaters zum Liebesobjekt.[¹](#freud-12-08-0053) Ihre Beziehung zur Mutter war sicherlich von Anfang an ambivalent gewesen, es gelang leicht, die frühere Liebe zur Mutter wiederzubeleben und mit ihrer Hilfe die gegenwärtige Feindseligkeit gegen die Mutter zur Überkompensation zu bringen. Da mit der realen Mutter wenig anzufangen war, ergab sich aus der geschilderten Gefühlsumsetzung das Suchen nach einem Mutterersatz, an dem man mit leidenschaftlicher Zärtlichkeit hängen konnte.[²](#freud-12-08-0054)
-
-<!-- id: freud-12-08-0027 -->
-
-<a id="freud-12-08-0027"></a>
-
-<!-- gw-pages: 285,286 -->
-<!-- gw-status: read -->
-<!-- gw-order: 29 -->
-<!-- gw-type: body -->
-
-Ein praktisches Motiv aus ihren realen Beziehungen zur Mutter kam als „Krankheitsgewinn“ noch hinzu. Die Mutter legte selbst noch Wert darauf, von Männern hofiert und gefeiert zu werden. Wenn sie also homosexuell wurde, der Mutter die Männer überließ, ihr sozusagen „auswich“, räumte sie etwas aus dem Wege, was bisher an der Mißgunst der Mutter Schuld getragen hatte.[¹](#freud-12-08-0055)
+Unser Mädchen hatte also nach jener Enttäuschung den Wunsch nach dem Kinde, die Liebe zum Manne und die weibliche Rolle überhaupt von sich gewiesen. Und nun hätte offenbar sehr Verschiedenartiges geschehen können; was wirklich geschah, war das Extremste. Sie wandelte sich zum Manne um und nahm die Mutter an Stelle des Vaters zum Liebesobjekt.[³](#freud-12-08-0053) Ihre Beziehung zur Mutter war sicherlich von Anfang an ambivalent gewesen, es gelang leicht, die frühere Liebe zur Mutter wiederzubeleben und mit ihrer Hilfe die gegenwärtige Feindseligkeit gegen die Mutter zur Überkompensation zu bringen. Da mit der realen Mutter wenig anzufangen war, ergab sich aus der geschilderten Gefühlsumsetzung das Suchen nach einem Mutterersatz, an dem man mit leidenschaftlicher Zärtlichkeit hängen konnte.[⁴](#freud-12-08-0054)
 
 <!-- id: freud-12-08-0053 -->
 
@@ -339,11 +332,13 @@ Ein praktisches Motiv aus ihren realen Beziehungen zur Mutter kam als „Krankhe
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: read -->
-<!-- gw-order: 30 -->
+<!-- gw-order: 29 -->
 <!-- gw-note-anchor: freud-12-08-0026 -->
+<!-- gw-note-number: 3 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-08-0026) Es ist gar nicht so selten, daß man eine Liebesbeziehung dadurch abbricht, daß man sich selbst mit dem Objekt derselben identifiziert, was einer Art von Regression zum Narzißmus entspricht. Nachdem dies erfolgt ist, kann man bei neuerlicher Objektwahl leicht das dem früheren entgegengesetzte Geschlecht mit seiner Libido besetzen.
+> [3)](#freud-12-08-0026) Es ist gar nicht so selten, daß man eine Liebesbeziehung dadurch abbricht, daß man sich selbst mit dem Objekt derselben identifiziert, was einer Art von Regression zum Narzißmus entspricht. Nachdem dies erfolgt ist, kann man bei neuerlicher Objektwahl leicht das dem früheren entgegengesetzte Geschlecht mit seiner Libido besetzen.
 
 <!-- id: freud-12-08-0054 -->
 
@@ -351,22 +346,24 @@ Ein praktisches Motiv aus ihren realen Beziehungen zur Mutter kam als „Krankhe
 
 <!-- gw-pages: 285 -->
 <!-- gw-status: read -->
-<!-- gw-order: 31 -->
+<!-- gw-order: 30 -->
 <!-- gw-note-anchor: freud-12-08-0026 -->
+<!-- gw-note-number: 4 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-08-0026) Die hier beschriebenen Verschiebungen der Libido sind gewiß jedem Analytiker aus der Erforschung der Anamnesen von Neurotikern bekannt. Nur fallen sie bei diesen letzteren im zarten Kindesalter, zur Zeit der Frühblüte des Liebeslebens vor, bei unserem ganz und gar nicht neurotischen Mädchen vollziehen sie sich in den ersten Jahren nach der Pubertät, übrigens gleichfalls völlig unbewußt. Ob dieses zeitliche Moment sich nicht einstmals als sehr bedeutsam herausstellen wird?
+> [4)](#freud-12-08-0026) Die hier beschriebenen Verschiebungen der Libido sind gewiß jedem Analytiker aus der Erforschung der Anamnesen von Neurotikern bekannt. Nur fallen sie bei diesen letzteren im zarten Kindesalter, zur Zeit der Frühblüte des Liebeslebens vor, bei unserem ganz und gar nicht neurotischen Mädchen vollziehen sie sich in den ersten Jahren nach der Pubertät, übrigens gleichfalls völlig unbewußt. Ob dieses zeitliche Moment sich nicht einstmals als sehr bedeutsam herausstellen wird?
 
-<!-- id: freud-12-08-0028 -->
+<!-- id: freud-12-08-0027 -->
 
-<a id="freud-12-08-0028"></a>
+<a id="freud-12-08-0027"></a>
 
-<!-- gw-pages: 286,287 -->
+<!-- gw-pages: 285,286 -->
 <!-- gw-status: read -->
-<!-- gw-order: 32 -->
+<!-- gw-order: 31 -->
 <!-- gw-type: body -->
 
-Die so gewonnene Libidoeinstellung wurde nun gefestigt, als das Mädchen merkte, wie unangenehm sie dem Vater war. Seit jener ersten Züchtigung wegen einer allzu zärtlichen Annäherung an eine Frau wußte sie, womit sie den Vater kränken, und wie sie sich an ihm rächen konnte. Sie blieb jetzt homosexuell aus Trotz gegen den Vater. Sie machte sich auch kein Gewissen daraus, ihn auf jede Weise zu hintergehen und zu belügen. Gegen die Mutter war sie ja nur so weit unaufrichtig, als es nötig war, damit der Vater nichts erfahre. Ich hatte den Eindruck, daß sie nach dem Grundsatz der Talion handelte: Hast du mich betrogen, so mußt du es dir gefallen lassen, daß ich auch dich betrüge. Auch die auffälligen Unvorsichtigkeiten des sonst raffiniert klugen Mädchens kann ich nicht anders beurteilen. Der Vater mußte doch gelegentlich von ihrem Umgang mit der Dame erfahren, sonst wäre ihr die Rachebefriedigung, die ihr die dringendste war, entgangen. So sorgte sie dafür, indem sie sich mit der Angebeteten öffentlich zeigte, in den Straßen nahe dem Geschäftslokal des Vaters spazieren ging und dergleichen. Auch diese Ungeschicklichkeiten geschahen nicht absichtslos. Es ist übrigens merkwürdig, daß beide Eltern sich so benahmen, als ob sie die geheime Psychologie der Tochter verstünden. Die Mutter zeigte sich tolerant, als ob sie das Ausweichen der Tochter als Gefälligkeit würdigte, der Vater raste, als fühlte er die gegen seine Person gerichtete Racheabsicht.
+Ein praktisches Motiv aus ihren realen Beziehungen zur Mutter kam als „Krankheitsgewinn“ noch hinzu. Die Mutter legte selbst noch Wert darauf, von Männern hofiert und gefeiert zu werden. Wenn sie also homosexuell wurde, der Mutter die Männer überließ, ihr sozusagen „auswich“, räumte sie etwas aus dem Wege, was bisher an der Mißgunst der Mutter Schuld getragen hatte.[⁵](#freud-12-08-0055)
 
 <!-- id: freud-12-08-0055 -->
 
@@ -374,11 +371,24 @@ Die so gewonnene Libidoeinstellung wurde nun gefestigt, als das Mädchen merkte,
 
 <!-- gw-pages: 286 -->
 <!-- gw-status: read -->
-<!-- gw-order: 33 -->
+<!-- gw-order: 32 -->
 <!-- gw-note-anchor: freud-12-08-0027 -->
+<!-- gw-note-number: 5 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-08-0027) Da ein solches Ausweichen bisher unter den Ursachen der Homosexualität wie im Mechanismus der Libidofixierung überhaupt keine Erwähnung gefunden hat, will ich eine ähnliche analytische Beobachtung hier anschließen, die durch einen besonderen Umstand interessant ist. Ich habe einst zwei Zwillingsbrüder kennen gelernt, die beide mit starken libidinösen Impulsen begabt waren. Der eine von ihnen hatte viel Glück bei Frauen und ließ sich in ungezählte Verhältnisse mit Frauen und Mädchen ein. Der andere war zuerst auf demselben Wege, aber dann wurde es ihm unangenehm, dem Bruder ins Gehege zu kommen, infolge seiner Ähnlichkeit bei intimen Anlässen mit ihm verwechselt zu werden, und er half sich dadurch, daß er homosexuell wurde. Er überließ dem Bruder die Frauen und war ihm so „ausgewichen“. Ein andermal behandelte ich einen jüngeren Mann, Künstler und unverkennbar bisexuell angelegt, bei dem sich die Homosexualität gleichzeitig mit einer Arbeitsstörung durchgesetzt hatte. Er floh in einem die Frauen und sein Werk. Die Analyse, die ihn zu beiden zurückführen konnte, wies die Scheu vor dem Vater als das mächtigste psychische Motiv für beide Störungen, eigentlich Entsagungen, nach. In seiner Vorstellung gehörten alle Frauen dem Vater, und er flüchtete zu den Männern aus Ergebenheit, um dem Konflikt mit dem Vater auszuweichen. Solche Motivierung der homosexuellen Objektwahl muß sich häufiger finden lassen; in den Urzeiten des Menschengeschlechts war es wohl so, daß alle Frauen dem Vater und Oberhaupt der Urhorde gehörten. — Bei Geschwistern, die nicht Zwillinge sind, spielt solches Ausweichen auch auf anderen Gebieten als dem der Liebeswahl eine große Rolle. Der ältere Bruder pflegt z. B. Musik und findet dafür Anerkennung, der jüngere, musikalisch weit begabter, bricht trotz seiner Sehnsucht danach das Musikstudium bald ab und ist nicht mehr zu bewegen, ein Instrument zu berühren. Es ist dies ein einzelnes Beispiel für ein sehr häufiges Vorkommen, und die Untersuchung der Motive, die zum Ausweichen anstatt zur Aufnahme der Konkurrenz führen, deckt sehr komplizierte psychische Bedingungen auf.
+> [5)](#freud-12-08-0027) Da ein solches Ausweichen bisher unter den Ursachen der Homosexualität wie im Mechanismus der Libidofixierung überhaupt keine Erwähnung gefunden hat, will ich eine ähnliche analytische Beobachtung hier anschließen, die durch einen besonderen Umstand interessant ist. Ich habe einst zwei Zwillingsbrüder kennen gelernt, die beide mit starken libidinösen Impulsen begabt waren. Der eine von ihnen hatte viel Glück bei Frauen und ließ sich in ungezählte Verhältnisse mit Frauen und Mädchen ein. Der andere war zuerst auf demselben Wege, aber dann wurde es ihm unangenehm, dem Bruder ins Gehege zu kommen, infolge seiner Ähnlichkeit bei intimen Anlässen mit ihm verwechselt zu werden, und er half sich dadurch, daß er homosexuell wurde. Er überließ dem Bruder die Frauen und war ihm so „ausgewichen“. Ein andermal behandelte ich einen jüngeren Mann, Künstler und unverkennbar bisexuell angelegt, bei dem sich die Homosexualität gleichzeitig mit einer Arbeitsstörung durchgesetzt hatte. Er floh in einem die Frauen und sein Werk. Die Analyse, die ihn zu beiden zurückführen konnte, wies die Scheu vor dem Vater als das mächtigste psychische Motiv für beide Störungen, eigentlich Entsagungen, nach. In seiner Vorstellung gehörten alle Frauen dem Vater, und er flüchtete zu den Männern aus Ergebenheit, um dem Konflikt mit dem Vater auszuweichen. Solche Motivierung der homosexuellen Objektwahl muß sich häufiger finden lassen; in den Urzeiten des Menschengeschlechts war es wohl so, daß alle Frauen dem Vater und Oberhaupt der Urhorde gehörten. — Bei Geschwistern, die nicht Zwillinge sind, spielt solches Ausweichen auch auf anderen Gebieten als dem der Liebeswahl eine große Rolle. Der ältere Bruder pflegt z. B. Musik und findet dafür Anerkennung, der jüngere, musikalisch weit begabter, bricht trotz seiner Sehnsucht danach das Musikstudium bald ab und ist nicht mehr zu bewegen, ein Instrument zu berühren. Es ist dies ein einzelnes Beispiel für ein sehr häufiges Vorkommen, und die Untersuchung der Motive, die zum Ausweichen anstatt zur Aufnahme der Konkurrenz führen, deckt sehr komplizierte psychische Bedingungen auf.
+
+<!-- id: freud-12-08-0028 -->
+
+<a id="freud-12-08-0028"></a>
+
+<!-- gw-pages: 286,287 -->
+<!-- gw-status: read -->
+<!-- gw-order: 33 -->
+<!-- gw-type: body -->
+
+Die so gewonnene Libidoeinstellung wurde nun gefestigt, als das Mädchen merkte, wie unangenehm sie dem Vater war. Seit jener ersten Züchtigung wegen einer allzu zärtlichen Annäherung an eine Frau wußte sie, womit sie den Vater kränken, und wie sie sich an ihm rächen konnte. Sie blieb jetzt homosexuell aus Trotz gegen den Vater. Sie machte sich auch kein Gewissen daraus, ihn auf jede Weise zu hintergehen und zu belügen. Gegen die Mutter war sie ja nur so weit unaufrichtig, als es nötig war, damit der Vater nichts erfahre. Ich hatte den Eindruck, daß sie nach dem Grundsatz der Talion handelte: Hast du mich betrogen, so mußt du es dir gefallen lassen, daß ich auch dich betrüge. Auch die auffälligen Unvorsichtigkeiten des sonst raffiniert klugen Mädchens kann ich nicht anders beurteilen. Der Vater mußte doch gelegentlich von ihrem Umgang mit der Dame erfahren, sonst wäre ihr die Rachebefriedigung, die ihr die dringendste war, entgangen. So sorgte sie dafür, indem sie sich mit der Angebeteten öffentlich zeigte, in den Straßen nahe dem Geschäftslokal des Vaters spazieren ging und dergleichen. Auch diese Ungeschicklichkeiten geschahen nicht absichtslos. Es ist übrigens merkwürdig, daß beide Eltern sich so benahmen, als ob sie die geheime Psychologie der Tochter verstünden. Die Mutter zeigte sich tolerant, als ob sie das Ausweichen der Tochter als Gefälligkeit würdigte, der Vater raste, als fühlte er die gegen seine Person gerichtete Racheabsicht.
 
 <!-- id: freud-12-08-0029 -->
 
@@ -422,7 +432,7 @@ Die lineare Darstellung eignet sich wenig zur Beschreibung der verschlungenen un
 <!-- gw-order: 37 -->
 <!-- gw-type: body -->
 
-Ich habe erwähnt, daß das Mädchen in ihrem Verhältnis zur verehrten Dame den männlichen Typus der Liebe annahm. Ihre Demut und zärtliche Anspruchslosigkeit, „che poco spera e nulla chiede“, die Seligkeit, wenn ihr gestattet wurde, die Dame ein Stück weit zu begleiten und ihr beim Abschied die Hand zu küssen, die Freude, wenn sie sie als schön rühmen hörte, während die Anerkennung ihrer eigenen Schönheit von fremder Seite ihr gar nichts bedeutete, ihre Pilgerbesuche nach Örtlichkeiten, wo die Geliebte sich vorher einmal aufgehalten hatte, das Verstummen aller weiter reichenden sinnlichen Wünsche: alle diese kleinen Züge entsprachen etwa der ersten schwärmerischen Leidenschaft eines Jünglings für eine gefeierte Künstlerin, die er hoch über sich stehend glaubt, und zu der er seinen Blick nur schüchtern zu erheben wagt. Die Übereinstimmung mit einem von mir beschriebenen „Typus der männlichen Objektwahl“, dessen Besonderheiten ich auf die Bindung an die Mutter zurückgeführt habe,[¹](#freud-12-08-0056) ging bis in die Einzelheiten. Es konnte auffällig erscheinen, daß sie durch den schlechten Leumund der Geliebten nicht im mindesten abgeschreckt wurde, obwohl ihre eigenen Beobachtungen sie von der Berechtigung dieser Nachrede genügend überzeugten. Sie war doch eigentlich ein wohlerzogenes und keusches Mädchen, das für ihre eigene Person sexuellen Abenteuern aus dem Wege gegangen war und grobsinnliche Befriedigungen als unästhetisch empfand. Aber bereits ihre ersten Schwärmereien hatten Frauen gegolten, denen man keine Neigung zu besonders strenger Sittlichkeit nachrühmte. Den ersten Protest des Vaters gegen ihre Liebeswahl hatte sie durch die Hartnäckigkeit hervorgerufen, mit der sie sich um den Verkehr mit einer Kinoschauspielerin an jenem Sommerorte bemühte. Dabei hatte es sich keineswegs um Frauen gehandelt, die etwa im Rufe der Homosexualität standen und ihr somit Aussicht auf solche Befriedigung geboten hätten; vielmehr warb sie unlogischerweise um kokette Frauen im gewöhnlichen Sinne des Wortes; eine homosexuelle, ihr gleichaltrige Freundin, die sich ihr bereitwilligst zur Verfügung stellte, wies sie ohne Bedenken ab. Der schlechte Ruf der „Dame“ aber war geradezu eine Liebesbedingung für sie, und alles Rätselhafte dieses Verhaltens verschwindet, wenn wir uns erinnern, daß auch für jenen von der Mutter abgeleiteten männlichen Typus der Objektwahl die Bedingung besteht, daß die Geliebte irgendwie „sexuell anrüchig“ sei, eigentlich eine Kokotte genannt werden dürfe. Als sie später erfuhr, in welchem Ausmaß diese Kennzeichnung für ihre verehrte Dame zutraf, und daß diese einfach von der Preisgabe ihres Körpers lebte, bestand ihre Reaktion in einem großen Mitleid und in der Entwicklung von Phantasien und Vorsätzen, wie sie die Geliebte aus diesen unwürdigen Verhältnissen „retten“ könne. Dieselben Rettungsbestrebungen sind uns bei den Männern jenes von mir beschriebenen Typus aufgefallen, und ich habe an der erwähnten Stelle die analytische Ableitung dieses Strebens zu geben versucht.
+Ich habe erwähnt, daß das Mädchen in ihrem Verhältnis zur verehrten Dame den männlichen Typus der Liebe annahm. Ihre Demut und zärtliche Anspruchslosigkeit, „che poco spera e nulla chiede“, die Seligkeit, wenn ihr gestattet wurde, die Dame ein Stück weit zu begleiten und ihr beim Abschied die Hand zu küssen, die Freude, wenn sie sie als schön rühmen hörte, während die Anerkennung ihrer eigenen Schönheit von fremder Seite ihr gar nichts bedeutete, ihre Pilgerbesuche nach Örtlichkeiten, wo die Geliebte sich vorher einmal aufgehalten hatte, das Verstummen aller weiter reichenden sinnlichen Wünsche: alle diese kleinen Züge entsprachen etwa der ersten schwärmerischen Leidenschaft eines Jünglings für eine gefeierte Künstlerin, die er hoch über sich stehend glaubt, und zu der er seinen Blick nur schüchtern zu erheben wagt. Die Übereinstimmung mit einem von mir beschriebenen „Typus der männlichen Objektwahl“, dessen Besonderheiten ich auf die Bindung an die Mutter zurückgeführt habe,[⁶](#freud-12-08-0056) ging bis in die Einzelheiten. Es konnte auffällig erscheinen, daß sie durch den schlechten Leumund der Geliebten nicht im mindesten abgeschreckt wurde, obwohl ihre eigenen Beobachtungen sie von der Berechtigung dieser Nachrede genügend überzeugten. Sie war doch eigentlich ein wohlerzogenes und keusches Mädchen, das für ihre eigene Person sexuellen Abenteuern aus dem Wege gegangen war und grobsinnliche Befriedigungen als unästhetisch empfand. Aber bereits ihre ersten Schwärmereien hatten Frauen gegolten, denen man keine Neigung zu besonders strenger Sittlichkeit nachrühmte. Den ersten Protest des Vaters gegen ihre Liebeswahl hatte sie durch die Hartnäckigkeit hervorgerufen, mit der sie sich um den Verkehr mit einer Kinoschauspielerin an jenem Sommerorte bemühte. Dabei hatte es sich keineswegs um Frauen gehandelt, die etwa im Rufe der Homosexualität standen und ihr somit Aussicht auf solche Befriedigung geboten hätten; vielmehr warb sie unlogischerweise um kokette Frauen im gewöhnlichen Sinne des Wortes; eine homosexuelle, ihr gleichaltrige Freundin, die sich ihr bereitwilligst zur Verfügung stellte, wies sie ohne Bedenken ab. Der schlechte Ruf der „Dame“ aber war geradezu eine Liebesbedingung für sie, und alles Rätselhafte dieses Verhaltens verschwindet, wenn wir uns erinnern, daß auch für jenen von der Mutter abgeleiteten männlichen Typus der Objektwahl die Bedingung besteht, daß die Geliebte irgendwie „sexuell anrüchig“ sei, eigentlich eine Kokotte genannt werden dürfe. Als sie später erfuhr, in welchem Ausmaß diese Kennzeichnung für ihre verehrte Dame zutraf, und daß diese einfach von der Preisgabe ihres Körpers lebte, bestand ihre Reaktion in einem großen Mitleid und in der Entwicklung von Phantasien und Vorsätzen, wie sie die Geliebte aus diesen unwürdigen Verhältnissen „retten“ könne. Dieselben Rettungsbestrebungen sind uns bei den Männern jenes von mir beschriebenen Typus aufgefallen, und ich habe an der erwähnten Stelle die analytische Ableitung dieses Strebens zu geben versucht.
 
 <!-- id: freud-12-08-0056 -->
 
@@ -432,9 +442,11 @@ Ich habe erwähnt, daß das Mädchen in ihrem Verhältnis zur verehrten Dame den
 <!-- gw-status: read -->
 <!-- gw-order: 38 -->
 <!-- gw-note-anchor: freud-12-08-0032 -->
+<!-- gw-note-number: 6 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-08-0032) Band VIII dieser Ausgabe (S. 65).
+> [6)](#freud-12-08-0032) Band VIII dieser Ausgabe (S. 65).
 
 <!-- id: freud-12-08-0033 -->
 
@@ -445,18 +457,7 @@ Ich habe erwähnt, daß das Mädchen in ihrem Verhältnis zur verehrten Dame den
 <!-- gw-order: 39 -->
 <!-- gw-type: body -->
 
-In ganz andere Regionen der Erklärung führt die Analyse des Selbstmordversuches, den ich als einen ernstgemeinten gelten lassen muß, der übrigens ihre Position sowohl bei den Eltern als auch bei der geliebten Dame beträchtlich verbesserte. Sie ging eines Tages mit ihr in einer Gegend und zu einer Stunde spazieren, wo eine Begegnung mit dem vom Bureau kommenden Vater nicht unwahrscheinlich war. Der Vater ging auch an ihnen vorüber und warf einen wütenden Blick auf sie und die ihm bereits bekannte Begleiterin. Kurz darauf stürzte sie sich in den Stadtbahngraben. Ihre Rechenschaft von der näheren Verursachung ihres Entschlusses klingt nun ganz plausibel. Sie hatte der Dame eingestanden, daß der Herr, der sie beide so böse angeschaut hatte, ihr Vater sei, der von diesem Verkehr absolut nichts wissen wolle. Die Dame war nun aufgebraust, hatte ihr befohlen, sie sofort zu verlassen und nie mehr zu erwarten oder anzureden, diese Geschichte müsse nun ein Ende haben. In der Verzweiflung darüber, daß sie so die Geliebte für immer verloren habe, wollte sie sich den Tod geben. Die Analyse gestattete aber eine andere und tiefer greifende Deutung hinter der ihrigen aufzudecken und durch ihre eigenen Träume zu stützen. Der Selbstmordversuch war, wie man erwarten durfte, außerdem noch zweierlei: eine Straferfüllung (Selbstbestrafung) und eine Wunscherfüllung. Als letztere bedeutete er die Durchsetzung jenes Wunsches, dessen Enttäuschung sie in die Homosexualität getrieben hatte, nämlich vom Vater ein Kind zu bekommen, denn nun kam sie durch die Schuld des Vaters nieder.[¹](#freud-12-08-0057) Es stellt die Verbindung dieser Tiefendeutung mit der dem Mädchen bewußten, oberflächlichen her, daß in diesem Moment die Dame genau so gesprochen hatte wie der Vater und das nämliche Verbot hatte ergehen lassen. Als Selbstbestrafung bürgt uns die Handlung des Mädchens dafür, daß sie starke Todeswünsche gegen den einen oder den anderen Elternteil in ihrem Unbewußten entwickelt hatte. Vielleicht aus Rachsucht gegen den ihre Liebe störenden Vater, noch wahrscheinlicher aber auch gegen die Mutter, als sie mit dem kleinen Bruder schwanger ging. Denn die Analyse hat uns zum Rätsel des Selbstmordes die Aufklärung gebracht, daß vielleicht niemand die psychische Energie sich zu töten findet, der nicht erstens dabei ein Objekt mittötet, mit dem er sich identifiziert hat, und der nicht zweitens dadurch einen Todeswunsch gegen sich selbst wendet, welcher gegen eine andere Person gerichtet war. Die regelmäßige Aufdeckung solcher unbewußter Todeswünsche beim Selbstmörder braucht übrigens weder zu befremden, noch als Bestätigung unserer Ableitungen zu imponieren, denn das Unbewußte aller Lebenden ist von solchen Todeswünschen, selbst gegen sonst geliebte Personen, übervoll.[²](#freud-12-08-0058) In der Identifizierung mit der Mutter, die an der Niederkunft mit diesem, ihr (der Tochter) vorenthaltenen, Kinde hätte sterben sollen, ist aber diese Straferfüllung selbst wieder eine Wunscherfüllung. Endlich, daß die verschiedensten starken Motive zusammenwirken mußten, um eine Tat wie die unseres Mädchens zu ermöglichen, wird unserer Erwartung nicht widersprechen.
-
-<!-- id: freud-12-08-0034 -->
-
-<a id="freud-12-08-0034"></a>
-
-<!-- gw-pages: 290,291,292 -->
-<!-- gw-status: read -->
-<!-- gw-order: 40 -->
-<!-- gw-type: body -->
-
-In der Motivierung des Mädchens kommt der Vater nicht vor, nicht einmal die Angst vor seinem Zorne wird erwähnt. In der von der Analyse erratenen Motivierung fällt ihm die Hauptrolle zu. Dieselbe entscheidende Bedeutung hatte das Verhältnis zum Vater auch für den Verlauf und den Ausgang der analytischen Behandlung oder vielmehr Exploration. Hinter der vorgeschützten Rücksicht auf die Eltern, denen zuliebe sie den Versuch einer Umwandlung unterstützen wollte, verbarg sich die Trotz- und Racheeinstellung gegen den Vater, welche sie in der Homosexualität festhielt. Durch solche Deckung gesichert, gab der Widerstand ein großes Gebiet der analytischen Erforschung frei. Die Analyse vollzog sich fast ohne Anzeichen von Widerstand, unter reger intellektueller Beteiligung der Analysierten, aber auch bei völliger Gemütsruhe derselben. Als ich ihr einmal ein besonders wichtiges und sie nahe betreffendes Stück der Theorie auseinandersetzte, äußerte sie mit unnachahmlicher Betonung: Ach, das ist ja sehr interessant, wie eine Weltdame, die durch ein Museum geführt wird und Gegenstände, die ihr vollkommen gleichgültig sind, durch ein Lorgnon in Augenschein nimmt. Der Eindruck von ihrer Analyse näherte sich dem einer hypnotischen Behandlung, in welcher sich der Widerstand gleichfalls bis zu einer bestimmten Grenze zurückgezogen hat, an der er sich dann als unbesiegbar erweist. Dieselbe — russische — Taktik, könnte man sie nennen, befolgt der Widerstand sehr oft in Fällen von Zwangsneurose, die darum eine Zeitlang die klarsten Ergebnisse liefern und einen tiefen Einblick in die Verursachung der Symptome gestatten. Man beginnt dann sich zu wundern, warum so große Fortschritte im analytischen Verständnis auch nicht die leiseste Änderung in den Zwängen und Hemmungen des Kranken mit sich bringen, bis man endlich bemerkt, daß alles, was man zustandegebracht hat, mit dem Vorbehalt des Zweifels behaftet war, hinter welchem Schutzwall sich die Neurose sicher fühlen durfte. „Es wäre ja alles recht schön,“ heißt es im Kranken, oft auch bewußterweise, „wenn ich dem Manne Glauben schenken müßte, aber davon ist ja keine Rede, und solange das nicht der Fall ist, brauche ich auch nichts zu ändern.“ Nähert man sich dann der Motivierung dieses Zweifels, so bricht der Kampf mit den Widerständen ernsthaft los.
+In ganz andere Regionen der Erklärung führt die Analyse des Selbstmordversuches, den ich als einen ernstgemeinten gelten lassen muß, der übrigens ihre Position sowohl bei den Eltern als auch bei der geliebten Dame beträchtlich verbesserte. Sie ging eines Tages mit ihr in einer Gegend und zu einer Stunde spazieren, wo eine Begegnung mit dem vom Bureau kommenden Vater nicht unwahrscheinlich war. Der Vater ging auch an ihnen vorüber und warf einen wütenden Blick auf sie und die ihm bereits bekannte Begleiterin. Kurz darauf stürzte sie sich in den Stadtbahngraben. Ihre Rechenschaft von der näheren Verursachung ihres Entschlusses klingt nun ganz plausibel. Sie hatte der Dame eingestanden, daß der Herr, der sie beide so böse angeschaut hatte, ihr Vater sei, der von diesem Verkehr absolut nichts wissen wolle. Die Dame war nun aufgebraust, hatte ihr befohlen, sie sofort zu verlassen und nie mehr zu erwarten oder anzureden, diese Geschichte müsse nun ein Ende haben. In der Verzweiflung darüber, daß sie so die Geliebte für immer verloren habe, wollte sie sich den Tod geben. Die Analyse gestattete aber eine andere und tiefer greifende Deutung hinter der ihrigen aufzudecken und durch ihre eigenen Träume zu stützen. Der Selbstmordversuch war, wie man erwarten durfte, außerdem noch zweierlei: eine Straferfüllung (Selbstbestrafung) und eine Wunscherfüllung. Als letztere bedeutete er die Durchsetzung jenes Wunsches, dessen Enttäuschung sie in die Homosexualität getrieben hatte, nämlich vom Vater ein Kind zu bekommen, denn nun kam sie durch die Schuld des Vaters nieder.[⁷](#freud-12-08-0057) Es stellt die Verbindung dieser Tiefendeutung mit der dem Mädchen bewußten, oberflächlichen her, daß in diesem Moment die Dame genau so gesprochen hatte wie der Vater und das nämliche Verbot hatte ergehen lassen. Als Selbstbestrafung bürgt uns die Handlung des Mädchens dafür, daß sie starke Todeswünsche gegen den einen oder den anderen Elternteil in ihrem Unbewußten entwickelt hatte. Vielleicht aus Rachsucht gegen den ihre Liebe störenden Vater, noch wahrscheinlicher aber auch gegen die Mutter, als sie mit dem kleinen Bruder schwanger ging. Denn die Analyse hat uns zum Rätsel des Selbstmordes die Aufklärung gebracht, daß vielleicht niemand die psychische Energie sich zu töten findet, der nicht erstens dabei ein Objekt mittötet, mit dem er sich identifiziert hat, und der nicht zweitens dadurch einen Todeswunsch gegen sich selbst wendet, welcher gegen eine andere Person gerichtet war. Die regelmäßige Aufdeckung solcher unbewußter Todeswünsche beim Selbstmörder braucht übrigens weder zu befremden, noch als Bestätigung unserer Ableitungen zu imponieren, denn das Unbewußte aller Lebenden ist von solchen Todeswünschen, selbst gegen sonst geliebte Personen, übervoll.[⁸](#freud-12-08-0058) In der Identifizierung mit der Mutter, die an der Niederkunft mit diesem, ihr (der Tochter) vorenthaltenen, Kinde hätte sterben sollen, ist aber diese Straferfüllung selbst wieder eine Wunscherfüllung. Endlich, daß die verschiedensten starken Motive zusammenwirken mußten, um eine Tat wie die unseres Mädchens zu ermöglichen, wird unserer Erwartung nicht widersprechen.
 
 <!-- id: freud-12-08-0057 -->
 
@@ -464,11 +465,13 @@ In der Motivierung des Mädchens kommt der Vater nicht vor, nicht einmal die Ang
 
 <!-- gw-pages: 290 -->
 <!-- gw-status: read -->
-<!-- gw-order: 41 -->
+<!-- gw-order: 40 -->
 <!-- gw-note-anchor: freud-12-08-0033 -->
+<!-- gw-note-number: 7 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-08-0033) Diese Deutungen der Wege des Selbstmordes durch sexuelle Wunscherfüllungen sind längst allen Analytikern vertraut. (Vergiften = schwanger werden, ertränken = gebären; von einer Höhe herabstürzen = niederkommen.)
+> [7)](#freud-12-08-0033) Diese Deutungen der Wege des Selbstmordes durch sexuelle Wunscherfüllungen sind längst allen Analytikern vertraut. (Vergiften = schwanger werden, ertränken = gebären; von einer Höhe herabstürzen = niederkommen.)
 
 <!-- id: freud-12-08-0058 -->
 
@@ -476,11 +479,24 @@ In der Motivierung des Mädchens kommt der Vater nicht vor, nicht einmal die Ang
 
 <!-- gw-pages: 290 -->
 <!-- gw-status: read -->
-<!-- gw-order: 42 -->
+<!-- gw-order: 41 -->
 <!-- gw-note-anchor: freud-12-08-0033 -->
+<!-- gw-note-number: 8 -->
+<!-- gw-note-print: ² / 2) -->
 <!-- gw-type: note -->
 
-> [2)](#freud-12-08-0033) Vgl. Zeitgemäßes über Krieg und Tod. Imago, IV, 1915. &#91;Enthalten in Bd. X dieser Gesamtausgabe.&#93;
+> [8)](#freud-12-08-0033) Vgl. Zeitgemäßes über Krieg und Tod. Imago, IV, 1915. &#91;Enthalten in Bd. X dieser Gesamtausgabe.&#93;
+
+<!-- id: freud-12-08-0034 -->
+
+<a id="freud-12-08-0034"></a>
+
+<!-- gw-pages: 290,291,292 -->
+<!-- gw-status: read -->
+<!-- gw-order: 42 -->
+<!-- gw-type: body -->
+
+In der Motivierung des Mädchens kommt der Vater nicht vor, nicht einmal die Angst vor seinem Zorne wird erwähnt. In der von der Analyse erratenen Motivierung fällt ihm die Hauptrolle zu. Dieselbe entscheidende Bedeutung hatte das Verhältnis zum Vater auch für den Verlauf und den Ausgang der analytischen Behandlung oder vielmehr Exploration. Hinter der vorgeschützten Rücksicht auf die Eltern, denen zuliebe sie den Versuch einer Umwandlung unterstützen wollte, verbarg sich die Trotz- und Racheeinstellung gegen den Vater, welche sie in der Homosexualität festhielt. Durch solche Deckung gesichert, gab der Widerstand ein großes Gebiet der analytischen Erforschung frei. Die Analyse vollzog sich fast ohne Anzeichen von Widerstand, unter reger intellektueller Beteiligung der Analysierten, aber auch bei völliger Gemütsruhe derselben. Als ich ihr einmal ein besonders wichtiges und sie nahe betreffendes Stück der Theorie auseinandersetzte, äußerte sie mit unnachahmlicher Betonung: Ach, das ist ja sehr interessant, wie eine Weltdame, die durch ein Museum geführt wird und Gegenstände, die ihr vollkommen gleichgültig sind, durch ein Lorgnon in Augenschein nimmt. Der Eindruck von ihrer Analyse näherte sich dem einer hypnotischen Behandlung, in welcher sich der Widerstand gleichfalls bis zu einer bestimmten Grenze zurückgezogen hat, an der er sich dann als unbesiegbar erweist. Dieselbe — russische — Taktik, könnte man sie nennen, befolgt der Widerstand sehr oft in Fällen von Zwangsneurose, die darum eine Zeitlang die klarsten Ergebnisse liefern und einen tiefen Einblick in die Verursachung der Symptome gestatten. Man beginnt dann sich zu wundern, warum so große Fortschritte im analytischen Verständnis auch nicht die leiseste Änderung in den Zwängen und Hemmungen des Kranken mit sich bringen, bis man endlich bemerkt, daß alles, was man zustandegebracht hat, mit dem Vorbehalt des Zweifels behaftet war, hinter welchem Schutzwall sich die Neurose sicher fühlen durfte. „Es wäre ja alles recht schön,“ heißt es im Kranken, oft auch bewußterweise, „wenn ich dem Manne Glauben schenken müßte, aber davon ist ja keine Rede, und solange das nicht der Fall ist, brauche ich auch nichts zu ändern.“ Nähert man sich dann der Motivierung dieses Zweifels, so bricht der Kampf mit den Widerständen ernsthaft los.
 
 <!-- id: freud-12-08-0035 -->
 
@@ -601,7 +617,7 @@ Bekanntlich braucht es auch beim Normalen eine gewisse Zeit, bis sich die Entsch
 <!-- gw-order: 53 -->
 <!-- gw-type: body -->
 
-Ferner lehrte die Analyse, daß das Mädchen aus ihren Kinderjahren einen stark betonten „Männlichkeitskomplex“ mitgebracht hatte. Lebhaft, rauflustig, durchaus nicht gewillt, hinter dem wenig älteren Bruder zurückzustehen, hatte sie seit jener Inspektion der Genitalien einen mächtigen Penisneid entwickelt, dessen Abkömmlinge immer noch ihr Denken erfüllten. Sie war eigentlich eine Frauenrechtlerin, fand es ungerecht, daß die Mädchen nicht dieselben Freiheiten genießen sollten wie die Burschen, und sträubte sich überhaupt gegen das Los der Frau. Zur Zeit der Analyse waren ihr Schwangerschaft und Kindergebären unliebsame Vorstellungen, wie ich vermute, auch wegen der damit verbundenen körperlichen Entstellung. Auf diese Abwehr hatte sich ihr mädchenhafter Narzißmus zurückgezogen,[¹](#freud-12-08-0059) der sich nicht mehr als Stolz auf ihre Schönheit äußerte. Verschiedene Anzeichen wiesen auf eine ehemals sehr starke Schau- und Exhibitionslust hin. Wer das Recht der Erwerbung in der Ätiologie nicht verkürzt sehen will, wird aufmerksam machen, daß das geschilderte Verhalten des Mädchens gerade so war, wie es durch die vereinte Wirkung der mütterlichen Zurücksetzung und der Vergleichung ihrer Genitalien mit denen des Bruders bei starker Mutterfixierung bestimmt werden mußte. Auch hier besteht eine Möglichkeit, etwas auf Prägung durch frühzeitig wirksamen äußeren Einfluß zurückzuführen, was man gern als konstitutionelle Eigenart aufgefaßt hätte. Und auch von dieser Erwerbung — wenn sie wirklich stattgefunden hat — wird ein Anteil auf Rechnung der mitgebrachten Konstitution zu setzen sein. So vermengt und vereinigt sich in der Beobachtung beständig, was wir in der Theorie zu einem Paar von Gegensätzen — Vererbung und Erwerbung — auseinanderlegen möchten.
+Ferner lehrte die Analyse, daß das Mädchen aus ihren Kinderjahren einen stark betonten „Männlichkeitskomplex“ mitgebracht hatte. Lebhaft, rauflustig, durchaus nicht gewillt, hinter dem wenig älteren Bruder zurückzustehen, hatte sie seit jener Inspektion der Genitalien einen mächtigen Penisneid entwickelt, dessen Abkömmlinge immer noch ihr Denken erfüllten. Sie war eigentlich eine Frauenrechtlerin, fand es ungerecht, daß die Mädchen nicht dieselben Freiheiten genießen sollten wie die Burschen, und sträubte sich überhaupt gegen das Los der Frau. Zur Zeit der Analyse waren ihr Schwangerschaft und Kindergebären unliebsame Vorstellungen, wie ich vermute, auch wegen der damit verbundenen körperlichen Entstellung. Auf diese Abwehr hatte sich ihr mädchenhafter Narzißmus zurückgezogen,[⁹](#freud-12-08-0059) der sich nicht mehr als Stolz auf ihre Schönheit äußerte. Verschiedene Anzeichen wiesen auf eine ehemals sehr starke Schau- und Exhibitionslust hin. Wer das Recht der Erwerbung in der Ätiologie nicht verkürzt sehen will, wird aufmerksam machen, daß das geschilderte Verhalten des Mädchens gerade so war, wie es durch die vereinte Wirkung der mütterlichen Zurücksetzung und der Vergleichung ihrer Genitalien mit denen des Bruders bei starker Mutterfixierung bestimmt werden mußte. Auch hier besteht eine Möglichkeit, etwas auf Prägung durch frühzeitig wirksamen äußeren Einfluß zurückzuführen, was man gern als konstitutionelle Eigenart aufgefaßt hätte. Und auch von dieser Erwerbung — wenn sie wirklich stattgefunden hat — wird ein Anteil auf Rechnung der mitgebrachten Konstitution zu setzen sein. So vermengt und vereinigt sich in der Beobachtung beständig, was wir in der Theorie zu einem Paar von Gegensätzen — Vererbung und Erwerbung — auseinanderlegen möchten.
 
 <!-- id: freud-12-08-0059 -->
 
@@ -611,9 +627,11 @@ Ferner lehrte die Analyse, daß das Mädchen aus ihren Kinderjahren einen stark 
 <!-- gw-status: read -->
 <!-- gw-order: 54 -->
 <!-- gw-note-anchor: freud-12-08-0045 -->
+<!-- gw-note-number: 9 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-08-0045) Vgl. Kriemhildes Bekenntnis im Nibelungenlied.
+> [9)](#freud-12-08-0045) Vgl. Kriemhildes Bekenntnis im Nibelungenlied.
 
 <!-- id: freud-12-08-0046 -->
 
@@ -668,7 +686,7 @@ die bis zu einem gewissen Grade voneinander unabhängig variieren und sich bei d
 <!-- gw-order: 59 -->
 <!-- gw-type: body -->
 
-Die Psychoanalyse ist nicht dazu berufen, das Problem der Homosexualität zu lösen. Sie muß sich damit begnügen, die psychischen Mechanismen zu enthüllen, die zur Entscheidung in der Objektwahl geführt haben, und die Wege von ihnen zu den Triebanlagen zu verfolgen. Dann bricht sie ab und überläßt das übrige der biologischen Forschung, die gerade jetzt in den Versuchen von Steinach[¹](#freud-12-08-0060) so bedeutungsvolle Aufschlüsse über die Beeinflussung der obigen zweiten und dritten Reihe durch die erste zutage fördert. Sie steht auf gemeinsamem Boden mit der Biologie, indem sie eine ursprüngliche Bisexualität des menschlichen (wie des tierischen) Individuums zur Voraussetzung nimmt. Aber das Wesen dessen, was man im konventionellen oder im biologischen Sinne „männlich“ und „weiblich“ nennt, kann die Psychoanalyse nicht aufklären, sie übernimmt die beiden Begriffe und legt sie ihren Arbeiten zugrunde. Beim Versuche einer weiteren Zurückführung verflüchtigt sich ihr die Männlichkeit zur Aktivität, die Weiblichkeit zur Passivität, und das ist zu wenig. Inwieweit die Erwartung zulässig oder bereits durch Erfahrung bestätigt ist, es werde sich auch aus dem Stück Aufklärungsarbeit, welches in den Bereich der Analyse fällt, eine Handhabe zur Abänderung der Inversion ergeben, habe ich vorhin auszuführen versucht. Vergleicht man dieses Ausmaß von Beeinflussung mit den großartigen Umwälzungen, die Steinach in einzelnen Fällen durch operative Eingriffe erzielt hat, so macht es wohl keinen imposanten Eindruck. Indes wäre es Voreiligkeit oder schädliche Übertreibung, wenn wir uns jetzt schon Hoffnung auf eine allgemein brauchbare „Therapie“ der Inversion machten. Die Fälle von männlicher Homosexualität, in denen Steinach Erfolg gehabt hat, erfüllten die nicht immer vorhandene Bedingung eines überdeutlichen somatischen „Hermaphroditismus“. Die Therapie einer weiblichen Homosexualität auf analogem Wege ist zunächst ganz unklar. Sollte sie in der Entfernung der wahrscheinlich hermaphroditischen Ovarien und Einpflanzung anderer, hoffentlich eingeschlechtiger, bestehen, so würde sie praktisch wenig Aussicht auf Anwendung haben. Ein weibliches Individuum, das sich männlich gefühlt und auf männliche Weise geliebt hat, wird sich kaum in die weibliche Rolle drängen lassen, wenn es diese nicht durchaus vorteilhafte Umwandlung mit dem Verzicht auf die Mutterschaft bezahlen muß.
+Die Psychoanalyse ist nicht dazu berufen, das Problem der Homosexualität zu lösen. Sie muß sich damit begnügen, die psychischen Mechanismen zu enthüllen, die zur Entscheidung in der Objektwahl geführt haben, und die Wege von ihnen zu den Triebanlagen zu verfolgen. Dann bricht sie ab und überläßt das übrige der biologischen Forschung, die gerade jetzt in den Versuchen von Steinach[¹⁰](#freud-12-08-0060) so bedeutungsvolle Aufschlüsse über die Beeinflussung der obigen zweiten und dritten Reihe durch die erste zutage fördert. Sie steht auf gemeinsamem Boden mit der Biologie, indem sie eine ursprüngliche Bisexualität des menschlichen (wie des tierischen) Individuums zur Voraussetzung nimmt. Aber das Wesen dessen, was man im konventionellen oder im biologischen Sinne „männlich“ und „weiblich“ nennt, kann die Psychoanalyse nicht aufklären, sie übernimmt die beiden Begriffe und legt sie ihren Arbeiten zugrunde. Beim Versuche einer weiteren Zurückführung verflüchtigt sich ihr die Männlichkeit zur Aktivität, die Weiblichkeit zur Passivität, und das ist zu wenig. Inwieweit die Erwartung zulässig oder bereits durch Erfahrung bestätigt ist, es werde sich auch aus dem Stück Aufklärungsarbeit, welches in den Bereich der Analyse fällt, eine Handhabe zur Abänderung der Inversion ergeben, habe ich vorhin auszuführen versucht. Vergleicht man dieses Ausmaß von Beeinflussung mit den großartigen Umwälzungen, die Steinach in einzelnen Fällen durch operative Eingriffe erzielt hat, so macht es wohl keinen imposanten Eindruck. Indes wäre es Voreiligkeit oder schädliche Übertreibung, wenn wir uns jetzt schon Hoffnung auf eine allgemein brauchbare „Therapie“ der Inversion machten. Die Fälle von männlicher Homosexualität, in denen Steinach Erfolg gehabt hat, erfüllten die nicht immer vorhandene Bedingung eines überdeutlichen somatischen „Hermaphroditismus“. Die Therapie einer weiblichen Homosexualität auf analogem Wege ist zunächst ganz unklar. Sollte sie in der Entfernung der wahrscheinlich hermaphroditischen Ovarien und Einpflanzung anderer, hoffentlich eingeschlechtiger, bestehen, so würde sie praktisch wenig Aussicht auf Anwendung haben. Ein weibliches Individuum, das sich männlich gefühlt und auf männliche Weise geliebt hat, wird sich kaum in die weibliche Rolle drängen lassen, wenn es diese nicht durchaus vorteilhafte Umwandlung mit dem Verzicht auf die Mutterschaft bezahlen muß.
 
 <!-- id: freud-12-08-0060 -->
 
@@ -678,6 +696,8 @@ Die Psychoanalyse ist nicht dazu berufen, das Problem der Homosexualität zu lö
 <!-- gw-status: read -->
 <!-- gw-order: 60 -->
 <!-- gw-note-anchor: freud-12-08-0050 -->
+<!-- gw-note-number: 10 -->
+<!-- gw-note-print: ¹ / 1) -->
 <!-- gw-type: note -->
 
-> [1)](#freud-12-08-0050) Siehe A. Lipschütz: Die Pubertätsdrüse und ihre Wirkungen. E. Bircher, Bern, 1919.
+> [10)](#freud-12-08-0050) Siehe A. Lipschütz: Die Pubertätsdrüse und ihre Wirkungen. E. Bircher, Bern, 1919.

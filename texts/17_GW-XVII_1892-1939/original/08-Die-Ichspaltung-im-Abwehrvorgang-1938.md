@@ -1,7 +1,6 @@
 # Die Ichspaltung im Abwehrvorgang
 
 <a id="freud-17-08-title"></a>
-[↪](#freud-17-08-0006)
 
 Sigmund Freud
 
@@ -26,9 +25,6 @@ GW XVII, 57–62 · [Imago](https://archive.org/details/freud-1941-gw-17/page/n7
 <!-- gw-type: note -->
 
 > Das Manuskript, das Fragment geblieben ist, trägt das Datum 2. Januar 1938. Die Arbeit wurde in der Internationalen Zeitschrift für Psychoanalyse und Imago, Bd. XXV, 1940, Heft 3/4, abgedruckt.
-
-<!-- gw-navigation -->
-[↩](#freud-17-08-title)
 
 <!-- id: freud-17-08-0001 -->
 

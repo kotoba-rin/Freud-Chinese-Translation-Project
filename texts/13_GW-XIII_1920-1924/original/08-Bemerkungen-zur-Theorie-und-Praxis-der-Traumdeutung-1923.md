@@ -430,13 +430,27 @@ Es könnte wohl sein, daß es den Träumen in einer Psychoanalyse in ausgiebiger
 
 Ich habe mich in der Schrift „Jenseits des Lustprinzips“ mit dem ökonomischen Problem beschäftigt, wie es den in jeder Hinsicht peinlichen Erlebnissen der frühinfantilen Sexualperiode gelingen kann, sich zu irgendeiner Art von Reproduktion durchzuringen. Ich mußte ihnen im „Wiederholungszwang“ einen außerordentlich starken Auftrieb zugestehen, der die im Dienst des Lustprinzips auf ihnen lastende Verdrängung bewältigt, aber doch nicht eher, „als bis die entgegenkommende Arbeit der Kur die Verdrängung gelockert hat“.[¹](#freud-13-08-0047) Hier wäre einzuschalten, daß es die positive Übertragung ist, welche dem Wiederholungszwang diese Hilfe leistet. Es ist dabei zu einem Bündnis der Kur mit dem Wiederholungszwang gekommen, welches sich zunächst gegen das Lustprinzip richtet, aber in letzter Absicht die Herrschaft des Realitätsprinzips aufrichten will. Wie ich dort ausgeführt habe, ereignet es sich nur allzu häufig, daß sich der Wiederholungszwang von den Verpflichtungen dieses Bundes frei macht und sich nicht mit der Wiederkehr des Verdrängten in der Form von Traumbildern begnügt.
 
+<!-- id: freud-13-08-0047 -->
+
+<a id="freud-13-08-0047"></a>
+
+<!-- gw-pages: 311 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 39 -->
+<!-- gw-note-anchor: freud-13-08-0038 -->
+<!-- gw-note-number: 1 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [1)](#freud-13-08-0038) Ges. Werke, Bd. XIII.
+
 <!-- id: freud-13-08-0039 -->
 
 <a id="freud-13-08-0039"></a>
 
 <!-- gw-pages: 311 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 39 -->
+<!-- gw-order: 40 -->
 <!-- gw-type: heading -->
 
 ## IX
@@ -447,22 +461,10 @@ Ich habe mich in der Schrift „Jenseits des Lustprinzips“ mit dem ökonomisch
 
 <!-- gw-pages: 311 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 40 -->
+<!-- gw-order: 41 -->
 <!-- gw-type: body -->
 
 So weit ich bis jetzt sehe, ergeben die Träume bei traumatischer Neurose die einzige wirkliche, die Strafträume die einzige scheinbare Ausnahme von der wunscherfüllenden Tendenz des Traumes. Bei diesen letzteren stellt sich der merkwürdige Tatbestand her, daß eigentlich nichts von den latenten Traumgedanken in den manifesten Trauminhalt aufgenommen wird, sondern daß an deren Stelle etwas ganz anderes tritt, was als eine Reaktionsbildung gegen die Traumgedanken, als Ablehnung und voller Widerspruch gegen sie beschrieben werden muß. Ein solches Einschreiten gegen den Traum kann man nur der kritischen Ichinstanz zutrauen und muß daher annehmen, daß diese, durch die unbewußte Wunscherfüllung gereizt, sich zeitweilig auch während des Schlafzustandes wiederhergestellt hat. Sie hätte auf diesen unerwünschten Trauminhalt auch mit Erwachen reagieren können, fand aber in der Bildung des Straftraumes einen Weg, die Schlafstörung zu vermeiden.
-
-<!-- id: freud-13-08-0047 -->
-
-<a id="freud-13-08-0047"></a>
-
-<!-- gw-pages: 311 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 41 -->
-<!-- gw-note-anchor: freud-13-08-0038 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-08-0038) Ges. Werke, Bd. XIII.
 
 <!-- id: freud-13-08-0041 -->
 
@@ -473,7 +475,21 @@ So weit ich bis jetzt sehe, ergeben die Träume bei traumatischer Neurose die ei
 <!-- gw-order: 42 -->
 <!-- gw-type: body -->
 
-So ist also z. B. für die bekannten Träume des Dichters Rosegger, die ich in der „Traumdeutung“[¹](#freud-13-08-0048) erwähne, ein unterdrückter Text von hochmütigem, prahlerischem Inhalt zu vermuten, der wirkliche Traum aber hielt ihm vor: „Du bist ein unfähiger Schneidergeselle.“ Es wäre natürlich unsinnig, nach einer verdrängten Wunschregung als Triebkraft dieses manifesten Traumes zu suchen; man muß sich mit der Wunscherfüllung der Selbstkritik begnügen.
+So ist also z. B. für die bekannten Träume des Dichters Rosegger, die ich in der „Traumdeutung“[²](#freud-13-08-0048) erwähne, ein unterdrückter Text von hochmütigem, prahlerischem Inhalt zu vermuten, der wirkliche Traum aber hielt ihm vor: „Du bist ein unfähiger Schneidergeselle.“ Es wäre natürlich unsinnig, nach einer verdrängten Wunschregung als Triebkraft dieses manifesten Traumes zu suchen; man muß sich mit der Wunscherfüllung der Selbstkritik begnügen.
+
+<!-- id: freud-13-08-0048 -->
+
+<a id="freud-13-08-0048"></a>
+
+<!-- gw-pages: 312 -->
+<!-- gw-status: collated -->
+<!-- gw-order: 43 -->
+<!-- gw-note-anchor: freud-13-08-0041 -->
+<!-- gw-note-number: 2 -->
+<!-- gw-note-print: ¹ / 1) -->
+<!-- gw-type: note -->
+
+> [2)](#freud-13-08-0041) Ges. Werke, Bd. II/III.
 
 <!-- id: freud-13-08-0042 -->
 
@@ -481,7 +497,7 @@ So ist also z. B. für die bekannten Träume des Dichters Rosegger, die ich in d
 
 <!-- gw-pages: 312 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 43 -->
+<!-- gw-order: 44 -->
 <!-- gw-type: body -->
 
 Das Befremden über einen derartigen Aufbau des Traumes ermäßigt sich, wenn man bedenkt, wie geläufig es der Traumentstellung im Dienste der Zensur ist, für ein einzelnes Element etwas einzusetzen, was in irgendeinem Sinne sein Gegenteil oder Gegensatz ist. Von da ab ist es nur ein kurzer Weg bis zur Ersetzung eines charakteristischen Stückes Trauminhalt durch einen abwehrenden Widerspruch, und ein Schritt weiter führt zur Ersetzung des ganzen anstößigen Trauminhaltes durch den Straftraum. Von dieser mittleren Phase der Verfälschung des manifesten Inhaltes möchte ich ein oder zwei charakteristische Beispiele mitteilen.
@@ -492,22 +508,10 @@ Das Befremden über einen derartigen Aufbau des Traumes ermäßigt sich, wenn ma
 
 <!-- gw-pages: 312,313 -->
 <!-- gw-status: collated -->
-<!-- gw-order: 44 -->
+<!-- gw-order: 45 -->
 <!-- gw-type: body -->
 
 Aus dem Traum eines Mädchens mit starker Vaterfixierung, welches sich in der Analyse schwer ausspricht: Sie sitzt im Zimmer mit einer Freundin, nur mit einem Kimono bekleidet. Ein Herr kommt herein, vor dem sie sich geniert. Der Herr sagt aber: „Das ist ja das Mädchen, das wir schon einmal so schön bekleidet gesehen haben.“ — Der Herr bin ich, in weiterer Zurückführung der Vater. Mit dem Traum ist aber nichts zu machen, so lange wir uns nicht entschließen, in der Rede des Herrn das wichtigste Element durch seinen Gegensatz zu ersetzen: „Das ist das Mädchen, das ich schon einmal unbekleidet und dann so schön gesehen habe.“ Sie hat als Kind von drei bis vier Jahren eine Zeitlang im selben Zimmer mit dem Vater geschlafen und alle Anzeichen deuten darauf hin, daß sie sich damals im Schlaf aufzudecken pflegte, um dem Vater zu gefallen. Die seitherige Verdrängung ihrer Exhibitionslust motiviert heute ihre Verschlossenheit in der Kur, ihre Unlust, sich unverhüllt zu zeigen.
-
-<!-- id: freud-13-08-0048 -->
-
-<a id="freud-13-08-0048"></a>
-
-<!-- gw-pages: 312 -->
-<!-- gw-status: collated -->
-<!-- gw-order: 45 -->
-<!-- gw-note-anchor: freud-13-08-0041 -->
-<!-- gw-type: note -->
-
-> [1)](#freud-13-08-0041) Ges. Werke, Bd. II/III.
 
 <!-- id: freud-13-08-0044 -->
 
