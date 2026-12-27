@@ -4,7 +4,11 @@
 
 [作品目录](texts/README.md) · [文本出处](#gw-sources) · [德语文本校对参考](#gw-collation) · [校对进度与存疑](#gw-review) · [补遗卷](#gw-supplement) · [编者序与书目](appendices/README.md) · [贡献指南](CONTRIBUTING.md) · [版权说明](NOTICE.md)
 
-本项目以弗洛伊德《全集》（GW）为汉译底本，按卷、篇和自然段整理原文。第 I–XVII 卷共收录 [194 篇作品](texts/README.md)，其中第 II、III 卷合刊，第 XVII 卷为遗稿。**目前正在校对原文，尚未开始汉译。**
+本项目以弗洛伊德《全集》（GW）为汉译底本，按卷、篇和自然段整理原文与译文。所收第 I–XVII 卷中，第 II、III 卷合刊，第 XVII 卷为遗稿。
+
+**汉译进度**　已收录 **275 份中文译稿**，包括正卷全部 [194 篇作品](texts/README.md)、[补遗卷 64 项](supplement/19_GW-Nachtragsband_1885-1938/translation/)（部分为节译）、[编者序 2 篇](appendices/translation/)和[书目附记 15 份](appendices/bibliography/translation/)。全部译稿已对照现有电子原文逐句校读，核对范围包括 19,231 个段号及各篇的篇题与署名。译文尚未定稿。
+
+正卷各篇的原文与译文分别存放在同一卷的 `original/` 和 `translation/` 目录下，文件名和段号相同。以《诡异》为例，可按同一段号对读[德文原文](texts/12_GW-XII_1917-1920/original/07-Das-Unheimliche-1919.md#freud-12-07-0003)和[中文译稿](texts/12_GW-XII_1917-1920/translation/07-Das-Unheimliche-1919.md#freud-12-07-0003)。
 
 <a id="gw-sources"></a>
 
