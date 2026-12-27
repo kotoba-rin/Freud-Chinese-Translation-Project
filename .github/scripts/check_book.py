@@ -50,7 +50,7 @@ def check_sources(pages):
         # Ignore code examples of paragraph markup in CONTRIBUTING.md.
         source = path.read_text(encoding="utf-8")
         source = re.sub(r"```.*?```|`[^`\n]*`", "", source, flags=re.S)
-        for anchor in re.findall(r'<a id="([^"]+)"', source):
+        for anchor in re.findall(r'<(?:a|section) id="([^"]+)"', source):
             if page.ids[nfc(anchor)] != 1:
                 yield f"{path}: missing or duplicate anchor #{anchor}"
         sources = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", source)
@@ -85,6 +85,15 @@ def main():
     if not Path("build/SUMMARY.md").is_file() or "index.html" not in pages:
         raise SystemExit("Missing build/SUMMARY.md or book/index.html")
     errors = list(check_sources(pages)) + list(check_links(pages, files))
+    # Print both languages once per work. Check against the actual corpus rather
+    # than a frozen paragraph count, including continuations of original notes.
+    printed = pages["print.html"].ids
+    for path, page in pages.items():
+        if "/translation/" not in path:
+            continue
+        for anchor in page.ids:
+            if re.fullmatch(r"(?:freud|gw)-[\w-]+-\d{4}", anchor) and printed[anchor] != 1:
+                errors.append(f"print.html: missing or duplicate #{anchor}")
     if errors:
         print(*errors[:30], sep="\n")
         raise SystemExit(f"Found {len(errors)} errors in the rendered book")

@@ -4,6 +4,8 @@
 
 除另有说明外，本项目贡献者有权授权的原创内容采用 [知识共享署名 4.0 国际许可协议（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。适用内容包括项目说明、贡献指南、原创的校订说明及其他具有独创性的编辑文字。[LICENSE](LICENSE) 收录英文协议全文。
 
+在线阅读版的 mdBook 主题、导航搜索、阅读工具和片段分享功能改编自[拉康中文开放翻译计划贡献者的阅读模板与脚本](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/tree/5fbd3b63421379400fedf73b6b883c271044e680/theme)，依[原项目 CC BY 4.0 许可](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/blob/5fbd3b63421379400fedf73b6b883c271044e680/LICENSE)使用，已适配 GW 卷次、多语种原文、印刷页码和本项目段号。
+
 ## 原著、编者材料与影印本
 
 本项目按 Sigmund Freud 的 *Gesammelte Werke. Chronologisch geordnet*（GW I–XVII）整理原文。分卷扫描由 Lacan con Freud 提供，影印对照与补页取自 Internet Archive 所藏伦敦 Imago 版。各卷的出版社、印次及下载链接见[文本出处](README.md#gw-sources)。编者序和书目所据印本另见[卷首与附录](appendices/README.md)和[分卷书目](appendices/bibliography/README.md)。

@@ -87,15 +87,20 @@
 
 ## 构建在线阅读版
 
-在 Git 工作区安装 Python 3.9 或更高版本和 [mdBook 0.5.2](https://github.com/rust-lang/mdBook/releases/tag/v0.5.2)，从仓库根目录运行以下命令。
+准备好 Python 3.9 或更高版本、Node.js 20 或更高版本和 [mdBook 0.5.2](https://github.com/rust-lang/mdBook/releases/tag/v0.5.2)，从 Git 仓库根目录运行以下命令。
 
 ```sh
+python3 -m unittest discover -s .github/tests
 python3 .github/scripts/build_book.py
 mdbook build
+python3 .github/scripts/prepare_print.py
+node .github/tests/test_navigation.js
 python3 .github/scripts/check_book.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory book
 ```
 
-打开 `http://127.0.0.1:8000/` 预览。点击段落右侧的“原”或“译”可切换到对应段落。构建只读取 Git 已跟踪的文稿和图版，新文件需先加入 Git 索引。请直接编辑源文件，`build/` 和 `book/` 会在构建时重建。
+打开 `http://127.0.0.1:8000/` 预览。按 `/` 搜索篇名、卷次或完整段号，例如“诡异”、`GW XII 第 7 篇`、`freud-12-07-0003`。有对照稿的篇目，从译文进入时默认逐段显示双语，从原文进入时默认显示原文。可逐段折叠原文，也可用工具栏切换整篇的原文、译文、注释和笔记，或选择段落生成分享图。补遗卷只展示已公开的译稿。
 
-向 `main` 提交 Pull Request 时，GitHub Actions 构建全书并检查站内链接、段落锚点和图片。推送到 `main` 或在该分支手动运行 `mdBook` 工作流，检查通过后会将 `book/` 发布到 GitHub Pages。
+构建只读取 Git 已跟踪的文稿和图版，新文件需先加入 Git 索引。请直接编辑源文件，`build/` 和 `book/` 会在构建时重建。`prepare_print.py` 在每次 `mdbook build` 后合并打印版中同一篇目的原文和译文入口，让每篇只出现一次。
+
+向 `main` 提交 Pull Request 时，GitHub Actions 构建全书并检查双语对齐、目录检索、站内链接、段落锚点、图片和打印版。推送到 `main` 或在该分支手动运行 `mdBook` 工作流，检查通过后会将 `book/` 发布到 GitHub Pages。

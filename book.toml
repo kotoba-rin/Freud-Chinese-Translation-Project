@@ -13,16 +13,21 @@ git-repository-url = "https://github.com/kotoba-rin/Freud-Chinese-Translation-Pr
 site-url = "/Freud-Chinese-Translation-Project/"
 no-section-label = true
 sidebar-header-nav = false
+default-theme = "light"
+preferred-dark-theme = "navy"
 mathjax-support = true
-additional-css = ["theme/reader.css"]
+additional-css = ["theme/toggle.css", "theme/nav-search.css", "theme/reader.css"]
+additional-js = [
+    "theme/toggle.js", "theme/nav-search-core.js", "theme/nav-search.js", "theme/reader.js",
+]
 
 [output.html.fold]
 enable = true
 level = 0
 
-# 避免生成包含全套原译文的单页和全文索引。
 [output.html.print]
-enable = false
+enable = true
 
+# 用篇目与段号索引替代整套原译文的全文索引。
 [output.html.search]
 enable = false

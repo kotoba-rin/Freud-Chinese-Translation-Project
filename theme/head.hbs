@@ -1,0 +1,11 @@
+<script>
+// Migrate legacy choices before mdBook initializes the first-paint theme.
+try {
+  var freudSavedTheme = localStorage.getItem("mdbook-theme");
+  var freudThemeAliases = { rust: "light", coal: "navy", ayu: "navy" };
+  var freudNormalizedTheme = freudSavedTheme && freudSavedTheme.replace(/^"|"$/g, "");
+  if (freudThemeAliases[freudNormalizedTheme]) {
+    localStorage.setItem("mdbook-theme", freudThemeAliases[freudNormalizedTheme]);
+  }
+} catch (error) { /* Reading remains available when storage is disabled. */ }
+</script>

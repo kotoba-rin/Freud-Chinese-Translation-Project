@@ -15,9 +15,22 @@
 !/.github/scripts/
 !/.github/scripts/build_book.py
 !/.github/scripts/check_book.py
+!/.github/scripts/navigation.py
+!/.github/scripts/parallel.py
+!/.github/scripts/prepare_print.py
+!/.github/tests/
+!/.github/tests/test_navigation.js
+!/.github/tests/test_parallel.py
 !/book.toml
 !/theme/
 /theme/**
+!/theme/head.hbs
+!/theme/toggle.css
+!/theme/toggle.js
+!/theme/nav-search-core.js
+!/theme/nav-search.js
+!/theme/nav-search.css
+!/theme/reader.js
 !/theme/reader.css
 
 # 项目技能，只收录这两套技能的说明、界面元数据、工具和测试。

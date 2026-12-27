@@ -1,0 +1,98 @@
+"""Regression checks for the reader's two entry points and printed edition."""
+
+import re
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from parallel import annotations, article
+from prepare_print import ALT, END, START, combine
+
+
+ZH = Path("texts/volume/translation/example.md")
+SOURCE = Path("texts/volume/original/example.md")
+
+
+def manuscript(language):
+    return f"""# {language}
+
+<!-- source-language: de -->
+<!-- gw-volume: XII -->
+
+<!-- id: freud-12-07-0003 -->
+
+<a id="freud-12-07-0003"></a>
+
+<!-- gw-pages: 229,230 -->
+<!-- gw-type: body -->
+
+{language} <a id="ref" href="#note">1</a>
+
+<!-- id: freud-12-07-0092 -->
+
+<a id="freud-12-07-0092"></a>
+
+<!-- gw-pages: 230 -->
+<!-- gw-type: note -->
+
+> <a id="note" href="#ref">1)</a> {language}
+>
+> <!-- id: freud-12-07-0093 -->
+> <a id="freud-12-07-0093"></a>{language}
+"""
+
+
+class ReaderTests(unittest.TestCase):
+    def setUp(self):
+        self.pages = {ZH: manuscript("中文"), SOURCE: manuscript("Deutsch")}
+
+    def test_both_entries_preserve_footnote_round_trips(self):
+        for primary, other, prefix in [(ZH, SOURCE, "orig-"), (SOURCE, ZH, "zh-")]:
+            page = article(self.pages, primary, other)
+            self.assertEqual(page.count("<section "), 2)
+            self.assertEqual(page.count('id="freud-12-07-0093"'), 1)
+            self.assertIn('data-paragraph-ids="freud-12-07-0092 freud-12-07-0093"', page)
+            self.assertIn('id="ref" href="#note"', page)
+            self.assertIn(f'id="{prefix}ref" href="#{prefix}note"', page)
+            self.assertIn(f'id="{prefix}note" href="#{prefix}ref"', page)
+            self.assertIn("GW XII, 229–230", page)
+            self.assertIn('data-language="DE"', page)
+
+    def test_mismatched_continuation_id_fails(self):
+        self.pages[SOURCE] = self.pages[SOURCE].replace("0093", "0094")
+        with self.assertRaisesRegex(ValueError, "Paragraph IDs differ"):
+            article(self.pages, ZH, SOURCE)
+
+    def test_plate_after_note_remains_visible(self):
+        for path in self.pages:
+            self.pages[path] += "\n<!-- gw-figure -->\n![图版](../../../assets/full/01.png)"
+        page = article(self.pages, ZH, SOURCE)
+        self.assertNotIn('class="parallel-paragraph note-block"', page)
+        self.assertEqual(page.count('class="note-block"'), 2)
+        self.assertEqual(len(re.findall(r"</div>\s+<!-- gw-figure -->", page)), 2)
+
+    def test_supplement_has_no_original_or_pending_page_label(self):
+        self.pages[ZH] = self.pages[ZH].replace("229,230", "pending")
+        page = article(self.pages, ZH)
+        self.assertNotIn('class="original-block"', page)
+        self.assertNotIn("GW XII, pending", page)
+        self.assertIn('class="translation-block"', page)
+
+    def test_notes_and_personal_comments_are_distinct(self):
+        html = annotations('正文\n\n<a id="nb-13-rubric-1"></a>\n\n> [注1] 说明\n\n> <!-- 笔记 -->\n> 随笔')
+        self.assertIn('class="note-block">\n\n<a id="nb-13-rubric-1"', html)
+        self.assertIn('class="commentary-block">', html)
+
+    def test_print_has_one_copy_and_keeps_real_note_suffixes(self):
+        pair = ('<h1>译稿</h1>' + ALT + '原题</p><section id="gw-bib-01-ref-1">'
+                '<a href="#gw-bib-01-ref-1-1">1</a></section>')
+        source = '<h1 id="source">Titel</h1>' + ALT + '译稿</p>duplicate'
+        result = combine(pair + START + source + END)
+        self.assertIn('<h2 id="source">Titel</h2>', result)
+        self.assertNotIn("duplicate", result)
+        self.assertIn('href="#gw-bib-01-ref-1"', result)
+
+
+if __name__ == "__main__":
+    unittest.main()

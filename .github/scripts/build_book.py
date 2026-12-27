@@ -1,16 +1,15 @@
 """Prepare the public, Git-tracked reading edition for mdBook."""
 
-import os
 import re
 import shutil
 import subprocess
 from html import escape
 from pathlib import Path
-from urllib.parse import quote
+
+from navigation import write_index
+from parallel import article, title
 
 BUILD = Path("build")
-# Skip inline aliases retained for older citations. Continuations of notes use "> ".
-PARAGRAPH = re.compile(r'^(> )?<a id="((?:freud|gw)-[\w-]+-\d{4})"></a>', re.M)
 LOCAL_SCAN = re.compile(
     r"^<!-- gw-navigation -->\n(?:\[↗\]\(\.\./\.\./\.\./sources/nb/[^)\n]+\) *)+\n",
     re.MULTILINE,
@@ -41,6 +40,10 @@ def mathjax(match):
 def prepare(path):
     text = path.read_text(encoding="utf-8")
     text = re.sub(r"(\]\((?:[\w.-]+/)*)README\.md(?=[#)])", r"\1index.md", text)
+    if path == Path("README.md"):
+        # Lead with the introduction, not the repository's link back to this site.
+        text = re.sub(r"^\*\*Freud Chinese Translation Project\*\*.*\n\n", "", text, flags=re.M)
+        text = re.sub(r"^(\[作品目录\].*)\n\n(本项目以.*)$", r"\2\n\n\1", text, flags=re.M)
     if path.parts[0] == "supplement":
         text = LOCAL_SCAN.sub("", text)
         text = text.replace("译稿内的 ↗ 指向本地影印件，在 GitHub 上无法打开。", "")
@@ -51,24 +54,6 @@ def prepare(path):
     if path.parts[0] in ("texts", "appendices", "supplement"):
         text = re.sub(r"\$\$([^$]+)\$\$|\$([^$\n]+)\$", mathjax, text)
     return text
-
-
-def link_pair(text, path, other, label):
-    relative = Path(os.path.relpath(other, path.parent))
-    href = quote(relative.with_suffix(".html").as_posix())
-
-    def paired_anchor(match):
-        prefix, pid = match.groups("")
-        return (f'{prefix}<a id="{pid}" class="parallel" href="{href}#{pid}" '
-                f'title="对读{label} · {pid}" aria-label="查看同段{label}">{label[0]}</a>')
-
-    heading, body = PARAGRAPH.sub(paired_anchor, text).split("\n", 1)
-    return f"{heading}\n\n[查看{label}]({quote(relative.as_posix())})\n{body}"
-
-
-def title(text):
-    heading = text.split("\n", 1)[0].removeprefix("# ")
-    return re.sub(r'<a href="#[^"]+">.*?</a>|\[[^]]+\]\(#[^)]+\)', "", heading)
 
 
 def make_summary(pages):
@@ -83,12 +68,9 @@ def make_summary(pages):
         summary.append(f"{'    ' * depth}- [{label}]({path})")
 
     def pair(zh, original, depth):
-        if PARAGRAPH.findall(pages[zh]) != PARAGRAPH.findall(pages[original]):
-            raise ValueError(f"Paragraph IDs differ: {zh}, {original}")
         chapter(zh, title(pages[zh]), depth)
         chapter(original, "原文 · " + title(pages[original]), depth + 1)
-        pages[zh] = link_pair(pages[zh], zh, original, "原文")
-        pages[original] = link_pair(pages[original], original, zh, "译文")
+        pages[zh], pages[original] = article(pages, zh, original), article(pages, original, zh)
 
     chapter("index.md", "项目首页")
     chapter("texts/index.md", "作品目录")
@@ -100,15 +82,16 @@ def make_summary(pages):
     for number, heading, body in sections:
         path = Path(f"texts/gw-{number}.md")
         pages[path] = f"# {heading}\n" + body.replace("](#volumes)", "](index.md#volumes)")
-        chapter(path, heading, 1)
+        chapter(path, heading)
         for zh in translations:
             if zh.parts[0] == "texts" and zh.parts[1].startswith(number + "_"):
-                pair(zh, zh.parents[1] / "original" / zh.name, 2)
+                pair(zh, zh.parents[1] / "original" / zh.name, 1)
 
     chapter("supplement/index.md", "补遗卷")
     for zh in translations:
         if zh.parts[0] == "supplement":
             chapter(zh, f"{zh.name[:2]} · {title(pages[zh])}", 1)
+            pages[zh] = article(pages, zh)
 
     for folder, label in (("appendices", "卷首与附录"), ("appendices/bibliography", "分卷书目")):
         chapter(Path(folder) / "index.md", label)
@@ -140,6 +123,7 @@ def main():
         shutil.rmtree(BUILD)
     BUILD.mkdir()
     (BUILD / "SUMMARY.md").write_text(summary, encoding="utf-8")
+    write_index(pages, summary, BUILD)
     for path in assets:
         (BUILD / path).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(path, BUILD / path)
