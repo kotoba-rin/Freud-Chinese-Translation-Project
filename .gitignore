@@ -7,6 +7,19 @@
 !/NOTICE.md
 !/LICENSE
 
+# 只公开 Pages 流水线和 mdBook 配置，build/ 和 book/ 为生成目录。
+!/.github/
+/.github/**
+!/.github/workflows/
+!/.github/workflows/mdbook.yml
+!/.github/scripts/
+!/.github/scripts/build_book.py
+!/.github/scripts/check_book.py
+!/book.toml
+!/theme/
+/theme/**
+!/theme/reader.css
+
 # 项目技能，只收录这两套技能的说明、界面元数据、工具和测试。
 !/.agents/
 /.agents/*

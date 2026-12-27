@@ -1,0 +1,28 @@
+[book]
+title = "弗洛伊德全集汉译计划"
+description = "按《弗洛伊德全集》卷次阅读原文、中文译稿、补遗及书目。"
+language = "zh-CN"
+src = "build"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+git-repository-url = "https://github.com/kotoba-rin/Freud-Chinese-Translation-Project"
+site-url = "/Freud-Chinese-Translation-Project/"
+no-section-label = true
+sidebar-header-nav = false
+mathjax-support = true
+additional-css = ["theme/reader.css"]
+
+[output.html.fold]
+enable = true
+level = 0
+
+# 避免生成包含全套原译文的单页和全文索引。
+[output.html.print]
+enable = false
+
+[output.html.search]
+enable = false

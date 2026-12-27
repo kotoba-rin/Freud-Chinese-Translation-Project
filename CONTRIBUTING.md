@@ -81,6 +81,21 @@
 
 提交前检查差异，确认目录能打开、段号不重复、页码和注释可对应。篇内图版和卷首肖像用 Markdown 相对路径引用仓库内的图片，保留图题和 GW 卷页。新增或替换图片时，检查 Git 是否列出对应附件，并把图片与引用它的文本一同提交。
 
-扫描本、旧裁图、校勘用图、识别结果、校验表、脚本和个人配置留在本地。
+扫描本、旧裁图、校勘用图、识别结果、校验表、本地校勘脚本和个人配置留在本地。
 
 请确认你有权提交所写的内容，并阅读[许可与版权说明](NOTICE.md)。
+
+## 构建在线阅读版
+
+在 Git 工作区安装 Python 3.9 或更高版本和 [mdBook 0.5.2](https://github.com/rust-lang/mdBook/releases/tag/v0.5.2)，从仓库根目录运行以下命令。
+
+```sh
+python3 .github/scripts/build_book.py
+mdbook build
+python3 .github/scripts/check_book.py
+python3 -m http.server 8000 --bind 127.0.0.1 --directory book
+```
+
+打开 `http://127.0.0.1:8000/` 预览。点击段落右侧的“原”或“译”可切换到对应段落。构建只读取 Git 已跟踪的文稿和图版，新文件需先加入 Git 索引。请直接编辑源文件，`build/` 和 `book/` 会在构建时重建。
+
+向 `main` 提交 Pull Request 时，GitHub Actions 构建全书并检查站内链接、段落锚点和图片。推送到 `main` 或在该分支手动运行 `mdBook` 工作流，检查通过后会将 `book/` 发布到 GitHub Pages。

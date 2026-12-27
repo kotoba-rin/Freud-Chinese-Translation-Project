@@ -1,0 +1,45 @@
+/* Keep the link to the corresponding paragraph outside the reading column. */
+.content main { overflow-wrap: anywhere; }
+.content main:has(.parallel) { padding-inline-end: 2.6rem; }
+.content main p { line-height: 1.8; }
+.content p:has(> .parallel:only-child) {
+    height: 0;
+    margin: 0;
+}
+.content a.parallel {
+    float: right;
+    clear: right;
+    margin-inline-end: -2.6rem;
+    font-size: 1.25rem;
+    line-height: 2.6rem;
+    text-align: center;
+    width: 2.5rem;
+    scroll-margin-top: 5rem;
+}
+.parallel:target, .parallel:hover, .parallel:focus-visible {
+    background: var(--quote-bg);
+    outline: 1px solid currentColor;
+}
+.content table { font-size: 0.92em; line-height: 1.6; }
+.content th, .content td { padding: 0.5em 0.65em; }
+.content th { white-space: nowrap; }
+.content td { vertical-align: top; }
+.content .MathJax_Display { overflow-x: auto; }
+
+/* Stack the two long titles in the six-column GW and supplement catalogues. */
+@media (max-width: 760px) {
+    .content table:has(th:nth-child(6)) { display: block; }
+    .content thead:has(th:nth-child(6)) { display: none; }
+    .content table:has(th:nth-child(6)) tbody { display: block; }
+    .content tbody tr:has(td:nth-child(6)) {
+        display: grid;
+        grid-template-columns: 2em 1fr auto auto;
+        gap: 0.35em 0.7em;
+        padding: 0.8em 0.4em;
+    }
+    .content tr:has(td:nth-child(6)) td { border: none; padding: 0; }
+    .content tr:has(td:nth-child(6)) td:first-child { grid-row: 1 / 4; }
+    .content tr:has(td:nth-child(6)) td:nth-child(3) { grid-area: 1 / 2 / 2 / -1; font-weight: bold; }
+    .content tr:has(td:nth-child(6)) td:nth-child(2) { grid-area: 2 / 2 / 3 / -1; }
+    .content tr:has(td:nth-child(6)) td:nth-child(5)::after { content: " 页"; }
+}
