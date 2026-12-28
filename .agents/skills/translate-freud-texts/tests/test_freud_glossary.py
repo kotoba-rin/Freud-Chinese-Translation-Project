@@ -26,9 +26,14 @@ class GlossaryTests(unittest.TestCase):
         self.assertEqual(json.loads(embedded[1]), csv_rows[1:])
         self.assertEqual(len(csv_rows), len(groups)+1)
         terms = {row[0]: row for row in csv_rows[1:]}
-        self.assertEqual(set(terms["Übertragung"][1].split("；")), {"转移", "移情"})
+        self.assertEqual(set(terms["Übertragung"][1].split("；")),
+                         {"移情", "转移", "转译", "传递", "移交", "改述", "应用"})
         self.assertIn("freud-16-07-0003", terms["der Mann Moses"][7])
         md = content["md"].decode()
+        for sense, ref in [("移情（辞典译名　转移）", "GW01-05"), ("转译", "GW02-01"),
+                           ("移交", "GW16-02"), ("应用", "NB-34")]:
+            self.assertIn(f"{sense}<br>[【{ref}】]", md)
+        self.assertIn("[【GW02-01·1410】]", md)
         for examples in groups.values():
             for _, _, _, _, key, _ in examples:
                 self.assertIn("#"+key+")", md)

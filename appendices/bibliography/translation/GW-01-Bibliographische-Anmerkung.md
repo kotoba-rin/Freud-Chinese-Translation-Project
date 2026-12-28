@@ -591,7 +591,7 @@
 <!-- gw-order: 58 -->
 <!-- gw-type: entry -->
 
-1909 年　A. A. Brill 译，题为《癔症及其他精神神经症论文选——西格蒙德·弗洛伊德著》（Selected Papers on Hysteria and other Psychoneuroses by Sigmund Freud），《神经与精神疾病专著丛书》第 4 种，纽约。<a id="gw-bib-01-ref-1" href="#gw-bib-01-note-1">[注1]</a>
+1909 年　西格蒙德·弗洛伊德著，A. A. Brill 译，选集题为《癔症及其他精神神经症论文选》（Selected Papers on Hysteria and other Psychoneuroses by Sigmund Freud），《神经与精神疾病专著丛书》第 4 种，纽约。<a id="gw-bib-01-ref-1" href="#gw-bib-01-note-1">[注1]</a>
 
 <!-- id: gw-bib-01-0068 -->
 
@@ -817,7 +817,7 @@
 <!-- gw-order: 80 -->
 <!-- gw-type: entry -->
 
-1909 年　A. A. Brill 译，以《癔症及其他精神神经症论文选》（Selected Papers on Hysteria and other Psycho-Neuroses）为题发表，《神经与精神疾病专著丛书》第 4 种，纽约。
+1909 年　A. A. Brill 译，收入题为《癔症及其他精神神经症论文选》（Selected Papers on Hysteria and other Psycho-Neuroses）的选集，《神经与精神疾病专著丛书》第 4 种，纽约。
 
 <!-- id: gw-bib-01-0081 -->
 
@@ -1251,7 +1251,7 @@
 <!-- gw-order: 123 -->
 <!-- gw-type: entry -->
 
-1909 年　A. A. Brill 译，以《癔症及其他精神神经症论文选》（Selected Papers on Hysteria and other Psycho-Neuroses）为题发表，《神经与精神疾病专著丛书》第 4 种，纽约。
+1909 年　A. A. Brill 译，收入题为《癔症及其他精神神经症论文选》（Selected Papers on Hysteria and other Psycho-Neuroses）的选集，《神经与精神疾病专著丛书》第 4 种，纽约。
 
 <!-- id: gw-bib-01-0124 -->
 

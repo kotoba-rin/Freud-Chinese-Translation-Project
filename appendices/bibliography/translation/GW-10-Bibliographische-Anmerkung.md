@@ -3007,7 +3007,7 @@
 <!-- gw-order: 298 -->
 <!-- gw-type: entry -->
 
-1913 年　作为奥斯卡·梅斯默博士、教授主编的“教育学丛书”（Pädagogium）第 I 卷出版，Julius Klinkhardt 出版社，莱比锡。
+1913 年　作为奥斯卡·梅斯默博士（教授）主编的“教育学丛书”（Pädagogium）第 I 卷出版，Julius Klinkhardt 出版社，莱比锡。
 
 <!-- id: gw-bib-10-0299 -->
 

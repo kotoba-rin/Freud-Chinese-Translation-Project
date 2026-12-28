@@ -54,7 +54,7 @@
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
-奥迪耶博士提供的这个精彩的梦例，甚至能使外行人也略知梦的材料〔原转录 [unleserlich]〕有多么丰富，显在的梦象同藏在它背后的潜在思想有什么关系，分析一个梦对病人的治疗又有多大的意义。
+奥迪耶博士提供的这个精彩的梦例，甚至能使外行人也略知梦的材料〔原转录 [unleserlich]〕有多么丰富，显在的梦象同隐藏在它背后的潜在梦思有什么关系，梦的分析对治疗病人又有多大的意义。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/83-Geleitwort-zu-R-de-Saussure-La-m%C3%A9thode-psychanalytique-1922.pdf#page=2)

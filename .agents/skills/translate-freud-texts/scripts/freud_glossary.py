@@ -8,7 +8,7 @@ import io
 import json
 import re
 import unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import quote, unquote
 
@@ -119,20 +119,34 @@ def render(tables, groups):
         fr, en, other, alt = (join(e[2].get(k) for e in examples)
                               for k in ("法语", "英语", "其他", "辞典"))
         de = "" if term in (fr, en, other) else join([term]+[e[2].get("词形") for e in examples])
-        notes, links = [], []
+        notes, links, variants = [], defaultdict(list), defaultdict(list)
+        counts = Counter((e[0], e[3]) for e in examples)
         for label, usage, extra, ref, key, url in examples:
             sense = f"「{label}」" if zh != label else ""
-            notes.append(f"【{ref}】{sense}{usage}〔{key}〕")
-            links.append(f"[【{ref}】]({url})")
+            comparison = extra.get("辞典")
+            variant = ""
+            if comparison and comparison != label:
+                variants[label].append(comparison)
+                if sense and comparison not in usage:
+                    variant = f"（辞典译名「{comparison}」）"
+            notes.append(f"【{ref}】{sense}{usage}{variant}〔{key}〕")
+            location = ref if counts[label, ref] == 1 else f"{ref}·{key[-4:]}"
+            links[label].append(f"[【{location}】]({url})")
         data.append([term, zh, fr, de, en, other, alt, "\n".join(notes)])
         detail = " · ".join(l + " " + v for l, v in (("法", fr), ("英", en)) if v and v != term)
         left = term + ("<br>" + detail if detail else "")
-        right = zh + "<br>" + " ".join(links) + ("<br>辞典译名　" + alt if alt else "")
+        senses = []
+        for label, refs in links.items():
+            variant = join(variants[label])
+            comparison = f"（辞典译名　{variant}）" if variant else ""
+            senses.append(label + comparison + "<br>" + " ".join(refs))
+        right = "<br>".join(senses)
         entries[group(term)].append(f"| {left} | {right} |")
     md = [f"# {TITLE}", "",
           f"[离线检索]({TITLE}.html) · [CSV 表格]({TITLE}.csv) · 共 **{len(data):,}** 个词目", "",
-          "按原词首字母排列，变音字母归入基本字母。点击译名下的篇号可读例句。GW10-13 指第 X 卷第 13 篇，NB-01 指补遗卷第 1 项。列出的是用例，未穷举每次出现。", "",
-          "同一外文词在不同语境中的译法并列。法英对照仅供检索，译名以各篇底本和用法为据。用法说明及段号见分卷表、离线检索页和 CSV。", "",
+          "按原词首字母排列，变音字母归入基本字母。点击译名下的篇号可读例句。GW10-13 指第 X 卷第 13 篇，NB-01 指补遗卷第 1 项。同一译名在一篇中有多个例证时，篇号后加四位段号。", "",
+          "同一原词按译名分列例证。法英对照供检索，译名以各篇底本和用法为据。用法说明及段号见分卷表、离线检索页和 CSV。", "",
+          "“辞典”指迪伦·埃文斯著、李新雨译《拉康精神分析介绍性辞典》。本页另列与项目译名有别的辞典用语。“拉康项目”指《研讨班与拉康选集完整术语表》，各期异译及相关义项见用法说明。", "",
           " · ".join(f"[{g}](#{g.lower()})" for g in entries), "", "## 分卷用例", ""]
     def vol_link(path):
         label = "补遗卷" if path.parts[0]=="supplement" else "GW "+path.parent.name.split("_")[1][3:].replace("-", "–")

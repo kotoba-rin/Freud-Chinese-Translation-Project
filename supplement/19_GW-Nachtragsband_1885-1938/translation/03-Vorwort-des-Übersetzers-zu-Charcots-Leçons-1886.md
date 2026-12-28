@@ -80,7 +80,7 @@
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
-本书的核心是论癔症的那几篇精湛而具有奠基意义的讲演。癔症这种神经症，正因鲜为人知而备受诋毁。我们有理由同作者一道期待，这几篇讲演会给人们对癔症的评价开辟一个新时代。因此，我征得夏尔科教授的同意，把法文题作《神经系统疾病讲义》第三卷（Leçons sur les maladies du système nerveux. Tome troisième）的这本书改了个书名，在书中所论的各个题目里，特地把癔症标举出来。
+本书的核心是论癔症的那几篇精湛而具有奠基意义的讲演。癔症这种神经症，正因鲜为人知而备受诋毁。我们有理由同作者一道期待，这几篇讲演将开创重新评价癔症的时代。因此，我征得夏尔科教授的同意，把法文题作《神经系统疾病讲义》第三卷（Leçons sur les maladies du système nerveux. Tome troisième）的这本书改了个书名，在书中所论的各个题目里，特地把癔症标举出来。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/03-Vorwort-des-%C3%9Cbersetzers-zu-Charcots-Le%C3%A7ons-1886.pdf#page=2)

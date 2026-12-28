@@ -2,38 +2,63 @@
 
 [全项目术语表](../../术语表/弗洛伊德全集术语表.md) · [本卷目录](../README.md#gw-16)
 
-下列译名适用于所列义项。点击段号可读译文，正卷可按相同段号对照原文。法英对照仅供查词。
+译名依所引原段的义项而定。点击段号可读译文。原文与译文段号相同。“辞典”指迪伦·埃文斯著、李新雨译《拉康精神分析介绍性辞典》。“拉康项目”指《研讨班与拉康选集完整术语表》。法英对照供检索。
 
 | 外文 | 统一中文译名 | 备注 |
 | --- | --- | --- |
-| Ablehnung der Weiblichkeit | 拒绝女性气质 | 弗洛伊德借此概括两性各自对阉割情结采取的特定态度。<br>[freud-16-06-0065](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0065) |
-| Bändigung | 驯服 | 这里指驱力纳入自我的组织，能够受到其他意向的影响，仍可寻求满足。<br>[freud-16-06-0019](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0019) |
-| Bemächtigungstrieb | 占有驱力 | 这里指同爱的驱力配合，使人得以占有其对象的驱力。<br>[freud-16-02-0011](translation/02-Warum-Krieg-1933.md#freud-16-02-0011) |
-| Depersonalisation | 人格解体 | 指自己的自我有一部分显得陌生，须与外在现实显得陌生的情形区分。<br>[freud-16-09-0016](translation/09-Brief-an-Romain-Rolland-Eine-Erinnerungsst%C3%B6rung-auf-der-Akropolis-1936.md#freud-16-09-0016) |
+| Ablehnung der Weiblichkeit | 拒绝女性气质 | 指两性对阉割情结的两种不同反应所具有的共同点。这里的 Ablehnung 是拒绝，与对现实知觉的 Verleugnung 有别。<br>法语　refus de la féminité<br>英语　repudiation of femininity<br>[freud-16-06-0065](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0065) |
+| analytisches Objekt | 分析对象 | 一位分析家主动请另一人分析自己，自己成为这次分析的对象。<br>词形　analytischen Objekt<br>[freud-16-06-0012](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0012) |
+| Bändigung | 驯服 | “驯服”带引号。驱力仍可寻求满足，但已纳入自我的组织，能够受其他意向影响。所解决的是冲突，驱力要求并未消失。<br>法语　domptage<br>英语　taming<br>[freud-16-06-0019](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0019) |
+| Bemächtigungstrieb | 占有驱力 | 指促使人取得并掌握对象的驱力。弗洛伊德以此说明，爱的驱力要得到对象，也得有另一类驱力参与。<br>法语　pulsion d’emprise<br>英语　instinct for mastery<br>[freud-16-02-0011](translation/02-Warum-Krieg-1933.md#freud-16-02-0011) |
+| bis | 第二次 | 同一字形在德语中表示时间的界限，在拉丁语中表示第二次，法语观众也用它要求重演。失误的解释有赖于三个语境的衔接。<br>其他　bis<br>[freud-16-04-0003](translation/04-Die-Feinheit-einer-Fehlhandlung-1935.md#freud-16-04-0003) |
+| das Verdrängte | 被压抑物 | 被压抑物归于本我，受本我的机制支配，却有其特殊的发生过程。须同一直留在本我中的无意识内容分开。<br>法语　le refoulé<br>英语　the repressed<br>[freud-16-07-0192](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0192) |
+| Depersonalisation | 人格解体 | 自我的一部分变得陌生。与之相对，外界现实的一部分也可显得陌生。拉康项目 dépersonnalisation 同译。<br>法语　dépersonnalisation<br>英语　depersonalization<br>[freud-16-09-0016](translation/09-Brief-an-Romain-Rolland-Eine-Erinnerungsst%C3%B6rung-auf-der-Akropolis-1936.md#freud-16-09-0016) |
+| der Analysierte | 受分析者 | 这里是分析家向其传达构拟的那个人。拉康项目区分 analysé 与着重主体主动言说的 analysant。<br>词形　dem Analysierten<br>法语　analysé<br>[freud-16-05-0008](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0008) |
 | der eine Mann Moses | 摩西一人 | eine 强调仅凭摩西一人。与反复出现的 der Mann Moses“摩西其人”相区别。<br>[freud-16-07-0214](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0214) |
 | der große Mann | 伟人 | 专指影响群体的伟大人物。有关父亲的文字还利用了儿童眼中“大人”的字面义。<br>[freud-16-07-0220](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0220) |
 | der Mann Moses | 摩西其人 | 正文突出摩西本人的历史作用。书名作《摩西与一神教》，der eine Mann Moses 另有“摩西一人”的强调。<br>[freud-16-07-0003](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0003) |
-| Deutung | 解释 | 这里专指对单个念头、一次失误动作等个别材料所做的工作，与构拟相区分。<br>法语　interprétation<br>英语　interpretation<br>[freud-16-05-0008](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0008) |
+| Deutung | 解释 | 处理材料的单个成分，如一个忽然浮现的念头或一次失误动作。与向受分析者呈现一段早年经历的构拟相对读。参见《辞典》〈解释〉及拉康项目 interprétation。<br>法语　interprétation<br>英语　interpretation<br>辞典　解释<br>[freud-16-05-0008](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0008) |
 | die monotheistische Religion | 一神教 | 第三篇篇题与全书题名用同一译语，保留 Religion 所指的宗教含义。<br>[freud-16-07-0342](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0342) |
-| Entfremdungsgefühl | 陌生感 | 指亲眼所见的现实一时显得难以置信或不真实的感觉。<br>[freud-16-09-0015](translation/09-Brief-an-Romain-Rolland-Eine-Erinnerungsst%C3%B6rung-auf-der-Akropolis-1936.md#freud-16-09-0015) |
-| Gefühlsbindungen | 感情联结 | 共同利益使成员彼此联结起来，形成维系群体的力量。<br>[freud-16-02-0007](translation/02-Warum-Krieg-1933.md#freud-16-02-0007) |
-| historische Wahrheit | 历史的真实 | 这里指妄想所包含的早年经历的真实成分，须同妄想对眼前现实的判断区分。<br>词形　historischer Wahrheit<br>法语　vérité historique<br>英语　historical truth<br>[freud-16-05-0021](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0021) |
-| historische Wahrheit | 历史的真实 | 讨论宗教与妄想时，须与物质的真实相对读，勿与历史现实混为一谈。<br>法语　vérité historique<br>英语　historical truth<br>[freud-16-07-0259](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0259) |
+| Drang | 推动力 | 有生命者复归无生命状态的内在趋向。参照第 X 卷讨论驱力时的用语及拉康项目 Drang。<br>法语　poussée<br>英语　pressure<br>[freud-16-06-0056](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0056) |
+| Entfremdungsgefühl | 陌生感 | 卫城经验中，眼前的实景一时显得不真实。另见拉康项目 Entfremdung 条对陌生感和结构意义的“异化”的区分。<br>法语　sentiment d’étrangeté<br>英语　feeling of alienation<br>[freud-16-09-0015](translation/09-Brief-an-Romain-Rolland-Eine-Erinnerungsst%C3%B6rung-auf-der-Akropolis-1936.md#freud-16-09-0015) |
+| Ergänzungsreihe | 互补系列 | 两项致病因素可按不同比例共同起作用。一项增加可以补足另一项的不足，只有两端才谈得上单一动因。<br>法语　série complémentaire<br>英语　complemental series<br>[freud-16-07-0145](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0145) |
+| Fausse Reconnaissance | 错误再认 | 把某种内容误认作属于自我的，与陌生感中把某种内容排除在自身之外的趋向相对。<br>法语　Fausse Reconnaissance<br>英语　false recognition<br>[freud-16-09-0016](translation/09-Brief-an-Romain-Rolland-Eine-Erinnerungsst%C3%B6rung-auf-der-Akropolis-1936.md#freud-16-09-0016) |
+| Fixierung an das Trauma | 对创伤的固着 | 可表现为重演或重温创伤。下一段说明，力求避免重演也可能是对同一创伤的固着。<br>法语　fixation au traumatisme<br>英语　fixation to the trauma<br>[freud-16-07-0149](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0149) |
+| Gefühlsbindungen | 感情联结 | 成员因认识到彼此利益与共而建立的感情联结。下文还讨论爱与认同这两种联结方式。<br>法语　liens affectifs<br>英语　emotional ties<br>[freud-16-02-0007](translation/02-Warum-Krieg-1933.md#freud-16-02-0007) |
+| Gegenbesetzung | 反投注 | 使仍然鲜明的记忆痕迹同其他思维过程隔离开来。下一段讨论这种投注减弱时被压抑物如何重现。<br>词形　Gegenbesetzungen<br>法语　contre-investissement<br>英语　anticathexis<br>[freud-16-07-0188](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0188) |
+| historische Wahrheit | 历史的真实 | 指妄想中保存的早年经历。分析的任务是辨认这一真实成分，把它从附着其上的当下情境中分离出来，归还给过去。<br>词形　historischer Wahrheit<br>法语　vérité historique<br>英语　historical truth<br>[freud-16-05-0021](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0021) |
+| historische Wahrheit | 历史的真实 | 就信仰的内容与力量追问其历史根据，与本段 die materielle〔Wahrheit〕“物质的真实”对举。两者都用 Wahrheit，不宜把前者改写为历史事实。<br>法语　vérité historique<br>英语　historical truth<br>[freud-16-07-0259](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0259) |
 | Ichveränderung | 自我的改变 | 这里特指防御在自我中留下的改变，以假定能始终配合分析的正常自我为参照。<br>[freud-16-06-0043](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0043) |
-| indirekte Bestätigung | 间接的证实 | 病人随后的联想即使未明说赞同，也可能为判断构拟提供依据。<br>[freud-16-05-0014](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0014) |
-| Klebrigkeit der Libido | 力比多的黏性 | 指力比多投注难以从原来的对象撤回并移向新对象的特性。<br>[freud-16-06-0046](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0046) |
-| Konstruktion | 构拟 | 分析家根据陆续取得的材料，把受分析者所遗忘的一段早年经历重新组织起来。<br>法语　construction<br>英语　construction<br>[freud-16-05-0008](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0008) |
-| Latenzzeit | 潜伏期 | 按语境分别指性发展中的时期、创伤后的间隔，或弗洛伊德对民族史的类比。<br>法语　période de latence<br>英语　latency period<br>[freud-16-07-0148](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0148) |
-| Lehranalyse | 训练分析 | 指分析家在受训过程中自己接受的分析。<br>词形　Lehranalysen<br>[freud-16-06-0018](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0018) |
-| männlicher Protest | 男性抗议 | 这里引述阿德勒的用语，指男人抗拒自己对另一个男人采取被动态度。<br>[freud-16-06-0065](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0065) |
+| Identifizierung | 认同 | 共同体成员之间的感情联结。后文指出，共有的重要特征可以唤起认同。参见《辞典》〈认同〉及拉康项目 identification。<br>词形　Identifizierungen<br>法语　identification<br>英语　identification<br>辞典　认同<br>[freud-16-02-0010](translation/02-Warum-Krieg-1933.md#freud-16-02-0010) |
+| indirekte Bestätigung | 间接的证实 | 病人的联想与构拟相合，甚至口误也会在反驳中透露赞同。这些线索有待后续分析验证。<br>法语　confirmation indirecte<br>英语　indirect confirmation<br>[freud-16-05-0014](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0014) |
+| Klebrigkeit der Libido | 力比多的黏性 | 迟迟不能从一个对象撤回力比多投注并转向新对象。相反的情形是力比多易于流动，新投注也容易解体。<br>法语　viscosité de la libido<br>英语　adhesiveness of the libido<br>[freud-16-06-0046](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0046) |
+| Kompromißbildung | 妥协形成物 | 创伤引起的两种相反趋向都参与症状的形成。这里特指由此产生的症状。<br>词形　Kompromißbildungen<br>法语　formation de compromis<br>英语　compromise formation<br>[freud-16-07-0150](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0150) |
+| Konstruktion | 构拟 | 分析家根据新涌现的材料，逐段构拟受分析者所遗忘的早年经历。每一段都须经后续分析检验。<br>法语　construction<br>英语　construction<br>[freud-16-05-0008](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0008) |
+| Latenzzeit | 潜伏期 | 此处从幼儿性活动的第一阶段结束算起，延续到青春期。《辞典》〈阉割情结〉也用“潜伏期”。同篇另以创伤后的间隔类比民族史。<br>法语　période de latence<br>英语　latency period<br>辞典　潜伏期<br>[freud-16-07-0148](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0148) |
+| Lehranalyse | 训练分析 | 分析家受训时亲自接受的分析。拉康项目 analyse didactique 作“训练分析”，《辞典》〈训练〉与“治疗性分析”对举。<br>词形　Lehranalysen<br>法语　analyse didactique<br>英语　training analysis<br>辞典　训练性分析<br>[freud-16-06-0018](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0018) |
+| männlicher Protest | 男性抗议 | 阿德勒的用语。弗洛伊德认为它恰能描述男性对自身被动态度的抗拒，概括两性时另提“拒绝女性气质”。<br>法语　protestation virile<br>英语　masculine protest<br>[freud-16-06-0065](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0065) |
 | Motivenrose | 动机风向图 | 利希滕贝格借风向的组合说明多种动机如何一同促成一项行动。<br>[freud-16-02-0012](translation/02-Warum-Krieg-1933.md#freud-16-02-0012) |
-| negative therapeutische Reaktion | 负性治疗反应 | 指病人在分析取得进展时反而出现症状加重、全身状况恶化等反应。<br>[freud-16-05-0015](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0015) |
-| Persönlichkeitsspaltung | 人格分裂 | 这里是“双重意识”的另一名称，须同防御过程中的自我分裂区分。<br>[freud-16-09-0016](translation/09-Brief-an-Romain-Rolland-Eine-Erinnerungsst%C3%B6rung-auf-der-Akropolis-1936.md#freud-16-09-0016) |
-| psychische Trägheit | 心理惰性 | 指分析虽已开出新的途径，驱力冲动却迟迟未循新路而行的情形。<br>词形　psychischer Trägheit<br>[freud-16-06-0047](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0047) |
-| Trauma | 创伤 | 关注经历对心理装置的作用及其后续加工。不可仅据事件性质推断结果。<br>法语　traumatisme<br>英语　trauma<br>[freud-16-07-0145](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0145) |
+| negative therapeutische Reaktion | 负性治疗反应 | 在罪疚意识、受苦需要等强烈因素支配下，构拟切中实情时症状反而加重。参见拉康项目 réaction thérapeutique négative。<br>法语　réaction thérapeutique négative<br>英语　negative therapeutic reaction<br>[freud-16-05-0015](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0015) |
+| Persönlichkeitsspaltung | 人格分裂 | 弗洛伊德认为这个名称比“双重意识”更为确切。与第 XVII 卷防御过程中两种态度并存的 Ichspaltung 分开。<br>法语　dédoublement de la personnalité<br>英语　splitting of the personality<br>[freud-16-09-0016](translation/09-Brief-an-Romain-Rolland-Eine-Erinnerungsst%C3%B6rung-auf-der-Akropolis-1936.md#freud-16-09-0016) |
+| psychische Entropie | 心理熵 | 作者转述对老年人僵化现象的一种解释，紧接着却指出当前讨论的是年轻人。<br>词形　psychischer Entropie<br>法语　entropie psychique<br>英语　psychical entropy<br>[freud-16-06-0047](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0047) |
+| psychische Topik | 心理地形学 | 从空间关系理解心理装置。此段明确限定这种构想与脑解剖学的关系。参见拉康项目 topique 及《辞典》〈意识〉所说的地形学模型。<br>法语　topique psychique<br>英语　psychical topography<br>[freud-16-07-0193](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0193) |
+| psychische Trägheit | 心理惰性 | 分析为驱力冲动开辟了新的途径，冲动却迟迟不循新路而行。下文另论各种过程及力量分配一概僵化的情形。<br>词形　psychischer Trägheit<br>法语　inertie psychique<br>英语　psychical inertia<br>[freud-16-06-0047](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0047) |
+| Reminiszenzen | 往事的追忆 | 此处试将癔症的命题引申到妄想。参看 freud-01-05-0022，早年那一表述中的“大半”没有在本句中重现。<br>法语　réminiscences<br>英语　reminiscences<br>[freud-16-05-0022](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0022) |
+| schriftliche Fixierung | 书面记录 | 指把同一材料记录成文，与口头传承相对。下文的 Fixierung an das Trauma 才是临床意义的固着。<br>词形　schriftlichen Fixierung<br>[freud-16-07-0134](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0134) |
+| Schuldbewußtsein | 罪疚意识 | 与受罚的需要并提，弗洛伊德把这部分力量定位于自我与超我的关系中。注意同 Schuldgefühl“罪疚感”的措辞差异。<br>[freud-16-06-0048](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0048) |
+| seelischer Apparat | 心理装置 | 这里的 seelisch 与 psychisch 都指心理活动。与第 XVII 卷 psychischer Apparat 同译。参见拉康项目 appareil psychique。<br>词形　seelischen Apparats<br>法语　appareil psychique<br>英语　psychical apparatus<br>[freud-16-07-0193](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0193) |
+| Trauma | 创伤 | 同一印象对不同体质的人可以有不同作用。这里的“创伤”取决于印象的强度与个体承受能力的关系。参见本段的互补系列。<br>法语　traumatisme<br>英语　trauma<br>[freud-16-07-0145](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0145) |
+| Triebanspruch | 驱力要求 | 本我向自我提出要求。是否以行动满足这一要求，还取决于自我怎样估量外界的阻碍。<br>法语　exigence pulsionnelle<br>英语　instinctual demand<br>[freud-16-07-0236](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0236) |
 | Triebstärke | 驱力强度 | 此处衡量驱力与自我冲突时的力量，既考虑体质条件，也考虑后来发生的增强。<br>[freud-16-06-0019](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0019) |
 | Triebverzicht | 放弃驱力的满足 | 指放弃驱力的一种满足方式，文中以不再用尿流浇灭火为例。<br>法语　renoncement pulsionnel<br>英语　instinctual renunciation<br>[freud-16-01-0005](translation/01-Zur-Gewinnung-des-Feuers-1932.md#freud-16-01-0005) |
 | Triebverzicht | 放弃驱力的满足 | 在文化与宗教语境中，放弃的是驱力要求的满足，不能据此断定驱力本身消失。<br>法语　renoncement pulsionnel<br>英语　instinctual renunciation<br>[freud-16-07-0236](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0236) |
-| Übertragungswiderstände | 移情抵抗 | 此处举例说明病人怎样因不愿屈从于作为父亲替身的分析家而拒绝帮助。<br>[freud-16-06-0068](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0068) |
+| Übersetzung | 转译 | 本我的一部分内容被自我接纳，取得前意识的性质。另一部分未经这种转译，仍留在本我中。这里用翻译作比喻。<br>法语　traduction<br>英语　translation<br>[freud-16-07-0192](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0192) |
+| Übertragung | 移交 | 宾语是权力，承接者是更大的共同体。这里讨论法与暴力的关系，须与治疗关系中的移情分开。<br>[freud-16-02-0008](translation/02-Warum-Krieg-1933.md#freud-16-02-0008) |
+| Übertragungswiderstände | 移情抵抗 | 男子不愿屈从于作为父亲替身的分析家，因而拒绝他的帮助。此处 Widerstand 沿用本项目临床译名“抵抗”。《辞典》及拉康项目将其单列为“阻抗”。<br>法语　résistances de transfert<br>英语　transference resistances<br>[freud-16-06-0068](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0068) |
+| Verdrängung | 压抑 | 论证的关节在于时间与对象。弗洛伊德要求考察当年压抑的材料与当下否认的材料之间的联系。<br>法语　refoulement<br>英语　repression<br>辞典　压抑<br>[freud-16-05-0022](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0022) |
+| Verleugnung | 否认 | 本段将当下被否认的现实同当年遭压抑的内容相联系。参见《辞典》〈拒认〉及拉康项目 Verleugnung 条所列两译。<br>法语　déni<br>英语　disavowal<br>辞典　拒认<br>[freud-16-05-0022](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0022) |
+| Verwerfung | 否决 | 与证实并列，指一项构拟经检验后可能得到的裁断。不能据此读入拉康的 forclusion。<br>[freud-16-05-0016](translation/05-Konstruktionen-in-der-Analyse-1937.md#freud-16-05-0016) |
+| Verwerfung | 摒弃 | 对象是被认为凭巫术发生效力的仪式。此处叙述摩西的宗教教诲。<br>[freud-16-07-0130](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0130) |
 | Widerstand vom Es | 来自本我的抵抗 | 作者曾这样称呼驱力冲动迟迟不肯改道的情形，此处对名称是否恰当有所保留。<br>[freud-16-06-0047](translation/06-Die-endliche-und-die-unendliche-Analyse-1937.md#freud-16-06-0047) |
-| Wiederkehr des Verdrängten | 被压抑物的重现 | 被压抑的内容可经歪曲而以症状等形式重新出现。<br>法语　retour du refoulé<br>英语　return of the repressed<br>[freud-16-07-0254](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0254) |
+| Wiederholungszwang | 重复强迫 | 即使早年的情感关系已被遗忘，也可以在同另一个人的关系中重演。《辞典》〈重复〉另作“强制性重复”，拉康项目兼收“强迫性重复”。<br>法语　compulsion de répétition<br>英语　repetition compulsion<br>辞典　强制性重复<br>[freud-16-07-0149](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0149) |
+| Wiederkehr des Verdrängten | 被压抑物的重现 | 重现的内容与原来相比已大为歪曲。对读《辞典》〈压抑〉的“压抑物的返回”及拉康项目 retour du refoulé 的“遭压抑之物的返回”。<br>法语　retour du refoulé<br>英语　return of the repressed<br>辞典　压抑物的返回<br>[freud-16-07-0254](translation/07-Der-Mann-Moses-und-die-monotheistische-Religion-1939.md#freud-16-07-0254) |

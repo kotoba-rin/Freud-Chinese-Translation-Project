@@ -62,7 +62,7 @@ summary::after {content:"+";font:22px/1 var(--serif);color:var(--accent);text-al
 details[open] summary::after {content:"−"}
 .word {font:22px/1.35 var(--serif)}
 .zh {font-size:16px}
-.refs {display:block;font:13px/1.5 sans-serif;color:var(--soft);margin-top:4px}
+.refs {display:block;font:13px/1.5 sans-serif;color:var(--soft);margin-top:4px;word-break:keep-all}
 .detail {border-left:2px solid var(--accent);margin:0 15px 16px 10px;padding:0 14px}
 .detail p {margin:0;white-space:pre-wrap}
 .detail p+p {margin-top:8px}
@@ -116,7 +116,7 @@ footer a {flex:none}
     <span id="status" role="status"></span>
   </div>
 </section>
-<p class="hint">可查中、德、法、英译名。输入 GW08-19 查第八卷第十九篇，NB-01 查补遗卷第一篇。段号可直接复制到项目中查找。</p>
+<p class="hint">输入 GW08-19 查第八卷第十九篇，NB-01 查补遗卷第一篇。可用中外文或段号检索。“辞典”指迪伦·埃文斯著、李新雨译《拉康精神分析介绍性辞典》。“拉康项目”指《研讨班与拉康选集完整术语表》。</p>
 <nav id="letters" aria-label="按词目首字母筛选"></nav>
 <div class="columns" id="legend"><span>词目</span><span>项目译名<small>点按词条查看用法和例证</small></span></div>
 <noscript>离线检索需要 JavaScript，也可以打开上方的 Markdown 版。</noscript>
@@ -174,7 +174,11 @@ function entry({row,rank}) {
   const word = node("span","","word"), zh = node("span","","zh");
   highlight(word,row[0]); highlight(zh,row[1]);
   const refs = [...new Set(row[7].match(/【(?:GW|NB)[^】]*】/g) || [])];
-  if (refs.length) zh.append(node("small",refs.join(" "),"refs"));
+  if (refs.length) {
+    const label = refs.length > 3 ? refs.length+" 篇 · "+row[7].split("\n").length+" 条例证"
+      : refs.join(" ").replaceAll("-","‑");
+    zh.append(node("small",label,"refs"));
+  }
   title.append(word,zh); card.append(title);
   const detail = node("div","","detail");
   extraLabels.forEach((label,n) => {

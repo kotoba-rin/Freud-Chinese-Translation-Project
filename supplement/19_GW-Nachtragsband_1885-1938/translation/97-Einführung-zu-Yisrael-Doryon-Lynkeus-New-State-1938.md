@@ -41,7 +41,7 @@
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-多里翁先生的书，是把这座纪念像重新竖起来的第一个尝试。
+多里翁先生的书，是重新竖起这座纪念像的第一次尝试。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/97-Einf%C3%BChrung-zu-Yisrael-Doryon-Lynkeus-New-State-1938.pdf#page=1)

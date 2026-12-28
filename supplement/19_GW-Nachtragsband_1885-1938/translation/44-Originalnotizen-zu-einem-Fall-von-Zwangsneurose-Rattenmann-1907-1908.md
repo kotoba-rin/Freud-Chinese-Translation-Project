@@ -43,7 +43,7 @@
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-每逢讲到要紧的关节，都能看到他脸上有一种古怪的表情。在我看来，这神情只能解释为他对自己那份快感的惊骇，而这份快感他自己竟毫不知情。他费尽力气，才又说下去。“就在那一刻，一个表象在我心里一闪而过，这件事正发生在一个我心爱的人身上。”〔他说的是“表象”。分量更重、也更贴切的“愿望”一词，显然受到审查的遮蔽。可惜他措辞上那种特有的含混，我没法传达出来。我直截了当地问他，他证实，并非由他自己对这个人动刑，只说这个人遭到这样的刑罚——至于谁来执行，话里并未指明。我没猜几下便知道，他这里指的是他爱慕的那位女士。〕
+每逢讲到要紧的关节，都能看到他脸上有一种古怪的表情。在我看来，这神情只能解释为他对自己那份快感的惊骇，而这份快感他自己竟毫不知情。他费尽力气，才又说下去。“就在那一刻，我脑中闪过一个表象，仿佛有个我所珍爱的人正遭遇这件事。”〔他说的是“表象”（Vorstellung）。分量更重、也更贴切的“愿望”（Wunsch）一词，显然被审查遮蔽了。可惜他措辞上那种特有的含混，我没法传达出来。我直截了当地问他，他证实，并非由他自己对这个人动刑，只说这个人遭到这样的刑罚——至于谁来执行，话里并未指明。我没猜几下便知道，他这里指的是他爱慕的那位女士。〕
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
@@ -69,7 +69,7 @@
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
 
-第二天傍晚，那位上尉递给他一个邮局送到的包裹，说，“达维德中尉替你垫了货到要付的款子，你得还给他。”包裹里装的是他订的夹鼻眼镜。就在这一刻，他心里形成了一道制裁，“不许还钱，不然那件事就会发生。”他的意思是，他的幻想就会实现。为了对抗这道制裁，又按照他所熟悉的模式形成了一道誓言般的命令，“你非把这 3 克朗 80 赫勒还给达维德中尉不可。”他对自己念着这句话，几乎要念出声来了。
+第二天傍晚，那位上尉递给他一个邮局送到的包裹，说，“达维德中尉替你垫了货到应付的那笔钱，你得还给他。”包裹里装的是他订的夹鼻眼镜。就在这一刻，他心里形成了一道制裁，“不许还钱，不然那件事就会发生。”他的意思是，他的幻想就会实现。为了对抗这道制裁，又按照他所熟悉的模式形成了一道誓言般的命令，“你非把这 3 克朗 80 赫勒还给达维德中尉不可。”他对自己念着这句话，几乎要念出声来了。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)

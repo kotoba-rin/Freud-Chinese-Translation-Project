@@ -80,7 +80,7 @@
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
-所以，他们有权要求公正，我们也该停止向他们抛掷恩典了。”
+所以，他们有权要求的是公正，我们也该停止向他们抛撒恩惠了。”
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/95-Ein-Wort-zum-Antisemitismus-1938.pdf#page=2)
