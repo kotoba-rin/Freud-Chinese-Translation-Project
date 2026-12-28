@@ -49,12 +49,12 @@
 | Urtheil | 判断 | 在知觉复合体中分辨通常保持不变的“物”与可变的属性或活动。手稿使用旧拼法。<br>法语　jugement<br>英语　judgement<br>[freud-nb-33-0132](translation/33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0132) |
 | Verdrängung | 压抑 | 勒文费尔德以能否凭意志排开表象来界定强迫。此处说的是日常的意志活动，须同弗洛伊德所论的无意识防御过程区别开来。<br>[freud-nb-41-0003](translation/41-Besprechung-von-Leopold-L%C3%B6wenfeld-Die-psychischen-Zwangserscheinungen-1904.md#freud-nb-41-0003) |
 | Verständigung | 相互沟通 | 孩子的声音使施助者注意到他的困境，排出通路由此获得次级机能。<br>法语　communication<br>英语　communication<br>[freud-nb-33-0280](translation/33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0280) |
-| Versuch der Wunscherfüllung | 使愿望得到满足的一种尝试 | 1935 年的增补指出，梦的机能常会失效，因此在界定梦时突出“尝试”二字。与《心理学草稿》中对正常梦的说明对读。<br>[freud-nb-87-0007](translation/87-Erg%C3%A4nzungen-zur-Selbstdarstellung-1935.md#freud-nb-87-0007) |
+| Versuch der Wunscherfüllung | 使愿望得到满足的一种尝试 | 1935 年的增补指出，梦的机能常会失效，因此在界定梦时突出“尝试”二字。与《心理学草稿》中对正常梦的说明以及 freud-15-01-0045 讨论创伤梦时提出的限制对读。<br>[freud-nb-87-0007](translation/87-Erg%C3%A4nzungen-zur-Selbstdarstellung-1935.md#freud-nb-87-0007) |
 | Wachsuggestion | 清醒时的暗示 | 按受暗示时的状态命名，另须辨别暗示在何时生效。<br>[freud-nb-13-0018](translation/13-Rezension-von-Auguste-Forel-Der-Hypnotismus-1889.md#freud-nb-13-0018) |
 | Widerstand | 阻力 | 《心理学草稿》讨论神经元、接触屏障与量的传导。此处与临床上妨碍分析工作的抵抗有别。<br>法语　résistance<br>英语　resistance<br>[freud-nb-33-0026](translation/33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0026) |
 | Widerstand | 抵抗 | 即使表象 B 已部分进入意识，围绕它的思维活动仍会遇到抵抗。与同篇论神经传导时的“阻力”分列。《辞典》及拉康项目临床义作“阻抗”。<br>法语　résistance<br>英语　resistance<br>辞典　阻抗<br>[freud-nb-33-0219](translation/33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0219) |
 | Wiederkehr des Verdrängten | 被压抑物的重现 | 退行可回溯至固着点，被压抑物从那里得以重现。这里讨论的是这种重现与症状形成的关系。<br>法语　retour du refoulé<br>英语　return of the repressed<br>[freud-nb-53-0021](translation/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.md#freud-nb-53-0021) |
-| Wunsch | 愿望 | 鼠人自己用“表象”，弗洛伊德认为“愿望”更能道出其中的分量。译文保留病人的措辞和分析者的判断。<br>法语　souhait<br>英语　wish<br>[freud-nb-44-0003](translation/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.md#freud-nb-44-0003) |
+| Wunsch | 愿望 | 鼠人自己用“表象”，弗洛伊德认为“愿望”更能道出其中的分量。译文保留病人的措辞和分析家的判断。<br>法语　souhait<br>英语　wish<br>[freud-nb-44-0003](translation/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.md#freud-nb-44-0003) |
 | Zwangsvorstellung | 强迫表象 | 本讲把强迫表象分析为强烈的情感状态与表象内容的结合。后一项可以变换而前一项保持不变。<br>词形　Zwangsvorstellungen<br>[freud-nb-29-0002](translation/29-Autoreferat-des-Vortrags-Mechanismus-der-Zwangsvorstellungen-und-Phobien-1895.md#freud-nb-29-0002) |
 | φ | 通透的神经元 | 《心理学草稿》用 φ 标记服务于知觉的通透神经元系统。<br>其他　φ<br>[freud-nb-33-0026](translation/33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0026) |
 | ψ | 不通透的神经元 | 《心理学草稿》用 ψ 标记承载记忆的神经元系统，另篇中 ψ 也可缩写“心理的”。<br>其他　ψ<br>[freud-nb-33-0026](translation/33-Entwurf-einer-Psychologie-1895.md#freud-nb-33-0026) |

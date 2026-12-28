@@ -28,6 +28,7 @@
 | Kernkomplex | 核心情结 | 在鼠人病例的原注中，弗洛伊德提议这样称呼包含儿童对父母和兄弟姊妹最初的温情与敌意冲动的情结。<br>[freud-07-13-0172](translation/13-Bemerkungen-%C3%BCber-einen-Fall-von-Zwangsneurose-1909.md#freud-07-13-0172) |
 | Komplex | 情结 | 联想试验中，能影响受试者对刺激词的反应的表象内容。刺激词可直接触及情结，也可经由中间环节同它联系起来。<br>法语　complexe<br>英语　complex<br>辞典　情结<br>[freud-07-01-0003](translation/01-Tatbestandsdiagnostik-und-Psychoanalyse-1906.md#freud-07-01-0003) |
 | Konversionshysterie | 转换性癔症 | 本段所说的转换，是游离的力比多从心理领域转用于躯体的神经支配。与焦虑性癔症相对举。<br>法语　hystérie de conversion<br>英语　conversion hysteria<br>[freud-07-12-0998](translation/12-Analyse-der-Phobie-eines-f%C3%BCnfj%C3%A4hrigen-Knaben-1909.md#freud-07-12-0998) |
+| Lebensnot | 生活的需要 | 孩子想探明婴儿的来历，背后有切身的顾虑。与讨论劳动和谋生时的“生计的逼迫”对读。<br>[freud-07-06-0008](translation/06-%C3%9Cber-infantile-Sexualtheorien-1908.md#freud-07-06-0008) |
 | mehrfache Identifizierung | 多重认同 | 癔症发作中，一位病人同时做出幻想里两个角色各自的动作，在一人身上表现双方。<br>[freud-07-11-0004](translation/11-Allgemeines-%C3%BCber-den-hysterischen-Anfall-1909.md#freud-07-11-0004) |
 | Perseveration | 持续现象 | 刺激词触及情结，其影响延及对随后几个无关刺激词的反应。弗洛伊德认为也许称为 Nachwirkung（后效）更恰当。<br>[freud-07-01-0010](translation/01-Tatbestandsdiagnostik-und-Psychoanalyse-1906.md#freud-07-01-0010) |
 | Phallus | 菲勒斯 | 1923 年增补特别指出，在这个发展时期占首要地位的是菲勒斯，到成熟期则是生殖器。拉康项目兼列菲勒斯与阳具，此处保留与 Penis（阴茎）的用词差别。<br>法语　phallus<br>英语　phallus<br>辞典　阳具<br>[freud-07-12-1140](translation/12-Analyse-der-Phobie-eines-f%C3%BCnfj%C3%A4hrigen-Knaben-1909.md#freud-07-12-1140) |
@@ -48,7 +49,7 @@
 | Verwerfung | 拒斥 | 儿童思索出生之谜而无所获，因而更容易拒斥并遗忘这一番思索。这里不能径按拉康后来论精神病的用法解释。<br>[freud-07-06-0015](translation/06-%C3%9Cber-infantile-Sexualtheorien-1908.md#freud-07-06-0015) |
 | Vorlust | 前快感 | 在讨论文学创作的语境里，指作品的形式所提供的审美快感，作者也称之为“诱人的奖赏”。<br>[freud-07-09-0022](translation/09-Der-Dichter-und-das-Phantasieren-1908.md#freud-07-09-0022) |
 | Wahn | 妄想 | 以哈诺尔德为例，说明幻想取得了支配地位，当事人信以为真并据以行动。注意同段 Wahn 与 Phantasie 的区别。<br>法语　délire<br>英语　delusion<br>辞典　妄想<br>[freud-07-03-0065](translation/03-Der-Wahn-und-die-Tr%C3%A4ume-in-W-Jensens-Gradiva-1907.md#freud-07-03-0065) |
-| Widerstand | 抵抗 | 联想中病人觉得某个念头不足道而不肯说出来，分析者从这种评判中认出抵抗。拉康项目作阻抗。<br>词形　Widerstandes<br>法语　résistance<br>英语　resistance<br>辞典　阻抗<br>[freud-07-01-0015](translation/01-Tatbestandsdiagnostik-und-Psychoanalyse-1906.md#freud-07-01-0015) |
+| Widerstand | 抵抗 | 联想中病人觉得某个念头不足道而不肯说出来，分析家从这种评判中认出抵抗。拉康项目作阻抗。<br>词形　Widerstandes<br>法语　résistance<br>英语　resistance<br>辞典　阻抗<br>[freud-07-01-0015](translation/01-Tatbestandsdiagnostik-und-Psychoanalyse-1906.md#freud-07-01-0015) |
 | Wiwimacher | 尿尿的东西 | 保留汉斯的儿语。这个称呼也会用到动物和无生命的事物上，不宜一律限为某个解剖学名称。拉康项目的 fait-pipi 译作“撒尿器”。<br>法语　fait-pipi<br>[freud-07-12-0005](translation/12-Analyse-der-Phobie-eines-f%C3%BCnfj%C3%A4hrigen-Knaben-1909.md#freud-07-12-0005) |
 | Wortbrücke | 词桥 | 鼠人把分期付款（Raten）同老鼠（Ratten）联结起来，又通过赌鬼（Spielratte）追溯到父亲赌博的过失。<br>[freud-07-13-0079](translation/13-Bemerkungen-%C3%BCber-einen-Fall-von-Zwangsneurose-1909.md#freud-07-13-0079) |
 | Zwangsaffekt | 强迫情感 | 原注重引旧文，强迫表象和强迫情感都是被压抑的表象与施行压抑的表象之间的妥协形成物。<br>[freud-07-13-0202](translation/13-Bemerkungen-%C3%BCber-einen-Fall-von-Zwangsneurose-1909.md#freud-07-13-0202) |

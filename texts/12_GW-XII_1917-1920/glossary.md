@@ -14,6 +14,7 @@
 | Entbehrung | 匮乏 | 此处指治疗中使病人仍切身感到某种满足有所欠缺，因而保有求愈的动力。与节制并举，须与下文论及发病的 Versagung（挫折）分读。<br>[freud-12-05-0012](translation/05-Wege-der-psychoanalytischen-Therapie-1919.md#freud-12-05-0012) |
 | Ersatzbefriedigung | 替代满足 | 症状原已提供替代满足。分析动摇症状后，病人又把力比多投注于其他活动，谋求不再伴有痛苦的替代满足。<br>词形　Ersatzbefriedigungen<br>法语　satisfaction substitutive<br>英语　substitutive satisfaction<br>[freud-12-05-0015](translation/05-Wege-der-psychoanalytischen-Therapie-1919.md#freud-12-05-0015) |
 | heimlich | 隐秘 | 一义为熟悉、舒适，另一义为藏而不露。后一义进一步发展，竟可与 unheimlich 重合。拉康项目 Heimlich 条合译为“熟悉而隐秘的”。<br>[freud-12-07-0020](translation/07-Das-Unheimliche-1919.md#freud-12-07-0020) |
+| Ich-Gefühl | 自我感 | 分身母题涉及向早年阶段的退行，那时自我还未与外界和他人划清界限。与不加连字符的 Ichgefühl 对读。<br>词形　Ich-Gefühls<br>[freud-12-07-0055](translation/07-Das-Unheimliche-1919.md#freud-12-07-0055) |
 | Kastrationsangst | 阉割焦虑 | 在狼人的病例中，阉割焦虑促使男孩拒斥新的性解释，仍坚持原先的泄殖腔理论。与阉割情结、阉割惊吓分列。参看辞典〈阉割情结〉及拉康项目 angoisse de castration 条。<br>法语　angoisse de castration<br>英语　castration anxiety<br>辞典　阉割焦虑<br>[freud-12-03-0166](translation/03-Aus-der-Geschichte-einer-infantilen-Neurose-1918.md#freud-12-03-0166) |
 | Kastrator | 施阉者 | 保留动作的施事，区别于同段充当受事的 der Kastrierte。<br>[freud-12-03-0184](translation/03-Aus-der-Geschichte-einer-infantilen-Neurose-1918.md#freud-12-03-0184) |
 | Kloakentheorie | 泄殖腔理论 | 儿童用肛门解释性交的理论。此处男孩在两种解释之间仍取肠道而舍阴道。另见《精神分析纲要》中的拼法 Cloakentheorie。<br>[freud-12-03-0166](translation/03-Aus-der-Geschichte-einer-infantilen-Neurose-1918.md#freud-12-03-0166) |

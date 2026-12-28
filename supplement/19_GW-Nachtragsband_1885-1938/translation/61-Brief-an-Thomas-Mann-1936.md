@@ -158,7 +158,7 @@ d) 当初驱使拿破仑到埃及去的意图，到了后来，在欧洲实现�
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
-衷心问候您的弗洛伊德
+谨致亲切的问候。您的弗洛伊德
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=7)

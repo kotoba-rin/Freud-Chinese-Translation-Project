@@ -34,6 +34,7 @@
 | Herdeninstinkt | 群居本能 | 特罗特的术语，原词为 Instinkt，讨论其与其他驱力的关系时保留词形差别。<br>[freud-13-02-0172](translation/02-Massenpsychologie-und-Ich-Analyse-1921.md#freud-13-02-0172) |
 | Herdentrieb | 群居驱力 | 本段质疑群居驱力是不可再分的原初力量，提出它与对象投注、反向形成和认同的关系。参看特罗特所说的 Herdeninstinkt（群居本能）。<br>[freud-13-05-0048](translation/05-Psychoanalyse-und-Libidotheorie-1923.md#freud-13-05-0048) |
 | Hörkappe | 听帽 | 自我与本我图式中的比喻性名称，指斜戴于自我一侧的听觉部分。<br>[freud-13-06-0033](translation/06-Das-Ich-und-das-Es-1923.md#freud-13-06-0033) |
+| Ichanalyse | 对自我的分析 | 这里考察躁狂时自我与自我理想的关系。篇名《群体心理学与自我分析》的“自我分析”也取此义。拉康项目 analyse du moi 条兼收这两种译法。<br>法语　analyse du moi<br>英语　analysis of the ego<br>[freud-13-02-0209](translation/02-Massenpsychologie-und-Ich-Analyse-1921.md#freud-13-02-0209) |
 | Ichideal | 自我理想 | 本段从对父亲的渴念谈到宗教、良心和社会情感。共同的自我理想使人与他人认同。同段另见 Ideal-Ich。<br>法语　idéal du moi<br>英语　ego ideal<br>辞典　自我理想<br>[freud-13-06-0065](translation/06-Das-Ich-und-das-Es-1923.md#freud-13-06-0065) |
 | Ideal-Ich | 理想自我 | 这里指教师和权威人物的命令、禁令仍在其中发生作用的理想自我。与 Ichideal 依词序分译。参看辞典〈自我理想〉，拉康后来所作的系统区分不能回填到本段。<br>法语　moi idéal<br>英语　ideal ego<br>辞典　理想自我<br>[freud-13-06-0065](translation/06-Das-Ich-und-das-Es-1923.md#freud-13-06-0065) |
 | Identifizierung | 认同 | 本段归纳三种来路。认同可以是最原初的感情联结，经由退行取代对象联结，也可以基于新发现的共同点而产生。<br>法语　identification<br>英语　identification<br>辞典　认同<br>[freud-13-02-0137](translation/02-Massenpsychologie-und-Ich-Analyse-1921.md#freud-13-02-0137) |

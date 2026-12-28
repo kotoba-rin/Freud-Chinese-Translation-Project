@@ -20,6 +20,7 @@
 | Einverleibung | 摄入体内 | 口腔组织阶段的性目标是把对象摄入体内。弗洛伊德把这一动作视为认同的原型。拉康项目 incorporation 条作“并入”，与 Introjektion（内摄）分列。<br>法语　incorporation<br>英语　incorporation<br>辞典　吞并<br>[freud-05-03-0203](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0203) |
 | Endlust | 终快感 | 排出生殖物质时的快感，本段亦称 Befriedigungslust（满足的快感）。与性感带的兴奋产生的前快感对举。<br>[freud-05-03-0235](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0235) |
 | erogene Zone | 性感带 | 本段把某一部分性驱力所发源的器官称为它的性感带。下文又以能因特定刺激而产生快感的皮肤或黏膜部位说明。<br>法语　zone érogène<br>英语　erogenous zone<br>辞典　爱欲源区<br>[freud-05-03-0134](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0134) |
+| Erogeneität | 性感性 | 原注把这种属性扩及各个身体部位和所有内脏，指向下文对自恋的讨论。参看 freud-10-08-0017 的界定。<br>法语　érogénéité<br>英语　erotogenicity<br>[freud-05-03-0379](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0379) |
 | Fetisch | 物神 | 这里取宗教意义，指被视作神的化身之物。作者用它作比，引出下文“恋物对象”的用法。<br>法语　fétiche<br>英语　fetish<br>[freud-05-03-0089](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0089) |
 | Fetisch | 恋物对象 | 恋物对象可脱离原先的那个人，成为唯一的性对象。与指这一现象的 Fetischismus 分译。<br>法语　fétiche<br>英语　fetish<br>[freud-05-03-0092](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0092) |
 | Fetischismus | 恋物癖 | 在这里所举的过渡情形中，性对象须具备特定发色、衣着等条件，才能达到性目标。另见 Fetisch 在本篇中的两种用法。<br>法语　fétichisme<br>英语　fetishism<br>辞典　恋物癖<br>[freud-05-03-0090](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0090) |
@@ -49,6 +50,7 @@
 | Primat der Genitalzone | 生殖器区的首要地位 | 青春期发生的变化之一是各性感带从属于生殖器区，各部分驱力协力趋向新的性目标。<br>[freud-05-03-0225](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0225) |
 | Primat des Phallus | 菲勒斯占首要地位 | 概括儿童在第三个组织阶段所达到的程度，与青春期生殖器区的首要地位有别。Phallus 在拉康项目另译“阳具”，辞典亦以“阳具”立目。<br>[freud-05-03-0272](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0272) |
 | psychische Repräsentanz | 心理代表 | 指躯体内部持续发出刺激的源泉在心理上由驱力来代表。此处 Repräsentanz 关乎代表关系，与 Vorstellung（表象）有别。<br>[freud-05-03-0133](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0133) |
+| Psychoanalytiker | 精神分析家 | 指须掌握释梦知识的分析家。拉康项目 psychanalyste 作“精神分析家”。与《辞典》所称的“精神分析者”（psychanalysant）分开。<br>法语　psychanalyste<br>英语　psychoanalyst<br>[freud-05-05-0016](translation/05-Bruchst%C3%BCck-einer-Hysterie-Analyse-1905.md#freud-05-05-0016) |
 | Reaktionsbildung | 反向形成 | 此注区分反向形成和升华。升华在这个例子中经由反向形成实现，也可能经由别的机制实现。拉康项目 formation réactionnelle 条作“反应形成”。<br>法语　formation réactionnelle<br>英语　reaction formation<br>[freud-05-03-0370](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0370) |
 | Sadismus | 施虐 | 这里从对性对象采取主动态度谈到以使对方屈服、受虐待为满足的必要条件。严格说来，作者只把后一极端情形称为倒错。<br>法语　sadisme<br>英语　sadism<br>辞典　施虐狂<br>[freud-05-03-0103](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0103) |
 | Schaulust | 观看快感 | 求知驱力借助这种快感的能量。须同指驱力本身的 Schautrieb 区分。<br>[freud-05-03-0192](translation/03-Drei-Abhandlungen-zur-Sexualtheorie-1905.md#freud-05-03-0192) |

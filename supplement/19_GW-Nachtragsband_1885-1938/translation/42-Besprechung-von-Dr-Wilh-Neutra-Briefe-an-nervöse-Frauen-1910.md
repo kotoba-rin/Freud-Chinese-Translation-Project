@@ -41,7 +41,7 @@
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-审慎地注明其见解和论断的出处。弗洛伊德。
+认真地注明其见解和论断的出处。弗洛伊德。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/42-Besprechung-von-Dr-Wilh-Neutra-Briefe-an-nerv%C3%B6se-Frauen-1910.pdf#page=2)

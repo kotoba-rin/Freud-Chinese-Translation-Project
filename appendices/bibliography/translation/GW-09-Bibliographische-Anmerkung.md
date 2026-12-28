@@ -227,7 +227,7 @@
 <!-- gw-order: 22 -->
 <!-- gw-type: entry -->
 
-未署年　在 J. P. Porto-Carrero 指导下译出，Guanabara、Waissman Koogan 有限公司，里约热内卢。
+未署年　在 J. P. Porto-Carrero 指导下译出，Guanabara 出版社，Waissman Koogan 有限公司，里约热内卢。
 
 **GW IX, 196** · [Imago](https://archive.org/details/freud-1940-gw-9/page/n205/mode/1up)
 

@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | Affekt | 情感 | 本段说明，表象内容可以发生移置和替换，情感却仍留在原处。两者是否相合，要回到潜在的梦内容考察。<br>词形　Affekte<br>法语　affect<br>英语　affect<br>辞典　情感<br>[freud-02-01-1167](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1167) |
 | Analysenarbeit | 分析的工作 | 同梦的工作方向相反，由记忆中留存的梦追溯潜在的梦内容。<br>[freud-02-02-0030](translation/02-%C3%9Cber-den-Traum-1901.md#freud-02-02-0030) |
+| Bedeutung | 意义 | 此处“梦的意义”统摄两问。做梦在心理生活中占什么位置，可能有什么生物学功能。单个梦的内容又有无可解的含义（Sinn）。对读 freud-11-01-0841 的另一组用法。<br>[freud-02-02-0003](translation/02-%C3%9Cber-den-Traum-1901.md#freud-02-02-0003) |
 | Befriedigungserlebnis | 满足体验 | 在饥饿的孩子得到食物的例子中，内部刺激由此消除。食物知觉的记忆图像与需要引起的兴奋所留下的记忆痕迹联结起来。<br>词形　Befriedigungserlebnisses<br>[freud-02-01-1410](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1410) |
 | Besetzung | 投注 | 以一条思路为例，目标表象所引导的兴奋量沿联想路径移置。受忽略的思路没有得到这份投注，受压制的思路则曾经得到，随后又失去它。<br>法语　investissement<br>英语　cathexis<br>[freud-02-01-1472](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1472) |
 | Bilderrätsel | 画谜 | 解画谜时，要看每一幅图能代表什么词或音节。弗洛伊德借此说明如何读梦中图像。<br>其他　Rebus<br>[freud-02-01-0676](translation/01-Die-Traumdeutung-1900.md#freud-02-01-0676) |
@@ -16,6 +17,7 @@
 | das Vorbewußte | 前意识 | 此处特指靠近运动端的系统。兴奋达到一定强度、注意力按一定方式分配等条件得到满足时，其中的兴奋过程就能进入意识。<br>法语　le préconscient<br>英语　the preconscious<br>[freud-02-01-1358](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1358) |
 | Denkidentität | 思维同一性 | 次级过程所追求的同一性。思维从满足的记忆出发，力求经由运动经验使同一记忆重新获得与先前相同的投注。<br>[freud-02-01-1490](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1490) |
 | Deutung | 解释 | 此处先提出梦可以解释的命题。动词 deuten 以梦为宾语时，也可译作“释梦”。拉康项目在分析技术语境中也用“解释”。<br>法语　interprétation<br>英语　interpretation<br>辞典　解释<br>[freud-02-01-0295](translation/01-Die-Traumdeutung-1900.md#freud-02-01-0295) |
+| Dingvorstellung | 物表象 | 梦把词当作物，词也就能像物表象那样组合。拉康项目在辨析 das Ding 与 die Sache 的段落另用“原物表象”。这里保留《释梦》本身的词与物的对举。<br>词形　Dingvorstellungen<br>[freud-02-01-0736](translation/01-Die-Traumdeutung-1900.md#freud-02-01-0736) |
 | Dramatisierung | 戏剧化 | 在这里指把思想转化为情境。与凝缩并举。<br>[freud-02-02-0052](translation/02-%C3%9Cber-den-Traum-1901.md#freud-02-02-0052) |
 | Entstellung | 歪曲 | 梦中对朋友的温情，恰与潜在梦思中的辱骂相反。这里的歪曲是伪装（Verstellung）的手段。<br>辞典　扭曲<br>[freud-02-01-0380](translation/01-Die-Traumdeutung-1900.md#freud-02-01-0380) |
 | Gegenbesetzung | 反投注 | 前意识加强对受压抑思想的抗拒。与单纯撤去原有投注相区别。<br>法语　contre-investissement<br>英语　anticathexis<br>[freud-02-01-1494](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1494) |
@@ -40,6 +42,8 @@
 | Seelenapparat | 心理装置 | 同段随即换称 psychischer Apparat。两处指同一装置，论证的是初级过程与次级过程在时间上的先后。参见拉康项目 appareil psychique。<br>法语　appareil psychique<br>英语　psychical apparatus<br>[freud-02-01-1492](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1492) |
 | sekundäre Bearbeitung | 次级加工 | 对梦内容作出整理，使之显得连贯、可理解。称作“次级”，并不意味着要等梦内容形成后才起作用。<br>法语　élaboration secondaire<br>英语　secondary revision<br>[freud-02-01-1252](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1252) |
 | Sekundärvorgang | 次级过程 | 在第二个系统的抑制下形成，以思维同一性为目标。勿与梦内容的次级加工混同。<br>法语　processus secondaire<br>英语　secondary process<br>[freud-02-01-1490](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1490) |
+| Selbstanalyse | 自我分析 | 作者从自己的梦入手，才看出本书也是他对父亲去世的反应。这里是分析自己。参看《群体心理学与自我分析》中以自我为研究对象的 Ichanalyse。<br>法语　auto-analyse<br>英语　self-analysis<br>[freud-02-01-0009](translation/01-Die-Traumdeutung-1900.md#freud-02-01-0009) |
+| Sinn | 含义 | 这里专问单个梦的内容有没有可以理解的含义，属于上文 Bedeutung 所含两问中的第二问。另一处 einen zweifachen Sinn 指问题本身有两层意思。<br>[freud-02-02-0003](translation/02-%C3%9Cber-den-Traum-1901.md#freud-02-02-0003) |
 | Strafträume | 惩罚梦 | 惩罚梦中得到满足的，是自我对受压抑的、不获准许的愿望冲动作出反应而产生的惩罚愿望。拉康项目 rêves-châtiment 作“惩罚之梦”。<br>法语　rêves-châtiment<br>[freud-02-01-1398](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1398) |
 | Tagesreste | 白日残余 | 白日生活留下的心理材料。从受压抑的愿望那里借得推动力，同时给无意识愿望的转移提供附着点。<br>法语　restes diurnes<br>英语　day’s residues<br>[freud-02-01-1407](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1407) |
 | Topik | 地形学 | 这里按心理系统的相对位置，区分离知觉端较近或较远的心理构成物。另参本卷 freud-02-01-1503 讨论的地形学与动力学两种理解方式。<br>法语　topique<br>英语　topography<br>辞典　地形学<br>[freud-02-01-1378](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1378) |
@@ -56,7 +60,7 @@
 | Überbesetzung | 过度投注 | 这里指思路已有投注，又吸引了意识的注意，由此获得的额外投注。“过度”在此没有病理判断的含义。<br>法语　surinvestissement<br>英语　hypercathexis<br>[freud-02-01-1472](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1472) |
 | Überdeterminierung | 多重决定 | 同一梦成分由多条联系共同决定。此处说明心理价值较低的要素如何由此获得新的价值。拉康项目 surdétermination 另见“过度决定”。<br>法语　surdétermination<br>英语　overdetermination<br>[freud-02-01-0755](translation/01-Die-Traumdeutung-1900.md#freud-02-01-0755) |
 | Übertragung | 移情 | 在临床分析中，过去的思维和感受方式重现于当下。辞典以“转移”兼指这一层，拉康项目按研讨班分别采用“转移”或“移情”。<br>词形　Übertragungen<br>法语　transfert<br>英语　transference<br>辞典　转移<br>[freud-02-01-0483](translation/01-Die-Traumdeutung-1900.md#freud-02-01-0483) |
-| Übertragung | 转译 | 这里以不同语言之间的翻译为喻，指把梦思转成另一种表达方式。与第七章表象间的强度转移分开读。<br>[freud-02-01-0676](translation/01-Die-Traumdeutung-1900.md#freud-02-01-0676) |
+| Übertragung | 转译 | 这里以不同语言之间的翻译为喻，指把梦思转成另一种表达方式。与第七章表象间的强度转移分开读。另见 freud-02-01-0308，读者暂把作者的关切当作自己的关切，译为“设身处地”。<br>[freud-02-01-0676](translation/01-Die-Traumdeutung-1900.md#freud-02-01-0676) |
 | Übertragung | 转移 | 无意识表象把强度转给前意识中一个无害的表象，凭借它的掩护发生作用。拉康项目“Übertragung（Traumdeutung）”也用“转移”。<br>法语　transfert<br>英语　transference<br>辞典　转移<br>[freud-02-01-1405](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1405) |
 | Übertragungsgedanken | 承受转移的思想 | 承接无意识愿望所转移的力量、因而成为这一愿望的承担者的前意识思想。<br>[freud-02-01-1494](translation/01-Die-Traumdeutung-1900.md#freud-02-01-1494) |
 | unerfüllter Wunsch | 未获满足的愿望 | 在鱼子酱的例子中，病人自己要求丈夫别送她鱼子酱，从而给自己保留一个未获满足的愿望。对读拉康项目 désir insatisfait“未获满足的欲望”。<br>词形　unerfüllten Wunsch<br>[freud-02-01-0394](translation/01-Die-Traumdeutung-1900.md#freud-02-01-0394) |

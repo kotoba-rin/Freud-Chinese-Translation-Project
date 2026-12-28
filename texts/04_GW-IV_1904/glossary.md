@@ -18,6 +18,7 @@
 | Fehlerinnern | 错误回忆 | 忆起的内容有误。伴随遗忘时，当事人知道回忆有误。若把错误回忆信以为真，作者在这里便称为 Irrtum。<br>[freud-04-01-0187](translation/01-Zur-Psychopathologie-des-Alltagslebens-1904.md#freud-04-01-0187) |
 | Fehlleistung | 失误动作 | 包括专名遗忘、口误、笔误等，范围超出身体动作。拉康项目 acte manqué 条兼列“失误动作”。埃文斯《辞典》〈行动〉译“过失行动”，〈构形／培养〉译“过失行为”。<br>法语　acte manqué<br>英语　parapraxis<br>辞典　过失行动；过失行为<br>[freud-04-01-0288](translation/01-Zur-Psychopathologie-des-Alltagslebens-1904.md#freud-04-01-0288) |
 | Gegenwille | 反意志 | 与原有打算相抵触而未将其取消的意志，可直接指向该打算，也可经外在联想与之联系。<br>[freud-04-01-0232](translation/01-Zur-Psychopathologie-des-Alltagslebens-1904.md#freud-04-01-0232) |
+| infantile Amnesie | 幼儿期遗忘 | 幼儿时期的经历虽不再能被有意识地回忆，却能持久地影响日后的发展。作者提出据此理解癔症性遗忘的可能。<br>词形　infantilen Amnesie<br>英语　infantile amnesia<br>[freud-04-01-0396](translation/01-Zur-Psychopathologie-des-Alltagslebens-1904.md#freud-04-01-0396) |
 | Irrtum | 错误 | 此处涉及记忆的错误。当事人相信所记属实，所记内容又可由他人的回忆证实或驳倒。<br>[freud-04-01-0187](translation/01-Zur-Psychopathologie-des-Alltagslebens-1904.md#freud-04-01-0187) |
 | kombinierte Fehlleistungen | 复合的失误动作 | 几种失误动作结合出现。下一段回顾前章的两个例子，其中遗忘都与错误结合在一起。<br>[freud-04-01-0930](translation/01-Zur-Psychopathologie-des-Alltagslebens-1904.md#freud-04-01-0930) |
 | Kompromißvorstellung | 妥协表象 | 一个表象同时代表两个成分，因而可能在某些特征上自相矛盾。这里与混合表象并举。<br>[freud-04-01-0074](translation/01-Zur-Psychopathologie-des-Alltagslebens-1904.md#freud-04-01-0074) |

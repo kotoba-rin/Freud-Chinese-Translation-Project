@@ -16,6 +16,7 @@
 | Ergänzungsreihe | 补充系列 | 指通过推论补出缺环，为无意识的心理活动构成一组有意识的补充。与《精神分析引论》中说明两种致病因素消长关系的“互补系列”分译。<br>[freud-17-09-0073](translation/09-Abriss-der-Psychoanalyse-1938.md#freud-17-09-0073) |
 | Erregungssumme | 兴奋总量 | 指早期癔症理论中假定神经系统力求保持恒定的兴奋量。<br>[freud-17-02-0016](translation/02-Zur-Theorie-des-hysterischen-Anfalles-Gemeinsam-mit-Josef-Breuer-1892.md#freud-17-02-0016) |
 | Fetisch | 恋物对象 | 男孩借价值移置，把阴茎的意义转给女性身体的另一部位。须区分这一替代物与恋物癖（Fetischismus）。辞典〈恋物癖〉作“物神”，拉康项目 fétiche 条亦收“恋物对象”。<br>法语　fétiche<br>英语　fetish<br>辞典　物神<br>[freud-17-08-0004](translation/08-Die-Ichspaltung-im-Abwehrvorgang-1938.md#freud-17-08-0004) |
+| Fixierung | 固定下来 | 同一内容先以两种形式留存，一种是听到的有意识的重构，另一种是原有的无意识内容。与驱力的固着分读。参看 freud-10-14-0018。<br>[freud-17-09-0075](translation/09-Abriss-der-Psychoanalyse-1938.md#freud-17-09-0075) |
 | hypnoide Zustände | 类催眠状态 | 这类状态的内容与其余意识内容多少隔绝，因而难以借联想得到消解。<br>词形　hypnoiden Zustände<br>[freud-17-03-0003](translation/03-Notiz-III-1892.md#freud-17-03-0003) |
 | Ichspaltung | 自我分裂 | 面对同一冲突，自我一面否认现实，一面承认危险。两种反应同时起作用，且长期并存。辞典〈分裂〉作“自我的分裂”，拉康项目另收“自我裂分”。注意分裂在此发生于自我内部。<br>法语　clivage du moi<br>英语　splitting of the ego<br>辞典　自我的分裂<br>[freud-17-08-0002](translation/08-Die-Ichspaltung-im-Abwehrvorgang-1938.md#freud-17-08-0002) |
 | infantile Amnesie | 幼儿期遗忘 | 指幼年早期性发展中的经历除少数残余外大都被遗忘的现象。<br>词形　infantilen Amnesie<br>[freud-17-09-0055](translation/09-Abriss-der-Psychoanalyse-1938.md#freud-17-09-0055) |

@@ -6,6 +6,7 @@
 
 | 外文 | 统一中文译名 | 备注 |
 | --- | --- | --- |
+| (Ding-) Vorstellung | （物，Ding-）表象 | 原文把 Ding- 放在括号里。这里讨论力比多从对象的无意识表象撤回时，所涉的无数个别印象。对读《无意识》freud-10-14-0084 的 Sachvorstellung，注意两个词的构成。<br>[freud-10-23-0025](translation/23-Trauer-und-Melancholie-1917.md#freud-10-23-0025) |
 | Abstinenz | 节制 | 治疗中使病人的需要和渴望继续推动分析工作。这里的节制不限于身体上的禁欲，也不要求放弃一切满足。<br>法语　abstinence<br>英语　abstinence<br>[freud-10-15-0018](translation/15-Bemerkungen-%C3%BCber-die-%C3%9Cbertragungsliebe-1915.md#freud-10-15-0018) |
 | Abwehrmechanismus | 防御机制 | 本段考察压抑作为一种防御机制得以形成的条件，并讨论更早的防御方式。<br>法语　mécanisme de défense<br>英语　defence mechanism<br>辞典　防御机制<br>[freud-10-13-0006](translation/13-Die-Verdr%C3%A4ngung-1915.md#freud-10-13-0006) |
 | Affekt | 情感 | 此处讲情感可带有某种质的色彩。须与代表驱力的表象及可按量考察的 Affektbetrag 分辨。<br>法语　affect<br>英语　affect<br>辞典　情感<br>[freud-10-13-0018](translation/13-Die-Verdr%C3%A4ngung-1915.md#freud-10-13-0018) |
@@ -24,26 +25,28 @@
 | Drang | 推动力 | 一股驱力所代表的力的总和，或工作要求的量度。拉康项目 Drang 条译“推动力”，《辞典》“冲动”条作“压力”。<br>词形　Drange<br>法语　poussée<br>英语　pressure<br>辞典　压力<br>[freud-10-11-0011](translation/11-Triebe-und-Triebschicksale-1915.md#freud-10-11-0011) |
 | Durcharbeiten | 修通 | 病人顶着抵抗继续分析工作，逐步克服抵抗。仅向病人指出抵抗还不够。拉康项目 Durcharbeiten 条同译。<br>法语　perlaboration<br>英语　working-through<br>[freud-10-07-0021](translation/07-Erinnern-Wiederholen-und-Durcharbeiten-1914.md#freud-10-07-0021) |
 | Erinnerung | 回忆 | 此处指作为回忆而重现的内容，与以行动重现相对。注意与动词名词化的 Erinnern（回忆这一活动）区分。<br>法语　souvenir<br>英语　recollection<br>[freud-10-07-0009](translation/07-Erinnern-Wiederholen-und-Durcharbeiten-1914.md#freud-10-07-0009) |
-| Erinnerungsspur | 记忆痕迹 | 分析者的告知所留下的听觉痕迹，须与病人亲身经历所留下的无意识记忆痕迹区别开来。<br>法语　trace mnésique<br>英语　memory trace<br>[freud-10-14-0020](translation/14-Das-Unbewu%C3%9Fte-1915.md#freud-10-14-0020) |
+| Erinnerungsspur | 记忆痕迹 | 分析家的告知所留下的听觉痕迹，须与病人亲身经历所留下的无意识记忆痕迹区别开来。<br>法语　trace mnésique<br>英语　memory trace<br>[freud-10-14-0020](translation/14-Das-Unbewu%C3%9Fte-1915.md#freud-10-14-0020) |
+| Erogeneität | 性感性 | 指一个身体部位把引起性兴奋的刺激送入心灵生活的活动。作者继而推想，一切器官或许都有这种属性。拉康项目分列德语 Erogeneität 和法语 érogénéité。<br>法语　érogénéité<br>英语　erotogenicity<br>[freud-10-08-0017](translation/08-Zur-Einf%C3%BChrung-des-Narzi%C3%9Fmus-1914.md#freud-10-08-0017) |
 | Ersatzbildung | 替代形成 | 这里考察替代形成与症状形成的关系。指所形成的产物时可译“替代形成物”。<br>[freud-10-13-0020](translation/13-Die-Verdr%C3%A4ngung-1915.md#freud-10-13-0020) |
 | Fixierung | 固着 | 本段指驱力与对象之间难以解除的联结，驱力因而失去更换对象的灵活性。<br>法语　fixation<br>英语　fixation<br>[freud-10-11-0013](translation/11-Triebe-und-Triebschicksale-1915.md#freud-10-11-0013) |
 | Fixierung | 固着 | 原初压抑使驱力的心理代表不得进入意识。此后代表保持不变，驱力仍与它联结。<br>法语　fixation<br>英语　fixation<br>[freud-10-13-0008](translation/13-Die-Verdr%C3%A4ngung-1915.md#freud-10-13-0008) |
 | Fixierung | 固定下来 | 紧接着作者用“第二份记录”来作比。问题在于，表象转入另一系统时，是否要在新的位置再固定一次。与驱力固着于对象的用法分读。<br>[freud-10-14-0018](translation/14-Das-Unbewu%C3%9Fte-1915.md#freud-10-14-0018) |
 | Gegenbesetzung | 反投注 | 反投注是原初压抑的唯一机制，后续压抑还涉及撤去前意识投注。弗洛伊德推想，撤去的投注恰好可用于反投注。<br>法语　contre-investissement<br>英语　anticathexis<br>[freud-10-14-0034](translation/14-Das-Unbewu%C3%9Fte-1915.md#freud-10-14-0034) |
 | Gegenübertragung | 反移情 | 本段论医生如何克制自己对女病人的情感反应。《辞典》与拉康项目 contre-transfert 条均作“反转移”。<br>法语　contre-transfert<br>英语　countertransference<br>辞典　反转移<br>[freud-10-15-0017](translation/15-Bemerkungen-%C3%BCber-die-%C3%9Cbertragungsliebe-1915.md#freud-10-15-0017) |
+| Ichgefühl | 自我感 | 承接前文所论自尊感的降低，这里紧接着说自我极度贫乏。两段用词有别，所指相通。参看《文明及其不满》关于自我感界限的另一种提问。<br>词形　Ichgefühls<br>[freud-10-23-0007](translation/23-Trauer-und-Melancholie-1917.md#freud-10-23-0007) |
 | Ichideal | 自我理想 | 在此指人借以重新获得童年自恋式完美的理想形式。与 Idealich 同段出现，保留两种词形之别，不预设后来的理论区分。<br>词形　Ichideals<br>法语　idéal du moi<br>英语　ego ideal<br>辞典　自我理想<br>[freud-10-08-0044](translation/08-Zur-Einf%C3%BChrung-des-Narzi%C3%9Fmus-1914.md#freud-10-08-0044) |
 | Ichlibido | 自我力比多 | 投注于自我的力比多，与对象力比多相对。二者均须同自我驱力的能量区分。<br>法语　libido du moi<br>英语　ego libido<br>[freud-10-08-0005](translation/08-Zur-Einf%C3%BChrung-des-Narzi%C3%9Fmus-1914.md#freud-10-08-0005) |
 | Ichverlust | 自我的丧失 | 忧郁症中，自我认同于已放弃的对象，对象的丧失由此转化为自我的丧失。<br>[freud-10-23-0013](translation/23-Trauer-und-Melancholie-1917.md#freud-10-23-0013) |
 | Idealich | 理想自我 | 童年时实际的自我曾享有自爱，如今自爱转向理想自我。本段的 ideales Ich 亦译“理想自我”，拉康项目 Idealich 条兼列两种词形。<br>法语　moi idéal<br>英语　ideal ego<br>辞典　理想自我<br>[freud-10-08-0044](translation/08-Zur-Einf%C3%BChrung-des-Narzi%C3%9Fmus-1914.md#freud-10-08-0044) |
 | Idealisierung | 理想化 | 指对象的心理价值被抬高而本性未变，须与涉及驱力目标的升华相区分。<br>[freud-10-08-0045](translation/08-Zur-Einf%C3%BChrung-des-Narzi%C3%9Fmus-1914.md#freud-10-08-0045) |
 | Instinkt | 本能 | 作者以动物的本能类比人可能遗传而来的心理构成物。此处保留假设语气，与 Trieb（驱力）区别。<br>法语　instinct<br>英语　instinct<br>辞典　本能<br>[freud-10-14-0068](translation/14-Das-Unbewu%C3%9Fte-1915.md#freud-10-14-0068) |
-| Liebesübertragung | 爱的移情 | 此处强调分析者如何处理指向自己的爱，并借此追溯其无意识根源。与同篇 Übertragungsliebe 对读。<br>[freud-10-15-0022](translation/15-Bemerkungen-%C3%BCber-die-%C3%9Cbertragungsliebe-1915.md#freud-10-15-0022) |
+| Liebesübertragung | 爱的移情 | 此处强调分析家如何处理指向自己的爱，并借此追溯其无意识根源。与同篇 Übertragungsliebe 对读。<br>[freud-10-15-0022](translation/15-Bemerkungen-%C3%BCber-die-%C3%9Cbertragungsliebe-1915.md#freud-10-15-0022) |
 | Lust-Ich | 快感自我 | 经纯化的快感自我把快感这一性质置于其他一切性质之上。拉康项目 Lust-Ich 条作“快乐自我”，本卷沿用 Lust 的译名“快感”。<br>法语　moi-plaisir<br>英语　pleasure-ego<br>[freud-10-11-0055](translation/11-Triebe-und-Triebschicksale-1915.md#freud-10-11-0055) |
 | Melancholie | 忧郁症 | 忧郁症中，对象的丧失可使一部分力比多投注退行到认同，另一部分退回到施虐阶段。<br>法语　mélancolie<br>英语　melancholia<br>[freud-10-23-0016](translation/23-Trauer-und-Melancholie-1917.md#freud-10-23-0016) |
 | metapsychologische Darstellung | 元心理学的表述 | 按弗洛伊德的提议，这种表述须同时描述心理过程在动力学、地形学和经济论三个方面的关系。<br>[freud-10-14-0035](translation/14-Das-Unbewu%C3%9Fte-1915.md#freud-10-14-0035) |
 | Nachdrängen | 后续压抑 | 第二阶段即本来意义上的压抑。此处强调意识的排斥力须与原初被压抑物的吸引力共同起作用。<br>[freud-10-13-0009](translation/13-Die-Verdr%C3%A4ngung-1915.md#freud-10-13-0009) |
 | Nachträglichkeit | 事后性 | 依作者未能证实的推测，先前听见的响声要到在楼梯上遇见两名男子之后才取得意义。与记忆中的移置并列。参看拉康项目 après-coup 条及《辞典》“时间”条。<br>法语　après-coup<br>英语　deferred action<br>[freud-10-12-0014](translation/12-Mitteilung-eines-der-psychoanalytischen-Theorie-widersprechenden-Falles-von-Paranoia-1915.md#freud-10-12-0014) |
-| Narzißmus | 自恋 | 本段把撤回对象投注而形成的自恋称为继发性自恋，并假定它建立在原发性自恋之上。<br>法语　narcissisme<br>英语　narcissism<br>辞典　自恋<br>[freud-10-08-0003](translation/08-Zur-Einf%C3%BChrung-des-Narzi%C3%9Fmus-1914.md#freud-10-08-0003) |
+| Narzißmus | 自恋 | 本段把撤回对象投注而形成的自恋称为继发性自恋，并假定它建立在原发性自恋之上。拉康项目把 narcissisme secondaire 和 narcissisme primaire 分别译为“次级自恋”和“原初自恋”。<br>法语　narcissisme<br>英语　narcissism<br>辞典　自恋<br>[freud-10-08-0003](translation/08-Zur-Einf%C3%BChrung-des-Narzi%C3%9Fmus-1914.md#freud-10-08-0003) |
 | narzißtische Identifizierung | 自恋性认同 | 忧郁症中，对对象的认同可替代爱的投注，使爱的关系在冲突中得以维持。<br>[freud-10-23-0014](translation/23-Trauer-und-Melancholie-1917.md#freud-10-23-0014) |
 | Niederschrift | 记录 | 同一表象在不同心理位置各有一份记录，是这里提出的假定之一。下文还考察同一位置上的状态变化。参看拉康项目 Niederschrift 所收“记写”“铭写”。<br>法语　inscription<br>英语　registration<br>[freud-10-14-0018](translation/14-Das-Unbewu%C3%9Fte-1915.md#freud-10-14-0018) |
 | Niederschrift | 记录 | 本段重提而排除了同一内容在两处各有记录的说法，转而考察物表象与词表象的联结。<br>词形　Niederschriften<br>法语　inscription<br>英语　registration<br>[freud-10-14-0084](translation/14-Das-Unbewu%C3%9Fte-1915.md#freud-10-14-0084) |
@@ -61,6 +64,10 @@
 | Sachvorstellung | 物表象 | 指对物的记忆图像或由此派生的记忆痕迹的投注。《辞典》“原物／大写之物”条作“物表象”，拉康项目 Sachvorstellung 条作“事物表象”。此处的 Sach- 来自 Sache。<br>法语　représentation de chose<br>英语　thing-presentation<br>辞典　物表象<br>[freud-10-14-0084](translation/14-Das-Unbewu%C3%9Fte-1915.md#freud-10-14-0084) |
 | Schautrieb | 观看驱力 | 早在指向外在对象之前，观看驱力就在自身上找到对象。与观看带来的快感（Schaulust）分辨。<br>[freud-10-11-0037](translation/11-Triebe-und-Triebschicksale-1915.md#freud-10-11-0037) |
 | Schuldbewußtsein | 罪疚意识 | 本例的罪疚意识先于过错，作者由此倒转通常假定的因果关系。保留同段 Schuldgefühl（罪疚感）的用词差别。<br>[freud-10-18-0073](translation/18-Einige-Charaktertypen-aus-der-psychoanalytischen-Arbeit-1916.md#freud-10-18-0073) |
+| Selbstachtung | 自尊 | 论压抑的来由时，作者把“从自我出发”进一步说成“从自我的自尊出发”。拉康项目也以“自尊”区别于后文的 Selbstgefühl。<br>英语　self-respect<br>[freud-10-08-0043](translation/08-Zur-Einf%C3%BChrung-des-Narzi%C3%9Fmus-1914.md#freud-10-08-0043) |
+| Selbstbewußtsein | 自我意识 | 这是同 Bewußtsein（意识）并列的哲学概念。作者把能否为二者的区分奠定心理学基础这一问留了下来。拉康项目也以“自我意识”对译 Selbstbewusstsein。<br>法语　conscience de soi<br>英语　self-consciousness<br>[freud-10-08-0082](translation/08-Zur-Einf%C3%BChrung-des-Narzi%C3%9Fmus-1914.md#freud-10-08-0082) |
+| Selbstgefühl | 自尊感 | 下文以得到爱或失去爱为例，考察自己价值的感受如何随自恋性力比多而升降。拉康项目同一德语词条另收身体图像语境的“自身感”。<br>词形　Selbstgefühls<br>法语　estime de soi<br>英语　self-esteem<br>[freud-10-08-0053](translation/08-Zur-Einf%C3%BChrung-des-Narzi%C3%9Fmus-1914.md#freud-10-08-0053) |
+| Selbstgefühl | 自尊感 | 忧郁症患者自尊感降低，表现在自责和自我辱骂中。哀悼不具备这一特征。下文 freud-10-23-0007 换用 Ichgefühl。<br>词形　Selbstgefühls<br>英语　self-esteem<br>[freud-10-23-0003](translation/23-Trauer-und-Melancholie-1917.md#freud-10-23-0003) |
 | Sublimierung | 升华 | 此处指对象力比多所经历的过程，驱力转向远离性满足的目标。升华涉及驱力，理想化涉及对象。<br>法语　sublimation<br>英语　sublimation<br>辞典　升华<br>[freud-10-08-0045](translation/08-Zur-Einf%C3%BChrung-des-Narzi%C3%9Fmus-1914.md#freud-10-08-0045) |
 | Tagesreste | 白日残余 | 梦日里带有情感投注的思维过程延续到睡眠中。它们给梦的工作提供心理材料，单凭这些材料还构不成梦。<br>法语　restes diurnes<br>英语　day’s residues<br>[freud-10-02-0021](translation/02-Ein-Traum-als-Beweismittel-1913.md#freud-10-02-0021) |
 | Topik | 地形学 | 本节考察压抑牵涉哪些心理系统以及投注如何变化。拉康项目 topique 条作“地形学”。《辞典》“意识”条称“地形学模型”，与拉康的 topologie（拓扑学）分列。<br>法语　topique<br>英语　topography<br>辞典　地形学<br>[freud-10-14-0030](translation/14-Das-Unbewu%C3%9Fte-1915.md#freud-10-14-0030) |

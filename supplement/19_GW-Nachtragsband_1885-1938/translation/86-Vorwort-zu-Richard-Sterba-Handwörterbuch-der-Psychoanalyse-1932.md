@@ -41,7 +41,7 @@
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-您的简明词典给我的印象是，它对学习的人很有帮助，就它本身说，也是一项出色的〔schöne，原转录 [unleserlich]〕成就。各个条目的说明既精确又正确，确实值得称许。给词目标出英语和法语译名，虽非必需，却会使这部词典更有价值。
+您的简明词典给我的印象是，它对学习的人很有帮助，就它本身说，也是一项出色的〔手稿疑作 schönen，原转录 [unleserlich]〕成就。各个条目的说明既精确又正确，确实值得称许。给词目标出英语和法语译名，虽非必需，却会使这部词典更有价值。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/86-Vorwort-zu-Richard-Sterba-Handw%C3%B6rterbuch-der-Psychoanalyse-1932.pdf#page=1)
@@ -67,7 +67,7 @@
 <!-- gw-order: 5 -->
 <!-- gw-type: body -->
 
-衷心问候您的弗洛伊德
+谨致亲切的问候。您的弗洛伊德
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/86-Vorwort-zu-Richard-Sterba-Handw%C3%B6rterbuch-der-Psychoanalyse-1932.pdf#page=1)

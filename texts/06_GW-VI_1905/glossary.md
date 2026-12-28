@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | Anspielung | 暗指 | 借一个相关成分让听者补出所指。弗洛伊德把各种暗指归入范围更广的间接表现。<br>法语　allusion<br>英语　allusion<br>[freud-06-01-0315](translation/01-Der-Witz-und-seine-Beziehung-zum-Unbewu%C3%9Ften-1905.md#freud-06-01-0315) |
 | Besetzungsaufwand | 投注耗费 | 维持某项投注所要付出的心理能量。在听者那里，原有投注解除，相应的能量便可通过笑排出。<br>[freud-06-01-0501](translation/01-Der-Witz-und-seine-Beziehung-zum-Unbewu%C3%9Ften-1905.md#freud-06-01-0501) |
+| Dingvorstellung | 物表象 | 词表象借与物表象的联系取得意义。诙谐可使注意从词义转向词音。参看《释梦》freud-02-01-0736。<br>词形　Dingvorstellungen<br>[freud-06-01-0447](translation/01-Der-Witz-und-seine-Beziehung-zum-Unbewu%C3%9Ften-1905.md#freud-06-01-0447) |
 | Doppelsinn | 双关 | 同一措辞兼有两种意义。本段把双关列为第三组技巧，又指出它同第二组的多次使用并无根本的界限。<br>法语　double sens<br>英语　double meaning<br>[freud-06-01-0117](translation/01-Der-Witz-und-seine-Beziehung-zum-Unbewu%C3%9Ften-1905.md#freud-06-01-0117) |
 | dritte Person | 第三个人 | 笑话的听者。滑稽可以只涉及发现滑稽者与被发现有滑稽之处的人。要使笑话产生快感的过程完成，听者不可或缺。<br>[freud-06-01-0548](translation/01-Der-Witz-und-seine-Beziehung-zum-Unbewu%C3%9Ften-1905.md#freud-06-01-0548) |
 | Einfall | 浮现出来的念头 | 此处突出笑话及其措辞一同突然出现，并非先有整套思想再刻意选词。与自由联想中浮现的念头对读。<br>词形　Einfalls<br>[freud-06-01-0528](translation/01-Der-Witz-und-seine-Beziehung-zum-Unbewu%C3%9Ften-1905.md#freud-06-01-0528) |

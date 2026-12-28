@@ -509,7 +509,7 @@
 <!-- gw-order: 50 -->
 <!-- gw-type: entry -->
 
-1934 年　《心灵剖析入门》（Einführung in eine Zergliederung der Seele，附主题索引）。
+1934 年　《Einführung in eine Zergliederung der Seele》（德题直译为“心灵剖析入门”，附主题索引）。
 
 <!-- id: gw-bib-11-0051 -->
 

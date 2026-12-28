@@ -19,6 +19,7 @@
 | Einbeziehung | 纳入 | 指把某物纳入自我。弗洛伊德把判断活动追溯到快感原则支配下的纳入和逐出。<br>[freud-14-02-0008](translation/02-Die-Verneinung-1925.md#freud-14-02-0008) |
 | Elterninstanz | 父母这一机构 | 弗洛伊德从发生的角度讨论超我对父母职能的继承。这里的 Instanz 指在心理生活中行使权威的一方。<br>[freud-14-12-0010](translation/12-Der-Humor-1927.md#freud-14-12-0010) |
 | Entbehrung | 匮乏 | 指禁令所造成的匮乏状态。此处按弗洛伊德对三个词的界定译，与拉康论对象欠缺时的 privation（剥夺）分开。<br>[freud-14-11-0012](translation/11-Die-Zukunft-einer-Illusion-1927.md#freud-14-11-0012) |
+| Erogeneität | 性感性 | 作者用“它在性方面的意义”进一步说明器官的性感性，所讨论的是这种属性增强时器官的自我机能何以受损。<br>法语　érogénéité<br>英语　erotogenicity<br>[freud-14-06-0012](translation/06-Hemmung-Symptom-und-Angst-1926.md#freud-14-06-0012) |
 | Fetisch | 恋物对象 | 本病例的恋物对象是鼻子。德语 Glanz（光泽）与英语 glance（一瞥）的音近，揭示了附加于这一对象的条件。<br>法语　fétiche<br>英语　fetish<br>辞典　物神<br>[freud-14-09-0002](translation/09-Fetischismus-1927.md#freud-14-09-0002) |
 | Fetischismus | 恋物癖 | 分析所及的病例中，恋物对象替代了小男孩曾相信母亲具有的菲勒斯。作者预期这种解释也适用于其他病例。<br>法语　fétichisme<br>英语　fetishism<br>辞典　恋物癖<br>[freud-14-09-0003](translation/09-Fetischismus-1927.md#freud-14-09-0003) |
 | Furcht | 恐惧 | 依本段对通常用语的辨析，一旦焦虑找到了对象，就改称恐惧。<br>法语　peur<br>英语　fear<br>[freud-14-06-0152](translation/06-Hemmung-Symptom-und-Angst-1926.md#freud-14-06-0152) |
@@ -26,6 +27,7 @@
 | Gewissen | 良心 | 超我所担负的一项职能，监督和评判自我的行动与意图。此处须区分承担职能的机构与职能本身。<br>法语　conscience morale<br>英语　conscience<br>[freud-14-15-0154](translation/15-Das-Unbehagen-in-der-Kultur-1930.md#freud-14-15-0154) |
 | Hemmung | 抑制 | 自我出于谨慎或由于能量匮乏而限制某项机能。抑制本身未必具有病理性质，也可能成为症状。<br>法语　inhibition<br>英语　inhibition<br>[freud-14-06-0015](translation/06-Hemmung-Symptom-und-Angst-1926.md#freud-14-06-0015) |
 | Hilflosigkeit | 无助 | 权衡自己的力量与危险的大小，发觉自己无力应对。面对现实危险与驱力危险，分别涉及物质上和心理上的无助。<br>法语　détresse<br>英语　helplessness<br>辞典　无助<br>[freud-14-06-0156](translation/06-Hemmung-Symptom-und-Angst-1926.md#freud-14-06-0156) |
+| Ichgefühl | 自我感 | 此处着重自我同外界的界限。作者设想范围更广的原发自我感可与成年后界限较分明的自我感并存。<br>[freud-14-15-0007](translation/15-Das-Unbehagen-in-der-Kultur-1930.md#freud-14-15-0007) |
 | Illusion | 幻象 | 判准在于愿望的满足在信念的动机中居于首位，信念是否与现实相符则另当别论。<br>[freud-14-11-0058](translation/11-Die-Zukunft-einer-Illusion-1927.md#freud-14-11-0058) |
 | Isolieren | 隔离 | 在强迫性神经症中，经历可以留在记忆里，所伴随的情感却被剥离，联想联系也受到压制或被切断。动作上的停顿起着维持隔离的作用。<br>法语　isolation<br>英语　isolation<br>[freud-14-06-0070](translation/06-Hemmung-Symptom-und-Angst-1926.md#freud-14-06-0070) |
 | Kultur-Über-Ich | 文化超我 | 将超我的概念类比地用于共同体，讨论文化理想、伦理要求与个体驱力之间的关系。<br>[freud-14-15-0166](translation/15-Das-Unbehagen-in-der-Kultur-1930.md#freud-14-15-0166) |
@@ -45,6 +47,7 @@
 | Reizschutz | 防刺激屏障 | 削减从外部传入的兴奋量，须与其后接纳刺激的知觉表面区分。<br>法语　pare-excitations<br>英语　protective shield against stimuli<br>[freud-14-01-0008](translation/01-Notiz-%C3%BCber-den-Wunderblock-1925.md#freud-14-01-0008) |
 | Schuldgefühl | 罪疚感 | 可以十分强烈地闯入意识，也可以完全处于无意识之中，表现为受罚的需要。参看下段的罪疚意识（Schuldbewußtsein）。<br>法语　sentiment de culpabilité<br>英语　sense of guilt<br>[freud-14-15-0153](translation/15-Das-Unbehagen-in-der-Kultur-1930.md#freud-14-15-0153) |
 | Seelenleben | 心灵生活 | 泛指心理活动的整体，此处引述关于梦与睡眠的定义。<br>[freud-14-04-0078](translation/04-Selbstdarstellung-1925.md#freud-14-04-0078) |
+| Selbstanalyse | 自我分析 | 此处有引号，作者明说这个叫法容易引起误解。所说的是未来的分析家事先本人接受分析。与《释梦》序中的自我分析分读。<br>[freud-14-07-0052](translation/07-Die-Frage-der-Laienanalyse-1926.md#freud-14-07-0052) |
 | Skotomisation | 暗点化 | 弗洛伊德假设拉福格会把这一过程称作“暗点化”，随后在原注中自行更正。这一比喻容易让人误以为知觉已被抹去。<br>[freud-14-09-0004](translation/09-Fetischismus-1927.md#freud-14-09-0004) |
 | Symptombildung | 症状形成 | 这里先将症状界定为未能实现的驱力满足的征象和替代物，再追问压抑过程中驱力冲动的命运。<br>法语　formation de symptôme<br>英语　symptom formation<br>[freud-14-06-0017](translation/06-Hemmung-Symptom-und-Angst-1926.md#freud-14-06-0017) |
 | Topik | 心理地形学 | 以空间关系说明心理机构或系统的相对位置。拉康项目词表作“地形学”，与 topologie（拓扑学）分列。<br>法语　topique<br>英语　topography<br>辞典　地形学<br>[freud-14-04-0097](translation/04-Selbstdarstellung-1925.md#freud-14-04-0097) |

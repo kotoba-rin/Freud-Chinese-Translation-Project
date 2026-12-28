@@ -309,7 +309,7 @@
 <!-- gw-order: 30 -->
 <!-- gw-type: entry -->
 
-1946 年　意象出版公司（Imago）重印，伦敦。
+1946 年　意象出版有限公司（Imago Publishing Co., Ltd.）重印，伦敦。
 
 <!-- id: gw-bib-14-0031 -->
 
@@ -863,7 +863,7 @@
 <!-- gw-order: 85 -->
 <!-- gw-type: entry -->
 
-1947 年　Nancy Procter-Gregg 译，附欧内斯特·琼斯序，意象出版公司（Imago），伦敦。
+1947 年　Nancy Procter-Gregg 译，附欧内斯特·琼斯序，意象出版有限公司（Imago Publishing Co., Ltd.），伦敦。
 
 <!-- id: gw-bib-14-0086 -->
 
@@ -1255,7 +1255,7 @@
 <!-- gw-order: 124 -->
 <!-- gw-type: entry -->
 
-1928 年　W. D. Robson-Scott 译，《国际精神分析丛书》第 15 种，霍加斯出版社，伦敦，Liveright，纽约。
+1928 年　W. D. Robson-Scott 译，《国际精神分析丛书》第 15 种，伦敦霍加斯出版社、纽约 Liveright 出版社。
 
 <!-- id: gw-bib-14-0125 -->
 
@@ -1295,7 +1295,7 @@
 <!-- gw-order: 128 -->
 <!-- gw-type: entry -->
 
-1929 年　Jos Van Veen 译，“曙光”（De Dageraad）自由思想者协会总会出版，阿姆斯特丹。
+1929 年　Jos Van Veen 译，“曙光”（De Dageraad）自由思想者协会总理事会出版，阿姆斯特丹。
 
 <!-- id: gw-bib-14-0129 -->
 
@@ -1759,7 +1759,7 @@
 <!-- gw-order: 174 -->
 <!-- gw-type: entry -->
 
-1930 年　Joan Riviere 译，《国际精神分析丛书》第 17 种，霍加斯出版社，伦敦，Cape & Smith，纽约。
+1930 年　Joan Riviere 译，《国际精神分析丛书》第 17 种，伦敦霍加斯出版社、纽约 Cape & Smith 出版社。
 
 <!-- id: gw-bib-14-0175 -->
 
@@ -2515,7 +2515,7 @@
 <!-- gw-order: 249 -->
 <!-- gw-type: entry -->
 
-1936 年　Putnam & Co. Ltd.，伦敦。
+1936 年　Putnam & Co., Ltd.，伦敦。
 
 <!-- id: gw-bib-14-0250 -->
 

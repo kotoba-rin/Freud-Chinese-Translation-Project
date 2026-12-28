@@ -3067,7 +3067,7 @@
 <!-- gw-order: 304 -->
 <!-- gw-type: entry -->
 
-1917 年　Moffat, Yard and Co.，纽约，Kegan Paul，伦敦。
+1917 年　纽约 Moffat, Yard and Co. 和伦敦 Kegan Paul 出版社。
 
 **GW X, 468** · [Imago](https://archive.org/details/freud-1946-gw-10/page/n479/mode/1up)
 

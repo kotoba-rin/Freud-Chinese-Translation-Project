@@ -249,7 +249,7 @@
 <!-- gw-order: 24 -->
 <!-- gw-type: entry -->
 
-1935 年　James Strachey 译，《国际精神分析丛书》，霍加斯出版社，伦敦，W. W. Norton，纽约。
+1935 年　James Strachey 译，《国际精神分析丛书》，伦敦霍加斯出版社、纽约 W. W. Norton 出版社。
 
 <!-- id: gw-bib-16-0025 -->
 
@@ -511,7 +511,7 @@
 <!-- gw-order: 50 -->
 <!-- gw-type: entry -->
 
-1939 年　Katherine Jones 译，霍加斯出版社，伦敦，A. A. Knopf，纽约。
+1939 年　Katherine Jones 译，伦敦霍加斯出版社、纽约 A. A. Knopf 出版社。
 
 <!-- id: gw-bib-16-0051 -->
 

@@ -31,8 +31,12 @@ class GlossaryTests(unittest.TestCase):
         self.assertIn("freud-16-07-0003", terms["der Mann Moses"][7])
         md = content["md"].decode()
         for sense, ref in [("移情（辞典译名　转移）", "GW01-05"), ("转译", "GW02-01"),
-                           ("移交", "GW16-02"), ("应用", "NB-34")]:
+                           ("移交", "GW01-05"), ("应用", "NB-34")]:
             self.assertIn(f"{sense}<br>[【{ref}】]", md)
+        transfer = next(line for line in md.splitlines() if line.startswith("| Übertragung<br>"))
+        handover = transfer.split("移交<br>", 1)[1].split("<br>", 1)[0]
+        self.assertEqual(re.findall(r"#(freud-[^)]+)\)", handover),
+                         ["freud-01-05-0231", "freud-16-02-0008"])
         self.assertIn("[【GW02-01·1410】]", md)
         for examples in groups.values():
             for _, _, _, _, key, _ in examples:
