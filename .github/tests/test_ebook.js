@@ -23,6 +23,11 @@ function inView(page, anchor) {
 
 async function test(page) {
   const button = name => page.getByRole("button", { name, exact: true });
+  const settings = button("设置");
+  const display = page.getByRole("group", { name: "阅读设置" }).getByRole("group", { name: "显示选项" });
+  const original = display.getByRole("checkbox", { name: "原文" });
+  const translation = display.getByRole("checkbox", { name: "译文" });
+  const notes = display.getByRole("checkbox", { name: "注释" });
   const main = page.locator("main");
   const footer = page.locator(".freud-ebook-pages");
   const number = footer.locator("input");
@@ -65,20 +70,29 @@ async function test(page) {
   await clickText(0.9);
   assert.equal(await number.inputValue(), "2");
   await page.keyboard.press("Escape");
-  await button("设置").click();
+  await button("展开阅读工具").click();
+  assert.equal(await page.locator(".freud-tool-panel-content [data-freud-toggle]").count(), 0);
+  assert(await button("分享").isVisible());
+  await settings.click();
+  assert(await button("分享").isHidden());
+  assert(await original.isChecked() && await translation.isChecked() && await notes.isChecked());
   await button("增大字号").click();
   await page.getByRole("radio", { name: "上下滑动" }).check();
   assert(await number.isHidden());
   assert.match(await footer.innerText(), /\d+%/);
+  await original.uncheck();
+  assert(await main.locator(".original-block").first().isHidden());
+  await translation.uncheck();
+  assert(await original.isChecked() && await main.locator(".translation-block").first().isHidden());
+  await translation.check();
+  assert.equal(await page.evaluate(() => localStorage.getItem("freud-ebook-flow")), "scroll");
   await page.getByRole("radio", { name: "左右换页" }).check();
   assert(await number.isVisible());
-  await page.keyboard.press("Escape");
 
   // The first pages precede many hidden note sections. A bookmark must not
   // skip to a distant visible paragraph when a midpoint is a hidden note.
-  await button("展开阅读工具").click();
-  await page.locator('[data-freud-toggle="notes"]').uncheck();
-  await button("收起阅读工具").click();
+  await notes.uncheck();
+  await page.keyboard.press("Escape");
   await number.fill("3");
   await number.press("Enter");
   assert.equal(await number.inputValue(), "3");
@@ -92,9 +106,9 @@ async function test(page) {
   await inView(page, "freud-12-07-0092");
   // Hiding the note we landed on should leave us at the following paragraph.
   await page.keyboard.press("Escape");
-  await button("展开阅读工具").click();
-  await page.locator('[data-freud-toggle="notes"]').uncheck();
-  await button("收起阅读工具").click();
+  await settings.click();
+  await notes.uncheck();
+  await settings.click();
   await inView(page, "freud-12-07-0004");
   await page.goto(work.href + "#freud-12-07-0098");
   await inView(page, "freud-12-07-0098");
@@ -107,6 +121,9 @@ async function test(page) {
   assert.equal(await background(), originalBackground);
   assert(await id.isVisible());
   assert.match(await summary.innerText(), /freud-12-07-0001/);
+  await settings.click();
+  assert(await original.isChecked() && !await translation.isChecked() && !await notes.isChecked());
+  await settings.click();
 
   await button("电子书模式").click();
   await page.goto(supplement.href + "#freud-nb-01-0002");

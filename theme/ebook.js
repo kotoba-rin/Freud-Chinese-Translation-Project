@@ -47,6 +47,12 @@
       '</div>';
     var settingsToggle = settings.querySelector("button");
     var options = settings.querySelector("#freud-ebook-options");
+    // Move the existing checkboxes with their article-specific handlers and state.
+    var displayOptions = menu.querySelector(".freud-toggle-group");
+    if (displayOptions) {
+      displayOptions.setAttribute("role", "group");
+      options.prepend(displayOptions);
+    }
     var fonts = options.querySelector(".freud-ebook-fonts");
     var sizeLabel = fonts.querySelector("output");
     var pagesChoice = options.querySelector('[value="pages"]');
@@ -426,10 +432,6 @@
     document.addEventListener("click", function (event) {
       if (!options.hidden && !settings.contains(event.target)) setOptions(false);
     });
-    options.addEventListener("change", function (event) {
-      save("freud-ebook-flow", event.target.value);
-      applyFlow(positionBeforeReflow());
-    });
     fonts.addEventListener("click", function (event) {
       if (event.target.tagName !== "BUTTON") return;
       var mark = positionBeforeReflow();
@@ -564,7 +566,12 @@
       }
     }, true);
     document.addEventListener("change", function (event) {
-      if (event.target !== input && !options.contains(event.target)) reflow();
+      if (event.target === pagesChoice || event.target === scrollChoice) {
+        save("freud-ebook-flow", event.target.value);
+        applyFlow(positionBeforeReflow());
+      } else if (event.target !== input) {
+        reflow();
+      }
     });
     main.addEventListener("toggle", reflow, true);
     main.addEventListener("load", reflow, true);

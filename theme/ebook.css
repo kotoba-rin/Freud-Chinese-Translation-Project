@@ -125,7 +125,6 @@ html:not(.freud-ink) #freud-ebook-options fieldset { display: none; }
   }
   .freud-ink #mdbook-menu-bar .freud-ebook-toggle::before { display: none; }
   .freud-ink #mdbook-menu-bar .freud-ebook-toggle { margin-left: 6px; margin-right: 12px; }
-  .freud-ink .freud-tool-panel-content label,
   .freud-ink .freud-tool-button { min-height: 42px; font-size: 14px; }
   .freud-ink .freud-back-to-top { min-width: 42px; }
   .freud-ebook-settings { display: flex; flex: none; }
@@ -159,6 +158,29 @@ html:not(.freud-ink) #freud-ebook-options fieldset { display: none; }
     background: var(--bg);
     box-shadow: var(--freud-shadow);
     font: 15px/1.4 var(--freud-elegant-sans);
+  }
+  #freud-ebook-options .freud-toggle-group {
+    gap: 0 8px;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--freud-elegant-border);
+  }
+  .freud-toggle-group label {
+    display: inline-flex;
+    flex: 1 0 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 42px;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .freud-toggle-group input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--links);
+    cursor: pointer;
   }
   .freud-ink .freud-reading-actions {
     margin-top: 16px;
@@ -199,8 +221,8 @@ html:not(.freud-ink) #freud-ebook-options fieldset { display: none; }
   .freud-ebook-fonts output { min-width: 70px; text-align: center; font-variant-numeric: tabular-nums; }
   #freud-ebook-options fieldset { margin: 16px 0 0; padding: 0; border: 0; }
   #freud-ebook-options legend { padding: 0 0 8px; }
-  #freud-ebook-options label { position: relative; display: inline-block; width: 50%; }
-  #freud-ebook-options input {
+  #freud-ebook-options fieldset label { position: relative; display: inline-block; width: 50%; }
+  #freud-ebook-options fieldset input {
     position: absolute;
     top: 0;
     left: 0;
@@ -210,10 +232,10 @@ html:not(.freud-ink) #freud-ebook-options fieldset { display: none; }
     cursor: pointer;
     opacity: 0;
   }
-  #freud-ebook-options label span { display: block; text-align: center; line-height: 42px; border: 1px solid #000; }
-  #freud-ebook-options input:checked + span { background: #000; color: #fff; }
-  #freud-ebook-options input:focus-visible + span { outline: 2px solid; outline-offset: -5px; }
-  #freud-ebook-options input:disabled + span { text-decoration: line-through; }
+  #freud-ebook-options fieldset label span { display: block; text-align: center; line-height: 42px; border: 1px solid #000; }
+  #freud-ebook-options fieldset input:checked + span { background: #000; color: #fff; }
+  #freud-ebook-options fieldset input:focus-visible + span { outline: 2px solid; outline-offset: -5px; }
+  #freud-ebook-options fieldset input:disabled + span { text-decoration: line-through; }
 
   .freud-ink #mdbook-content {
     box-sizing: border-box;
