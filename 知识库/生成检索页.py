@@ -2,6 +2,7 @@
 """从经过校验的知识卡、原文和译稿生成单文件离线检索页。"""
 import argparse
 import base64
+import hashlib
 import html
 import json
 import re
@@ -52,6 +53,15 @@ def segment(key, translated):
     return result
 
 
+def fingerprint(paths):
+    """供只含公开文件的阅读版核实检索数据与知识卡、阅读顺序同步。"""
+    digest = hashlib.sha256()
+    for path in sorted(paths, key=lambda p: nfc(p.name)):
+        digest.update(nfc(path.name).encode("utf-8") + b"\0")
+        digest.update(path.read_text(encoding="utf-8").encode("utf-8") + b"\0")
+    return digest.hexdigest()
+
+
 def collect():
     cards, problems = read_cards(ROOT)
     if not cards or audit(ROOT, cards, problems):
@@ -85,14 +95,19 @@ def collect():
         rows.append(dict(title=card.title, group=group, body=card.body.strip(), tags=card.tags,
                          aliases=card.aliases, status=card.meta["verification"], date=card.meta["verified_at"],
                          href=quote(Path(path).name), refs=refs, peers=list(card.peers.values())))
-    return json.dumps(dict(cards=rows, sources=segments), ensure_ascii=False,
-                      separators=(",", ":")).replace("<", r"\u003c")
+    return dict(cards=rows, sources=segments), fingerprint([HERE / "README.md", *(ROOT / p for p in cards)])
+
+
+def render(data, signature):
+    payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+    return PAGE.replace("__SIGNATURE__", signature).replace("__PAYLOAD__", payload)
 
 
 PAGE = r'''<!doctype html>
 <html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
+<meta name="knowledge-revision" content="__SIGNATURE__">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>弗洛伊德知识库</title>
@@ -186,10 +201,13 @@ body.reading aside,body:not(.reading) article{display:none}
 <script id="data" type="application/json">__PAYLOAD__</script>
 <script>
 const $=s=>document.querySelector(s);
-const {cards,sources}=JSON.parse($('#data').textContent);
+const {cards,sources,online}=JSON.parse($('#data').textContent);
 const q=$('#q'), topic=$('#topic'), volume=$('#volume'), list=$('#list'), page=$('#page');
 const narrow=matchMedia('(max-width:760px)');
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
+if(online){
+ const back=el('a','← 返回阅读版知识库');back.href='index.html';$('.headnote').replaceChildren(back);
+}
 const byTitle=new Map(cards.map(c=>[c.title,c]));
 const volumes=c=>c.tags.filter(s=>s.startsWith('GW/')).map(s=>s.slice(3));
 const fold=s=>s.normalize('NFKC').toLowerCase().replaceAll('ß','ss').replace(/[ \n\t]+/g,' ');
@@ -262,7 +280,9 @@ function read(c){
   details.append(summary);
   if(rank(r)===1&&!words.some(w=>c.head.includes(w)||c.info.includes(w)))line.append(el('small','段内匹配'));
   function passage(title,href,text){
-    const box=el('div',null,'passage');box.append(link(title+' ↗',href));marked(box,text);details.append(box);
+    const box=el('div',null,'passage');
+    box.append(href?link(title+' ↗',href):el('div',title+'（节选）'));
+    marked(box,text);details.append(box);
   }
   passage('原文 · '+s.name,s.path,s.original);
   for(const [alt,png] of s.images||[]){const img=el('img');img.src='data:image/png;base64,'+png;img.alt=alt;details.append(img)}
@@ -271,7 +291,7 @@ function read(c){
  }
  if(c.peers.length)page.append(el('h3','关联阅读'));
  for(const name of c.peers){const b=el('button','→　'+name,'peer');b.onclick=()=>jump(byTitle.get(name));page.append(b)}
- const links=el('div');links.id='links';links.append(link('知识卡原件',c.href),link('术语总表','../术语表/弗洛伊德全集术语表.html'));page.append(links);
+ const links=el('div');links.id='links';links.append(link(online?'在阅读版打开知识卡':'知识卡原件',c.href),link('术语总表','../术语表/弗洛伊德全集术语表.html'));page.append(links);
 }
 function filter(target){
  words=fold(q.value.trim()).split(' ').filter(Boolean);
@@ -318,7 +338,7 @@ def main():
     dest = HERE / "检索.html"
     if dest.is_symlink():
         raise SystemExit("请核实检索页的实际位置")
-    result = PAGE.replace("__PAYLOAD__", collect()).encode("utf-8")
+    result = render(*collect()).encode("utf-8")
     if dest.is_file() and dest.read_bytes() == result:
         print("离线检索页已同步")
     elif args.check:

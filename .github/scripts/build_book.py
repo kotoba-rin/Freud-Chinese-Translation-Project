@@ -6,6 +6,7 @@ import subprocess
 from html import escape
 from pathlib import Path
 
+from knowledge import INDEX, KB, SEARCH, prepare_knowledge
 from navigation import write_index
 from parallel import article, title
 
@@ -21,7 +22,7 @@ def public_files():
     # Local checkouts also contain scans, OCR data and unpublished originals.
     paths = subprocess.check_output([
         "git", "ls-files", "-z", "--", "README.md", "CONTRIBUTING.md", "NOTICE.md",
-        "LICENSE", "texts", "appendices", "supplement", "assets", "术语表",
+        "LICENSE", "texts", "appendices", "supplement", "assets", "术语表", KB,
     ])
     for name in paths.decode("utf-8").split("\0"):
         if name:
@@ -46,6 +47,7 @@ def prepare(path):
     if path == Path("README.md"):
         # Lead with the introduction, not the repository's link back to this site.
         text = re.sub(r"^\*\*Freud Chinese Translation Project\*\*.*\n\n", "", text, flags=re.M)
+        text = text.replace("[作品目录](texts/index.md)", "[作品目录](texts/index.md) · [知识库](知识库/index.md)", 1)
         text = re.sub(r"^(\[作品目录\].*)\n\n(本项目以.*)$", r"\2\n\n\1", text, flags=re.M)
     if path.parts[0] == "supplement":
         text = LOCAL_SCAN.sub("", text)
@@ -59,7 +61,7 @@ def prepare(path):
     return text
 
 
-def make_summary(pages):
+def make_summary(pages, knowledge, backlinks):
     summary = ["# 目录", ""]
     listed = set()
 
@@ -68,12 +70,14 @@ def make_summary(pages):
         if path not in pages or path in listed:
             raise ValueError(f"Missing or duplicate chapter: {path}")
         listed.add(path)
-        summary.append(f"{'    ' * depth}- [{label}]({path})")
+        href = path.as_posix().replace(" ", "%20")
+        summary.append(f"{'    ' * depth}- [{label}]({href})")
 
     def pair(zh, original, depth):
         chapter(zh, title(pages[zh]), depth)
         chapter(original, "原文 · " + title(pages[original]), depth + 1)
-        pages[zh], pages[original] = article(pages, zh, original), article(pages, original, zh)
+        pages[zh], pages[original] = (article(pages, zh, original, backlinks),
+                                      article(pages, original, zh, backlinks))
 
     chapter("index.md", "项目首页")
     chapter("texts/index.md", "作品目录")
@@ -94,7 +98,7 @@ def make_summary(pages):
     for zh in translations:
         if zh.parts[0] == "supplement":
             chapter(zh, f"{zh.name[:2]} · {title(pages[zh])}", 1)
-            pages[zh] = article(pages, zh)
+            pages[zh] = article(pages, zh, backlinks=backlinks)
 
     for folder, label in (("appendices", "卷首与附录"), ("appendices/bibliography", "分卷书目")):
         chapter(Path(folder) / "index.md", label)
@@ -107,6 +111,10 @@ def make_summary(pages):
         for table in sorted(p for p in pages if p.match(f"{folder}/*/glossary.md")):
             chapter(table, title(pages[table]), 1)
 
+    chapter(INDEX, "弗洛伊德知识库")
+    for path, card in knowledge.items():
+        chapter(path, card["title"], 1)
+
     chapter("CONTRIBUTING.md", "贡献指南")
     chapter("NOTICE.md", "许可与版权说明")
     if pages.keys() - listed:
@@ -117,8 +125,11 @@ def make_summary(pages):
 def main():
     pages = {}
     assets = []
+    kb_files = set()
     for path in public_files():
-        if path.suffix == ".md":
+        if path.parent == KB:
+            kb_files.add(path)
+        elif path.suffix == ".md":
             dest = path.with_name("index.md") if path.name == "README.md" or path == GLOSSARY else path
             pages[dest] = prepare(path)
         elif path in (GLOSSARY.with_suffix(".html"), GLOSSARY.with_suffix(".csv")):
@@ -126,14 +137,17 @@ def main():
         elif path == Path("LICENSE") or (path.parts[0] == "assets" and path.suffix in {".png", ".jpg"}):
             assets.append(path)
 
-    summary = make_summary(pages)
+    knowledge, backlinks, search = prepare_knowledge(kb_files, pages)
+    summary = make_summary(pages, knowledge, backlinks)
     if BUILD.exists():
         if not (BUILD / "SUMMARY.md").is_file():
             raise SystemExit("Refusing to overwrite an unfamiliar build/ directory")
         shutil.rmtree(BUILD)
     BUILD.mkdir()
     (BUILD / "SUMMARY.md").write_text(summary, encoding="utf-8")
-    write_index(pages, summary, BUILD)
+    write_index(pages, summary, BUILD, knowledge)
+    (BUILD / KB).mkdir()
+    (BUILD / SEARCH).write_text(search, encoding="utf-8")
     for path in assets:
         (BUILD / path).parent.mkdir(parents=True, exist_ok=True)
         if path == GLOSSARY.with_suffix(".html"):

@@ -28,15 +28,15 @@
     home.appendChild(element("span", "freud-brand-wordmark", "FREUD"));
     home.appendChild(element("span", "freud-brand-title", "全集汉译计划"));
     brand.appendChild(home);
-    var search = element("button", "freud-sidebar-search", "搜索篇名与段号");
+    var search = element("button", "freud-sidebar-search", "搜索篇名、知识卡与段号");
     search.type = "button";
-    search.setAttribute("aria-label", "搜索篇名、卷号或段落 ID");
+    search.setAttribute("aria-label", "搜索篇名、知识卡、卷号或段号");
     search.appendChild(element("kbd", "freud-search-key", "/"));
     search.addEventListener("click", function () {
       if (window.FreudNavigationSearch) window.FreudNavigationSearch.open("");
     });
     brand.appendChild(search);
-    brand.appendChild(element("div", "freud-sidebar-caption", "正卷 / 补遗卷 / 编者序与书目"));
+    brand.appendChild(element("div", "freud-sidebar-caption", "正卷 / 补遗卷 / 编者序与书目 / 知识库"));
     sidebar.prepend(brand);
     sidebar.classList.add("freud-branded-sidebar");
     sidebar.setAttribute("aria-label", "全书目录");
@@ -66,7 +66,8 @@
         var actions = element("nav", "freud-home-actions");
         actions.setAttribute("aria-label", "开始阅读");
         [["texts/index.html", "浏览正卷目录", "freud-home-primary"],
-         ["supplement/index.html", "阅读补遗卷", "freud-home-secondary"]].forEach(function (entry) {
+         ["supplement/index.html", "阅读补遗卷", "freud-home-secondary"],
+         ["知识库/index.html", "浏览知识库", "freud-home-secondary"]].forEach(function (entry) {
           var link = element("a", entry[2], entry[1]);
           link.href = new URL(entry[0], homeUrl).href;
           actions.appendChild(link);

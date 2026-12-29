@@ -16,6 +16,7 @@
     volume: "分卷",
     original: "原文",
     translation: "译文",
+    card: "知识卡",
     page: "目录与说明",
   };
 
@@ -62,13 +63,11 @@
     clear(refs.results);
 
     if (!results.length) {
-      refs.status.textContent = "没有找到匹配的目录项或段落。";
+      refs.status.textContent = "没有找到匹配的目录项、段落或知识卡。";
       return;
     }
 
-    refs.status.textContent = results[0].direct
-      ? "选择要定位的译文或原文。"
-      : "显示 " + results.length + " 个匹配项。";
+    refs.status.textContent = "显示 " + results.length + " 个匹配项。";
 
     results.forEach(function (entry) {
       var item = element("li", "freud-nav-result");
@@ -185,8 +184,8 @@
     input.type = "search";
     input.autocomplete = "off";
     input.spellcheck = false;
-    input.placeholder = "搜索中外文篇名、卷号或段落 ID";
-    input.setAttribute("aria-label", "搜索中外文篇名、卷号或段落 ID");
+    input.placeholder = "搜索篇名、知识卡、卷号或段号";
+    input.setAttribute("aria-label", input.placeholder);
     input.setAttribute("aria-describedby", "freud-nav-help freud-nav-status");
     var submit = element("button", "freud-nav-submit", "搜索");
     submit.type = "submit";
@@ -196,7 +195,7 @@
     var help = element(
       "p",
       "freud-nav-help",
-      "可检索目录、篇名和段落 ID，不含全文。"
+      "知识卡可按标题、别名、标签或主题查找。输入段号还可查到引用它的卡片。"
     );
     help.id = "freud-nav-help";
     var status = element("p", "freud-nav-status");

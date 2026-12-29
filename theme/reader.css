@@ -266,6 +266,18 @@ body { font-family: var(--freud-elegant-serif); -webkit-font-smoothing: antialia
 .content main .freud-home-secondary { background: transparent; color: var(--links); }
 .content main .freud-home-actions a:hover { filter: brightness(0.94); }
 
+.content main .knowledge-meta,
+.content main .knowledge-links {
+  margin: 1.3em 0; padding-left: 14px; border-left: 2px solid var(--freud-elegant-border);
+  color: var(--freud-elegant-muted); overflow-wrap: anywhere;
+}
+.content main .knowledge-meta p,
+.content main .knowledge-links p {
+  margin: 0.3em 0; font: 14px/1.85 var(--freud-elegant-sans); text-align: left;
+}
+.content main a[id^="kb-"] { scroll-margin-top: var(--freud-reading-offset); }
+.content main .knowledge-topics p { display: flex; flex-wrap: wrap; gap: 0.35em 1.3em; }
+
 /* Compact navigation leaves the reading margins clear. */
 .nav-wide-wrapper { display: none; }
 .nav-wrapper { display: flex; justify-content: space-between; gap: 20px; max-width: 680px; margin: 20px auto 0; padding-top: 24px; border-top: 1px solid var(--freud-elegant-border); }

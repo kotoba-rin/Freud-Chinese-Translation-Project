@@ -71,7 +71,7 @@ def citation(volume, pages):
     return f'<span class="gw-pages">GW {escape(volume)}, {escape(label)}</span>'
 
 
-def article(pages, path, other=None):
+def article(pages, path, other=None, backlinks=None):
     """Build either public entry point. The supplement has Chinese text only."""
     header, primary = split_article(pages[path], path)
     language = escape(field(header, "source-language"))
@@ -117,7 +117,19 @@ def article(pages, path, other=None):
                 f'<div class="original-paragraph" lang="{language}">\n\n{body}\n\n</div>\n</details>'
             )
         body = translation if note else annotations(translation)
-        out.append(f'<div class="translation-block">\n\n{body}\n\n</div>\n</section>')
+        out.append(f'<div class="translation-block">\n\n{body}\n\n</div>')
+        # A continued note can have several cited IDs in a single section.
+        if backlinks:
+            cards = {}
+            for key in ids.split():
+                cards.update(backlinks.get(key, {}))
+            if cards:
+                links = []
+                for dest, label in cards.items():
+                    href = os.path.relpath(dest, path.parent).replace(" ", "%20")
+                    links.append(f"[{label}]({href})")
+                out.append('<div class="knowledge-links">\n\n相关知识卡　' + "　·　".join(links) + "\n\n</div>")
+        out.append("</section>")
     out.append("</div>")
     result = "\n\n".join(out) + "\n"
     if not chinese:

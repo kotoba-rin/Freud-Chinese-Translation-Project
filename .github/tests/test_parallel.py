@@ -59,6 +59,19 @@ class ReaderTests(unittest.TestCase):
             self.assertIn("GW XII, 229–230", page)
             self.assertIn('<summary data-language="DE">原文<span class="original-ids"> · freud-12-07-0003</span></summary>', page)
 
+    def test_cited_continuations_share_one_set_of_backlinks(self):
+        first = Path("知识库/第一 张.md")
+        second = Path("知识库/第二张.md")
+        backlinks = {
+            "freud-12-07-0092": {first: "第一张"},
+            "freud-12-07-0093": {first: "第一张", second: "第二张"},
+        }
+        for path, other in [(ZH, SOURCE), (SOURCE, ZH)]:
+            page = article(self.pages, path, other, backlinks)
+            self.assertEqual(page.count('class="knowledge-links"'), 1)
+            self.assertEqual(page.count("[第一张](../../../知识库/第一%20张.md)"), 1)
+            self.assertEqual(page.count("[第二张](../../../知识库/第二张.md)"), 1)
+
     def test_mismatched_continuation_id_fails(self):
         self.pages[SOURCE] = self.pages[SOURCE].replace("0093", "0094")
         with self.assertRaisesRegex(ValueError, "Paragraph IDs differ"):

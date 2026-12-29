@@ -20,7 +20,7 @@
   function segmentResults(index, id) {
     const prefix = id.slice(0, -5);
     const number = Number(id.slice(-4));
-    return index.entries
+    const paragraphs = index.entries
       .filter(entry => entry.prefix === prefix && entry.ranges.some(([a, b]) => a <= number && number <= b))
       .sort((a, b) => Number(a.kind === "original") - Number(b.kind === "original"))
       .map(entry => ({
@@ -30,6 +30,9 @@
         context: entry.title,
         direct: true,
       }));
+    // A citation belongs to a card, but the paragraph anchor belongs to the work.
+    return paragraphs.concat(index.entries.filter(entry =>
+      entry.kind === "card" && entry.sources.includes(id)));
   }
 
   // The second and third volumes share one printed book and one catalogue.
@@ -49,15 +52,17 @@
     const title = normalize(entry.title);
     const aliases = (entry.aliases || []).map(normalize);
     const context = normalize(entry.context);
-    const fields = [title, ...aliases, context, normalize(entry.prefix)];
+    const fields = [title, ...aliases, context, normalize(entry.prefix), ...(entry.tags || []).map(normalize)];
     if (!fields.some(field => words.every(word => field.includes(word)))
         && !words.every(word => word.length > 1 && fields.some(field => field.includes(word)))) return 0;
-    if (title === phrase) return 100;
-    if (aliases.includes(phrase)) return 90;
+    // Keep paired works ahead of cards with the same term as a title or alias.
+    const bonus = entry.kind === "original" || entry.kind === "translation" ? 20 : 0;
+    if (title === phrase) return 100 + bonus;
+    if (aliases.includes(phrase)) return 90 + bonus;
     // “Traumdeutung” should find “Die Traumdeutung” before related essays.
     const withoutArticle = name => normalize(name.replace(/^(?:der|das|die|le|la|les|the)\s+/i, ""));
-    if (withoutArticle(entry.title) === phrase) return 88;
-    if ((entry.aliases || []).some(alias => withoutArticle(alias) === phrase)) return 85;
+    if (withoutArticle(entry.title) === phrase) return 88 + bonus;
+    if ((entry.aliases || []).some(alias => withoutArticle(alias) === phrase)) return 85 + bonus;
     if (title.startsWith(phrase)) return 80;
     if (title.includes(phrase)) return 70;
     if (aliases.some(alias => alias.includes(phrase))) return 60;
@@ -75,8 +80,10 @@
     if (volume) {
       const number = volumeNumber(index, volume[1] || volume[2]);
       if (!number) return [];
-      entries = entries.filter(entry => entry.volume === number);
       text = text.slice(volume[0].length).trim();
+      const volumeTag = normalize(index.volumes[number]);
+      entries = entries.filter(entry => entry.volume === number || (text && entry.kind === "card"
+        && entry.tags.some(tag => normalize(tag) === volumeTag)));
       const work = /^[-·]?\s*第?\s*(\d{1,2})\s*篇?$/.exec(text);
       if (work) {
         const prefix = "freud-" + number + "-" + work[1].padStart(2, "0");

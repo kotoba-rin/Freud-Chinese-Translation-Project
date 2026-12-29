@@ -111,6 +111,7 @@
     var section = target.closest(".parallel-paragraph");
     if (!section) return;
     // Reveal deep links and footnotes without overwriting the saved preferences.
+    if (target === section) applyToggle(originalPage ? "original" : "translation", true);
     if (section.dataset.type === "note" || target.closest(".note-block")) applyToggle("notes", true);
     if (target.closest(".commentary-block")) applyToggle("commentary", true);
     if (target.closest(".translation-block")) applyToggle("translation", true);
@@ -152,8 +153,8 @@
     var input = document.createElement("input");
     input.className = "freud-tool-search-input";
     input.type = "search";
-    input.placeholder = "搜索篇名、卷号或段落 ID";
-    input.setAttribute("aria-label", "搜索篇名、卷号或段落 ID");
+    input.placeholder = "搜索篇名、知识卡、卷号或段号";
+    input.setAttribute("aria-label", input.placeholder);
 
     var button = document.createElement("button");
     button.className = "freud-tool-button";

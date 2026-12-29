@@ -1,6 +1,6 @@
 [book]
 title = "弗洛伊德全集汉译计划"
-description = "按《弗洛伊德全集》卷次阅读原文、中文译稿、补遗及书目。"
+description = "按《弗洛伊德全集》卷次阅读原文、中文译稿、补遗及书目，或从知识库按主题查阅原译段落。"
 language = "zh-CN"
 src = "build"
 

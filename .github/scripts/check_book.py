@@ -8,6 +8,8 @@ from pathlib import Path
 from unicodedata import normalize
 from urllib.parse import unquote, urlsplit
 
+from knowledge import SEARCH, search_data
+
 
 def nfc(value):
     return normalize("NFC", value)
@@ -19,8 +21,19 @@ class Page(HTMLParser):
         self.ids = Counter()
         self.links = []
         self.images = Counter()
-        self.feed(path.read_text(encoding="utf-8"))
+        html = path.read_text(encoding="utf-8")
+        self.feed(html)
         self.close()
+        if path == Path("book") / SEARCH:
+            # The search page routes #title and creates passage links in JS.
+            data = search_data(html)
+            if not data.get("online"):
+                raise ValueError("Expected reading edition search data")
+            for card in data["cards"]:
+                self.ids[nfc(card["title"])] += 1
+                self.links.append(card["href"])
+            for source in data["sources"].values():
+                self.links.extend(source[k] for k in ("path", "zhPath") if source.get(k))
 
     def handle_starttag(self, tag, attrs):
         for name, value in attrs:

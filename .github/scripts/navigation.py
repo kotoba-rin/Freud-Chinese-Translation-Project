@@ -3,8 +3,9 @@
 import json
 import re
 from pathlib import Path
+from urllib.parse import unquote
 
-CHAPTER = re.compile(r"^\s*- \[(.+)\]\(([^)]+\.md)\)$", re.M)
+CHAPTER = re.compile(r"^\s*- \[(.+)\]\(<?([^)]+\.md)>?\)$", re.M)
 PARAGRAPH = re.compile(r'\sid="((?:freud-(?:\d{2}|nb)|gw-(?:ed|bib))-\d{2})-(\d{4})"')
 
 
@@ -19,8 +20,9 @@ def ranges(numbers):
     return spans
 
 
-def write_index(pages, summary, build):
-    headings = {Path(path): title for title, path in CHAPTER.findall(summary)}
+def write_index(pages, summary, build, knowledge=None):
+    knowledge = knowledge or {}
+    headings = {Path(unquote(path)): title for title, path in CHAPTER.findall(summary)}
     if headings.keys() != pages.keys():
         raise ValueError("Navigation index and chapter list differ")
 
@@ -37,6 +39,12 @@ def write_index(pages, summary, build):
         entries.append(entry)
         if path.match("texts/gw-*.md"):
             entry.update(kind="volume", volume=path.stem[3:])
+        elif path in knowledge:
+            card = knowledge[path]
+            entry.update(kind="card", context=card["group"], aliases=card["aliases"],
+                         tags=card["tags"], sources=card["sources"])
+        elif path == Path("知识库/index.md"):
+            entry.update(kind="page", aliases=["知识库", "知识卡"])
         elif path.name in ("index.md", "glossary.md") or len(path.parts) == 1:
             entry["kind"] = "page"
         else:
