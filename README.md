@@ -1,6 +1,6 @@
 # 弗洛伊德全集汉译计划
 
-**Freud Chinese Translation Project** · Sigmund Freud, *Gesammelte Werke*（GW） · [在线阅读](https://kotoba-rin.github.io/Freud-Chinese-Translation-Project/)
+**Freud Chinese Translation Project** · Sigmund Freud, *Gesammelte Werke*（GW） · [在线阅读](https://kotoba-rin.github.io/Freud-Chinese-Translation-Project/) · [知识库](知识库/README.md)
 
 [作品目录](texts/README.md) · [精神分析术语表](术语表/弗洛伊德全集术语表.md) · [文本出处](#gw-sources) · [德语文本校对参考](#gw-collation) · [校对进度与存疑](#gw-review) · [补遗卷](#gw-supplement) · [编者序与书目](appendices/README.md) · [贡献指南](CONTRIBUTING.md) · [版权说明](NOTICE.md)
 
