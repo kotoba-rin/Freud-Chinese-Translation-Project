@@ -4,6 +4,7 @@ import io
 import json
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -11,6 +12,49 @@ SKILL = Path(__file__).resolve().parents[1]
 ROOT = SKILL.parents[2]
 sys.path.insert(0, str(SKILL / "scripts"))
 from freud_glossary import FIELDS, TITLE, collect, parse_row, render, sortkey
+
+
+class EvidenceTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        volume = self.root / "supplement" / "19_GW-Nachtragsband"
+        key = "freud-nb-01-0001"
+        self.start = f'<!-- id: {key} -->\n\n'
+        self.anchor = f'<a id="{key}"></a>\n\n'
+        self.src = volume / "original/01-Test.md"
+        self.dst = volume / "translation/01-Test.md"
+        for path, example in [(self.src, "Das Ich"), (self.dst, "自我")]:
+            path.parent.mkdir(parents=True)
+            path.write_text(self.start + self.anchor + example, encoding="utf-8")
+        (volume / "glossary.md").write_text(
+            "| 外文 | 统一中文译名 | 备注 |\n| --- | --- | --- |\n"
+            f"| Ich | 自我 | 名词用法。<br>[{key}](translation/01-Test.md#{key}) |\n",
+            encoding="utf-8")
+
+    def test_example_must_resolve_uniquely(self):
+        self.assertEqual(collect(self.root, True)[1]["Ich"][0][0], "自我")
+        block = self.start + self.anchor + "自我"
+        for broken in [self.start + "自我", block + self.anchor, block + "\n" + block]:
+            with self.subTest(broken=broken):
+                self.dst.write_text(broken, encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "主锚点"):
+                    collect(self.root)
+
+    def test_only_evidence_in_the_segment_counts(self):
+        for source in ["Ichideal", "Ideal-Ich", "Ich-Bewußtsein", "![图](../Ich.png)"]:
+            self.src.write_text(self.start + self.anchor + source, encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "原段未见"):
+                collect(self.root)
+        self.src.unlink()
+        self.assertEqual(collect(self.root)[2], {self.src})
+        with self.assertRaises(ValueError):
+            collect(self.root, require_original=True)
+        for note in ["> [注] 自我", "> <!-- 笔记 -->\n> 自我"]:
+            self.dst.write_text(self.start + self.anchor + "别的词。\n\n" + note, encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "译段未见"):
+                collect(self.root)
 
 
 class GlossaryTests(unittest.TestCase):
@@ -26,17 +70,24 @@ class GlossaryTests(unittest.TestCase):
         self.assertEqual(json.loads(embedded[1]), csv_rows[1:])
         self.assertEqual(len(csv_rows), len(groups)+1)
         terms = {row[0]: row for row in csv_rows[1:]}
-        self.assertEqual(set(terms["Übertragung"][1].split("；")),
-                         {"移情", "转移", "转译", "传递", "移交", "改述", "应用"})
         self.assertIn("freud-16-07-0003", terms["der Mann Moses"][7])
         md = content["md"].decode()
-        for sense, ref in [("移情（辞典译名　转移）", "GW01-05"), ("转译", "GW02-01"),
-                           ("移交", "GW01-05"), ("应用", "NB-34")]:
-            self.assertIn(f"{sense}<br>[【{ref}】]", md)
+        # Check every example under its own sense, even when an earlier one is added.
         transfer = next(line for line in md.splitlines() if line.startswith("| Übertragung<br>"))
-        handover = transfer.split("移交<br>", 1)[1].split("<br>", 1)[0]
-        self.assertEqual(re.findall(r"#(freud-[^)]+)\)", handover),
-                         ["freud-01-05-0231", "freud-16-02-0008"])
+        parts = transfer.split("|")[2].strip().split("<br>")
+        self.assertEqual(len(parts) % 2, 0)
+        senses = {label.split("（辞典译名")[0]: re.findall(r"#(freud-[^)]+)\)", links)
+                  for label, links in zip(parts[::2], parts[1::2])}
+        self.assertEqual(set(senses), set(terms["Übertragung"][1].split("；")))
+        self.assertIn("移情（辞典译名　转移）", parts)
+        for sense in senses:
+            expected = [entry[4] for entry in groups["Übertragung"] if entry[0] == sense]
+            self.assertEqual(senses[sense], expected)
+        for sense, key in [("移情", "freud-01-05-0875"), ("移交", "freud-01-05-0231"),
+                           ("移交", "freud-16-02-0008"), ("转译", "freud-02-01-0676"),
+                           ("转移", "freud-02-01-1405"), ("改述", "freud-06-01-0028"),
+                           ("传递", "freud-09-01-0097"), ("应用", "freud-nb-34-0017")]:
+            self.assertIn(key, senses[sense])
         self.assertIn("[【GW02-01·1410】]", md)
         for examples in groups.values():
             for _, _, _, _, key, _ in examples:

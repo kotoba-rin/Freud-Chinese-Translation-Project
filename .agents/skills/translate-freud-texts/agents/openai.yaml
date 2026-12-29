@@ -1,4 +1,4 @@
 interface:
   display_name: "弗洛伊德文本翻译与校订"
-  short_description: "按 GW 卷篇和段号汉译、审校弗洛伊德文本，辨析精神分析术语，核对原注并维护分卷与全项目术语表"
-  default_prompt: "用 $translate-freud-texts 按我指定的原文或段号汉译、校订弗洛伊德文本，依原文语境和术语表辨析概念，保留论证与原注，仅按要求写入。"
+  short_description: "按原文逐段汉译、精校弗洛伊德全集，核对手稿与原注，参照拉康及埃文斯辞典辨析术语并维护词表"
+  default_prompt: "用 $translate-freud-texts 按我指定的范围汉译或校订弗洛伊德文本，依底本和语境辨析术语，保留论证与原注。全量校订时逐段对读，分列修订与存疑。"

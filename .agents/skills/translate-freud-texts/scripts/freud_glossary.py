@@ -12,7 +12,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import quote, unquote
 
-from freud_corpus import nfc, split_md
+from freud_corpus import ANCHOR, nfc, split_md
 
 TITLE = "弗洛伊德全集术语表"
 FIELDS = ("词目", "项目译名", "法语对照及原文异形", "德语", "英语", "其他语言及符号", "辞典译名", "用法说明")
@@ -52,8 +52,18 @@ def parse_row(line):
 
 def sources(path):
     # The supplement's German drafts are available in the local research checkout only.
-    _, blocks = split_md(path.read_text(encoding="utf-8"))
-    return {b.id: b.translated_text() for b in blocks}
+    header, blocks = split_md(path.read_text(encoding="utf-8"))
+    anchors = Counter(ANCHOR.findall(header))
+    anchors.update(key for block in blocks for key in block.anchors)
+    result = {}
+    for block in blocks:
+        key = block.id
+        if (key in result or anchors[key] != 1
+                or not block.raw.lstrip().startswith(f'<a id="{key}"></a>')):
+            raise ValueError(f"{path} {key} 段号或主锚点缺失、错位或重复")
+        # Link destinations and figure filenames are not attestations.
+        result[key] = re.sub(r"\]\([^)\n]+\)", "]", block.translated_text())
+    return result
 
 
 def collect(root, require_original=False):
@@ -93,7 +103,9 @@ def collect(root, require_original=False):
                     if src not in checks:
                         checks[src] = sources(src)
                     form = extra.get("词形", term)
-                    pattern = r"(?<!\w)" + re.escape(nfc(form)) + r"(?!\w)"
+                    # A hyphen between letters also joins compounds (e.g. Ideal-Ich).
+                    pattern = (r"(?<!\w)(?<!\w[-‐‑])" + re.escape(nfc(form))
+                               + r"(?!\w)(?![-‐‑]\w)")
                     flags = 0 if form in ("Bw", "Ubw", "Vbw", "bw", "ubw", "vbw") else re.I
                     if not re.search(pattern, nfc(checks[src][key]), flags):
                         raise ValueError(f"原段未见 {form}，若为屈折形式请列出词形")
