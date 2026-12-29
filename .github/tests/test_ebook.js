@@ -2,8 +2,9 @@
 
 // With Playwright and Chromium installed, serve book/ and run:
 // node .github/tests/test_ebook.js http://127.0.0.1:8000/
+// Append --webkit-cards to run the card navigation checks in WebKit instead.
 const assert = require("node:assert/strict");
-const { chromium } = require("playwright");
+const { chromium, webkit } = require("playwright");
 
 const root = new URL(process.argv[2] || "http://127.0.0.1:8000/");
 const work = new URL("texts/12_GW-XII_1917-1920/translation/07-Das-Unheimliche-1919.html", root);
@@ -271,34 +272,43 @@ async function testProgress(page) {
 }
 
 // Adapted from Lacan's test_lacan_card_navigation.js (CC BY 4.0, see NOTICE.md).
+async function openReader(page, entry, mode) {
+  await page.evaluate(mode => {
+    localStorage.setItem("freud-ebook", String(mode !== "ordinary"));
+    localStorage.setItem("freud-ebook-flow", mode === "scroll" ? "scroll" : "pages");
+  }, mode);
+  await page.goto(entry);
+  const active = await page.evaluate(() => {
+    const classes = document.documentElement.classList;
+    if (!classes.contains("freud-ink")) return "ordinary";
+    return classes.contains("freud-ebook") ? "pages" : "scroll";
+  });
+  assert.equal(active, mode);
+}
+
+async function linkPosition(link) {
+  return link.evaluate(async el => {
+    // MathJax used to scroll to the old fragment after the reader restored the card.
+    await document.fonts.ready;
+    await window.MathJax?.startup?.promise;
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    const box = document.querySelector("main").getBoundingClientRect();
+    const rect = Array.from(el.getClientRects()).find(r =>
+      r.right > box.left && r.left < box.right && r.bottom > 0 && r.top < innerHeight);
+    return rect && { top: rect.top, page: document.querySelector(".freud-ebook-pages input").value };
+  });
+}
+
 async function testCardNavigation(page) {
   const link = page.locator("#freud-12-07-0063 .knowledge-links a").first();
   const center = locator => locator.evaluate(el => el.scrollIntoView({ block: "center", inline: "center" }));
-  const linkPosition = async () => {
-    // MathJax used to scroll to the old fragment after the reader restored the card.
-    await page.evaluate(async () => {
-      await document.fonts.ready;
-      await window.MathJax?.startup?.promise;
-      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
-    });
-    return link.evaluate(el => {
-      const box = document.querySelector("main").getBoundingClientRect();
-      const rect = Array.from(el.getClientRects()).find(r =>
-        r.right > box.left && r.left < box.right && r.bottom > 0 && r.top < innerHeight);
-      return rect && { top: rect.top, page: document.querySelector(".freud-ebook-pages input").value };
-    });
-  };
 
   await page.goto(work.href);
   for (const mode of ["ordinary", "scroll", "pages"]) {
-    await page.evaluate(mode => {
-      localStorage.setItem("freud-ebook", String(mode !== "ordinary"));
-      localStorage.setItem("freud-ebook-flow", mode === "scroll" ? "scroll" : "pages");
-    }, mode);
     const entry = work.href + "?mode=" + mode + "#freud-12-07-0004";
-    await page.goto(entry);
+    await openReader(page, entry, mode);
     await center(link);
-    const before = await linkPosition();
+    const before = await linkPosition(link);
     assert(before, mode + ": reach the card link");
     const card = await link.evaluate(el => el.href);
     await link.click();
@@ -311,7 +321,7 @@ async function testCardNavigation(page) {
     await other.close();
     await page.goBack();
     assert.equal(page.url(), entry);
-    const after = await linkPosition();
+    const after = await linkPosition(link);
     assert(after && Math.abs(before.top - after.top) < 2, mode + ": restore the departure position");
     assert.equal(after.page, before.page);
     await page.waitForTimeout(250); // Past the scroll debounce.
@@ -320,7 +330,7 @@ async function testCardNavigation(page) {
     await page.goForward();
     await page.waitForURL(card);
     await page.goBack();
-    assert(await linkPosition(), mode + ": restore on repeated Back/Forward");
+    assert(await linkPosition(link), mode + ": restore on repeated Back/Forward");
 
     // Clicking a source explicitly must follow that link, not the return position.
     await link.click();
@@ -330,6 +340,56 @@ async function testCardNavigation(page) {
     await source.click();
     await page.waitForURL(work.href + "#freud-12-07-0020");
     await inView(page, "freud-12-07-0020");
+  }
+}
+
+async function testMobileCardNavigation(page) {
+  // In Das Unheimliche the same card appears before and after a long dictionary entry.
+  await page.goto(work.href);
+  await page.evaluate(() => localStorage.setItem("freud-toggle-bilingual-original", "false"));
+  for (const [mode, paragraph] of [
+    ["ordinary", "0016"], ["scroll", "0016"], ["scroll", "0017"], ["pages", "0017"],
+  ]) {
+    const label = mode + " freud-12-07-" + paragraph;
+    await page.setViewportSize({ width: 402, height: 780 });
+    const entry = mode === "ordinary" ? work.href.replace("/translation/", "/original/") : work.href;
+    await openReader(page, entry, mode);
+    const link = page.locator("#freud-12-07-" + paragraph + " .knowledge-links a")
+      .filter({ hasText: "经文出自谁的词条" });
+    await link.evaluate((el, nearBottom) => {
+      el.scrollIntoView({ block: "center", inline: "center" });
+      if (nearBottom) window.scrollBy(0, el.getBoundingClientRect().bottom - innerHeight + 12);
+    }, mode === "scroll" && paragraph === "0017");
+    const before = await linkPosition(link);
+    assert(before, label + ": reach the link");
+    const card = await link.evaluate(el => el.href);
+    await link.tap();
+    await page.waitForURL(card);
+    // Opening the card can expand the browser bars and shrink the reading area.
+    await page.setViewportSize({ width: 402, height: 687 });
+    await page.goBack();
+    assert.equal(page.url(), entry);
+    assert(await linkPosition(link), label + ": return to the tapped link after resize");
+
+    // Back may load a new document under automation. Exercise cached Back too.
+    const progress = await page.evaluate(() => {
+      const saved = localStorage.getItem("freud-ebook-position:" + location.pathname);
+      window.scrollTo(0, 0);
+      document.querySelector("main").scrollLeft = 0;
+      window.dispatchEvent(new PageTransitionEvent("pageshow", { persisted: true }));
+      return saved;
+    });
+    await page.waitForTimeout(250); // Past the scroll debounce.
+    const after = await linkPosition(link);
+    assert(after, label + ": cached Back should restore the tapped link");
+    if (paragraph === "0016") assert(Math.abs(before.top - after.top) <= 2, label + ": keep vertical position");
+    if (mode === "scroll" && paragraph === "0017") {
+      assert(before.top > 687, label + ": original position should fall outside the smaller viewport");
+      assert(await link.evaluate(el => el.getBoundingClientRect().bottom <= innerHeight),
+        label + ": fit the entire link above the browser bar");
+    }
+    assert.equal(await page.evaluate(() =>
+      localStorage.getItem("freud-ebook-position:" + location.pathname)), progress, label + ": keep progress");
   }
 }
 
@@ -359,18 +419,24 @@ async function testReaderAssets(page) {
 }
 
 async function run() {
-  const browser = await chromium.launch({
+  const webkitCards = process.argv.includes("--webkit-cards");
+  const browser = await (webkitCards ? webkit : chromium).launch({
     headless: process.env.HEADED !== "1",
-    executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined,
+    executablePath: webkitCards ? undefined : process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined,
   });
   try {
-    for (const check of [test, testProgress, testCardNavigation, testReaderAssets]) {
-      const context = await browser.newContext({ colorScheme: "dark", viewport: { width: 320, height: 568 } });
+    const cards = [testCardNavigation, testMobileCardNavigation];
+    for (const check of webkitCards ? cards : [test, testProgress, ...cards, testReaderAssets]) {
+      const context = await browser.newContext({
+        colorScheme: "dark", viewport: { width: 320, height: 568 },
+        hasTouch: check === testMobileCardNavigation, isMobile: check === testMobileCardNavigation,
+      });
       context.setDefaultTimeout(10000);
       await check(await context.newPage());
       await context.close();
     }
-    console.log("Freud e-book, reading progress and knowledge card navigation checks passed");
+    console.log(webkitCards ? "WebKit knowledge card navigation checks passed" :
+      "Freud e-book, reading progress and knowledge card navigation checks passed");
   } finally {
     await browser.close();
   }
