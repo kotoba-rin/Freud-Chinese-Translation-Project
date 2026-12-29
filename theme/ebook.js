@@ -28,7 +28,7 @@
     settings.innerHTML =
       '<button type="button" class="icon-button freud-settings-toggle" aria-expanded="false" ' +
         'aria-controls="freud-ebook-options">设置</button>' +
-      '<div id="freud-ebook-options" role="group" aria-label="电子书模式设置" hidden>' +
+      '<div id="freud-ebook-options" role="group" aria-label="阅读设置" hidden>' +
         '<div class="freud-ebook-fonts">字号' +
           '<button type="button" aria-label="减小字号">A−</button>' +
           '<output aria-label="当前字号"></output>' +
@@ -38,6 +38,12 @@
           '<label><input type="radio" name="freud-flow" value="pages"><span>左右换页</span></label>' +
           '<label><input type="radio" name="freud-flow" value="scroll"><span>上下滑动</span></label>' +
         '</fieldset>' +
+        '<div class="freud-reading-actions">' +
+          '<button type="button" class="freud-refresh" aria-describedby="freud-refresh-hint">更新本页内容</button>' +
+          '<div id="freud-refresh-hint">重新加载本页，保留阅读进度。</div>' +
+          '<button type="button" class="freud-clear-progress" aria-describedby="freud-progress-hint">清除全书阅读进度</button>' +
+          '<div id="freud-progress-hint" role="status">仅清除本浏览器的进度，保留设置。</div>' +
+        '</div>' +
       '</div>';
     var settingsToggle = settings.querySelector("button");
     var options = settings.querySelector("#freud-ebook-options");
@@ -45,6 +51,8 @@
     var sizeLabel = fonts.querySelector("output");
     var pagesChoice = options.querySelector('[value="pages"]');
     var scrollChoice = options.querySelector('[value="scroll"]');
+    var progressHint = options.querySelector("#freud-progress-hint");
+    var defaultHint = progressHint.textContent;
     var right = menu.querySelector(".right-buttons");
     menu.insertBefore(settings, right);
     menu.insertBefore(toggle, right);
@@ -84,10 +92,58 @@
     var page = 0;
     var total = 1;
     var step = 1;
-    var positionKey = "freud-ebook-position:" + location.pathname;
+    // Keep existing e-book bookmarks. Neither query strings nor fragments
+    // change the article, and other readers may share this origin.
+    var positionPrefix = "freud-ebook-position:";
+    var rootPath = typeof path_to_root === "string" ? path_to_root : "";
+    var bookPrefix = positionPrefix + new URL(rootPath || ".", location.href).pathname;
+    var positionKey = positionPrefix + location.pathname.replace(/\/$/, "/index.html");
     var position = { page: 0 };
     var pending = false;
     var scrollTimer;
+    var lastScrollY = 0;
+
+    // Late image and MathJax layout can move scrollY without a reader gesture.
+    // Track height only between clearing and the next genuine movement.
+    var clearedHeight = null;
+    function resetAfterClear() {
+      resetScrollTracking();
+      clearedHeight = main.offsetHeight;
+    }
+
+    function rebaseAfterLayout() {
+      if (clearedHeight !== null && !paged && main.offsetHeight !== clearedHeight) {
+        resetAfterClear();
+      }
+    }
+
+    function savePosition(mark) {
+      clearedHeight = null;
+      save(positionKey, JSON.stringify(mark));
+    }
+
+    // Only movement should save a new position. Leaving an idle tab, resizing
+    // or repaginating after clearing progress must not recreate a bookmark.
+    function resetScrollTracking() {
+      clearTimeout(scrollTimer);
+      lastScrollY = window.scrollY;
+    }
+
+    function clearProgress() {
+      resetAfterClear();
+      try {
+        Object.keys(localStorage).forEach(function (key) {
+          if (key.startsWith(bookPrefix)) localStorage.removeItem(key);
+        });
+        progressHint.textContent = "已清除全书阅读进度。继续阅读时会重新记录。";
+      } catch (error) {
+        progressHint.textContent = "无法清除阅读进度，请检查浏览器的本地存储权限。";
+      }
+    }
+
+    window.addEventListener("storage", function (event) {
+      if (event.key === positionKey && event.newValue === null) resetAfterClear();
+    });
 
     // Use the existing paragraph ids, including merged paragraphs. Other pages
     // can use their headings, paragraphs and table rows as local landmarks.
@@ -118,7 +174,7 @@
         else high = probe;
       }
       var block = blocks[low];
-      if (!block) return { page: paged ? page : 0 };
+      if (!block) return paged ? { page: page } : { scrollY: window.scrollY };
       var bounds = block.getBoundingClientRect();
       var mark = { id: block.id, index: low };
       if (paged) {
@@ -136,6 +192,7 @@
         mark.fraction = height ? above / height : 0;
       } else {
         mark.fraction = Math.max(0, (edge - bounds.top) / bounds.height);
+        if (bounds.top > edge) mark.gap = bounds.top - edge;
       }
       return mark;
     }
@@ -170,21 +227,32 @@
     }
 
     function rememberScroll() {
-      if (enabled && !paged && !window.matchMedia("print").matches) {
-        save(positionKey, JSON.stringify(bookmark()));
-        updateProgress();
-      }
+      rebaseAfterLayout();
+      if (paged || window.scrollY === lastScrollY || window.matchMedia("print").matches) return;
+      lastScrollY = window.scrollY;
+      var mark = bookmark();
+      savePosition(mark);
+      if (enabled) updateProgress();
+      return mark;
+    }
+
+    // Flush pending movement before changing the layout, then keep the
+    // same landmark without treating the resulting scroll as new reading.
+    function positionBeforeReflow() {
+      if (paged) return position;
+      return rememberScroll() || bookmark();
     }
 
     function restoreScroll(mark) {
       var block = landmark(mark);
       if (!block || !main.contains(block)) {
-        window.scrollTo(0, 0);
-        return;
+        window.scrollTo(0, Number(mark.scrollY) || 0);
+      } else {
+        var rect = block.getBoundingClientRect();
+        var offset = rect.height * (mark.fraction || 0) - (mark.gap || 0);
+        window.scrollBy(0, rect.top + offset - readingTop());
       }
-      var rect = block.getBoundingClientRect();
-      var offset = rect.height * (mark.fraction || 0);
-      window.scrollBy(0, rect.top + offset - readingTop());
+      resetScrollTracking();
       updateProgress();
     }
 
@@ -211,7 +279,7 @@
       // Keep the requested landmark through successive image/font/MathJax
       // reflows, even if the previous paragraph now shares the same page.
       position = mark || bookmark();
-      save(positionKey, JSON.stringify(position));
+      if (!mark) savePosition(position);
     }
 
     function layout(mark) {
@@ -303,18 +371,12 @@
         updateNavigation();
         main.scrollLeft = 0;
         restoreScroll(mark);
-        rememberScroll();
       }
     }
 
-    function setMode(on, initial) {
-      var mark = paged ? position : bookmark();
-      if (initial) {
-        try { mark = JSON.parse(read(positionKey)) || mark; } catch (error) { /* Start at the top. */ }
-        mark = target() || mark;
-      }
+    function setMode(on, initialMark) {
+      var mark = initialMark || positionBeforeReflow();
       if (!on) {
-        rememberScroll();
         setControls(false);
         setSidebar(sidebarWasOpen);
         // Commit the restored width before mdBook re-enables its animation.
@@ -336,13 +398,14 @@
     }
 
     toggle.addEventListener("click", function () {
-      setMode(!enabled, false);
+      setMode(!enabled);
       save("freud-ebook", String(enabled));
     });
 
     function setOptions(open) {
       settingsToggle.setAttribute("aria-expanded", String(open));
       options.hidden = !open;
+      if (open) progressHint.textContent = defaultHint;
     }
     function setControls(open) {
       root.classList.toggle("freud-ebook-controls", open);
@@ -353,16 +416,23 @@
       }
     }
     settingsToggle.addEventListener("click", function () { setOptions(options.hidden); });
+    options.querySelector(".freud-clear-progress").addEventListener("click", clearProgress);
+    options.querySelector(".freud-refresh").addEventListener("click", function () {
+      rememberScroll();
+      // The reader may have moved on since following a paragraph link.
+      if (location.hash) history.replaceState(history.state, "", location.pathname + location.search);
+      location.reload();
+    });
     document.addEventListener("click", function (event) {
       if (!options.hidden && !settings.contains(event.target)) setOptions(false);
     });
     options.addEventListener("change", function (event) {
       save("freud-ebook-flow", event.target.value);
-      applyFlow(paged ? position : bookmark());
+      applyFlow(positionBeforeReflow());
     });
     fonts.addEventListener("click", function (event) {
       if (event.target.tagName !== "BUTTON") return;
-      var mark = paged ? position : bookmark();
+      var mark = positionBeforeReflow();
       setSize(size + (event.target === fonts.firstElementChild ? -2 : 2));
       save("freud-ebook-size", size);
       if (paged) layout(mark);
@@ -385,9 +455,10 @@
     input.addEventListener("blur", function () { input.value = page + 1; });
 
     window.addEventListener("scroll", function () {
-      if (!enabled || paged) return;
+      if (paged) return;
       clearTimeout(scrollTimer);
-      scrollTimer = setTimeout(rememberScroll, 150);
+      if (clearedHeight !== null) rememberScroll();
+      else scrollTimer = setTimeout(rememberScroll, 150);
     }, { passive: true });
     window.addEventListener("pagehide", rememberScroll);
     document.addEventListener("visibilitychange", function () {
@@ -405,20 +476,21 @@
     // mdBook handles arrows on document without checking defaultPrevented.
     // Keep them local to the reader, even when editing a search or page number.
     document.addEventListener("keydown", function (event) {
-      if (!enabled || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
       var key = event.key;
-      var editing = event.isComposing || event.target.isContentEditable ||
-        event.target.closest("input, textarea, select, #mdbook-sidebar, .freud-tool-panel-content, .MathJax");
-      if ((key === "ArrowLeft" || key === "ArrowRight") &&
-          (paged || editing || !options.hidden)) event.stopPropagation();
-      if (root.classList.contains("freud-nav-open") ||
-          document.getElementById("mdbook-help-container").style.display === "flex") return;
       if (key === "Escape" && !options.hidden) {
         setOptions(false);
         settingsToggle.focus({ preventScroll: true });
         event.preventDefault();
         return;
       }
+      if (!enabled) return;
+      var editing = event.isComposing || event.target.isContentEditable ||
+        event.target.closest("input, textarea, select, #mdbook-sidebar, .freud-tool-panel-content, .MathJax");
+      if ((key === "ArrowLeft" || key === "ArrowRight") &&
+          (paged || editing || !options.hidden)) event.stopPropagation();
+      if (root.classList.contains("freud-nav-open") ||
+          document.getElementById("mdbook-help-container").style.display === "flex") return;
       if (key === "Tab") setControls(true);
       if (editing) return;
       if (key === "Escape") {
@@ -501,6 +573,7 @@
       if (!enabled) return;
       if (window.FreudNavigationSearch) window.FreudNavigationSearch.close();
       var mark = target() || { page: 0 };
+      savePosition(mark);
       if (paged) layout(mark);
       else restoreScroll(mark);
     }
@@ -518,8 +591,29 @@
       if (window.MathJax && window.MathJax.Hub) window.MathJax.Hub.Queue(reflow);
     });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(reflow);
-    if (window.ResizeObserver) new ResizeObserver(reflow).observe(main);
-    if (root.classList.contains("freud-ink")) setMode(true, true);
+    if (window.ResizeObserver) new ResizeObserver(function () {
+      rebaseAfterLayout();
+      reflow();
+    }).observe(main);
+    var saved;
+    try {
+      var stored = localStorage.getItem(positionKey);
+      // Older e-book builds treated directory URLs and index.html separately.
+      if (!stored && positionKey.endsWith("/index.html")) {
+        stored = localStorage.getItem(positionKey.replace(/index\.html$/, ""));
+      }
+      saved = JSON.parse(stored);
+      // Browser pixel restoration would override paragraph anchors after an
+      // update, and would bring back an old position on reload after clearing.
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    } catch (error) { /* Storage unavailable or invalid bookmark. */ }
+    if (root.classList.contains("freud-ink")) {
+      var linked = target();
+      if (linked) savePosition(linked);
+      setMode(true, linked || saved || { page: 0 });
+    } else if (saved && !location.hash) {
+      restoreScroll(saved);
+    }
   }
 
   document.addEventListener("DOMContentLoaded", setup);

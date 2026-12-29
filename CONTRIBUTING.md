@@ -105,9 +105,9 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory book
 
 向 `main` 提交 Pull Request 时，GitHub Actions 构建全书并检查双语对齐、目录检索、站内链接、段落锚点、图片和打印版。推送到 `main` 或在该分支手动运行 `mdBook` 工作流，检查通过后会将 `book/` 发布到 GitHub Pages。
 
-### 同步电子书模式
+### 同步阅读设置和电子书模式
 
-两项目共用[拉康中文开放翻译计划的电子书前端](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/tree/main/theme)。分页、导航、字号、续读和黑白样式在拉康项目的 `theme/lacan-ebook.js` 和 `theme/lacan-ebook.css` 中维护。弗洛伊德项目随仓库保留生成的 `theme/ebook.js` 和 `theme/ebook.css`，单独构建时无需拉康仓库或联网同步。
+两项目共用[拉康中文开放翻译计划的阅读前端](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/tree/main/theme)。普通阅读与电子书模式的按篇续读、页面更新和进度清除，以及电子书的分页、导航、字号和黑白样式，都在拉康项目的 `theme/lacan-ebook.js` 和 `theme/lacan-ebook.css` 中维护。弗洛伊德项目随仓库保留生成的 `theme/ebook.js` 和 `theme/ebook.css`，单独构建时无需拉康仓库或联网同步。
 
 两仓库并排放置时，在弗洛伊德项目根目录运行以下命令。也可在命令末尾指定拉康项目根目录。
 
@@ -118,4 +118,6 @@ python3 .github/scripts/sync_ebook.py
 
 第一条命令只比较两边代码，有差异时返回非零状态。第二条命令从拉康工作区读取这两个源文件，转换选择器、样式变量、本地存储键和搜索接口的项目前缀。同步后检查差异，将两个生成文件一起纳入版本控制。GW 卷页排版在 `theme/reader.css` 中调整，段号和语种标记由 `.github/scripts/parallel.py` 生成。
 
-重新构建并启动上述预览服务后，若本机已安装 Playwright 和 Chromium，可另开终端运行 `node .github/tests/test_ebook.js http://127.0.0.1:8000/`，检查翻页、续读、注释定位、原文入口和补遗卷。
+同步脚本中的 `guard_cleared_progress` 防止图片或公式延迟排版时，浏览器自动调整滚动位置，把刚清除的进度写回来。若拉康项目改动了这段逻辑，请对照上游实现和下方的浏览器测试复核这项适配，避免重复修复。
+
+重新构建并启动上述预览服务后，若本机已安装 Playwright 和 Chromium，可另开终端运行 `node .github/tests/test_ebook.js http://127.0.0.1:8000/`，检查跨模式续读、更新页面、清除进度、翻页、注释定位、原文入口和补遗卷。

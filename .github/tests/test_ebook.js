@@ -10,6 +10,17 @@ const work = new URL("texts/12_GW-XII_1917-1920/translation/07-Das-Unheimliche-1
 const supplement = new URL("supplement/19_GW-Nachtragsband_1885-1938/translation/" +
   "01-Bericht-über-die-Studienreise-nach-Paris-und-Berlin-1886.html", root);
 
+function inView(page, anchor) {
+  return page.waitForFunction(anchor => {
+    const node = document.getElementById(anchor);
+    const box = document.querySelector("main").getBoundingClientRect();
+    // Empty continuation anchors sit immediately before the text of the note.
+    const target = node.matches("a:empty") ? node.parentElement : node;
+    return Array.from(target.getClientRects()).some(r =>
+      r.left < box.right && r.right > box.left && r.bottom > 0 && r.top < innerHeight);
+  }, anchor);
+}
+
 async function test(page) {
   const button = name => page.getByRole("button", { name, exact: true });
   const main = page.locator("main");
@@ -18,14 +29,6 @@ async function test(page) {
   const summary = main.locator(".original-block summary").first();
   const id = main.locator(".paragraph-id").first();
   const background = () => page.evaluate(() => getComputedStyle(document.documentElement).backgroundColor);
-  const at = anchor => page.waitForFunction(anchor => {
-    const node = document.getElementById(anchor);
-    const box = document.querySelector("main").getBoundingClientRect();
-    // Empty continuation anchors sit immediately before the text of the note.
-    const target = node.matches("a:empty") ? node.parentElement : node;
-    return Array.from(target.getClientRects()).some(r =>
-      r.left < box.right && r.right > box.left && r.bottom > 0 && r.top < innerHeight);
-  }, anchor);
   const clickText = async fraction => {
     const point = await main.evaluate((el, fraction) => {
       const box = el.getBoundingClientRect();
@@ -86,15 +89,15 @@ async function test(page) {
   assert(await page.locator("#freud-12-07-0092").isHidden());
 
   await page.goto(work.href + "#freud-12-07-0092");
-  await at("freud-12-07-0092");
+  await inView(page, "freud-12-07-0092");
   // Hiding the note we landed on should leave us at the following paragraph.
   await page.keyboard.press("Escape");
   await button("展开阅读工具").click();
   await page.locator('[data-freud-toggle="notes"]').uncheck();
   await button("收起阅读工具").click();
-  await at("freud-12-07-0004");
+  await inView(page, "freud-12-07-0004");
   await page.goto(work.href + "#freud-12-07-0098");
-  await at("freud-12-07-0098");
+  await inView(page, "freud-12-07-0098");
   await page.goto(work.href.replace("/translation/", "/original/"));
   assert(await main.locator(".original-block").first().isVisible());
   assert(await main.locator(".translation-block").first().isHidden());
@@ -107,20 +110,159 @@ async function test(page) {
 
   await button("电子书模式").click();
   await page.goto(supplement.href + "#freud-nb-01-0002");
-  await at("freud-nb-01-0002");
+  await inView(page, "freud-nb-01-0002");
   assert(await id.isHidden());
   assert.equal(await main.locator(".original-block").count(), 0);
   assert.equal(await page.locator('[data-freud-toggle="original"], [data-freud-toggle="translation"]').count(), 0);
   assert.equal(await page.evaluate(() => localStorage.getItem("lacan-ebook")), null);
 }
 
+// Adapted from Lacan's test_lacan_reading_progress.js (CC BY 4.0, see NOTICE.md).
+async function testProgress(page) {
+  const button = name => page.getByRole("button", { name, exact: true });
+  const settings = button("设置");
+  const clear = button("清除全书阅读进度");
+  const paragraph = "freud-12-07-0025";
+  const second = "freud-nb-01-0007";
+  const goTo = id => page.locator("#" + id).evaluate(block => {
+    window.scrollBy(0, block.getBoundingClientRect().top - 70);
+  });
+  const at = (tab, id) => tab.waitForFunction(id => {
+    const rect = document.getElementById(id).getBoundingClientRect();
+    return rect.top < 120 && rect.bottom > 55;
+  }, id);
+  const savedAt = id => page.waitForFunction(id => {
+    const mark = localStorage.getItem("freud-ebook-position:" + location.pathname);
+    return mark && JSON.parse(mark).id === id;
+  }, id);
+  const noProgress = () => page.evaluate(path => {
+    return !Object.keys(localStorage).some(key => key.startsWith("freud-ebook-position:" + path));
+  }, root.pathname);
+
+  await page.goto(work.href);
+  const toggle = await button("电子书模式").boundingBox();
+  assert(toggle.x + toggle.width <= page.viewportSize().width);
+  await settings.click();
+  assert(await clear.isVisible());
+  assert(await button("增大字号").isHidden());
+  await page.keyboard.press("Escape");
+  assert(await clear.isHidden());
+
+  await goTo(paragraph);
+  await savedAt(paragraph);
+  await page.goto(supplement.href);
+  assert.equal(await page.evaluate(() => scrollY), 0);
+  await goTo(second);
+  // Leave before the scroll timer fires. Both articles should resume independently.
+  await page.goto(work.href + "?from=index");
+  await at(page, paragraph);
+  const other = await page.context().newPage();
+  await other.goto(supplement.href);
+  await at(other, second);
+
+  // Follow a link, then read on. New text above the bookmark invalidates both
+  // the old pixel offset and the fragment in the address bar.
+  const revision = work.href + "?rev=1";
+  await page.goto(revision + "#freud-12-07-0064");
+  await at(page, "freud-12-07-0064");
+  await goTo(paragraph);
+  await savedAt(paragraph);
+  await page.route(revision, async route => {
+    const response = await route.fetch();
+    const body = (await response.text()).replace("<main>", '<main><div id="revision" style="height:1200px"></div>');
+    await route.fulfill({ response, body });
+  }, { times: 1 });
+  await settings.click();
+  await Promise.all([page.waitForEvent("load"), button("更新本页内容").click()]);
+  assert.equal(page.url(), revision);
+  assert.equal(await page.locator("#revision").count(), 1);
+  await at(page, paragraph);
+  await savedAt(paragraph);
+  assert(await other.evaluate(() => !!localStorage.getItem("freud-ebook-position:" + location.pathname)));
+
+  const keep = {
+    "freud-ebook-size": "22",
+    "freud-toggle-notes": "false",
+    ["lacan-ebook-position:" + work.pathname]: "other book",
+  };
+  if (root.pathname !== "/") {
+    keep["freud-ebook-position:" + root.pathname.slice(0, -1) + "-other/index.html"] = "other site";
+  }
+  await page.evaluate(async keep => {
+    for (const [key, value] of Object.entries(keep)) localStorage.setItem(key, value);
+    if (window.caches) {
+      const cache = await caches.open("page-content");
+      await cache.put(location.href, new Response("cached article"));
+    }
+  }, keep);
+  await settings.click();
+  await clear.click();
+  assert(await page.getByRole("status").filter({ hasText: "已清除" }).isVisible());
+  assert(await noProgress());
+  await at(page, paragraph);
+  // Simulate a late image or MathJax reflow above the visible paragraph.
+  // Chrome adjusts scrollY in both tabs without anyone reading on.
+  const shifts = await Promise.all([page, other].map(tab => tab.evaluate(async () => {
+    const before = scrollY;
+    const spacer = document.createElement("div");
+    spacer.style.height = "300px";
+    document.querySelector("main").prepend(spacer);
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    return scrollY - before;
+  })));
+  assert(shifts.some(shift => shift > 0), "Expected scroll anchoring after the late layout change");
+  await other.close();
+  await page.reload();
+  assert(await noProgress(), "An idle tab must not restore cleared progress");
+  assert.equal(await page.evaluate(() => scrollY), 0);
+  assert(await page.evaluate(keep => Object.entries(keep).every(([key, value]) =>
+    localStorage.getItem(key) === value), keep));
+  assert(await page.evaluate(async () => {
+    if (!window.caches) return true;
+    const response = await caches.match(location.href);
+    return response && await response.text() === "cached article";
+  }));
+
+  await goTo(paragraph);
+  await savedAt(paragraph);
+  await settings.click();
+  await clear.click();
+  await page.keyboard.press("Escape");
+  await page.mouse.wheel(0, 40);
+  await savedAt(paragraph);
+  await button("电子书模式").click();
+  await page.reload();
+  const number = page.getByLabel("跳至页码");
+  await inView(page, paragraph);
+  await page.keyboard.press("Escape");
+  await settings.click();
+  await clear.click();
+  await button("增大字号").click();
+  await page.reload();
+  assert(await noProgress(), "Repagination must not restore cleared progress");
+  assert.equal(await number.inputValue(), "1");
+  await page.keyboard.press("PageDown");
+  assert(!await noProgress(), "Turning a page should start saving again");
+  await page.keyboard.press("Escape");
+  await settings.click();
+  await page.getByRole("radio", { name: "上下滑动" }).check();
+  await clear.click();
+  await button("增大字号").click();
+  await page.reload();
+  assert(await noProgress(), "Changing font size must not restore cleared progress");
+  assert.equal(await page.evaluate(() => scrollY), 0);
+}
+
 async function run() {
   const browser = await chromium.launch({ headless: process.env.HEADED !== "1" });
   try {
-    const page = await browser.newPage({ colorScheme: "dark", viewport: { width: 320, height: 568 } });
-    page.setDefaultTimeout(10000);
-    await test(page);
-    console.log("Freud e-book browser checks passed");
+    for (const check of [test, testProgress]) {
+      const context = await browser.newContext({ colorScheme: "dark", viewport: { width: 320, height: 568 } });
+      context.setDefaultTimeout(10000);
+      await check(await context.newPage());
+      await context.close();
+    }
+    console.log("Freud e-book and reading progress browser checks passed");
   } finally {
     await browser.close();
   }
