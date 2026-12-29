@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""从经过校验的知识卡、原文和译稿生成单文件离线检索页。"""
+"""从经过校验的知识卡、原译段落和全书注释生成单文件离线检索页。"""
 import argparse
 import base64
 import hashlib
@@ -15,7 +15,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / ".agents/skills/maintain-freud-knowledge-base/scripts"))
 from cards import WIKI, audit, read_cards
-from freud_corpus import nfc, resolve
+from freud_corpus import Work, files, nfc, resolve
 from freud_kb import generated
 
 
@@ -34,7 +34,7 @@ def preview(raw):
     raw = re.sub(r"(?m)^(?:> |#+ )", "", raw)
     raw = re.sub(r"\n{3,}", "\n\n", raw)
     raw = re.sub(r"\$([^$]+)\$", lambda m: m[1].replace(r"\frac{1}{2}", "½"), raw)
-    return html.unescape(raw.strip().replace("**", "").strip("*"))
+    return html.unescape(raw.replace("<br>", "\n").strip().replace("**", "").strip("*"))
 
 
 def segment(key, translated):
@@ -60,6 +60,81 @@ def fingerprint(paths):
         digest.update(nfc(path.name).encode("utf-8") + b"\0")
         digest.update(path.read_text(encoding="utf-8").encode("utf-8") + b"\0")
     return digest.hexdigest()
+
+
+def note_text(raw):
+    value = preview(raw.split("<!-- gw-figure -->")[0])
+    value = re.sub(r"</?span[^>]*>", "", value)
+    return re.sub(r"(?m)^>[ \t]*$", "", value).strip()
+
+
+def annotations():
+    """按注首收拢续段。编译者补充单列，补遗只收公开译稿。"""
+    works, notes = {}, []
+    for path in files(ROOT):
+        work = Work(ROOT, path)
+        header, draft = work.draft()
+        prefix = work.prefix
+        public = not prefix.startswith("freud-nb-")
+        start = len(notes)
+        heads = {}
+
+        def addition(text, kind, key="", pages="", original=False):
+            notes.append(dict(work=prefix, kind=kind, ids=[key] if key else [],
+                              pages=[pages] if pages else [], zh=note_text(text),
+                              onOriginal=original))
+
+        editorial = r"(?m)^> \*\*项目编者注[^\n]*(?:\n>[^\n]*)*"
+        # 同一条说明有时也抄在译稿篇首。
+        for entry in re.findall(editorial, work.header):
+            addition(entry, "项目编者注", original=True)
+        for entry in re.findall(editorial, header):
+            if entry not in work.header:
+                addition(entry, "项目编者注")
+        translator = r"(?m)^> \[注\] ([^\n]*(?:\n>[^\n]*)*)"
+        for entry in re.findall(translator, header):
+            addition(entry, "篇名译注")
+        for block in work.blocks:
+            meta = block.meta
+            zh = draft[block.id]
+            for entry in re.findall(translator, zh.body):
+                addition(entry, "译注", block.id, meta["gw-pages"])
+            number = meta.get("gw-note-number")
+            if meta["gw-type"] != "note" and not number:
+                continue
+            if block.mapping() != zh.mapping() or not zh.translated_text():
+                raise ValueError(f"原注和译稿不对应 {block.id}")
+            text = re.split(translator, zh.body, maxsplit=1)[0]
+            anchor = block.note_anchor
+            if meta["gw-type"] != "note":
+                # 补遗有三条注与正文共用段号，只取注释引用块。
+                text = re.search(r"(?m)^> .*", text)[0]
+                anchor = re.search(r"\[注\d+\]\(#([^)]+)\)", text)[1]
+            text = note_text(text)
+            head = meta.get("gw-note-head")
+            if head:
+                row = heads[head]
+            else:
+                kind = "编号原注" if number else re.match(r"注（(.+?)）", text)[1]
+                row = dict(work=prefix, kind=kind, ids=[], pages=[], zh="",
+                           number=number, anchor=anchor)
+                heads[block.id] = row
+                notes.append(row)
+            row["ids"].append(block.id)
+            row["pages"].append(meta["gw-pages"])
+            row["zh"] = (row["zh"] + "\n\n" + text).strip()
+            if public:
+                row["original"] = (row.get("original", "") + "\n\n" + note_text(block.body)).strip()
+        if len(notes) > start:
+            works[prefix] = dict(name=re.sub(r"<a .*", "", header.splitlines()[0][2:]).strip(),
+                                 volume=work.volume, zh="../" + quote(work.translation),
+                                 source="../" + quote(work.source) if public else None)
+        for row in heads.values():
+            if row["anchor"] and not row["anchor"].endswith("-title"):
+                work.block(row["anchor"])
+            if not row["zh"] or (public and not row["original"]):
+                raise ValueError(f"注释内容为空 {row['ids']}")
+    return dict(works=works, notes=notes)
 
 
 def collect():
@@ -92,10 +167,11 @@ def collect():
                 refs.append(dict(key=key, pages=label.split(" · ")[0],
                                  note=line.split("]]", 1)[-1].strip().removeprefix("（").removesuffix("）"),
                                  zh=zh))
-        rows.append(dict(title=card.title, group=group, body=card.body.strip(), tags=card.tags,
+        extra = re.findall(r"(?m)^- 对读 · \[([^\]]+)\]\((https://[^)]+)\)", section)
+        rows.append(dict(extra=extra, title=card.title, group=group, body=card.body.strip(), tags=card.tags,
                          aliases=card.aliases, status=card.meta["verification"], date=card.meta["verified_at"],
                          href=quote(Path(path).name), refs=refs, peers=list(card.peers.values())))
-    return dict(cards=rows, sources=segments), fingerprint([HERE / "README.md", *(ROOT / p for p in cards)])
+    return dict(cards=rows, sources=segments, **annotations()), fingerprint([HERE / "README.md", *(ROOT / p for p in cards)])
 
 
 def render(data, signature):
@@ -130,6 +206,11 @@ main{display:grid;grid-template-columns:minmax(308px,31%) 1fr;height:calc(100dvh
 aside{min-height:0;display:flex;flex-direction:column;border-right:1px solid var(--line);padding-right:clamp(18px,2vw,36px)}
 #tools{padding:24px 0 12px}
 #q{width:100%;border:1px solid var(--muted);padding:11px 12px;background:var(--paper);font-size:16px;border-radius:3px}
+#scope{display:flex;margin-bottom:12px;border-bottom:1px solid var(--line);gap:20px}
+#scope button{padding:0 2px 7px;color:var(--muted)}
+#scope [aria-pressed=true]{color:var(--red);box-shadow:0 2px var(--red);font-weight:600}
+#page>code{display:block;overflow-wrap:anywhere}
+#page>code+#body{white-space:pre-wrap;margin-block:14px}
 #filters{display:grid;grid-template-columns:1fr 42%;gap:9px;margin-top:9px}
 select{border:1px solid var(--line);border-radius:3px;padding:8px 5px;font-size:14px}
 #counter{margin-top:12px;display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--muted)}
@@ -172,6 +253,9 @@ mark{background:var(--hi);color:inherit}
 @media(max-width:760px){
 body{--pad:18px}
 header{height:79px;border-top-width:4px}.headnote{font-size:9px;letter-spacing:.08em}#counts{font-size:12px;white-space:nowrap}#counts .themes{display:none}
+header h1{font-size:clamp(19px,5.7vw,28px);white-space:nowrap}
+header .headnote{max-width:55vw;line-height:1.3}
+#counts .passage-count{display:none}
 main{display:block;height:auto}
 aside{border:0;padding:0}#tools{padding-top:16px}#list,article{overflow:visible}
 article{padding:0 0 50px}#body{font-size:17px}
@@ -187,8 +271,9 @@ body.reading aside,body:not(.reading) article{display:none}
 <main>
 <aside aria-label="检索">
 <div id="tools">
-<input type="search" id="q" aria-label="检索知识卡和所引段落" placeholder="搜原词、中文、篇名或段号" autocomplete="off">
-<div id="filters"><select id="topic" aria-label="阅读主题"><option value="">全部主题</option></select><select id="volume" aria-label="来源卷"><option value="">全部卷次</option></select></div>
+<div id="scope" role="group" aria-label="检索范围"><button id="cardsTab">知识卡</button><button id="notesTab">全部注释</button></div>
+<input type="search" id="q" aria-label="检索知识卡、引文或注释" placeholder="搜原词、中文、篇名或段号" autocomplete="off">
+<div id="filters"><select id="topic" aria-label="阅读主题"><option value="">全部主题</option></select><select id="kind" aria-label="注释类型或所引篇目" hidden><option value="">全部类型和篇目</option></select><select id="volume" aria-label="来源卷"><option value="">全部卷次</option></select></div>
 <div id="counter"><span role="status" id="status"></span><button id="reset">清除筛选</button></div>
 </div>
 <nav id="list" aria-label="知识卡目录"></nav>
@@ -201,7 +286,7 @@ body.reading aside,body:not(.reading) article{display:none}
 <script id="data" type="application/json">__PAYLOAD__</script>
 <script>
 const $=s=>document.querySelector(s);
-const {cards,sources,online}=JSON.parse($('#data').textContent);
+const {cards,sources,online,notes=[],works={}}=JSON.parse($('#data').textContent);
 const q=$('#q'), topic=$('#topic'), volume=$('#volume'), list=$('#list'), page=$('#page');
 const narrow=matchMedia('(max-width:760px)');
 const el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n};
@@ -217,13 +302,113 @@ const order='I II-III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII Nachtrag
 [...new Set(cards.flatMap(volumes))].sort((a,b)=>order.indexOf(a)-order.indexOf(b)).forEach(v=>volume.add(new Option(v==='Nachtragsband'?'补遗卷':'GW '+v,v)));
 const count=el('div',cards.length+' 张知识卡');
 count.append(el('span','　'+groups.length+' 个主题','themes'));
-$('#counts').append(count,el('div',Object.keys(sources).length+' 个引文段落'));
+const noteCount=el('div',notes.length+' 条注释');
+noteCount.prepend(el('span',Object.keys(sources).length+' 个引文段落 · ','passage-count'));
+$('#counts').append(count,noteCount);
 for(const [key,s] of Object.entries(sources))s.search=fold([key,s.name,s.original,s.chinese].join(' '));
 for(const c of cards){
  c.head=fold([c.title,...c.aliases,...c.tags].join(' '));
  c.info=fold([c.body.replaceAll('*',''),c.group,...c.refs.map(r=>[r.note,r.key,r.pages,sources[r.key].name].join(' '))].join(' '));
 }
 let shown=[],active=null,words=[],listY=0;
+const cardsTab=$('#cardsTab'), notesTab=$('#notesTab'), kind=$('#kind');
+const noteId=n=>'注释/'+(n.ids[0]||n.work)+'/'+n.kind+(n.onOriginal?'/原文':'');
+const byNoteId=new Map(notes.map(n=>[noteId(n),n]));
+const mentions=new Map(), notesFor=new Map();
+for(const c of cards)for(const ref of c.refs){
+ if(!mentions.has(ref.key))mentions.set(ref.key,[]);
+ mentions.get(ref.key).push(c);
+}
+const bookNames=new Map();
+for(const n of notes){
+ const work=works[n.work];
+ n.label=n.number?'原注 '+n.number:n.kind==='项目编者注'?(n.onOriginal?'原文篇首':'译稿篇首')+' · '+n.kind:n.kind;
+ n.books=[...new Set(Array.from(n.zh.matchAll(/《([^《》\n]+)》/gu),m=>m[1]))];
+ for(const name of n.books)bookNames.set(name,(bookNames.get(name)||0)+1);
+ n.search=fold([work.name,n.work,n.label,n.kind,n.anchor,...n.ids,n.zh,n.original].join(' '));
+ for(const id of n.ids){
+   if(!notesFor.has(id))notesFor.set(id,[]);
+   notesFor.get(id).push(n);
+ }
+}
+for(const name of new Set(notes.map(n=>n.kind)))kind.add(new Option(name,name));
+const titles=el('optgroup');titles.label='按注中书名号检索（含篇名、刊名）';
+for(const [title,number] of [...bookNames].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],'zh'))){
+ titles.append(new Option('《'+title+'》 · '+number,'书/'+title));
+}
+kind.append(titles);
+let inNotes=false;
+function mode(on){
+ inNotes=on;topic.hidden=on;kind.hidden=!on;
+ notesTab.setAttribute('aria-pressed',String(on));cardsTab.setAttribute('aria-pressed',String(!on));
+ q.placeholder=on?'搜注释、书名、篇名或段号':'搜原词、中文、篇名或段号';
+ list.setAttribute('aria-label',on?'注释目录':'知识卡目录');
+}
+function noteLink(path,id){
+ if(!path)return null;
+ return (online?path.replace(/\.md$/,'.html'):path)+(id?'#'+id:'');
+}
+function noteView(n){
+ const w=works[n.work],pages=[...new Set(n.pages.flatMap(p=>p.split(',')))];
+ const loc=w.volume==='Nachtragsband'?'补遗初稿，页码待核':'GW '+w.volume+(pages.length?'，'+pages.join('、'):'');
+ const eyebrow=el('div');eyebrow.id='eyebrow';
+ eyebrow.append(el('span',loc),el('span',n.label));
+ const title=el('h2');marked(title,w.name);
+ page.append(eyebrow,title,el('code',n.ids.join(' · ')||n.work));
+ const box=el('div');box.id='body';marked(box,n.zh);page.append(box);
+ if(n.original){const orig=el('div',null,'passage');marked(orig,n.original);page.append(orig)}
+ const links=el('div');links.id='links';
+ if(!n.onOriginal)links.append(link('查看译稿 ↗',noteLink(w.zh,n.ids[0])));
+ if((n.original||n.onOriginal)&&w.source)links.append(link('查看原文 ↗',noteLink(w.source,n.ids[0])));
+ if(n.anchor&&n.anchor!==n.ids[0])links.append(link('引注处 ↗',noteLink(w.zh,n.anchor.endsWith('-title')?'':n.anchor)));
+ page.append(links);
+ if(n.books.length){
+   page.append(el('h3','注中书名、篇名与刊名'));
+   for(const name of n.books){
+     const b=el('button','《'+name+'》 · '+bookNames.get(name)+' 条','peer');
+     b.onclick=()=>{reset();kind.value='书/'+name;update()};page.append(b);
+   }
+ }
+ const related=[...new Set(n.ids.flatMap(id=>mentions.get(id)||[]))];
+ if(related.length){
+  page.append(el('h3','引用本段的知识卡'));
+  for(const c of related){const b=el('button',c.title,'peer');b.onclick=()=>jump(c);page.append(b)}
+ }
+}
+function noteList(target){
+ shown=notes.filter(n=>(!volume.value||works[n.work].volume===volume.value)
+  &&(!kind.value||n.kind===kind.value||(kind.value.startsWith('书/')&&n.books.includes(kind.value.slice(2))))
+  &&words.every(w=>n.search.includes(w)));
+ $('#status').textContent=shown.length+' / '+notes.length+' 条';
+ if(!shown.length){
+   const p=el('p','未找到匹配项。可缩短检索词或清除筛选。');p.id='empty';list.append(p);
+ }
+ let end=0;
+ function more(){
+  const stop=Math.min(shown.length,end+80);
+  for(;end<stop;end++){
+   const n=shown[end],w=works[n.work],b=el('button');
+   b.card=n;b.append(el('small',(w.volume==='Nachtragsband'?'补遗':'GW '+w.volume)+' · '+n.label+' · '+w.name));
+   let text=n.zh.replace(/^\[?注\d+\]?\s*/,'').replace(/\s+/g,' ');
+   const term=words.find(w=>fold(text).includes(w))||words.find(w=>n.original&&fold(n.original).includes(w));
+   if(term&&!fold(text).includes(term))text=n.original.replace(/\s+/g,' ');
+   const from=term?Math.max(0,fold(text).indexOf(term)-15):0;
+   marked(b,(from?'…':'')+text.slice(from,from+60)+(text.length>from+60?'…':''));
+   b.onclick=()=>jump(n);list.append(b);
+  }
+ }
+ do{more()}while(target&&shown.indexOf(target)>=end);
+ if(end<shown.length){
+  const b=el('button','显示更多注释 ↓');b.onclick=()=>{b.remove();more();if(end<shown.length)list.append(b)};list.append(b);
+ }
+ read(target||shown[0]);
+ if(target)list.querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'});
+}
+cardsTab.onclick=()=>{mode(false);update()};
+notesTab.onclick=()=>{mode(true);update()};
+kind.onchange=update;
+mode(false);
+
 function marked(parent,s){
  const tokens=q.value.trim().split(/\s+/u).filter(Boolean);
  if(!tokens.length){parent.append(s);return}
@@ -239,9 +424,10 @@ function link(label,href){
 }
 function jump(c){
  if(narrow.matches&&!document.body.classList.contains('reading'))listY=scrollY;
- const hash='#'+encodeURIComponent(c.title);
+ const hash='#'+encodeURIComponent(c.work?noteId(c):c.title);
+ if(Boolean(c.work)!==inNotes)mode(Boolean(c.work));
  if(location.hash!==hash)history.pushState(null,'',hash);
- if(!shown.includes(c)){reset();filter(c)}else read(c);
+ if(!shown.includes(c)||!Array.from(list.children).some(b=>b.card===c)){reset();filter(c)}else read(c);
  if(!narrow.matches)list.querySelector('[aria-current=true]')?.scrollIntoView({block:'nearest'});
  document.body.classList.add('reading');
  if(narrow.matches)scrollTo(0,0);
@@ -249,7 +435,8 @@ function jump(c){
 function read(c){
  active=c;page.replaceChildren();$('article').scrollTop=0;
  for(const b of list.querySelectorAll('button'))b.setAttribute('aria-current',String(b.card===c));
- if(!c){page.append(el('h2','没有符合条件的知识卡'),el('p','试试缩短检索词，或清除主题和卷次筛选。'));return}
+ if(!c){page.append(el('h2',inNotes?'没有符合条件的注释':'没有符合条件的知识卡'),el('p','试试缩短检索词，或清除筛选。'));return}
+ if(inNotes){noteView(c);return}
  const eyebrow=el('div');eyebrow.id='eyebrow';
  eyebrow.append(el('span',c.group),el('span',c.status+'　'+c.date));
  const heading=el('h2');marked(heading,c.title);page.append(eyebrow,heading);
@@ -282,12 +469,23 @@ function read(c){
   function passage(title,href,text){
     const box=el('div',null,'passage');
     box.append(href?link(title+' ↗',href):el('div',title+'（节选）'));
-    marked(box,text);details.append(box);
+    for(const part of text.split(/(<u>[\s\S]*?<\/u>)/g)){
+      if(part.startsWith('<u>')){const u=el('u');marked(u,part.slice(3,-4));box.append(u)}
+      else marked(box,part);
+    }
+    details.append(box);
   }
   passage('原文 · '+s.name,s.path,s.original);
   for(const [alt,png] of s.images||[]){const img=el('img');img.src='data:image/png;base64,'+png;img.alt=alt;details.append(img)}
   if(r.zh)passage('同段译稿',s.zhPath,s.chinese);
+  for(const n of notesFor.get(r.key)||[]){
+    const b=el('button','查看完整注释 · '+n.label,'peer');b.onclick=()=>jump(n);details.append(b);
+  }
   details.open=preferred(r)&&words[0].length>=13;page.append(details);
+ }
+ if(c.extra?.length){
+   page.append(el('h3','对读资料'));
+   for(const [label,url] of c.extra){const a=link(label+' ↗',url);a.className='peer';page.append(a)}
  }
  if(c.peers.length)page.append(el('h3','关联阅读'));
  for(const name of c.peers){const b=el('button','→　'+name,'peer');b.onclick=()=>jump(byTitle.get(name));page.append(b)}
@@ -295,10 +493,11 @@ function read(c){
 }
 function filter(target){
  words=fold(q.value.trim()).split(' ').filter(Boolean);
+ list.replaceChildren();list.scrollTop=0;
+ if(inNotes){noteList(target);return}
  const score=c=>words.reduce((n,w)=>n+(c.head.includes(w)?3:c.info.includes(w)?2:0),0);
  shown=cards.filter(c=>(!topic.value||c.group===topic.value)&&(!volume.value||volumes(c).includes(volume.value))&&words.every(w=>c.head.includes(w)||c.info.includes(w)||c.refs.some(r=>sources[r.key].search.includes(w)))).sort((a,b)=>score(b)-score(a));
  $('#status').textContent=shown.length+' / '+cards.length+' 张';
- list.replaceChildren();list.scrollTop=0;
  for(const c of shown){
    const b=el('button');b.card=c;b.append(el('small',c.group+'　·　'+volumes(c).map(v=>v==='Nachtragsband'?'补遗':v).join(' / ')));
    marked(b,c.title);b.onclick=()=>jump(c);list.append(b);
@@ -306,20 +505,21 @@ function filter(target){
  if(!shown.length){const p=el('p','未找到匹配项。可缩短检索词或清除筛选。');p.id='empty';list.append(p)}
  read(target||shown[0]);
 }
-function reset(){q.value=topic.value=volume.value=''}
+function reset(){q.value=topic.value=kind.value=volume.value=''}
 function update(){
- if(location.hash)history.replaceState(null,'',location.href.split('#')[0]);
+ history.replaceState(null,'',location.href.split('#')[0]+(inNotes?'#注释':''));
  document.body.classList.remove('reading');filter();
  if(narrow.matches)scrollTo(0,0);
 }
 function restore(){
  let name='';try{name=decodeURIComponent(location.hash.slice(1))}catch{}
- const c=byTitle.get(name);
- if(c&&!shown.includes(c))reset();
+ const c=byTitle.get(name)||byNoteId.get(name);
+ mode(Boolean(c?.work)||name==='注释');
+ if(c)reset();
  filter(c);document.body.classList.toggle('reading',Boolean(c));
  if(narrow.matches)scrollTo(0,c?0:listY);
 }
-$('#back').onclick=()=>{document.body.classList.remove('reading');history.replaceState(null,'',location.href.split('#')[0]);scrollTo(0,listY)};
+$('#back').onclick=()=>{document.body.classList.remove('reading');history.replaceState(null,'',location.href.split('#')[0]+(inNotes?'#注释':''));scrollTo(0,listY)};
 $('#reset').onclick=()=>{reset();update();q.focus()};
 q.oninput=update;volume.onchange=topic.onchange=update;
 q.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing&&shown.length)jump(shown[0])};
