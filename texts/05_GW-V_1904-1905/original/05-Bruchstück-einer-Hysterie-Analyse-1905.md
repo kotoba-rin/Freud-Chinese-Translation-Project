@@ -484,10 +484,10 @@ Unsere Patientin, der ich fortan ihren Namen Dora geben will, zeigte schon im Al
 <a id="freud-05-05-0242"></a>
 
 <!-- gw-pages: 179 -->
-<!-- gw-status: query -->
+<!-- gw-status: collated -->
 <!-- gw-order: 41 -->
-<!-- gw-review: 注末 unten 后的句点仍无法确认。底本末字缺墨，Imago 1942 本的 t 也有残损，n 后未见明确印点。1932 年单行本第 23 页注 9 虽有句点，版式和注号不同。现录「unten.」保持不变。 -->
-<!-- gw-review10: 本地扫描的末字缺墨。Imago 的 n 后未见清楚的句点。合订本的蓝色脚注包含第一个点，黑色正文另有一点。1905、1909、1912、1921、1924 年印本都有注末句点。保留 unten.，GW 末点印迹仍待核。 -->
+<!-- gw-review: S. Fischer 1968 年第 4 版注末缺墨，Imago 1942 年本的 unten 后也看不清句点。1932 年单行本第 23 页注 9 有句点。 -->
+<!-- gw-review10: 1905 年初刊第 295 页注 2、1909、1912、1921 年本第 15 页注 1 和 1924 年 GS VIII 第 19 页注 1 均以「weiter unten.」结尾。据此保留注末句点。合订本连排的两个句点分属脚注和正文。 -->
 <!-- gw-note-anchor: freud-05-05-0028 -->
 <!-- gw-note-number: 10 -->
 <!-- gw-note-print: ¹ / 1) -->

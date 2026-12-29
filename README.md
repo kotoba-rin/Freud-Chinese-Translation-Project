@@ -2,7 +2,7 @@
 
 **Freud Chinese Translation Project** · Sigmund Freud, *Gesammelte Werke*（GW） · [在线阅读](https://kotoba-rin.github.io/Freud-Chinese-Translation-Project/) · [知识库](知识库/README.md)
 
-[作品目录](texts/README.md) · [精神分析术语表](术语表/弗洛伊德全集术语表.md) · [文本出处](#gw-sources) · [德语文本校对参考](#gw-collation) · [校对进度与存疑](#gw-review) · [补遗卷](#gw-supplement) · [编者序与书目](appendices/README.md) · [贡献指南](CONTRIBUTING.md) · [版权说明](NOTICE.md)
+[作品目录](texts/README.md) · [精神分析术语表](术语表/弗洛伊德全集术语表.md) · [文本出处](#gw-sources) · [德语文本校对参考](#gw-collation) · [校对进度与校勘记录](#gw-review) · [补遗卷](#gw-supplement) · [编者序与书目](appendices/README.md) · [贡献指南](CONTRIBUTING.md) · [版权说明](NOTICE.md)
 
 本项目以弗洛伊德《全集》（GW）为汉译底本，按卷、篇和自然段整理原文与译文。所收第 I–XVII 卷中，第 II、III 卷合刊，第 XVII 卷为遗稿。
 
@@ -75,18 +75,18 @@
 
 <a id="gw-review"></a>
 
-## 校对进度与存疑
+## 校对进度与校勘记录
 
 194 篇作品共有 16,176 个段号，含正文、标题和原注，已将 1,899 个注首与引注处相连。逐段比对覆盖 16,170 段，另有 6 段据第 VII 卷补页直接录入。**全书尚待人工逐字双校。**
 
 分卷 PDF 自带的文字层与 Tesseract、Apple Vision 的识别结果来自同一套扫描，只算一份底本。另有 16,165 段可与 Imago 扫描的文字层比对，11,749 段可与 Staferla 合订本比对。两组有重合。比对结果用来查找差异，疑处回看页图。
 
-以下 2 处印迹不清，暂保留现读。欢迎提供同版的清晰页图。
+以下两处据早期印本校定。点击段号可查原文，点击译文可读对应段落。
 
-| GW 印刷页与段号 | 现读 | 参校依据与疑点 |
-| --- | --- | --- |
-| [V, 179](https://archive.org/details/freud-1942-gw-5/page/n188/mode/1up) · [freud-05-05-0242](texts/05_GW-V_1904-1905/original/05-Bruchst%C3%BCck-einer-Hysterie-Analyse-1905.md#freud-05-05-0242) | `unten.` | [1905 年初刊第 295 页注 2](https://www.freudedition.net/werke/i-1-teil/druckschrift#node-257625)和 [GS VIII，1924 年，第 19 页注 1](https://www.freudedition.net/werke/i-der-krankheitszustand/druckschrift#node-31342)均有句点。GW 注末的句点仍待辨认。 |
-| [VI, 48](https://archive.org/details/freud-1940-gw-6/page/n55/mode/1up) · [freud-06-01-0165](texts/06_GW-VI_1905/original/01-Der-Witz-und-seine-Beziehung-zum-Unbewu%C3%9Ften-1905.md#freud-06-01-0165) | `vortreffliche` | [1905 年单行本第 34 页](https://archive.org/details/Freud_1905_Der_Witz_k/page/n39/mode/1up)作 `o`。GW 和 [GS IX，1925 年，第 48 页](https://www.freudedition.net/werke/ii-die-technik-des-witzes/druckschrift-1#node-69366)的第二个字母右侧开口，尚难判定是 `c` 还是残损的 `o`。 |
+| GW 印刷页与段号 | 校定读法 | 译文 | 校勘依据 |
+| --- | --- | --- | --- |
+| [V, 179](https://archive.org/details/freud-1942-gw-5/page/n188/mode/1up) · [freud-05-05-0242](texts/05_GW-V_1904-1905/original/05-Bruchst%C3%BCck-einer-Hysterie-Analyse-1905.md#freud-05-05-0242) | `siehe weiter unten.` | [见下文。](texts/05_GW-V_1904-1905/translation/05-Bruchst%C3%BCck-einer-Hysterie-Analyse-1905.md#freud-05-05-0242) | 两份 GW 扫描都看不清 `unten` 后有无句点。[1905 年初刊第 295 页注 2](https://www.freudedition.net/werke/i-1-teil/druckschrift#node-257625)和 [GS VIII，1924 年，第 19 页注 1](https://www.freudedition.net/werke/i-der-krankheitszustand/druckschrift#node-31342)均有句点，据此保留。 |
+| [VI, 48](https://archive.org/details/freud-1940-gw-6/page/n55/mode/1up) · [freud-06-01-0165](texts/06_GW-VI_1905/original/01-Der-Witz-und-seine-Beziehung-zum-Unbewu%C3%9Ften-1905.md#freud-06-01-0165) | `vortreffliche Verdichtungswitze` | [绝妙的凝缩笑话](texts/06_GW-VI_1905/translation/01-Der-Witz-und-seine-Beziehung-zum-Unbewu%C3%9Ften-1905.md#freud-06-01-0165) | 在 GW 和 [GS IX，1925 年，第 48 页](https://www.freudedition.net/werke/ii-die-technik-des-witzes/druckschrift-1#node-69366)中，`v` 后的字母右侧开口，形似 `c`。[1905 年单行本第 34 页](https://archive.org/details/Freud_1905_Der_Witz_k/page/n39/mode/1up)及 [1912](https://www.freudedition.net/werke/ii-die-technik-des-witzes/druckschrift-2#node-250080)、[1921](https://www.freudedition.net/werke/ii-die-technik-des-witzes/druckschrift-0#node-248510)、[1925](https://www.freudedition.net/werke/ii-die-technik-des-witzes/druckschrift#node-248416) 年单行本第 35 页均作 `o`，据此读作 `vortreffliche`。 |
 
 ## 阅读原文
 
