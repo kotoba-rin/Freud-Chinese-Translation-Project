@@ -80,6 +80,20 @@ class KnowledgeTests(unittest.TestCase):
                 self.invoke("index", "--write", code=1)
                 self.assertFalse((self.kb / "README.md").exists())
 
+    def test_comparison_links_are_separate_from_project_evidence(self):
+        source = next(line for line in self.example.splitlines() if line.startswith("- [["))
+        extra = "- 对读 · [原典（第 3 行，德文）](https://example.org/text#3)"
+        self.card("甲", self.example.replace(source, source + "\n" + extra))
+        self.invoke("check")
+        data = json.loads(self.invoke("search", "--segment", KEY))
+        self.assertEqual(data["cards"]["items"][0]["source_ids"], [KEY])
+        for replacement in (extra, source + "\n" + extra.replace(" · ", " "),
+                            source + "\n" + extra.replace("https://", "file:///"),
+                            source + " " + source.replace("0003", "0004")):
+            with self.subTest(replacement=replacement):
+                self.card("甲", self.example.replace(source, replacement))
+                self.invoke("check", code=1)
+
     def test_translation_link_requires_real_content(self):
         path = self.src.parent.parent / "translation" / self.src.name
         link = f"[[{path.relative_to(self.root)}#{KEY}|{KEY}]]"
@@ -147,7 +161,7 @@ class KnowledgeTests(unittest.TestCase):
     def test_nonconsecutive_pages_and_supplement(self):
         data = json.loads(self.invoke("search", "--segment", "freud-02-01-0905", root=ROOT))
         self.assertIn("372,374", data["segments"]["items"][0]["source_link"])
-        if (ROOT / "supplement").is_dir():
+        if any(ROOT.glob("supplement/*/original/06-*.md")):
             info = json.loads(self.invoke("search", "--segment", "freud-nb-06-0001", root=ROOT))
             self.assertIn("页码待核", info["segments"]["items"][0]["source_link"])
 

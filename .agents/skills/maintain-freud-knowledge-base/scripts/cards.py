@@ -14,6 +14,8 @@ from freud_corpus import PENDING, SEGMENT, nfc, relative, resolve
 
 STATES = ("已核实", "部分准确", "需更正", "解释性延伸")
 WIKI = re.compile(r"\[\[([^\[\]|\n]+)\|([^\[\]|\n]+)\]\]")
+# 知识库/生成检索页.py exports these as separate comparison links.
+COMPARISON = re.compile(r"- 对读 · \[([^\]\n]+)\]\((https://[^\s/)][^\s)]*)\)")
 TOPIC = re.compile(r"(?:概念|人物|作品|病例|方法|版本|语言|领域)/[\w-]+(?:/[\w-]+)*")
 
 
@@ -110,15 +112,17 @@ class Card:
         if not self.body.strip():
             self.errors.append("正文为空")
         self.sources, self.peers, self.translations = {}, {}, {}
-        for line in sources.strip().splitlines():
+        for line in sources.splitlines():
             if not line.strip():
                 continue
-            if not line.startswith("- ") or len(line.strip()) < 3:
-                self.errors.append(f"来源应逐条以 - 列出 {line[:70]}")
-            if line.count("[[") != len(WIKI.findall(line)):
-                self.errors.append(f"来源链接格式不完整 {line[:70]}")
-            for target, label in WIKI.findall(line):
-                self.add_segment(self.sources, target, label)
+            if COMPARISON.fullmatch(line.rstrip()):
+                continue
+            # The export assigns all text after the first ]] to one segment.
+            links = WIKI.findall(line)
+            if not line.startswith("- [[") or len(links) != 1 or line.count("[[") != 1:
+                self.errors.append(f"每行应有一条原段来源或一条对读链接（- 对读 · [说明](https://…)） {line[:70]}")
+                continue
+            self.add_segment(self.sources, *links[0])
         if not self.sources:
             self.errors.append("来源缺少项目原文的精确段号")
         for line in relations.strip().splitlines():
@@ -142,7 +146,7 @@ class Card:
             return
         group[key] = nfc(f"[[{target}|{label}]]")
 
-    def validate(self, cards, works, root):
+    def validate(self, cards, works, drafts, root):
         errors = self.errors.copy()
         for path, label in self.peers.items():
             peer = cards.get(path)
@@ -164,7 +168,9 @@ class Card:
                 if link != expected:
                     errors.append(f"原文路径、锚点或卷页不符，应为 {expected}")
                 if key in self.translations:
-                    if self.translations[key] != translated(work, work.draft(), block):
+                    if prefix not in drafts:
+                        drafts[prefix] = work.draft()
+                    if self.translations[key] != translated(work, drafts[prefix], block):
                         errors.append(f"译文缺失、未译或路径与锚点不符 {key}")
             except (ValueError, KeyError, OSError) as exc:
                 errors.append(f"{key} {exc}")
@@ -189,9 +195,10 @@ def read_cards(root):
 
 
 def audit(root, cards, problems):
-    works, titles = {}, {}
+    # Reuse each parsed translation only for the duration of this audit.
+    works, drafts, titles = {}, {}, {}
     for path, card in cards.items():
-        errors = card.validate(cards, works, root)
+        errors = card.validate(cards, works, drafts, root)
         other = titles.get(fold(card.title))
         if other:
             errors.append(f"标题与 {other} 重复")

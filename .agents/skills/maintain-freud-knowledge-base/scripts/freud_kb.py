@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Search, validate and index this project's Freud knowledge cards."""
+"""Search annotations and maintain this project's Freud knowledge cards."""
 from __future__ import annotations
 
 import argparse
 import difflib
 import json
+import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from cards import STATES, audit, citation, fold, read_cards, translated
-from freud_corpus import LOCATIONS, SEGMENT, Work, files, nfc, resolve
+from freud_corpus import LOCATIONS, PREFIX, SEGMENT, Work, files, nfc, resolve
 
 BEGIN = "<!-- BEGIN FREUD CARD INDEX -->"
 END = "<!-- END FREUD CARD INDEX -->"
@@ -103,6 +104,70 @@ def search(root, cards, problems, args):
     return int(bool(problems or draft_errors))
 
 
+def search_notes(root, args):
+    """Query only the exported note snapshot, including in a public checkout."""
+    queries = [fold(q) for q in args.query or ()]
+    title = args.title
+    if title and title.startswith("《") and title.endswith("》"):
+        title = title[1:-1]
+    if "" in queries or any(s is not None and not s.strip() for s in (title, args.kind, args.volume)):
+        raise ValueError("检索条件不可为空")
+    if args.segment is not None and not re.fullmatch(rf"{PREFIX}-(?:\d{{4}}|title)", args.segment):
+        raise ValueError("请给出完整段号或篇题锚点")
+
+    path = Path("知识库/检索.html")
+    html = (root / path).read_text(encoding="utf-8")
+    payload = re.search(r'<script id="data" type="application/json">(.*?)</script>', html, re.S)
+    data = json.loads(payload[1]) if payload else {}
+    if not isinstance(data, dict) or not all(isinstance(data.get(key), kind) for key, kind in
+                                            (("notes", list), ("works", dict), ("cards", list))):
+        raise ValueError(f"{path} 缺少完整的注释检索数据")
+    mentions = defaultdict(list)
+    for card in data["cards"]:
+        for ref in card["refs"]:
+            mentions[ref["key"]].append(card["title"])
+    matches = []
+    for note in data["notes"]:
+        work = data["works"][note["work"]]
+        if args.volume and fold(args.volume) != fold(work["volume"]):
+            continue
+        if args.kind and args.kind != note["kind"]:
+            continue
+        ids, anchor = note["ids"], note.get("anchor")
+        if args.segment and args.segment not in ids and args.segment != anchor:
+            continue
+        titles = list(dict.fromkeys(re.findall(r"《([^《》\n]+)》", note["zh"])))
+        if title and title not in titles:
+            continue
+        if ids:
+            location = "译稿段内" if note["kind"] == "译注" else "注释段"
+        else:
+            location = "原文篇首" if note.get("onOriginal") else "译稿篇首"
+        label = "原注 " + note["number"] if note.get("number") else note["kind"]
+        text = fold("\n".join([work["name"], note["work"], location, label, note["kind"],
+                               anchor or "", *ids, note["zh"], note.get("original") or ""]))
+        if queries and not any(q in text for q in queries):
+            continue
+        related = dict.fromkeys(name for key in ids for name in mentions.get(key, ()))
+        item = dict(note, name=work["name"], volume=work["volume"], location=location,
+                    number=note.get("number"), anchor=anchor, original=note.get("original"),
+                    titles=titles, cards=list(related))
+        if args.segment:
+            roles = []
+            if ids and args.segment == ids[0]:
+                roles.append("译注所在段" if note["kind"] == "译注" else "注首")
+            elif args.segment in ids:
+                roles.append("续段")
+            if args.segment == anchor:
+                roles.append("引注处")
+            item["matched_at"] = roles
+        matches.append(item)
+    result = dict(snapshot=path.as_posix(), notes_read=len(data["notes"]),
+                  notes=dict(total=len(matches), truncated=len(matches) > args.limit, items=matches[:args.limit]))
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 0
+
+
 def stats(cards):
     pairs = {tuple(sorted((p, peer))) for p, card in cards.items() for peer in card.peers
              if peer in cards and p in cards[peer].peers}
@@ -173,6 +238,13 @@ def main():
                       help="关键词除知识卡外还要查找的文本")
     find.add_argument("--limit", type=int, default=6)
     find.add_argument("--depth", type=int, default=0, choices=(0, 1, 2))
+    notes = commands.add_parser("notes", help="只读查询知识库/检索.html 中的注释快照，各条件取交集")
+    notes.add_argument("--query", action="append", help="搜篇名、注释、段号等，可重复，按任一词命中")
+    notes.add_argument("--title", help="注中书名号内的题名，精确匹配，可带《》")
+    notes.add_argument("--kind", help="注释类型，如 编号原注、译注、项目编者注")
+    notes.add_argument("--volume", help="GW 卷标，如 II-III、XIV、Nachtragsband")
+    notes.add_argument("--segment", help="注首、续段、译注所在段或引注处的完整段号或篇题锚点")
+    notes.add_argument("--limit", type=int, default=6, help="最多返回的注释条数，默认 6")
     validate = commands.add_parser("check", help="检查卡片属性、段号、卷页和回链")
     validate.add_argument("paths", nargs="*", help="仅报告指定卡，默认全库")
     index = commands.add_parser("index", help="预览或更新知识库 README 的索引区")
@@ -182,12 +254,14 @@ def main():
     args = parser.parse_args()
     root = args.repo_root.resolve()
     try:
+        if args.command in ("search", "notes") and args.limit < 1:
+            raise ValueError("--limit 至少为 1")
+        if args.command == "notes":
+            return search_notes(root, args)
         if not (root / "texts").is_dir():
             raise ValueError("找不到 texts/，请从项目根目录执行或指定 --repo-root")
         cards, problems = read_cards(root)
         if args.command == "search":
-            if args.limit < 1:
-                raise ValueError("--limit 至少为 1")
             return search(root, cards, problems, args)
         audit(root, cards, problems)
         if args.command == "check" and args.paths:
