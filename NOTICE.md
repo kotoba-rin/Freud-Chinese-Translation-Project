@@ -6,7 +6,7 @@
 
 在线阅读版的 mdBook 主题、导航搜索、阅读工具和片段分享功能改编自[拉康中文开放翻译计划贡献者的阅读模板与脚本](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/tree/5fbd3b63421379400fedf73b6b883c271044e680/theme)，依[原项目 CC BY 4.0 许可](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/blob/5fbd3b63421379400fedf73b6b883c271044e680/LICENSE)使用，已适配 GW 卷次、多语种原文、印刷页码和本项目段号。
 
-普通阅读与电子书模式沿用拉康中文开放翻译计划贡献者的[分页与阅读设置脚本](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/blob/c4741efc4b082e5da20ec6aadce6fd4a698c0cbd/theme/lacan-ebook.js)和[阅读设置与墨水屏样式](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/blob/c4741efc4b082e5da20ec6aadce6fd4a698c0cbd/theme/lacan-ebook.css)，同依 CC BY 4.0 许可使用。两项目共用按篇续读、页面更新、进度清除和隐藏注释后的定位功能。本项目另行适配了界面标识、浏览器存储、导航搜索和 GW 印刷页码的显示，并修正了页面重新排版时可能恢复已清除进度的问题。
+普通阅读与电子书模式沿用拉康中文开放翻译计划贡献者的[分页与阅读设置脚本](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/blob/99ab4b19017760fc02591e74f37983143b5ad49d/theme/lacan-ebook.js)和[阅读设置与墨水屏样式](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/blob/99ab4b19017760fc02591e74f37983143b5ad49d/theme/lacan-ebook.css)，同依 CC BY 4.0 许可使用。两项目共用正文显示设置、按篇续读、页面更新、进度清除和从知识卡返回正文的定位功能。本项目另行适配了界面标识、浏览器存储、导航搜索和 GW 印刷页码的显示，并修正了页面重新排版时可能恢复已清除进度、公式排版后跳回旧段号的问题。
 
 ## 原著、编者材料与影印本
 

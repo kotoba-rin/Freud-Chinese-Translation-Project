@@ -105,9 +105,21 @@
     var bookPrefix = positionPrefix + new URL(rootPath || ".", location.href).pathname;
     var positionKey = positionPrefix + location.pathname.replace(/\/$/, "/index.html");
     var position = { page: 0 };
+    var initialScroll;
     var pending = false;
     var scrollTimer;
     var lastScrollY = 0;
+
+    // The URL may still point to the paragraph where this visit began.
+    // Keep the departure point on this history entry, independent of other tabs.
+    function setCardReturn(mark) {
+      try {
+        var state = Object.assign({}, history.state);
+        if (mark) state.freudCardReturn = mark;
+        else delete state.freudCardReturn;
+        history.replaceState(state, "");
+      } catch (error) { /* Native link navigation still works. */ }
+    }
 
     // Late image and MathJax layout can move scrollY without a reader gesture.
     // Track height only between clearing and the next genuine movement.
@@ -123,9 +135,12 @@
       }
     }
 
-    function savePosition(mark) {
+    function savePosition(mark, leaving) {
       clearedHeight = null;
       save(positionKey, JSON.stringify(mark));
+      // Keep repeated Back/Forward visits current. During pagehide WebKit
+      // can already expose the destination's state, which belongs to another page.
+      if (!leaving && history.state && history.state.freudCardReturn) setCardReturn(mark);
     }
 
     // Only movement should save a new position. Leaving an idle tab, resizing
@@ -137,6 +152,7 @@
 
     function clearProgress() {
       resetAfterClear();
+      if (history.state && history.state.freudCardReturn) setCardReturn(null);
       try {
         Object.keys(localStorage).forEach(function (key) {
           if (key.startsWith(bookPrefix)) localStorage.removeItem(key);
@@ -181,8 +197,14 @@
       }
       var block = blocks[low];
       if (!block) return paged ? { page: page } : { scrollY: window.scrollY };
+      var mark = positionInBlock(block);
+      mark.index = low;
+      return mark;
+    }
+
+    function positionInBlock(block) {
       var bounds = block.getBoundingClientRect();
-      var mark = { id: block.id, index: low };
+      var mark = { id: block.id };
       if (paged) {
         mark.page = page;
         mark.offset = Math.max(0, page - pageOf(bounds));
@@ -197,6 +219,7 @@
         }
         mark.fraction = height ? above / height : 0;
       } else {
+        var edge = readingTop();
         mark.fraction = Math.max(0, (edge - bounds.top) / bounds.height);
         if (bounds.top > edge) mark.gap = bounds.top - edge;
       }
@@ -232,12 +255,19 @@
       progress.textContent = Math.max(0, Math.min(100, percent)) + "%";
     }
 
-    function rememberScroll() {
+    function stopRestoring() {
+      initialScroll = null;
+      main.style.removeProperty("overflow-anchor");
+    }
+
+    function rememberScroll(leaving) {
       rebaseAfterLayout();
       if (paged || window.scrollY === lastScrollY || window.matchMedia("print").matches) return;
+      if (initialScroll && document.readyState !== "complete") return;
+      if (initialScroll) stopRestoring();
       lastScrollY = window.scrollY;
       var mark = bookmark();
-      savePosition(mark);
+      savePosition(mark, leaving);
       if (enabled) updateProgress();
       return mark;
     }
@@ -255,7 +285,11 @@
         window.scrollTo(0, Number(mark.scrollY) || 0);
       } else {
         var rect = block.getBoundingClientRect();
-        var offset = rect.height * (mark.fraction || 0) - (mark.gap || 0);
+        // A change of orientation while reading a card can put the saved
+        // paragraph entirely below the new viewport.
+        var gap = mark.gap || 0;
+        if (gap + readingTop() >= window.innerHeight) gap = 0;
+        var offset = rect.height * (mark.fraction || 0) - gap;
         window.scrollBy(0, rect.top + offset - readingTop());
       }
       resetScrollTracking();
@@ -314,11 +348,12 @@
     }
 
     function reflow() {
-      if (!enabled || pending) return;
+      if ((!enabled && !initialScroll) || pending) return;
       pending = true;
       requestAnimationFrame(function () {
         pending = false;
         if (paged) layout(position);
+        else if (initialScroll && window.scrollY === lastScrollY) restoreScroll(initialScroll);
         else updateProgress();
       });
     }
@@ -462,9 +497,20 @@
       if (clearedHeight !== null) rememberScroll();
       else scrollTimer = setTimeout(rememberScroll, 150);
     }, { passive: true });
-    window.addEventListener("pagehide", rememberScroll);
+    window.addEventListener("pagehide", function () { rememberScroll(true); });
     document.addEventListener("visibilitychange", function () {
-      if (document.hidden) rememberScroll();
+      if (document.hidden) rememberScroll(true);
+    });
+
+    main.addEventListener("click", function (event) {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey ||
+          event.shiftKey || event.altKey) return;
+      var link = event.target.closest(".knowledge-links a[href]");
+      if (!link || (link.target && link.target !== "_self")) return;
+      var section = link.closest(".parallel-paragraph");
+      if (!section) return;
+      rememberScroll();
+      setCardReturn(positionInBlock(section));
     });
 
     // Focus, browser find and fragment links can scroll an overflow:hidden
@@ -594,6 +640,8 @@
       }
     });
     window.addEventListener("load", function () {
+      // Native fragment scrolling can continue until the page finishes loading.
+      if (initialScroll) resetScrollTracking();
       reflow();
       if (window.MathJax && window.MathJax.Hub) window.MathJax.Hub.Queue(reflow);
     });
@@ -614,12 +662,26 @@
       // update, and would bring back an old position on reload after clearing.
       if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     } catch (error) { /* Storage unavailable or invalid bookmark. */ }
-    if (root.classList.contains("freud-ink")) {
-      var linked = target();
-      if (linked) savePosition(linked);
-      setMode(true, linked || saved || { page: 0 });
-    } else if (saved && !location.hash) {
-      restoreScroll(saved);
+    var navigation = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+    var returning = (!navigation || navigation.type === "back_forward") &&
+      history.state && history.state.freudCardReturn;
+    var linked = !returning && target();
+    var ink = root.classList.contains("freud-ink");
+    var start = returning || linked || ((!location.hash || ink) && saved);
+    if (linked) savePosition(linked);
+    if (ink) setMode(true, start || { page: 0 });
+    else if (start) restoreScroll(start);
+
+    // Fonts and images can move the target after DOMContentLoaded. Stop
+    // correcting the initial position as soon as the reader takes control.
+    if (!paged && start && start.id) {
+      initialScroll = start;
+      // Let our reflow handler do the anchoring. A second adjustment by the
+      // browser would look like user movement and overwrite shared progress.
+      main.style.overflowAnchor = "none";
+      ["pointerdown", "touchstart", "wheel", "keydown", "hashchange"].forEach(function (type) {
+        window.addEventListener(type, stopRestoring, { passive: true, once: true });
+      });
     }
   }
 

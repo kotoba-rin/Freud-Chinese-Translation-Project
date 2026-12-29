@@ -13,3 +13,8 @@ try {
   }
 } catch (error) { /* Reading remains available when storage is disabled. */ }
 </script>
+<script type="text/x-mathjax-config">
+// The reader handles anchors and card returns. A late jump to the original
+// fragment after typesetting would undo the restored reading position.
+MathJax.Hub.Config({ positionToHash: false });
+</script>

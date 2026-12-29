@@ -120,4 +120,6 @@ python3 .github/scripts/sync_ebook.py
 
 同步脚本中的 `guard_cleared_progress` 防止图片或公式延迟排版时，浏览器自动调整滚动位置，把刚清除的进度写回来。若拉康项目改动了这段逻辑，请对照上游实现和下方的浏览器测试复核这项适配，避免重复修复。
 
-重新构建并启动上述预览服务后，若本机已安装 Playwright 和 Chromium，可另开终端运行 `node .github/tests/test_ebook.js http://127.0.0.1:8000/`，检查跨模式续读、更新页面、清除进度、翻页、注释定位、原文入口和补遗卷。
+从知识卡后退时，阅读器按浏览器历史记录恢复离开正文时的位置。同步脚本将拉康的卡片链接选择器适配为 `.knowledge-links`，并用 `freudCardReturn` 保存本次访问的段落和段内位置。`theme/head.hbs` 关闭了 MathJax 排版结束后再次跳转到网址段号的行为，避免覆盖阅读器已恢复的位置。
+
+重新构建并启动上述预览服务后，若本机已安装 Playwright 和 Chromium，可另开终端运行 `node .github/tests/test_ebook.js http://127.0.0.1:8000/`，检查跨模式续读、知识卡往返与来源链接、更新页面、清除进度、翻页、注释定位、原文入口和补遗卷。

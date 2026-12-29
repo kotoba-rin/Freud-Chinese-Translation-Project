@@ -270,16 +270,81 @@ async function testProgress(page) {
   assert.equal(await page.evaluate(() => scrollY), 0);
 }
 
+// Adapted from Lacan's test_lacan_card_navigation.js (CC BY 4.0, see NOTICE.md).
+async function testCardNavigation(page) {
+  const link = page.locator("#freud-12-07-0063 .knowledge-links a").first();
+  const center = locator => locator.evaluate(el => el.scrollIntoView({ block: "center", inline: "center" }));
+  const linkPosition = async () => {
+    // MathJax used to scroll to the old fragment after the reader restored the card.
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+      if (window.MathJax && window.MathJax.Hub) {
+        await new Promise(resolve => window.MathJax.Hub.Queue(() => resolve()));
+      }
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    });
+    return link.evaluate(el => {
+      const box = document.querySelector("main").getBoundingClientRect();
+      const rect = Array.from(el.getClientRects()).find(r =>
+        r.right > box.left && r.left < box.right && r.bottom > 0 && r.top < innerHeight);
+      return rect && { top: rect.top, page: document.querySelector(".freud-ebook-pages input").value };
+    });
+  };
+
+  await page.goto(work.href);
+  for (const mode of ["ordinary", "scroll", "pages"]) {
+    await page.evaluate(mode => {
+      localStorage.setItem("freud-ebook", String(mode !== "ordinary"));
+      localStorage.setItem("freud-ebook-flow", mode === "scroll" ? "scroll" : "pages");
+    }, mode);
+    const entry = work.href + "?mode=" + mode + "#freud-12-07-0004";
+    await page.goto(entry);
+    await center(link);
+    const before = await linkPosition();
+    assert(before, mode + ": reach the card link");
+    const card = await link.evaluate(el => el.href);
+    await link.click();
+    await page.waitForURL(card);
+
+    // This tab's history and another tab's latest bookmark must remain independent.
+    const other = await page.context().newPage();
+    await other.goto(work.href + "#freud-12-07-0025");
+    await inView(other, "freud-12-07-0025");
+    await other.close();
+    await page.goBack();
+    assert.equal(page.url(), entry);
+    const after = await linkPosition();
+    assert(after && Math.abs(before.top - after.top) < 2, mode + ": restore the departure position");
+    assert.equal(after.page, before.page);
+    await page.waitForTimeout(250); // Past the scroll debounce.
+    assert.equal(await page.evaluate(() =>
+      JSON.parse(localStorage.getItem("freud-ebook-position:" + location.pathname)).id), "freud-12-07-0025");
+    await page.goForward();
+    await page.waitForURL(card);
+    await page.goBack();
+    assert(await linkPosition(), mode + ": restore on repeated Back/Forward");
+
+    // Clicking a source explicitly must follow that link, not the return position.
+    await link.click();
+    await page.waitForURL(card);
+    const source = page.locator('main a[href*="/translation/"][href$="#freud-12-07-0020"]').first();
+    await center(source);
+    await source.click();
+    await page.waitForURL(work.href + "#freud-12-07-0020");
+    await inView(page, "freud-12-07-0020");
+  }
+}
+
 async function run() {
   const browser = await chromium.launch({ headless: process.env.HEADED !== "1" });
   try {
-    for (const check of [test, testProgress]) {
+    for (const check of [test, testProgress, testCardNavigation]) {
       const context = await browser.newContext({ colorScheme: "dark", viewport: { width: 320, height: 568 } });
       context.setDefaultTimeout(10000);
       await check(await context.newPage());
       await context.close();
     }
-    console.log("Freud e-book and reading progress browser checks passed");
+    console.log("Freud e-book, reading progress and knowledge card navigation checks passed");
   } finally {
     await browser.close();
   }
