@@ -146,3 +146,10 @@ __pycache__/
 !/术语表/弗洛伊德全集术语表.csv
 !/术语表/弗洛伊德全集术语表.html
 !/.agents/skills/translate-freud-texts/references/glossary.html
+
+# 知识库收录首页、知识卡、离线检索页及其生成脚本。
+!/知识库/
+/知识库/*
+!/知识库/*.md
+!/知识库/检索.html
+!/知识库/生成检索页.py
