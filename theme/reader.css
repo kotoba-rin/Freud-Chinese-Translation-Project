@@ -373,7 +373,7 @@ body { font-family: var(--freud-elegant-serif); -webkit-font-smoothing: antialia
 .content main .parallel-paragraph.note-block .translation-block { margin-bottom: 0; }
 .content main .parallel-paragraph.note-block .original-block { border-color: var(--freud-elegant-strong-border); }
 .content main .parallel-paragraph a[id] { scroll-margin-top: var(--freud-reading-offset); }
-.content main .MathJax_Display { max-width: 100%; overflow-x: auto; padding: 4px 0; }
+.content main mjx-container[display] { max-width: 100%; overflow-x: auto; padding: 4px 0; }
 .content main .original-block { min-width: 0; }
 .content main .table-wrapper { overflow-x: auto; }
 .content main :is(th, td) { padding: 9px; vertical-align: top; }

@@ -306,7 +306,7 @@ html:not(.freud-ink) #freud-ebook-options fieldset { display: none; }
   .freud-ebook .content main th, .freud-ebook .content main td { padding: 6px; }
   .freud-ebook .content main img { max-height: 62vh; margin: 0.5em auto; }
   .freud-ebook .content main .MathJax { max-width: 100%; overflow-x: auto; }
-  .freud-ebook .content main pre, .freud-ebook .content main .MathJax_Display {
+  .freud-ebook .content main pre, .freud-ebook .content main mjx-container[display] {
     max-height: 60vh;
     overflow: auto;
   }

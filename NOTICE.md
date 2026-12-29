@@ -8,6 +8,10 @@
 
 普通阅读与电子书模式沿用拉康中文开放翻译计划贡献者的[分页与阅读设置脚本](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/blob/99ab4b19017760fc02591e74f37983143b5ad49d/theme/lacan-ebook.js)和[阅读设置与墨水屏样式](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/blob/99ab4b19017760fc02591e74f37983143b5ad49d/theme/lacan-ebook.css)，同依 CC BY 4.0 许可使用。两项目共用正文显示设置、按篇续读、页面更新、进度清除和从知识卡返回正文的定位功能。本项目另行适配了界面标识、浏览器存储、导航搜索和 GW 印刷页码的显示，并修正了页面重新排版时可能恢复已清除进度、公式排版后跳回旧段号的问题。
 
+## 在线阅读版第三方组件
+
+公式使用 [MathJax 4.1.3](https://github.com/mathjax/MathJax) 和 [MathJax NewCM 4.1.3](https://github.com/mathjax/MathJax-fonts)（Apache-2.0），代码高亮使用 [Highlight.js 11.13.0](https://github.com/highlightjs/highlight.js)（BSD-3-Clause），复制按钮使用 [clipboard.js 2.0.11](https://github.com/zenorocha/clipboard.js)（MIT）。许可证全文随阅读版存放在 `vendor/`，仓库内见 `theme/vendor/`。
+
 ## 原著、编者材料与影印本
 
 本项目按 Sigmund Freud 的 *Gesammelte Werke. Chronologisch geordnet*（GW I–XVII）整理原文。分卷扫描由 Lacan con Freud 提供，影印对照与补页取自 Internet Archive 所藏伦敦 Imago 版。各卷的出版社、印次及下载链接见[文本出处](README.md#gw-sources)。编者序和书目所据印本另见[卷首与附录](appendices/README.md)和[分卷书目](appendices/bibliography/README.md)。

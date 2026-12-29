@@ -15,6 +15,25 @@ def nfc(value):
     return normalize("NFC", value)
 
 
+def check_url(tag, name, value):
+    # HTMLParser already decodes character references. Reject ambiguous inputs
+    # before browsers can normalize backslashes, tabs and newlines.
+    value = value.strip()
+    if "\\" in value or re.search(r"[\x00-\x1f\x7f]", value) or value.startswith("//"):
+        raise ValueError(f"Ambiguous URL in {tag}[{name}]")
+    url = urlsplit(value)
+    if tag == "base":
+        if not re.fullmatch(r"/[\w./-]*", value):
+            raise ValueError("Expected a local mdBook base path")
+    elif url.scheme or url.netloc:
+        if tag == "a" and name == "href" and (
+            (url.scheme == "https" and url.hostname and not url.username)
+            or (url.scheme == "mailto" and not url.netloc)
+        ):
+            return
+        raise ValueError(f"Unexpected external resource or URL scheme in {tag}[{name}]")
+
+
 class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
@@ -22,8 +41,11 @@ class Page(HTMLParser):
         self.links = []
         self.images = Counter()
         html = path.read_text(encoding="utf-8")
-        self.feed(html)
-        self.close()
+        try:
+            self.feed(html)
+            self.close()
+        except ValueError as error:
+            raise ValueError(f"{path}: {error}") from error
         if path == Path("book") / SEARCH:
             # The search page routes #title and creates passage links in JS.
             data = search_data(html)
@@ -37,6 +59,10 @@ class Page(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         for name, value in attrs:
+            if name.startswith("on") or name == "srcdoc":
+                raise ValueError(f"Unexpected inline handler or embedded document in {tag}[{name}]")
+            if name in ("href", "src", "xlink:href", "action", "formaction", "poster"):
+                check_url(tag, name, value or "")
             if not value:
                 continue
             if name == "id":
@@ -75,6 +101,8 @@ def check_sources(pages):
 def check_links(pages, files):
     for path, page in pages.items():
         for link in page.links:
+            # Include links from knowledge-base JSON, too.
+            check_url("a", "href", link)
             url = urlsplit(link)
             if url.scheme or url.netloc:
                 continue

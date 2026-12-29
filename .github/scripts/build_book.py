@@ -9,6 +9,7 @@ from pathlib import Path
 from knowledge import INDEX, KB, SEARCH, prepare_knowledge
 from navigation import write_index
 from parallel import article, title
+from reader_assets import install as install_reader_assets
 
 BUILD = Path("build")
 GLOSSARY = Path("术语表/弗洛伊德全集术语表.md")
@@ -144,6 +145,7 @@ def main():
             raise SystemExit("Refusing to overwrite an unfamiliar build/ directory")
         shutil.rmtree(BUILD)
     BUILD.mkdir()
+    install_reader_assets(BUILD)
     (BUILD / "SUMMARY.md").write_text(summary, encoding="utf-8")
     write_index(pages, summary, BUILD, knowledge)
     (BUILD / KB).mkdir()

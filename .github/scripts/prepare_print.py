@@ -1,4 +1,4 @@
-"""Keep one bilingual copy per work in mdBook's combined print edition."""
+"""Finalize mdBook chapter assets and the bilingual print edition."""
 
 import re
 from pathlib import Path
@@ -39,6 +39,36 @@ def combine(html):
     return re.sub(r'href="#((?:freud|gw)-[\w-]+)-1"', redirect, result)
 
 
+# An unnecessary MathJax startup can move the saved page after card navigation.
+# Keep the local runtime only on pages with TeX or MathML.
+MATH_CONFIG = b'<script id="freud-math-config">'
+MATH_END = b'vendor/mathjax/tex-mml-chtml.js"></script>'
+MATH_INPUT = re.compile(br'\\[\[(]|\\begin\{|<math(?:\s|>)', re.I)
+
+
+def omit_unused_math(html):
+    before, tag, content = html.partition(MATH_CONFIG)
+    if not tag:
+        return html
+    _, end, after = content.partition(MATH_END)
+    if not end:
+        raise ValueError("Unexpected local MathJax script")
+    return html if MATH_INPUT.search(after) else before + after
+
+
 if __name__ == "__main__":
+    for chapter in Path("book").rglob("*.html"):
+        original = chapter.read_bytes()
+        output = omit_unused_math(original)
+        if output != original:
+            chapter.write_bytes(output)
     page = Path("book/print.html")
-    page.write_text(combine(page.read_text(encoding="utf-8")), encoding="utf-8")
+    html = combine(page.read_text(encoding="utf-8"))
+    # mdBook's built-in print wait uses the obsolete MathJax 2 Hub API.
+    before = "window.setTimeout(window.print, 100);"
+    if html.count(before) != 1:
+        raise ValueError("Unexpected mdBook print handler")
+    after = """Promise.resolve(window.MathJax?.startup?.promise)
+                    .then(() => document.fonts.ready)
+                    .finally(() => window.setTimeout(window.print, 100));"""
+    page.write_text(html.replace(before, after), encoding="utf-8")

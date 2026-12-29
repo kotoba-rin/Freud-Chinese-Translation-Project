@@ -557,7 +557,7 @@
 
     var content = main.parentNode;
     function interactive(node) {
-      return node.closest("a, button, input, label, summary, textarea, select, [contenteditable], .MathJax, .MathJax_Display");
+      return node.closest("a, button, input, label, summary, textarea, select, [contenteditable], .MathJax, mjx-container[display]");
     }
     function canTurn(node) {
       return paged && options.hidden && !sidebar.checked && !node.closest("img, pre, table") &&
@@ -643,7 +643,7 @@
       // Native fragment scrolling can continue until the page finishes loading.
       if (initialScroll) resetScrollTracking();
       reflow();
-      if (window.MathJax && window.MathJax.Hub) window.MathJax.Hub.Queue(reflow);
+      window.MathJax?.startup?.promise?.then(reflow);
     });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(reflow);
     if (window.ResizeObserver) new ResizeObserver(function () {

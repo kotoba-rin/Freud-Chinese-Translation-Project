@@ -278,9 +278,7 @@ async function testCardNavigation(page) {
     // MathJax used to scroll to the old fragment after the reader restored the card.
     await page.evaluate(async () => {
       await document.fonts.ready;
-      if (window.MathJax && window.MathJax.Hub) {
-        await new Promise(resolve => window.MathJax.Hub.Queue(() => resolve()));
-      }
+      await window.MathJax?.startup?.promise;
       await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
     });
     return link.evaluate(el => {
@@ -335,10 +333,38 @@ async function testCardNavigation(page) {
   }
 }
 
+async function testReaderAssets(page) {
+  const failed = [];
+  page.on("pageerror", error => failed.push(error.message));
+  page.on("response", response => {
+    if (response.status() >= 400) failed.push(response.url());
+  });
+  await page.route("**/*", route => {
+    if (route.request().url().startsWith(root.href)) return route.continue();
+    failed.push(route.request().url());
+    return route.abort();
+  });
+  await page.goto(new URL("texts/10_GW-X_1913-1917/translation/11-Triebe-und-Triebschicksale-1915.html", root).href);
+  const result = await page.evaluate(async () => {
+    await MathJax.startup.promise;
+    await document.fonts.ready;
+    return { math: MathJax.version, highlight: hljs.versionString, copy: typeof ClipboardJS };
+  });
+  assert.equal(result.math, "4.1.3");
+  assert.equal(result.highlight, "11.13.0");
+  assert.equal(result.copy, "function");
+  assert(await page.locator("main mjx-container[display]").count() >= 2);
+  assert.equal(await page.locator("mjx-merror, [data-mjx-error]").count(), 0);
+  assert.deepEqual(failed, []);
+}
+
 async function run() {
-  const browser = await chromium.launch({ headless: process.env.HEADED !== "1" });
+  const browser = await chromium.launch({
+    headless: process.env.HEADED !== "1",
+    executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined,
+  });
   try {
-    for (const check of [test, testProgress, testCardNavigation]) {
+    for (const check of [test, testProgress, testCardNavigation, testReaderAssets]) {
       const context = await browser.newContext({ colorScheme: "dark", viewport: { width: 320, height: 568 } });
       context.setDefaultTimeout(10000);
       await check(await context.newPage());
