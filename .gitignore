@@ -115,9 +115,10 @@
 *.csv
 *.html
 
-# 只放行篇内图版和卷首肖像。整页扫描、局部校样和其他材料仍忽略。
+# 只放行项目海报、篇内图版和卷首肖像。整页扫描、局部校样和其他材料仍忽略。
 !/assets/
 /assets/**
+!/assets/freud-gesammelte-werke-16x9.png
 !/assets/gw/
 !/assets/full/
 !/assets/frontmatter/
