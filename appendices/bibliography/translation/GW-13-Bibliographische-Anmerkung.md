@@ -97,7 +97,9 @@
 <!-- gw-order: 9 -->
 <!-- gw-type: entry -->
 
-1922 年　《快感原则》（The Pleasure Principle），C. J. M. Hubback 译，伦敦。
+1922 年　《快感原则》（The Pleasure Principle）[注]，C. J. M. Hubback 译，伦敦。
+
+> [注] 此处照录书目的英文题名。哈布巴克 1922 年英译本的扉页在题首还有 Beyond 一词，书名是 Beyond the Pleasure Principle（《超越快感原则》）。
 
 <!-- id: gw-bib-13-0010 -->
 
@@ -591,7 +593,9 @@
 <!-- gw-order: 58 -->
 <!-- gw-type: entry -->
 
-1932 年　Jaques Lacan 译，载《法国精神分析评论》第 V 卷第 3 期。
+1932 年　Jaques Lacan[注] 译，载《法国精神分析评论》第 V 卷第 3 期。
+
+> [注] 书目如此拼写。《法国精神分析评论》所载译文首页署 Jacques LACAN，即雅克·拉康，名字里还有一个 c。
 
 <!-- id: gw-bib-13-0059 -->
 
@@ -1327,7 +1331,9 @@
 <!-- gw-order: 131 -->
 <!-- gw-type: entry -->
 
-1932 年　收入春阳堂版《全集》（Obras Completas）第 IX 卷，K. Ohtski 译，第 1 版，春阳堂，东京。
+1932 年　收入春阳堂版《全集》（Obras Completas）第 IX 卷[注]，K. Ohtski 译，第 1 版，春阳堂，东京。
+
+> [注] 本条列在日译项下，却用西班牙语写“全集”。据日本 CiNii 书目，1932 年东京春阳堂《フロイド精神分析學全集》第 9 卷的卷名是《分析戀愛論》，署大槻憲二译。仅凭卷名不能确定本篇在卷内的日文题名。
 
 <!-- id: gw-bib-13-0132 -->
 

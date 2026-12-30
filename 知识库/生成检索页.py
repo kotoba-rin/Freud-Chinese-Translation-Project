@@ -312,8 +312,7 @@ for(const c of cards){
 }
 let shown=[],active=null,words=[],listY=0;
 const cardsTab=$('#cardsTab'), notesTab=$('#notesTab'), kind=$('#kind');
-const noteId=n=>'注释/'+(n.ids[0]||n.work)+'/'+n.kind+(n.onOriginal?'/原文':'');
-const byNoteId=new Map(notes.map(n=>[noteId(n),n]));
+const byNoteId=new Map();
 const mentions=new Map(), notesFor=new Map();
 for(const c of cards)for(const ref of c.refs){
  if(!mentions.has(ref.key))mentions.set(ref.key,[]);
@@ -323,6 +322,14 @@ const bookNames=new Map();
 for(const n of notes){
  const work=works[n.work];
  n.label=n.number?'原注 '+n.number:n.kind==='项目编者注'?(n.onOriginal?'原文篇首':'译稿篇首')+' · '+n.kind:n.kind;
+ // 同段的第一条译注沿用原链接，其余按出现次序另编。
+ const base='注释/'+(n.ids[0]||n.work)+'/'+n.kind+(n.onOriginal?'/原文':'');
+ n.route=base;
+ for(let i=2;byNoteId.has(n.route);i++){
+   n.route=base+'/'+i;
+   n.label=n.kind+' '+i;
+ }
+ byNoteId.set(n.route,n);
  n.books=[...new Set(Array.from(n.zh.matchAll(/《([^《》\n]+)》/gu),m=>m[1]))];
  for(const name of n.books)bookNames.set(name,(bookNames.get(name)||0)+1);
  n.search=fold([work.name,n.work,n.label,n.kind,n.anchor,...n.ids,n.zh,n.original].join(' '));
@@ -424,7 +431,7 @@ function link(label,href){
 }
 function jump(c){
  if(narrow.matches&&!document.body.classList.contains('reading'))listY=scrollY;
- const hash='#'+encodeURIComponent(c.work?noteId(c):c.title);
+ const hash='#'+encodeURIComponent(c.work?c.route:c.title);
  if(Boolean(c.work)!==inNotes)mode(Boolean(c.work));
  if(location.hash!==hash)history.pushState(null,'',hash);
  if(!shown.includes(c)||!Array.from(list.children).some(b=>b.card===c)){reset();filter(c)}else read(c);

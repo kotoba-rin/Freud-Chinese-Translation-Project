@@ -25,4 +25,6 @@
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
 
-在我们现有的著述中，H. 努恩贝格这本书对神经症过程的精神分析理论作了最为完备、最为审慎的阐述。一心想把这些问题简单化、干净利落地解决掉的人，恐怕很难对本书感到满意。可是，凡是崇尚科学思维、懂得欣赏其价值，始终有思辨——这根引导经验的绳索——相伴，又能领略心理活动丰富多样之美的人，都会珍视并潜心研读这部著作。
+在我们现有的著述中，H. 努恩贝格这本书对神经症过程的精神分析理论作了最为完备、最为审慎的阐述。一心想把这些问题简单化、干净利落地解决掉的人，恐怕很难对本书感到满意。可是，凡是崇尚科学思维，把思辨始终不离经验这根引绳视为长处[注]，又能领略心理活动丰富多样之美的人，都会珍视并潜心研读这部著作。
+
+> [注] GW XVI 第 273 页印作 wen die Spekulation, das Leitseil der Erfahrung, nie verläßt，按此读法，思辨本身成了引导经验的绳索。[1932 年初刊所附勘误](https://www.freudedition.net/en/werke/geleitwort/druckschrift-18)明确改为 wenn die Spekulation das Leitseil der Erfahrung nie verläßt，[1934 年重印本](https://www.freudedition.net/en/werke/geleitwort-zu-nunberg-hermann-allgemeine-neurosenlehre-auf-psychoanalytischer-grundlage)也采用这个读法。译文据此改正，思辨须始终有经验引路。

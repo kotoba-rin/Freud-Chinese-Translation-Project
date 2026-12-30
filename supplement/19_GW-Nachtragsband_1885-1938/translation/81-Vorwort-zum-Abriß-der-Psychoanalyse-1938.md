@@ -28,7 +28,9 @@
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
 
-这本小书旨在以最精练的形式、最明确的措辞，把精神分析的各项命题汇集起来，近乎逐条陈述教义。它当然无意要求人们信从，也无意使人信服。
+这本小书旨在以最精练的形式、最明确的措辞，把精神分析的各项命题汇集起来，近乎逐条陈述教义[注]。它当然无意要求人们信从，也无意使人信服。
+
+> [注] gleichsam（仿佛）给 dogmatisch 加了一层限定，指把 Lehrsätze（学说的命题）用极肯定的口吻条列出来。下句随即排除了要求读者相信（Glauben）或唤起确信（Überzeugung）的用意。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/81-Vorwort-zum-Abri%C3%9F-der-Psychoanalyse-1938.pdf#page=1)

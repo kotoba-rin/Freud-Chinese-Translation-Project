@@ -80,7 +80,9 @@
 <!-- gw-order: 6 -->
 <!-- gw-type: body -->
 
-本书的核心是论癔症的那几篇精湛而具有奠基意义的讲演。癔症这种神经症，正因鲜为人知而备受诋毁。我们有理由同作者一道期待，这几篇讲演将开创重新评价癔症的时代。因此，我征得夏尔科教授的同意，把法文题作《神经系统疾病讲义》第三卷（Leçons sur les maladies du système nerveux. Tome troisième）的这本书改了个书名，在书中所论的各个题目里，特地把癔症标举出来。
+本书的核心是论癔症的那几篇精湛而具有奠基意义的讲演。癔症这种神经症，正因鲜为人知而备受诋毁。我们有理由同作者一道期待，这几篇讲演将开创重新评价癔症的时代。因此，我征得夏尔科教授的同意，把法文题作《神经系统疾病讲义》第三卷（Leçons sur les maladies du système nerveux. Tome troisième）的这本书改了个书名，在书中所论的各个题目里，特地把癔症标举出来[注]。
+
+> [注] 弗洛伊德在自己的译著目录中列出德文书名 Neue Vorlesungen über die Krankheiten des Nervensystems, insbesondere über Hysterie（《神经系统疾病新讲，尤论癔症》，GW I，第 488 页）。末尾的 insbesondere über Hysterie 在上引法文卷名里没有。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/03-Vorwort-des-%C3%9Cbersetzers-zu-Charcots-Le%C3%A7ons-1886.pdf#page=2)

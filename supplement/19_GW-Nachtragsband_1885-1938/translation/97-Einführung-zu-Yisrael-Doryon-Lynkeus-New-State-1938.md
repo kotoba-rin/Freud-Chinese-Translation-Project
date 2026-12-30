@@ -41,7 +41,9 @@
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-多里翁先生的书，是重新竖起这座纪念像的第一次尝试。
+多里翁先生的书，是重新竖起这座纪念像[注]的第一次尝试。
+
+> [注] 上文先称那尊半身像为 Büste，随即改称 Denkmal（纪念物）。这里的 es 正接中性的 Denkmal。能把它“重新竖起”的却是一本书，借书纪念这位思想家，就如同把移走的塑像重新立起。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/97-Einf%C3%BChrung-zu-Yisrael-Doryon-Lynkeus-New-State-1938.pdf#page=1)

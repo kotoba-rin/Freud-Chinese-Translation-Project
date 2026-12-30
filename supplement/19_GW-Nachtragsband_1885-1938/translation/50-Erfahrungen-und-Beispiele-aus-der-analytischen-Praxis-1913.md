@@ -54,7 +54,9 @@
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
-这些时刻常常代表童年时的年龄。有一个梦里，早晨五点一刻（1/4 6ʰ）是指 5 岁 3 个月，那是个意义重大的时刻，一个弟弟出生了。——类似的例子很多。（弗洛伊德。）
+这些时刻常常代表童年时的年龄。有一个梦里，早晨五点一刻（1/4 6ʰ）[注]是指 5 岁 3 个月，那是个意义重大的时刻，一个弟弟出生了。——类似的例子很多。（弗洛伊德。）
+
+> [注] 这里的 ¼ 6 指通往六点的这一个钟头走过了四分之一。梦把五个钟头又一刻换作五年又四分之一年，恰是弟弟出生时他的年纪。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/50-Erfahrungen-und-Beispiele-aus-der-analytischen-Praxis-1913.pdf#page=1) [↗](../../../sources/nb/50-Erfahrungen-und-Beispiele-aus-der-analytischen-Praxis-1913.pdf#page=2)
@@ -147,7 +149,9 @@
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
 
-实际并没有这回事。解释起来是指女性生殖器（小屁股）。他从前以为那里只有一个空腔（幼儿的泄殖腔理论），现在却知道有两个彼此分开的腔和开口。颠倒的表现。
+实际并没有这回事。解释起来是指女性生殖器（小屁股）。他从前以为那里只有一个空腔（幼儿的泄殖腔理论），现在却知道有两个彼此分开的腔和开口。颠倒的表现[注]。
+
+> [注] 梦里把两间 Zimmer 合成一间，解释时换成 Raum（房间、空间），转到身体里的空腔。梦者认识的变化是从一到二，梦却从二回到一。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/50-Erfahrungen-und-Beispiele-aus-der-analytischen-Praxis-1913.pdf#page=3)
@@ -290,7 +294,9 @@
 <!-- gw-order: 22 -->
 <!-- gw-type: body -->
 
-做梦者从床后把一个女人拉到前面来（zieht … hervor）——他偏爱她（gibt ihr den **Vorzug**）。——他（一个军官）在席上同皇帝相对而坐（gegenüber）——他同皇帝（父亲）对立起来（bringt sich in **Gegensatz**）。这两种表现都是做梦者自己翻译出来的。（弗洛伊德。）
+做梦者从床后把一个女人拉到前面来（zieht … hervor）——他偏爱她（gibt ihr den **Vorzug**）。——他（一个军官）在席上同皇帝相对而坐（gegenüber）——他同皇帝（父亲）对立起来（bringt sich in **Gegensatz**）。这两种表现都是做梦者自己翻译出来的[注]。（弗洛伊德。）
+
+> [注] 第一幅画里“拉到前面”（zieht … hervor）的动作，令人想到 vorziehen，这个动词也可表示偏爱，正合 den Vorzug geben。第二幅画让两人面对面坐（gegenüber），把方位上的相对读成了立场上的对立（Gegensatz）。两例的谜底都由梦者说出。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/50-Erfahrungen-und-Beispiele-aus-der-analytischen-Praxis-1913.pdf#page=6)

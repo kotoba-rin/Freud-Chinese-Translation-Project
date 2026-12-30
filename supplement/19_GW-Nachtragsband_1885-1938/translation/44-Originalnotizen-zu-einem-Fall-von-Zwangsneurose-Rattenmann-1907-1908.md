@@ -30,7 +30,9 @@
 <!-- gw-order: 2 -->
 <!-- gw-type: body -->
 
-说到这里，他停下来，站起身，求我饶了他，免得他细讲。我向他保证，我自己丝毫没有残酷的癖好，当然也不愿意折磨他。不过，凡是我无权作主的事，我自然没法送他这个人情（schenken）。真要这样求我，他也大可以求我送（schenken）他两颗彗星了。克服抵抗是治疗的要求，我们自然不能置之不理。〔这次晤谈一开头，他说要把这段经历讲出来，自己心里有许多东西要克服，我就给他讲了抵抗这个概念。〕我接着说，不过只要他露出一点口风，凡是我能替他猜全的，我一定尽力。莫非他说的是穿桩刑？——不是，不是这个。是把判了刑的人捆起来——他说得那么含糊，我一时弄不清是个什么姿势——拿一只罐子倒扣在他臀部，再往里面放进老鼠，老鼠就——他又站了起来，浑身上下都显出惊骇和抵抗来——往里钻。钻进肛门，这下我可以替他补上了。凭他第一次晤谈时说的话，我已认出了其中的同性恋成分。
+说到这里，他停下来，站起身，求我饶了他，免得他细讲。我向他保证，我自己丝毫没有残酷的癖好，当然也不愿意折磨他。不过，凡是我无权作主的事，我自然没法送他这个人情（schenken）。真要这样求我，他也大可以求我送（schenken）他两颗彗星[注]了。克服抵抗是治疗的要求，我们自然不能置之不理。〔这次晤谈一开头，他说要把这段经历讲出来，自己心里有许多东西要克服，我就给他讲了抵抗这个概念。〕我接着说，不过只要他露出一点口风，凡是我能替他猜全的，我一定尽力。莫非他说的是穿桩刑？——不是，不是这个。是把判了刑的人捆起来——他说得那么含糊，我一时弄不清是个什么姿势——拿一只罐子倒扣在他臀部，再往里面放进老鼠，老鼠就——他又站了起来，浑身上下都显出惊骇和抵抗来——往里钻。钻进肛门，这下我可以替他补上了。凭他第一次晤谈时说的话，我已认出了其中的同性恋成分。
+
+> [注] 病人先用 erlassen，求免去细说的苦差。弗洛伊德答话时换用 schenken，先指免掉一桩事，紧接着当作赠送一件东西讲。要把克服抵抗这一步免去，就和请他送两颗彗星一样，超出了他能作主的范围。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
@@ -43,7 +45,9 @@
 <!-- gw-order: 3 -->
 <!-- gw-type: body -->
 
-每逢讲到要紧的关节，都能看到他脸上有一种古怪的表情。在我看来，这神情只能解释为他对自己那份快感的惊骇，而这份快感他自己竟毫不知情。他费尽力气，才又说下去。“就在那一刻，我脑中闪过一个表象，仿佛有个我所珍爱的人正遭遇这件事。”〔他说的是“表象”（Vorstellung）。分量更重、也更贴切的“愿望”（Wunsch）一词，显然被审查遮蔽了。可惜他措辞上那种特有的含混，我没法传达出来。我直截了当地问他，他证实，并非由他自己对这个人动刑，只说这个人遭到这样的刑罚——至于谁来执行，话里并未指明。我没猜几下便知道，他这里指的是他爱慕的那位女士。〕
+每逢讲到要紧的关节，都能看到他脸上有一种古怪的表情。在我看来，这神情只能解释为他对自己那份快感的惊骇，而这份快感他自己竟毫不知情。他费尽力气，才又说下去。“就在那一刻，我脑中闪过一个表象，仿佛有个我所珍爱的人正遭遇这件事。”〔他说的是“表象”（Vorstellung）。分量更重、也更贴切的“愿望”（Wunsch）一词，显然被审查遮蔽了。可惜他措辞上那种特有的含混，我没法传达出来。我直截了当地问他，他证实，并非由他自己对这个人动刑，只说这个人遭到这样的刑罚——至于谁来执行，话里并未指明[注]。我没猜几下便知道，他这里指的是他爱慕的那位女士。〕
+
+> [注] 先说 dies mit einer mir teuren Person geschehe（这事发生在一个我所珍爱的人身上），追问后改说刑罚 an ihr vollzogen werde（施行在她身上）。前一句只说事情发生，后一句用了被动式，两句都没说施刑者是谁。愿望一词是弗洛伊德添出的解释。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
@@ -56,7 +60,9 @@
 <!-- gw-order: 4 -->
 <!-- gw-type: body -->
 
-我们停下来，就这些强迫观念谈几句话。他特别说到，这些思想同他对立起来时，他觉得它们多么陌生，多么怀有敌意，而它们本身以及随之而来的一切，在他心里又转得多么快，快得非同寻常。观念一来，“制裁”也就到了。他把防御措施称作“制裁”，也就是为了不让这样的幻想成为事实，他非做不可的事。他没有提到同那些观念一齐冒出来的制裁究竟是什么。不过，他用惯常的两句套语，成功地把两者都挡住了好一阵子。一句是“可是”，说时还要把手一挥，像把什么丢开似的，另一句是“你这想的是什么呀！”
+我们停下来，就这些强迫观念谈几句话。他特别说到，这些思想同他对立起来时，他觉得它们多么陌生，多么怀有敌意，而它们本身以及随之而来的一切，在他心里又转得多么快，快得非同寻常。观念一来，“制裁”也就到了。他把防御措施称作“制裁”，也就是为了不让这样的幻想成为事实，他非做不可的事。他没有提到同那些观念一齐冒出来的制裁究竟是什么。不过，他用惯常的两句套语，成功地把两者都挡住了好一阵子。一句是“可是”，说时还要把手一挥，像把什么丢开似的，另一句是“你这想的是什么呀！”[注]
+
+> [注] Was fällt dir denn ein? 是一句斥责，近于“你怎么想得出这种事来！”刚才笔记中说防御措施同时“冒出来”（einfielen），用的也是 einfallen。连责问的套话也照应着那些不由自主冒出的念头。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
@@ -95,7 +101,9 @@
 <!-- gw-order: 7 -->
 <!-- gw-type: body -->
 
-他说，有一阵子，种种发号施令的强迫冲动折磨得他远比现在厉害，譬如，“你现在马上就要拿刀子往心窝里扎。”他既要同这些冲动作斗争，又要同针对它们的种种防御作斗争，弄得他精疲力竭。有一回，他忽然想到，要是有这么一道命令也变成了强迫呢——“你决不许向任何强迫观念让步。”〔他没有说出来，这本来〔可以〕使他得到解脱。〕可是他马上把这念头撇开了，因为他宁愿斗争，宁愿受苦，也不愿受逼迫去做什么事，哪怕是保护自己。有一回，他精疲力竭，这个观念到底还是攫住了他。说到这带来了什么变化，他却撇开不讲了。
+他说，有一阵子，种种发号施令的强迫冲动折磨得他远比现在厉害，譬如，“你现在马上就要拿刀子往心窝里扎。”他既要同这些冲动作斗争，又要同针对它们的种种防御作斗争，弄得他精疲力竭。有一回，他忽然想到，要是有这么一道命令也变成了强迫呢——“你决不许向任何强迫观念让步。”[注]〔他没有说出来，这本来〔可以〕使他得到解脱。〕可是他马上把这念头撇开了，因为他宁愿斗争，宁愿受苦，也不愿受逼迫去做什么事，哪怕是保护自己。有一回，他精疲力竭，这个观念到底还是攫住了他。说到这带来了什么变化，他却撇开不讲了。
+
+> [注] 两道命令都套用 du wirst …（你将……）的句式。前一道逼他拿刀刺自己，后一道命他决不听从任何强迫观念，连这一道保护他的命令，听从起来也就是屈从于强迫。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)
@@ -160,7 +168,9 @@
 <!-- gw-order: 12 -->
 <!-- gw-type: body -->
 
-有一回，我说自己并不残酷，他应声就叫了我一声“上尉先生”。抱怨医生们不懂得他的时候，他很含蓄地称赞了我，又提到他读过我的梦理论的一个节本。
+有一回，我说自己并不残酷，他应声就叫了我一声“上尉先生”[注]。抱怨医生们不懂得他的时候，他很含蓄地称赞了我，又提到他读过我的梦理论的一个节本。
+
+> [注] Herr Hauptman 把前来听他讲述的医生叫成了故事中的军官。前面说上尉喜欢“残酷的事”（das Grausame），医生刚说自己并不“残酷”（grausam），病人就这样称呼他。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=6) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=7) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=8) [↗](../../../sources/nb/44-Originalnotizen-zu-einem-Fall-von-Zwangsneurose-Rattenmann-1907-1908.pdf#page=9)

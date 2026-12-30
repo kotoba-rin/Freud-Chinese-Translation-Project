@@ -121,7 +121,9 @@
 <!-- gw-order: 9 -->
 <!-- gw-type: body -->
 
-第 46 页，× 注（1935）我提出过一个构拟，今天我明白表示要把它撤回。许久以来归到斯特拉特福那位演员威廉·莎士比亚名下的作品，我⟦自己⟧已不再相信是他写的了。自从 J. Th. 卢尼的《莎士比亚真身考》（Shakespeare Identified）出版以来，我差不多已经确信，隐在这个化名背后的，确是牛津伯爵爱德华·德·维尔。
+第 46 页，× 注（1935）这是个构拟，我要明白表示将它撤回。[注]许久以来归到斯特拉特福那位演员威廉·莎士比亚名下的作品，我⟦自己⟧已不再相信是他写的了。自从 J. Th. 卢尼的《莎士比亚真身考》（Shakespeare Identified）出版以来，我差不多已经确信，隐在这个化名背后的，确是牛津伯爵爱德华·德·维尔。
+
+> [注] “这”指《自述》里莎士比亚在父亲去世后不久写成《哈姆雷特》这一说法。按手稿和《自述》原注 7（GW XIV 第 90、96 页），这里作 Dies ist eine Konstruktion, die ich ausdrücklich zurücknehmen möchte，没有“今天”。下句手稿可读作 Ich glaube nicht länger（我已不再相信），原转录所标的删词 ⟦selbst⟧ 字迹未能确认。末句的“差不多已经确信”说的是弗洛伊德当时对作者身份的判断。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/87-Erg%C3%A4nzungen-zur-Selbstdarstellung-1935.pdf#page=2)
@@ -147,7 +149,7 @@
 <!-- gw-order: 11 -->
 <!-- gw-type: body -->
 
-第 59 页下方，＋ 不过我总可以说一句，但愿我已经开辟了一条路，能使我们的认识向前迈出重要的一步。
+第 51 页下方，＋ 不过我总可以说一句，但愿我已经开辟了一条路，能使我们的认识向前迈出重要的一步。
 
 <!-- gw-navigation -->
 [↗](../../../sources/nb/87-Erg%C3%A4nzungen-zur-Selbstdarstellung-1935.pdf#page=2)
