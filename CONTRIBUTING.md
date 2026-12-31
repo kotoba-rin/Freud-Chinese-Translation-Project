@@ -91,6 +91,7 @@
 准备好 Python 3.9 或更高版本、Node.js 20 或更高版本和 [mdBook 0.5.2](https://github.com/rust-lang/mdBook/releases/tag/v0.5.2)，从 Git 仓库根目录运行以下命令。
 
 ```sh
+git submodule sync -- frontend/kotoba-rin-front
 git submodule update --init --checkout -- frontend/kotoba-rin-front
 python3 -m unittest discover -s .github/tests
 python3 .github/scripts/build_book.py
@@ -101,7 +102,7 @@ python3 .github/scripts/check_book.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory book
 ```
 
-无法访问内网 GitLab 时可跳过子模块更新，先运行 `export KOTOBA_FRONTEND_PREBUILT=1`，详见下方「维护共享阅读前端」。完整打包还需要父仓库索引来选择公开文稿。
+未初始化子模块且无法联网时可跳过子模块更新，先运行 `export KOTOBA_FRONTEND_PREBUILT=1`，详见下方「维护共享阅读前端」。完整打包还需要父仓库索引来选择公开文稿。
 
 打开 `http://127.0.0.1:8000/` 预览。按 `/` 搜索篇名、卷次或完整段号，例如“诡异”、`GW XII 第 7 篇`、`freud-12-07-0003`。有对照稿的篇目，从译文进入时默认逐段显示双语，从原文进入时默认显示原文。可逐段折叠原文，也可在「设置」中切换整篇的原文、译文、注释和笔记。在「工具」中点击「分享」可选择段落生成分享图。补遗卷只展示已公开的译稿。
 
@@ -121,18 +122,21 @@ Obsidian 桌面版的两个项目库都启用 LCTPlugin 后，点击研讨班的
 
 ### 维护共享阅读前端
 
-本书用 Git 子模块 `frontend/kotoba-rin-front` 锁定共享主题。首次检出或切换父仓库版本后，在能访问内网 GitLab 的环境运行以下命令。只在初始化或更新子模块时需要访问 GitLab。
+本书通过 Git 子模块 `frontend/kotoba-rin-front` 锁定共享主题的版本。相对地址 `../kotoba-rin-front.git` 让 GitLab 检出使用同组的 GitLab 仓库，GitHub 检出使用同一组织的 GitHub 仓库。Git 根据当前分支的上游远端解析地址，没有上游或处于分离头指针状态时通常使用 `origin`。同时配置两个远端时，推送目标不影响本地解析。
+
+首次检出、切换父仓库版本或变更上游后，先同步已有子模块的地址，再检出锁定版本。只有本地缺少对应提交时才需要下载。
 
 ```sh
+git submodule sync -- frontend/kotoba-rin-front
 git submodule update --init --checkout -- frontend/kotoba-rin-front
 python3 frontend/build.py --check
 ```
 
 常规 Python 构建会核对索引中的 gitlink 和子模块检出版本，再用子模块的 `build.py`、`src/` 和本项目的 `frontend/` 适配生成 `theme/` 中标有 Generated 的文件。只改适配时运行 `python3 frontend/build.py` 即可重新生成，`mdbook serve` 和 `mdbook build` 本身不调用 Python。不要直接改生成文件，不要运行子模块内旧版的 `sync.py`。
 
-更新公共代码时先在共享仓库发布提交，再把子模块检出到该提交，运行 `git add -- frontend/kotoba-rin-front` 记录新版本，然后重新生成。提交父仓库时一并纳入 gitlink、适配改动、`frontend/manifest.json` 和生成的主题文件。构建不跟随远端分支，不读取同级工作区。
+更新公共代码时先将同一提交推送到共享仓库的 GitLab 和 GitHub，再把子模块检出到该提交，运行 `git add -- frontend/kotoba-rin-front` 记录新版本，然后重新生成。提交父仓库时一并纳入 gitlink、适配改动、`frontend/manifest.json` 和生成的主题文件。构建不跟随远端分支，不读取同级工作区。
 
-GitHub Actions 和缺少子模块的 Jenkins 检出会用已提交的主题成品。脚本会核对 gitlink、适配及成品的 SHA-256 校验清单，失败时中止。可用 `python3 frontend/build.py --prebuilt` 单独核验。无内网权限时可在检出后设置 `KOTOBA_FRONTEND_PREBUILT=1` 使用同一流程。源码归档没有 Git 索引，显式选择成品模式时只能核对随附清单中的版本与文件内容。
+GitHub Actions 从 GitHub 检出子模块并构建主题。Jenkins 从 GitLab 检出父仓库，若未初始化子模块，则使用随书提交的主题成品，不从其他远端下载前端。脚本会核对 gitlink、适配及成品的 SHA-256 校验清单，失败时中止。可用 `python3 frontend/build.py --prebuilt` 单独核验。没有初始化子模块时可设置 `KOTOBA_FRONTEND_PREBUILT=1` 使用同一流程。源码归档没有 Git 索引，显式选择成品模式时只能核对随附清单中的版本与文件内容。
 
 本书的卷次、段号范围、索引排序与二维码短链接在 `frontend/nav/`，首页、GW 印刷页码、语种和原注回链在 `frontend/reader/`，双语开关与分享内容在 `frontend/toggle/`。本地公式库、高亮和复制脚本仍由 `reader_assets.py` 校验。旧命令 `python3 .github/scripts/sync_ebook.py` 现转交完整主题装配器，`--check` 检查主题成品与校验清单，不再读取拉康项目。
 
