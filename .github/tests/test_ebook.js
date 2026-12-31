@@ -412,7 +412,8 @@ async function testSeminarNavigation(page) {
     console.log("No seminar index in this edition, skipping seminar navigation checks");
     return;
   }
-  const list = page.locator("#freud-12-07-0050 .seminar-links");
+  // Exercise a collapsed list even if the set of citing lessons changes.
+  const list = page.locator("details.seminar-links:has(li:nth-child(4))").last();
   const summary = list.locator("summary");
   const link = list.locator("a").nth(1);
   const tappable = () => link.evaluate(el => {

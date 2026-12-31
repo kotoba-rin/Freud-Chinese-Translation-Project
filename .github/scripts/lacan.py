@@ -49,9 +49,10 @@ def read_lacan(path=INDEX):
             anchor = row["id"]
             if not source or not re.fullmatch(rf"{source[2]}-{source[3]}-[0-9]{{4}}", anchor):
                 raise ValueError(f"Invalid Lacan lesson or anchor for {pid}: {row}")
-            if anchor in seen:
-                raise ValueError(f"Duplicate Lacan reference for {pid}: {anchor}")
-            seen.add(anchor)
+            lesson = anchor.rsplit("-", 1)[0]
+            if lesson in seen:
+                raise ValueError(f"Duplicate Lacan lesson for {pid}: {anchor}")
+            seen.add(lesson)
             href = quote(f"/seminars/{source[1]}/Leçon-{source[3]}.html") + "#" + anchor
             preview = row.get("preview", "")
             if not isinstance(preview, str) or len(preview) > 121 or re.search(r"[\x00-\x1f\x7f]", preview):

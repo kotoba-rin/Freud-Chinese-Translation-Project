@@ -211,6 +211,13 @@ class SeminarTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Duplicate"):
             self.index({"freud-12-07-0003": [self.row, self.row]})
 
+    def test_one_reference_per_lesson_and_target_paragraph(self):
+        later = {**self.row, "id": "s19b-01-0006", "topic": "另一处讨论"}
+        with self.assertRaisesRegex(ValueError, "Duplicate Lacan lesson"):
+            self.index({"freud-12-07-0003": [self.row, later]})
+        refs = self.index({"freud-12-07-0003": [self.row], "freud-12-07-0004": [later]})
+        self.assertEqual(len(refs), 2)
+
     def test_both_entries_show_continuation_links_outside_the_text(self):
         refs = self.index({"freud-12-07-0093": [self.row]})
         pages = {ZH: manuscript("中文"), SOURCE: manuscript("Deutsch")}
@@ -231,7 +238,9 @@ class SeminarTests(unittest.TestCase):
         self.assertNotIn('她说', combine(page))
 
     def test_long_list_collapses_and_escapes_labels(self):
-        rows = [{**self.row, "id": f"s19b-01-{i:04d}", "label": "<img>", "topic": "{{#include x}}"}
+        rows = [{**self.row, "id": f"s19b-{i:02d}-0005",
+                 "path": f"texts/s19b-test/translation/Leçon-{i:02d}.md",
+                 "label": "<img>", "topic": "{{#include x}}"}
                 for i in range(1, 5)]
         refs = self.index({"freud-nb-33-0003": rows})
         text = manuscript("中文").replace("freud-12-07", "freud-nb-33")

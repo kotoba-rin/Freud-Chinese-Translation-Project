@@ -106,6 +106,8 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory book
 
 ### 拉康研讨班引用
 
+每个弗洛伊德段号下，同一卷同一课只列首次关联的拉康译段。不同课次可以引用相同段号，同一课也可以分别引用同篇作品的不同段号。
+
 Obsidian 桌面版的两个项目库都启用 LCTPlugin 后，点击研讨班的参读书名可直达本库双语阅读中的对应段落。在原文或译文的阅读视图、双语视图中，点击“拉康研讨班引用”里的卷次返回研讨班。也可点击“段号定位”输入完整段号。两个库保留项目目录名 `Freud-Chinese-Translation-Project` 和 `Lacan-Chinese-Translation-Project`。
 
 拉康中文开放翻译计划根据研讨班译稿里的参读链接生成 `references/lacan.json`，随本项目保存。调整对应关系时，在拉康项目修改参读链接并运行 `python3 scripts/check_freud_links.py --sources-only --write-backlinks`。构建时若有该文件，译文与原文页面会在相应段落下列出引用的卷次、课次、段号和主题。补遗卷只在译文页面显示。原注续段的引用列在整条原注下方，另标出对应的弗洛伊德段号。超过三条时点开列表查看。打印版和检索索引不收录这些列表。
