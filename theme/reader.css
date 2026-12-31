@@ -385,8 +385,8 @@ body { font-family: var(--freud-elegant-serif); -webkit-font-smoothing: antialia
 .content main th { white-space: nowrap; }
 .content main td a { border-bottom: 0; }
 .content main td a:hover { text-decoration: underline; }
-.content main :is(h1, h2) a[href^="#freud-"]:not(.header) { display: inline; border: none; font-size: 0.6em; vertical-align: super; }
-.content main :is(h1, h2):has(a[href^="#freud-"]:not(.header)) .header { display: inline; }
+.content main :is(h1, h2) a:is([href^="#freud-"], .note-ref):not(.header) { display: inline; border: none; font-size: 0.6em; vertical-align: super; }
+.content main :is(h1, h2):has(a:is([href^="#freud-"], .note-ref):not(.header)) .header { display: inline; }
 html.hide-translation .original-paragraph { color: var(--fg); font-size: 18px; }
 @media (max-width: 700px) {
   .content main .parallel-paragraph.note-block::before { display: flex; width: fit-content; }

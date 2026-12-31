@@ -480,6 +480,46 @@ async function testReaderAssets(page) {
   assert.deepEqual(failed, []);
 }
 
+async function notePoint(page, id) {
+  await page.waitForURL("**#" + id);
+  // Wait through the native fragment jump and the reader's realignment.
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+  const point = await page.waitForFunction(id => {
+    const link = document.getElementById(id);
+    const rect = link.getClientRects()[0];
+    if (!rect) return;
+    const x = rect.left + rect.width / 2, y = rect.top + rect.height / 2;
+    if (link.contains(document.elementFromPoint(x, y))) return { x, y };
+  }, id);
+  const result = await point.jsonValue();
+  await point.dispose();
+  return result;
+}
+
+// In WebKit a late column of this long chapter could be completely blank
+// even when every bounding box looked correct. Tap the actual rendered text.
+async function testLongNoteNavigation(page) {
+  await page.setViewportSize({ width: 390, height: 710 });
+  await page.addInitScript(() => {
+    localStorage.setItem("freud-ebook", "true");
+    localStorage.setItem("freud-ebook-flow", "pages");
+    localStorage.setItem("freud-ebook-size", "24");
+  });
+  const url = new URL("texts/02_GW-II-III_1900-1901/translation/01-Die-Traumdeutung-1900.html", root);
+  await page.goto(url.href, { timeout: 90000 });
+  const tap = async id => {
+    const { x, y } = await notePoint(page, id);
+    await page.touchscreen.tap(x, y);
+  };
+  for (const number of ["1858", "1859", "1861"]) {
+    const ref = "zh-ref-freud-02-01-" + number;
+    await page.evaluate(id => { location.hash = id; }, ref);
+    await tap(ref);
+    await tap("zh-note-freud-02-01-" + number);
+    await notePoint(page, ref);
+  }
+}
+
 async function testNavigationSettings(page) {
   const settings = page.getByRole("button", { name: "设置", exact: true });
   const display = name => page.locator('[data-freud-toggle="' + name + '"]');
@@ -506,8 +546,9 @@ async function testNavigationSettings(page) {
       if (mode !== "ordinary") await page.keyboard.press("Escape");
 
       const before = await preferences();
-      const jump = async (from, to) => {
-        const link = page.locator("#freud-12-07-" + from + " ." + show + '-block a[href="#freud-12-07-' + to + '"]');
+      const jump = async (from, to, paragraph) => {
+        const link = page.locator("#" + from);
+        assert.equal(await link.getAttribute("href"), "#" + to);
         // Chromium's automation bounds can point at a different column.
         const point = await link.evaluate(async el => {
           const frame = () => new Promise(resolve => requestAnimationFrame(resolve));
@@ -524,19 +565,33 @@ async function testNavigationSettings(page) {
           const x = rect.left + rect.width / 2, y = rect.top + rect.height / 2;
           return el.contains(document.elementFromPoint(x, y)) && { x, y };
         });
-        assert(point, "Note link must be tappable");
+        assert(point, mode + ": note link must be tappable at " + from);
         await page.mouse.click(point.x, point.y);
-        await page.waitForURL("**#freud-12-07-" + to);
-        await inView(page, "freud-12-07-" + to);
+        await notePoint(page, to);
         assert.deepEqual(await preferences(), before, mode + ": link changed preferences with " + hide + " hidden");
-        assert(await page.locator("#freud-12-07-" + to + " ." + hide + "-block").isHidden());
+        assert(await page.locator("#freud-12-07-" + paragraph + " ." + hide + "-block").isHidden());
       };
-      await jump("0091", "0092");
-      await jump("0092", "0091");
+      // The paragraph citing note 3 spans many columns. Its second translator's
+      // note is displayed after the numbered note, outside its owner.
+      if (show === "translation") {
+        const pair = "freud-12-07-0017-n-2";
+        assert(await page.locator('[data-note-for="freud-12-07-0017"] #note-' + pair).count());
+        await jump("ref-" + pair, "note-" + pair, "0017");
+        await jump("note-" + pair, "ref-" + pair, "0017");
+      }
+      const lang = show === "translation" ? "zh-" : "orig-";
+      for (const [owner, number] of [["0091", "0092"], ["0017", "0094"]]) {
+        const note = lang + "note-freud-12-07-" + number;
+        const ref = lang + "ref-freud-12-07-" + number;
+        await jump(ref, note, number);
+        await jump(note, ref, owner);
+      }
+      const note = lang + "note-freud-12-07-0094";
       await page.goBack();
-      await inView(page, "freud-12-07-0092");
+      await notePoint(page, note);
       assert.deepEqual(await preferences(), before, "Back must keep preferences");
       await page.reload();
+      await notePoint(page, note);
       assert.deepEqual(await preferences(), before, "Loading a deep link must keep preferences");
 
       const alternate = page.locator(".alternate-title a");
@@ -618,9 +673,9 @@ async function run() {
     executablePath: webkitCards ? undefined : process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined,
   });
   try {
-    const navigation = [testNavigationSettings, testCardNavigation, testMobileCardNavigation, testSeminarNavigation];
+    const navigation = [testNavigationSettings, testCardNavigation, testMobileCardNavigation, testSeminarNavigation, testLongNoteNavigation];
     for (const check of webkitCards ? navigation : [test, testProgress, ...navigation, testReaderAssets]) {
-      const mobile = check === testMobileCardNavigation || check === testSeminarNavigation;
+      const mobile = check === testMobileCardNavigation || check === testSeminarNavigation || check === testLongNoteNavigation;
       const context = await browser.newContext({
         colorScheme: "dark", viewport: { width: 320, height: 568 },
         hasTouch: mobile, isMobile: mobile,
