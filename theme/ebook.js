@@ -114,7 +114,7 @@
     var bookPrefix = positionPrefix + new URL(rootPath || ".", location.href).pathname;
     var positionKey = positionPrefix + location.pathname.replace(/\/$/, "/index.html");
     var position = { page: 0 };
-    var cardSelector = ".knowledge-links a[href]";
+    var cardSelector = ".knowledge-links a[href], .seminar-links[open] a[href]";
     var initialScroll;
     var pending = false;
     var scrollTimer;
@@ -122,6 +122,19 @@
 
     // The URL may still point to the paragraph where this visit began.
     // Keep the departure point on this history entry, independent of other tabs.
+    function returningReference() {
+      var mark = history.state && history.state.freudCardReturn;
+      if (!mark || !mark.cardHref) return mark;
+      // Open only the list we left, once per return. A later reflow must
+      // respect a reader who has since closed it.
+      var section = document.getElementById(mark.id);
+      var list = section && section.querySelector("details.seminar-links:not([open])");
+      if (list && Array.from(list.querySelectorAll("a[href]")).some(function (link) {
+        return link.getAttribute("href") === mark.cardHref;
+      })) list.open = true;
+      return mark;
+    }
+
     function setCardReturn(mark) {
       try {
         var state = Object.assign({}, history.state);
@@ -580,7 +593,7 @@
     // restoration. DOMContentLoaded and load do not run on that path.
     window.addEventListener("pageshow", function (event) {
       if (!event.persisted) return;
-      var mark = (history.state && history.state.freudCardReturn) || cachedPosition ||
+      var mark = returningReference() || cachedPosition ||
         (paged ? position : bookmark());
       // Settings may have changed in the chapter we just left. Restore the
       // latest choices before locating the saved link in the new layout.
@@ -777,7 +790,7 @@
     } catch (error) { /* Storage unavailable or invalid bookmark. */ }
     var navigation = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
     var returning = (!navigation || navigation.type === "back_forward") &&
-      history.state && history.state.freudCardReturn;
+      returningReference();
     var linked = !returning && target();
     var ink = root.classList.contains("freud-ink");
     var start = returning || linked || ((!location.hash || ink) && saved);

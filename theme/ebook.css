@@ -271,7 +271,6 @@ html:not(.freud-ink) #freud-ebook-options fieldset { display: none; }
   .freud-ink .content main .original-ids { display: none; }
   .freud-ink .content main .parallel-paragraph { padding: 0.35em 0; }
   .freud-ink.hide-original .content main .parallel-paragraph { border-top: 0; padding: 0; }
-  .freud-ink .content main .parallel-paragraph:target,
   .freud-ink .content main .parallel-paragraph.freud-share-selected { padding: 0.5em; }
   .freud-ink .content main .translation-block { margin: 0; }
   .freud-ink .content main p,

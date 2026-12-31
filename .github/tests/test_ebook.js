@@ -2,7 +2,7 @@
 
 // With Playwright and Chromium installed, serve book/ and run:
 // node .github/tests/test_ebook.js http://127.0.0.1:8000/
-// Append --webkit-cards to run the card navigation checks in WebKit instead.
+// Append --webkit-cards to run navigation and settings checks in WebKit instead.
 const assert = require("node:assert/strict");
 const { chromium, webkit } = require("playwright");
 
@@ -403,6 +403,58 @@ async function testMobileCardNavigation(page) {
   }
 }
 
+async function testSeminarNavigation(page) {
+  // The other book is deployed separately. Exercise the real outgoing links
+  // even when this preview serves only Freud.
+  await page.route("**/seminars/**", route => route.fulfill({ contentType: "text/html", body: "<main>课文</main>" }));
+  await page.goto(work.href);
+  if (!await page.locator(".seminar-links").count()) {
+    console.log("No seminar index in this edition, skipping seminar navigation checks");
+    return;
+  }
+  const list = page.locator("#freud-12-07-0050 .seminar-links");
+  const summary = list.locator("summary");
+  const link = list.locator("a").nth(1);
+  const tappable = () => link.evaluate(el => {
+    const r = el.getClientRects()[0];
+    return !!r && el.contains(document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2));
+  });
+  for (const mode of ["ordinary", "scroll", "pages"]) {
+    const entry = work.href + "?seminar=" + mode + "#freud-12-07-0004";
+    await openReader(page, entry, mode);
+    await linkPosition(summary);
+    assert(!await list.evaluate(el => el.open));
+    await summary.evaluate(el => el.scrollIntoView({ block: "center", inline: "center" }));
+    assert(await linkPosition(summary));
+    await summary.tap();
+    await linkPosition(summary);
+    await link.evaluate(el => el.scrollIntoView({ block: "center", inline: "center" }));
+    const before = await linkPosition(link);
+    assert(before && await tappable(), mode + ": reach the seminar link");
+    const lesson = await link.evaluate(el => el.href);
+    await link.tap();
+    await page.waitForURL(lesson);
+    await page.goBack();
+    assert.equal(page.url(), entry);
+    const after = await linkPosition(link);
+    assert(after && await tappable(), mode + ": return to the chosen seminar link");
+    assert.equal(after.page, before.page, mode + ": keep the same page on Back");
+    assert(Math.abs(after.top - before.top) <= 2, mode + ": preserve the seminar link's position");
+
+    // Simulate a cached return with the list closed. Reflow alone should
+    // never reopen a list the reader subsequently closes.
+    await list.evaluate(el => {
+      el.open = false;
+      window.dispatchEvent(new PageTransitionEvent("pageshow", { persisted: true }));
+    });
+    assert(await linkPosition(link) && await tappable(), mode + ": restore cached citation");
+    await summary.evaluate(el => el.click());
+    await page.evaluate(() => window.dispatchEvent(new Event("resize")));
+    await linkPosition(summary);
+    assert(!await list.evaluate(el => el.open), mode + ": keep a manually closed list closed");
+  }
+}
+
 async function testReaderAssets(page) {
   const failed = [];
   page.on("pageerror", error => failed.push(error.message));
@@ -432,6 +484,12 @@ async function testNavigationSettings(page) {
   const settings = page.getByRole("button", { name: "设置", exact: true });
   const display = name => page.locator('[data-freud-toggle="' + name + '"]');
   const original = work.href.replace("/translation/", "/original/");
+  const preferences = () => page.evaluate(() => ({
+    settings: Array.from(document.querySelectorAll("#freud-ebook-options input"), el => el.checked),
+    classes: Array.from(document.documentElement.classList).filter(c => /^(hide-|freud-ink|freud-ebook$)/.test(c)).sort(),
+    size: getComputedStyle(document.querySelector("main")).fontSize,
+    stored: Object.fromEntries(Object.entries(localStorage).filter(([k]) => /^freud-(toggle-|ebook($|-flow|-size))/.test(k))),
+  }));
   await page.goto(work.href);
   for (const mode of ["scroll", "pages", "ordinary"]) {
     for (const hide of ["original", "translation"]) {
@@ -447,12 +505,6 @@ async function testNavigationSettings(page) {
       await settings.click();
       if (mode !== "ordinary") await page.keyboard.press("Escape");
 
-      const preferences = () => page.evaluate(() => ({
-        settings: Array.from(document.querySelectorAll("#freud-ebook-options input"), el => el.checked),
-        classes: Array.from(document.documentElement.classList).filter(c => /^(hide-|freud-ink|freud-ebook$)/.test(c)).sort(),
-        size: getComputedStyle(document.querySelector("main")).fontSize,
-        stored: Object.fromEntries(Object.entries(localStorage).filter(([k]) => /^freud-(toggle-|ebook($|-flow|-size))/.test(k))),
-      }));
       const before = await preferences();
       const jump = async (from, to) => {
         const link = page.locator("#freud-12-07-" + from + " ." + show + '-block a[href="#freud-12-07-' + to + '"]');
@@ -493,7 +545,70 @@ async function testNavigationSettings(page) {
       await page.waitForURL(url);
       assert.deepEqual(await preferences(), before, "Changing entries must keep explicit language settings");
     }
+
+    // In the original entry the continuation ID belongs to the folded German
+    // text. Follow the real search result twice, then traverse its history.
+    if (mode !== "ordinary") await page.keyboard.press("Escape");
+    await settings.click();
+    await display("translation").check();
+    await settings.click();
+    const source = page.locator("#freud-12-07-0097 details.original-block");
+    await source.locator("summary").evaluate(el => el.click());
+    await source.locator("#freud-12-07-0098").waitFor({ state: "detached" });
+    await page.goto(original + "#freud-12-07-0004");
+    await inView(page, "freud-12-07-0004");
+    const before = await preferences();
+    const verifyContinuation = async () => {
+      await page.waitForURL(original + "#freud-12-07-0098");
+      await inView(page, "zh-freud-12-07-0098");
+      assert(!await source.evaluate(el => el.open), mode + ": keep the German note folded");
+      assert.deepEqual(await preferences(), before);
+    };
+    for (let visit = 0; visit < 2; visit++) {
+      if (visit) {
+        if (mode === "pages") await page.keyboard.press("Home");
+        else await page.evaluate(() => window.scrollTo(0, 0));
+        await inView(page, "freud-12-07-0001");
+      }
+      await page.evaluate(() => window.FreudNavigationSearch.open("freud-12-07-0098"));
+      await page.locator('.freud-nav-results a[href*="/original/"][href$="#freud-12-07-0098"]').click();
+      await verifyContinuation();
+    }
+    await page.goBack();
+    await inView(page, "freud-12-07-0004");
+    await page.goForward();
+    await verifyContinuation();
+    await source.locator("summary").evaluate(el => el.click());
+    await source.locator("#freud-12-07-0098").waitFor({ state: "attached" });
   }
+
+  // Browsers may cache both the old chapter and its form controls.
+  await page.goto(new URL("06-Ein-Kind-wird-geschlagen-1919.html", work).href);
+  await page.getByRole("button", { name: "电子书模式", exact: true }).click();
+  await page.keyboard.press("Escape");
+  await settings.click();
+  await display("original").uncheck();
+  await display("notes").uncheck();
+  await page.getByRole("radio", { name: "上下滑动" }).check();
+  await page.getByRole("button", { name: "增大字号" }).click();
+  const latest = await preferences();
+  await page.goBack();
+  assert.deepEqual(await preferences(), latest, "Back must apply the new chapter's settings");
+  await page.goForward();
+  assert.deepEqual(await preferences(), latest, "Forward must keep the latest settings");
+  await page.evaluate(() => {
+    localStorage.setItem("freud-toggle-original", "true");
+    localStorage.setItem("freud-toggle-notes", "true");
+    localStorage.setItem("freud-ebook-flow", "pages");
+    localStorage.setItem("freud-ebook-size", "26");
+    window.dispatchEvent(new PageTransitionEvent("pageshow", { persisted: true }));
+  });
+  assert(await display("original").isChecked() && await display("notes").isChecked());
+  assert(await page.locator('input[value="pages"]').isChecked());
+  assert(await page.locator(".parallel-paragraph.note-block .original-block").first().isVisible());
+  const restored = await preferences();
+  assert(restored.classes.includes("freud-ebook") && !restored.classes.some(c => c.startsWith("hide-")));
+  assert.equal(restored.size, "26px");
 }
 
 async function run() {
@@ -503,11 +618,12 @@ async function run() {
     executablePath: webkitCards ? undefined : process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH || undefined,
   });
   try {
-    const navigation = [testNavigationSettings, testCardNavigation, testMobileCardNavigation];
+    const navigation = [testNavigationSettings, testCardNavigation, testMobileCardNavigation, testSeminarNavigation];
     for (const check of webkitCards ? navigation : [test, testProgress, ...navigation, testReaderAssets]) {
+      const mobile = check === testMobileCardNavigation || check === testSeminarNavigation;
       const context = await browser.newContext({
         colorScheme: "dark", viewport: { width: 320, height: 568 },
-        hasTouch: check === testMobileCardNavigation, isMobile: check === testMobileCardNavigation,
+        hasTouch: mobile, isMobile: mobile,
       });
       context.setDefaultTimeout(10000);
       await check(await context.newPage());
