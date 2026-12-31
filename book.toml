@@ -8,8 +8,10 @@ src = "build"
 build-dir = "book"
 create-missing = false
 
+[preprocessor.kotoba-theme]
+command = "python3 frontend/build.py --mdbook"
+
 [output.html]
-# frontend/build.py renders the shared theme from the pinned gitlink.
 git-repository-url = "https://github.com/kotoba-rin/Freud-Chinese-Translation-Project"
 site-url = "/Freud-Chinese-Translation-Project/"
 no-section-label = true

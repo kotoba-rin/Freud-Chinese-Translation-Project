@@ -39,9 +39,10 @@ jobs:
       - name: Build and check reading site
         run: |
           mdbook --version
+          python3 frontend/build.py
           python3 -m unittest discover -s .github/tests
           python3 .github/scripts/build_book.py
-          python3 frontend/build.py --prebuilt
+          python3 frontend/build.py --check
           for script in theme/*.js; do node --check "$script"; done
           mdbook build
           python3 .github/scripts/prepare_print.py

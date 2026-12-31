@@ -29,16 +29,23 @@ python3 -B 知识库/生成检索页.py --check
   preview=$(mktemp -d)
   echo "$preview"
   git checkout-index --all --prefix="$preview/"
-  gitlink=$(git ls-files --stage -- frontend/kotoba-rin-front)
+  module=frontend/kotoba-rin-front
+  git submodule sync -- "$module"
+  git submodule update --init --checkout -- "$module"
+  source_module="$(git rev-parse --show-toplevel)/$module"
+  pin=$(git rev-parse ":$module")
+  gitlink=$(git ls-files --stage -- "$module")
   cd "$preview"
   git init -q
   git add -- .
   printf '%s\n' "$gitlink" | git update-index --index-info
-  # checkout-index 不展开子模块，使用已校验的主题成品。
-  export KOTOBA_FRONTEND_PREBUILT=1
+  # checkout-index 不展开子模块。仅从已初始化的本地子模块检出锁定的 Git 对象。
+  git clone -q --no-checkout --no-hardlinks "$source_module" "$module"
+  git -C "$module" checkout -q --detach "$pin"
+  python3 -B frontend/build.py
   python3 -B -m unittest discover -s .github/tests
   python3 -B .github/scripts/build_book.py
-  python3 -B frontend/build.py --prebuilt
+  python3 -B frontend/build.py --check
   for script in theme/*.js; do node --check "$script"; done
   MDBOOK_OUTPUT__HTML__SITE_URL=/freud-gw/ mdbook build
   python3 -B .github/scripts/prepare_print.py
