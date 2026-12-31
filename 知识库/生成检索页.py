@@ -16,6 +16,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / ".agents/skills/maintain-freud-knowledge-base/scripts"))
 from cards import WIKI, audit, read_cards
 from freud_corpus import Work, files, nfc, resolve
+from freud_notes import TRANSLATOR, translator_placements
 from freud_kb import generated
 
 
@@ -91,20 +92,17 @@ def annotations():
         for entry in re.findall(editorial, header):
             if entry not in work.header:
                 addition(entry, "项目编者注")
-        translator = r"(?m)^> \[注\] ([^\n]*(?:\n>[^\n]*)*)"
-        for entry in re.findall(translator, header):
-            addition(entry, "篇名译注")
+        for entry in TRANSLATOR.findall(header):
+            addition(entry.removeprefix("> [注] "), "篇名译注")
         for block in work.blocks:
             meta = block.meta
             zh = draft[block.id]
-            for entry in re.findall(translator, zh.body):
-                addition(entry, "译注", block.id, meta["gw-pages"])
             number = meta.get("gw-note-number")
             if meta["gw-type"] != "note" and not number:
                 continue
             if block.mapping() != zh.mapping() or not zh.translated_text():
                 raise ValueError(f"原注和译稿不对应 {block.id}")
-            text = re.split(translator, zh.body, maxsplit=1)[0]
+            text = TRANSLATOR.split(zh.body, maxsplit=1)[0]
             anchor = block.note_anchor
             if meta["gw-type"] != "note":
                 # 补遗有三条注与正文共用段号，只取注释引用块。
@@ -119,12 +117,29 @@ def annotations():
                 row = dict(work=prefix, kind=kind, ids=[], pages=[], zh="",
                            number=number, anchor=anchor)
                 heads[block.id] = row
-                notes.append(row)
             row["ids"].append(block.id)
             row["pages"].append(meta["gw-pages"])
             row["zh"] = (row["zh"] + "\n\n" + text).strip()
             if public:
                 row["original"] = (row.get("original", "") + "\n\n" + note_text(block.body)).strip()
+
+        # 段内译注按引标混排，检索链接与页码仍属引注处。先收齐长注及其自身译注。
+        anchors = {key: row["anchor"] for key, row in heads.items()}
+        after = {}
+        for key, zh in draft.items():
+            if key in heads:
+                notes.append(heads[key])
+            if "> [注] " in zh.body:
+                for slot, entry in translator_placements(key, zh.body, anchors):
+                    args = (entry[0].removeprefix("> [注] "), "译注", key, zh.meta["gw-pages"])
+                    if slot == key:
+                        addition(*args)
+                    else:
+                        after.setdefault(heads[slot]["ids"][-1], []).append(args)
+            for args in after.pop(key, []):
+                addition(*args)
+        if after:
+            raise ValueError(f"{prefix} 译注顺序无法对应原注 {list(after)}")
         if len(notes) > start:
             works[prefix] = dict(name=re.sub(r"<a .*", "", header.splitlines()[0][2:]).strip(),
                                  volume=work.volume, zh="../" + quote(work.translation),

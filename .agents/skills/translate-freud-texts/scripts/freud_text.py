@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 from freud_corpus import ANCHOR, PENDING, relative, resolve
-from freud_notes import join_notes
+from freud_notes import arrange_translator_notes, join_notes
 
 LINK = re.compile(r"\[([^\[\]\n]+)\]\(#([^)]+)\)")
 FIGURE = re.compile(r"!\[[^\]\n]*\]\(([^)]+)\)")
@@ -189,6 +189,9 @@ def check(work, candidate=None, partial=False, baseline=None, only=()):
         raise ValueError(f"译文文件不存在 {candidate or work.translation}")
     header, blocks = draft
     errors = []
+    raw = (candidate or work.dst).read_text(encoding="utf-8")
+    if arrange_translator_notes(raw) != raw:
+        errors.append("原注和译注须按正文引标出现的先后混排")
     if not header.startswith("# "):
         errors.append("缺少篇名")
     title = chinese_calls(work.header, work.note_numbers)

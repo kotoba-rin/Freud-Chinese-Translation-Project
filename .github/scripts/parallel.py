@@ -2,9 +2,13 @@
 
 import os
 import re
+import sys
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / ".agents/skills/translate-freud-texts/scripts"))
+from freud_notes import arrange_translator_notes, detach_translator_notes
 
 START = re.compile(r"(?=^<!-- id: [\w-]+ -->$)", re.M)
 IDS = re.compile(r"^(?:> )?<!-- id: ([\w-]+) -->$", re.M)
@@ -50,6 +54,8 @@ def secondary_text(text, source, dest, prefix, aliases):
 
 
 def split_article(text, path):
+    if path.parent.name == "translation":
+        text = arrange_translator_notes(text)
     header, *parts = START.split(text)
     blocks = {}
     for part in parts:
@@ -100,6 +106,11 @@ def article(pages, path, other=None, backlinks=None):
         if other:
             second = secondary_text(secondary[pid], other, path, "orig-" if chinese else "zh-", aliases)
         original, translation = (second, first) if chinese else (first, second)
+        # Body annotations can follow a numbered note, even a multi-page one.
+        # Keep the note's own annotations inside its bilingual section.
+        trailing = []
+        if kind == "note":
+            translation, owner, trailing = detach_translator_notes(translation)
 
         # Four notes have a separate plate after the quotation. Hide only the
         # quotation in those cases so that switching notes off keeps the plate.
@@ -130,6 +141,9 @@ def article(pages, path, other=None, backlinks=None):
                     links.append(f"[{label}]({href})")
                 out.append('<div class="knowledge-links">\n\n相关知识卡　' + "　·　".join(links) + "\n\n</div>")
         out.append("</section>")
+        for quote_text in trailing:
+            out.append(f'<div class="translation-block note-block" data-note-for="{escape(owner)}">\n\n'
+                       f'{quote_text}\n\n</div>')
     out.append("</div>")
     result = "\n\n".join(out) + "\n"
     if not chinese:

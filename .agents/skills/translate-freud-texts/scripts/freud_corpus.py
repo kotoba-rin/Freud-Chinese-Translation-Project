@@ -6,7 +6,7 @@ import unicodedata
 from dataclasses import dataclass
 from urllib.parse import unquote
 
-from freud_notes import logical_notes
+from freud_notes import arrange_translator_notes, logical_notes
 
 PREFIX = r"(?:freud-(?:\d{2}|nb)-\d{2}|gw-(?:ed|bib)-\d{2})"
 SEGMENT = re.compile(rf"{PREFIX}-\d{{4}}")
@@ -55,6 +55,8 @@ def translation_path(path):
 
 
 def split_md(text):
+    # Recover the citing paragraph before splitting a long note into its IDs.
+    text = arrange_translator_notes(text, logical=True)
     parts = START.split(logical_notes(text))
     if len(parts) == 1 or len(re.findall(r"<!--\s*ids?\s*:", text)) != len(parts) // 2:
         raise ValueError("段号缺失、标记格式不合或出现多段 ids")

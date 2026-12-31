@@ -13,7 +13,7 @@ ROOT = SKILL.parents[2]
 sys.path.insert(0, str(SKILL / "scripts"))
 from freud_corpus import Block, PENDING, Work, files, resolve
 from freud_text import check, compare_block, initialize, show, template
-from freud_notes import join_notes, logical_notes
+from freud_notes import arrange_translator_notes, join_notes, logical_notes
 
 
 def inspect(key, context=0):
@@ -116,6 +116,32 @@ class OriginalTests(unittest.TestCase):
         self.assertEqual(join_notes(logical_notes(edited)), edited)
         with self.assertRaises(ValueError):
             logical_notes(raw.replace(following, "[↪](#freud-09-01-0470)\n\n" + following))
+
+    def test_interleaved_notes_round_trip_without_changing_ownership(self):
+        body = ('<!-- id: body -->\n\n甲[注]乙<a href="#first">[注1]</a>丙[注]丁[注]'
+                '戊<a href="#second">[注2]</a>己<a href="#first">[注1]</a>庚[注]')
+        first = ('<!-- id: first -->\n<!-- gw-note-anchor: body -->\n\n> [注1] 原注\n'
+                 '>\n> <!-- id: continued -->\n> 续文[注]\n\n> [注] 释续文')
+        second = '<!-- id: second -->\n<!-- gw-note-anchor: body -->\n\n> [注2] 原注'
+        scan = '<!-- gw-navigation -->\n[↗](scan)'
+        a, b, c, d = (f'> [注] 释{x}' for x in '甲丙丁庚')
+        grouped = "\n\n".join([body, a, b, c, d, scan, first, second]) + "\n"
+        ordered = "\n\n".join([body, a, scan, first, b, c, second, d]) + "\n"
+        self.assertEqual(arrange_translator_notes(grouped), ordered)
+        self.assertEqual(arrange_translator_notes(ordered), ordered)
+        self.assertEqual(arrange_translator_notes(ordered, logical=True), grouped)
+
+    def test_note_order_in_the_rat_man_and_a_page_notice(self):
+        for pid, sequence in [
+            ("freud-07-13-0013", ["[注4](#", "[注5](#", "> [注] 莉娜先用"]),
+            ("freud-14-04-0057", ["注（转页提示）", "[注4](#", "> [注] ", "[注5](#"]),
+        ]:
+            with self.subTest(pid=pid):
+                work, _ = resolve(ROOT, pid)
+                text = work.dst.read_text(encoding="utf-8").split(f"<!-- id: {pid} -->", 1)[1]
+                positions = [text.index(s) for s in sequence]
+                self.assertEqual(positions, sorted(positions))
+                self.assertIn("> [注] ", work.draft()[1][pid].body)
 
     def test_language_and_editorial_sources(self):
         data = inspect("freud-13-19-0004")

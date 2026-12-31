@@ -109,8 +109,6 @@
 
 > [注] 上文说孩子把大便忍住（zurückzuhalten），这里说守住钱财（zurückhält），德文用的是同一动词。随后又把形容吝啬的 filzig 同英语 filthy 并排，让人从吝啬联想到肮脏。
 
-> [注] 这个等式沿用下引耶雷米亚斯的解释。另参[《圣经百科全书》玛门条](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Mammon)，其中把《新约》用语追溯到表示财产、财富的阿拉米语 māmōnāʾ。这里的神名说只能按原注所引的历史观点来读。
-
 <!-- id: freud-07-08-0017 -->
 
 <a id="freud-07-08-0017"></a>
@@ -123,6 +121,8 @@
 <!-- gw-type: note -->
 
 > [注3](#freud-07-08-0007) 试比较癔症性的附魔和魔鬼附体的流行。
+
+> [注] 这个等式沿用下引耶雷米亚斯的解释。另参[《圣经百科全书》玛门条](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Mammon)，其中把《新约》用语追溯到表示财产、财富的阿拉米语 māmōnāʾ。这里的神名说只能按原注所引的历史观点来读。
 
 <!-- id: freud-07-08-0018 -->
 

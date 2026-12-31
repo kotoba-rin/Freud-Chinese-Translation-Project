@@ -97,6 +97,26 @@ class ReaderTests(unittest.TestCase):
         self.assertIn('class="note-block">\n\n<a id="nb-13-rubric-1"', html)
         self.assertIn('class="commentary-block">', html)
 
+    def test_body_annotations_after_a_continued_note_keep_their_owner(self):
+        self.pages[ZH] = self.pages[ZH].replace(
+            '中文 <a id="ref" href="#note">1</a>',
+            '甲[注]乙<a href="#freud-12-07-0092">[注1]</a>丙[注]丁[注]\n\n> [注] 释甲'
+        ).replace('<!-- gw-type: note -->', '<!-- gw-note-anchor: freud-12-07-0003 -->\n<!-- gw-type: note -->')
+        self.pages[ZH] = self.pages[ZH].rstrip() + '[注]\n\n> [注] 释续段\n\n> [注] 释丙\n\n> [注] 释丁\n'
+        grouped = self.pages.copy()
+        trailing = '\n\n> [注] 释丙\n\n> [注] 释丁'
+        grouped[ZH] = grouped[ZH].replace(trailing, '').replace('释甲', '释甲' + trailing)
+        for primary, other in [(ZH, SOURCE), (SOURCE, ZH), (ZH, None)]:
+            page = article(self.pages, primary, other)
+            self.assertEqual(article(grouped, primary, other), page)
+            body, note, tail = page.split("</section>")
+            self.assertIn("> [注] 释甲", body)
+            self.assertIn("> [注] 释续段", note)
+            self.assertIn('data-paragraph-ids="freud-12-07-0092 freud-12-07-0093"', note)
+            self.assertEqual(tail.count('class="translation-block note-block" data-note-for="freud-12-07-0003"'), 2)
+            self.assertLess(tail.index("释丙"), tail.index("释丁"))
+            self.assertEqual(page.count("> [注] "), 4)
+
     def test_print_has_one_copy_and_keeps_real_note_suffixes(self):
         pair = ('<h1>译稿</h1>' + ALT + '原题</p><section id="gw-bib-01-ref-1">'
                 '<a href="#gw-bib-01-ref-1-1">1</a></section>')

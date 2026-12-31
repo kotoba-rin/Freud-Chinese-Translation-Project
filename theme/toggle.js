@@ -526,7 +526,7 @@
       .trim();
   }
 
-  function collectSnippet(section) {
+  function collectSnippet(section, trailingNote) {
     var snippet = {
       ids: getParagraphIds(section),
       reference: section.querySelector(".gw-pages")?.textContent || "",
@@ -558,6 +558,10 @@
       }
     }
 
+    if (trailingNote) {
+      collect(trailingNote, "note", "注释");
+      return snippet;
+    }
     collectSide("translation", "译文");
     collectSide("original", "原文");
     ["notes", "commentary"].forEach(function (name) {
@@ -570,6 +574,28 @@
       });
     });
     return snippet;
+  }
+
+  function selectedSnippets() {
+    // A body annotation may come after a separately selectable source note.
+    // Keep the visible order and cite the body even if both were selected.
+    var sections = new Map();
+    var snippets = [];
+    document.querySelectorAll(".freud-share-selected, .note-block[data-note-for]").forEach(function (node) {
+      if (!node.getClientRects().length) return;
+      if (!node.dataset.noteFor) {
+        sections.set(node.id, node);
+        snippets.push(collectSnippet(node));
+        return;
+      }
+      var owner = sections.get(node.dataset.noteFor);
+      if (!owner) return;
+      var note = collectSnippet(owner, node);
+      var last = snippets[snippets.length - 1];
+      if (last.anchor === note.anchor) last.blocks.push(...note.blocks);
+      else snippets.push(note);
+    });
+    return snippets;
   }
 
   function buildParagraphUrl(section) {
@@ -1214,12 +1240,10 @@
   }
 
   async function saveSelectedParagraphs() {
-    var snippets = selectedSections().map(collectSnippet);
+    var snippets = selectedSnippets();
     var styles = readShareStyles();
     var pages = layoutSharePages(snippets, styles);
-    var ids = snippets.map(function (snippet) {
-      return snippet.anchor;
-    }).join("-");
+    var ids = selectedSections().map(getAnchorId).join("-");
     var basename = safeFilename(ids);
 
     // Release each high-resolution canvas before rendering the next page.

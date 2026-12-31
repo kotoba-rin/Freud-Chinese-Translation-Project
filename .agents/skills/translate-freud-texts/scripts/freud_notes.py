@@ -6,6 +6,96 @@ HEAD = re.compile(r"<!-- gw-note-head: (\S+) -->")
 BREAK = "\n>\n> <!-- id: "
 AFTER_NOTE = re.compile(r"\n\n(?=<!-- gw-navigation -->|> \[注\] |> <!-- 笔记 -->)")
 OLD_MARK = re.compile(r"[↪↩]|^> 注\d*（续）", re.M)
+TRANSLATOR = re.compile(r"(?m)^> \[注\] [^\n]*(?:\n>[^\n]*)*")
+NOTE_ANCHOR = re.compile(r"(?m)^<!-- gw-note-anchor: (\S+) -->$")
+CALL = re.compile(r'<a (?:id="[^"]+" )?href="#([^"]+)">\[注\d+\]</a>|\[注\]')
+
+
+def _without_notes(part, matches, key):
+    for match in reversed(matches):
+        if part[match.start() - 2:match.start()] != "\n\n":
+            raise ValueError(f"{key} 译注须独立成块")
+        part = part[:match.start() - 2] + part[match.end():]
+    return part
+
+
+def detach_translator_notes(part):
+    """Separate a source note's own glosses from those of the referring paragraph."""
+    anchor = NOTE_ANCHOR.search(part)
+    if not anchor or "> [注] " not in part:
+        return part, None, []
+    # Count calls in the whole quotation, including any continued paragraphs.
+    own = TRANSLATOR.sub("", part).count("[注]")
+    extra = list(TRANSLATOR.finditer(part))[own:]
+    if not extra:
+        return part, None, []
+    return _without_notes(part, extra, anchor[1]), anchor[1], [m[0] for m in extra]
+
+
+def _append_notes(part, notes):
+    # Keep the separate plate with its note, and the scan links with their ID.
+    tail = re.search(r"\n\n(?=<!-- gw-navigation -->|> <!-- 笔记 -->)|\n*\Z", part)
+    return part[:tail.start()] + "".join("\n\n" + n for n in notes) + part[tail.start():]
+
+
+def translator_placements(key, body, anchors):
+    """Pair each translator quote with the ID after which it should appear."""
+    notes = list(TRANSLATOR.finditer(body))
+    slots = []
+    slot = key
+    seen = set()
+    for mark in CALL.finditer(TRANSLATOR.sub("", body)):
+        target = mark[1]
+        if not target:
+            slots.append(slot)
+        elif target not in seen and anchors.get(target) == key:
+            slot = target
+            seen.add(target)
+    if len(slots) != len(notes):
+        raise ValueError(f"{key} 译注与引标数量不符")
+    return zip(slots, notes)
+
+
+def arrange_translator_notes(text, *, logical=False):
+    """Convert between reading order and the original per-ID collation view."""
+    if "> [注] " not in text or "<!-- gw-note-anchor:" not in text:
+        return text
+    header, *parts = SEGMENTS.split(text)
+    blocks = {}
+    anchors = {}
+    for part in parts:
+        marker = re.match(r"<!-- id: (\S+) -->", part)
+        if not marker:
+            raise ValueError("段号标记格式错误")
+        key = marker[1]
+        if key in blocks:
+            raise ValueError(f"重复段号 {key}")
+        anchor = NOTE_ANCHOR.search(part)
+        if anchor:
+            anchors[key] = anchor[1]
+            part, owner, extra = detach_translator_notes(part)
+            if extra:
+                if owner not in blocks:
+                    raise ValueError(f"{key} 译注找不到所引段落 {owner}")
+                blocks[owner] = _append_notes(blocks[owner], extra)
+        blocks[key] = part
+
+    if not logical:
+        # Move only whole translator quotations. The source notes, their IDs,
+        # and unnumbered editorial notices never change places.
+        moves = {}
+        for key, part in blocks.items():
+            if "> [注] " not in part or 'href="#' not in part:
+                continue
+            moved = []
+            for slot, note in translator_placements(key, part, anchors):
+                if slot != key:
+                    moves.setdefault(slot, []).append(note[0])
+                    moved.append(note)
+            blocks[key] = _without_notes(part, moved, key)
+        for slot, notes in moves.items():
+            blocks[slot] = _append_notes(blocks[slot], notes)
+    return header + "".join(blocks.values())
 
 
 def join_notes(text):
