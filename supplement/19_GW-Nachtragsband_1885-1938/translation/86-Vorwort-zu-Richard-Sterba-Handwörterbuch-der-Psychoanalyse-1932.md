@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/vorwort/druckschrift-30)。据德文书信手迹初读，存疑字须对原件复核。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-86-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 1932 年 7 月 3 日
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/86-Vorwort-zu-Richard-Sterba-Handw%C3%B6rterbuch-der-Psychoanalyse-1932.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-115634/images/page-1-202202011732.jpg)
 
 <!-- id: freud-nb-86-0002 -->
 
@@ -27,7 +29,7 @@
 亲爱的博士先生，
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/86-Vorwort-zu-Richard-Sterba-Handw%C3%B6rterbuch-der-Psychoanalyse-1932.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-115634/images/page-1-202202011732.jpg)
 
 <!-- id: freud-nb-86-0003 -->
 
@@ -40,7 +42,7 @@
 > [注] 手稿里这个形容词有几笔同上下行相叠。英译《标准版》第 XXII 卷第 253 页译作 a fine achievement，可以旁证“出色的成就”这一层意思，不能据此确定德文字形。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/86-Vorwort-zu-Richard-Sterba-Handw%C3%B6rterbuch-der-Psychoanalyse-1932.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-115634/images/page-1-202202011732.jpg)
 
 <!-- id: freud-nb-86-0004 -->
 
@@ -53,7 +55,7 @@
 > [注] 前句说 innerlich gedrängt，内心催逼着去做。接下来的 Nur unter dem Zwang 把动词省去，只留下“唯有在这股强迫之下”。末句又把这股力量同别人的提议（äußere Anregung）分开，连作者本人的鼓励也不能代替它。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/86-Vorwort-zu-Richard-Sterba-Handw%C3%B6rterbuch-der-Psychoanalyse-1932.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-115634/images/page-1-202202011732.jpg)
 
 <!-- id: freud-nb-86-0005 -->
 
@@ -64,4 +66,4 @@
 谨致亲切的问候。您的弗洛伊德
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/86-Vorwort-zu-Richard-Sterba-Handw%C3%B6rterbuch-der-Psychoanalyse-1932.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-115634/images/page-1-202202011732.jpg)

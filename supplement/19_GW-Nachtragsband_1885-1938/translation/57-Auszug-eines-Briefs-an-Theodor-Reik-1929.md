@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/aus-einem-briefe-freuds/druckschrift)。底本为原刊信段。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-57-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 1929 年 4 月 14 日
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-136833/images/page-1-202210101301.jpg)
 
 <!-- id: freud-nb-57-0002 -->
 
@@ -27,7 +29,7 @@
 “……我读了您对我那篇陀思妥耶夫斯基研究所作的评论，读得十分愉快。您所提的异议，条条都值得一听，都应当承认在某种意义上说得对。要为自己辩护，我也有几句话可说。要紧的想来不在于最后判定谁是谁非。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-136833/images/page-1-202210101301.jpg)
 
 <!-- id: freud-nb-57-0003 -->
 
@@ -40,7 +42,7 @@
 > [注] 指《一个女人一生中的二十四小时》。在那篇陀思妥耶夫斯基研究中，弗洛伊德先问赌瘾强求重演的是哪一段童年生活，才讲起茨威格笔下的赌徒。那一段也提到茨威格论陀思妥耶夫斯基的《三大师》，信中所辩护的篇幅却是给了这篇小说（GW XIV，第 415—417 页）。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.pdf#page=1) [↗](../../../sources/nb/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-136833/images/page-1-202210101301.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-136833/images/page-2-202210101301.jpg)
 
 <!-- id: freud-nb-57-0004 -->
 
@@ -51,7 +53,7 @@
 讲到伦理，我坚持有意识地从社会方面作客观的评价。因此，即使一个规规矩矩的庸人无须多少自我克制就能做到品行端正，我也不愿否认他在道德上的表现是好的。同时，我也承认您所主张的从主观的心理学角度考察伦理自有其道理。对世界和当今人类的评价，我同意您的意见，可您知道，您出于悲观而断然否定未来会更美好的可能，我可不能认为这是有根据的。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-136833/images/page-2-202210101301.jpg)
 
 <!-- id: freud-nb-57-0005 -->
 
@@ -62,7 +64,7 @@
 我在谈作为作家的陀思妥耶夫斯基时，的确把作为心理学家的他也包括在内了。我还想责备他一点，他的洞察力竟如此局限于异常的心灵生活。请想一想，面对爱情的种种现象，他竟是何等无助。说到底，他只懂得粗野的、受驱力支配的欲求，受虐性的屈从和出于怜悯的爱。您还有一点也猜对了。尽管我十分钦佩陀思妥耶夫斯基那股强烈的劲头和过人的才力，心里其实并不喜欢他。这是因为我对性情病态者的耐心，在分析中就已耗尽了。在艺术和生活里，我容忍不了他们。这是我个人的性格特点，别人不受它约束。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-136833/images/page-2-202210101301.jpg)
 
 <!-- id: freud-nb-57-0006 -->
 
@@ -73,4 +75,4 @@
 您打算把文章发表在什么地方？我可是很赏识它的。唯有科学研究必须不带任何前提。在其他一切考察里，人总免不了要选一个立场，可供选择的立场当然不止一个……”
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.pdf#page=2) [↗](../../../sources/nb/57-Auszug-eines-Briefs-an-Theodor-Reik-1929.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-136833/images/page-2-202210101301.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-136833/images/page-3-202210101301.jpg)

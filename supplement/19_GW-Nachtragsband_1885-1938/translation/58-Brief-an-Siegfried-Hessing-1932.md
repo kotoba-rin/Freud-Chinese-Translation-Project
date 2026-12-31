@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/ausserungen-von-personlichkeiten-uber-spinoza/druckschrift)。从合刊中仅取致 Hessing 一信。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-58-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 维也纳，1932 年 7 月 9 日
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/58-Brief-an-Siegfried-Hessing-1932.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/hessing_1933_spinoza_0242.jpg)
 
 <!-- id: freud-nb-58-0002 -->
 
@@ -27,7 +29,7 @@
 尊敬的先生！
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/58-Brief-an-Siegfried-Hessing-1932.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/hessing_1933_spinoza_0242.jpg)
 
 <!-- id: freud-nb-58-0003 -->
 
@@ -40,7 +42,7 @@
 > [注] 前后两处“敬重”“敬意”用的都是 Hochachtung。开头是对斯宾诺莎其人及其思想成就的敬重，结尾是写给收信人的敬辞。中间谢绝为纪念文集撰稿，理由是想不出别人尚未说过的话。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/58-Brief-an-Siegfried-Hessing-1932.pdf#page=1) [↗](../../../sources/nb/58-Brief-an-Siegfried-Hessing-1932.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/hessing_1933_spinoza_0242.jpg) [↗](https://www.freudedition.net/sites/default/files/handschriften/hessing_1933_spinoza_0243.jpg)
 
 <!-- id: freud-nb-58-0004 -->
 
@@ -51,4 +53,4 @@
 您的弗洛伊德
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/58-Brief-an-Siegfried-Hessing-1932.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/hessing_1933_spinoza_0243.jpg)

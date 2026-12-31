@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Internet Archive](https://archive.org/details/bernheim-1888-suggestion)。伯恩海姆德译本初版，取译者序。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-11-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 ## 译者序
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=1)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n2/mode/1up)
 
 <!-- id: freud-nb-11-0002 -->
 
@@ -29,7 +31,7 @@
 > [注] Gloriole der Abgeschmacktheit 是这里引述迈内特的讥语。“光环”本来使人显得光荣，在这里却把“荒唐”加在催眠头上。下一段又换了个比方，伯恩海姆给催眠现象“脱去”（entkleiden）那身离奇的外衣。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=1)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n2/mode/1up)
 
 <!-- id: freud-nb-11-0003 -->
 
@@ -40,7 +42,7 @@
 伯恩海姆的功绩（也就是他在南锡那些同他朝一个方向工作的同行的功绩），恰恰在于把催眠术的种种现象同正常心理生活和睡眠中大家十分熟悉的现象联系起来，剥去它们那层离奇的外衣。指出催眠现象同醒时和睡眠中的寻常过程有哪些联系，揭示对这两组现象都适用的心理学规律，我看本书的主要价值就在这里。由此，催眠问题被完全移到了心理学领域，“暗示”被视为催眠术的核心和理解催眠术的钥匙。最后几章还探讨了暗示在催眠以外各个领域的意义。本书第二部证明，催眠暗示的应用给了医生一个强有力的治疗方法，用来对付某些神经性障碍，看来甚至是最合宜、最切合这些障碍的机制的。这一证明使本书在实践上有了极不寻常的意义。书中还着重指出
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=1)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n2/mode/1up)
 
 <!-- id: freud-nb-11-0004 -->
 
@@ -51,7 +53,7 @@
 催眠同催眠暗示一样，在大多数健康人身上都能施行，并不限于癔症患者和患有严重神经疾患的人。这一点有助于使神经病理学家这个小圈子之外的更多医生也对这种疗法产生兴趣。德国医学界的权威人士（克拉夫特-埃宾、福雷尔等少数人除外）对催眠术的反应相当冷淡。尽管如此，还是可以表示这样一个愿望，希望德国医生留意这个问题和这个治疗方法，记住一句话，在自然科学问题上，最终决定取舍的始终只能是经验，绝不能是没有经验根据的权威。在德国，迄今我们所听到的反对研究和应用催眠的种种意见，确实仅因提出者的声望才值得注意。福雷尔教授在一篇小文章里，毫不费力地就把这类异议驳倒了一大批。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=2)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n3/mode/1up)
 
 <!-- id: freud-nb-11-0005 -->
 
@@ -62,7 +64,7 @@
 大约十年前在德国还占上风的那一种立场，今天已不可能再站得住了。持这种立场的人怀疑催眠现象的真实性，想把有关的种种记述解释为两方面共同作用的结果——一方面是观察者轻信，另一方面是受试者装假。今天能有这个改变，多亏了海登海因和夏尔科的工作，在那些拿自己的信用来担保催眠术确有其事的人中间，我只举了声名最大的两位。连反对催眠最激烈的人也觉察到了这一点，因此，他们的论著虽仍明显流露出否定催眠的倾向，通常却也包含某些解释催眠的尝试，从而承认了相关现象的存在。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=2)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n3/mode/1up)
 
 <!-- id: freud-nb-11-0006 -->
 
@@ -73,7 +75,7 @@
 还有一种敌视催眠的立场，以催眠危及受试者的精神健康为由，主张把它摈弃，给它安了一个“用实验造成的精神病”的名称。即使证明催眠在个别场合有害，也不能因此全盘否定催眠的用处，正如氯仿麻醉偶有死亡病例，也不能因此禁止将氯仿用于外科麻醉一样。值得注意的是，这个类比却不能再往下推了。遇到氯仿麻醉意外最多的，正是施行手术最多的外科医生。反过来，关于催眠有害的报告，大多出自很少用过催眠的观察者。凡是做过大批催眠试验的研究者，倒都一致认为施行催眠并无害处。要避免催眠的有害作用，看来多半取决于施催眠术时手法和缓、有充分的把握，病例也选择得当。还得说，把暗示叫作“强迫表象”，把催眠叫作“实验性精神病”，并没有多大用处。把强迫表象同暗示作个比较，很可能是强迫表象由此得到的阐明多，暗示由此得到的阐明少。谁要给“精神病”这个骂名吓住了，不妨问问自己，我们的自然睡眠难道就不如催眠那样有资格叫作“精神病”吗？当然，这还得看把专门术语用在它本来适用的范围以外，究竟是否值得。不，催眠术这件事从这一面受不到什么威胁。只消有较多的医生能报告伯恩海姆这本书第二部里所载的那一类观察，就可以确定，催眠是没有危险的状态，引起催眠是“无愧于”医生身份的干预。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=2) [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=3)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n3/mode/1up) [↗](https://archive.org/details/bernheim-1888-suggestion/page/n4/mode/1up)
 
 <!-- id: freud-nb-11-0007 -->
 
@@ -84,7 +86,7 @@
 这本书还讨论了另一个问题，眼下正是这个问题把赞成催眠术的人分成两个敌对的阵营。一方的主张，在这里由伯恩海姆先生代为表述。他们认为催眠术的一切现象同出一源，都源于暗示，即一个有意识的表象。这个表象经由外界的影响被引入受催眠者的脑中，而受催眠者则把它当作自发产生的表象接受下来。这样说来，一切催眠现象便都是心理现象，都是暗示的效果。另一方却坚持，至少有些催眠现象，其机制的基础是生理变化，即神经系统里兴奋性的移置，那些有意识地进行活动的部分并不参与其事。因此他们说催眠有躯体现象或生理现象。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=3)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n4/mode/1up)
 
 <!-- id: freud-nb-11-0008 -->
 
@@ -95,7 +97,7 @@
 争论的对象主要是“大催眠”（grand hypnotisme），就是夏尔科在受了催眠的癔症患者身上所描述的那些现象（参看第 81 页及以下各页）。据说癔症患者的情形同正常的受催眠者不同，显出催眠的三个阶段来，每个阶段都有特殊的、极其奇异的躯体标志（譬如神经肌肉兴奋性极度亢进、梦游状态的挛缩等等）。上面提到的见解上的分歧，对于这一范围的事实有多大关系，是很容易懂的。要是暗示说的拥护者有理，那么萨尔佩特里耶尔医院的这一切观察就没了价值，竟成了观察上的错误。这样一来，癔症患者的催眠便没有自身的特征了，任何医生都能随意使受催眠者表现出他所希望看到的一组症状。研究大催眠，我们就无从知道，在一定的干预下，癔症患者的神经系统里兴奋性的哪些变化相继出现，只能知道夏尔科自己无意识地把什么意图暗示给了他的受试者。这对于我们了解催眠，了解癔症，都毫无关系。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=3) [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=4)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n4/mode/1up) [↗](https://archive.org/details/bernheim-1888-suggestion/page/n5/mode/1up)
 
 <!-- id: freud-nb-11-0009 -->
 
@@ -106,7 +108,7 @@
 不难看出，这种见解还可以推而广之，似乎有望为整个癔症症状学提供一个简便的解释。要是医生的暗示歪曲了癔症患者的催眠现象，那就很可能也搀进了对癔症其余症状的观察，给癔症性发作、麻痹、挛缩等等立下种种规律来。这些规律同神经症的联系全靠暗示来维持，所以换一个医生在另一个地方观察癔症患者，立刻就不适用了。严格推论下去，势必得出这个结论，事实上已经有人这样推论了。许克尔（《暗示在癔症和催眠术若干现象中的作用》，耶拿，1888 年）表示确信，第一次在一个癔症女病人身上出现转移（Transfert，即感觉能力转到对侧相应的部位上去），是在一次有史可稽的场合由暗示造成的，从此医生们就继续不断地用暗示把这个据说是生理性的症状一再产生出来。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=4)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n5/mode/1up)
 
 <!-- id: freud-nb-11-0010 -->
 
@@ -117,7 +119,7 @@
 我深信，德国直到今日还盛行着一种倾向，不肯承认癔症现象有规律可循，抱这种倾向的人一定非常欢迎这个见解。照这样说，我们就会有一个极其鲜明的例子，说明一位伟大的观察者如何因忽略了暗示这一心理因素而误入歧途，竟从一种变幻无定、任人塑造的神经症中人为地造出一个虚假的典型。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=4)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n5/mode/1up)
 
 <!-- id: freud-nb-11-0011 -->
 
@@ -128,7 +130,7 @@
 不过，要把癔症症状学的客观性一项一项地证明出来，倒不困难。伯恩海姆的批评，针对比奈和费雷那样的研究，也许完全有理。无论如何，这篇批评总会在一点上显出它的意义来，今后每做一次关于癔症和催眠术的研究，人们都会更自觉地留意排除暗示这个因素。不过，就癔症症状学的主要内容而言，可以排除其源于医生暗示的疑虑。夏尔科和他的学生搜集的过去时代和远方各国的记载，使人毫不怀疑，癔症性发作、癔症发生区、感觉缺失、麻痹和挛缩的种种特点，随时随地都表现得同当年在萨尔佩特里耶尔医院所见的一样，那时夏尔科正在那里从事他关于这种大神经症的不朽的研究。恰好是转移这个看来特别适于证明癔症症状起源于暗示的现象，却无疑是自然发生的。在不曾受过影响的癔症病例中就可以观察到它。我们常有机会见到一些病人，偏身感觉缺失在别的方面很典型，唯独一个器官或一条肢体例外。它在感觉缺失的一侧仍有感觉，对侧的相应部位却失去了感觉。转移在生理上也是可以理解的现象。德国和法国的研究表明，它不过把对称部位之间正常就有的一种关系夸大了，因而在健康人身上也可以引出它的一点雏形来。乌尔班奇奇的出色研究表明，癔症在感觉方面的其他多种症状，同样根源于正常的生理关系。这里不是逐一为癔症症状学申辩的地方。不过可以承认，癔症症状学就其要点说来，性质是真实的、客观的，没有受观察者暗示的歪曲。这并不否定癔症的种种表现有其心理机制，只是这种机制有别于医生施加暗示的机制。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=4) [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=5)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n5/mode/1up) [↗](https://archive.org/details/bernheim-1888-suggestion/page/n6/mode/1up)
 
 <!-- id: freud-nb-11-0012 -->
 
@@ -139,7 +141,7 @@
 既然在癔症中证明了客观的生理现象的存在，也就保住了这样一种可能，癔症的“大”催眠里也许呈现着一些无从归因于检查者暗示的现象。究竟有没有这些现象，得在这个观点指导下重新检查才会知道。因此，萨尔佩特里耶尔学派得证明，即令检查者行事极为谨慎，在新来的受试者身上也能明白无误地显示出癔症性催眠的三个阶段。想来他们不久就能提出这一证据。因为就在现有的大催眠的描述里，已经举出一些症状，最难用心理现象来解释。我指的是昏睡期神经肌肉兴奋性的提高。在昏睡状态中，轻轻一按一块肌肉，哪怕是一块面肌，甚至一辈子从来不收缩的三块耳外肌中的一块，受压的那束肌纤维就发生强直性收缩。或者在一条位置表浅的神经上一按，这条神经末梢的分布就显露出来了。亲眼见过这种情形的人，只能认为这种效果或者有生理上的根据，或者出于有意的专门训练，我们尽可以放心把无意中施加的暗示从原因中排除掉。因为暗示所能产生的，只限于意识原有的内容或后来被引入意识的内容。可是我们的意识只知道一个动作的最后结果，对于一块块肌肉的作用和排列一无所知，对于神经在这些肌肉里的解剖分布也一无所知。在一篇即将发表的文章里，我会详细说明，癔症性麻痹的特征同这种情形有关，正因为如此，癔症中不会出现单块肌肉的麻痹，不会出现周围性麻痹，也不会出现中枢性面瘫。伯恩海姆先生本该试着用暗示来引出神经肌肉兴奋性亢进（hyperexcitabilité neuro-musculaire）这个现象。他没有这样做，是他反对三个阶段的论证中的一大缺口。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=5) [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=6)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n6/mode/1up) [↗](https://archive.org/details/bernheim-1888-suggestion/page/n7/mode/1up)
 
 <!-- id: freud-nb-11-0013 -->
 
@@ -150,7 +152,7 @@
 这样说来，至少在癔症性大催眠中，是有生理现象的。不过，正如伯恩海姆正确指出的，正常的小催眠对于理解这个问题更为重要。据说，小催眠的全部现象都通过暗示，即通过心理途径产生，甚至催眠睡眠本身也是暗示的效果。伯恩海姆唤起了对睡眠的期待，凭着人正常就有的可暗示性，睡眠便到来了。可是另一些时候，催眠睡眠的机制似乎又有所不同。凡给许多人施过催眠术的，想必都碰到过一些人，单靠用话劝诱很难使他们入睡，让他们盯着一点看上一会儿，却很容易。再说，谁不曾有过这样的经验，自己原没打算给某些病人催眠，这些病人来时对催眠也肯定一无所知，竟在自己面前进入催眠睡眠了。为了检查眼睛或喉头，让一位女病人坐下来，医生和病人都没料到她会入睡。可是反射过来的光一照到她的眼睛，她就睡着了，也许是生来头一次受了催眠。这里总可以把一切有意识的心理中间环节都排除在外了吧。伯恩海姆把自然睡眠拿来同催眠作比较，十分恰当，我们的自然睡眠也有同样的情形。我们多半是靠暗示，靠心理上的准备和对睡眠的期待，使自己睡着的。可是有时由于疲劳这种生理状态，睡眠不待我们出力，自己就袭来了。把孩子摇一摇，把动物捆起来，叫他们受催眠，严格说来也谈不到心理上的致因。这样，我们就到达了普赖尔和宾斯旺格在奥伊伦堡的《专科百科全书》里所持的立场。催眠术中有心理现象，也有生理现象，催眠本身既可以用这一种方式也可以用另一种方式引起。就是伯恩海姆本人描写他施催眠术的情形，也明明看得出有一个不依赖于暗示的客观因素。倘若没有这个因素，那么照延德拉西克<a href="#freud-nb-11-0015">[注1]</a>依此推论所要求的，实验者的个性各不相同，催眠也就得各有各的面貌。可暗示性的提高显出有规律的次序来，施加影响于肌肉所引起的总是僵住状态，诸如此类的事就都无从理解了。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=6) [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=7)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n7/mode/1up) [↗](https://archive.org/details/bernheim-1888-suggestion/page/n8/mode/1up)
 
 <!-- id: freud-nb-11-0015 -->
 
@@ -164,7 +166,7 @@
 > [注1](#freud-nb-11-0013) 《神经病学档案》第 XI 卷，1886 年。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=7)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n8/mode/1up)
 
 <!-- id: freud-nb-11-0014 -->
 
@@ -175,7 +177,7 @@
 可是有一点得承认伯恩海姆说得对。把催眠现象分为生理现象和心理现象两类，实在难以令人满意。我们迫切需要找到联结这两组现象的中间环节。无论用哪一种方式诱发，催眠状态始终相同，表现出的现象也相同。癔症的症状学<a href="#freud-nb-11-0016">[注2]</a>，有许多地方指向一个心理机制，这个机制据说又不是暗示的机制。最后，就解释力而言，诉诸暗示远比诉诸生理关系有利。暗示的作用方式无可置疑，也比较明晰。相比之下，
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=7)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n8/mode/1up)
 
 <!-- id: freud-nb-11-0017 -->
 
@@ -186,7 +188,7 @@
 生理现象所必然依据的、神经兴奋性方面的相互影响，却超出了我们已有的认识。我希望用下面几句话，略略指出我们所寻求的、把催眠的心理现象和生理现象联系起来的那个中介。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=8)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n9/mode/1up)
 
 <!-- id: freud-nb-11-0016 -->
 
@@ -200,7 +202,7 @@
 > [注2](#freud-nb-11-0014) 癔症同催眠术的关系固然很密切，却还没有密切到可以像迈内特在维也纳帝国医师学会所做的那样，把一次寻常的癔症发作说成是有好几个阶段的催眠状态。（讲演摘要见《维也纳医学报》，1888 年第 23 期。）在同一次讲演中，关于这两种状态的知识似乎也有所混淆。因为讲演里说，照夏尔科的说法，催眠有四个阶段，其实夏尔科只知道有三个这样的阶段，第四个阶段，所谓做梦期（somniante），除了迈内特，别处谁也不曾提到过。倒是癔症发作，夏尔科的确说它有四个阶段。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=7)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n8/mode/1up)
 
 <!-- id: freud-nb-11-0018 -->
 
@@ -211,7 +213,7 @@
 我以为，“暗示”这个词，用法游移不定，含义又多，使人误以为对立得十分尖锐，其实并非如此。究竟什么才可称为“暗示”，值得仔细研究。这个词所指的自然是施加心理影响的一种方式。依我看，同命令、告知、教导等其他施加心理影响的方式相比，暗示的特征在于，它在另一个人的脑中唤起一个表象，那个人不经审查这个表象的来源便接受了它，仿佛它是在自己脑中自发产生的。这样的暗示，有两个典型的例子。医生对一个受催眠的人说，“我把您的胳臂放成什么样，您的胳臂就得保持什么样”，于是僵住现象就出现了。或者，病人的胳臂几次落下来，医生每次都把它重新举起，让病人由此猜到医生希望他一直举着胳臂。可是另一些时候，事情的机制显然不同，人们也说是暗示。譬如在许多受催眠的人身上，僵住状态无须任何叮嘱就出现了。举起来的胳臂自然而然地一直举着，或是只要不去干预，受催眠的人就原封不动地保持着入睡时的姿势。伯恩海姆把这个结果也叫作暗示，姿势自己暗示自己保持下去。可是在这个场合，外来的促动所占的分量显然比前几个场合小，受催眠者的生理状态所占的分量却大了，正是这种状态不容改变姿势的冲动发生。直接的心理暗示同间接的——生理的——暗示的区别，也许拿下面的例子看得更清楚。我对一个受催眠的人说，“你的右胳臂麻痹了，你动不了它”，这就是直接的心理暗示。夏尔科却在受催眠的人的胳臂上轻轻打一下，或者对他说，“瞧，那张可恶的脸，打过去！”受催眠者一拳打过去，胳臂就麻痹地垂了下来。〔《萨尔佩特里耶尔医院星期二讲课录》，第 1 卷，1887／8 年。〕在这两种情形中，外来的刺激首先使手臂产生一种痛苦的疲惫感，接着，这种感觉又独立于
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=8)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n9/mode/1up)
 
 <!-- id: freud-nb-11-0019 -->
 
@@ -222,7 +224,7 @@
 医生的干预，自行暗示出麻痹来——假如这里仍可用“暗示”一词的话。换句话说，这里与其说是暗示，不如说是促使人作出自我暗示。这些自我暗示里，很容易看出，包含着一个不依医生的意志为转移的客观因素，并且显露出神经系统里不同的神经支配状态或兴奋状态之间的关系。自发的癔症性麻痹就是由这类自我暗示产生的。比起对医生暗示的易感程度，作出这类自我暗示的倾向更能体现癔症的特征。两者看来根本不呈平行关系。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=9)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n10/mode/1up)
 
 <!-- id: freud-nb-11-0020 -->
 
@@ -235,7 +237,7 @@
 > [注] 两个动作都落在同一组门上。sich von selber öffnen 是门自行开启，einstoßen 则是从外面撞开。伯恩海姆的言语暗示来得急，受催眠者自己的活动却已经开始，因而弗洛伊德称这是“混合的办法”。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=9)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n10/mode/1up)
 
 <!-- id: freud-nb-11-0021 -->
 
@@ -246,7 +248,7 @@
 在间接暗示里，外来的促动和最后的效果之间，插进了一系列出自受暗示者自身活动的中间环节。这些间接暗示仍旧是心理过程，不过照在直接暗示上的那一道意识的光，在它们身上已照不到那么充分了。因为平日我们习惯于留意外部知觉，对内在过程却远没有这样的习惯。因此，间接暗示或自我暗示既可称为生理现象，也可称为心理现象。“施暗示”也就意味着各种心理状态按照联想规律彼此唤起。眼睛闭上会引来睡眠，因为闭眼是睡眠最恒定的伴随现象之一，同睡眠的表象联系在一起。睡眠的种种表现中，有了一种，就会暗示出其余的种种表现来。这种联系取决于神经系统的性状，不听凭医生摆布。少了有关脑区兴奋性的变化、血管中枢神经支配的变化等等作支撑，这种联系就不能成立。它既有心理学的一面，也有生理学的一面。神经系统的种种状态彼此相连，过程可以循着这些联系朝不同方向进行，这里也一样。睡眠的表象可以引起眼睛和肌肉的疲劳感，引起血管神经中枢的相应状态。另一些时候，单凭肌肉的状态，或是加在血管神经上的一种影响，就能把睡着的人唤醒，等等。我们只能说，单看这个过程的心理学一面，同把催眠现象全都归到血管的神经支配上去，是一样片面的。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=9) [↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=10)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n10/mode/1up) [↗](https://archive.org/details/bernheim-1888-suggestion/page/n11/mode/1up)
 
 <!-- id: freud-nb-11-0022 -->
 
@@ -257,7 +259,7 @@
 那么，催眠的心理现象同生理现象的对立，如今又怎样了呢？只要人们把暗示理解为医生直接施加的心理影响，可以随意把一套症状强加给受催眠的人，这个对立就有意义。一旦认清，连暗示也只能引出一系列根源于受催眠的神经系统的机能特点的现象，而且在催眠中，神经系统除了可暗示性以外，还有别的性质在起作用，这个对立也就失去了那层意义。也许还可以问，是不是一切催眠现象总得在什么地方经过心理领域，换句话说，催眠中的兴奋性变化是不是每次都只涉及大脑皮质区？因为这个问题也只能是这个意思。把问法这样一改，似乎就已经决定了怎么回答。像这里所做的那样，把大脑皮质同神经系统的其余部分对立起来，是没有道理的。大脑皮质的机能起了这样深刻的变化，脑的其他部分的兴奋性竟不随之发生重大的变化，是不大可能的。我们没有任何标准可以精确地区分心理过程与生理过程，区分大脑皮质的活动与皮质下组织的活动。因为“意识”，不管它是什么，并不属于大脑皮质的每一项活动，即便是同一项活动，也并非每次都有同等程度的意识。意识并不固定于神经系统的某个部位。因此我以为，笼统地问催眠所显示的是心理现象还是生理现象，这样的提问应当摈弃。每个现象怎样判定，得看对它所作的专门研究。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=10)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n11/mode/1up)
 
 <!-- id: freud-nb-11-0023 -->
 
@@ -268,7 +270,7 @@
 就这层意义说，我相信我有理由说，伯恩海姆的著作，一面伸展到催眠范围以外，一面又把催眠本身的一部分撇下不顾了。不过，从暗示的观点来叙述催眠术，多么能给人教益，多么富有意义，我希望伯恩海姆的德国读者也会承认。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=10)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n11/mode/1up)
 
 <!-- id: freud-nb-11-0024 -->
 
@@ -279,4 +281,4 @@
 1888 年 8 月，维也纳。　译者。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/11-Vorrede-des-%C3%9Cbersetzers-zu-H-Bernheim-Die-Suggestion-und-ihre-Heilwirkung-1888-1889.pdf#page=10)
+[↗](https://archive.org/details/bernheim-1888-suggestion/page/n11/mode/1up)

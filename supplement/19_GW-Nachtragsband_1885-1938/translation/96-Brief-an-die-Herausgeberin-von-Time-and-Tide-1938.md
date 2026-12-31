@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/letter-freud/druckschrift)。1938 年 11 月 17 日英文原信，刊页上有作者的英文手迹。末尾法文引句据同页排印。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-96-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 1938 年 11 月 17 日
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/96-Brief-an-die-Herausgeberin-von-Time-and-Tide-1938.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-20005/images/1478102772_20.jpg)
 
 <!-- id: freud-nb-96-0002 -->
 
@@ -27,7 +29,7 @@
 致《时代与潮流》主编
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/96-Brief-an-die-Herausgeberin-von-Time-and-Tide-1938.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-20005/images/1478102772_20.jpg)
 
 <!-- id: freud-nb-96-0003 -->
 
@@ -42,7 +44,7 @@
 > [注] 《时代与潮流》1938 年 11 月 26 日增刊第 1649 页旁有一则署名 RHONDDA 的说明。该刊为迫害犹太人的问题约稿，弗洛伊德用这封私信说明自己何以不便撰稿。约稿人又征得他的同意，才把回信刊了出来。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/96-Brief-an-die-Herausgeberin-von-Time-and-Tide-1938.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-20005/images/1478102772_20.jpg)
 
 <!-- id: freud-nb-96-0004 -->
 
@@ -53,7 +55,7 @@
 说到这里，我想起一句法国老话来。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/96-Brief-an-die-Herausgeberin-von-Time-and-Tide-1938.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-20005/images/1478102772_20.jpg)
 
 <!-- id: freud-nb-96-0005 -->
 
@@ -69,7 +71,7 @@
 > [注] 原刊把这句法语分作四行。前两行重复 est pour le …（是给……的），第二行以 sot（愚人）收尾，末行的 mot（字、话）与它押韵。前两人还在喧闹、叫屈，最后一人 ne dit mot，连一个字也不说。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/96-Brief-an-die-Herausgeberin-von-Time-and-Tide-1938.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-20005/images/1478102772_20.jpg)
 
 <!-- id: freud-nb-96-0006 -->
 
@@ -80,4 +82,4 @@
 西格蒙德·弗洛伊德。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/96-Brief-an-die-Herausgeberin-von-Time-and-Tide-1938.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-20005/images/1478102772_20.jpg)

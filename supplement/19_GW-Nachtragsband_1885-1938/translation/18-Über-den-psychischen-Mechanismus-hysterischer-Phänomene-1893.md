@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition（上）](https://www.freudedition.net/werke/ueber-den-psychischen-mechanismus-hysterischer-phanomene/druckschrift-2)、[Sigmund Freud Edition（下）](https://www.freudedition.net/werke/ueber-den-psychischen-mechanismus-hysterischer-phanomene-schluss/druckschrift)。1893 年 1 月 11 日弗洛伊德的讲演，经本人修订的速记稿。保留原刊两期讲演正文、首期联署和题注。未收入合著论文及报道者说明。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-18-0031 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 〔原刊署名〕维也纳　约瑟夫·布洛伊尔博士、西格蒙德·弗洛伊德博士。<a href="#freud-nb-18-0032">[注1]</a>
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/121.jpg)
 
 <!-- id: freud-nb-18-0032 -->
 
@@ -30,7 +32,7 @@
 > [注1](#freud-nb-18-0031) 〔原刊题注〕西格蒙德·弗洛伊德博士于 1893 年 1 月 11 日在“维也纳医学俱乐部”会议上的讲演。《维也纳医学新闻》（Wiener Med. Presse）的速记原稿，经讲演者本人修订。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/121.jpg)
 
 <!-- id: freud-nb-18-0001 -->
 
@@ -41,7 +43,7 @@
 诸位先生！我今天来，是想向诸位报告一项研究。它的第一部分已由约瑟夫·布洛伊尔和我共同署名，发表于《神经病学中央杂志》。诸位从题目就看得出，我们谈的是癔症症状的发病机制，也猜得到，癔症症状所以发生，最直接的原因该到心理生活的领域里去找。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/121.jpg)
 
 <!-- id: freud-nb-18-0002 -->
 
@@ -52,7 +54,7 @@
 不过，在进一步讲到这项共同工作的内容以前，我得先说明这项工作在研究中所占的位置，提一提一位作者和他的一项发现。我们的研究虽是完全独立开展的，但至少就问题本身而言，承接的是这位作者的发现。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/121.jpg)
 
 <!-- id: freud-nb-18-0003 -->
 
@@ -63,7 +65,7 @@
 诸位先生，你们知道，我们在了解和认识癔症上取得的一切新进展，都同夏尔科的工作相连。八十年代前半期，夏尔科开始留意法国人所谓的“大神经症”，也就是癔症。别人的临床观察或不充分，或缺乏耐心，只看到装病或令人费解的任意表现。夏尔科却通过一系列研究，恰恰在这里揭示出规则和规律。可以说，最近关于癔症我们所知道的一切新东西，直接间接都得归功于他的启发。不过，在夏尔科多方面的工作中，依我看，再没有哪一项比得上他教会我们理解创伤性麻痹的那项工作了。这种麻痹发生在
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/121.jpg)
 
 <!-- id: freud-nb-18-0004 -->
 
@@ -74,7 +76,7 @@
 癔症中。我们的工作看来恰好接续了这一项工作，所以请诸位容许我在这里把这个题目再讲得详细些。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/121.jpg)
 
 <!-- id: freud-nb-18-0005 -->
 
@@ -85,7 +87,7 @@
 请诸位假定有这么一个人，原先没有生过病，也许连遗传负担都没有，遇到了一次创伤。这次创伤必须符合一定的条件。它必须足够严重，亦即伴有生命处于危险之中、生存受到威胁的表象。可是，它又不能严重到使心理活动中止，否则我们所预期的效应就不会出现。譬如说，它就不能伴有脑震荡，不能伴有真正严重的损伤。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/121.jpg)
 
 <!-- id: freud-nb-18-0006 -->
 
@@ -96,7 +98,7 @@
 再有，这次创伤必须同身体的某一部分有特别的关系。请诸位设想，一根沉重的劈柴打在一个工人的肩膀上。这一撞把他撞倒在地，可是他不久就认定自己没有什么事，带着一点轻微的挫伤回家去了。过了几个星期，或是几个月，有一天早晨他醒来，发觉受过创伤的那条胳臂软绵绵地垂着，麻痹了。可是中间这段时间，可以说在酝酿期里，他这条胳臂用得好好的。如果是个典型的病例，还可能有一种奇特的发作。这个人在一阵先兆之后突然倒地，躁动狂乱，陷入谵妄，要是他在谵妄中说起话来，从话里可以听出，事故的场面正在他心里重演，也许还添上了种种幻想的点缀。这里出了什么事？这个现象怎样解释呢？夏尔科解释这个过程的办法是把它重现出来，在一个病人身上人为地造成麻痹。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/121.jpg)
 
 <!-- id: freud-nb-18-0007 -->
 
@@ -107,7 +109,7 @@
 为此他需要一个已经处在癔症状态的病人，需要催眠状态，还需要暗示这个手段。他把这样一个病人置于深度催眠之中，在病人的胳臂上轻轻打一下，这条胳臂就垂了下来，麻痹了，显出的症状同自发的创伤性麻痹完全一样。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/121.jpg)
 
 <!-- id: freud-nb-18-0008 -->
 
@@ -118,7 +120,7 @@
 这一下也可以拿直接的言语暗示来代替，“喂，你的胳臂麻痹了。”麻痹在这里也显出同样的特征。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/123.jpg)
 
 <!-- id: freud-nb-18-0009 -->
 
@@ -129,7 +131,7 @@
 让我们试把这两种情形作个类比。一边是创伤，另一边是创伤的暗示，两种情形的最终结果全然一样，都是麻痹。既然第一种情形中的创伤在第二种情形中可以由言语暗示来代替，我们自然就会想到，即使在自发的创伤性麻痹中，引起麻痹的也是这样一个表象。果然，有一些病人告诉我们，受创伤的那一刻，他们真的有胳臂已经给打碎了的感觉。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/123.jpg)
 
 <!-- id: freud-nb-18-0010 -->
 
@@ -140,7 +142,7 @@
 这样，创伤当真就完全可以同言语暗示等同起来了。可是要使这个类比完备，还缺少第三个要素。“胳臂麻痹了”这个表象，要真能在病人身上引起麻痹，病人必得处在催眠状态中。那个工人可没有受催眠。不过我们可以假定，受创伤的时候，他处在一种特殊的精神状态中，夏尔科倾向于把这种情感同人为引起的催眠状态等同起来。这样一来，自发的创伤性麻痹就得到了充分的解释，同暗示所引起的麻痹之间的类比也就完整了。症状的发生由受创伤时的情形明确地决定了。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/123.jpg)
 
 <!-- id: freud-nb-18-0011 -->
 
@@ -151,7 +153,7 @@
 夏尔科还重复做了同一个实验，来解释创伤性癔症中出现的挛缩和疼痛。我倒想说，夏尔科本人对癔症的理解，在别的问题上几乎都不及在这个问题上深入。可是他的分析也就到此为止。别的症状怎样发生，我们无从得知，尤其无从得知的是，在寻常的、非创伤性的癔症中，癔症症状究竟怎样产生。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/123.jpg)
 
 <!-- id: freud-nb-18-0012 -->
 
@@ -164,7 +166,7 @@
 > [注] 本段两次用 durchleuchten（照透），先说夏尔科照透了创伤性麻痹，后说布洛伊尔照透了这位病人的每个症状。末了又说整个病例被弄得 durchsichtig（透明），每个症状都能透过它看到来处。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/123.jpg)
 
 <!-- id: freud-nb-18-0013 -->
 
@@ -175,7 +177,7 @@
 我们的材料是普通癔症，也就是非创伤性癔症的病例。我们对每个症状都问一问，它是在什么情形之下第一次出现的，想用这个办法也把可能对这个症状起决定作用的诱因弄明白。诸位可别以为这是件简单的工作。就这一点仔细询问病人，起初多半什么回答也得不到。少数病例里，病人有自己的理由，不把知道的事说出来。更多的病例里，病人对症状的来龙去脉实在一无所知。要有所发现，必须采取一种颇为困难的办法。把病人置于催眠状态，然后细问某一个症状的来历，什么时候第一次出现，随之他们想起些什么来。在这种状态下，他们在清醒时无法唤起的记忆又恢复了。我们由此得知，粗略地说，在癔症现象背后，即令不是所有的，至少在大多数背后，都藏着一段带有强烈情感色彩的经历。我们还发现，这段经历本身就足以使人直接理解相应的症状。换言之，这个症状同样有明确的决定因素。倘若诸位容许我把这段带有强烈情感色彩的经历，同构成创伤性癔症的基础的那一次重大的创伤经历等同起来，我现在就可以把我们得到的第一个命题说出来了。**创伤性麻痹同普通的、非创伤性的癔症之间，完全可以类比。**
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/123.jpg)
 
 <!-- id: freud-nb-18-0014 -->
 
@@ -186,7 +188,7 @@
 区别只在于，那一边是一次大的创伤起了作用，这一边却很少能查出单独一件大事来，查到的是一系列充满情感的印象，是整整一部苦难史。不过，把在癔症患者身上查明的、起诱发作用的这段苦难史，同创伤性癔症中的那次事故等同起来，丝毫不牵强。因为今天谁也不再怀疑，即使在创伤性癔症的那一次重大的机械性创伤里，真正起作用的也是惊吓这种情感，即心理创伤，而非机械因素。这样，头一项结果就是，夏尔科就癔症性麻痹提出的创伤性癔症的图式，普遍适用于一切癔症现象，至少也适用于其中的绝大多数。处处起作用的都是心理创伤，由它们明确决定这样产生的症状的性质。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/123.jpg)
 
 <!-- id: freud-nb-18-0015 -->
 
@@ -197,7 +199,7 @@
 现在请容我给诸位举几个例子。先举一个发生挛缩的例子。上面讲到的布洛伊尔的那位女病人，在整个患病期间右臂都有挛缩。催眠中查出来，她还没有发病的时候，有一次受过这样的创伤。她半睡半醒地坐在患病的父亲的床前，右胳臂搭在椅背上，垂在那儿，也“睡着了”（einschlief），也就是麻了。正在这时候，她有了一个骇人的幻觉，想用胳臂去挡，却没能挡得成。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/123.jpg)
 
 <!-- id: freud-nb-18-0016 -->
 
@@ -208,7 +210,7 @@
 这使她大吃一惊，这件事暂时也就过去了。直到癔症发作，这条胳臂才挛缩起来。在另一个女病人身上，我观察到她说着说着，忽然发出一种奇特的咂舌声，像雄松鸡求偶时的叫声。我知道她有这个症状已经好几个月了，一直以为是抽动。直到有一次，偶然在催眠中问起它的来历，才弄清这个声音起初是在两个场合出现的，两回她都打定主意要绝对安静。一回是她看护自己病得很重的孩子的时候——看护病人在癔症的病因里是常见的——孩子刚睡着，她拿定主意决不弄出一点响动来把他吵醒。可是，对做出这种举动的恐惧，反倒转化成了行动（癔症性反意志！），她两片嘴唇紧紧抿着，舌头却发出了那一声脆响。许多年后，同一个症状又发生了第二回，那一回她同样拿定主意要绝对安静。从此这个症状就留了下来。单一的诱因往往不足以使症状固定下来。可是，同一症状一旦伴随某种情感反复出现，就会固定下来，持续存在。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=2) [↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/123.jpg) [↗](https://www.freudedition.net/sites/default/files/handschriften/125.jpg)
 
 <!-- id: freud-nb-18-0017 -->
 
@@ -223,7 +225,7 @@
 > [注] 德语 Ekel 既能说对人的厌恶，也能说食物令人作呕。这里用同一个词把同桌的人和眼前的食物连了起来。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/125.jpg)
 
 <!-- id: freud-nb-18-0018 -->
 
@@ -234,7 +236,7 @@
 布洛伊尔的女病人有一个时期举止像个恐水症患者。催眠中查出了缘故，她有一次冷不防看见一条狗正从她的一个水杯里喝水。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/125.jpg)
 
 <!-- id: freud-nb-18-0019 -->
 
@@ -245,7 +247,7 @@
 失眠和睡眠障碍的症状，也多半找得到极其确切的解释。譬如一个妇人有好几年总要到早晨 6 点钟才能入睡。有很长一段时间，她就睡在生病的丈夫隔壁，丈夫早晨 6 点钟起身。从这个钟点起，她才得安静睡觉。许多年以后，在她患癔症的期间，她又是这个样子。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/125.jpg)
 
 <!-- id: freud-nb-18-0020 -->
 
@@ -256,7 +258,7 @@
 另一个病例是个男子。一个癔症患者 12 年来一直睡得很不好，可他失眠的样子很特别。夏天睡得好极了，冬天却很不好，尤其不好的是 11 月。这同什么事有关系，他一点也不知道。问下来才知道，十二年前的 11 月，他在患白喉的孩子身边一连守了许多夜。说到言语障碍，屡次提到的布洛伊尔的女病人给了我们一个例子。这位病人在病中有很长一段时期只说英语，德语既不会说，也听不懂。这个症状能追溯到发病以前的一件事。她在极其焦虑的状态中想要祈祷，却找不到话。到末了，一篇英语儿童祷词里的几句话浮上了心头。后来病了，她所能支配的就只有英语了。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/125.jpg)
 
 <!-- id: freud-nb-18-0021 -->
 
@@ -269,7 +271,7 @@
 > [注] recht 在这里是“合宜、得当”，又能指“右边的”，Auftreten 可以说一个人的举止，也可以说脚踏下去。联到上文的 rechte Ferse（右脚跟），才听得出“举止得当”里还有右脚如何落地这一层。《癔症研究》重述右脚跟痛的例子时补了一层限制，病人当时已有足痛，恐惧从几处痛中挑出了这一处与话语相合的痛，使它格外持久（GW I，第 248–249 页）。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/125.jpg)
 
 <!-- id: freud-nb-18-0022 -->
 
@@ -282,7 +284,7 @@
 从一系列观察中选出的这几个例子，想来足以说明，普通癔症的现象完全可以用理解创伤性癔症的同一图式来理解。这样，从心理创伤这个意义上说，每一种癔症都可以看作创伤性癔症，每一个现象都由创伤的性质所决定。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/165_0.jpg)
 
 <!-- id: freud-nb-18-0023 -->
 
@@ -293,7 +295,7 @@
 现在还得回答一个问题。我们在催眠中得知的那个诱因，同后来作为癔症的持久症状留下来的那个现象之间，因果联系究竟是哪一种呢？这样的联系可以有好几种。譬如，可以是我们所说的那种典型的诱发关系。一个易患结核病的人膝部受到撞击，随后发生结核性关节炎，这就是单纯的诱发。可是癔症的情形不是这样。还有另一种因果关系，即直接致病的关系。让我们拿异物作个比方。一件异物只要尚未取出，就会作为病因持续产生刺激。原因停止，结果也就停止（Cessante causa cessat effectus）。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/165_0.jpg)
 
 <!-- id: freud-nb-18-0024 -->
 
@@ -304,7 +306,7 @@
 布洛伊尔的观察告诉我们，心理创伤同癔症现象之间的联系，正是末了这一种。布洛伊尔在头一位女病人身上有过这样的经验，设法查出一个症状的诱因，同时就是一项治疗的举措。医生得知一个症状头一回在什么场合出现、由什么所制约的那一刻，也正是这个症状消失的那一刻。譬如一个病人，症状是痛，我们在催眠中追问他这痛是从哪儿来的，他就有一连串记忆涌上心头。要是能使病人回忆得十分鲜明，他就看见事情摆在眼前，同原来一样真切。看得出，病人全然受着一种情感的支配。这时再迫使他把这份情感诉诸言词，你就会看到，随着强烈情感的唤起，疼痛再一次极为鲜明地出现，从此便不再作为持久症状而存在。上面所举的一切例子，经过都是这样。这里还显出一件有趣的事实。对这件事的记忆比对别的事的记忆鲜明得多，伴随着它的情感也大约同亲身经历时一样强。我们得假定，那次心理创伤的确还在这个人身上继续起作用，维持着癔症现象，一旦病人把这段经历诉说出来，创伤的作用便告终止。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/165_0.jpg)
 
 <!-- id: freud-nb-18-0025 -->
 
@@ -315,7 +317,7 @@
 我刚才讲到，照我们的办法在催眠中追问下去，找到了心理创伤，这时就会发现，有关的那段记忆强烈得很不寻常，原有的情感丝毫没有减损。现在的问题是，一件事发生在那么久以前，譬如 10 年或 20 年以前，怎么至今还在支配着这个人？这些记忆怎么不曾耗损、磨灭，怎么没有给忘掉呢？要回答这个问题，我想先谈一谈，我们的表象生活的内容在什么条件下会发生磨损。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/165_0.jpg)
 
 <!-- id: freud-nb-18-0026 -->
 
@@ -330,7 +332,7 @@
 > [注] 前文说女病人读了一封“伤她的心的信”（einen kränkenden Brief）。这里用同根的 Kränkung，既让人想到所受的侮辱，也让人想到忍下这口气留下的伤。弗洛伊德着眼的是同样的侮辱在记忆里留下什么。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/165_0.jpg)
 
 <!-- id: freud-nb-18-0027 -->
 
@@ -341,7 +343,7 @@
 可是我们发现，癔症患者的这些印象都仍带有情感，对它们的记忆也始终鲜明。于是我们看出来，就记忆的磨灭而言，癔症患者那些起了致病作用的记忆是个特例。观察表明，凡是引起了癔症现象的那些诱因，都是未经充分宣泄反应、未能完全消解的心理创伤。因此我们可以说，**癔症患者所苦的，是未经充分宣泄反应的心理创伤。**
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=4) [↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/165_0.jpg) [↗](https://www.freudedition.net/sites/default/files/handschriften/167.jpg)
 
 <!-- id: freud-nb-18-0028 -->
 
@@ -352,7 +354,7 @@
 我们找到了能使记忆起致病作用的两组条件。在第一组里，癔症现象所由来的那些记忆，内容是这样的一些表象。或是创伤太大，神经系统力量不够，用什么办法也消解不了。或是出于社会方面的理由，不可能作出反应（婚姻生活中多么常有这种事）。最后，还有一种可能，当事人干脆拒绝反应，根本不肯对一次心理创伤作出反应。这时，癔症性谵妄的内容常常恰好就是病人在正常状态下竭力排斥、抑制和压制的那一组表象（譬如修女的癔症性谵妄中的渎神言语和性爱内容）。在另一批病例里，运动反应没有发生，缘故却不在心理创伤的内容，而在别的情形。我们极常发现，癔症现象的内容和原因，是一些本身全然微不足道的经历。这些经历之所以具有重大意义，只因它们恰好发生在易感性病态增高的某些关键时刻。譬如，惊吓这种情感正好出现在另一强烈情感持续之际，因而获得了这样的意义。这类状态历时很短，可以说同这个人其余的精神生活隔绝了。在这样一种自我催眠的状态里，心里浮现出一个表象，人便不能像清醒时那样靠联想把它消解掉。对这些现象的长期研究使我们认为，很可能每一例癔症中都有所谓双重意识（Double conscience）的萌芽，而发生这种解离、从而出现异常意识状态的倾向，很可能就是癔症的基本现象。我们拟将这些状态称为“类催眠”状态。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/167.jpg)
 
 <!-- id: freud-nb-18-0029 -->
 
@@ -365,7 +367,7 @@
 > [注] eingeklemmt 有“被夹住、卡住”的意思。上句说有机会再做一回，这里具体指重历那个情境，补上当时未能做完的反应，好让卡住的情感脱开。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/167.jpg)
 
 <!-- id: freud-nb-18-0030 -->
 
@@ -376,4 +378,4 @@
 诸位可别以为，这样一来，癔症的治疗就有了多大的收获。癔症同各种神经症一样，也有它更深一层的原因，正是这些原因使治疗受到一定的限制，往往让人切身感到治疗的局限。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/18-%C3%9Cber-den-psychischen-Mechanismus-hysterischer-Ph%C3%A4nomene-1893.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/167.jpg)

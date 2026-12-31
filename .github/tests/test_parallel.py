@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from build_book import make_summary
+from build_book import GLOSSARY, INDEX, make_summary
 from check_book import Page, check_links, check_paragraphs
 from lacan import read_lacan
 from parallel import annotations, article
@@ -137,17 +137,48 @@ class ReaderTests(unittest.TestCase):
         self.assertEqual(page.count('class="note-block"'), 2)
         self.assertEqual(len(re.findall(r"</div>\s+<!-- gw-figure -->", page)), 2)
 
-    def test_supplement_has_no_original_or_pending_page_label(self):
-        self.pages[ZH] = self.pages[ZH].replace("229,230", "pending")
-        page = article(self.pages, ZH)
-        self.assertNotIn('class="original-block"', page)
-        self.assertNotIn("GW XII, pending", page)
-        self.assertIn('class="translation-block"', page)
+    def test_supplement_requires_a_pair_and_retains_witness_on_both_pages(self):
+        zh = Path("supplement/19/translation/07-Hysterie.md")
+        original = Path("supplement/19/original/07-Hysterie.md")
+        pages = {Path(p): "" for p in ("index.md", "texts/index.md", "supplement/index.md",
+                                      "appendices/index.md", "appendices/bibliography/index.md",
+                                      GLOSSARY.with_name("index.md"), INDEX, "CONTRIBUTING.md", "NOTICE.md")}
+        for path, language in ((zh, "中文"), (original, "Deutsch")):
+            text = manuscript(language).replace("freud-12-07", "freud-nb-07")
+            text = re.sub(r"<!-- gw-pages: [\d,]+ -->", "<!-- gw-pages: pending -->", text)
+            pages[path] = text.replace("<!-- gw-volume: XII -->",
+                "<!-- gw-volume: Nachtragsband -->\n\n> **底本与校订**　[原刊](https://example.org/) · 待校订")
+        missing = pages.copy()
+        del missing[original]
+        with self.assertRaisesRegex(ValueError, "Missing original"):
+            make_summary(missing, {}, {})
+        summary = make_summary(pages, {}, {})
+        self.assertIn(f"[07 · 中文]({zh})\n        - [原文 · Deutsch]({original})", summary)
+        for page in (pages[zh], pages[original]):
+            self.assertIn('class="original-block"', page)
+            self.assertIn('class="translation-block"', page)
+            self.assertIn('class="witness-source"', page)
+            self.assertIn('[原刊](https://example.org/) · 待校订', page)
+            self.assertNotIn('class="gw-pages"', page)
+            self.assertEqual(page.count('id="freud-nb-07-0093"'), 1)
 
     def test_notes_and_personal_comments_are_distinct(self):
         html = annotations('正文\n\n<a id="nb-13-rubric-1"></a>\n\n> [注1] 说明\n\n> <!-- 笔记 -->\n> 随笔')
         self.assertIn('class="note-block">\n\n<a id="nb-13-rubric-1"', html)
         self.assertIn('class="commentary-block">', html)
+
+    def test_supplement_inline_notes_keep_a_distinct_target_per_language(self):
+        pages = {}
+        for path, call in ((ZH, '<a href="#nb-47-note-1">[注1]</a>'), (SOURCE, '[¹](#nb-47-note-1)')):
+            text = self.pages[path].replace('freud-12-07', 'freud-nb-47')
+            pages[path] = text.replace('<a id="ref" href="#note">1</a>',
+                call + '\n\n<a id="nb-47-note-1"></a>\n\n> [1)](#freud-nb-47-0003) 说明')
+        for main, other, prefix in ((ZH, SOURCE, "orig-"), (SOURCE, ZH, "zh-")):
+            page = article(pages, main, other)
+            for language in ("", prefix):
+                anchor = f"nb-{language}47-note-1"
+                self.assertEqual(page.count(f'class="note-block">\n\n<a id="{anchor}"></a>'), 1)
+                self.assertEqual(page.count(f"#{anchor}"), 1)
 
     def test_body_annotations_after_a_continued_note_keep_their_owner(self):
         self.pages[ZH] = self.pages[ZH].replace(
@@ -170,10 +201,12 @@ class ReaderTests(unittest.TestCase):
             self.assertEqual(page.count("> [注] "), 4)
 
     def test_print_has_one_copy_and_keeps_real_note_suffixes(self):
-        pair = ('<h1>译稿</h1>' + ALT + '原题</p><section id="gw-bib-01-ref-1">'
+        witness = '<div class="witness-source">底本与校订</div>'
+        pair = ('<h1>译稿</h1>' + witness + ALT + '原题</p><section id="gw-bib-01-ref-1">'
                 '<a href="#gw-bib-01-ref-1-1">1</a></section>')
-        source = '<h1 id="source">Titel</h1>' + ALT + '译稿</p>duplicate'
+        source = '<h1 id="source">Titel</h1>' + witness + ALT + '译稿</p>duplicate'
         result = combine(pair + START + source + END)
+        self.assertEqual(result.count(witness), 1)
         self.assertIn('<h2 id="source">Titel</h2>', result)
         self.assertNotIn("duplicate", result)
         self.assertIn('href="#gw-bib-01-ref-1"', result)

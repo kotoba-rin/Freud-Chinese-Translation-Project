@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/rezension-von-greve-g-sobre-psicologia-e-psicotherapia-de-ciertos-estados-augustiosos)。底本为原刊。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-43-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 G. 格雷韦。《论某些焦虑状态的心理学和心理治疗》。（1910 年 5 月在布宜诺斯艾利斯美洲国际医学与卫生学大会神经病学分组上的讲演。）
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/43-Besprechung-von-G-Greve-Sobre-psicolog%C3%ADa-y-psicoterapia-de-ciertos-estados-angustiosos-1911.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-102471/images/page-1-202108061747.jpg)
 
 <!-- id: freud-nb-43-0002 -->
 
@@ -29,7 +31,7 @@ G. 格雷韦。《论某些焦虑状态的心理学和心理治疗》。（1910 
 > [注] “青春期的发病诱因”（Pubertätsanlässe der Erkrankung）见于评者的德文转述。括号内格雷韦的西班牙文原话只说经验不足以涵盖学说的全部范围（toda la latitud de sus doctrinas）。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/43-Besprechung-von-G-Greve-Sobre-psicolog%C3%ADa-y-psicoterapia-de-ciertos-estados-angustiosos-1911.pdf#page=1) [↗](../../../sources/nb/43-Besprechung-von-G-Greve-Sobre-psicolog%C3%ADa-y-psicoterapia-de-ciertos-estados-angustiosos-1911.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-102471/images/page-1-202108061747.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-102471/images/page-2-202108061747.jpg)
 
 <!-- id: freud-nb-43-0003 -->
 
@@ -42,7 +44,7 @@ G. 格雷韦。《论某些焦虑状态的心理学和心理治疗》。（1910 
 > [注] 西班牙文说微弱的症状不至使病人丧失在社会上发挥作用的能力（no lo inutilizen para la sociedad）。评者先用 Leistungsfähigkeit 概括，在这段以 Ref.（本评者）起头的插话里又添上 fürs Leben，点明所看重的是应付生活的能力。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/43-Besprechung-von-G-Greve-Sobre-psicolog%C3%ADa-y-psicoterapia-de-ciertos-estados-angustiosos-1911.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-102471/images/page-2-202108061747.jpg)
 
 <!-- id: freud-nb-43-0004 -->
 
@@ -53,4 +55,4 @@ G. 格雷韦。《论某些焦虑状态的心理学和心理治疗》。（1910 
 我们感谢这位远在智利的同行（大概是德国人），感谢他对精神分析的公允评价，也感谢他在异国给精神分析的疗效以出乎我们意料的证实。弗洛伊德。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/43-Besprechung-von-G-Greve-Sobre-psicolog%C3%ADa-y-psicoterapia-de-ciertos-estados-angustiosos-1911.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-102471/images/page-2-202108061747.jpg)

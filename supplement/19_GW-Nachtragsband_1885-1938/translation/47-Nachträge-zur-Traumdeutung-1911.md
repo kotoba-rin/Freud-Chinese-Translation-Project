@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/nachtrage-zur-traumdeutung/reinschrift)。据誊清稿，原刊标年 1911。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-47-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 ## 《释梦》补遗
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//1.png.jpg)
 
 <!-- id: freud-nb-47-0002 -->
 
@@ -27,7 +29,7 @@
 西格蒙德·弗洛伊德著
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//1.png.jpg)
 
 <!-- id: freud-nb-47-0003 -->
 
@@ -38,7 +40,7 @@
 ## a) 梦的象征数例
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//1.png.jpg)
 
 <!-- id: freud-nb-47-0004 -->
 
@@ -49,7 +51,7 @@
 在针对精神分析实践的许多异议中，最令我诧异的，容我这样说，也是最显得无知的，是怀疑梦和无意识中是否存在象征作用。凡是从事精神分析工作的人，都不能放弃关于这种象征作用的假定。至于借助象征来解梦，更是自古已有的做法。不过，我们也乐于承认，鉴于这里的情形纷繁多样，对这种象征作用的论证理当格外严格。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//1.png.jpg)
 
 <!-- id: freud-nb-47-0005 -->
 
@@ -60,7 +62,7 @@
 下面几个例子取自我最近的经验。在我看来，每个例子借助某一特定的象征所得的解释都格外令人信服。这样，梦便获得了一种用别的办法永远不可能有的意义，在做梦者的思想脉络里找到了自己的位置，受分析者本人⟦这时⟧也承认，梦已经解出来了。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//1.png.jpg)
 
 <!-- id: freud-nb-47-0006 -->
 
@@ -71,7 +73,7 @@
 关于技术，我要指出，恰恰遇到梦中的象征性要素时，做梦者往往提不出联想来。单是这种情形就提示我们尝试作象征性的解释。在叙述所选的这几个梦例时，我每次都力求把我自己的介入同病人（即做梦者）独立完成的工作严格区分开来。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//1.png.jpg)
 
 <!-- id: freud-nb-47-0007 -->
 
@@ -82,7 +84,7 @@
 ## 1\) 帽子作为男人（男性生殖器）的象征
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//1.png.jpg)
 
 <!-- id: freud-nb-47-0008 -->
 
@@ -93,7 +95,7 @@
 （一位年轻妇人的梦的片段。她因害怕受到诱惑而患广场恐怖症）
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//1.png.jpg)
 
 <!-- id: freud-nb-47-0009 -->
 
@@ -104,7 +106,7 @@
 “夏天，我在街上散步，戴着一顶样子很奇特的草帽，中间一块向上翘，两边垂下来（说到这里，描述得吞吞吐吐的），而且一边比另一边垂得低。我心情愉快，很有把握，走过一群年轻军官身旁时，我心里想，你们谁也奈何不了我。”
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=1) [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//1.png.jpg) [↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//2.png.jpg)
 
 <!-- id: freud-nb-47-0010 -->
 
@@ -117,7 +119,7 @@
 > [注] 梦里的帽子是 Hut，成语用的是 Haube，字面是“到帽子底下来”。说女人出嫁，把帽子同结婚牵到一起。接下来 Mann 一词也就从“男人”转到了她的“丈夫”。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//2.png.jpg)
 
 <!-- id: freud-nb-47-0011 -->
 
@@ -128,7 +130,7 @@
 值得特别留意的，是做梦的女士听了这番解释以后的举动。她收回自己对帽子的描述，不承认说过两边是垂下来的。我听得太真切了，不至于给她说得动摇，仍坚持她说过。她沉默了一会儿，这才鼓起勇气来问，她丈夫的一只睾丸比另一只垂得低，这是什么意思，是不是男人都这样？至此，帽子上这个古怪的细节也就弄明白了，整个解释她也都接受了。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//2.png.jpg)
 
 <!-- id: freud-nb-47-0012 -->
 
@@ -139,7 +141,7 @@
 这位病人把这个梦讲给我的时候，帽子这一象征我早就知道了。从另外一些不那么明晰的病例中，我自以为还可以推知，帽子也可以代表女性生殖器。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//2.png.jpg)
 
 <!-- id: freud-nb-47-0013 -->
 
@@ -150,7 +152,7 @@
 ## 2\) “小东西”就是生殖器——遭车辗过是性交的象征
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//3.png.jpg)
 
 <!-- id: freud-nb-47-0014 -->
 
@@ -161,7 +163,7 @@
 （同一位患广场恐怖症的女病人的另一个梦）
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//3.png.jpg)
 
 <!-- id: freud-nb-47-0015 -->
 
@@ -174,7 +176,7 @@
 > [注] damit sie allein gehen muss 里的 sie 没有点明是谁。梦末的责问说母亲让小女儿独自走，到了分析里，这句“一个人走”又落在做梦的妇人自己身上。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//3.png.jpg)
 
 <!-- id: freud-nb-47-0016 -->
 
@@ -189,7 +191,7 @@
 > [注] 德语原先叫小女儿 ihre Kleine，用阴性。解释时她先把它说成中性的 das Kleine（小东西），随后又回到 ihre Kleine，把女儿的称呼转用到自己的生殖器上。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=3) [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//3.png.jpg) [↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//4.png.jpg)
 
 <!-- id: freud-nb-47-0017 -->
 
@@ -200,7 +202,7 @@
 “小东西”是（男性或女性）生殖器的象征，这⟦是⟧是施特克尔<a href="#nb-47-note-1">[注1]</a> 提出
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//4.png.jpg)
 
 <!-- id: freud-nb-47-0018 -->
 
@@ -217,7 +219,7 @@
 > [注1](#freud-nb-47-0017) 《释梦论稿》，《精神分析与精神病理学研究年鉴》第一卷，1909 年，第 473 页。——同卷第 475 页还报告过一个梦，帽子正中斜插着一根羽毛，象征那个（阳痿的）男人。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//4.png.jpg)
 
 <!-- id: freud-nb-47-0019 -->
 
@@ -232,7 +234,7 @@
 > [注] 男孩只问一个词 Abgeschnitten?（剪掉啦？），连剪掉了什么也省了。女孩的答话 Nein, immer so g'west 也很短，g'west 是 gewesen 的口语说法。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=4) [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//4.png.jpg) [↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//5.png.jpg)
 
 <!-- id: freud-nb-47-0020 -->
 
@@ -243,7 +245,7 @@
 这么说来，第一个梦里把小东西，即生殖器，支走，同样也关系到阉割的威胁。末了，她怨恨母亲没有把她生作男孩子。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//5.png.jpg)
 
 <!-- id: freud-nb-47-0021 -->
 
@@ -254,7 +256,7 @@
 “遭车辗过”象征性交，假使我们从其他许多来源还没有确切地知道这一点，单凭这个梦是看不明白的。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//5.png.jpg)
 
 <!-- id: freud-nb-47-0022 -->
 
@@ -265,7 +267,7 @@
 ## 3\) 借建筑物、楼梯和竖井表现生殖器
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//5.png.jpg)
 
 <!-- id: freud-nb-47-0023 -->
 
@@ -276,7 +278,7 @@
 （一个受父亲情结抑制的青年的梦）
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//5.png.jpg)
 
 <!-- id: freud-nb-47-0024 -->
 
@@ -287,7 +289,7 @@
 “他同父亲在一个地方散步，那地方准是普拉特公园，因为看得见圆形大厅，前面有一座小些的门廊，上面系着一个系留气球，气球看上去却相当瘪。父亲问他，这一切都是做什么用的。他很诧异，不过还是解释给父亲听了。接着他们走进一座院子，地上摊着一大张⟦Eisenb⟧薄金属片。父亲想从上面给自己撕一大块下来，先朝四周张望，看会不会有人发觉。他告诉父亲，只消同看守说一声，尽管拿就是了。从这个院子里有一道楼梯通到下面一口竖井里，井壁包着软软的衬垫，有点像一把皮面安乐椅。竖井尽头有个挺长的平台，接着又是一口竖井……”
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//5.png.jpg)
 
 <!-- id: freud-nb-47-0025 -->
 
@@ -300,7 +302,7 @@
 > [注] 梦里的气球显得 schlaff（瘪软），梦者随即抱怨自己的阴茎 Schlaffheit（疲软）。这两个说法同出一词。把圆形大厅再细分为臀部、把门廊说成阴囊，是随后弗洛伊德补作的解释。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=5) [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=6)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//5.png.jpg) [↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//6.png.jpg)
 
 <!-- id: freud-nb-47-0026 -->
 
@@ -311,7 +313,7 @@
 地上摊着薄金属片的院子，首先不宜从象征上去领会，它取自父亲做买卖的场所。为了替人保密，我拿“薄金属片”代替了父亲所经营的另一种材料，梦的其余措辞一字没动。做梦的人已经进了父亲的商号，看到那里有些做法很不规矩，利润有很大一部分就靠这些做法，很是愤慨。因此，前述梦思接下去大概是，“（假使我问过他，）他准会像骗顾客一样骗我。”把东西撕下一块来，原是为了表现做买卖不诚实。对此，做梦的人自己还提出了第二种解释，说这指的是手淫。这一点我们早就知道（见《释梦》），也同下面一点十分相合，手淫一事的隐秘是用它的反面来表达的（尽可以公开做）。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=6)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//6.png.jpg)
 
 <!-- id: freud-nb-47-0027 -->
 
@@ -322,7 +324,7 @@
 这样，手淫的活动又同梦里第一场那番发问一样，推到父亲身上去了，也就全不出所料。至于竖井，他根据井壁包有软垫这一点，马上就解释成阴道。往下走，同别处往上走一样，要描写的是在阴道里性交，这一点我根据从别处知道的情形补了进去（参看本《中央杂志》第 1 期）。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=6)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//6.png.jpg)
 
 <!-- id: freud-nb-47-0028 -->
 
@@ -333,7 +335,7 @@
 第一口竖井后面接着一个挺长的平台，再接下去又有一口竖井，这些细节他自己就以个人经历作了解释。有一段时期他有过性交，后来由于种种抑制中断了性交，现在希望借治疗的帮助能够恢复性交。可是梦到末尾就不大清楚了。内行人必定会觉得有理由推测，早在梦的第二个场景中，另一个⟦复杂的⟧主题就已显出影响。就（au⟦s⟧f）这个主题而言，父亲的生意、他的欺骗手段以及以竖井来表现的第一个阴道，都会使人想到同母亲的联系。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=7)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//7.png.jpg)
 
 <!-- id: freud-nb-47-0029 -->
 
@@ -344,7 +346,7 @@
 总的说来，这个梦属于并不少见的那一类“传记式的”梦，做梦的人用连续叙事的形式，把自己的性生活作一番概述。（参看《释梦》第二版第 249 页的例子。）人们多么常用建筑物、地点、风景来象征（w⟦o⟧urden）身体，尤其一次又一次地象征生殖器，这个题目真值得写一篇综合性的论著，举出许多例子来说明。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=7)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//7.png.jpg)
 
 <!-- id: freud-nb-47-0030 -->
 
@@ -355,7 +357,7 @@
 ## b) 几种比较少见的梦的表现方式
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=7)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//7.png.jpg)
 
 <!-- id: freud-nb-47-0031 -->
 
@@ -366,7 +368,7 @@
 我曾举出“对可表现性的考虑”，作为影响梦的形成的一个因素。梦者把一个思想改换形式，直至化为一幅视觉图像，在这方面显示出特殊的本领，分析家单凭猜测很少能望其项背。因此，梦者既是这类表现的创造者，倘能凭直觉说出它们的意义，分析家也就很满意了。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=7)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//7.png.jpg)
 
 <!-- id: freud-nb-47-0032 -->
 
@@ -377,7 +379,7 @@
 1\) 一位女病人讲了个梦，里面所有出场的人物都⟦那么⟧特别高大。她补充说，“这就是说，讲的一定是我幼年时候的一件事，因为那时候在我看来，大人自然个个都那么高大得出奇。”她自己那小小的身影，在这个梦的内容里并没有出现。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=7)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//7.png.jpg)
 
 <!-- id: freud-nb-47-0033 -->
 
@@ -388,7 +390,7 @@
 在另一些梦里，把事情挪到童年去，又有别的表达办法，即把时间⟦¿¿¿¿ ⟧译成空间。有关的人物和场面，在眼前仿佛远远地处在一条长路的尽头⟦,⟧，或者就像是透过倒拿的观剧镜看到的那样。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=7) [↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=8)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//7.png.jpg) [↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//8.png.jpg)
 
 <!-- id: freud-nb-47-0034 -->
 
@@ -399,7 +401,7 @@
 2\) 一个男子在清醒生活中说起话来爱用抽象而不确定的说法，此外倒是颇有机智。他在一定的前后联系中梦见，自己走进一个火车站，恰好有一列火车到站。可是接着竟是<u>站台向停着的火车靠拢</u>，把实际的过程荒唐地倒了过来。这个细节也无非是个指示，提醒人们，梦内容中另有某个要素应当颠倒过来。分析同一个梦，又引出关于⟦儿童⟧图画书的记忆，书里画着些头朝下倒立、用两手走路的男人。值得注意的是，恰恰在由被压抑的同性恋冲动所促发的梦中，尤其常需借助颠倒这一手法。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=8)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//8.png.jpg)
 
 <!-- id: freud-nb-47-0035 -->
 
@@ -412,4 +414,4 @@
 > [注] 这幅字谜要把汽车（Automobil）只读出开头的 Auto-，再把亲吻那一幕读成情欲（Erotismus），才拼得出梦者自己说的 Autoerotismus。Onkel 是对叔伯、舅舅等的称谓，原文未指明是哪一边的亲属。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/47-Nachtr%C3%A4ge-zur-Traumdeutung-1911.pdf#page=8)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-16104/images//8.png.jpg)

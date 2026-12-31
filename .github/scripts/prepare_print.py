@@ -26,6 +26,9 @@ def combine(html):
             raise ValueError("Missing original or translation in print layout")
         preface = original.split(ALT, 1)[0]
         preface = preface.replace("<h1 ", "<h2 ", 1).replace("</h1>", "</h2>", 1)
+        # Both entry points carry the same witness and editorial status.
+        preface = re.sub(r'<div class="witness-source">.*?</div>',
+                         lambda m: "" if m[0] in before else m[0], preface, flags=re.S)
         output.extend((before, preface, after.split("</p>", 1)[1]))
         previous = following
     output.append(previous)

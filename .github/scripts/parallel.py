@@ -39,6 +39,9 @@ def annotations(text):
     """A note may continue across multiple quoted paragraphs, then return to prose."""
     def wrap(match):
         quote = match[0]
+        # The witness and its editorial status remain visible with notes hidden.
+        if quote.startswith(("> **底本与校订**", "> <strong>底本与校订</strong>")):
+            return f'<div class="witness-source">\n\n{quote}\n\n</div>\n'
         kind = "commentary" if quote.startswith("> <!-- 笔记 -->") else "note"
         return f'<div class="{kind}-block">\n\n{quote}\n\n</div>\n'
 
@@ -50,7 +53,13 @@ def secondary_text(text, source, dest, prefix, aliases):
     # aliases and note continuations on the second side of the page.
     def local(match):
         start, anchor = match.groups()
-        return start + (prefix if anchor in aliases else "") + anchor
+        if anchor not in aliases:
+            return match[0]
+        # Inline supplement notes are grouped with their nb- anchor by QUOTES
+        # and by the reader's reciprocal-link lookup in both languages.
+        if anchor.startswith("nb-"):
+            return start + "nb-" + prefix + anchor[3:]
+        return start + prefix + anchor
 
     text = re.sub(r'(<a id="|href="#|\]\(#)([\w-]+)', local, text)
 
@@ -111,7 +120,7 @@ def citation(volume, pages):
 
 
 def article(pages, path, other=None, backlinks=None, seminars=None):
-    """Build either public entry point. The supplement has Chinese text only."""
+    """Render a chapter from the selected language's entry point."""
     header, primary = split_article(pages[path], path)
     language = escape(field(header, "source-language"))
     volume = field(header, "gw-volume")

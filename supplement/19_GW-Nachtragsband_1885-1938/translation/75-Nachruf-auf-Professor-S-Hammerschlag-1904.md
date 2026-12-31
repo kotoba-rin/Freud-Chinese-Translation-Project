@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/professor-s-hammerschlag/druckschrift-0)。只录 Freud 的引文。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-75-0001 -->
 
 <!-- gw-pages: pending -->
@@ -18,4 +20,4 @@
 > [注] 先写老师心里的 Funken（火花）发光，到年老才熄灭（erlosch）。写学生时换成泉水，热情的泉源（Quellen der Begeisterung）本来就藏在年轻人心里，老师借宗教课把它们引出来，让水越过界限。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/75-Nachruf-auf-Professor-S-Hammerschlag-1904.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-48781/images/page-1-202201251732.jpg)

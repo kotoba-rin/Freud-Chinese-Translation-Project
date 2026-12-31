@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[美国国会图书馆](https://www.loc.gov/item/mss3999000511/)。美国国会图书馆藏 1938 年 6 月 14 日德文回信打字副本，仅录回信。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-94-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 尊敬的先生，
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/94-Brief-an-Israel-Cohen-1938.pdf#page=1)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-020:30:0003/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-94-0002 -->
 
@@ -29,7 +31,7 @@
 > [注] 科恩 6 月 13 日的英文来信请弗洛伊德审阅并签署一份给阿根廷犹太人的文稿，涉及为难民等募款。回信在德语中嵌入这句英语，指科恩希望他担任的发言角色。现存同页的来信副本没有这几个字。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/94-Brief-an-Israel-Cohen-1938.pdf#page=1) [↗](../../../sources/nb/94-Brief-an-Israel-Cohen-1938.pdf#page=2)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-020:30:0003/full/pct:50/0/default.jpg) [↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-020:30:0004/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-94-0003 -->
 
@@ -40,7 +42,7 @@
 至为敬重您的
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/94-Brief-an-Israel-Cohen-1938.pdf#page=2)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-020:30:0004/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-94-0004 -->
 
@@ -51,7 +53,7 @@
 弗洛伊德
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/94-Brief-an-Israel-Cohen-1938.pdf#page=2)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-020:30:0004/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-94-0005 -->
 
@@ -62,4 +64,4 @@
 1938 年 6 月 14 日。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/94-Brief-an-Israel-Cohen-1938.pdf#page=2)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-020:30:0004/full/pct:50/0/default.jpg)

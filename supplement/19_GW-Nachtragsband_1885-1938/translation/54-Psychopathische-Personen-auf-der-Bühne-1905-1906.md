@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/psychopathische-personen-auf-der-buhne/manuskript)。据德文手稿。目录刊年为 1942，文件名采用成文年份。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-54-0001 -->
 
 <!-- gw-pages: pending -->
@@ -18,7 +20,7 @@
 > [注] 作者把 Schauspiel（戏剧）拆写成 Schau-Spiel。前半截应着 Zuschauen（观看），后半截接到孩子的 Spiel（游戏）。连写法都把观看的人拉到了游戏里。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-1_3.jpg)
 
 <!-- id: freud-nb-54-0002 -->
 
@@ -31,7 +33,7 @@
 > [注] 这里单说 ein Spiel。上段用这个词把成人看戏同孩子游戏连起来，这一回又借“只是一场游戏”把观众同亲赴险境的英雄分开。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-1_3.jpg)
 
 <!-- id: freud-nb-54-0003 -->
 
@@ -44,7 +46,7 @@
 > [注] Bock 是公山羊，Sündenbock 把 Sünden-（罪）加在同一个词前面。两词并排，一面提到祭神所用的羊，一面把代人承受罪责的意思带进来。作者由此说到反抗神的英雄如何受苦。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=1) [↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-1_3.jpg) [↗](https://www.freudedition.net/sites/default/files/handschriften/page-2_0.jpg)
 
 <!-- id: freud-nb-54-0004 -->
 
@@ -57,7 +59,7 @@
 > [注] 同一个 leiden（受苦）在这里出现了三次。先是拿 Leiden（痛苦）作题材，再说不可叫听众自己 leiden，随后添上 mit-（一同）成了 Mitleiden（同情、一道受苦）。正因为听众跟着受苦，才有了补偿的问题。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-2_0.jpg)
 
 <!-- id: freud-nb-54-0005 -->
 
@@ -68,7 +70,7 @@
 不过，这种痛苦很快就限于心灵的痛苦了。身体受苦时，身体感觉也随之改变，心灵的一切享受转眼就告终了。凡知道这一点的人，都不愿意身体受苦。生病的人只有一个愿望，恢复健康，摆脱这种状态。让医生快来，让药快来，让幻想的游戏不再受抑制吧。正是这种游戏使我们习惯于甚至从自己的痛苦中汲取享受。一旦观众把自己放在身体有病的人的地位上，他在自己身上就找不到一丝享受，也找不到一点从事心理活动的能力了。因此，身体有病的人在舞台上只能当道具，不能做主人公。除非患病状态具有某些特殊的心理侧面，使心理工作仍有可能进行，像《菲罗克忒忒斯》里病人的孤苦无依，或那些写肺痨的戏里病人的绝望。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-2_0.jpg)
 
 <!-- id: freud-nb-54-0006 -->
 
@@ -79,7 +81,7 @@
 人对心灵痛苦的认识，主要是同遭受这种痛苦时的处境连在一起的。因此，戏剧需要一个情节，让痛苦从中产生，开场就得把观众引入这一情节。有些戏，如《埃阿斯》《菲罗克忒忒斯》，一开场就把现成的心灵痛苦摆出来，这只是表面上的例外。题材既为大家所熟悉，希腊戏剧的幕可以说总是演到半中间才拉开的。要穷尽这种情节所需的条件，并不困难。情节中必须有冲突，必须包含意志的奋争和阻力。最先也是最出色地满足了这个条件的，是同神圣力量的斗争。已经说过了，这种悲剧具有反抗性，诗人和听众都站在反叛者一边。后来，人们越少指望神圣力量，人间的秩序便越显得重要。人们看得越来越清楚，得让这秩序对痛苦负责。这样一来，接下去的斗争就是英雄同人类社会共同体的斗争，也就是市民悲剧。满足这条件的另一种方式，是人与人之间的斗争，也就是性格悲剧。它具备竞赛所能激起的一切兴奋。让这种斗争在摆脱了人间制度约束的出众人物之间展开，对它很有好处。说到底，它得有一个以上的英雄。这两种情形当然尽可结合起来。英雄同制度作斗争，而制度又体现于性格刚强的人物身上。纯粹的性格悲剧少了反抗这个享受的源泉。在社会剧里，譬如在易卜生笔下，这个源泉又同在古希腊大作家那些写国王的戏里一样，强劲地涌现出来了。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=2) [↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-2_0.jpg) [↗](https://www.freudedition.net/sites/default/files/handschriften/page-33_0.jpg)
 
 <!-- id: freud-nb-54-0007 -->
 
@@ -92,7 +94,7 @@
 > [注] 前面把戏剧冲突所在称作 Kampfplatz（战场），这里把战场移进主人公心里。“主人公的覆灭”和“一股冲动的覆灭”在德文里共用一个 Untergang（覆灭），换掉的只是覆灭者。落到心理剧中，这就叫 Verzicht（放弃）。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-33_0.jpg)
 
 <!-- id: freud-nb-54-0008 -->
 
@@ -103,7 +105,7 @@
 我们要跟着感受、又要从中汲取快感的痛苦，根源在于冲突。倘若发生冲突的，不再是两股意识程度大致相同的冲动，而是一股有意识的（bw）冲动与一股受压抑的冲动，那么戏剧的可能性就更多了，心理剧也就变成了⟦神经症的⟧精神病理剧。⟦这类现代戏剧的第一部是《哈姆雷特》。⟧在这里，获得享受的条件是观众本人也患有神经症。因为只有在他那里，把受压抑的冲动揭露出来，而且可以说是有意识地承认它，才会给人带来快感，才不至于只引起反感。⟦因为他在解除压抑时，⟧在没有神经症的人那里，这样做只会引起反感，使他准备重复压抑这一行动。因为在他那里，压抑已然奏效，单凭⟦auf⟧一次压抑所耗费的力量，就已足以同那股被压抑的冲动完全抗衡。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-33_0.jpg)
 
 <!-- id: freud-nb-54-0009 -->
 
@@ -114,7 +116,7 @@
 在神经症患者那里，压抑正在失效，处于不稳定状态，不断需要新的耗费，而承认那股冲动便可省去这种耗费。只有在他那里才存在这样一场可以成为戏剧题材的斗争。不过，即使在他那里，剧作家在使他享受解脱之乐的同时，也会激起抵抗。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-33_0.jpg)
 
 <!-- id: freud-nb-54-0010 -->
 
@@ -127,7 +129,7 @@
 > [注] 前半句用 seinen Verstand verlieren，通常只听作“失去理智”。后半句 hat keinen zu verlieren 把“失去”当真，仿佛理智是一件得先有才能丢掉的东西。这句引语让观众很难再以自己从不失态为荣。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-44.jpg)
 
 <!-- id: freud-nb-54-0011 -->
 
@@ -138,7 +140,7 @@
 也许就因为没有留心这三个条件，才有那么多别的精神病态人物，在舞台上同在生活中一样派不上用场。一个患神经症的人，倘使把业已形成的冲突带到我们面前，我们就无法洞察这一冲突。反过来，要是我们熟悉他的冲突，我们就忘了他是个病人，正如他自己一旦认清了这冲突，病也就好了一样。剧作家的任务想来是要使我们也得上同一种病。要做到这一点，最好让我们跟着他一道经历发病的过程。特别是在我们本来还没有那种压抑、须先让它产生的地方，这样做就成了必要。就舞台上运用神经症这一点说，这比《哈姆雷特》又进了一步。倘使呈现在我们面前的是一种业已形成、我们又不熟悉的神经症，我们就会同在生活中一样，喊人去请医生，认为这人物上不得舞台。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-44.jpg)
 
 <!-- id: freud-nb-54-0012 -->
 
@@ -151,7 +153,7 @@
 > [注] 赫尔曼·巴尔（Hermann Bahr）的剧名是 Die Andere。此处跟在 bei 后面，阴性形式随格变化，写成 Der Anderen。见[维也纳大学巴尔戏剧书目](https://bahr.univie.ac.at/bibliografie/49644)。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-44.jpg)
 
 <!-- id: freud-nb-54-0013 -->
 
@@ -162,4 +164,4 @@
 大体说来，舞台上运用性格异常的人物，限度何在，或许只取决于观众在神经症方面的不稳定程度，以及剧作家避开抵抗、使人获得前快感的本领。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/54-Psychopathische-Personen-auf-der-B%C3%BChne-1905-1906.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/page-44.jpg)

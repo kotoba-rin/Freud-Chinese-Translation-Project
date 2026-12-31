@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Internet Archive](https://archive.org/details/freud-1950-aus-den-anfaengen)。据 1950 年德文书信集第 39 封信（第 151–156 页）。随信保留该版编者注 7 条，篇内连编为 1–7，原页注号另存。补遗卷的节选界限待核。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-34-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 1896 年 1 月 1 日
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=1)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n162/mode/1up)
 
 <!-- id: freud-nb-34-0002 -->
 
@@ -27,7 +29,7 @@
 我亲爱的威廉！
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=1)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n162/mode/1up)
 
 <!-- id: freud-nb-34-0003 -->
 
@@ -38,7 +40,7 @@
 新年里头一刻闲暇是你的，我要隔着这几公里路同你握握手，告诉你，从你家里和书斋里传来的最新消息把我乐成什么样了。你有了儿子<a href="#freud-nb-34-0021">[注1]</a>——有了他，也就有了再添孩子的指望——从前我既不肯向你承认，也不肯向自己承认，少了他你会有多大的缺憾。那时，
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=1)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n162/mode/1up)
 
 <!-- id: freud-nb-34-0004 -->
 
@@ -49,7 +51,7 @@
 连指望有他都还为时尚早呢。……
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=1)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n162/mode/1up)
 
 <!-- id: freud-nb-34-0021 -->
 
@@ -63,7 +65,7 @@
 > [注1](#freud-nb-34-0003) 〔1950 年版编者注〕罗伯特·威廉。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=1)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n162/mode/1up)
 
 <!-- id: freud-nb-34-0005 -->
 
@@ -76,7 +78,7 @@
 > [注] 据这封信的 1950 年版编者注，所附的是《手稿 K》。同版第 156 页另起标题《防御性神经症》，副题“圣诞童话”（Weihnachtsmärchen）。下文所谓癔症、强迫性神经症和偏执狂的几部分，都在谈这份稿子。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=2)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n163/mode/1up)
 
 <!-- id: freud-nb-34-0022 -->
 
@@ -90,7 +92,7 @@
 > [注2](#freud-nb-34-0005) 〔1950 年版编者注〕参看下文刊出的手稿（第 156 页起）。这份手稿有一部分内容与《再论防御性神经精神病》一文相同，该文发表于 1896 年《神经病学中央杂志》第 10 期。（《全集》第 I 卷。）
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=2)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n163/mode/1up)
 
 <!-- id: freud-nb-34-0006 -->
 
@@ -101,7 +103,7 @@
 你关于偏头痛的意见<a href="#freud-nb-34-0023">[注3]</a>给了我一个想法。照它推下去，我的 φψω 理论就全得改写，这可是我眼下不敢冒的险。不过，我还是要试着说个大概。<a href="#freud-nb-34-0024">[注4]</a>
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=2)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n163/mode/1up)
 
 <!-- id: freud-nb-34-0023 -->
 
@@ -115,7 +117,7 @@
 > [注3](#freud-nb-34-0006) 〔1950 年版编者注〕未保存下来。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=2)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n163/mode/1up)
 
 <!-- id: freud-nb-34-0024 -->
 
@@ -129,7 +131,7 @@
 > [注4](#freud-nb-34-0006) 〔1950 年版编者注〕以下所说的涉及《心理学草稿》，见第 379 页及后续各页。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=2)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n163/mode/1up)
 
 <!-- id: freud-nb-34-0007 -->
 
@@ -142,7 +144,7 @@
 > [注] 信中把 übertragen（传递）和 anregen（激起活动）分开说。φ 向 ω 传递的是质，ω 则只使 ψ 活动起来。所谓“指路”，是说 ψ 里已有能量，知觉只指示它往哪里去。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=2) [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=3)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n163/mode/1up) [↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n164/mode/1up)
 
 <!-- id: freud-nb-34-0008 -->
 
@@ -153,7 +155,7 @@
 照这样推想，知觉过程本身就会包含意识，只有在被意识到**以后**，才会发生进一步的心理作用。ψ 过程本身则是无意识的。它们通过与排出过程和知觉过程相联结（言语联想），才在事后获得一种次级的、人为的意识。我在另一种表述中不得不假定有一个 ω 的排出，这里便无须作此假定了。幻觉一向难以解释。按现在的看法，幻觉中的兴奋不再是回退到 ψ，而只是回退到 ω。防御规则只适用于 ψ 过程，对知觉不适用，这一点今天也容易懂得多了。次级意识的滞后，使我们得以简明地描述神经症过程（原文如此！）。我也摆脱了那个讨厌的问题，φ 兴奋（感觉刺激）的强度，有多少传给了 ψ 神经元？答复是，直接传去的一点也没有。ψ 中的量（Q）全看知觉神经元（wN）在多大程度上支配着 ψ 中自由的注意。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=3) [↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=4)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n164/mode/1up) [↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n165/mode/1up)
 
 <!-- id: freud-nb-34-0009 -->
 
@@ -164,7 +166,7 @@
 新假定同下面的情形也更加相合。客观的感觉刺激是那么微小，照恒定原则，很难从这个来源推导出意志的力量来。可是，感觉根本不把量（Q）带到 ψ 去，ψ 的能量来自各器官的传导。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=4)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n165/mode/1up)
 
 <!-- id: freud-nb-34-0010 -->
 
@@ -175,7 +177,7 @@
 要说明性神经症中的压抑，我得假定有不快的释放。我也是从一种冲突来理解这种释放的。器官传来的纯粹是量，这种传导同有意识的感觉在 ψ 中**激起**的过程发生了冲突。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=4)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n165/mode/1up)
 
 <!-- id: freud-nb-34-0011 -->
 
@@ -186,7 +188,7 @@
 就你所研究的那一方面而言，由此还可推知一种可能。器官中可以存在某些刺激状态，它们不自发地引起感觉（但必定表现出对按压的敏感），却能以反射的方式，即通过影响平衡，引起来自其他神经元中枢的种种障碍。因为，一想到神经元或神经元中枢相互束缚，也就很容易想到，运动性排出的各种症状，性质可以迥然不同。<a href="#freud-nb-34-0025">[注5]</a>随意动作既能解除心理紧张，便很可能取决于量（Q）的传递。此外还有一种快感的排出，抽动之类。我给自己的解释是，量（Q）并没有传到运动中枢去，倒是那里的量游离出来了，也许是因为同它配成一对的感觉中枢里起束缚作用的量（Q）减少了。这大概就是我们找了很久的“随意运动同痉挛性运动”之间的区别。同时，我们也就有了一条路，可以用来解释一组躯体的
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=4)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n165/mode/1up)
 
 <!-- id: freud-nb-34-0012 -->
 
@@ -197,7 +199,7 @@
 伴随现象，例如癔症中的这类现象。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=5)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n166/mode/1up)
 
 <!-- id: freud-nb-34-0025 -->
 
@@ -211,7 +213,7 @@
 > [注5](#freud-nb-34-0011) 〔1950 年版编者注〕对《草稿》中所述观点的这些修改值得注意。它们重新表述了知觉刺激同内部刺激的区别，为后来提出有意识的心理过程同无意识的（未受压抑的）心理过程的对立作了准备，从而指向弗洛伊德后来才阐发完整的心理结构观。这些观点在《释梦》第 7 章得到直接的发展。这里略加提示的关于幻觉的见解，在那里几乎原样重述了一遍。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=4)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n165/mode/1up)
 
 <!-- id: freud-nb-34-0013 -->
 
@@ -222,7 +224,7 @@
 向 ψ 传递的过程虽纯属量的传递，却有一种情形能引起意识的注意，那就是量（Q）的传导满足了产生痛的条件。这些条件的要点大概在于，累加停止，量在一段时间内连续流入 ψ。于是，某些知觉神经元受到过度投注，给人以不快的感觉，还使注意固定在这一点上。“神经痛性改变”可以这样来设想，一个器官送来的量（Q）增加到超过某一限度，直至累加停止，知觉神经元受到过度投注，自由的 ψ 能量受到牵制。你看，这样我们就谈到偏头痛了。它的条件大概是，鼻内有些区域处于你用肉眼就认得出的那种刺激状态。多余的量在到达 ψ 以前，会分散到皮质下的好几条通路上。一旦到达了 ψ，量（Q）便源源不断地闯进 ψ，依照注意规则，自由的 ψ 能量就向迸发的地点流去。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=5)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n166/mode/1up)
 
 <!-- id: freud-nb-34-0014 -->
 
@@ -233,7 +235,7 @@
 现在要问，鼻内器官的刺激状态可能从哪里来呢？<a href="#freud-nb-34-0026">[注6]</a>这里很容易有这样一种看法，就嗅觉刺激而言，施奈德膜是司质的器官，海绵体则是与它分开的司量器官。正如你所想的，也正如我们从花上所知道的，气味物质是性代谢的分解产物。它们作为刺激，会对这两种器官都起作用。来月经和发生别的性过程时，身体会产生较大量（Q）的这类物质，也就是较大量的这类刺激。还得判定，它们究竟是随呼出的气流，还是经由血管对鼻内器官起作用。大概是后一种情形，因为在偏头痛发作前并没有主观的嗅觉。因此，借助海绵体，
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=5)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n166/mode/1up)
 
 <!-- id: freud-nb-34-0015 -->
 
@@ -244,7 +246,7 @@
 鼻子可以说是探知了**内部**的嗅觉刺激，就像借助施奈德膜探知外部刺激一样。鼻子倒会受自己身体的害了。这样，发偏头痛的两条途径，一是自发，一是由气味、由人体的毒物引起，就等同起来了，它们的作用也随时可以相加。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=6)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n167/mode/1up)
 
 <!-- id: freud-nb-34-0026 -->
 
@@ -258,7 +260,7 @@
 > [注6](#freud-nb-34-0014) 〔1950 年版编者注〕以下这些想法，写下来显然是为了在弗洛伊德和弗利斯各自研究的领域之间架一座桥。这些想法在弗洛伊德假说的进一步发展中没有起作用。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=5)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n166/mode/1up)
 
 <!-- id: freud-nb-34-0016 -->
 
@@ -269,7 +271,7 @@
 这样说来，鼻内司量的器官的肿胀，或可看作感觉器官对较强内部刺激的一种适应，类似真正的（司质的）感觉器官那里的睁大眼睛、调节焦距、侧耳细听之类。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=6)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n167/mode/1up)
 
 <!-- id: freud-nb-34-0017 -->
 
@@ -280,7 +282,7 @@
 把这种看法应用于偏头痛的其他起因以及类似偏头痛的状态，也许不太难。不过，我还看不出该怎样做。无论如何，更要紧的还是就主要的问题来检验一下。<a href="#freud-nb-34-0027">[注7]</a>
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=6)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n167/mode/1up)
 
 <!-- id: freud-nb-34-0027 -->
 
@@ -294,7 +296,7 @@
 > [注7](#freud-nb-34-0017) 〔1950 年版编者注〕见弗洛伊德关于偏头痛的讨论，第 125 页。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=6)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n167/mode/1up)
 
 <!-- id: freud-nb-34-0018 -->
 
@@ -305,7 +307,7 @@
 这样一来，医学上许许多多含混不清的古老观念就有了生气，也有了立得住脚的根据。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=6)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n167/mode/1up)
 
 <!-- id: freud-nb-34-0019 -->
 
@@ -316,7 +318,7 @@
 好了，就说到这里吧！祝你 1896 年新年好！快给我写上几句，告诉我母子俩好不好。你想得到，玛尔塔对这一切有多关心。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=6)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n167/mode/1up)
 
 <!-- id: freud-nb-34-0020 -->
 
@@ -327,4 +329,4 @@
 你的　西格蒙德
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/34-Auszug-aus-dem-Brief-an-Wilhelm-Flie%C3%9F-vom-1-Januar-1896.pdf#page=6)
+[↗](https://archive.org/details/freud-1950-aus-den-anfaengen/page/n167/mode/1up)

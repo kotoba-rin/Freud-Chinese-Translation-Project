@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/prof-dr-s-freud-wien/druckschrift)。底本为原刊引信。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-85-0001 -->
 
 <!-- gw-pages: pending -->
@@ -20,4 +22,4 @@
 > [注] 刊本作 persona ingrata, wenn nicht ingratissima。拉丁语 ingrata 后面紧跟它的最高级 ingratissima，自嘲又加深一层。前文刚说有“让文明世界侧耳听的特权”（Vorrecht auf das Ohr der Kulturwelt），这里连这点也反着说。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/85-Auszug-eines-Briefs-an-Georg-Fuchs-1931.pdf#page=1) [↗](../../../sources/nb/85-Auszug-eines-Briefs-an-Georg-Fuchs-1931.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/fuchs_1931_zuchthaeusler_seite_3.jpg) [↗](https://www.freudedition.net/sites/default/files/handschriften/fuchs_1931_zuchthaeusler_seite_4.jpg)

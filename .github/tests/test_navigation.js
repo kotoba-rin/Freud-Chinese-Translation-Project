@@ -20,14 +20,16 @@ assert.equal(search("GW XII 第 7 篇")[0].title, "诡异");
 assert.equal(search("第十二卷")[0].href, "texts/gw-12.html");
 assert.equal(search("GW III")[0].href, "texts/gw-02.html");
 assert(search("GW I").every(entry => entry.volume === "01"));
-assert.equal(search("补遗卷 44")[0].prefix, "freud-nb-44");
+assert.deepEqual(search("补遗卷 44").map(entry => entry.kind), ["translation", "original"]);
+assert(search("补遗卷 44").every(entry => entry.prefix === "freud-nb-44"));
 assert.equal(search("Studienreise nach Paris")[0].prefix, "freud-nb-01");
+assert.equal(search("Studienreise nach Paris")[0].kind, "original");
 assert.equal(core.normalize("Ätiologie · Unbewußte"), "atiologieunbewusste");
 assert.equal(search("GW XII Uber die Psychogenese")[0].prefix, "freud-12-08");
 const direct = directTargets("Freud–12–7–3");
 assert.deepEqual(direct.map(entry => entry.kind), ["translation", "original"]);
 assert(direct[0].href.endsWith("/translation/07-Das-Unheimliche-1919.html#freud-12-07-0003"));
-assert.equal(directTargets("freud-nb-1-1").length, 1);
+assert.deepEqual(directTargets("freud-nb-1-1").map(entry => entry.kind), ["translation", "original"]);
 assert.equal(directTargets("gw-ed-1-1").length, 2);
 assert.equal(directTargets("gw-bib-1-1").length, 2);
 assert.deepEqual(search("freud-12-07-9999"), []);
@@ -51,9 +53,8 @@ assert.deepEqual(cited.filter(entry => entry.direct).map(entry => entry.kind), [
 assert(cited.slice(2).includes(denial));
 assert(!denial.direct && !denial.href.includes("#"));
 const manuscript = search("freud-nb-33-0026");
-assert.equal(manuscript[0].kind, "translation");
-assert(manuscript.slice(1).some(entry => entry.kind === "card"));
-assert(!manuscript.some(entry => entry.kind === "original"));
+assert.deepEqual(manuscript.slice(0, 2).map(entry => entry.kind), ["translation", "original"]);
+assert(manuscript.slice(2).some(entry => entry.kind === "card"));
 assert(search("gw-bib-08-0286").some(entry => entry.kind === "card"));
 
 // Match the index against rendered anchors, not just the min/max of each chapter.

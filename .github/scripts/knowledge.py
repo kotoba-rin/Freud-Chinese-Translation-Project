@@ -1,4 +1,4 @@
-"""Publish the verified knowledge cards without requiring local supplement originals."""
+"""Publish knowledge cards with links to the matching original and translation."""
 
 import json
 import re
@@ -40,8 +40,6 @@ def target(href, key, pages):
         raise ValueError(f"Invalid knowledge link: {href}")
     chapter = Path(path[3:])
     if chapter not in pages:
-        if chapter.match("supplement/*/original/*.md") and key.startswith("freud-nb-"):
-            return None
         raise ValueError(f"Missing published chapter: {href}")
     # This check runs on manuscripts, before the reader creates HTML anchors.
     if not any(f"<!-- {name}: {key} -->" in pages[chapter] for name in ("id", "gw-alias")):

@@ -2,7 +2,7 @@
 
 [项目首页](../README.md) · [术语总表](../术语表/弗洛伊德全集术语表.md) · [文本出处](../README.md#gw-sources) · [德语文本校对参考](../README.md#gw-collation) · [编者序与附录](../appendices/README.md) · [分卷书目](../appendices/bibliography/README.md)
 
-点击原文篇名可读原文，点击中文篇名可读译稿。GW 第 I–XVII 卷按各卷卷末目录排列，共 194 篇。第 II、III 卷合刊，卷内序号从 01 起。编者序、书目和索引不占作品序号。[补遗卷译稿](../supplement/README.md)另列目录。
+点击原文篇名可读原文，点击中文篇名可读译稿。GW 第 I–XVII 卷按各卷卷末目录排列，共 194 篇。第 II、III 卷合刊，卷内序号从 01 起。编者序、书目和索引不占作品序号。[补遗卷原文与译稿](../supplement/README.md)另列目录。
 
 语种按 GW 刊本标注。原稿语言、译者和初刊情况见第 VIII 卷第 23 篇及非德文各篇的“项目编者注”。篇首的 Imago 链接可查影印对照页，所据印次及补页情况见[版本说明](../appendices/README.md#gw-editions)。
 

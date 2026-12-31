@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/xii-ubersicht-der-ubertragungsneurosen/manuskript)、[Lacanian Works 影印本](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19150728FreudAphylogenicphantasyGerman.PDF.pdf)。手稿共 23 页。第 20、21 页由另一种德文影印补入，排除另附书信与整理者说明。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-53-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 ## XII　移情神经症概览
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-1.jpg)
 
 <!-- id: freud-nb-53-0002 -->
 
@@ -27,7 +29,7 @@
 ## 准备
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-1.jpg)
 
 <!-- id: freud-nb-53-0003 -->
 
@@ -38,7 +40,7 @@
 在详细研究之后，试着概括移情神经症的特征，划清它与其他神经症的界限，逐项比较各个因素。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-1.jpg)
 
 <!-- id: freud-nb-53-0004 -->
 
@@ -51,7 +53,7 @@
 > [注] 草稿列这三类时简写作 Angsthy、Konvhy 和 Zw。后文同一组排成系列时又写作 Angsthy、Konv.hy 和 Z。单个 Z 在那一列中仍指这里第三类。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-1.jpg)
 
 <!-- id: freud-nb-53-0005 -->
 
@@ -62,7 +64,7 @@
 a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vbw）两个系统的交界处。压抑在于撤回或拒绝给予前意识的（vbw）投注，并由某种反投注加以保障。在强迫性神经症的后期阶段，压抑移至前意识（Vbw）与意识（Bw）的交界处。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-1.jpg)
 
 <!-- id: freud-nb-53-0006 -->
 
@@ -73,7 +75,7 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 下文将谈到，在下一组神经症中，压抑在心理地形学上所处的位置有所不同，压抑的概念也就扩展为分裂的概念。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-1.jpg)
 
 <!-- id: freud-nb-53-0007 -->
 
@@ -84,7 +86,7 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 不可过分强调地形学的观点，以至于认为压抑会截断两个系统之间的一切往来。因此，更为重要的问题在于这道屏障究竟设在哪些要素上。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-1.jpg)
 
 <!-- id: freud-nb-53-0008 -->
 
@@ -95,7 +97,7 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 压抑是否奏效与压抑过程是否告一段落，二者的联系在于，压抑一旦失败，就不得不继续努力。压抑的成效因这 3 种神经症的类型而异，在同一种神经症的不同阶段也有所不同。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-1.jpg)
 
 <!-- id: freud-nb-53-0009 -->
 
@@ -106,7 +108,7 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 在焦虑性癔症中，压抑的成效最小，所能做到的仅是阻止前意识的（vbw）和（有意识的，bw）代表形成。后来，一个替代性的代表取代了那个引起反感的代表，成为前意识的（vbw）和有意识的（bw）。最后，直到恐怖症形成时，压抑才达到目的，即借助重大的舍弃和广泛的逃避尝试，抑制不快情感。⟦Z⟧压抑的意图总是避免不快。代表的命运只是这个过程的一个征象。把所要防御的过程分解为表象和情感（代表和量的因素），表面看来是从描述的角度、而非从系统的角度所作的区分。之所以能这样分解，恰恰是因为压抑在于拒绝给予词表象，亦即由于压抑在地形学上的特点。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=1) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-1.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-4.jpg)
 
 <!-- id: freud-nb-53-0010 -->
 
@@ -117,7 +119,7 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 在强迫性神经症中，压抑起初完全成功，却不持久，压抑过程就更未告结束。在最初奏效的阶段之后，压抑还要经历两个阶段。前一个阶段（第二次压抑，强迫表象的形成，同强迫表象的斗争）同焦虑性癔症一样，仅以另一代表替代原有的代表。后一个（第三次压抑的）阶段同恐怖症相应，使人作出种种舍弃，受到种种限制。所不同的是，这一阶段运用的是逻辑手段。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-4.jpg)
 
 <!-- id: freud-nb-53-0011 -->
 
@@ -128,7 +130,7 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 与此相反，在转换性癔症中，压抑从一开始就完全奏效，代价却是强烈的替代形成。每一次压抑过程也都结束得较为彻底。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-4.jpg)
 
 <!-- id: freud-nb-53-0012 -->
 
@@ -139,7 +141,7 @@ a) 在这 3 种类型中，压抑都发生在无意识（ubw）与前意识（vb
 b) ⟦替代形成和症状形成。⟧反投注
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-4.jpg)
 
 <!-- id: freud-nb-53-0013 -->
 
@@ -150,7 +152,7 @@ b) ⟦替代形成和症状形成。⟧反投注
 在焦虑性癔症中，起初没有反投注，纯粹是一种逃避尝试。随后，反投注就集中到替代表象上，尤其在第三阶段，集中到这个表象的周围，以便从那里通过警觉和注意，确保不快的释放受到控制。反投注代表前意识（vbw）在这一过程中所起的作用，即神经症所需的耗费。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-4.jpg)
 
 <!-- id: freud-nb-53-0014 -->
 
@@ -161,7 +163,7 @@ b) ⟦替代形成和症状形成。⟧反投注
 在强迫性神经症中，一开始就得防御一股具有两歧性的驱力，最初的压抑得以成功，完全有赖于反投注。随后，反投注凭借两歧性促成反向形成。到了第三阶段，它提供强迫表象所特有的注意，并承担逻辑工作。因此，第 2、第 3 阶段全同焦虑性癔症一样。差别在第 1 阶段。反投注在焦虑性癔症中不起任何作用，在强迫性神经症中却承担了全部工作。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=2) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-4.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-3.jpg)
 
 <!-- id: freud-nb-53-0015 -->
 
@@ -172,7 +174,7 @@ b) ⟦替代形成和症状形成。⟧反投注
 反投注总是为压抑提供保障，对应于前意识（Vbw）所起的作用。癔症中的压抑之所以能如此奏效，是因为反投注一开始就力求同驱力投注相遇，同它达成妥协，并决定选择哪一个代表。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-3.jpg)
 
 <!-- id: freud-nb-53-0016 -->
 
@@ -183,7 +185,7 @@ b) ⟦替代形成和症状形成。⟧反投注
 c) 替代形成和症状形成
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-3.jpg)
 
 <!-- id: freud-nb-53-0017 -->
 
@@ -194,7 +196,7 @@ c) 替代形成和症状形成
 与被压抑物的重现、压抑的失败相应。有一段时间还须区分替代形成与症状形成，后来二者便合而为一。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-3.jpg)
 
 <!-- id: freud-nb-53-0018 -->
 
@@ -205,7 +207,7 @@ c) 替代形成和症状形成
 在转换性癔症中最完全，替代＝症状，再没有什么可分的了。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-3.jpg)
 
 <!-- id: freud-nb-53-0019 -->
 
@@ -216,7 +218,7 @@ c) 替代形成和症状形成
 焦虑性癔症也一样，替代形成使被压抑物的首次重现成为可能。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-3.jpg)
 
 <!-- id: freud-nb-53-0020 -->
 
@@ -229,7 +231,7 @@ c) 替代形成和症状形成
 > [注] 这段须对读两个方向相反的分词。前面的 Verdrgend 是草稿简写，指实行压抑的一方（das Verdrängende）。后面的 des verdrängten 则指遭到压抑的东西。前者提供最初的替代形成物，后者在后来的症状里重现。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-3.jpg)
 
 <!-- id: freud-nb-53-0021 -->
 
@@ -240,7 +242,7 @@ c) 替代形成和症状形成
 我们从症状形成入手研究。症状的形成总是与被压抑物的重现同时发生，所借助的是退行和构成素质的种种固着。一般规律是，退行一直退到固着点，被压抑物便从那里强行重现。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-3.jpg)
 
 <!-- id: freud-nb-53-0022 -->
 
@@ -251,7 +253,7 @@ c) 替代形成和症状形成
 d) 与性机能的关系
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-3.jpg)
 
 <!-- id: freud-nb-53-0023 -->
 
@@ -262,7 +264,7 @@ d) 与性机能的关系
 在这一点上，仍可断言，被压抑的驱力冲动总是属于性生活的力比多冲动。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-3.jpg)
 
 <!-- id: freud-nb-53-0024 -->
 
@@ -275,7 +277,7 @@ d) 与性机能的关系
 > [注] Nichtkönnen 和 Nichtwollen 把“不＋能”“不＋想要”各写成了一个名词。下句的“后者”（das letztere）只承接“不愿”，到末句才重新说“不能”。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-2.jpg)
 
 <!-- id: freud-nb-53-0025 -->
 
@@ -286,7 +288,7 @@ d) 与性机能的关系
 有两个因素使这个基本事实变得不那么分明了。第一，常有这样的假象，仿佛压抑是两股冲动之间的冲突引起的，而两者都有力比多的性质。只要想到其中一股冲动合乎自我的要求，在冲突中可以求助于来自自我的压抑，这个疑难就解决了。第二，在被压抑的意向中，既可见力比多意向，也可见自我意向。神经症持续已久、发展至较晚阶段时，这种情形尤其常见，也格外明显。后一种情形是这样产生的。被压抑的力比多冲动试图借道某一自我意向来实现自身。它曾把自己的一个成分借给这个意向，如今又将能量转移给它，结果使它也一同受到压抑。这种情形的波及范围可以很广。上述命题的普遍有效性并不因此受到改变。由此也就不难理解，为什么要从神经症的初始阶段获得认识。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=4)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-2.jpg)
 
 <!-- id: freud-nb-53-0026 -->
 
@@ -297,7 +299,7 @@ d) 与性机能的关系
 在癔症和强迫性神经症中，很明显，压抑针对的是⟦das⟧性机能的最后形式，性机能在这个形式中代表着生殖的要求。这一点又以转换性癔症最为清楚，因为没有其他因素使情形复杂化。强迫性神经症却先有退行。不过，不可夸大这种关系，尤其不可因此以为，要等力比多到了这个阶段，压抑才开始起作用。恰恰相反，正是强迫性神经症表明，压抑是一个普遍的过程，并不依赖于力比多，因为在这里，它所针对的是一个先行阶段。同样，从发展的过程也可以看到，压抑还被用来防御倒错冲动。压抑在这里成功，在别处却不成功，何以如此？这同力比多意向的性质有关，这些意向极易相互替代，以致正常意向受到压抑时，倒错意向就得到加强，反之亦然。压抑同退行以及驱力的其他命运一样，都会被调动起来，用以抵御性机能的要求。压抑与性机能的关系仅此而已。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=4) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-2.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-5.jpg)
 
 <!-- id: freud-nb-53-0027 -->
 
@@ -308,7 +310,7 @@ d) 与性机能的关系
 在焦虑性癔症中，与性机能的关系不那么清楚，理由在讨论焦虑时已经显露出来。焦虑性癔症似乎包括这样一些病例，性驱力的要求被视为过强，因而像危险一样受到防御。就力比多组织而言，并无特殊条件。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=5)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-5.jpg)
 
 <!-- id: freud-nb-53-0028 -->
 
@@ -321,7 +323,7 @@ e) 退行。这是最引人关注的一个因素，也是驱力的一种命运�
 f) 退行背后还藏着固着和素质的问题。大体上可以说，退行一直退到一个固着点，或在自我发展中，或在力比多发展中，这个固着点就代表素质。因此，素质是最具决定意义的因素，神经症选择正是通过它来决定的。这一点值得详加考察。固着的发生，是因为一个发展阶段的特征表现得太强，或者也许持续得太久，不能毫无剩余地过渡到下一阶段。至于固着究竟在于什么，在于哪些
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=5) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=6)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-5.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-6.jpg)
 
 <!-- id: freud-nb-53-0029 -->
 
@@ -332,7 +334,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 变化，最好还是不要指望对此有更清楚的认识。不过，关于固着的起源，倒可以略作说明。这种固着可以完全是生来就带有的，也可以由早年的印象造成，最后还可以是这两个因素共同起作用的结果。我们越发有理由这样想，因为可以断言，这两种因素其实无处不在。一方面，一切素质都已在孩子的体质里具备，另一方面，极多的孩子又同样经受了那些起作用的印象。因此，问题在于两种因素各占多大比重，二者的结合能否产生效力。既然谁也无意否认体质因素，精神分析（ΨA）就有责任为幼儿早期的后天获得争取其应有的地位。不过，在强迫性神经症中，对体质因素的认识，远比在转换性癔症中对偶然因素的认识清楚，这一点必须承认。两种因素在具体情形中各占多大比重，仍有疑问。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=7)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-7.jpg)
 
 <!-- id: freud-nb-53-0030 -->
 
@@ -345,7 +347,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 > [注] 这里的 Erwerbung（后天获得）在两代之间换了主语。按这篇草稿的设想，祖先亲历所得，到了后代就作为 ererbte Disposition（遗传下来的素质）出现。下文又把后代自身的经历算进去。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=7)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-7.jpg)
 
 <!-- id: freud-nb-53-0031 -->
 
@@ -356,7 +358,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 由经历形成素质的过程，偏偏到了我们所研究的这位神经症患者身上就会终止呢？或者说，难道这个人能给他的后代造成素质，自己却不能获得素质吗？他自己也能获得素质，这倒像是必不可少的补充。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=8)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-8.jpg)
 
 <!-- id: freud-nb-53-0032 -->
 
@@ -367,7 +369,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 种系发生的素质在多大程度上能有助于理解神经症，目前尚难判断。为此还须将考察范围扩大到移情神经症这一狭小领域之外。在这篇概览中，原本也无从充分考察移情神经症最重要的区别性特征。正因为各类移情神经症都具有这一特征，它才不引人注意。只有将自恋性神经症也纳入考察，这一特征才会在对照中显现出来。⟦它就在于⟧⟦把对象保持住。关系⟧⟦自我同对象的关系⟧一旦这样扩大视野，自我与对象的关系就会居于突出地位。我们就会看出，保持住对象是各类移情神经症的共同特征，也正是它们区别于其他神经症之处。这里不妨先做一点准备。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=8)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-8.jpg)
 
 <!-- id: freud-nb-53-0033 -->
 
@@ -380,7 +382,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 > [注] 前面写扩大视野（Vergrößerg des Horizontes），这里接着说想象能打开远景（Blick in die Ferne）。作者随即为下文的推演划了界限，称它们是 ungesicherte Dinge（尚无确证的事）。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=8)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-8.jpg)
 
 <!-- id: freud-nb-53-0034 -->
 
@@ -391,7 +393,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 我们还有理由假定，神经症也必定要给
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=8)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-8.jpg)
 
 <!-- id: freud-nb-53-0035 -->
 
@@ -402,7 +404,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 人的心灵发展史作证。我想我在那篇论文里（《论两条原则》）已经表明，我们有理由认为，人的性意向所经历的发展，同自我意向所经历的不同。主要的理由是，前者有好长一段时间可以用自体性欲的方式得到满足，自我意向却一开始就离不了对象，因而也离不了现实。人的性生活怎样发展，我们相信自己已经知道了个大概（《性学三论》）。人的自我，也就是说，自我保存的种种机能和从这些机能派生出来的构成物，它们的发展就难看透些。据我所知，利用精神分析的（ψα）经验作这种尝试的，只有费伦齐一人。假如能从别的途径获知自我的发展史，借此理解神经症，我们的任务当然会容易得多。如今我们却不得不反过来从神经症推究自我的发展史。这样做，给人的印象是，力比多的发展史所重复的，是比自我的发展史所重复的古老得多的一段发展。前者也许重复着脊椎动物这一支系的情形，后者却有赖于人类这个种的历史。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=9)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-9.jpg)
 
 <!-- id: freud-nb-53-0036 -->
 
@@ -413,7 +415,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 现在有这样一个系列，可以由此引出种种意义深远的思考。只要把精神神经症（Ψ 神经症，并不限于移情神经症）按它们通常在个人一生中出现的时间排列起来，就有了这个系列。最早的是几乎不需要什么先决条件的焦虑性癔症，接着是转换性癔症（约从 4 岁起），再晚一些，到了青春期前（9—10 岁），儿童就会发生强迫性神经症。童年没有自恋性神经症。在这一组里，典型的早发性痴呆是青春期的病，偏执狂多在接近成熟的年龄发病，忧郁症—躁狂也接近这一时期，更确切的时间则无法确定。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=9) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=10)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-9.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-10.jpg)
 
 <!-- id: freud-nb-53-0037 -->
 
@@ -424,7 +426,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 由此得到的系列依次是焦虑性癔症、转换性癔症、强迫性神经症、早发性痴呆、偏执狂、忧郁症—躁狂。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=10)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-10.jpg)
 
 <!-- id: freud-nb-53-0038 -->
 
@@ -435,7 +437,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 这些疾患的固着素质，看来也排成一个系列，不过方向恰好相反。⟦明显⟧特别是在考虑力比多的素质时。这样说来，神经症出现得越晚，它就一定要退回到越早的力比多阶段。不过，这一点只在大体上成立。毫无疑问，转换性癔症针对的是生殖器的首要地位，强迫性神经症针对的是先行的施虐阶段，3 种移情神经症所针对的都是已经完成了的力比多发展。自恋性神经症却回溯到发现对象以前的阶段，早发性痴呆退行到自体性欲，偏执狂退行到自恋的同性恋对象选择，忧郁症的基础则是对对象的自恋性认同。与这一规律不符之处，一是早发性痴呆无疑比偏执狂出现得早，虽然它的力比多素质可以追溯到更早的时候，二是忧郁症和躁狂无法在这一时间系列中确切定位。所以，虽说确实存在着这样一个
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=10)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-10.jpg)
 
 <!-- id: freud-nb-53-0039 -->
 
@@ -446,7 +448,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 精神神经症（ΨN）出现的时间系列，我们却不能坚持说，它只由力比多的发展决定。这一说法在多大范围内成立，我们就该在多大范围内强调两者之间的反向关系。我们还知道，随着年龄的增长，癔症或强迫性神经症可以转为早发性痴呆，反向的转变却从未发生。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=11)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-11.jpg)
 
 <!-- id: freud-nb-53-0040 -->
 
@@ -457,7 +459,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 不过，还可以排出另一个种系发生的系列来，方向确实同神经症的时间系列一致。只是说来话很长，还得容许其间有好些假设的环节。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=11)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-11.jpg)
 
 <!-- id: freud-nb-53-0041 -->
 
@@ -470,7 +472,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 > [注] 此处据手稿第 11 页读作 Von Dr Wittels。关于太初乐园的设想归在他名下，后面以冰期困苦说明文化发展的一步才引到费伦齐。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=11)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-11.jpg)
 
 <!-- id: freud-nb-53-0042 -->
 
@@ -481,7 +483,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 让我们接着费伦齐的思路，在使人易患焦虑性癔症、转换性癔症和强迫性神经症的这 3 种素质中，⟦看出，⟧辨认出向某些阶段的退行。从冰期开始到冰期结束，整个人类都不得不经历这些阶段。这样说来，当时人人都是如此，今天却只有一部分人，由于遗传的禀赋和后天的新获得，才是这个样子。两幅图景当然不可能完全重合，因为神经症所包含的，比退行所带来的还多。神经症也表现了对这种退行的抗拒，是远古的遗存与文化发展所提出的新要求之间的一种妥协。这一点差别，想必会在强迫性神经症中表现得最为鲜明，没有哪一种别的神经症像它这样处处带着内部对立的标记。不过，被压抑物在神经症中占多大优势，神经症就必定在多大程度上再现远古的图景。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=11) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=12)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-11.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-12.jpg)
 
 <!-- id: freud-nb-53-0043 -->
 
@@ -494,7 +496,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 > [注] 作者起初把 Sehnsuchtangst（出于渴念的焦虑）放在前面，从不获满足说到危险感。按此处种系发生的设想，次序倒过来，先是外来危险引起 Realangst（现实焦虑），再用对付外来危险的办法去对付未获满足的力比多。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=12) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=13) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=14)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-12.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-13.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-14.jpg)
 
 <!-- id: freud-nb-53-0044 -->
 
@@ -505,7 +507,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 2) 艰苦的日子延续下去，生存受到威胁的原始人就不免要陷入自我保存同生殖欲望的冲突，大多数典型的癔症病例里所表现的正是这种冲突。食物不够，容不得人群扩大，每个人的力量也不足以把那么多无助的小生命养活下来。要杀掉已经生下来的孩子，一定会遭到爱的抵抗，尤其是自恋的母亲们出于爱所作的抵抗。这样，限制生殖就成了社会义务。不导致生儿育女的种种倒错的满足，躲过了这道禁令，这就促成了某种退行，退回到确立生殖器的首要地位以前的力比多阶段。这种限制，亦即禁欲，对女人想必比对较少顾虑性交后果的男人更为严酷。这整个情境显然符合转换性癔症的条件。从它的症状我们推断，当人迫于无法克服的困苦，给自己下了禁止生殖的命令时，还没有言语，因而还没有把前意识（Vbw）系统建立在无意识（Ubw）之上。此后，有这种素质的人，特别是女人，在那些要把生殖器机能排除在外的禁令的影响下，就退行到转换性癔症，而早年引起过强烈兴奋的印象却正催逼着她去运用生殖器。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=14) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=15)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-14.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-15.jpg)
 
 <!-- id: freud-nb-53-0045 -->
 
@@ -516,7 +518,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 3) 进一步的发展很容易构拟出来。它主要涉及男人。他学会了节省力比多，学会了借退行到较早的阶段来降低性活动的层次，运用才智对他就占了首要地位。他学会了探索，多少懂得了这个同他为敌的世界，并且靠发明初步取得了对它的支配。他的发展以精力充沛为特征，他创出了最初的语言，必定把这些新获得的本领看得极为重要。语言对他说来是巫术，他自己的思想在他看来无所不能，他比照着自我来理解世界。这正是万物有灵论的世界观和它的巫术技术的时代。他有力量为那么多别的无助的人保障生活，作为自己的酬劳，他就擅自取得了对他们的无限统治权。他本人就体现了最初的两条规定，他本人不可侵犯，他处置女人的权利不容争夺。这个时期到末了，人类已分成一个个群体，每一群都由一个强壮、聪明而残暴的男子以父亲的身份统治着。我们根据民族心理学的考察，认为原始人群的原父有自私、好妒而不顾一切的性情。这种性情也许并非起初就有，而是在严酷的冰期中，为适应困境而逐渐形成的。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=15) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=16)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-15.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-16.jpg)
 
 <!-- id: freud-nb-53-0046 -->
 
@@ -527,7 +529,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 人类这一阶段的特征，如今由⟦人类¿⟧强迫性神经症重现出来，其中一部分却是从反面重现的，因为神经症同时也以反向形成表现了对这种重现的抗拒。对思维的过分强调，在⟦作为⟧强迫中重新出现的巨大能量，思想的全能，这些特征都原样未变。可是，面对那些想取爱情生活而代之的粗暴冲动，后来的发展引起了抵抗，人开始倾向于确立不可违犯的律令。这种抵抗从力比多冲突出发，最终使个体的生命力陷于瘫痪，只留下那些已移置到琐事上的冲动，以强迫的形式继续存在。这样，最有利于文化发展的这一类型的人，在重现时就毁在爱情生活的要求上了。正如原父这个了不起的类型本身，后来作为神灵而重现的，在现实中毁在他自己造成的家庭关系上一样。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=16)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-16.jpg)
 
 <!-- id: freud-nb-53-0047 -->
 
@@ -538,7 +540,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 4) 费伦齐曾预见一项计划，要“把神经症的各个退行类型同人类种系史的各个阶段协调起来”。在实现这项计划的过程中，我们或许已推进到这一步，还不至于误入过于大胆的思辨。不过，对于接下来那些出现较晚的自恋性神经症，若无以下假定相助，我们便无从建立任何联系。我们假定，这些神经症的素质由第二代获得，这一代的发展将人类文化引向了一个新阶段。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=16) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=17)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-16.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-18.jpg)
 
 <!-- id: freud-nb-53-0048 -->
 
@@ -551,7 +553,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 > [注] 草稿里的 T u. T. 指《图腾与禁忌》。该书说父亲将逐渐长大的儿子赶走（die heranwachsenden Söhne vertreibt，GW IX，第 171 页）。这里另拟一种情形，先用 ihrer Mannheit beraubt 委婉带过，下一段才明说 Kastration（阉割）。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=17)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-18.jpg)
 
 <!-- id: freud-nb-53-0049 -->
 
@@ -562,7 +564,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 那个远古时代阉割的后果，我们大概可以设想为力比多的熄灭和个人发展的停顿。早发性痴呆所重现的似乎就是这样一种状态。特别是在它采取青春型痴呆这一形式时，病人放弃了每一个爱的对象，一切升华都倒退了，回到了自体性欲。⟦Ver⟧患病的青年表现得仿佛受过阉割。甚至⟦自⟧实际的自我阉割，在这种疾患中也并不罕见。这种病其余的特征，言语的改变和幻觉的风暴，却不可以列入种系发生的图景，因为它们相当于自愈的尝试，相当于重新获得对象的种种努力。在病象中，这些努力有一阵子几乎比那些退化现象还要引人注目。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=17)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-18.jpg)
 
 <!-- id: freud-nb-53-0050 -->
 
@@ -573,7 +575,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 对于儿子们受这样处置的假定，连带着有一个问题要顺便回答一下。原父们要是这样把儿子们打发掉了，又从哪里找人来接替自己呢？阿特金森早就指明了门径。他强调，只有年长的儿子们才须怕父亲一味地迫害他们，至于最小的儿子，把情形简化来说，⟦大概⟧由于母亲替他求情，尤其是由于父亲上了年纪⟦和那⟧，需要人帮忙，就有希望逃过这一劫，做父亲的继承人。在紧接着出现的那一种社会形态里，幼子所享的这点优待给彻底取消了，代之以长子的特权。但在神话和童话中，它还保存得十分分明。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=18)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-17.jpg)
 
 <!-- id: freud-nb-53-0051 -->
 
@@ -584,7 +586,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 5) 下一次转变只能是，受到威胁的儿子们逃走了，躲过了阉割，学会了彼此结盟，共同担起生存的斗争。这种共同生活势必催生出社会感情来，它可以建立在同性恋的性满足上。人们寻求已久的同性恋的遗传素质，极可能就在于这一阶段的生活状态遗传了下来。不过，在这里从同性恋升华出来的社会感情，却成了人类永远享有的财富，成了后来一切社会的基础。显然，偏执狂又使这一阶段的状态重现了。说得确切些，偏执狂防御的就是这种状态的重现。在偏执狂中，总会出现秘密同盟，迫害者也占有极其重要的地位。偏执狂企图防御那曾是兄弟组织的基础的同性恋，这一来，就不得不把患病的人从社会中赶出去，毁掉他在社会方面的种种升华。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=18) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=19)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-17.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-19.jpg)
 
 <!-- id: freud-nb-53-0052 -->
 
@@ -597,7 +599,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 > [注] umkehrender Richtung 所说的颠倒要看两次欢庆各为什么。在作者所设想的兄弟氏族中，兄弟们先为父亲的死欢庆，随后又为他的死哀悼。仪式里先为神的死哀悼，欢庆的却是神的复活。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=19) [↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=20)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-19.jpg) [↗](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19150728FreudAphylogenicphantasyGerman.PDF.pdf#page=24)
 
 <!-- id: freud-nb-53-0053 -->
 
@@ -608,7 +610,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 对原父的哀悼（um ⟦über⟧）出自对他的认同。我们已经指出，这种认同正是忧郁症机制的条件。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=20)
+[↗](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19150728FreudAphylogenicphantasyGerman.PDF.pdf#page=24)
 
 <!-- id: freud-nb-53-0054 -->
 
@@ -621,7 +623,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 > [注] Kulturerwerb 把“文化”和“获得”连成一词。前面说人类经受冰期和父亲压迫时“获得”（erworben）的是患病素质，到这里又把这种说法移到神经症本身。末句仍把这两组平行关系称作有待检验的比附。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=20)
+[↗](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19150728FreudAphylogenicphantasyGerman.PDF.pdf#page=24)
 
 <!-- id: freud-nb-53-0055 -->
 
@@ -632,7 +634,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 现在该考虑一系列反对意见了。这些意见提醒我们，不要过高估计上述追溯所得的结果。首先，谁都会马上想到，第二系列的素质，第二代的那些素质，只有男子（作为儿子）才能获得，可是，女人也同样会患早发性痴呆、偏执狂和忧郁症。远古时代，女人所处的生活条件比今天还有更多差别。其次，这些素质还带有第一系列的素质所没有的一个困难。看来，获得它们的条件恰恰排除了遗传。显而易见，遭到阉割和恐吓的儿子们不能生育，因而也就不能把他们的素质传下去（早发性痴呆）。可是，被赶出去、以同性恋相结合的儿子们，他们的心理（ψ）状态也同样不可能影响后来的世代，因为只要他们还没有战胜父亲，他们就作为家族中不能生育的旁支，断绝了后嗣。可要是他们终于取得了这个胜利，那也只是一代人的经历，不能认为它曾按这里所必需的那样，重演过无数遍。⟦如何⟧
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=21)
+[↗](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19150728FreudAphylogenicphantasyGerman.PDF.pdf#page=25)
 
 <!-- id: freud-nb-53-0056 -->
 
@@ -643,7 +645,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 可以想见，在这样幽暗的领域里，倒也不愁找不到解答。这个困难同先前提过的一个问题⟦zu St⟧根本就是一回事。冰期的残暴父亲又是怎样有了后继者的呢？他毕竟不像照他的样子造出来的神那样长生不死。在这里，我们又想到了那个后来做了父亲的小儿子，他自己固然没遭到阉割，可是他知道那些
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=21)
+[↗](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19150728FreudAphylogenicphantasyGerman.PDF.pdf#page=25)
 
 <!-- id: freud-nb-53-0057 -->
 
@@ -654,7 +656,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 哥哥的遭遇，也怕自己遭到同一命运。他一定也受过诱惑，想学他的哥哥中比较幸运的那些人，逃走，放弃女人。这样，除了那批因不能生育而中断了世系的男子以外，就始终还有另一批男子，一代接着一代，亲身经历男性的种种命运，能把这些命运作为素质遗传下去。要点仍然成立，对他来说，父亲的压迫代替了时世的困苦。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=22)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-20.jpg)
 
 <!-- id: freud-nb-53-0058 -->
 
@@ -665,7 +667,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 战胜父亲这件事，在实现以前，想必曾有无数代人筹划过它，幻想过它。由父亲的压迫所造成的那些素质怎样扩展到女人身上，看来困难还要大些。在那些远古时代，女人的命运给一层特别浓重的黑暗遮住了。这里也许有我们还不曾认识的生活情形起作用。不过，只须提醒一句，我们可别忘了人的双性性，就能免去最大的困难。这样，女人便能把男人获得的素质承接过来，在自己身上也表现出来。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=22)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-20.jpg)
 
 <!-- id: freud-nb-53-0059 -->
 
@@ -678,7 +680,7 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 > [注] 开讲冰期以前，作者已请读者容他让批判暂时退到幻想（Phantasie）之后。此处用“科学幻想”（wissensch. Phantasien）回扣那句话，并限定这些答辩的效力，它们至多解除了荒谬之讥。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=22)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-20.jpg)
 
 <!-- id: freud-nb-53-0060 -->
 
@@ -689,4 +691,4 @@ f) 退行背后还藏着固着和素质的问题。大体上可以说，退行�
 体质会按某个也许由规律决定的比例，在新一代的个体身上重新出现，因同当下的要求相冲突而使这些人患上神经症。后天还可以有新的获得，还有我们所不知道的影响在起作用。总的说来，我们对这一种系发生因素的认识还处在开端，远未到达终点。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/53-XII-%C3%9Cbersicht-der-%C3%9Cbertragungsneurosen-1915.pdf#page=23)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-26532/images/page-22.jpg)

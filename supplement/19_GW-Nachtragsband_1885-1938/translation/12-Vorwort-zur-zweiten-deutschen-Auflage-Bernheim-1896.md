@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Internet Archive](https://archive.org/details/bernheim-1896-suggestion)。伯恩海姆德译本第二版，取弗洛伊德署名的序。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-12-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 ## 德文第二版序
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/12-Vorwort-zur-zweiten-deutschen-Auflage-Bernheim-1896.pdf#page=1)
+[↗](https://archive.org/details/bernheim-1896-suggestion/page/n6/mode/1up)
 
 <!-- id: freud-nb-12-0002 -->
 
@@ -27,7 +29,7 @@
 本书德文第一版附有一篇译者序，今天已经没有重印的必要了。伯恩海姆的《暗示》译本问世时所遇到的学术界的情形，今天已经彻底改观。怀疑催眠现象是否确有其事的声音已经沉寂下去。当年凡认为这一领域的现象意义重大、值得认真研究的神经病理学家，都免不了遭到排斥，如今这种情形也已消失。有这个转变，出力不小的恰恰是这本书，它为催眠术的科学研究所作的辩护，既有说服力，又能打动人，实在无以复加。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/12-Vorwort-zur-zweiten-deutschen-Auflage-Bernheim-1896.pdf#page=1)
+[↗](https://archive.org/details/bernheim-1896-suggestion/page/n6/mode/1up)
 
 <!-- id: freud-nb-12-0003 -->
 
@@ -38,7 +40,7 @@
 应德国读者的需要，要把这位南锡医生的这部奠基之作再出一版的时候，编者和出版人征得作者的同意，决定把书里只载有病历和治愈经过的几章删去。他们心里很清楚，伯恩海姆这部著作的长处恰恰不在这里。随后蒙 M. 卡哈内博士好意，代我担负起修订新版的工作，使它的文字同最新的法文版相合。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/12-Vorwort-zur-zweiten-deutschen-Auflage-Bernheim-1896.pdf#page=1)
+[↗](https://archive.org/details/bernheim-1896-suggestion/page/n6/mode/1up)
 
 <!-- id: freud-nb-12-0004 -->
 
@@ -51,7 +53,7 @@
 > [注] 这里特地用 das Gelingen der Suggestion（暗示的奏效）解释 Suggerirung。第一版序言另有 Suggerirbarkeit（可暗示性），指人容易接受暗示的程度。这里问的是，施加影响的种种方式中，暗示为什么在一定条件下能起作用。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/12-Vorwort-zur-zweiten-deutschen-Auflage-Bernheim-1896.pdf#page=1) [↗](../../../sources/nb/12-Vorwort-zur-zweiten-deutschen-Auflage-Bernheim-1896.pdf#page=2)
+[↗](https://archive.org/details/bernheim-1896-suggestion/page/n6/mode/1up) [↗](https://archive.org/details/bernheim-1896-suggestion/page/n7/mode/1up)
 
 <!-- id: freud-nb-12-0005 -->
 
@@ -62,4 +64,4 @@
 1896 年 6 月，维也纳。　西格蒙德·弗洛伊德博士。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/12-Vorwort-zur-zweiten-deutschen-Auflage-Bernheim-1896.pdf#page=2)
+[↗](https://archive.org/details/bernheim-1896-suggestion/page/n7/mode/1up)

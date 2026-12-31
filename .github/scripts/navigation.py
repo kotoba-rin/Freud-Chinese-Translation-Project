@@ -28,10 +28,6 @@ def write_index(pages, summary, build, knowledge=None):
 
     volumes = {path.stem[3:]: title.split(" · ")[0] for path, title in headings.items()
                if path.match("texts/gw-*.md")}
-    # Supplement originals stay local. Their published catalogue supplies the full titles.
-    supplement = dict(re.findall(
-        r'<a id="nb-(\d+)"></a>\d+ \| ([^|\n]+) \|', pages[Path("supplement/index.md")]
-    ))
     entries = []
     titles = {}
     for path, title in headings.items():
@@ -58,7 +54,6 @@ def write_index(pages, summary, build, knowledge=None):
             titles.setdefault(prefix, []).append(entry["title"])
             if prefix.startswith("freud-nb-"):
                 entry["context"] = "补遗卷"
-                entry["aliases"] = [supplement.get(prefix[-2:], path.stem)]
             else:
                 volume = prefix.split("-")[1] if prefix.startswith("freud-") else prefix[-2:]
                 part = {"bib": "书目附记", "ed": "编者序"}.get(prefix.split("-")[1], f"第 {prefix[-2:]} 篇")

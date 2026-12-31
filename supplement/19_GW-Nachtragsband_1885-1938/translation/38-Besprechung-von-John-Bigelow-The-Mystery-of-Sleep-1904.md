@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/rezension-von-bigelow-john-1903-mystery-sleep/druckschrift)。底本为原刊。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-38-0001 -->
 
 <!-- gw-pages: pending -->
@@ -18,7 +20,7 @@
 > [注] 比格洛说睡着时最容易受神的影响（der göttliche Einfluß）。评者也承认深睡中有活动在继续，却把 göttlich（神性的）换成带引号的 dämonisch（魔性的）。末句借用对方的口吻，评说的是无意识的活动。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/38-Besprechung-von-John-Bigelow-The-Mystery-of-Sleep-1904.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-27254/images/page-1-202108011007.jpg)
 
 <!-- id: freud-nb-38-0002 -->
 
@@ -29,4 +31,4 @@
 弗洛伊德教授（S. Fr.）
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/38-Besprechung-von-John-Bigelow-The-Mystery-of-Sleep-1904.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-27254/images/page-1-202108011007.jpg)

@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/freud-sigm-autobiographischer-artikel/druckschrift)。底本为自传条目。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-32-0001 -->
 
 <!-- gw-pages: pending -->
@@ -18,4 +20,4 @@
 > [注] 这是短记对《论古柯》的概括。谈到可卡因用于局部麻醉这一具体发现，弗洛伊德在《自述》中明确把功劳归给卡尔·科勒（GW XIV，第 38–39 页）。[相关医学史研究](https://pubmed.ncbi.nlm.nih.gov/3892931/)也区分了弗洛伊德的文章引起维也纳医界注意与科勒随后所做的眼科试验。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/32-Autobiographische-Notiz-1899.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-48766/images/page-1-202201251631.jpg)

@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/kindheitstraume-mit-spezieller-bedeutung/druckschrift-1)。底本为原刊。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-49-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 ## 具有特殊意义的童年梦
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/49-Kindheitstr%C3%A4ume-mit-spezieller-Bedeutung-1913.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-102540/images/page-1-202108061946.jpg)
 
 <!-- id: freud-nb-49-0002 -->
 
@@ -29,4 +31,4 @@
 > [注] 参看前一篇《编者征询童年梦》。原启事请同行收集并仔细分析（sammeln und sorgfältig zu analysieren）这些梦，此处回述时改说请予发表（um Veröffentlichung）。引号内是对先前呼吁的概述。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/49-Kindheitstr%C3%A4ume-mit-spezieller-Bedeutung-1913.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-102540/images/page-1-202108061946.jpg)

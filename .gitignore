@@ -26,6 +26,7 @@
 !/.github/tests/test_navigation.js
 !/.github/tests/test_knowledge.py
 !/.github/tests/test_parallel.py
+!/.github/tests/test_supplement.py
 !/.github/tests/test_ebook.js
 !/.github/tests/test_frontend.py
 !/.github/tests/test_reader_assets.py
@@ -68,11 +69,13 @@
 !/texts/*/translation/
 !/texts/*/translation/*.md
 
-# 补遗卷只收录译稿和译稿目录，原件、底本和工作目录仍留在本地。
+# 补遗卷收录同名原文初稿、译稿和双语目录，影印件与校勘工作表留在本地。
 !/supplement/
 /supplement/**
 !/supplement/README.md
 !/supplement/19_GW-Nachtragsband_1885-1938/
+!/supplement/19_GW-Nachtragsband_1885-1938/original/
+!/supplement/19_GW-Nachtragsband_1885-1938/original/[0-9][0-9]-*.md
 !/supplement/19_GW-Nachtragsband_1885-1938/translation/
 !/supplement/19_GW-Nachtragsband_1885-1938/translation/[0-9][0-9]-*.md
 

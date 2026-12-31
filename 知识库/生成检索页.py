@@ -70,13 +70,12 @@ def note_text(raw):
 
 
 def annotations():
-    """按注首收拢续段。编译者补充单列，补遗只收公开译稿。"""
+    """原注按注首收拢两种文字的续段，编译者补充单列。"""
     works, notes = {}, []
     for path in files(ROOT):
         work = Work(ROOT, path)
         header, draft = work.draft()
         prefix = work.prefix
-        public = not prefix.startswith("freud-nb-")
         start = len(notes)
         heads = {}
 
@@ -102,12 +101,18 @@ def annotations():
                 continue
             if block.mapping() != zh.mapping() or not zh.translated_text():
                 raise ValueError(f"原注和译稿不对应 {block.id}")
+            original = block.body
             text = TRANSLATOR.split(zh.body, maxsplit=1)[0]
             anchor = block.note_anchor
+            inline = None
             if meta["gw-type"] != "note":
-                # 补遗有三条注与正文共用段号，只取注释引用块。
-                text = re.search(r"(?m)^> .*", text)[0]
-                anchor = re.search(r"\[注\d+\]\(#([^)]+)\)", text)[1]
+                # 补遗的栏目注等与正文共用段号，两种文字都只取专用锚点下的注释。
+                pattern = r'(?m)^<a id="(nb-[\w-]+)"></a>\n\n(> \[[^\]]+\]\(#([^)]+)\).*?(?:\n>[^\n]*)*)$'
+                src, dst = re.search(pattern, original), re.search(pattern, text)
+                if not src or not dst or (src[1], src[3]) != (dst[1], dst[3]):
+                    raise ValueError(f"段内原注和译稿锚点不对应 {block.id}")
+                inline, original, anchor = src.groups()
+                text = dst[2]
             text = note_text(text)
             head = meta.get("gw-note-head")
             if head:
@@ -116,12 +121,13 @@ def annotations():
                 kind = "编号原注" if number else re.match(r"注（(.+?)）", text)[1]
                 row = dict(work=prefix, kind=kind, ids=[], pages=[], zh="",
                            number=number, anchor=anchor)
+                if inline:
+                    row["inline"] = inline
                 heads[block.id] = row
             row["ids"].append(block.id)
             row["pages"].append(meta["gw-pages"])
             row["zh"] = (row["zh"] + "\n\n" + text).strip()
-            if public:
-                row["original"] = (row.get("original", "") + "\n\n" + note_text(block.body)).strip()
+            row["original"] = (row.get("original", "") + "\n\n" + note_text(original)).strip()
 
         # 段内译注按引标混排，检索链接与页码仍属引注处。先收齐长注及其自身译注。
         anchors = {key: row["anchor"] for key, row in heads.items()}
@@ -143,11 +149,11 @@ def annotations():
         if len(notes) > start:
             works[prefix] = dict(name=re.sub(r"<a .*", "", header.splitlines()[0][2:]).strip(),
                                  volume=work.volume, zh="../" + quote(work.translation),
-                                 source="../" + quote(work.source) if public else None)
+                                 source="../" + quote(work.source))
         for row in heads.values():
             if row["anchor"] and not row["anchor"].endswith("-title"):
                 work.block(row["anchor"])
-            if not row["zh"] or (public and not row["original"]):
+            if not row["zh"] or not row["original"]:
                 raise ValueError(f"注释内容为空 {row['ids']}")
     return dict(works=works, notes=notes)
 
@@ -380,9 +386,10 @@ function noteView(n){
  const box=el('div');box.id='body';marked(box,n.zh);page.append(box);
  if(n.original){const orig=el('div',null,'passage');marked(orig,n.original);page.append(orig)}
  const links=el('div');links.id='links';
- if(!n.onOriginal)links.append(link('查看译稿 ↗',noteLink(w.zh,n.ids[0])));
- if((n.original||n.onOriginal)&&w.source)links.append(link('查看原文 ↗',noteLink(w.source,n.ids[0])));
- if(n.anchor&&n.anchor!==n.ids[0])links.append(link('引注处 ↗',noteLink(w.zh,n.anchor.endsWith('-title')?'':n.anchor)));
+ const target=n.inline||n.ids[0];
+ if(!n.onOriginal)links.append(link('查看译稿 ↗',noteLink(w.zh,target)));
+ if((n.original||n.onOriginal)&&w.source)links.append(link('查看原文 ↗',noteLink(w.source,target)));
+ if(n.anchor&&n.anchor!==target)links.append(link('引注处 ↗',noteLink(w.zh,n.anchor.endsWith('-title')?'':n.anchor)));
  page.append(links);
  if(n.books.length){
    page.append(el('h3','注中书名、篇名与刊名'));

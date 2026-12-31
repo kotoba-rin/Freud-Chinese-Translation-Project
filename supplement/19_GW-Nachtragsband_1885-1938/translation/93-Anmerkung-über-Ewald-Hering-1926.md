@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/anmerkung-uber-ewald-hering-zusatzliche-fussnote-der-ubersetzung-von-levine-israel-1923)。取 1926 年德文印本页底附注。引文随弗洛伊德原注保留。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-93-0001 -->
 
 <!-- gw-pages: pending -->
@@ -20,4 +22,4 @@
 > [注] 这里的“译者注”是原书德译本已经有的注。弗洛伊德数字校勘版将这条附注著录在弗洛伊德名下。上文所说的是赫林 1870 年的讲演《论记忆作为有机物质的一般功能》。引号里的织物、丝线、链条和从手里溜掉的心灵，都是赫林的比喻。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/93-Anmerkung-%C3%BCber-Ewald-Hering-1926.pdf#page=1) [↗](../../../sources/nb/93-Anmerkung-%C3%BCber-Ewald-Hering-1926.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-101595/images/page-1-202108011801.jpg) [↗](https://www.freudedition.net/sites/default/files/manifestationen/node-101595/images/page-2-202108011801.jpg)

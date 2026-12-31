@@ -20,7 +20,7 @@ def digest(text):
 
 
 def inventory(root):
-    # Also enumerate drafts independently. A public checkout lacks supplement originals.
+    # Also enumerate drafts independently. Catch missing originals on either side of a checkout.
     drafts = {relative(root, p) for scope in LOCATIONS
               for p in (root / scope).rglob("translation/*.md")}
     rows = {}

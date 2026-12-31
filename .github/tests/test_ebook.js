@@ -140,8 +140,16 @@ async function test(page) {
   await page.goto(supplement.href + "#freud-nb-01-0002");
   await inView(page, "freud-nb-01-0002");
   assert(await id.isHidden());
-  assert.equal(await main.locator(".original-block").count(), 0);
-  assert.equal(await page.locator('[data-freud-toggle="original"], [data-freud-toggle="translation"]').count(), 0);
+  const report = main.locator("#freud-nb-01-0002");
+  assert(await report.locator('.original-paragraph[lang="de"]').isVisible());
+  assert(await report.locator(".translation-block").isVisible());
+  assert(await main.locator(".witness-source").isVisible(), "Hiding notes must not hide provenance");
+  assert.equal(await report.locator(".gw-pages").count(), 0);
+  await page.goto(supplement.href.replace("/translation/", "/original/") + "#freud-nb-01-0002");
+  await inView(page, "freud-nb-01-0002");
+  assert(await report.locator('.original-paragraph[lang="de"]').isVisible());
+  assert(await report.locator(".translation-block").isVisible());
+  assert(await main.locator(".witness-source").isVisible());
   assert.equal(await page.evaluate(() => localStorage.getItem("lacan-ebook")), null);
 }
 

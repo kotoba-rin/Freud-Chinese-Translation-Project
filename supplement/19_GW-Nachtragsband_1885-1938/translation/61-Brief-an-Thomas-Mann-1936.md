@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[美国国会图书馆](https://www.loc.gov/item/mss3999000975/)。美国国会图书馆藏手稿与打字稿。录打字稿，有手改字迹待核。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-61-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 1936 年 11 月 29 日　维也纳第九区贝格街 19 号
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=5)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0015/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-61-0002 -->
 
@@ -27,7 +29,7 @@
 敬爱的朋友，
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=5)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0015/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-61-0003 -->
 
@@ -38,7 +40,7 @@
 您上次到维也纳来，我们晤面时留下的那些叫人舒畅的印象，一再浮上我的心头。不久前，读完您新出的一卷约瑟的故事，把书放下的时候，我不免惆怅地想，这番美好的享受如今已经过去了，续篇我大概到底是读不到了。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=5)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0015/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-61-0004 -->
 
@@ -51,7 +53,7 @@
 > [注] 德语 gelebte（亲身活过的）修饰拉丁语 vita（一生）。接着那句提问把关系倒过来看，先有约瑟的一生（das Leben Josefs），会不会又有人把这个故事活了一遍？
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=5)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0015/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-61-0005 -->
 
@@ -62,7 +64,7 @@
 我要说的是，历史上可曾有这么一个人，约瑟的一生就是他的神话原型，叫我们得以猜到，在他错综复杂的生平图景背后，暗中驱使他的那股魔神般的力量，就是关于约瑟的幻想？
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=5)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0015/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-61-0006 -->
 
@@ -75,7 +77,7 @@
 > [注] 破折号后这个 Josef 是长兄的名字，也是先前约瑟故事的主人公之名。信里据此把两种“成为约瑟”接在一起，一是取代哥哥，二是照神话中的人物去生活。下文是弗洛伊德向曼提出的构拟。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=5)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0015/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-61-0007 -->
 
@@ -86,7 +88,7 @@
 除掉约瑟，取而代之，自己成为约瑟，想必是拿破仑幼年时最强烈的感情冲动。这事很奇特，倒也可以理解。无论如何，有一点是确实观察到了的，偏偏是这样过分强烈的幼儿期冲动，容易转到反面去。恨透了的对手变成了心爱的人。拿破仑也是这样。我们推断他起初曾经切齿痛恨约瑟，可是说起后来，我们听到的却是，在所有的人里，他最爱的是约瑟。约瑟虽是个毫无用处、靠不住的人，拿破仑却几乎从不忍心为任何事怪他。可见，最初的恨已得到过度补偿，可当时释放出来的攻击性只等着移置到其他对象身上。小暴君饶过了他的第一个仇人，往后就有几十万跟他毫不相干的人得为这件事付出代价。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=6)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0016/full/pct:100/0/default.jpg)
 
 <!-- id: freud-nb-61-0008 -->
 
@@ -99,7 +101,7 @@ b) 在另一个层次里，年轻的拿破仑（N.）温情地依恋着母亲，
 > [注] 按信中的拼法，Josefine 的开头整个包含了 Josef。弗洛伊德先从名字的重合解释温情的转移，下一段随即把这份迷恋同自己要成为约瑟的认同分开。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=6)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0016/full/pct:100/0/default.jpg)
 
 <!-- id: freud-nb-61-0009 -->
 
@@ -112,7 +114,7 @@ c) 由于这个名字，他对约瑟芬·B.（Josefine）的迷恋便不可避�
 > [注] 《创世记》第 45 章第 4、8、11、13 节写约瑟向兄弟相认，讲到自己受命治理埃及、能在饥荒中供养家人，请他们向父亲讲述自己在埃及的地位。信里把这两件事分开，先说远征埃及，接着才在欧洲分封兄弟一事上看出供养家人的对应。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=6)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0016/full/pct:100/0/default.jpg)
 
 <!-- id: freud-nb-61-0010 -->
 
@@ -127,7 +129,7 @@ d) 当初驱使拿破仑到埃及去的意图，到了后来，在欧洲实现�
 > [注] 《创世记》第 37 章第 9—11 节写日月和十一颗星下拜的梦，父亲听成一家人都得向约瑟下拜。第 19—24 节写哥哥们拿他的梦说事，把他扔进空坑。信里只说“星辰”，把讲梦和落坑连成了一句话。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=7)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0017/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-61-0011 -->
 
@@ -140,7 +142,7 @@ d) 当初驱使拿破仑到埃及去的意图，到了后来，在欧洲实现�
 > [注] 提问时 daemonisch（魔神般的）修饰暗中驱动一生的 Motor，这里同一个词改用来形容拿破仑本人（des daemonischen Mannes）。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=7)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0017/full/pct:50/0/default.jpg)
 
 <!-- id: freud-nb-61-0012 -->
 
@@ -151,4 +153,4 @@ d) 当初驱使拿破仑到埃及去的意图，到了后来，在欧洲实现�
 谨致亲切的问候。您的弗洛伊德
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/61-Brief-an-Thomas-Mann-1936.pdf#page=7)
+[↗](https://tile.loc.gov/image-services/iiif/service:mss:mss39990:mss39990-037:10:0017/full/pct:50/0/default.jpg)

@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/ein-wort-zum-antisemitismus/reinschrift)。据作者德文手稿。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-95-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 谈谈反犹主义
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/95-Ein-Wort-zum-Antisemitismus-1938.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-19948/images/1478102180_1.jpg)
 
 <!-- id: freud-nb-95-0002 -->
 
@@ -29,7 +31,7 @@
 > [注] 这里的“我”已经换成那位文章作者。弗洛伊德说他转述的只是大意（ungefähr），篇末又请读者帮他辨认作者。单凭这段文字，不能把这篇文章归给后面提到的库登霍夫。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/95-Ein-Wort-zum-Antisemitismus-1938.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-19948/images/1478102180_1.jpg)
 
 <!-- id: freud-nb-95-0003 -->
 
@@ -44,7 +46,7 @@
 > [注] 这里把《马太福音》中两种说法接在一起。第 5 章第 44 节说爱仇敌，第 22 章第 39 节说爱邻人如己。合成一句后，“如己”也用在了仇敌身上。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/95-Ein-Wort-zum-Antisemitismus-1938.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-19948/images/1478102180_1.jpg)
 
 <!-- id: freud-nb-95-0004 -->
 
@@ -57,7 +59,7 @@
 > [注] 这里用 Evangelium（福音）来说世俗人士所信奉的人道。下一段顺势把爱、人道、真理三者都叫作 Religion（宗教），为追问抗议者是否肯承认自己的过错作铺垫。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/95-Ein-Wort-zum-Antisemitismus-1938.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-19948/images/1478102180_2.jpg)
 
 <!-- id: freud-nb-95-0005 -->
 
@@ -68,7 +70,7 @@
 “我承认，这一切声明都没有叫我满意。在爱的宗教和人道的宗教之外，还有一种真理的宗教。它在这些抗议里受到冷落了。事实是，许多个世纪以来，我们一直不公正地对待犹太民族。直到今天，我们仍以不公正的评判延续着这种做法。在这件事上，我们中间谁不先承认我们自己的罪责，谁就没有尽到自己的本分。犹太人并不比我们坏。他们的性情跟我们有⟦一⟧些不同，毛病也跟我们不一样。总的说来，我们没有权利看不起他们。有些方面他们甚至胜过我们。他们用不着像我们那样喝那么多酒，就能觉得日子还过得下去。凶暴的罪行，杀人、抢劫、性暴行，在他们中间极为罕见。他们一向很看重精神上的成就和旨趣。他们家庭生活更亲密，自己人里的穷人也照料得更好。行善对他们⟦对他们来说⟧是一项神圣的义务。我们也绝无理由称他们低人一等。自从我们准许他们一同来做我们的文化工作，他们已经在科学、艺术和技术所有的领域里，凭着许多有价值的贡献⟦立下⟧立下了功劳，丰厚地报答了我们的宽容。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/95-Ein-Wort-zum-Antisemitismus-1938.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-19948/images/1478102180_2.jpg)
 
 <!-- id: freud-nb-95-0006 -->
 
@@ -81,7 +83,7 @@
 > [注] hinwerfen 是随手把东西扔过去。一个人可以居高临下地扔给别人一点恩惠（Gnaden），而说对方有权要求公正（auf Gerechtigkeit Anspruch haben），开口提要求的就换成了受不公待遇的人。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/95-Ein-Wort-zum-Antisemitismus-1938.pdf#page=2)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-19948/images/1478102180_2.jpg)
 
 <!-- id: freud-nb-95-0007 -->
 
@@ -92,7 +94,7 @@
 一个非犹太人这样坚决地站出来为犹太人说话，给我的印象自然很深。可是现在，我得招认一件怪事。我是个年纪很老的人了，⟦我⟧我的记忆力大不如从前。我再也想不起自己是在哪里读到所摘录的那篇文章的，也想不起署名的作者是谁了。本报读者中说不定有哪一位能来帮我这个忙吧？
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/95-Ein-Wort-zum-Antisemitismus-1938.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-19948/images/1478102180_3.jpg)
 
 <!-- id: freud-nb-95-0008 -->
 
@@ -105,7 +107,7 @@
 > [注] 这里的父子两人各有所作。父亲的《反犹主义的本质》初版于 1901 年，儿子为 1929 年版写了导论《世界大战后的反犹主义》，可对照[当时的书评](https://sammlungen.ub.uni-frankfurt.de/download/pdf/5438860.pdf#page=8)。弗洛伊德说他记得的却是近来的一篇短文，身份仍未确定。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/95-Ein-Wort-zum-Antisemitismus-1938.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-19948/images/1478102180_3.jpg)
 
 <!-- id: freud-nb-95-0009 -->
 
@@ -116,4 +118,4 @@
 西格蒙德·弗洛伊德
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/95-Ein-Wort-zum-Antisemitismus-1938.pdf#page=3)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-19948/images/1478102180_3.jpg)

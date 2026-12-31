@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/e-t-hoffmann-uber-die-bewusstseinsfunktion/druckschrift)。底本为原刊。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-92-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 ## E. T. A. 霍夫曼论意识的功能
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/92-E-T-A-Hoffmann-%C3%BCber-die-Bewu%C3%9Ftseinsfunktion-1919.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-101469/images/page-1-202108010346.jpg)
 
 <!-- id: freud-nb-92-0002 -->
 
@@ -29,4 +31,4 @@
 > [注] 舍恩费尔德先把人的头脑说成一间顶楼小屋（Oberstübchen），再让“意识”在那里设个税关。凡要出去的货物，守关人都说不准出口（Ausfuhr）。这番话是小说人物对主人公的宽慰，引号外的 S. F. 是摘引者的署名。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/92-E-T-A-Hoffmann-%C3%BCber-die-Bewu%C3%9Ftseinsfunktion-1919.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-101469/images/page-1-202108010346.jpg)

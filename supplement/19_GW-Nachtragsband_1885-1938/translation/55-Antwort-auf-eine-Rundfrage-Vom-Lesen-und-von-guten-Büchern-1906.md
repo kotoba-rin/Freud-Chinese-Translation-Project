@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/professor-dr-siegmund-freud-antwort-auf-eine-rundfrage/druckschrift)。仅取署名 Dr. Freud 的答复。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-55-0001 -->
 
 <!-- gw-pages: pending -->
@@ -18,7 +20,7 @@
 > [注] 对方说 zehn gute Bücher，未用定冠词，也没用最高级。弗洛伊德先补上这两样，试读成 die zehn großartigsten Werke（那十部最伟大的作品）。随即列出的荷马等人，属于他主动撇开的这个答案。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/55-Antwort-auf-eine-Rundfrage-Vom-Lesen-und-von-guten-B%C3%BCchern-1906.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-15940/images//1.png.jpg)
 
 <!-- id: freud-nb-55-0002 -->
 
@@ -29,7 +31,7 @@
 您也没有说“十本最重要的书”。那里面就得给科学上的成就留出位子来，像哥白尼的著作，老医生约翰·魏尔论女巫迷信的著作，达尔文的《人类的由来》等等。您甚至也没有问我“最心爱的书”。那里面我决不会忘了弥尔顿的《失乐园》和海涅的《拉撒路》。所以我想，照您的措辞，那个“好”字要读得特别重。您想用这个字眼指的，大概是我们待之有如“好”朋友的那一类书。我们对人生的认识和我们的世界观，有一部分得归功于它们。我们自己读来觉得是种享受，也乐于推荐给别人。可是在这番交情里，怯生生的敬畏，在对方的伟大面前觉得自己渺小的那种感觉，却不怎么显著。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/55-Antwort-auf-eine-Rundfrage-Vom-Lesen-und-von-guten-B%C3%BCchern-1906.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-15940/images//1.png.jpg)
 
 <!-- id: freud-nb-55-0003 -->
 
@@ -40,7 +42,7 @@
 那么，我就把没费多少心思便想到的十本这样的“好”书开列给您。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/55-Antwort-auf-eine-Rundfrage-Vom-Lesen-und-von-guten-B%C3%BCchern-1906.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-15940/images//1.png.jpg)
 
 <!-- id: freud-nb-55-0004 -->
 
@@ -69,7 +71,7 @@ C. F. 迈尔，《胡滕的最后几天》。
 马克·吐温，《小品集》。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/55-Antwort-auf-eine-Rundfrage-Vom-Lesen-und-von-guten-B%C3%BCchern-1906.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-15940/images//1.png.jpg)
 
 <!-- id: freud-nb-55-0005 -->
 
@@ -82,7 +84,7 @@ C. F. 迈尔，《胡滕的最后几天》。
 > [注] 开头问的是 gute Bücher（好书），说到这里形容词 gut 变成抽象名词 Güte，和 Schönheit（美）对举。下一对词又把这一区别落到读者身上，一边是 Erbauung（陶冶），一边是审美享受。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/55-Antwort-auf-eine-Rundfrage-Vom-Lesen-und-von-guten-B%C3%BCchern-1906.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-15940/images//1.png.jpg)
 
 <!-- id: freud-nb-55-0006 -->
 
@@ -93,7 +95,7 @@ C. F. 迈尔，《胡滕的最后几天》。
 您请我给您举出“十本好书”，可真碰着了一个有无穷无尽的话好说的题目。趁我还没说得更多，就此打住吧。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/55-Antwort-auf-eine-Rundfrage-Vom-Lesen-und-von-guten-B%C3%BCchern-1906.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-15940/images//1.png.jpg)
 
 <!-- id: freud-nb-55-0007 -->
 
@@ -104,4 +106,4 @@ C. F. 迈尔，《胡滕的最后几天》。
 至为恭敬的弗洛伊德博士
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/55-Antwort-auf-eine-Rundfrage-Vom-Lesen-und-von-guten-B%C3%BCchern-1906.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschrift/node-15940/images//1.png.jpg)

@@ -15,14 +15,10 @@ from reader_assets import install as install_reader_assets
 
 BUILD = Path("build")
 GLOSSARY = Path("术语表/弗洛伊德全集术语表.md")
-LOCAL_SCAN = re.compile(
-    r"^<!-- gw-navigation -->\n(?:\[↗\]\(\.\./\.\./\.\./sources/nb/[^)\n]+\) *)+\n",
-    re.MULTILINE,
-)
 
 
 def public_files():
-    # Local checkouts also contain scans, OCR data and unpublished originals.
+    # Local checkouts also contain scans and OCR data.
     paths = subprocess.check_output([
         "git", "ls-files", "-z", "--", "README.md", "CONTRIBUTING.md", "NOTICE.md",
         "LICENSE", "texts", "appendices", "supplement", "assets", "术语表", KB,
@@ -53,8 +49,11 @@ def prepare(path):
         text = text.replace("[作品目录](texts/index.md)", "[作品目录](texts/index.md) · [知识库](知识库/index.md)", 1)
         text = re.sub(r"^(\[作品目录\].*)\n\n(本项目以.*)$", r"\2\n\n\1", text, flags=re.M)
     if path.parts[0] == "supplement":
-        text = LOCAL_SCAN.sub("", text)
-        text = text.replace("译稿内的 ↗ 指向本地影印件，在 GitHub 上无法打开。", "")
+        if re.search(r"\]\((?:\.\./)+sources/nb/", text):
+            raise ValueError(f"Use public witness links in {path}")
+        # Standalone downloads link to the public catalogue. Stay in the book here.
+        text = text.replace("](https://github.com/kotoba-rin/Freud-Chinese-Translation-Project/blob/main/supplement/README.md#nb-",
+                            "](../../index.md#nb-")
     if path.parent.name == "translation":
         # CommonMark misses closing ** after punctuation followed by Chinese text.
         # Leave isolated ** and *** (anonymized names) intact.
@@ -77,7 +76,10 @@ def make_summary(pages, knowledge, backlinks, seminars=None):
         summary.append(f"{'    ' * depth}- [{label}]({href})")
 
     def pair(zh, original, depth):
-        chapter(zh, title(pages[zh]), depth)
+        if original not in pages:
+            raise ValueError(f"Missing original for {zh}: {original}")
+        prefix = f"{zh.name[:2]} · " if zh.parts[0] == "supplement" else ""
+        chapter(zh, prefix + title(pages[zh]), depth)
         chapter(original, "原文 · " + title(pages[original]), depth + 1)
         pages[zh], pages[original] = (article(pages, zh, original, backlinks, seminars),
                                       article(pages, original, zh, backlinks, seminars))
@@ -111,8 +113,7 @@ def make_summary(pages, knowledge, backlinks, seminars=None):
     chapter("supplement/index.md", "补遗卷")
     for zh in translations:
         if zh.parts[0] == "supplement":
-            chapter(zh, f"{zh.name[:2]} · {title(pages[zh])}", 1)
-            pages[zh] = article(pages, zh, backlinks=backlinks, seminars=seminars)
+            pair(zh, zh.parents[1] / "original" / zh.name, 1)
 
     for folder, label in (("appendices", "卷首与附录"), ("appendices/bibliography", "分卷书目")):
         chapter(Path(folder) / "index.md", label)

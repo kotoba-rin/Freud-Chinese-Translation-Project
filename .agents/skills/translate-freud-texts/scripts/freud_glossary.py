@@ -51,7 +51,6 @@ def parse_row(line):
 
 
 def sources(path):
-    # The supplement's German drafts are available in the local research checkout only.
     header, blocks = split_md(path.read_text(encoding="utf-8"))
     anchors = Counter(ANCHOR.findall(header))
     anchors.update(key for block in blocks for key in block.anchors)

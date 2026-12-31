@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/rezension-von-hegar-alfred-der-geschlechtstrieb-eine-social-medicinische-studie/druckschrift)。底本为原刊。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-36-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 ## 性驱力
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/36-Besprechung-von-A-Hegar-Der-Geschlechtstrieb-Eine-sozial-medicinische-Studie-1895.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/wkr_9_1895_5_seite_13.jpg)
 
 <!-- id: freud-nb-36-0002 -->
 
@@ -27,7 +29,7 @@
 一项社会医学研究。A. 黑加尔著。斯图加特，1894 年。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/36-Besprechung-von-A-Hegar-Der-Geschlechtstrieb-Eine-sozial-medicinische-Studie-1895.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/wkr_9_1895_5_seite_13.jpg)
 
 <!-- id: freud-nb-36-0003 -->
 
@@ -38,7 +40,7 @@
 这位著名妇科医生的这本小书，怕要叫不少人失望了。他们受了书名的引诱，原指望听一位内行人讲些关于妇女的性生活的确切情形。其实，这是一本答辩书，答的是倍倍尔那本有名的《妇女与社会主义》。不过，凭这番答辩，无论就内容还是就叙述方式说，都不足以同对手争夺对读者的影响。况且，这本出自
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/36-Besprechung-von-A-Hegar-Der-Geschlechtstrieb-Eine-sozial-medicinische-Studie-1895.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/wkr_9_1895_5_seite_13.jpg)
 
 <!-- id: freud-nb-36-0004 -->
 
@@ -49,7 +51,7 @@
 黑加尔之手的小书，也和那位社会主义领袖的书一样，免不了有它的倾向。后者极力突出性驱力的种种要求，指出今日的社会秩序不能满足这些要求，医生却竭力要把这个逼得人不得安宁的家伙说成是个还算无害的伙伴。照黑加尔的说法，人们不免要猜想，当今文明人的性驱力，若任其自然，远不像人们所描绘的那样强烈。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/36-Besprechung-von-A-Hegar-Der-Geschlechtstrieb-Eine-sozial-medicinische-Studie-1895.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/wkr_9_1895_5_seite_13.jpg)
 
 <!-- id: freud-nb-36-0005 -->
 
@@ -62,7 +64,7 @@
 > [注] 书名就是《性驱力》（Der Geschlechtstrieb），眉批却说作者偏偏漏了它。破折号把书名拖到最后才揭出来。弗洛伊德只说这句话写在他买的那本书上，没有说出是谁的笔迹。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/36-Besprechung-von-A-Hegar-Der-Geschlechtstrieb-Eine-sozial-medicinische-Studie-1895.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/wkr_9_1895_5_seite_13.jpg)
 
 <!-- id: freud-nb-36-0006 -->
 
@@ -73,7 +75,7 @@
 整个问题的核心就在这样一个事实里，人们为了不损害自己的健康，不得不在满足一种自然需要的同时生育子女，孩子就成了这一过程无意中产生的副产品。黑加尔对此几乎一字不提。至于人们力求在不损害健康的前提下把受孕与性交分开，这番努力有何意义，他全不理解！
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/36-Besprechung-von-A-Hegar-Der-Geschlechtstrieb-Eine-sozial-medicinische-Studie-1895.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/wkr_9_1895_5_seite_13.jpg)
 
 <!-- id: freud-nb-36-0007 -->
 
@@ -84,4 +86,4 @@
 弗洛伊德（F.）
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/36-Besprechung-von-A-Hegar-Der-Geschlechtstrieb-Eine-sozial-medicinische-Studie-1895.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/handschriften/wkr_9_1895_5_seite_13.jpg)

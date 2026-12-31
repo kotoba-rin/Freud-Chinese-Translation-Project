@@ -161,9 +161,30 @@ class KnowledgeTests(unittest.TestCase):
     def test_nonconsecutive_pages_and_supplement(self):
         data = json.loads(self.invoke("search", "--segment", "freud-02-01-0905", root=ROOT))
         self.assertIn("372,374", data["segments"]["items"][0]["source_link"])
-        if any(ROOT.glob("supplement/*/original/06-*.md")):
-            info = json.loads(self.invoke("search", "--segment", "freud-nb-06-0001", root=ROOT))
-            self.assertIn("页码待核", info["segments"]["items"][0]["source_link"])
+        info = json.loads(self.invoke("search", "--segment", "freud-nb-06-0001", root=ROOT))
+        item = info["segments"]["items"][0]
+        self.assertIn("页码待核", item["source_link"])
+        self.assertIn("/original/06-", item["source_link"])
+        self.assertIn("/translation/06-", item["translation_link"])
+
+    def test_supplement_notes_keep_both_languages_and_exact_targets(self):
+        def find(segment, kind):
+            result = json.loads(self.invoke("notes", "--segment", segment, "--kind", kind,
+                                            "--volume", "Nachtragsband", root=ROOT))
+            return result["notes"]["items"][0]
+
+        inline = find("freud-nb-13-0001", "编号原注")
+        self.assertEqual(inline["inline"], "nb-13-rubric-1")
+        self.assertEqual(inline["pages"], ["pending"])
+        self.assertIn("Moritz Perles", inline["original"])
+        self.assertNotIn("Der Hypnotismus", inline["original"])
+        self.assertIn("原刊本栏星号注", inline["zh"])
+        self.assertNotIn("《催眠术", inline["zh"])
+        continued = find("freud-nb-01-0013", "编者说明")
+        self.assertEqual(continued["matched_at"], ["续段"])
+        self.assertEqual(continued["ids"], ["freud-nb-01-0012", "freud-nb-01-0013"])
+        self.assertIn("Darkschewitsch", continued["original"])
+        self.assertIn("达尔克舍维奇", continued["zh"])
 
 
 if __name__ == "__main__":

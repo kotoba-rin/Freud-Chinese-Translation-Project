@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/rezension-von-bidenkapp-georg-im-kampfe-gegen-hirnbacillen/druckschrift)。底本为原刊。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-37-0001 -->
 
 <!-- gw-pages: pending -->
@@ -16,7 +18,7 @@
 〔格奥尔格·比登卡普博士。《同脑子里的杆菌作战》。柏林，1902 年。〕这个不大讨人喜欢的书名背后，藏着一位勇敢的人写的书，他有许多值得读者记在心上的话要说。倒是这部著作的副题透露了更多的内容，“小字眼的哲学”。原来，作者要同那些“把太多的东西排除在外或包罗在内的小字眼和词形”作战，偏爱用这些字眼和词形的人，流露出一种有害的倾向，喜欢“下排斥一切其他可能的判断，或用最高级下判断”。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/37-Besprechung-von-Georg-Biedenkapp-Im-Kampfe-gegen-Hirnbazillen-1903.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-48771/images/page-1-202201251701.jpg)
 
 <!-- id: freud-nb-37-0002 -->
 
@@ -29,7 +31,7 @@
 > [注] 前面说人会在小字眼上把自己灌醉（sich an ihnen berauschen），现在要人保持清醒（Nüchternheit）。开头那个“不言而喻”（selbstverständlich），正是评论者顺手拿自己作的示范。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/37-Besprechung-von-Georg-Biedenkapp-Im-Kampfe-gegen-Hirnbazillen-1903.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-48771/images/page-1-202201251701.jpg)
 
 <!-- id: freud-nb-37-0003 -->
 
@@ -42,7 +44,7 @@
 > [注] 原文祝他 den besten Erfolg，字面是“最好的成效”。才说完滥用最高级的毛病，写书评的人就拿一个最高级收了尾。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/37-Besprechung-von-Georg-Biedenkapp-Im-Kampfe-gegen-Hirnbazillen-1903.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-48771/images/page-1-202201251701.jpg)
 
 <!-- id: freud-nb-37-0004 -->
 
@@ -53,4 +55,4 @@
 西格蒙德·弗洛伊德教授。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/37-Besprechung-von-Georg-Biedenkapp-Im-Kampfe-gegen-Hirnbazillen-1903.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-48771/images/page-1-202201251701.jpg)

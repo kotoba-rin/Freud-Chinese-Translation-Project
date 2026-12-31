@@ -7,6 +7,8 @@
 <!-- target-language: zh -->
 <!-- gw-volume: Nachtragsband -->
 
+> **底本与校订**　[Sigmund Freud Edition](https://www.freudedition.net/werke/rezension-von-baumgarten-alfred-neurasthenie-wesen-heilung-vorbeugung/druckschrift)。底本为原刊。原文为转录初稿，待校订。1987 年补遗卷的段落页码待核。
+
 <!-- id: freud-nb-39-0001 -->
 
 <!-- gw-pages: pending -->
@@ -18,7 +20,7 @@
 > [注] rückhaltlos 和 rücksichtslos 不仅开头相同，还都以 -los（没有……的）收尾。书序用这一对词保证要讲真话（Wahrheit），评者在末句原样奉还，问的却是在这地方能否追求真理（仍是 Wahrheit）。
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/39-Besprechung-von-Alfred-Baumgarten-Neurasthenie-Wesen-Heilung-Vorbeugung-1904.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-27255/images/page-1-202108011952.jpg)
 
 <!-- id: freud-nb-39-0002 -->
 
@@ -29,4 +31,4 @@
 弗洛伊德教授（S. Fr.）
 
 <!-- gw-navigation -->
-[↗](../../../sources/nb/39-Besprechung-von-Alfred-Baumgarten-Neurasthenie-Wesen-Heilung-Vorbeugung-1904.pdf#page=1)
+[↗](https://www.freudedition.net/sites/default/files/manifestationen/node-27255/images/page-1-202108011952.jpg)
