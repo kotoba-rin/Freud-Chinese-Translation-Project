@@ -3,6 +3,7 @@
 import re
 import shutil
 import subprocess
+import sys
 from html import escape
 from pathlib import Path
 
@@ -136,6 +137,8 @@ def make_summary(pages, knowledge, backlinks, seminars=None):
 
 
 def main():
+    frontend = Path(__file__).resolve().parents[2] / "frontend/build.py"
+    subprocess.run([sys.executable, str(frontend)], check=True)
     pages = {}
     assets = []
     kb_files = set()

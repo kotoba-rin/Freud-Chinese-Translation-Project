@@ -1,0 +1,12 @@
+{
+  "namespace": "freud",
+  "title": "弗洛伊德全集汉译计划",
+  "prefix": "",
+  "rename": {},
+  "mathDisplay": "mjx-container[display]",
+  "shareTarget": "",
+  "overrides": [
+    "highlight.js",
+    "clipboard.min.js"
+  ]
+}

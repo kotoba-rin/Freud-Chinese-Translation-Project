@@ -27,8 +27,10 @@
 !/.github/tests/test_knowledge.py
 !/.github/tests/test_parallel.py
 !/.github/tests/test_ebook.js
+!/.github/tests/test_frontend.py
 !/.github/tests/test_reader_assets.py
 !/.github/tests/test_reader_urls.py
+!/.gitmodules
 !/book.toml
 !/theme/
 /theme/**
@@ -169,3 +171,18 @@ __pycache__/
 !/知识库/*.md
 !/知识库/检索.html
 !/知识库/生成检索页.py
+
+# mdBook 前端适配、子模块及成品校验清单。
+!/frontend/
+/frontend/**
+!/frontend/build.py
+!/frontend/project.json
+!/frontend/manifest.json
+!/frontend/kotoba-rin-front
+!/frontend/nav/
+!/frontend/reader/
+!/frontend/toggle/
+!/frontend/ebook/
+!/frontend/*/*.css
+!/frontend/*/*.js
+!/frontend/*/*.hbs

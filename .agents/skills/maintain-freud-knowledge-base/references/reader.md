@@ -29,12 +29,17 @@ python3 -B 知识库/生成检索页.py --check
   preview=$(mktemp -d)
   echo "$preview"
   git checkout-index --all --prefix="$preview/"
+  gitlink=$(git ls-files --stage -- frontend/kotoba-rin-front)
   cd "$preview"
   git init -q
   git add -- .
+  printf '%s\n' "$gitlink" | git update-index --index-info
+  # checkout-index 不展开子模块，使用已校验的主题成品。
+  export KOTOBA_FRONTEND_PREBUILT=1
   python3 -B -m unittest discover -s .github/tests
-  for script in theme/*.js; do node --check "$script"; done
   python3 -B .github/scripts/build_book.py
+  python3 -B frontend/build.py --prebuilt
+  for script in theme/*.js; do node --check "$script"; done
   MDBOOK_OUTPUT__HTML__SITE_URL=/freud-gw/ mdbook build
   python3 -B .github/scripts/prepare_print.py
   node .github/tests/test_navigation.js

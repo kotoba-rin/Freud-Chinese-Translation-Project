@@ -1,0 +1,16 @@
+.parallel-paragraph a[id] {
+  scroll-margin-top: var(--freud-reading-offset, 5rem);
+}
+
+.original-block summary::after { content: attr(data-language); }
+
+.original-notes::before {
+  content: "原注";
+}
+
+html.hide-original .content main .original-block,
+html.hide-translation .content main .translation-block,
+html.hide-notes .content main .note-block,
+html.hide-commentary .content main .commentary-block {
+  display: none;
+}

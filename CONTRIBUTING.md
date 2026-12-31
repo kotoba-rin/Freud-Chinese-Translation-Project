@@ -91,6 +91,7 @@
 准备好 Python 3.9 或更高版本、Node.js 20 或更高版本和 [mdBook 0.5.2](https://github.com/rust-lang/mdBook/releases/tag/v0.5.2)，从 Git 仓库根目录运行以下命令。
 
 ```sh
+git submodule update --init --checkout -- frontend/kotoba-rin-front
 python3 -m unittest discover -s .github/tests
 python3 .github/scripts/build_book.py
 mdbook build
@@ -99,6 +100,8 @@ node .github/tests/test_navigation.js
 python3 .github/scripts/check_book.py
 python3 -m http.server 8000 --bind 127.0.0.1 --directory book
 ```
+
+无法访问内网 GitLab 时可跳过子模块更新，先运行 `export KOTOBA_FRONTEND_PREBUILT=1`，详见下方「维护共享阅读前端」。完整打包还需要父仓库索引来选择公开文稿。
 
 打开 `http://127.0.0.1:8000/` 预览。按 `/` 搜索篇名、卷次或完整段号，例如“诡异”、`GW XII 第 7 篇`、`freud-12-07-0003`。有对照稿的篇目，从译文进入时默认逐段显示双语，从原文进入时默认显示原文。可逐段折叠原文，也可在「设置」中切换整篇的原文、译文、注释和笔记。在「工具」中点击「分享」可选择段落生成分享图。补遗卷只展示已公开的译稿。
 
@@ -116,22 +119,24 @@ Obsidian 桌面版的两个项目库都启用 LCTPlugin 后，点击研讨班的
 
 向 `main` 提交 Pull Request 时，GitHub Actions 构建全书并检查双语对齐、目录检索、站内链接、段落锚点、图片和打印版。推送到 `main` 或在该分支手动运行 `mdBook` 工作流，检查通过后会将 `book/` 发布到 GitHub Pages。
 
-### 同步阅读设置和电子书模式
+### 维护共享阅读前端
 
-两项目共用[拉康中文开放翻译计划的阅读前端](https://github.com/kotoba-rin/Lacan-Chinese-Translation-Project/tree/main/theme)。普通阅读与电子书模式的按篇续读、页面更新和进度清除，以及电子书的分页、导航、字号和黑白样式，都在拉康项目的 `theme/lacan-ebook.js` 和 `theme/lacan-ebook.css` 中维护。弗洛伊德项目随仓库保留生成的 `theme/ebook.js` 和 `theme/ebook.css`，单独构建时无需拉康仓库或联网同步。
-
-两仓库并排放置时，在弗洛伊德项目根目录运行以下命令。也可在命令末尾指定拉康项目根目录。
+本书用 Git 子模块 `frontend/kotoba-rin-front` 锁定共享主题。首次检出或切换父仓库版本后，在能访问内网 GitLab 的环境运行以下命令。只在初始化或更新子模块时需要访问 GitLab。
 
 ```sh
-python3 .github/scripts/sync_ebook.py --check
-python3 .github/scripts/sync_ebook.py
+git submodule update --init --checkout -- frontend/kotoba-rin-front
+python3 frontend/build.py --check
 ```
 
-第一条命令只比较两边代码，有差异时返回非零状态。第二条命令从拉康工作区读取这两个源文件，转换选择器、样式变量、本地存储键和搜索接口的项目前缀。同步后检查差异，将两个生成文件一起纳入版本控制。GW 卷页排版在 `theme/reader.css` 中调整，段号和语种标记由 `.github/scripts/parallel.py` 生成。
+常规 Python 构建会核对索引中的 gitlink 和子模块检出版本，再用子模块的 `build.py`、`src/` 和本项目的 `frontend/` 适配生成 `theme/` 中标有 Generated 的文件。只改适配时运行 `python3 frontend/build.py` 即可重新生成，`mdbook serve` 和 `mdbook build` 本身不调用 Python。不要直接改生成文件，不要运行子模块内旧版的 `sync.py`。
 
-同步脚本中的 `guard_cleared_progress` 防止图片或公式延迟排版时，浏览器自动调整滚动位置，把刚清除的进度写回来。若拉康项目改动了这段逻辑，请对照上游实现和下方的浏览器测试复核这项适配，避免重复修复。
+更新公共代码时先在共享仓库发布提交，再把子模块检出到该提交，运行 `git add -- frontend/kotoba-rin-front` 记录新版本，然后重新生成。提交父仓库时一并纳入 gitlink、适配改动、`frontend/manifest.json` 和生成的主题文件。构建不跟随远端分支，不读取同级工作区。
 
-同步脚本将知识卡链接的选择器适配为 `.knowledge-links a[href]`。打开卡片时，阅读器在当前浏览器历史条目的 `freudCardReturn` 中记录段号、段内位置、链接地址和链接距视口顶部的距离。后退时，即使浏览器从往返缓存恢复页面，阅读器也会在原段落中查找该链接。手机工具栏展开或电子书重新分页时，阅读器会按当前可见区域调整位置。恢复位置不应覆盖其他标签页保存的阅读进度，公式排版完成后也不应跳回网址中的旧段号。
+GitHub Actions 和缺少子模块的 Jenkins 检出会用已提交的主题成品。脚本会核对 gitlink、适配及成品的 SHA-256 校验清单，失败时中止。可用 `python3 frontend/build.py --prebuilt` 单独核验。无内网权限时可在检出后设置 `KOTOBA_FRONTEND_PREBUILT=1` 使用同一流程。源码归档没有 Git 索引，显式选择成品模式时只能核对随附清单中的版本与文件内容。
+
+本书的卷次、段号范围、索引排序与二维码短链接在 `frontend/nav/`，首页、GW 印刷页码、语种和原注回链在 `frontend/reader/`，双语开关与分享内容在 `frontend/toggle/`。本地公式库、高亮和复制脚本仍由 `reader_assets.py` 校验。旧命令 `python3 .github/scripts/sync_ebook.py` 现转交完整主题装配器，`--check` 检查主题成品与校验清单，不再读取拉康项目。
+
+`frontend/ebook/` 处理 MathJax 4 和知识卡、研讨班引用列表。离开正文时，`freudCardReturn` 记录当前历史条目的段内位置及链接。后退时恢复原链接，必要时重新展开相应引用列表。共用阅读器负责分页、跨标签页续读及清除进度后延迟排版的保护。屏幕页码和 GW 印刷页码分别显示。
 
 重新构建并启动上述预览服务后，若本机已安装 Playwright 和 Chromium，可另开终端运行 `node .github/tests/test_ebook.js http://127.0.0.1:8000/`，检查跨模式续读、知识卡往返与来源链接、更新页面、清除进度、翻页、注释定位、原文入口和补遗卷。
 

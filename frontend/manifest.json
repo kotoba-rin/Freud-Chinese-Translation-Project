@@ -1,0 +1,29 @@
+{
+  "gitlink": "bcf9e0f7dddbeb8d2e8926425725dae3f1e2733b",
+  "inputs": {
+    "ebook/edition.js": "141544346ad715ec332c4c3fde6ce15ebdeb3a3529641afebc792063f15e0a84",
+    "ebook/mathjax.hbs": "c300eee42ea3ebc722cdabe6eae0152e981c09367c91512b1fb6dcb63bae6c3e",
+    "nav/catalogue.js": "b9202cbd66454ee0a569a3cef6e4955b2984b1d24c5a00d5b421733747ccbb59",
+    "nav/dialog.js": "713f58a9bb15a5c63183e3c4209cb949f3e0586c85d69c9f1adee09febaac634",
+    "project.json": "c6e8d033c907a4c50f9f888e3d9cd1da680f006991a63c6a9b5f85d5a80f4f3b",
+    "reader/edition.css": "8586c732159ff7a7eb78b4b027034c537ee19f5fabf890f452fe8bfcebd55028",
+    "reader/edition.js": "873489c79be7f68501c2819cfd1c42577075475c8604f9a38c36eb4e93d5158e",
+    "reader/visibility.css": "02e482e77a4caa0ef53bc4a59b95b97b1e22cfb54488a5f2bfe0d01c4ffec313",
+    "toggle/controls.js": "33fe876a46156f727eb134aebd0253c77bf3493f73ca0dccb7c2d1b355746d72",
+    "toggle/share.js": "948cb5d3aea6afdf32c53dc87c47d79693edaac3879d02c14c1b55edbd7fce47"
+  },
+  "theme": {
+    "clipboard.min.js": "e17a1d816e13c0826e0ed7febfabc3277f45571234bde0bf9120829a7169edc9",
+    "ebook.css": "cdb9a3d3d38b50e7a1a34ce95bfd45f620aed670aa26098507c8e99ba9417f2b",
+    "ebook.js": "8278a8fe25bdc7db1481dbb8f2c99fcbaa6ae6e834ae8d0cc00fea3cd440738c",
+    "head.hbs": "a1267b8c3fdb153e7f3e930d0f0dcc803a1081539d2342e264b561bffc791672",
+    "highlight.js": "06304a5de1d3fa5b5d4029e6036b083d061e9f023f27e1ee9cc03a504fa92aba",
+    "nav-search-core.js": "e9e8d3aed68500507a7a978ee992ea0b2e16fe4d9b3df93c818c35fb2bdcbab8",
+    "nav-search.css": "df0347da6503e9f1e747733cf66f98adff96770663541643bbb18f606967c2c3",
+    "nav-search.js": "c0ae5005f211d04cbadcfcf8ebc236d76627be8f4d97f9439d34f9eac9195efc",
+    "reader.css": "62be9859f22d2553c2e1ff67020632d533122480a22fe6773897b0d1637d0574",
+    "reader.js": "d9beaea00ebdd5d0fc24b610d5ab9638c49915ce62dfbdc54f8b6e11483d22aa",
+    "toggle.css": "2ffc36692f1d1aa0ec1c5b252d0c17c15f76f57c0b3dbd1b283b1f6242c77b1c",
+    "toggle.js": "e1e51dfaf5140b64e694122d502304828a61d133383800d6c1894358aaac7b10"
+  }
+}

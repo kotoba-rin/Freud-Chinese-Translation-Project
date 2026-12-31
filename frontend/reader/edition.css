@@ -1,0 +1,87 @@
+.content main .parallel-text { grid-template-columns: minmax(0, 1fr); }
+.content main .original-block summary::after { content: attr(data-language); }
+
+.content main .knowledge-meta,
+.content main .seminar-links,
+.content main .knowledge-links {
+  margin: 1.3em 0; padding-left: 14px; border-left: 2px solid var(--freud-elegant-border);
+  color: var(--freud-elegant-muted); overflow-wrap: anywhere;
+}
+.content main .knowledge-meta p,
+.content main .knowledge-links p {
+  margin: 0.3em 0; font: 14px/1.85 var(--freud-elegant-sans); text-align: left;
+}
+.content main .seminar-links { font: 14px/1.8 var(--freud-elegant-sans); text-align: left; }
+.content main .seminar-links summary { cursor: pointer; }
+.content main .seminar-links ul { margin: 0.25em 0; padding: 0; list-style: none; }
+.content main .seminar-links li { margin: 0.25em 0; }
+.content main a[id^="kb-"] { scroll-margin-top: var(--freud-reading-offset); }
+.content main .knowledge-topics p { display: flex; flex-wrap: wrap; gap: 0.35em 1.3em; }
+
+@media print {
+  .content main .seminar-links { display: none !important; }
+}
+
+/* GW references, parallel editions and catalogue tables. */
+.content main a.paragraph-id { border: 0; }
+.content main a.paragraph-id:hover { text-decoration: underline; }
+.gw-pages { color: var(--freud-elegant-muted); font: 12px/1.65 var(--freud-elegant-sans); margin-left: 1.4em; }
+.content main .alternate-title { font: 16px/1.6 var(--freud-elegant-serif); margin-bottom: 36px; }
+.content main .parallel-paragraph :is(h2, h3, h4) { margin: 0; }
+.content main .parallel-paragraph :is(.original-paragraph, .translation-block) > :first-child { margin-top: 0; }
+.content main .parallel-paragraph.note-block blockquote { margin: 0; padding: 0; border: 0; font: inherit; background: transparent; color: inherit; }
+.content main .parallel-paragraph.note-block { border-top: none; }
+.content main .parallel-paragraph.note-block::before { margin-right: 12px; }
+.content main .parallel-paragraph.note-block .translation-block { margin-bottom: 0; }
+.content main .parallel-paragraph.note-block .original-block { border-color: var(--freud-elegant-strong-border); }
+.content main .parallel-paragraph a[id] { scroll-margin-top: var(--freud-reading-offset); }
+.content main mjx-container[display] { max-width: 100%; overflow-x: auto; padding: 4px 0; }
+.content main .original-block { min-width: 0; }
+.content main .table-wrapper { overflow-x: auto; }
+.content main :is(th, td) { padding: 9px; vertical-align: top; }
+.content main th { white-space: nowrap; }
+.content main td a { border-bottom: 0; }
+.content main td a:hover { text-decoration: underline; }
+.content main :is(h1, h2) a:is([href^="#freud-"], .note-ref):not(.header) { display: inline; border: none; font-size: 0.6em; vertical-align: super; }
+.content main :is(h1, h2):has(a:is([href^="#freud-"], .note-ref):not(.header)) .header { display: inline; }
+html.hide-translation .original-paragraph { color: var(--fg); font-size: 18px; }
+@media (max-width: 700px) {
+  .content main .parallel-paragraph.note-block::before { display: flex; width: fit-content; }
+  .gw-pages { margin-left: 0.8em; }
+  .content main :is(th, td) { font-size: 14px; padding: 6px; }
+}
+
+/* Stack the two long titles in the six-column GW and supplement catalogues. */
+@media (max-width: 760px) {
+    .content main table:has(th:nth-child(6)) { display: block; }
+    .content main thead:has(th:nth-child(6)) { display: none; }
+    .content main table:has(th:nth-child(6)) tbody { display: block; }
+    .content main tbody tr:has(td:nth-child(6)) {
+        display: grid;
+        grid-template-columns: 2em 1fr auto auto;
+        gap: 0.35em 0.7em;
+        padding: 0.8em 0.4em;
+    }
+    .content main tr:has(td:nth-child(6)) td { border: none; padding: 0; }
+    .content main tr:has(td:nth-child(6)) td:first-child { grid-row: 1 / 4; }
+    .content main tr:has(td:nth-child(6)) td:nth-child(3) { grid-area: 1 / 2 / 2 / -1; font-weight: bold; }
+    .content main tr:has(td:nth-child(6)) td:nth-child(2) { grid-area: 2 / 2 / 3 / -1; }
+    .content main tr:has(td:nth-child(6)) td:nth-child(5)::after { content: " 页"; }
+}
+
+@media screen {
+  /* Keep the printed reference beside the source label or the first line of
+     Chinese. The reader's footer counts screen pages independently. */
+  .freud-ink .content main .gw-pages {
+    float: right;
+    margin: 0 0 0 0.75em;
+    font-size: max(12px, 0.65em);
+    line-height: 2.3;
+    white-space: nowrap;
+  }
+  .freud-ink .content main .alternate-title { margin: 0.5em 0 1em; }
+  .freud-ebook .content main th { white-space: normal; }
+  .freud-ebook .parallel-paragraph img { clear: both; }
+  /* A plate may survive a hidden note. Keep its GW label on the same page. */
+  .freud-ebook.hide-notes .parallel-paragraph[data-type="note"]:has(img) { break-inside: avoid; }
+}

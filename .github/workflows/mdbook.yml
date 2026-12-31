@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   build:
+    env:
+      KOTOBA_FRONTEND_PREBUILT: "1"  # Private GitLab is unreachable from hosted runners.
     name: Build and check mdBook
     runs-on: ubuntu-latest
     steps:
@@ -39,8 +41,9 @@ jobs:
         run: |
           mdbook --version
           python3 -m unittest discover -s .github/tests
-          for script in theme/*.js; do node --check "$script"; done
           python3 .github/scripts/build_book.py
+          python3 frontend/build.py --prebuilt
+          for script in theme/*.js; do node --check "$script"; done
           mdbook build
           python3 .github/scripts/prepare_print.py
           node .github/tests/test_navigation.js

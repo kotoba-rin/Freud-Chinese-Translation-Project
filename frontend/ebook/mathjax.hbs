@@ -1,0 +1,11 @@
+<script id="freud-math-config">
+// MathJax resolves extensions and font files against this script, including
+// inside nested chapters and the deployment-specific 404 base URL.
+window.MathJax = {
+  loader: { paths: { fonts: "[mathjax]" }, load: ["ui/safe"] },
+  // The combined print page exceeds the browser's argument limit if MathJax
+  // collects the entire book as one block. Scan its articles separately.
+  startup: { elements: ["{{#if is_print}}main .parallel-text{{else}}main{{/if}}"] }
+};
+</script>
+<script defer src="{{ path_to_root }}vendor/mathjax/tex-mml-chtml.js"></script>
